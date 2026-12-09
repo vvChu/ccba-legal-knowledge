@@ -446,7 +446,7 @@ class LegalSpokeValidator:
             return (len(self.errors), len(self.warnings))
 
         for md_file in sorted(self.legal_docs_dir.rglob("*.md")):
-            if self.target_bundle and self.target_bundle not in md_file.parts:
+            if self.target_bundle and self.target_bundle not in md_file.relative_to(self.legal_docs_dir).parts:
                 continue
             content = self._safe_read_text(md_file)
             if content is None:
@@ -561,7 +561,7 @@ class LegalSpokeValidator:
                 {
                     int(m)
                     for m in re.findall(
-                        r"(?:^|\n)#{2,4}\s*(?:\*{1,3}|_{1,3})?\s*Điều\s+([0-9]+)(?:[a-zđ])?(?:\*{1,3}|_{1,3})?\s*[\.:]",
+                        r"(?:^|\n)#{2,4}\s*[*_]{0,3}\s*Điều\s+([0-9]+)(?:[a-zđ])?[*_]{0,3}\s*[\.:]",
                         content_nfc,
                         flags=re.IGNORECASE,
                     )
@@ -1336,7 +1336,7 @@ class LegalSpokeValidator:
         """Enforce ADR 0036: Technical normative annexes must be decoupled into annexes/ directory."""
         body_nfc = unicodedata.normalize("NFC", main_body)
         if re.search(
-            r"(?:^|\n)#{1,4}\s+(?:\*{1,3}|_{1,3})?\s*(?:PHỤ\s+LỤC|Phụ\s+lục)\s+[A-Z0-9]",
+            r"(?:^|\n)#{1,4}\s+[*_]{0,3}\s*(?:PHỤ\s+LỤC|Phụ\s+lục)\s+[A-Z0-9]",
             body_nfc,
         ):
             self.errors.append(
@@ -1654,7 +1654,7 @@ class LegalSpokeValidator:
             from scripts.lint_visual_parity import lint_document
 
         for md_file in sorted(self.legal_docs_dir.rglob("*.md")):
-            if self.target_bundle and self.target_bundle not in md_file.parts:
+            if self.target_bundle and self.target_bundle not in md_file.relative_to(self.legal_docs_dir).parts:
                 continue
             rel = md_file.relative_to(self.root_dir)
             content = self._safe_read_text(md_file)

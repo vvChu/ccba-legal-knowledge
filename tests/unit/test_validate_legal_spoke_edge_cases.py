@@ -496,3 +496,51 @@ def test_gate_14_and_15_katex_intervals_linebreak_braces_quoted_git_and_non_asci
     v15.validate_provenance_and_version_attestation()
     assert any("extracted_at" in e for e in v15.errors)
 
+
+def test_gate_4_and_6_handle_mixed_bold_italic_emphasis(tmp_path: Path) -> None:
+    """Seam 2 adversarial: Real corpus mixed emphasis (## __*Điều 4.*__, ## __*PHỤ LỤC A*__) must match."""
+    mod = _load_validator_module()
+    bundle_dir = tmp_path / "legal_docs" / "01_vbpl" / "doc_mixed"
+    bundle_dir.mkdir(parents=True)
+    md = "\n".join(
+        [
+            "### Điều 1. Phạm vi",
+            "## __*Điều 2. Đối tượng*__",
+            "## __*Điều 3. Nguyên tắc*__",
+            "## __*Điều 4. Điều khoản thi hành*__",
+            "### **_Điều 5._** Quy định chung",
+            "### __*Điều 6a*__. Bổ sung",
+            "### **_Điều 7đ._** Chuyển tiếp",
+            "### Điều 8. Hiệu lực",
+            "## __*PHỤ LỤC A*__",
+        ]
+    )
+    (bundle_dir / "doc_mixed.md").write_text(md, encoding="utf-8")
+
+    v4 = mod.LegalSpokeValidator(tmp_path)
+    v4._check_vbpl_fake_data(bundle_dir)
+    assert v4.warnings == []
+
+    v6 = mod.LegalSpokeValidator(tmp_path)
+    v6._check_annex_leakage(md, "doc_mixed", "doc_mixed.md")
+    assert any("Annex Leakage Error" in e for e in v6.errors)
+
+
+def test_gate_3_and_9_scope_target_bundle_relative_to_legal_docs(tmp_path: Path) -> None:
+    """Seam 2 adversarial: Ancestor dir matching target_bundle must not widen Gate 3 or Gate 9 scope."""
+    mod = _load_validator_module()
+    repo_root = tmp_path / "my_target" / "repo"
+    other_bundle = repo_root / "legal_docs" / "01_vbpl" / "other_bundle"
+    other_bundle.mkdir(parents=True)
+    (other_bundle / "other_bundle.md").write_text(
+        "Xem [bảng](tables/csv/missing.csv)\nText <br> CHÚ THÍCH: lỗi\n",
+        encoding="utf-8",
+    )
+
+    validator = mod.LegalSpokeValidator(repo_root, target_bundle="my_target")
+    validator.validate_table_attachments()
+    validator.validate_visual_parity()
+    assert validator.warnings == []
+    assert validator.errors == []
+
+
