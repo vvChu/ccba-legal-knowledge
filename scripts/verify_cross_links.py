@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Set, Tuple
 import yaml
@@ -22,15 +23,34 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 LEGAL_DOCS_DIR = ROOT_DIR / "legal_docs"
 
 
+def _strip_code_spans(text: str) -> str:
+    """Remove fenced code blocks and inline code spans before scanning Markdown links."""
+    stripped = re.sub(r"```[\s\S]*?```", "", text)
+    stripped = re.sub(r"~~~[\s\S]*?~~~", "", stripped)
+    return re.sub(r"`[^`\n]+`", "", stripped)
+
+
+def _extract_target_href(raw_target: str) -> str:
+    """Extract href from a Markdown link target, stripping optional title and angle brackets."""
+    target = raw_target.strip()
+    if target.startswith("<") and ">" in target:
+        return target[1 : target.index(">")].strip()
+    m = re.match(r'^(\S+)\s+(?:"[^"]*"|\'[^\']*\')\s*$', target)
+    if m:
+        return m.group(1)
+    return target
+
+
 def _check_local_anchor(
     anchor: str,
     rel_key: str,
     file_anchors: Dict[str, Set[str]],
 ) -> bool:
     """Checks if anchor exists in current file or any file in bundle."""
-    if anchor in file_anchors.get(rel_key, set()):
+    norm_anchor = unicodedata.normalize("NFC", anchor)
+    if norm_anchor in file_anchors.get(rel_key, set()):
         return True
-    return any(anchor in anc_set for anc_set in file_anchors.values())
+    return any(norm_anchor in anc_set for anc_set in file_anchors.values())
 
 
 def _is_valid_gitignored_source_link(
@@ -48,33 +68,31 @@ def _is_valid_gitignored_source_link(
     except (OSError, yaml.YAMLError):
         b_meta = {}
 
-    norm = target_rel_path[2:] if target_rel_path.startswith("./") else target_rel_path
-    if norm.rstrip("/") == "sources" and target_file_path == (bundle_dir / "sources").resolve():
+    sources_resolved = (bundle_dir / "sources").resolve()
+    if target_file_path == sources_resolved:
         return True
 
-    in_sources = norm.startswith("sources/") or (
-        target_file_path.parent == (bundle_dir / "sources").resolve()
-    )
-    if not in_sources:
+    if target_file_path.parent != sources_resolved:
         return False
 
-    lower_norm = norm.lower()
-    if lower_norm.endswith(".pdf"):
+    target_name = unicodedata.normalize("NFC", target_file_path.name)
+    lower_name = target_name.lower()
+    if lower_name.endswith(".pdf"):
         pdf_names = {
-            Path(str(b_meta.get(k))).name
+            unicodedata.normalize("NFC", Path(str(b_meta.get(k))).name)
             for k in ("pdf_path", "raw_scan_pdf")
             if b_meta.get(k)
-        } or {f"{bundle_dir.name}.pdf"}
-        return Path(norm).name in pdf_names
+        } or {unicodedata.normalize("NFC", f"{bundle_dir.name}.pdf")}
+        return target_name in pdf_names
 
-    if lower_norm.endswith((".docx", ".doc")):
+    if lower_name.endswith((".docx", ".doc")):
         docx_names = (
-            {Path(str(b_meta.get("source_file"))).name}
+            {unicodedata.normalize("NFC", Path(str(b_meta.get("source_file"))).name)}
             if b_meta.get("source_file")
-            else {f"{bundle_dir.name}.docx"}
+            else {unicodedata.normalize("NFC", f"{bundle_dir.name}.docx")}
         )
-        docx_names.add(f"{bundle_dir.name}.docx")
-        return Path(norm).name in docx_names
+        docx_names.add(unicodedata.normalize("NFC", f"{bundle_dir.name}.docx"))
+        return target_name in docx_names
 
     return False
 
@@ -88,25 +106,33 @@ def _check_relative_link(
     """Validates relative file link and optional anchor target."""
     parts = target_clean.split("#", 1)
     target_rel_path = parts[0]
-    target_anchor = parts[1] if len(parts) > 1 else None
+    target_anchor = (
+        unicodedata.normalize("NFC", parts[1]) if len(parts) > 1 and parts[1] else None
+    )
 
-    current_dir = (bundle_dir / rel_key).parent
+    resolved_bundle_dir = bundle_dir.resolve()
+    current_dir = (resolved_bundle_dir / rel_key).parent
     target_file_path = (current_dir / target_rel_path).resolve()
 
     if not target_file_path.exists():
         # Fallback check in bundle's sources/ directory for binary assets (ADR 0036)
-        sources_candidate = bundle_dir / "sources" / Path(target_rel_path).name
-        if sources_candidate.exists():
+        sources_candidate = (resolved_bundle_dir / "sources" / Path(target_rel_path).name).resolve()
+        if (
+            target_file_path.parent == (resolved_bundle_dir / "sources").resolve()
+            and sources_candidate.exists()
+        ):
             target_file_path = sources_candidate
-        elif _is_valid_gitignored_source_link(target_rel_path, target_file_path, bundle_dir):
+        elif _is_valid_gitignored_source_link(
+            target_rel_path, target_file_path, resolved_bundle_dir
+        ):
             return True, ""
         else:
             return False, f"Tệp tin đích '{target_rel_path}' không tồn tại"
 
     if target_anchor:
         target_rel_key = (
-            str(target_file_path.relative_to(bundle_dir)).replace("\\", "/")
-            if target_file_path.is_relative_to(bundle_dir)
+            str(target_file_path.relative_to(resolved_bundle_dir)).replace("\\", "/")
+            if target_file_path.is_relative_to(resolved_bundle_dir)
             else None
         )
         if target_rel_key and target_rel_key in file_anchors:
@@ -137,7 +163,10 @@ def verify_okf_bundle_links(bundle_dir: Path) -> bool:
             text = md_f.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError):
             continue
-        anchors = set(re.findall(r'<a\s+(?:id|name)="([^"]+)"', text))
+        anchors = {
+            unicodedata.normalize("NFC", anc)
+            for anc in re.findall(r'<a\s+(?:id|name)=["\']([^"\']+)["\']', text)
+        }
         file_anchors[rel_key] = anchors
         file_contents[rel_key] = text
         total_anchors += len(anchors)
@@ -149,15 +178,16 @@ def verify_okf_bundle_links(bundle_dir: Path) -> bool:
     broken_links: List[Tuple[str, str, str, str]] = []
 
     for rel_key, text in file_contents.items():
-        for link_text, target in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", text):
+        scan_text = _strip_code_spans(text)
+        for link_text, target in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", scan_text):
             total_links += 1
-            target_clean = target.strip()
+            target_clean = _extract_target_href(target)
             if target_clean.startswith(("http://", "https://", "mailto:")):
                 valid_links += 1
                 continue
 
             if target_clean.startswith("#"):
-                anchor = target_clean[1:]
+                anchor = unicodedata.normalize("NFC", target_clean[1:])
                 if _check_local_anchor(anchor, rel_key, file_anchors):
                     valid_links += 1
                 else:
@@ -206,7 +236,7 @@ def main() -> int:
     bundles = discover_bundles(LEGAL_DOCS_DIR, filter_name=args.bundle)
     if not bundles:
         print("⚠️ Không tìm thấy gói văn bản nào để kiểm tra.")
-        return 0
+        return 1 if args.bundle else 0
 
     print(f"Đã phát hiện {len(bundles)} gói văn bản tri thức.")
     all_passed = True
