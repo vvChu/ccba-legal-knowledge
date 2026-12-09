@@ -26,6 +26,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
@@ -549,13 +550,16 @@ class LegalSpokeValidator:
                 except Exception:
                     pass
 
+            content_nfc = unicodedata.normalize("NFC", content)
             dieu_nums = sorted(
-                int(m)
-                for m in re.findall(
-                    r"(?:###|##)\s*(?:__|\*\*)?\s*Điều\s+(\d+)\.",
-                    content,
-                    flags=re.IGNORECASE,
-                )
+                {
+                    int(m)
+                    for m in re.findall(
+                        r"(?:^|\n)#{2,4}\s*(?:__|\*\*)?\s*Điều\s+([0-9]+)(?:[a-zđ])?\.",
+                        content_nfc,
+                        flags=re.IGNORECASE,
+                    )
+                }
             )
             if not is_amending:
                 for i in range(len(dieu_nums) - 1):
@@ -674,7 +678,7 @@ class LegalSpokeValidator:
         """Generate canonical lookup tokens preserving document types and numbers."""
         if not val:
             return set()
-        s = str(val).strip().lower()
+        s = unicodedata.normalize("NFC", str(val)).strip().lower()
         s = s.replace("đ", "d")
         # Replace separators including colon, slash, hyphen, period with underscore
         s = re.sub(r"[\s\/\-\.:]+", "_", s)
@@ -689,7 +693,7 @@ class LegalSpokeValidator:
         ):
             if s.startswith(prefix):
                 keys.add(s[len(prefix) :])
-        m = re.search(r"(\d+_\d{4}_[a-z0-9_]+)$", s)
+        m = re.search(r"([0-9]+_[0-9]{4}_[a-z0-9_]+)$", s)
         if m:
             keys.add(m.group(1))
         return keys
@@ -697,7 +701,7 @@ class LegalSpokeValidator:
     @staticmethod
     def _normalize_lifecycle_bucket(raw_status: str) -> str:
         """Normalize raw lifecycle status string into canonical comparison bucket."""
-        s = raw_status.strip().lower()
+        s = unicodedata.normalize("NFC", raw_status).strip().lower()
         if s in {"expired", "superseded", "repealed", "abrogated", "hết hiệu lực"}:
             return "expired"
         if s in {"pending_effective", "pending", "not_yet_in_force", "chưa hiệu lực"}:
@@ -768,8 +772,8 @@ class LegalSpokeValidator:
         for am in amendments_list:
             if not isinstance(am, dict):
                 continue
-            am_eff = str(am.get("effective_date", "")).strip()
-            am_status = str(am.get("status", "")).strip().lower()
+            am_eff = str(am.get("effective_date") or "").strip()
+            am_status = unicodedata.normalize("NFC", str(am.get("status") or "")).strip().lower()
             am_id = str(
                 am.get("id") or am.get("document_number") or "AMENDMENT"
             ).strip()
@@ -779,7 +783,7 @@ class LegalSpokeValidator:
             seen_keys.add(dedup_key)
             if (
                 am_eff
-                and re.fullmatch(r"\d{4}-\d{2}-\d{2}", am_eff)
+                and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", am_eff)
                 and am_eff > today_str
                 and (not am_status or am_status in {"active", "current", "còn hiệu lực"})
             ):
@@ -792,11 +796,11 @@ class LegalSpokeValidator:
         self, doc_id: str, doc_num: str, item: dict[str, Any], today_str: str
     ) -> None:
         """Ensure documents and nested amendments with future effective_date use pending_effective."""
-        eff_date = str(item.get("effective_date", "")).strip()
-        status = str(item.get("status", "")).strip().lower()
+        eff_date = str(item.get("effective_date") or "").strip()
+        status = unicodedata.normalize("NFC", str(item.get("status") or "")).strip().lower()
         if (
             eff_date
-            and re.fullmatch(r"\d{4}-\d{2}-\d{2}", eff_date)
+            and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", eff_date)
             and eff_date > today_str
             and status in {"active", "current", "còn hiệu lực"}
         ):
@@ -881,7 +885,7 @@ class LegalSpokeValidator:
             it
             for it in all_items
             if isinstance(it, dict)
-            and str(it.get("status", "")).strip().lower()
+            and unicodedata.normalize("NFC", str(it.get("status") or "")).strip().lower()
             in {"active", "current", "còn hiệu lực"}
         ]
 
@@ -947,7 +951,7 @@ class LegalSpokeValidator:
             doc_id = str(item.get("id", "UNKNOWN"))
             bundle_p = str(item.get("bundle_path", ""))
             doc_num = str(item.get("document_number", "")).strip()
-            status = str(item.get("status", "")).strip().lower()
+            status = unicodedata.normalize("NFC", str(item.get("status") or "")).strip().lower()
             relations = (
                 item.get("relations") if isinstance(item.get("relations"), dict) else {}
             )
@@ -981,8 +985,12 @@ class LegalSpokeValidator:
                             break
 
             # 2. Expiration Date Check vs Status
-            exp_date = str(item.get("expiration_date", "")).strip()
-            if exp_date and exp_date <= today_str:
+            exp_date = str(item.get("expiration_date") or "").strip()
+            if (
+                exp_date
+                and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", exp_date)
+                and exp_date <= today_str
+            ):
                 if status in {"active", "current", "còn hiệu lực"}:
                     self.errors.append(
                         f"Legal Validity Inconsistency [{doc_id}]: Document {doc_num} has expiration_date {exp_date} "
@@ -1005,7 +1013,9 @@ class LegalSpokeValidator:
                     bundle_dir = self.root_dir / bundle_p.strip("/")
                     index_file = bundle_dir / "index.md"
                     if index_file.exists():
-                        idx_text = index_file.read_text(encoding="utf-8").upper()
+                        idx_text = unicodedata.normalize(
+                            "NFC", index_file.read_text(encoding="utf-8")
+                        ).upper()
                         if "HẾT HIỆU LỰC" not in idx_text and "EXPIRED" not in idx_text:
                             self.warnings.append(
                                 f"Legal Validity Warning [{doc_id}]: index.md lacks clear 'HẾT HIỆU LỰC / EXPIRED' warning disclaimer."
@@ -1228,7 +1238,7 @@ class LegalSpokeValidator:
 
             for c in clauses_data:
                 g_end = c.get("grace_period_end")
-                if g_end and not re.match(r"^\d{4}-\d{2}-\d{2}$", str(g_end)):
+                if g_end and not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", str(g_end)):
                     self.errors.append(
                         f"AST Error [{qcvn_dir.name}]: Invalid date format for grace_period_end: {g_end}"
                     )
@@ -1522,15 +1532,16 @@ class LegalSpokeValidator:
         txt = self._safe_read_text(md_path)
         if not txt:
             return
-        lines = txt.splitlines()
+        lines = unicodedata.normalize("NFC", txt).splitlines()
         for i in range(len(lines) - 1):
             curr_line = lines[i].strip()
             next_line = lines[i + 1].strip()
             if curr_line.startswith(("- ", "+ ", "* ")) and next_line:
                 if not next_line.startswith(("- ", "+ ", "* ", "#", "|", ">")):
                     if re.match(
-                        r"^(?:\d+\.\d+|\d+\.\d+\.\d+|Điều\s+\d+|Khoản\s+\d+|Mục\s+[IVXLCDM0-9]+)\b",
+                        r"^(?:[0-9]+\.[0-9]+(?:\.[0-9]+)?|Điều\s+[0-9]+[a-zđ]?|Khoản\s+[0-9]+|Mục\s+[IVXLCDM0-9]+)\b",
                         next_line,
+                        flags=re.IGNORECASE,
                     ):
                         self.errors.append(
                             f"Markdown Formatting Error [{md_path.relative_to(self.root_dir)}:L{i + 2}]: "
@@ -1758,17 +1769,39 @@ class LegalSpokeValidator:
 
         new_lines = []
         counter = 1
+        in_code_fence = False
         for line in text.splitlines():
-            m = re.match(r"^##\s+(\d+)\.\s+(.*)$", line)
-            if m:
-                new_lines.append(f"## {counter}. {m.group(2)}")
-                counter += 1
-            else:
+            stripped = line.lstrip()
+            if stripped.startswith(("```", "~~~")):
+                in_code_fence = not in_code_fence
                 new_lines.append(line)
+                continue
+            if not in_code_fence:
+                m = re.match(r"^##\s+([0-9]+)\.\s+(.*)$", line)
+                if m:
+                    new_lines.append(f"## {counter}. {m.group(2)}")
+                    counter += 1
+                    continue
+            new_lines.append(line)
 
         cleaned_clutter = re.sub(r"\n{3,}", "\n\n", "\n".join(new_lines)).strip() + "\n"
         if cleaned_clutter != text:
-            session_file.write_text(cleaned_clutter, encoding="utf-8")
+            tmp_path: Optional[Path] = None
+            try:
+                with tempfile.NamedTemporaryFile(
+                    mode="w",
+                    encoding="utf-8",
+                    dir=session_file.parent,
+                    prefix=f".{session_file.name}.",
+                    suffix=".tmp",
+                    delete=False,
+                ) as tmp_f:
+                    tmp_f.write(cleaned_clutter)
+                    tmp_path = Path(tmp_f.name)
+                os.replace(tmp_path, session_file)
+            finally:
+                if tmp_path is not None and tmp_path.exists():
+                    tmp_path.unlink(missing_ok=True)
 
         no_code_text = re.sub(r"```[\s\S]*?```", "", cleaned_clutter)
         no_code_text = re.sub(r"`[^`]*`", "", no_code_text)
@@ -1797,7 +1830,11 @@ class LegalSpokeValidator:
                 except Exception as e:
                     return {"status": "error", "error": f"Failed to parse DOCX: {e}"}
 
-                raw_paras = [p.text.strip() for p in doc.paragraphs if p.text.strip()]
+                raw_paras = [
+                    unicodedata.normalize("NFC", p.text.strip())
+                    for p in doc.paragraphs
+                    if p.text.strip()
+                ]
                 if not raw_paras:
                     return {"status": "skipped"}
 
@@ -1857,7 +1894,7 @@ class LegalSpokeValidator:
                                 "VĂN BẢN QUY PHẠM PHÁP LUẬT",
                             )
                             or p_upper.startswith("CHƯƠNG ")
-                            or re.match(r"^ĐIỀU\s+\d+", p_upper)
+                            or re.match(r"^ĐIỀU\s+[0-9]+[A-ZĐ]?\b", p_upper)
                         ):
                             is_end = True
                         if is_end:
@@ -2131,15 +2168,35 @@ class LegalSpokeValidator:
                                     f"Missing Figure Card [{bundle_dir.name}]: "
                                     f"Figure '{tag}' is missing visual card at 'figures/cards/hinh_{slug}.md' (ADR 0040)."
                                 )
-                            else:
-                                card_txt = self._safe_read_text(card_path) or ""
+                            elif card_path.exists():
+                                card_txt = unicodedata.normalize(
+                                    "NFC", self._safe_read_text(card_path) or ""
+                                )
+                                tag_nfc = unicodedata.normalize("NFC", tag)
                                 if (
-                                    f"Hình {tag}" not in card_txt
-                                    and tag not in card_txt
+                                    f"Hình {tag_nfc}" not in card_txt
+                                    and tag_nfc not in card_txt
                                 ):
                                     self.warnings.append(
                                         f"Figure Card Mismatch [{bundle_dir.name}]: "
                                         f"Card 'hinh_{slug}.md' does not mention 'Hình {tag}'."
+                                    )
+                            else:
+                                # JSON visual card(s) exist without Markdown counterpart
+                                tag_nfc = unicodedata.normalize("NFC", tag)
+                                json_texts = [
+                                    unicodedata.normalize(
+                                        "NFC", self._safe_read_text(jp) or ""
+                                    )
+                                    for jp in sorted(json_card_candidates)
+                                ]
+                                if not any(
+                                    f"Hình {tag_nfc}" in jt or tag_nfc in jt
+                                    for jt in json_texts
+                                ):
+                                    self.warnings.append(
+                                        f"Figure Card Mismatch [{bundle_dir.name}]: "
+                                        f"JSON card(s) for '{slug}' do not mention 'Hình {tag}'."
                                     )
 
                             # Check chart/curve attribution (Mutual Cross-Check)
@@ -2371,7 +2428,10 @@ class LegalSpokeValidator:
                 continue
 
             rel_path = md_file.relative_to(self.root_dir)
-            bundle_name = md_file.parent.name
+            rel_legal_parts = md_file.relative_to(self.legal_docs_dir).parts
+            bundle_name = (
+                rel_legal_parts[1] if len(rel_legal_parts) >= 2 else md_file.parent.name
+            )
             is_modified = bundle_name in modified_bundles
 
             content = self._safe_read_text(md_file)
@@ -2426,8 +2486,18 @@ class LegalSpokeValidator:
                                 )
 
                 # Rule 3: Balanced \left and \right
-                left_count = len(re.findall(r"\\left[\(\[\{\.\vert]", clean_block))
-                right_count = len(re.findall(r"\\right[\)\]\}\.\vert]", clean_block))
+                left_count = len(
+                    re.findall(
+                        r"\\left\s*(?:\\[\{\}\|]|\\vert\b|\\Vert\b|\\[lr]angle\b|\\[lr]ceil\b|\\[lr]floor\b|[\(\[\|\.])",
+                        clean_block,
+                    )
+                )
+                right_count = len(
+                    re.findall(
+                        r"\\right\s*(?:\\[\{\}\|]|\\vert\b|\\Vert\b|\\[lr]angle\b|\\[lr]ceil\b|\\[lr]floor\b|[\)\]\|\.])",
+                        clean_block,
+                    )
+                )
                 if left_count != right_count:
                     msg = f"KaTeX Syntax Error [{rel_path}#math-{block_idx}]: Unbalanced '\\left' ({left_count}) and '\\right' ({right_count}) operators (ADR 0038)."
                     if is_modified:
