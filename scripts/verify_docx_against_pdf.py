@@ -51,8 +51,9 @@ def main() -> int:
             print(f"❌ Tên gói văn bản không hợp lệ: '{args.bundle}'", file=sys.stderr)
             return 1
         for cat in ["01_vbpl", "02_qcvn", "03_tcvn"]:
-            candidate = legal_docs / cat / bundle_slug
-            if candidate.is_dir():
+            cat_dir = legal_docs / cat
+            candidate = cat_dir / bundle_slug
+            if candidate.is_dir() and candidate.resolve().is_relative_to(cat_dir.resolve()):
                 target_bundles.append(candidate)
                 break
         if not target_bundles:

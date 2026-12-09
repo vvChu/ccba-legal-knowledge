@@ -158,3 +158,103 @@ def test_verify_docx_against_pdf_returns_nonzero_on_missing_or_traversal_bundle(
 
     monkeypatch.setattr(sys, "argv", ["verify_docx_against_pdf.py", "--bundle", "../01_vbpl"])
     assert mod.main() == 1
+
+
+def test_match_vbpl_articles_handles_bold_italic_headings() -> None:
+    """Seam 1 adversarial: ***Điều 16.*** and ___ĐIỀU 16đ.___ must be matched."""
+    mod = _load_script("verify_all_docs_against_pdf.py", WORKTREE_ROOT)
+    pdf_text = "Điều 16. Quy định\nĐIỀU 16đ. Bổ sung\n"
+    md_text = "### ***Điều 16.*** Quy định\n### ___ĐIỀU 16đ.___ Bổ sung\n"
+
+    pdf_cnt, md_cnt, rate, missing = mod._match_vbpl_articles(pdf_text, md_text)
+    assert pdf_cnt == 2
+    assert md_cnt == 2
+    assert rate == pytest.approx(100.0)
+    assert missing == []
+
+
+def test_audit_document_nfd_doc_type_and_directory_pdf_and_non_string_sha(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Seam 1 adversarial: NFD doc_type, directory pdf_path, non-string pdf_sha256, and Track A parity notes."""
+    mod = _load_script("verify_all_docs_against_pdf.py", WORKTREE_ROOT)
+
+    # 1. NFD 'Phụ lục đối chiếu' must be classified as INTERNAL
+    internal_res = mod.audit_document(
+        {
+            "id": "matrix_nfd",
+            "type": unicodedata.normalize("NFD", "Phụ lục đối chiếu"),
+        },
+        tmp_path,
+    )
+    assert internal_res["status"] == "INTERNAL"
+
+    # 2. Directory pdf_path must not crash with IsADirectoryError
+    dir_pdf = tmp_path / "legal_docs" / "01_vbpl" / "dir_doc" / "sources"
+    dir_pdf.mkdir(parents=True)
+    dir_res = mod.audit_document(
+        {
+            "id": "dir_doc",
+            "type": "Nghị định",
+            "pdf_path": "legal_docs/01_vbpl/dir_doc/sources",
+            "bundle_path": "legal_docs/01_vbpl/dir_doc",
+        },
+        tmp_path,
+    )
+    assert dir_res["status"] == "FAIL"
+
+    # 3. NFD 'Quy chuẩn kỹ thuật quốc gia' + integer pdf_sha256 + Track A SHA mismatch with low parity
+    pdf_file = tmp_path / "custom_std" / "sources" / "std.pdf"
+    pdf_file.parent.mkdir(parents=True)
+    pdf_file.write_bytes(b"%PDF-1.4 payload")
+    (tmp_path / "custom_std" / "custom_std.md").write_text("1.1 Phạm vi\n", encoding="utf-8")
+
+    monkeypatch.setattr(
+        mod,
+        "_extract_pdf_data",
+        lambda _p: (1, "1.1 Phạm vi\n1.2 Đối tượng\n1.3 Thuật ngữ\n1.4 Chung " + ("x" * 120), False, ""),
+    )
+
+    std_res = mod.audit_document(
+        {
+            "id": "std_nfd",
+            "type": unicodedata.normalize("NFD", "Quy chuẩn kỹ thuật quốc gia"),
+            "pdf_path": "custom_std/sources/std.pdf",
+            "bundle_path": "custom_std",
+            "pdf_sha256": 123456,  # Non-string YAML int
+        },
+        tmp_path,
+    )
+    assert std_res["unit_name"] == "Mục"
+    assert std_res["status"] == "WARN"
+    assert any("SHA-256 mismatch" in n for n in std_res["notes"])
+    assert any("Low parity" in n for n in std_res["notes"])
+
+
+def test_verify_docx_against_pdf_blocks_symlink_escape(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Seam 1 adversarial: Symlink inside legal_docs/01_vbpl pointing outside must be rejected."""
+    mod = _load_script("verify_docx_against_pdf.py", WORKTREE_ROOT)
+    scripts_dir = tmp_path / "scripts"
+    scripts_dir.mkdir()
+    fake_script = scripts_dir / "verify_docx_against_pdf.py"
+    fake_script.write_text("", encoding="utf-8")
+
+    vbpl_dir = tmp_path / "legal_docs" / "01_vbpl"
+    vbpl_dir.mkdir(parents=True)
+    outside_dir = tmp_path / "outside_secret"
+    outside_dir.mkdir()
+    (vbpl_dir / "escaped_bundle").symlink_to(outside_dir, target_is_directory=True)
+
+    called: list[Path] = []
+    monkeypatch.setattr(
+        mod,
+        "verify_bundle_docx_vs_pdf",
+        lambda _root, b: (called.append(b) or {"overall_pass": True, "pdf_pages": 1, "docx_paras": 1, "text_parity_rate": 100.0, "missing_in_docx": []}),
+    )
+    monkeypatch.setattr(mod, "__file__", str(fake_script))
+    monkeypatch.setattr(sys, "argv", ["verify_docx_against_pdf.py", "--bundle", "escaped_bundle"])
+    assert mod.main() == 1
+    assert called == []
+

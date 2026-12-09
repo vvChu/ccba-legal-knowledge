@@ -152,7 +152,7 @@ def _match_vbpl_articles(
 
     md_matches: set[int | str] = set()
     for raw in re.findall(
-        r"(?:^|\n|#+)\s*(?:\*\*|__|\*)?\s*Điều\s+([0-9]+[a-zđ]?)\b",
+        r"(?:^|\n|#+)\s*(?:\*{1,3}|_{1,3})?\s*Điều\s+([0-9]+[a-zđ]?)\b",
         md_nfc,
         re.IGNORECASE,
     ):
@@ -175,10 +175,10 @@ def audit_document(doc_entry: dict[str, Any], root_dir: Path) -> dict[str, Any]:
     doc_id = doc_entry.get("id", "unknown")
     doc_num = doc_entry.get("document_number", "N/A")
     title = doc_entry.get("title", "")
-    doc_type = doc_entry.get("type", "")
+    doc_type = unicodedata.normalize("NFC", str(doc_entry.get("type") or "")).strip()
     pdf_rel = doc_entry.get("pdf_path")
     bundle_rel = doc_entry.get("bundle_path")
-    expected_pdf_sha = doc_entry.get("pdf_sha256")
+    expected_pdf_sha = str(doc_entry.get("pdf_sha256") or "").strip()
 
     res = {
         "id": doc_id,
@@ -209,8 +209,8 @@ def audit_document(doc_entry: dict[str, Any], root_dir: Path) -> dict[str, Any]:
         return res
 
     pdf_path = root_dir / pdf_rel
-    if not pdf_path.exists():
-        if doc_entry.get("pdf_status") == "pending_download":
+    if not pdf_path.is_file():
+        if not pdf_path.exists() and doc_entry.get("pdf_status") == "pending_download":
             res["status"] = "PENDING"
             res["notes"].append(f"PDF pending download: {pdf_rel}")
             return res
@@ -277,9 +277,7 @@ def audit_document(doc_entry: dict[str, Any], root_dir: Path) -> dict[str, Any]:
             res["notes"].append("Scanned PDF with SHA-256 mismatch")
     else:
         # Track A: Native Text PDF evaluated via Parity rate and SHA-256 integrity
-        if not res["pdf_sha_match"]:
-            res["status"] = "WARN"
-        elif res["pdf_dieu_count"] > 0:
+        if res["pdf_dieu_count"] > 0:
             if res["dieu_match_rate"] >= 80.0:
                 res["status"] = "PASS"
             elif res["dieu_match_rate"] >= 50.0:
@@ -290,6 +288,8 @@ def audit_document(doc_entry: dict[str, Any], root_dir: Path) -> dict[str, Any]:
                 res["notes"].append(f"Low parity: {res['dieu_match_rate']:.1f}%")
         else:
             res["status"] = "PASS"
+        if not res["pdf_sha_match"]:
+            res["status"] = "WARN"
 
     return res
 
