@@ -12,6 +12,7 @@ from __future__ import annotations
 import hashlib
 import re
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -40,10 +41,9 @@ def compute_sha256(file_path: Path) -> str:
 def _extract_pdf_data(pdf_path: Path) -> tuple[int, str, bool, str]:
     """Extract page count, text, and scan status from PDF. Returns (pages, text, is_scan, err_msg)."""
     try:
-        pdf_doc = fitz.open(str(pdf_path))
-        pages = len(pdf_doc)
-        text = "".join(page.get_text() + "\n" for page in pdf_doc)
-        pdf_doc.close()
+        with fitz.open(str(pdf_path)) as pdf_doc:
+            pages = len(pdf_doc)
+            text = "".join(page.get_text() + "\n" for page in pdf_doc)
         is_scan = len(text.strip()) < 100 and pages > 0
         return pages, text, is_scan, ""
     except Exception as e:
@@ -55,7 +55,7 @@ EXCLUDED_MD_FILES = {
     "bang_so_sanh_thay_doi.md",
     "dead_ends.md",
     "log.md",
-    "README.md",
+    "readme.md",
 }
 
 TECHNICAL_STANDARD_TYPES = {
@@ -105,10 +105,31 @@ def _read_bundle_text(bundle_path: Path) -> tuple[bool, str]:
     return bool(md_text), md_text
 
 
+def _parse_article_id(raw: str) -> int | str | None:
+    """Parse ASCII article token (e.g. '1', '16a', '16đ') without crashing int() on letter suffixes."""
+    norm = unicodedata.normalize("NFC", raw).strip().lower()
+    m = re.fullmatch(r"([0-9]+)([a-zđ]?)", norm)
+    if not m:
+        return None
+    num = int(m.group(1))
+    suffix = m.group(2)
+    return f"{num}{suffix}" if suffix else num
+
+
+def _article_sort_key(item: int | str) -> tuple[int, str]:
+    """Deterministic natural sort key for mixed int/str article identifiers."""
+    if isinstance(item, int):
+        return (item, "")
+    m = re.match(r"^([0-9]+)(.*)$", item)
+    return (int(m.group(1)), m.group(2)) if m else (0, item)
+
+
 def _match_qcvn_sections(pdf_text: str, md_text: str) -> tuple[int, int, float]:
     """Matches numbered section headers for QCVN/TCVN standards."""
-    pdf_secs = set(re.findall(r"\b(\d+\.\d+(?:\.\d+)?)\b", pdf_text))
-    md_secs = set(re.findall(r"\b(\d+\.\d+(?:\.\d+)?)\b", md_text))
+    pdf_nfc = unicodedata.normalize("NFC", pdf_text)
+    md_nfc = unicodedata.normalize("NFC", md_text)
+    pdf_secs = set(re.findall(r"(?<![0-9A-Za-z_])([0-9]+\.[0-9]+(?:\.[0-9]+)?)(?![0-9A-Za-z_])", pdf_nfc))
+    md_secs = set(re.findall(r"(?<![0-9A-Za-z_])([0-9]+\.[0-9]+(?:\.[0-9]+)?)(?![0-9A-Za-z_])", md_nfc))
     pdf_count, md_count = len(pdf_secs), len(md_secs)
     match_rate = (len(pdf_secs & md_secs) / pdf_count * 100.0) if pdf_secs else 100.0
     return pdf_count, md_count, match_rate
@@ -116,20 +137,33 @@ def _match_qcvn_sections(pdf_text: str, md_text: str) -> tuple[int, int, float]:
 
 def _match_vbpl_articles(
     pdf_text: str, md_text: str
-) -> tuple[int, int, float, list[int]]:
+) -> tuple[int, int, float, list[int | str]]:
     """Matches Điều (articles) for standard legal documents (Law, Decree, Circular)."""
-    pdf_matches = set(
-        int(m)
-        for m in re.findall(r"(?:^|\n|\b)Điều\s+(\d+)\b", pdf_text, re.IGNORECASE)
-    )
-    md_matches = set(
-        int(m)
-        for m in re.findall(r"(?:^|\n|#+)\s*Điều\s+(\d+)\b", md_text, re.IGNORECASE)
-    )
+    pdf_nfc = unicodedata.normalize("NFC", pdf_text)
+    md_nfc = unicodedata.normalize("NFC", md_text)
+
+    pdf_matches: set[int | str] = set()
+    for raw in re.findall(
+        r"(?:^|\n|\b)Điều\s+([0-9]+[a-zđ]?)\b", pdf_nfc, re.IGNORECASE
+    ):
+        parsed = _parse_article_id(raw)
+        if parsed is not None:
+            pdf_matches.add(parsed)
+
+    md_matches: set[int | str] = set()
+    for raw in re.findall(
+        r"(?:^|\n|#+)\s*(?:\*\*|__|\*)?\s*Điều\s+([0-9]+[a-zđ]?)\b",
+        md_nfc,
+        re.IGNORECASE,
+    ):
+        parsed = _parse_article_id(raw)
+        if parsed is not None:
+            md_matches.add(parsed)
+
     pdf_count, md_count = len(pdf_matches), len(md_matches)
     if pdf_matches:
         rate = len(pdf_matches & md_matches) / pdf_count * 100.0
-        missing = sorted(list(pdf_matches - md_matches))
+        missing = sorted(pdf_matches - md_matches, key=_article_sort_key)
     else:
         rate = 100.0
         missing = []
@@ -242,8 +276,10 @@ def audit_document(doc_entry: dict[str, Any], root_dir: Path) -> dict[str, Any]:
             res["status"] = "WARN"
             res["notes"].append("Scanned PDF with SHA-256 mismatch")
     else:
-        # Track A: Native Text PDF evaluated via Parity rate
-        if res["pdf_dieu_count"] > 0:
+        # Track A: Native Text PDF evaluated via Parity rate and SHA-256 integrity
+        if not res["pdf_sha_match"]:
+            res["status"] = "WARN"
+        elif res["pdf_dieu_count"] > 0:
             if res["dieu_match_rate"] >= 80.0:
                 res["status"] = "PASS"
             elif res["dieu_match_rate"] >= 50.0:
@@ -269,7 +305,11 @@ def main() -> int:
     with open(registry_file, encoding="utf-8") as f:
         reg = yaml.safe_load(f) or {}
 
-    laws = reg.get("laws", []) + reg.get("decrees", []) + reg.get("standards", [])
+    laws = (
+        (reg.get("laws") or [])
+        + (reg.get("decrees") or [])
+        + (reg.get("standards") or [])
+    )
     print("=" * 110)
     print(
         "      CCBA FORENSIC AUDIT: OFFICIAL PDF GAZETTE VS MARKDOWN KNOWLEDGE REPOSITORY"
