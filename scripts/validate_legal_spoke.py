@@ -216,9 +216,12 @@ class LegalSpokeValidator:
                                         or list(b_sources.glob("*.docx"))
                                     ):
                                         continue
-                                if "vault_path" in str(
-                                    doc.get("source_assets", {}).get("docx", {})
-                                ) or (
+                                sa_docx = (
+                                    doc.get("source_assets").get("docx", {})
+                                    if isinstance(doc.get("source_assets"), dict)
+                                    else {}
+                                )
+                                if "vault_path" in str(sa_docx) or (
                                     val.startswith(".md/extracted_docs")
                                     and doc_id
                                     in {
@@ -543,8 +546,11 @@ class LegalSpokeValidator:
             if meta_file.exists():
                 try:
                     m_data = yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
-                    rel = m_data.get("relations", {})
-                    title = str(m_data.get("title", "")).lower()
+                    raw_rel = m_data.get("relations")
+                    rel = raw_rel if isinstance(raw_rel, dict) else {}
+                    title = unicodedata.normalize(
+                        "NFC", str(m_data.get("title") or "")
+                    ).lower()
                     if rel.get("amends") or "sửa đổi" in title:
                         is_amending = True
                 except Exception:
@@ -555,7 +561,7 @@ class LegalSpokeValidator:
                 {
                     int(m)
                     for m in re.findall(
-                        r"(?:^|\n)#{2,4}\s*(?:__|\*\*)?\s*Điều\s+([0-9]+)(?:[a-zđ])?\.",
+                        r"(?:^|\n)#{2,4}\s*(?:\*{1,3}|_{1,3})?\s*Điều\s+([0-9]+)(?:[a-zđ])?(?:\*{1,3}|_{1,3})?\s*[\.:]",
                         content_nfc,
                         flags=re.IGNORECASE,
                     )
@@ -969,7 +975,7 @@ class LegalSpokeValidator:
                 item_keys = self._canonical_keys(doc_id) | self._canonical_keys(doc_num)
                 matching_superseded = item_keys & superseded_by_map.keys()
                 if matching_superseded:
-                    replacing = superseded_by_map[next(iter(matching_superseded))]
+                    replacing = superseded_by_map[sorted(matching_superseded)[0]]
                     self.errors.append(
                         f"Legal Validity Hard Floor Violation [{doc_id}]: {doc_num} is repealed and strictly banned "
                         f"from status: active (RULE-3.1). Must use {replacing} instead."
@@ -1030,7 +1036,9 @@ class LegalSpokeValidator:
                         b_meta = (
                             yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
                         )
-                        b_status = str(b_meta.get("status", "")).strip().lower()
+                        b_status = unicodedata.normalize(
+                            "NFC", str(b_meta.get("status") or "")
+                        ).strip().lower()
                         norm_reg_status = self._normalize_lifecycle_bucket(status)
                         norm_b_status = self._normalize_lifecycle_bucket(b_status)
                         if norm_reg_status != norm_b_status:
@@ -1326,7 +1334,11 @@ class LegalSpokeValidator:
 
     def _check_annex_leakage(self, main_body: str, doc_name: str, md_name: str) -> None:
         """Enforce ADR 0036: Technical normative annexes must be decoupled into annexes/ directory."""
-        if re.search(r"(?:^|\n)#{1,4}\s+(?:PHỤ\s+LỤC|Phụ\s+lục)\s+[A-Z0-9]", main_body):
+        body_nfc = unicodedata.normalize("NFC", main_body)
+        if re.search(
+            r"(?:^|\n)#{1,4}\s+(?:\*{1,3}|_{1,3})?\s*(?:PHỤ\s+LỤC|Phụ\s+lục)\s+[A-Z0-9]",
+            body_nfc,
+        ):
             self.errors.append(
                 f"Annex Leakage Error [{doc_name}]: Found un-decoupled annex heading in primary markdown body ({md_name}). "
                 "Annexes must be decoupled into annexes/ directory (ADR 0036)."
@@ -1360,7 +1372,7 @@ class LegalSpokeValidator:
         self, body_lines: List[str], doc_name: str, md_name: str
     ) -> None:
         """Check for unstripped Quốc hiệu/Tiêu ngữ in the first 25 lines."""
-        header_window = "\n".join(body_lines[:25])
+        header_window = unicodedata.normalize("NFC", "\n".join(body_lines[:25]))
         if (
             "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM" in header_window
             or "Độc lập - Tự do - Hạnh phúc" in header_window
@@ -1373,10 +1385,11 @@ class LegalSpokeValidator:
         self, body_lines: List[str], doc_name: str, md_name: str
     ) -> None:
         """Check for unstripped Nơi nhận/Chữ ký in the last 25 lines."""
-        footer_window = (
+        footer_window = unicodedata.normalize(
+            "NFC",
             "\n".join(body_lines[-25:])
             if len(body_lines) >= 25
-            else "\n".join(body_lines)
+            else "\n".join(body_lines),
         )
         sig_pattern = r"(?:^|\n)(?:__\*?\s*Nơi nhận\s*:|\*+Nơi nhận\s*:|\bNơi nhận\s*:|__KT\.\s+BỘ\s+TRƯỞNG|KT\.\s+BỘ\s+TRƯỞNG|CHỦ\s+TỊCH\s+QUỐC\s+HỘI|TM\.\s+QUỐC\s+HỘI|TM\.\s+CHÍNH\s+PHỦ|__THỦ\s+TƯỚNG__|THỦ\s+TƯỚNG\b)"
         if re.search(sig_pattern, footer_window, re.IGNORECASE):
@@ -1506,7 +1519,8 @@ class LegalSpokeValidator:
             r"tại\s+Phụ\s+lục\s+Hệ\s+thống\s+biểu\s+mẫu)",
             re.IGNORECASE,
         )
-        if form_regex.search(body_only) and (
+        body_nfc = unicodedata.normalize("NFC", body_only)
+        if form_regex.search(body_nfc) and (
             not templates_dir.exists() or not list(templates_dir.rglob("*.md"))
         ):
             self.errors.append(
@@ -1590,7 +1604,7 @@ class LegalSpokeValidator:
                 referenced: Set[str] = set()
                 # 1. In markdown files
                 for md_file in sorted(doc_dir.rglob("*.md")):
-                    if "sources" not in md_file.parts:
+                    if "sources" not in md_file.relative_to(doc_dir).parts:
                         txt = self._safe_read_text(md_file) or ""
                         for m in re.findall(
                             r"!\[[^\]]*\]\([^)]*images/([^)\s]+)\)", txt
@@ -1647,17 +1661,18 @@ class LegalSpokeValidator:
             if content is None:
                 continue
 
-            for i, line in enumerate(content.splitlines(), 1):
+            content_nfc = unicodedata.normalize("NFC", content)
+            for i, line in enumerate(content_nfc.splitlines(), 1):
                 if re.search(r"<br>\s*(?:\*\*)?CHÚ THÍCH", line, re.IGNORECASE):
                     self.errors.append(
                         f"Visual Parity Error [{rel}:L{i}]: Squashed note with <br> tag."
                     )
 
-            for chunk in re.split(r"(?=\n#{1,4}\s+|\n<a id=)", content):
+            for chunk in re.split(r"(?=\n#{1,4}\s+|\n<a id=)", content_nfc):
                 labels = [
                     m.group(1).upper()
                     for m in re.finditer(
-                        r"\b(CHÚ THÍCH(?:\s+\d+)?):", chunk, re.IGNORECASE
+                        r"\b(CHÚ THÍCH(?:\s+[0-9]+)?):", chunk, re.IGNORECASE
                     )
                 ]
                 if (
@@ -1705,7 +1720,7 @@ class LegalSpokeValidator:
         for hub_candidate in hub_candidates:
             if hub_candidate.exists():
                 for f in sorted(hub_candidate.glob("*.md")):
-                    m = re.match(r"^(\d+)-", f.name)
+                    m = re.match(r"^([0-9]+)-", f.name)
                     if m:
                         known_nums.add(int(m.group(1)))
 
@@ -1769,14 +1784,22 @@ class LegalSpokeValidator:
 
         new_lines = []
         counter = 1
-        in_code_fence = False
+        fence_char: Optional[str] = None
+        fence_len = 0
         for line in text.splitlines():
             stripped = line.lstrip()
-            if stripped.startswith(("```", "~~~")):
-                in_code_fence = not in_code_fence
+            fence_match = re.match(r"^(`{3,}|~{3,})(.*)$", stripped)
+            if fence_match:
+                marker, rest = fence_match.group(1), fence_match.group(2)
+                if fence_char is None:
+                    fence_char = marker[0]
+                    fence_len = len(marker)
+                elif marker[0] == fence_char and len(marker) >= fence_len and not rest.strip():
+                    fence_char = None
+                    fence_len = 0
                 new_lines.append(line)
                 continue
-            if not in_code_fence:
+            if fence_char is None:
                 m = re.match(r"^##\s+([0-9]+)\.\s+(.*)$", line)
                 if m:
                     new_lines.append(f"## {counter}. {m.group(2)}")
@@ -1791,6 +1814,7 @@ class LegalSpokeValidator:
                 with tempfile.NamedTemporaryFile(
                     mode="w",
                     encoding="utf-8",
+                    newline="\n",
                     dir=session_file.parent,
                     prefix=f".{session_file.name}.",
                     suffix=".tmp",
@@ -1804,6 +1828,7 @@ class LegalSpokeValidator:
                     tmp_path.unlink(missing_ok=True)
 
         no_code_text = re.sub(r"```[\s\S]*?```", "", cleaned_clutter)
+        no_code_text = re.sub(r"~~~[\s\S]*?~~~", "", no_code_text)
         no_code_text = re.sub(r"`[^`]*`", "", no_code_text)
         display_math_count = len(re.findall(r"\$\$", no_code_text))
         if display_math_count % 2 != 0:
@@ -1904,7 +1929,7 @@ class LegalSpokeValidator:
 
                 md_texts: list[str] = []
                 for md_f in sorted(bundle_dir.rglob("*.md")):
-                    if DIR_SOURCES not in md_f.parts:
+                    if DIR_SOURCES not in md_f.relative_to(bundle_dir).parts:
                         try:
                             md_texts.append(md_f.read_text(encoding="utf-8"))
                         except Exception:
@@ -2121,14 +2146,19 @@ class LegalSpokeValidator:
                         cat_data = (
                             yaml.safe_load(catalog_f.read_text(encoding="utf-8")) or {}
                         )
-                        fig_list = cat_data.get("figures", [])
+                        raw_figs = cat_data.get("figures") if isinstance(cat_data, dict) else []
+                        fig_list = raw_figs if isinstance(raw_figs, list) else []
                         registered_slugs = set()
                         for fig in fig_list:
-                            tag = str(fig.get("tag") or fig.get("id") or "").replace(
-                                "hinh_", ""
+                            if not isinstance(fig, dict):
+                                continue
+                            tag = str(fig.get("tag") or fig.get("id") or "").removeprefix(
+                                "hinh_"
                             )
                             raw_slug = (
-                                str(fig.get("slug") or fig.get("id") or tag)
+                                unicodedata.normalize(
+                                    "NFC", str(fig.get("slug") or fig.get("id") or tag)
+                                )
                                 .lower()
                                 .replace(".", "_")
                                 .replace("-", "_")
@@ -2218,7 +2248,9 @@ class LegalSpokeValidator:
                         # Check for orphaned cards
                         if cards_dir.exists():
                             for card_f in sorted(cards_dir.glob("*.md")):
-                                c_slug = card_f.stem.replace("hinh_", "")
+                                c_slug = unicodedata.normalize(
+                                    "NFC", card_f.stem
+                                ).removeprefix("hinh_")
                                 if c_slug not in registered_slugs:
                                     self.warnings.append(
                                         f"Unregistered Figure Card [{bundle_dir.name}]: "
@@ -2249,7 +2281,7 @@ class LegalSpokeValidator:
         """Get set of bundle folder names that have git modifications."""
         try:
             res = subprocess.run(
-                ["git", "status", "--porcelain", "legal_docs/"],
+                ["git", "-c", "core.quotepath=false", "status", "--porcelain", "legal_docs/"],
                 cwd=self.root_dir,
                 capture_output=True,
                 text=True,
@@ -2259,11 +2291,16 @@ class LegalSpokeValidator:
             )
             modified = set()
             for line in res.stdout.splitlines():
-                parts = line.strip().split()
-                if len(parts) >= 2:
-                    p = Path(parts[-1])
-                    if len(p.parts) >= 3 and p.parts[0] == "legal_docs":
-                        modified.add(p.parts[2])
+                if len(line) < 4:
+                    continue
+                path_part = line[3:].strip()
+                if " -> " in path_part:
+                    path_part = path_part.split(" -> ", 1)[1].strip()
+                if len(path_part) >= 2 and path_part[0] == '"' and path_part[-1] == '"':
+                    path_part = path_part[1:-1]
+                p = Path(path_part)
+                if len(p.parts) >= 3 and p.parts[0] == "legal_docs":
+                    modified.add(p.parts[2])
             return modified
         except Exception:
             return set()
@@ -2360,7 +2397,9 @@ class LegalSpokeValidator:
                             if len(row) != header_cols:
                                 ragged_rows.append((row_idx, len(row), header_cols))
 
-                            row_str = " ".join(row).strip()
+                            row_str = unicodedata.normalize(
+                                "NFC", " ".join(row).strip()
+                            )
                             if re.match(
                                 r"^(?:CHÚ\s+THÍCH|CHÚ\s+DẪN|Ghi\s+chú|\(\*\))\s*:",
                                 row_str,
@@ -2422,13 +2461,13 @@ class LegalSpokeValidator:
 
         for md_file in sorted(self.legal_docs_dir.rglob("*.md")):
             # Skip sources/ directory which contains raw constituent files
-            if DIR_SOURCES in md_file.parts:
+            rel_legal_parts = md_file.relative_to(self.legal_docs_dir).parts
+            if DIR_SOURCES in rel_legal_parts:
                 continue
-            if self.target_bundle and self.target_bundle not in md_file.parts:
+            if self.target_bundle and self.target_bundle not in rel_legal_parts:
                 continue
 
             rel_path = md_file.relative_to(self.root_dir)
-            rel_legal_parts = md_file.relative_to(self.legal_docs_dir).parts
             bundle_name = (
                 rel_legal_parts[1] if len(rel_legal_parts) >= 2 else md_file.parent.name
             )
@@ -2440,6 +2479,7 @@ class LegalSpokeValidator:
 
             # Strip code blocks to avoid false positives inside code fences
             stripped_content = re.sub(r"```[\s\S]*?```", "", content)
+            stripped_content = re.sub(r"~~~[\s\S]*?~~~", "", stripped_content)
             stripped_content = re.sub(r"`[^`\n]+`", "", stripped_content)
 
             # 1. Check even count of display math $$
@@ -2485,19 +2525,13 @@ class LegalSpokeValidator:
                                     f"KaTeX Telemetry [{rel_path}#math-{block_idx}]: Unsupported '\\tag{{...}}' inside '{env}' (ADR 0038, ADR 0044)."
                                 )
 
-                # Rule 3: Balanced \left and \right
-                left_count = len(
-                    re.findall(
-                        r"\\left\s*(?:\\[\{\}\|]|\\vert\b|\\Vert\b|\\[lr]angle\b|\\[lr]ceil\b|\\[lr]floor\b|[\(\[\|\.])",
-                        clean_block,
-                    )
+                # Rule 3: Balanced \left and \right (all valid KaTeX delimiters, incl. half-open intervals)
+                delim_pat = (
+                    r"(?:\\[\{\}\|]|\\(?:vert|Vert|backslash|[lr]angle|[lr]ceil|[lr]floor|uparrow|downarrow)\b"
+                    r"|[\(\)\[\]\|/\.])"
                 )
-                right_count = len(
-                    re.findall(
-                        r"\\right\s*(?:\\[\{\}\|]|\\vert\b|\\Vert\b|\\[lr]angle\b|\\[lr]ceil\b|\\[lr]floor\b|[\)\]\|\.])",
-                        clean_block,
-                    )
-                )
+                left_count = len(re.findall(rf"\\left\s*{delim_pat}", clean_block))
+                right_count = len(re.findall(rf"\\right\s*{delim_pat}", clean_block))
                 if left_count != right_count:
                     msg = f"KaTeX Syntax Error [{rel_path}#math-{block_idx}]: Unbalanced '\\left' ({left_count}) and '\\right' ({right_count}) operators (ADR 0038)."
                     if is_modified:
@@ -2507,8 +2541,9 @@ class LegalSpokeValidator:
                             f"KaTeX Telemetry [{rel_path}#math-{block_idx}]: Unbalanced '\\left' ({left_count}) and '\\right' ({right_count}) (ADR 0038)."
                         )
 
-                # Rule 4: Balanced curly braces (ignoring escaped \{ and \})
-                nobrace = re.sub(r"\\[\{\}]", "", clean_block)
+                # Rule 4: Balanced curly braces (strip \\ linebreaks before escaped \{ and \})
+                nobrace = re.sub(r"\\\\", "", clean_block)
+                nobrace = re.sub(r"\\[\{\}]", "", nobrace)
                 open_braces = nobrace.count("{")
                 close_braces = nobrace.count("}")
                 if open_braces != close_braces:
@@ -2583,7 +2618,7 @@ class LegalSpokeValidator:
                     self.warnings.append(
                         f"Provenance Telemetry [{bundle_dir.name}]: Missing 'extracted_at' timestamp in metadata.yaml."
                     )
-                elif not re.match(r"^\d{4}-\d{2}-\d{2}", str(extracted_at)):
+                elif not re.match(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}", str(extracted_at)):
                     self.errors.append(
                         f"Provenance Error [{bundle_dir.name}]: 'extracted_at' is not a valid ISO timestamp: '{extracted_at}'."
                     )
