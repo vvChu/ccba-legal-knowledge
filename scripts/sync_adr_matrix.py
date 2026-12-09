@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import os
 import re
 import sys
+import tempfile
+import unicodedata
 from pathlib import Path
 from typing import Any
 
@@ -27,9 +30,40 @@ PILLAR_MAPPING: dict[str, list[int]] = {
 }
 
 
+def _atomic_write_if_changed(target_file: Path, new_content: str) -> bool:
+    """Atomically write UTF-8 text to target_file only when content actually changed."""
+    target_file.parent.mkdir(parents=True, exist_ok=True)
+    if target_file.exists():
+        try:
+            existing = target_file.read_text(encoding="utf-8").replace("\r\n", "\n")
+            if existing == new_content:
+                return False
+        except OSError:
+            pass
+
+    tmp_path: Path | None = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            newline="\n",
+            dir=target_file.parent,
+            prefix=f".{target_file.name}.",
+            suffix=".tmp",
+            delete=False,
+        ) as tmp_f:
+            tmp_f.write(new_content)
+            tmp_path = Path(tmp_f.name)
+        os.replace(tmp_path, target_file)
+    finally:
+        if tmp_path is not None and tmp_path.exists():
+            tmp_path.unlink(missing_ok=True)
+    return True
+
+
 def parse_adr_file(adr_path: Path) -> dict[str, Any]:
     """Extract metadata from an ADR markdown file with self-describing frontmatter support."""
-    content = adr_path.read_text(encoding="utf-8")
+    content = unicodedata.normalize("NFC", adr_path.read_text(encoding="utf-8"))
 
     # Extract ID and Title from H1 (supporting En-dash \u2013 and Em-dash \u2014)
     h1_match = re.search(r"^#\s*ADR\s*0*([0-9]+)[:\s\u2013\u2014-]+(.*)$", content, re.MULTILINE | re.IGNORECASE)
@@ -69,7 +103,7 @@ def parse_adr_file(adr_path: Path) -> dict[str, Any]:
         p_match = re.search(r"^pillar:\s*([^\n\r]+)", fm_match.group(1), re.MULTILINE | re.IGNORECASE)
         if p_match:
             raw_p = p_match.group(1).strip().strip("\"'")
-            pillar = int(raw_p) if raw_p.isdigit() else raw_p
+            pillar = int(raw_p) if (raw_p.isascii() and raw_p.isdigit()) else raw_p
 
     return {
         "num": adr_num,
@@ -86,8 +120,13 @@ def parse_adr_file(adr_path: Path) -> dict[str, Any]:
 
 def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str:
     """Generate docs/adr/README.md from list of ADRs with dynamic self-describing pillar support."""
-    adr_by_num = {a["num"]: a for a in adr_list}
-    all_assigned_nums: set[int] = set()
+    adrs_by_num: dict[int, list[dict[str, Any]]] = {}
+    for adr in adr_list:
+        adrs_by_num.setdefault(adr["num"], []).append(adr)
+    for group in adrs_by_num.values():
+        group.sort(key=lambda a: a["filename"])
+
+    assigned_filenames: set[str] = set()
 
     # Dynamic pillar assignment for self-evolving ADRs
     pillar_keys = list(PILLAR_MAPPING.keys())
@@ -104,6 +143,11 @@ def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str
                         dynamic_mapping[p_key].append(num)
                         break
 
+    range_label = (
+        f"{adr_list[0]['num_str']} — {adr_list[-1]['num_str']}"
+        if adr_list
+        else "0000 — 0000"
+    )
     lines = [
         "# 🏛️ CCBA Legal Knowledge Spoke — Architectural Decision Records (ADRs)",
         "",
@@ -113,7 +157,7 @@ def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str
         "",
         "---",
         "",
-        f"## 📑 Danh Mục Quyết Định Kiến Trúc ({adr_list[0]['num_str']} — {adr_list[-1]['num_str']})",
+        f"## 📑 Danh Mục Quyết Định Kiến Trúc ({range_label})",
         "",
     ]
 
@@ -123,9 +167,8 @@ def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str
         lines.append("| :--- | :--- | :---: | :---: |")
         sorted_nums = sorted(set(num_list))
         for num in sorted_nums:
-            if num in adr_by_num:
-                adr = adr_by_num[num]
-                all_assigned_nums.add(num)
+            for adr in adrs_by_num.get(num, []):
+                assigned_filenames.add(adr["filename"])
                 status_icon = "✅ ACCEPTED" if adr["status"] == "ACCEPTED" else f"⚠️ {adr['status']}"
                 date_display = adr["date"] or "N/A"
                 lines.append(
@@ -136,7 +179,7 @@ def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str
         lines.append("")
 
     # Any unassigned ADRs
-    unassigned = [a for a in adr_list if a["num"] not in all_assigned_nums]
+    unassigned = [a for a in adr_list if a["filename"] not in assigned_filenames]
     if unassigned:
         lines.append("### 📌 Các Quyết Định Khác (Unassigned)")
         lines.append("| Mã ADR | Tiêu đề | Trạng thái | Ngày ban hành |")
@@ -150,7 +193,7 @@ def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str
         lines.append("")
 
     new_content = "\n".join(lines).strip() + "\n"
-    target_file.write_text(new_content, encoding="utf-8")
+    _atomic_write_if_changed(target_file, new_content)
     return new_content
 
 
@@ -232,7 +275,7 @@ def compile_traceability_matrix(
 
     lines.append("")
     new_content = "\n".join(lines).strip() + "\n"
-    target_file.write_text(new_content, encoding="utf-8")
+    _atomic_write_if_changed(target_file, new_content)
     return new_content
 
 
