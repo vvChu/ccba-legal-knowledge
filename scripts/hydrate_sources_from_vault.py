@@ -440,14 +440,22 @@ class VaultHydrationEngine:
                     status = str(info.get("status") or "verified").lower()
                     expected_sha = str(info.get("sha256") or "").strip().lower()
                     vault_path = str(info.get("vault_path") or "").replace("\\", "/").strip()
+                    if vault_path and not _is_safe_vault_relpath(vault_path):
+                        mismatch_count += 1
+                        print(f"  ❌ Unsafe vault_path rejected [{slug}]: {vault_path}")
+                        continue
                     filename = Path(vault_path).name if vault_path else f"{slug}.{asset_type}"
 
                     local_file = sources_dir / filename
+                    if local_file.resolve().parent != sources_dir.resolve():
+                        mismatch_count += 1
+                        print(f"  ❌ Path escape rejected [{slug}]: {vault_path}")
+                        continue
                     local_vault_file = self.get_local_vault_file_path(cat, slug, filename, metadata)
 
                     # 1. Local Verification
                     local_ok = False
-                    if local_file.exists():
+                    if local_file.is_file():
                         actual_sha = compute_sha256(local_file)
                         if expected_sha and actual_sha != expected_sha:
                             mismatch_count += 1
@@ -461,9 +469,12 @@ class VaultHydrationEngine:
 
                     # 2. Vault Verification
                     vault_ok = False
+                    vault_present = False
                     if status in {"pending_acquisition", "missing_upstream"}:
                         vault_ok = True  # Explicitly documented exception
+                        vault_present = True
                     elif local_vault_file and local_vault_file.is_file():
+                        vault_present = True
                         if expected_sha:
                             vault_sha = compute_sha256(local_vault_file)
                             if vault_sha != expected_sha:
@@ -479,8 +490,9 @@ class VaultHydrationEngine:
                         target_key = _norm_vault_key(vault_path)
                         if target_key and target_key in remote_vault_files:
                             vault_ok = True
+                            vault_present = True
 
-                    if not vault_ok:
+                    if not vault_present:
                         missing_vault_count += 1
                         print(f"  ❌ Missing in Vault [{slug}/{filename}]: {vault_path}")
 

@@ -363,3 +363,61 @@ def test_vault_push_and_verify_detect_stale_nfd_and_corrupt_local_mount_files(
     verify_engine.local_vault_root = vault_root
     assert verify_engine.verify_sources() is False
 
+
+def test_vault_verify_sources_rejects_traversal_dir_and_does_not_double_count_sha_mismatch(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """Seam 4 adversarial: verify_sources must reject '..' vault_path without IsADirectoryError and not double-count SHA mismatch as Missing in Vault."""
+    mod = _load_script("hydrate_sources_from_vault.py")
+    vault_root = tmp_path / "vault" / "CCBA_Legal_Vault"
+
+    # Case 1: Traversal vault_path ending in '..' must not crash with IsADirectoryError
+    b1 = tmp_path / "legal_docs" / "01_vbpl" / "doc_trav"
+    (b1 / "sources").mkdir(parents=True)
+    (b1 / "metadata.yaml").write_text(
+        "source_assets:\n  pdf:\n    vault_path: CCBA_Legal_Vault/01_vbpl/doc_trav/..\n    sha256: deadbeef\n",
+        encoding="utf-8",
+    )
+    eng1 = mod.VaultHydrationEngine(root_dir=tmp_path, bundle="doc_trav")
+    eng1.local_vault_root = vault_root
+    eng1.rclone_bin = None
+    assert eng1.verify_sources() is False
+
+    # Case 2: Existing local vault file with corrupt SHA must count as mismatch ONLY, not Missing in Vault
+    b2 = tmp_path / "legal_docs" / "01_vbpl" / "doc_corrupt"
+    (b2 / "sources").mkdir(parents=True)
+    good = b"%PDF-1.7 VALID"
+    good_sha = hashlib.sha256(good).hexdigest()
+    (b2 / "sources" / "doc_corrupt.pdf").write_bytes(good)
+    (vault_root / "01_vbpl" / "doc_corrupt").mkdir(parents=True)
+    (vault_root / "01_vbpl" / "doc_corrupt" / "doc_corrupt.pdf").write_bytes(b"%PDF-1.7 CORRUPT")
+    (b2 / "metadata.yaml").write_text(
+        f"source_assets:\n  pdf:\n    vault_path: CCBA_Legal_Vault/01_vbpl/doc_corrupt/doc_corrupt.pdf\n    sha256: {good_sha}\n",
+        encoding="utf-8",
+    )
+    capsys.readouterr()
+    eng2 = mod.VaultHydrationEngine(root_dir=tmp_path, bundle="doc_corrupt")
+    eng2.local_vault_root = vault_root
+    eng2.rclone_bin = None
+    assert eng2.verify_sources() is False
+    out = capsys.readouterr().out
+    assert "Missing in Vault             : 0" in out
+    assert "SHA-256 Mismatches           : 1" in out
+    assert "❌ Missing in Vault" not in out
+
+
+def test_verify_cross_links_rejects_empty_bundle_flag(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Seam 4 adversarial: Explicit empty --bundle '' must fail (exit 1), not match all bundles."""
+    mod = _load_script("verify_cross_links.py")
+    bdir = tmp_path / "legal_docs" / "01_vbpl" / "doc_a"
+    bdir.mkdir(parents=True)
+    (bdir / "doc_a.md").write_text("# Doc A\n", encoding="utf-8")
+
+    assert mod.discover_bundles(tmp_path / "legal_docs", filter_name="") == []
+    monkeypatch.setattr(mod, "LEGAL_DOCS_DIR", tmp_path / "legal_docs")
+    monkeypatch.setattr(sys, "argv", ["verify_cross_links.py", "--bundle", ""])
+    assert mod.main() == 1
+
+

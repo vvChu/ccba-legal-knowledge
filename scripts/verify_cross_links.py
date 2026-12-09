@@ -230,6 +230,12 @@ def verify_okf_bundle_links(bundle_dir: Path) -> bool:
 
 def discover_bundles(root_legal_docs: Path, filter_name: str | None = None) -> list[Path]:
     """Find all OKF bundle directories across 01_vbpl, 02_qcvn, and 03_tcvn."""
+    clean_filter: str | None = None
+    if filter_name is not None:
+        clean_filter = filter_name.strip()
+        if not clean_filter:
+            return []
+
     bundles: list[Path] = []
     for cat in ["01_vbpl", "02_qcvn", "03_tcvn"]:
         cat_dir = root_legal_docs / cat
@@ -237,7 +243,7 @@ def discover_bundles(root_legal_docs: Path, filter_name: str | None = None) -> l
             continue
         for child in sorted(cat_dir.iterdir()):
             if child.is_dir() and not child.name.startswith("."):
-                if filter_name and filter_name not in child.name:
+                if clean_filter is not None and clean_filter not in child.name:
                     continue
                 bundles.append(child)
     return bundles
@@ -256,7 +262,7 @@ def main() -> int:
     bundles = discover_bundles(LEGAL_DOCS_DIR, filter_name=args.bundle)
     if not bundles:
         print("⚠️ Không tìm thấy gói văn bản nào để kiểm tra.")
-        return 1 if args.bundle else 0
+        return 1 if args.bundle is not None else 0
 
     print(f"Đã phát hiện {len(bundles)} gói văn bản tri thức.")
     all_passed = True
