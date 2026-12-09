@@ -74,6 +74,18 @@ def _norm_vault_key(path_str: str) -> str:
     return unicodedata.normalize("NFC", path_str).replace("\\", "/").lstrip("/").lower()
 
 
+def _is_safe_vault_relpath(path_str: str) -> bool:
+    """Return True if path_str has no traversal segments ('.', '..') and has a safe basename."""
+    norm = path_str.replace("\\", "/").strip("/")
+    if not norm:
+        return False
+    parts = [p for p in norm.split("/") if p]
+    if any(p in {".", ".."} for p in parts):
+        return False
+    name = parts[-1]
+    return name not in {"", ".", ".."}
+
+
 def _atomic_copy_file(src: Path, dst: Path) -> None:
     """Atomically copy src to dst via sibling temp file and os.replace."""
     dst.parent.mkdir(parents=True, exist_ok=True)
@@ -186,7 +198,7 @@ class VaultHydrationEngine:
             for key, asset_info in source_assets.items():
                 if isinstance(asset_info, dict) and asset_info.get("vault_path"):
                     vp = str(asset_info["vault_path"]).replace("\\", "/").lstrip("/")
-                    if unicodedata.normalize("NFC", Path(vp).name) == norm_filename:
+                    if _is_safe_vault_relpath(vp) and unicodedata.normalize("NFC", Path(vp).name) == norm_filename:
                         return f"{self.remote}{vp}"
 
         return f"{self.remote}{self.vault_root}/{category}/{doc_slug}/{filename}"
@@ -202,7 +214,7 @@ class VaultHydrationEngine:
             for key, asset_info in source_assets.items():
                 if isinstance(asset_info, dict) and asset_info.get("vault_path"):
                     vp = str(asset_info["vault_path"]).replace("\\", "/").lstrip("/")
-                    if unicodedata.normalize("NFC", Path(vp).name) == norm_filename:
+                    if _is_safe_vault_relpath(vp) and unicodedata.normalize("NFC", Path(vp).name) == norm_filename:
                         rel = vp
                         if rel.startswith(self.vault_root + "/"):
                             rel = rel[len(self.vault_root) + 1:]
@@ -318,15 +330,16 @@ class VaultHydrationEngine:
                 remote_target = self.get_remote_target(cat, slug, s_file.name, metadata)
                 local_vault_file = self.get_local_vault_file_path(cat, slug, s_file.name, metadata)
 
-                # Check if identical in local mount (size + SHA-256) or remote cache
+                # Check if identical in local mount (size + SHA-256) or remote cache (rclone mode only)
                 is_identical = False
-                if local_vault_file and local_vault_file.exists():
+                has_local_mount = bool(self.local_vault_root and self.local_vault_root.exists())
+                if local_vault_file and local_vault_file.is_file():
                     if (
                         local_vault_file.stat().st_size == s_file.stat().st_size
                         and compute_sha256(local_vault_file) == file_sha
                     ):
                         is_identical = True
-                else:
+                elif not has_local_mount:
                     target_rel = _norm_vault_key(remote_target.removeprefix(self.remote))
                     if target_rel in remote_vault_files:
                         is_identical = True
@@ -450,8 +463,18 @@ class VaultHydrationEngine:
                     vault_ok = False
                     if status in {"pending_acquisition", "missing_upstream"}:
                         vault_ok = True  # Explicitly documented exception
-                    elif local_vault_file and local_vault_file.exists():
-                        vault_ok = True
+                    elif local_vault_file and local_vault_file.is_file():
+                        if expected_sha:
+                            vault_sha = compute_sha256(local_vault_file)
+                            if vault_sha != expected_sha:
+                                mismatch_count += 1
+                                print(
+                                    f"  ❌ Vault SHA Mismatch [{slug}/{filename}]: Expected {expected_sha[:8]} != Vault {vault_sha[:8]}"
+                                )
+                            else:
+                                vault_ok = True
+                        else:
+                            vault_ok = True
                     else:
                         target_key = _norm_vault_key(vault_path)
                         if target_key and target_key in remote_vault_files:
@@ -522,11 +545,19 @@ class VaultHydrationEngine:
                     vault_path = str(info.get("vault_path") or "").replace("\\", "/").lstrip("/").strip()
                     if not vault_path:
                         continue
+                    if not _is_safe_vault_relpath(vault_path):
+                        failed_count += 1
+                        print(f"  ❌ Unsafe vault_path rejected for [{slug}]: {vault_path}")
+                        continue
                     filename = Path(vault_path).name
                     local_file = sources_dir / filename
+                    if local_file.resolve().parent != sources_dir.resolve():
+                        failed_count += 1
+                        print(f"  ❌ Path escape rejected for [{slug}]: {vault_path}")
+                        continue
 
                     # Self-Healing Check: Already present and valid?
-                    if local_file.exists():
+                    if local_file.is_file():
                         actual_sha = compute_sha256(local_file)
                         if expected_sha and actual_sha == expected_sha:
                             continue  # Clean & verified
@@ -563,6 +594,11 @@ class VaultHydrationEngine:
                                         f"    ❌ Staged file SHA mismatch ({actual_sha[:8]} != {expected_sha[:8]}) for {filename}"
                                     )
                                     return False
+                            elif tmp_path.stat().st_size == 0:
+                                print(
+                                    f"    ❌ Staged file is empty (0 bytes) for {filename}"
+                                )
+                                return False
                             os.replace(tmp_path, local_file)
                             return True
                         except Exception:

@@ -241,3 +241,125 @@ def test_vault_verify_and_hydrate_handle_null_yaml_and_nfd_vault_filenames(
     assert engine.verify_sources() is True
     assert engine.hydrate_all() is True
     assert not (bundle_dir / "sources" / "None").exists()
+
+
+def test_cross_links_handles_parens_percent_encoding_uppercase_scheme_and_double_backticks(
+    tmp_path: Path,
+) -> None:
+    """Seam 4 adversarial: Nested parens in href, percent-encoded Vietnamese path/anchor, HTTPS://, and double-backtick inline code."""
+    mod = _load_script("verify_cross_links.py")
+    bundle_dir = tmp_path / "legal_docs" / "01_vbpl" / "doc_links"
+    bundle_dir.mkdir(parents=True)
+
+    (bundle_dir / "mau_01_(sua_doi).md").write_text("# Mẫu 01\n", encoding="utf-8")
+    (bundle_dir / "phụ_lục.md").write_text('<a id="điều-16đ"></a>\n# Phụ lục\n', encoding="utf-8")
+    (bundle_dir / "doc_links.md").write_text(
+        "[Mẫu](mau_01_(sua_doi).md)\n"
+        "[Phụ lục](ph%E1%BB%A5_l%E1%BB%A5c.md#%C4%91i%E1%BB%81u-16%C4%91)\n"
+        "[External](HTTPS://example.com/path)\n"
+        "Inline double backtick: `` `code` [fake](missing.md) ``\n",
+        encoding="utf-8",
+    )
+
+    assert mod.verify_okf_bundle_links(bundle_dir) is True
+
+
+def test_cross_links_rejects_empty_target_and_ignores_anchors_inside_code_fences(
+    tmp_path: Path,
+) -> None:
+    """Seam 4 adversarial: Empty link [x]() must fail; <a id> inside fenced code block must not count as real anchor."""
+    mod = _load_script("verify_cross_links.py")
+
+    b_empty = tmp_path / "legal_docs" / "01_vbpl" / "doc_empty_href"
+    b_empty.mkdir(parents=True)
+    (b_empty / "doc_empty_href.md").write_text("[Broken](   )\n", encoding="utf-8")
+    assert mod.verify_okf_bundle_links(b_empty) is False
+
+    b_fence_anc = tmp_path / "legal_docs" / "01_vbpl" / "doc_fence_anc"
+    b_fence_anc.mkdir(parents=True)
+    (b_fence_anc / "doc_fence_anc.md").write_text(
+        "```html\n<a id=\"only-in-code\"></a>\n```\n"
+        "[Jump](#only-in-code)\n",
+        encoding="utf-8",
+    )
+    assert mod.verify_okf_bundle_links(b_fence_anc) is False
+
+
+def test_vault_hydrate_rejects_zero_byte_download_and_dotdot_vault_path_traversal(
+    tmp_path: Path,
+) -> None:
+    """Seam 4 adversarial: 0-byte staged download (when expected_sha empty) must fail; '..' vault_path must be rejected."""
+    mod = _load_script("hydrate_sources_from_vault.py")
+    bundle_dir = tmp_path / "legal_docs" / "01_vbpl" / "doc_zero"
+    bundle_dir.mkdir(parents=True)
+    (bundle_dir / "metadata.yaml").write_text(
+        "source_assets:\n"
+        "  pdf:\n"
+        "    vault_path: CCBA_Legal_Vault/01_vbpl/doc_zero/doc_zero.pdf\n"
+        "    sha256: ''\n"
+        "  evil:\n"
+        "    vault_path: CCBA_Legal_Vault/01_vbpl/doc_zero/..\n"
+        "    sha256: ''\n",
+        encoding="utf-8",
+    )
+
+    engine = mod.VaultHydrationEngine(root_dir=tmp_path)
+    engine.local_vault_root = None
+    engine.rclone_bin = "fake_rclone"
+    # Fake rclone succeeds without writing any bytes to the pre-created 0-byte temp file
+    engine.execute_rclone_copy = lambda _src, _dst: True  # type: ignore[method-assign]
+
+    assert engine.hydrate_all() is False
+    assert not (bundle_dir / "sources" / "doc_zero.pdf").exists()
+
+    # get_remote_target must reject '..' traversal in metadata vault_path and fall back safely
+    safe_target = engine.get_remote_target(
+        "01_vbpl",
+        "doc_zero",
+        "evil.pdf",
+        {"source_assets": {"pdf": {"vault_path": "../../outside/evil.pdf"}}},
+    )
+    assert ".." not in safe_target
+    assert safe_target.endswith("CCBA_Legal_Vault/01_vbpl/doc_zero/evil.pdf")
+
+
+def test_vault_push_and_verify_detect_stale_nfd_and_corrupt_local_mount_files(
+    tmp_path: Path,
+) -> None:
+    """Seam 4 adversarial: push_sources must not skip upload via NFD cache match when local mount is stale; verify_sources must check local vault SHA."""
+    mod = _load_script("hydrate_sources_from_vault.py")
+    nfc_name = unicodedata.normalize("NFC", "văn_bản.pdf")
+    nfd_name = unicodedata.normalize("NFD", "văn_bản.pdf")
+
+    bundle_dir = tmp_path / "legal_docs" / "01_vbpl" / "doc_nfd_push"
+    (bundle_dir / "sources").mkdir(parents=True)
+    new_bytes = b"%PDF-1.7 NEW-GOOD-CONTENT"
+    new_sha = hashlib.sha256(new_bytes).hexdigest()
+    (bundle_dir / "sources" / nfc_name).write_bytes(new_bytes)
+    (bundle_dir / "metadata.yaml").write_text(
+        f"source_assets:\n  pdf:\n    vault_path: CCBA_Legal_Vault/01_vbpl/doc_nfd_push/{nfc_name}\n    sha256: {new_sha}\n",
+        encoding="utf-8",
+    )
+
+    # Vault mount has an NFD file with STALE/CORRUPT content
+    vault_root = tmp_path / "vault" / "CCBA_Legal_Vault"
+    nfd_vault_file = vault_root / "01_vbpl" / "doc_nfd_push" / nfd_name
+    nfd_vault_file.parent.mkdir(parents=True)
+    nfd_vault_file.write_bytes(b"%PDF-1.7 STALE-CORRUPT-DATA")
+
+    # 1. push_sources must NOT silently skip upload just because NFD file normalized into remote_vault_files!
+    push_engine = mod.VaultHydrationEngine(root_dir=tmp_path)
+    push_engine.rclone_bin = None
+    push_engine.local_vault_root = vault_root
+    assert push_engine.push_sources() is True
+    nfc_vault_file = vault_root / "01_vbpl" / "doc_nfd_push" / nfc_name
+    assert nfc_vault_file.exists()
+    assert nfc_vault_file.read_bytes() == new_bytes
+
+    # 2. Now corrupt the local vault file and verify that verify_sources() catches the Vault SHA mismatch!
+    nfc_vault_file.write_bytes(b"%PDF-1.7 CORRUPTED-IN-VAULT")
+    verify_engine = mod.VaultHydrationEngine(root_dir=tmp_path)
+    verify_engine.rclone_bin = None
+    verify_engine.local_vault_root = vault_root
+    assert verify_engine.verify_sources() is False
+

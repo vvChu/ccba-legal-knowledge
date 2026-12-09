@@ -14,6 +14,7 @@ import sys
 import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Set, Tuple
+from urllib.parse import unquote
 import yaml
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -24,10 +25,10 @@ LEGAL_DOCS_DIR = ROOT_DIR / "legal_docs"
 
 
 def _strip_code_spans(text: str) -> str:
-    """Remove fenced code blocks and inline code spans before scanning Markdown links."""
+    """Remove fenced code blocks and inline code spans before scanning Markdown links/anchors."""
     stripped = re.sub(r"```[\s\S]*?```", "", text)
     stripped = re.sub(r"~~~[\s\S]*?~~~", "", stripped)
-    return re.sub(r"`[^`\n]+`", "", stripped)
+    return re.sub(r"(`+)[^\n]*?\1", "", stripped)
 
 
 def _extract_target_href(raw_target: str) -> str:
@@ -105,14 +106,23 @@ def _check_relative_link(
 ) -> tuple[bool, str]:
     """Validates relative file link and optional anchor target."""
     parts = target_clean.split("#", 1)
-    target_rel_path = parts[0]
+    raw_rel_path = parts[0].strip()
+    if not raw_rel_path:
+        return False, "Liên kết đích rỗng"
+    target_rel_path = unquote(raw_rel_path)
     target_anchor = (
-        unicodedata.normalize("NFC", parts[1]) if len(parts) > 1 and parts[1] else None
+        unicodedata.normalize("NFC", unquote(parts[1]))
+        if len(parts) > 1 and parts[1]
+        else None
     )
 
     resolved_bundle_dir = bundle_dir.resolve()
     current_dir = (resolved_bundle_dir / rel_key).parent
     target_file_path = (current_dir / target_rel_path).resolve()
+    if not target_file_path.exists() and raw_rel_path != target_rel_path:
+        raw_candidate = (current_dir / raw_rel_path).resolve()
+        if raw_candidate.exists():
+            target_file_path = raw_candidate
 
     if not target_file_path.exists():
         # Fallback check in bundle's sources/ directory for binary assets (ADR 0036)
@@ -163,9 +173,14 @@ def verify_okf_bundle_links(bundle_dir: Path) -> bool:
             text = md_f.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError):
             continue
+        clean_for_anchors = _strip_code_spans(text)
         anchors = {
-            unicodedata.normalize("NFC", anc)
-            for anc in re.findall(r'<a\s+(?:id|name)=["\']([^"\']+)["\']', text)
+            unicodedata.normalize("NFC", m.group(2))
+            for m in re.finditer(
+                r'<a\s+[^>]*?(?:id|name)=(["\'])([^"\']+)\1',
+                clean_for_anchors,
+                re.IGNORECASE,
+            )
         }
         file_anchors[rel_key] = anchors
         file_contents[rel_key] = text
@@ -179,15 +194,20 @@ def verify_okf_bundle_links(bundle_dir: Path) -> bool:
 
     for rel_key, text in file_contents.items():
         scan_text = _strip_code_spans(text)
-        for link_text, target in re.findall(r"\[([^\]]+)\]\(([^)]+)\)", scan_text):
+        for link_text, target in re.findall(
+            r"\[([^\]]+)\]\(([^()\n]*(?:\([^()\n]*\)[^()\n]*)*)\)", scan_text
+        ):
             total_links += 1
             target_clean = _extract_target_href(target)
-            if target_clean.startswith(("http://", "https://", "mailto:")):
+            if not target_clean:
+                broken_links.append((rel_key, link_text, target, "Liên kết đích rỗng"))
+                continue
+            if target_clean.lower().startswith(("http://", "https://", "mailto:")):
                 valid_links += 1
                 continue
 
             if target_clean.startswith("#"):
-                anchor = unicodedata.normalize("NFC", target_clean[1:])
+                anchor = unicodedata.normalize("NFC", unquote(target_clean[1:]))
                 if _check_local_anchor(anchor, rel_key, file_anchors):
                     valid_links += 1
                 else:
