@@ -152,7 +152,7 @@ def _match_vbpl_articles(
 
     md_matches: set[int | str] = set()
     for raw in re.findall(
-        r"(?:^|\n|#+)\s*(?:\*{1,3}|_{1,3})?\s*Điều\s+([0-9]+[a-zđ]?)\b",
+        r"(?:^|\n|#+)\s*[*_]{0,3}\s*Điều\s+([0-9]+[a-zđ]?)[*_]{0,3}(?!\w)",
         md_nfc,
         re.IGNORECASE,
     ):

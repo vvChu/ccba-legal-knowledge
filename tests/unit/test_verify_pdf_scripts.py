@@ -173,6 +173,34 @@ def test_match_vbpl_articles_handles_bold_italic_headings() -> None:
     assert missing == []
 
 
+def test_match_vbpl_articles_handles_underscore_emphasis_closed_before_period() -> None:
+    """Seam 1 adversarial: Underscore emphasis closed before period (e.g. __Điều 16a__.) must match without matching identifiers."""
+    mod = _load_script("verify_all_docs_against_pdf.py", WORKTREE_ROOT)
+    pdf_text = (
+        "Điều 1. Phạm vi\n"
+        "ĐIỀU 16. Quy định chung\n"
+        "Điều 16a. Bổ sung 1\n"
+        "Điều 16đ. Bổ sung 2\n"
+        "Điều 17. Hiệu lực\n"
+    )
+    md_text = (
+        "### _Điều 1_. Phạm vi\n"
+        "### __ĐIỀU 16__. Quy định chung\n"
+        "### __Điều 16a__. Bổ sung 1\n"
+        "### ___Điều 16đ___. Bổ sung 2\n"
+        "### __Điều 17__\n"
+        "### Điều 99_extra\n"
+        "### Điều 98ab.\n"
+        "### Điều 97٢.\n"
+    )
+
+    pdf_cnt, md_cnt, rate, missing = mod._match_vbpl_articles(pdf_text, md_text)
+    assert pdf_cnt == 5
+    assert md_cnt == 5
+    assert rate == pytest.approx(100.0)
+    assert missing == []
+
+
 def test_audit_document_nfd_doc_type_and_directory_pdf_and_non_string_sha(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
