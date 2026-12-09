@@ -11,8 +11,11 @@ Outputs:
 
 from __future__ import annotations
 
+import os
 import re
 import sys
+import tempfile
+import unicodedata
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -31,10 +34,50 @@ ROADMAP_OUTPUT_FILE = ROOT_DIR / ".md" / "knowledge" / "expansion_roadmap.md"
 LEGAL_DOCS_DIR = ROOT_DIR / "legal_docs"
 
 
+def _normalize_doc_key(val: Any) -> str:
+    """Normalize document identifier/number to NFC uppercase with Đ->D equivalence."""
+    return unicodedata.normalize("NFC", str(val or "")).strip().upper().replace("Đ", "D")
+
+
+def _parse_tier(raw_tier: Any) -> int:
+    """Safely parse and clamp tier_override into {1, 2, 3, 4}."""
+    if raw_tier is None or isinstance(raw_tier, bool):
+        return 1
+    if isinstance(raw_tier, int):
+        return min(4, max(1, raw_tier))
+    s = str(raw_tier).strip()
+    if s.isascii() and s.isdigit():
+        return min(4, max(1, int(s)))
+    return 1
+
+
+def _atomic_write_text(target_file: Path, content: str) -> None:
+    """Atomically write UTF-8 text to target_file via sibling temp file and os.replace."""
+    target_file.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path: Path | None = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            newline="\n",
+            dir=target_file.parent,
+            prefix=f".{target_file.name}.",
+            suffix=".tmp",
+            delete=False,
+        ) as tmp_f:
+            tmp_f.write(content)
+            tmp_path = Path(tmp_f.name)
+        os.replace(tmp_path, target_file)
+    finally:
+        if tmp_path is not None and tmp_path.exists():
+            tmp_path.unlink(missing_ok=True)
+
+
 def load_yaml(path: Path) -> dict[str, Any]:
     if not path.exists():
         return {}
-    return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    loaded = yaml.safe_load(path.read_text(encoding="utf-8"))
+    return loaded if isinstance(loaded, dict) else {}
 
 
 def scan_citations_across_corpus(candidate_doc_nums: list[str]) -> dict[str, int]:
@@ -43,10 +86,15 @@ def scan_citations_across_corpus(candidate_doc_nums: list[str]) -> dict[str, int
     """
     counts = {num: 0 for num in candidate_doc_nums}
 
-    # Pre-compile normalized regex for each doc num
+    # Pre-compile normalized regex for each doc num (NFC + Đ/D equivalence)
     regexes = {}
     for num in candidate_doc_nums:
-        clean_num = num.strip()
+        clean_num = (
+            unicodedata.normalize("NFC", str(num))
+            .strip()
+            .replace("Đ", "D")
+            .replace("đ", "d")
+        )
         if clean_num.upper().startswith(("QCVN", "TCVN")):
             base_num = clean_num.split("/")[
                 0
@@ -55,7 +103,7 @@ def scan_citations_across_corpus(candidate_doc_nums: list[str]) -> dict[str, int
         elif "/" in clean_num:
             # Handle administrative documents (e.g. 10/2024/TT-BXD) without cutting at first slash
             parts = clean_num.split("/")
-            if len(parts) >= 2 and parts[1].isdigit():
+            if len(parts) >= 2 and parts[1].isascii() and parts[1].isdigit():
                 pattern = (
                     rf"\b{re.escape(parts[0])}/{re.escape(parts[1])}(?:/{re.escape(parts[2])})?\b"
                     if len(parts) >= 3
@@ -68,11 +116,15 @@ def scan_citations_across_corpus(candidate_doc_nums: list[str]) -> dict[str, int
         regexes[num] = re.compile(pattern, re.IGNORECASE)
 
     for md_file in sorted(LEGAL_DOCS_DIR.rglob("*.md")):
-        # Exclude sources/ to prevent duplicate counting of raw constituent drafts
-        if "sources" in md_file.parts:
+        # Exclude bundle-internal sources/ only (never match parent directories above LEGAL_DOCS_DIR)
+        if "sources" in md_file.relative_to(LEGAL_DOCS_DIR).parts:
             continue
         try:
-            content = md_file.read_text(encoding="utf-8")
+            content = (
+                unicodedata.normalize("NFC", md_file.read_text(encoding="utf-8"))
+                .replace("Đ", "D")
+                .replace("đ", "d")
+            )
             for num, reg in regexes.items():
                 matches = len(reg.findall(content))
                 if matches > 0:
@@ -86,28 +138,35 @@ def scan_citations_across_corpus(candidate_doc_nums: list[str]) -> dict[str, int
 def get_ingested_document_numbers() -> set[str]:
     """Retrieves all document numbers currently registered in legal_registry.yaml."""
     reg = load_yaml(REGISTRY_FILE)
-    ingested = set()
+    ingested: set[str] = set()
 
     for k, v in reg.items():
         if isinstance(v, list):
             for doc in v:
+                if not isinstance(doc, dict):
+                    continue
                 doc_num = doc.get("document_number")
                 if doc_num:
-                    ingested.add(doc_num.strip().upper())
+                    ingested.add(_normalize_doc_key(doc_num))
                 doc_id = doc.get("id")
                 if doc_id:
-                    ingested.add(doc_id.strip().upper())
+                    ingested.add(_normalize_doc_key(doc_id))
                 # ADR 0036: Include consolidated constituent documents
-                for c in doc.get("relations", {}).get("consolidates", []):
-                    ingested.add(c.strip().upper())
+                relations = doc.get("relations")
+                if isinstance(relations, dict):
+                    consolidates = relations.get("consolidates")
+                    if isinstance(consolidates, list):
+                        for c in consolidates:
+                            if c:
+                                ingested.add(_normalize_doc_key(c))
 
     # Also scan bundle directories in legal_docs/
     for b_dir in sorted(LEGAL_DOCS_DIR.glob("*/*")):
         if b_dir.is_dir():
             meta = load_yaml(b_dir / "metadata.yaml")
             if meta.get("document_number"):
-                ingested.add(meta["document_number"].strip().upper())
-            ingested.add(b_dir.name.upper())
+                ingested.add(_normalize_doc_key(meta["document_number"]))
+            ingested.add(_normalize_doc_key(b_dir.name))
 
     return ingested
 
@@ -115,7 +174,12 @@ def get_ingested_document_numbers() -> set[str]:
 def sync_roadmap() -> dict[str, Any]:
     """Main execution engine to compile and refresh the Living Roadmap."""
     candidates_data = load_yaml(CANDIDATES_FILE)
-    candidates: list[dict[str, Any]] = candidates_data.get("candidates", [])
+    raw_candidates = candidates_data.get("candidates")
+    candidates: list[dict[str, Any]] = (
+        [c for c in raw_candidates if isinstance(c, dict) and c.get("document_number")]
+        if isinstance(raw_candidates, list)
+        else []
+    )
 
     ingested_set = get_ingested_document_numbers()
     doc_nums = [c["document_number"] for c in candidates]
@@ -126,21 +190,22 @@ def sync_roadmap() -> dict[str, Any]:
 
     for c in candidates:
         num = c["document_number"]
-        norm_num = num.strip().upper()
-        c_id = c.get("id", "").strip().upper()
+        norm_num = _normalize_doc_key(num)
+        c_id = _normalize_doc_key(c.get("id", ""))
 
         # Check if already ingested
-        is_ingested = norm_num in ingested_set or c_id in ingested_set
+        is_ingested = norm_num in ingested_set or (bool(c_id) and c_id in ingested_set)
         citations = citations_map.get(num, 0)
         c["citations"] = citations
 
         # Compute dynamic score
-        base_score = float(c.get("base_impact_score", 7.0))
+        raw_base = c.get("base_impact_score")
+        base_score = float(raw_base) if raw_base is not None else 7.0
         bonus = min(0.5, citations * 0.05)
         final_score = round(base_score + bonus, 1)
         c["final_score"] = final_score
 
-        tier = c.get("tier_override", 1)
+        tier = _parse_tier(c.get("tier_override", 1))
         if is_ingested:
             c["status"] = "INGESTED"
             ingested_candidates.append(c)
@@ -160,13 +225,15 @@ def sync_roadmap() -> dict[str, Any]:
 
     # Dynamic document count from legal_registry.yaml or valid bundle directories
     reg = load_yaml(REGISTRY_FILE)
-    reg_summary = reg.get("registry_summary", {})
+    raw_summary = reg.get("registry_summary")
+    reg_summary = raw_summary if isinstance(raw_summary, dict) else {}
+    total_docs_val = reg_summary.get("total_documents")
     if (
-        "total_documents" in reg_summary
-        and isinstance(reg_summary["total_documents"], int)
-        and reg_summary["total_documents"] > 0
+        isinstance(total_docs_val, int)
+        and not isinstance(total_docs_val, bool)
+        and total_docs_val > 0
     ):
-        current_registry_total = reg_summary["total_documents"]
+        current_registry_total = total_docs_val
     else:
         current_registry_total = len(
             [
@@ -176,6 +243,12 @@ def sync_roadmap() -> dict[str, Any]:
             ]
         )
     total_projected = current_registry_total + pending_count
+    current_pct = (
+        current_registry_total / total_projected * 100.0 if total_projected > 0 else 0.0
+    )
+    pending_pct = (
+        pending_count / total_projected * 100.0 if total_projected > 0 else 0.0
+    )
 
     # Render Markdown Document
     now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -195,8 +268,8 @@ def sync_roadmap() -> dict[str, Any]:
 
 | Chỉ số theo dõi | Số lượng | Tỷ lệ hoàn thành | Trạng thái hệ thống |
 |:---|:---:|:---:|:---:|
-| **Hiện có trong Spoke (Active Bundles)** | **{current_registry_total}** | **{current_registry_total / total_projected * 100:.1f}%** | 🟢 Sẵn sàng phục vụ Agent |
-| **Ứng viên Đang Chờ Nạp (Pending Target)** | **{pending_count}** | **{pending_count / total_projected * 100:.1f}%** | 🟡 Trong lộ trình ưu tiên |
+| **Hiện có trong Spoke (Active Bundles)** | **{current_registry_total}** | **{current_pct:.1f}%** | 🟢 Sẵn sàng phục vụ Agent |
+| **Ứng viên Đang Chờ Nạp (Pending Target)** | **{pending_count}** | **{pending_pct:.1f}%** | 🟡 Trong lộ trình ưu tiên |
 | **Tổng quy mô mục tiêu giai đoạn 1** | **{total_projected}** | **100.0%** | 🚀 Bao phủ toàn diện 4 bộ môn |
 
 ---
@@ -295,7 +368,9 @@ Living Document này được bảo vệ và cập nhật tự động qua các 
 
     ROADMAP_OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     if ROADMAP_OUTPUT_FILE.exists():
-        existing_text = ROADMAP_OUTPUT_FILE.read_text(encoding="utf-8")
+        existing_text = ROADMAP_OUTPUT_FILE.read_text(encoding="utf-8").replace(
+            "\r\n", "\n"
+        )
         existing_substantive = re.sub(
             r">\s*\*\*Lần cập nhật cuối:\*\*.*", "", existing_text
         ).strip()
@@ -312,7 +387,7 @@ Living Document này được bảo vệ và cập nhật tự động qua các 
                 "output_file": str(ROADMAP_OUTPUT_FILE),
             }
 
-    ROADMAP_OUTPUT_FILE.write_text(md_content, encoding="utf-8")
+    _atomic_write_text(ROADMAP_OUTPUT_FILE, md_content)
     print(
         f"✅ Successfully compiled Living Expansion Roadmap at: {ROADMAP_OUTPUT_FILE}"
     )
