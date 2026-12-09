@@ -217,3 +217,111 @@ def test_roadmap_ingested_matching_nfd_d_bar_and_tier_override_and_crlf_idempote
     out_file.write_bytes(crlf_bytes)
     res2 = mod.sync_roadmap()
     assert res2["status"] == "up_to_date"
+
+
+def test_adr_readme_and_matrix_order_independent_idempotency_and_bool_pillar(
+    tmp_path: Path,
+) -> None:
+    """Seam 3 adversarial: Unsorted adr_list must still produce ascending range_label and deterministic matrix; bool pillar must not map to Pillar 1."""
+    mod = _load_script("sync_adr_matrix.py")
+    unsorted_adrs = [
+        {
+            "num": 10,
+            "num_str": "0010",
+            "title": "ADR Ten",
+            "filename": "0010-ten.md",
+            "status": "ACCEPTED",
+            "date": "2026-01-10",
+            "pillar": None,
+        },
+        {
+            "num": 99,
+            "num_str": "0099",
+            "title": "Bool Pillar",
+            "filename": "0099-bool.md",
+            "status": "ACCEPTED",
+            "date": "2026-01-11",
+            "pillar": True,
+        },
+        {
+            "num": 2,
+            "num_str": "0002",
+            "title": "ADR Two",
+            "filename": "0002-two.md",
+            "status": "ACCEPTED",
+            "date": "2026-01-02",
+            "pillar": None,
+        },
+    ]
+    readme = tmp_path / "README.md"
+    matrix_file = tmp_path / "TRACEABILITY_MATRIX.md"
+
+    readme_txt = mod.compile_adr_readme(unsorted_adrs, readme)
+    assert "(0002 — 0099)" in readme_txt
+    # pillar: True must NOT be placed into Trụ Cột 1; it must fall into Unassigned
+    unassigned_section = readme_txt.split("Unassigned")[-1]
+    assert "0099-bool.md" in unassigned_section
+
+    matrix_txt = mod.compile_traceability_matrix(unsorted_adrs, {}, matrix_file)
+    assert matrix_txt.index("0002-two.md") < matrix_txt.index("0010-ten.md") < matrix_txt.index("0099-bool.md")
+
+
+def test_roadmap_scan_citations_under_sources_parent_dir_and_d_bar_equivalence(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Seam 3 adversarial: Parent dir named 'sources' must not suppress citation scan; Đ/D must match."""
+    mod = _load_script("sync_expansion_roadmap.py")
+    legal_docs = tmp_path / "sources" / "workspace" / "legal_docs"
+    doc_dir = legal_docs / "01_vbpl" / "luat_a"
+    doc_dir.mkdir(parents=True)
+    (doc_dir / "luat_a.md").write_text(
+        "Áp dụng Luật Dấu thầu và công văn 10/ND-CP.\n", encoding="utf-8"
+    )
+    # Real bundle sources/ must still be excluded
+    (doc_dir / "sources").mkdir()
+    (doc_dir / "sources" / "draft.md").write_text(
+        "Áp dụng Luật Đấu thầu và công văn 10/NĐ-CP.\n", encoding="utf-8"
+    )
+
+    monkeypatch.setattr(mod, "LEGAL_DOCS_DIR", legal_docs)
+    counts = mod.scan_citations_across_corpus(["Luật Đấu thầu", "10/NĐ-CP"])
+    assert counts["Luật Đấu thầu"] == 1
+    assert counts["10/NĐ-CP"] == 1
+
+
+def test_roadmap_handles_null_candidates_and_null_base_impact_score(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Seam 3 adversarial: candidates: null and base_impact_score: null must not crash sync_roadmap()."""
+    mod = _load_script("sync_expansion_roadmap.py")
+    reg_file = tmp_path / "legal_registry.yaml"
+    cand_file = tmp_path / "expansion_candidates.yaml"
+    out_file = tmp_path / "expansion_roadmap.md"
+    docs_dir = tmp_path / "legal_docs"
+    docs_dir.mkdir()
+
+    reg_file.write_text("laws: []\n", encoding="utf-8")
+    cand_file.write_text("candidates: null\n", encoding="utf-8")
+    monkeypatch.setattr(mod, "REGISTRY_FILE", reg_file)
+    monkeypatch.setattr(mod, "CANDIDATES_FILE", cand_file)
+    monkeypatch.setattr(mod, "ROADMAP_OUTPUT_FILE", out_file)
+    monkeypatch.setattr(mod, "LEGAL_DOCS_DIR", docs_dir)
+
+    res_null = mod.sync_roadmap()
+    assert res_null["pending_count"] == 0
+
+    cand_file.write_text(
+        """candidates:
+  - id: cand_null_score
+    document_number: 77/2026/TT-BXD
+    title: Thông tư 77
+    category: 01_vbpl
+    discipline: Chi phí
+    tvpl_url: https://example.com/77
+    base_impact_score: null
+""",
+        encoding="utf-8",
+    )
+    res_score = mod.sync_roadmap()
+    assert res_score["pending_count"] == 1
+

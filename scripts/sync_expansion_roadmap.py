@@ -86,10 +86,15 @@ def scan_citations_across_corpus(candidate_doc_nums: list[str]) -> dict[str, int
     """
     counts = {num: 0 for num in candidate_doc_nums}
 
-    # Pre-compile normalized regex for each doc num
+    # Pre-compile normalized regex for each doc num (NFC + Đ/D equivalence)
     regexes = {}
     for num in candidate_doc_nums:
-        clean_num = unicodedata.normalize("NFC", str(num)).strip()
+        clean_num = (
+            unicodedata.normalize("NFC", str(num))
+            .strip()
+            .replace("Đ", "D")
+            .replace("đ", "d")
+        )
         if clean_num.upper().startswith(("QCVN", "TCVN")):
             base_num = clean_num.split("/")[
                 0
@@ -111,11 +116,15 @@ def scan_citations_across_corpus(candidate_doc_nums: list[str]) -> dict[str, int
         regexes[num] = re.compile(pattern, re.IGNORECASE)
 
     for md_file in sorted(LEGAL_DOCS_DIR.rglob("*.md")):
-        # Exclude sources/ to prevent duplicate counting of raw constituent drafts
-        if "sources" in md_file.parts:
+        # Exclude bundle-internal sources/ only (never match parent directories above LEGAL_DOCS_DIR)
+        if "sources" in md_file.relative_to(LEGAL_DOCS_DIR).parts:
             continue
         try:
-            content = unicodedata.normalize("NFC", md_file.read_text(encoding="utf-8"))
+            content = (
+                unicodedata.normalize("NFC", md_file.read_text(encoding="utf-8"))
+                .replace("Đ", "D")
+                .replace("đ", "d")
+            )
             for num, reg in regexes.items():
                 matches = len(reg.findall(content))
                 if matches > 0:
@@ -165,7 +174,12 @@ def get_ingested_document_numbers() -> set[str]:
 def sync_roadmap() -> dict[str, Any]:
     """Main execution engine to compile and refresh the Living Roadmap."""
     candidates_data = load_yaml(CANDIDATES_FILE)
-    candidates: list[dict[str, Any]] = candidates_data.get("candidates", [])
+    raw_candidates = candidates_data.get("candidates")
+    candidates: list[dict[str, Any]] = (
+        [c for c in raw_candidates if isinstance(c, dict) and c.get("document_number")]
+        if isinstance(raw_candidates, list)
+        else []
+    )
 
     ingested_set = get_ingested_document_numbers()
     doc_nums = [c["document_number"] for c in candidates]
@@ -185,7 +199,8 @@ def sync_roadmap() -> dict[str, Any]:
         c["citations"] = citations
 
         # Compute dynamic score
-        base_score = float(c.get("base_impact_score", 7.0))
+        raw_base = c.get("base_impact_score")
+        base_score = float(raw_base) if raw_base is not None else 7.0
         bonus = min(0.5, citations * 0.05)
         final_score = round(base_score + bonus, 1)
         c["final_score"] = final_score

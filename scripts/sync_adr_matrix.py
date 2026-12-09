@@ -120,32 +120,32 @@ def parse_adr_file(adr_path: Path) -> dict[str, Any]:
 
 def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str:
     """Generate docs/adr/README.md from list of ADRs with dynamic self-describing pillar support."""
+    ordered_adrs = sorted(adr_list, key=lambda a: (a["num"], a["filename"]))
     adrs_by_num: dict[int, list[dict[str, Any]]] = {}
-    for adr in adr_list:
+    for adr in ordered_adrs:
         adrs_by_num.setdefault(adr["num"], []).append(adr)
-    for group in adrs_by_num.values():
-        group.sort(key=lambda a: a["filename"])
 
     assigned_filenames: set[str] = set()
 
     # Dynamic pillar assignment for self-evolving ADRs
     pillar_keys = list(PILLAR_MAPPING.keys())
     dynamic_mapping: dict[str, list[int]] = {k: list(v) for k, v in PILLAR_MAPPING.items()}
-    for adr in adr_list:
+    for adr in ordered_adrs:
         p_val = adr.get("pillar")
         num = adr["num"]
-        if p_val and not any(num in nums for nums in dynamic_mapping.values()):
+        if p_val and not isinstance(p_val, bool) and not any(num in nums for nums in dynamic_mapping.values()):
             if isinstance(p_val, int) and 1 <= p_val <= len(pillar_keys):
                 dynamic_mapping[pillar_keys[p_val - 1]].append(num)
             elif isinstance(p_val, str):
+                p_norm = unicodedata.normalize("NFC", p_val).lower()
                 for p_key in pillar_keys:
-                    if p_val.lower() in p_key.lower():
+                    if p_norm in p_key.lower():
                         dynamic_mapping[p_key].append(num)
                         break
 
     range_label = (
-        f"{adr_list[0]['num_str']} — {adr_list[-1]['num_str']}"
-        if adr_list
+        f"{ordered_adrs[0]['num_str']} — {ordered_adrs[-1]['num_str']}"
+        if ordered_adrs
         else "0000 — 0000"
     )
     lines = [
@@ -179,7 +179,7 @@ def compile_adr_readme(adr_list: list[dict[str, Any]], target_file: Path) -> str
         lines.append("")
 
     # Any unassigned ADRs
-    unassigned = [a for a in adr_list if a["filename"] not in assigned_filenames]
+    unassigned = [a for a in ordered_adrs if a["filename"] not in assigned_filenames]
     if unassigned:
         lines.append("### 📌 Các Quyết Định Khác (Unassigned)")
         lines.append("| Mã ADR | Tiêu đề | Trạng thái | Ngày ban hành |")
@@ -260,7 +260,7 @@ def compile_traceability_matrix(
         "| :--- | :--- | :---: | :--- |",
     ]
 
-    for adr in adr_list:
+    for adr in sorted(adr_list, key=lambda a: (a["num"], a["filename"])):
         num_str = adr["num_str"]
         refs = sorted(matrix.get(num_str, []), key=lambda r: r["file"])
         status_icon = "✅ ACCEPTED" if adr["status"] == "ACCEPTED" else f"⚠️ {adr['status']}"
