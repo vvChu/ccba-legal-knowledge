@@ -25,6 +25,8 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
+import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 
@@ -65,6 +67,40 @@ def detect_gdrive_mount() -> Optional[Path]:
             return c
 
     return None
+
+
+def _norm_vault_key(path_str: str) -> str:
+    """Normalize vault relative path to lowercase NFC POSIX without leading slash."""
+    return unicodedata.normalize("NFC", path_str).replace("\\", "/").lstrip("/").lower()
+
+
+def _is_safe_vault_relpath(path_str: str) -> bool:
+    """Return True if path_str has no traversal segments ('.', '..') and has a safe basename."""
+    norm = path_str.replace("\\", "/").strip("/")
+    if not norm:
+        return False
+    parts = [p for p in norm.split("/") if p]
+    if any(p in {".", ".."} for p in parts):
+        return False
+    name = parts[-1]
+    return name not in {"", ".", ".."}
+
+
+def _atomic_copy_file(src: Path, dst: Path) -> None:
+    """Atomically copy src to dst via sibling temp file and os.replace."""
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path: Optional[Path] = None
+    try:
+        fd, raw_tmp = tempfile.mkstemp(
+            dir=dst.parent, prefix=f".{dst.name}.", suffix=".tmp"
+        )
+        os.close(fd)
+        tmp_path = Path(raw_tmp)
+        shutil.copy2(str(src), str(tmp_path))
+        os.replace(tmp_path, dst)
+    finally:
+        if tmp_path is not None and tmp_path.exists():
+            tmp_path.unlink(missing_ok=True)
 
 
 def compute_sha256(filepath: Path) -> str:
@@ -156,12 +192,13 @@ class VaultHydrationEngine:
 
     def get_remote_target(self, category: str, doc_slug: str, filename: str, metadata: Dict[str, Any]) -> str:
         """Determines the exact vault path according to ADR 0035 / metadata.yaml."""
+        norm_filename = unicodedata.normalize("NFC", filename)
         source_assets = metadata.get("source_assets", {})
         if isinstance(source_assets, dict):
             for key, asset_info in source_assets.items():
-                if isinstance(asset_info, dict) and "vault_path" in asset_info:
-                    vp = str(asset_info["vault_path"]).replace("\\", "/")
-                    if vp.endswith(filename) or Path(vp).name == filename:
+                if isinstance(asset_info, dict) and asset_info.get("vault_path"):
+                    vp = str(asset_info["vault_path"]).replace("\\", "/").lstrip("/")
+                    if _is_safe_vault_relpath(vp) and unicodedata.normalize("NFC", Path(vp).name) == norm_filename:
                         return f"{self.remote}{vp}"
 
         return f"{self.remote}{self.vault_root}/{category}/{doc_slug}/{filename}"
@@ -171,16 +208,19 @@ class VaultHydrationEngine:
         if not self.local_vault_root:
             return None
 
+        norm_filename = unicodedata.normalize("NFC", filename)
         source_assets = metadata.get("source_assets", {})
         if isinstance(source_assets, dict):
             for key, asset_info in source_assets.items():
-                if isinstance(asset_info, dict) and "vault_path" in asset_info:
-                    vp = str(asset_info["vault_path"]).replace("\\", "/")
-                    if vp.endswith(filename) or Path(vp).name == filename:
+                if isinstance(asset_info, dict) and asset_info.get("vault_path"):
+                    vp = str(asset_info["vault_path"]).replace("\\", "/").lstrip("/")
+                    if _is_safe_vault_relpath(vp) and unicodedata.normalize("NFC", Path(vp).name) == norm_filename:
                         rel = vp
                         if rel.startswith(self.vault_root + "/"):
                             rel = rel[len(self.vault_root) + 1:]
-                        return self.local_vault_root / rel
+                        candidate = (self.local_vault_root / rel).resolve()
+                        if candidate.is_relative_to(self.local_vault_root.resolve()):
+                            return candidate
 
         return self.local_vault_root / category / doc_slug / filename
 
@@ -194,7 +234,7 @@ class VaultHydrationEngine:
             for f in sorted(self.local_vault_root.rglob("*")):
                 if f.is_file() and f.name.lower() not in SYSTEM_IGNORE_FILES:
                     rel = f.relative_to(self.local_vault_root).as_posix()
-                    files.add(f"{self.vault_root}/{rel}".lower())
+                    files.add(_norm_vault_key(f"{self.vault_root}/{rel}"))
             self._vault_files_cache = files
             return files
 
@@ -213,7 +253,7 @@ class VaultHydrationEngine:
                     for line in res.stdout.splitlines():
                         line = line.strip().replace("\\", "/")
                         if line and Path(line).name.lower() not in SYSTEM_IGNORE_FILES:
-                            files.add(f"{self.vault_root}/{line}".lower())
+                            files.add(_norm_vault_key(f"{self.vault_root}/{line}"))
             except Exception as e:
                 if self.verbose:
                     print(f"      [rclone scan error]: {e}")
@@ -290,13 +330,17 @@ class VaultHydrationEngine:
                 remote_target = self.get_remote_target(cat, slug, s_file.name, metadata)
                 local_vault_file = self.get_local_vault_file_path(cat, slug, s_file.name, metadata)
 
-                # Check if identical in local mount or remote cache
+                # Check if identical in local mount (size + SHA-256) or remote cache (rclone mode only)
                 is_identical = False
-                if local_vault_file and local_vault_file.exists():
-                    if local_vault_file.stat().st_size == s_file.stat().st_size:
+                has_local_mount = bool(self.local_vault_root and self.local_vault_root.exists())
+                if local_vault_file and local_vault_file.is_file():
+                    if (
+                        local_vault_file.stat().st_size == s_file.stat().st_size
+                        and compute_sha256(local_vault_file) == file_sha
+                    ):
                         is_identical = True
-                else:
-                    target_rel = remote_target.replace(self.remote, "").lower()
+                elif not has_local_mount:
+                    target_rel = _norm_vault_key(remote_target.removeprefix(self.remote))
                     if target_rel in remote_vault_files:
                         is_identical = True
 
@@ -318,11 +362,10 @@ class VaultHydrationEngine:
                     if self.rclone_bin:
                         success = self.execute_rclone_copy(str(s_file), remote_target)
 
-                    # Fallback to local mount copy
+                    # Fallback to local mount atomic copy
                     if not success and local_vault_file:
                         try:
-                            local_vault_file.parent.mkdir(parents=True, exist_ok=True)
-                            shutil.copy2(str(s_file), str(local_vault_file))
+                            _atomic_copy_file(s_file, local_vault_file)
                             success = True
                             if self.verbose:
                                 print(f"    [Local Mount Copy]: Synced to {local_vault_file}")
@@ -394,17 +437,25 @@ class VaultHydrationEngine:
                     if not isinstance(info, dict):
                         continue
                     total_assets += 1
-                    status = str(info.get("status", "verified")).lower()
-                    expected_sha = info.get("sha256", "").strip().lower()
-                    vault_path = str(info.get("vault_path", "")).replace("\\", "/")
+                    status = str(info.get("status") or "verified").lower()
+                    expected_sha = str(info.get("sha256") or "").strip().lower()
+                    vault_path = str(info.get("vault_path") or "").replace("\\", "/").strip()
+                    if vault_path and not _is_safe_vault_relpath(vault_path):
+                        mismatch_count += 1
+                        print(f"  ❌ Unsafe vault_path rejected [{slug}]: {vault_path}")
+                        continue
                     filename = Path(vault_path).name if vault_path else f"{slug}.{asset_type}"
 
                     local_file = sources_dir / filename
+                    if local_file.resolve().parent != sources_dir.resolve():
+                        mismatch_count += 1
+                        print(f"  ❌ Path escape rejected [{slug}]: {vault_path}")
+                        continue
                     local_vault_file = self.get_local_vault_file_path(cat, slug, filename, metadata)
 
                     # 1. Local Verification
                     local_ok = False
-                    if local_file.exists():
+                    if local_file.is_file():
                         actual_sha = compute_sha256(local_file)
                         if expected_sha and actual_sha != expected_sha:
                             mismatch_count += 1
@@ -418,16 +469,30 @@ class VaultHydrationEngine:
 
                     # 2. Vault Verification
                     vault_ok = False
+                    vault_present = False
                     if status in {"pending_acquisition", "missing_upstream"}:
                         vault_ok = True  # Explicitly documented exception
-                    elif local_vault_file and local_vault_file.exists():
-                        vault_ok = True
-                    else:
-                        target_key = vault_path.lower()
-                        if target_key in remote_vault_files:
+                        vault_present = True
+                    elif local_vault_file and local_vault_file.is_file():
+                        vault_present = True
+                        if expected_sha:
+                            vault_sha = compute_sha256(local_vault_file)
+                            if vault_sha != expected_sha:
+                                mismatch_count += 1
+                                print(
+                                    f"  ❌ Vault SHA Mismatch [{slug}/{filename}]: Expected {expected_sha[:8]} != Vault {vault_sha[:8]}"
+                                )
+                            else:
+                                vault_ok = True
+                        else:
                             vault_ok = True
+                    else:
+                        target_key = _norm_vault_key(vault_path)
+                        if target_key and target_key in remote_vault_files:
+                            vault_ok = True
+                            vault_present = True
 
-                    if not vault_ok:
+                    if not vault_present:
                         missing_vault_count += 1
                         print(f"  ❌ Missing in Vault [{slug}/{filename}]: {vault_path}")
 
@@ -476,26 +541,35 @@ class VaultHydrationEngine:
                 continue
 
             sources_dir = b_dir / "sources"
-            sources_dir.mkdir(parents=True, exist_ok=True)
+            if not self.dry_run:
+                sources_dir.mkdir(parents=True, exist_ok=True)
 
             source_assets = metadata.get("source_assets", {})
             if isinstance(source_assets, dict):
                 for asset_type, info in source_assets.items():
                     if not isinstance(info, dict):
                         continue
-                    status = str(info.get("status", "verified")).lower()
+                    status = str(info.get("status") or "verified").lower()
                     if status in {"pending_acquisition", "missing_upstream"}:
                         continue
 
-                    expected_sha = info.get("sha256", "").strip().lower()
-                    vault_path = str(info.get("vault_path", "")).replace("\\", "/")
+                    expected_sha = str(info.get("sha256") or "").strip().lower()
+                    vault_path = str(info.get("vault_path") or "").replace("\\", "/").lstrip("/").strip()
                     if not vault_path:
+                        continue
+                    if not _is_safe_vault_relpath(vault_path):
+                        failed_count += 1
+                        print(f"  ❌ Unsafe vault_path rejected for [{slug}]: {vault_path}")
                         continue
                     filename = Path(vault_path).name
                     local_file = sources_dir / filename
+                    if local_file.resolve().parent != sources_dir.resolve():
+                        failed_count += 1
+                        print(f"  ❌ Path escape rejected for [{slug}]: {vault_path}")
+                        continue
 
                     # Self-Healing Check: Already present and valid?
-                    if local_file.exists():
+                    if local_file.is_file():
                         actual_sha = compute_sha256(local_file)
                         if expected_sha and actual_sha == expected_sha:
                             continue  # Clean & verified
@@ -507,28 +581,58 @@ class VaultHydrationEngine:
                     remote_src = f"{self.remote}{vault_path}"
                     local_vault_file = self.get_local_vault_file_path(cat, slug, filename, metadata)
 
+                    if self.dry_run:
+                        downloaded_count += 1
+                        print(f"  📥 [DRY-RUN] Would hydrate [{slug}]: {remote_src} -> {local_file.name}")
+                        continue
+
                     print(f"  📥 Hydrating [{slug}]: {remote_src} -> {local_file.name}")
                     success = False
 
-                    # Try direct copy from local mount first (fast path)
-                    if local_vault_file and local_vault_file.exists():
+                    def _stage_and_promote(fetch_fn: Any) -> bool:
+                        tmp_path: Optional[Path] = None
                         try:
-                            shutil.copy2(str(local_vault_file), str(local_file))
-                            success = True
+                            fd, raw_tmp = tempfile.mkstemp(
+                                dir=sources_dir, prefix=f".{filename}.", suffix=".tmp"
+                            )
+                            os.close(fd)
+                            tmp_path = Path(raw_tmp)
+                            if not fetch_fn(tmp_path) or not tmp_path.exists():
+                                return False
+                            if expected_sha:
+                                actual_sha = compute_sha256(tmp_path)
+                                if actual_sha != expected_sha:
+                                    print(
+                                        f"    ❌ Staged file SHA mismatch ({actual_sha[:8]} != {expected_sha[:8]}) for {filename}"
+                                    )
+                                    return False
+                            elif tmp_path.stat().st_size == 0:
+                                print(
+                                    f"    ❌ Staged file is empty (0 bytes) for {filename}"
+                                )
+                                return False
+                            os.replace(tmp_path, local_file)
+                            return True
                         except Exception:
-                            pass
+                            return False
+                        finally:
+                            if tmp_path is not None and tmp_path.exists():
+                                tmp_path.unlink(missing_ok=True)
 
-                    # Try rclone copyto
+                    # Try atomic copy from local mount first (fast path) with SHA check before promote
+                    if local_vault_file and local_vault_file.exists():
+                        def _copy_local(dst_tmp: Path) -> bool:
+                            shutil.copy2(str(local_vault_file), str(dst_tmp))
+                            return True
+
+                        success = _stage_and_promote(_copy_local)
+
+                    # Fallback to rclone copyto if local mount was missing or failed SHA verification
                     if not success and self.rclone_bin:
-                        success = self.execute_rclone_copy(remote_src, str(local_file))
+                        def _copy_rclone(dst_tmp: Path) -> bool:
+                            return self.execute_rclone_copy(remote_src, str(dst_tmp))
 
-                    # Post-Download Cryptographic Verification (ADR 0059)
-                    if success and local_file.exists():
-                        actual_sha = compute_sha256(local_file)
-                        if expected_sha and actual_sha != expected_sha:
-                            print(f"    ❌ Downloaded file SHA mismatch! Removing corrupt file {filename}")
-                            local_file.unlink(missing_ok=True)
-                            success = False
+                        success = _stage_and_promote(_copy_rclone)
 
                     if success:
                         downloaded_count += 1
