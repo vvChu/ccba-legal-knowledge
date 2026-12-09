@@ -39,12 +39,26 @@ def main() -> int:
     print("=================================================================")
 
     target_bundles: List[Path] = []
-    if args.bundle:
+    if args.bundle is not None:
+        bundle_slug = args.bundle.strip()
+        if (
+            not bundle_slug
+            or "/" in bundle_slug
+            or "\\" in bundle_slug
+            or bundle_slug in {".", ".."}
+            or ".." in bundle_slug
+        ):
+            print(f"❌ Tên gói văn bản không hợp lệ: '{args.bundle}'", file=sys.stderr)
+            return 1
         for cat in ["01_vbpl", "02_qcvn", "03_tcvn"]:
-            candidate = legal_docs / cat / args.bundle
-            if candidate.exists():
+            cat_dir = legal_docs / cat
+            candidate = cat_dir / bundle_slug
+            if candidate.is_dir() and candidate.resolve().is_relative_to(cat_dir.resolve()):
                 target_bundles.append(candidate)
                 break
+        if not target_bundles:
+            print(f"❌ Không tìm thấy gói văn bản '{bundle_slug}' trong legal_docs/.", file=sys.stderr)
+            return 1
     else:
         # Default or --all: scan all categories
         for cat in ["01_vbpl", "02_qcvn", "03_tcvn"]:
