@@ -39,7 +39,7 @@ def main() -> int:
     print("=================================================================")
 
     target_bundles: List[Path] = []
-    if args.bundle:
+    if args.bundle is not None:
         bundle_slug = args.bundle.strip()
         if (
             not bundle_slug

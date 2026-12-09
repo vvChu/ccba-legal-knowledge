@@ -286,3 +286,30 @@ def test_verify_docx_against_pdf_blocks_symlink_escape(
     assert mod.main() == 1
     assert called == []
 
+
+def test_verify_docx_against_pdf_rejects_empty_bundle_flag(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Seam 1 adversarial: Explicit empty --bundle '' must fail (exit 1), not fall back to --all."""
+    mod = _load_script("verify_docx_against_pdf.py", WORKTREE_ROOT)
+    scripts_dir = tmp_path / "scripts"
+    scripts_dir.mkdir()
+    fake_script = scripts_dir / "verify_docx_against_pdf.py"
+    fake_script.write_text("", encoding="utf-8")
+
+    bdir = tmp_path / "legal_docs" / "01_vbpl" / "doc_a"
+    bdir.mkdir(parents=True)
+
+    called: list[Path] = []
+    monkeypatch.setattr(mod, "find_bundle_assets", lambda _root, b: (b / "a.pdf", b / "a.docx"))
+    monkeypatch.setattr(
+        mod,
+        "verify_bundle_docx_vs_pdf",
+        lambda _root, b: (called.append(b) or {"overall_pass": True, "pdf_pages": 1, "docx_paras": 1, "text_parity_rate": 100.0, "missing_in_docx": []}),
+    )
+    monkeypatch.setattr(mod, "__file__", str(fake_script))
+    monkeypatch.setattr(sys, "argv", ["verify_docx_against_pdf.py", "--bundle", ""])
+    assert mod.main() == 1
+    assert called == []
+
+
