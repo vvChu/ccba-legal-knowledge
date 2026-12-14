@@ -273,7 +273,12 @@ def test_verify_docx_against_pdf_blocks_symlink_escape(
     vbpl_dir.mkdir(parents=True)
     outside_dir = tmp_path / "outside_secret"
     outside_dir.mkdir()
-    (vbpl_dir / "escaped_bundle").symlink_to(outside_dir, target_is_directory=True)
+    try:
+        (vbpl_dir / "escaped_bundle").symlink_to(outside_dir, target_is_directory=True)
+    except OSError as exc:
+        if getattr(exc, "winerror", None) == 1314:
+            pytest.skip("Windows symlink privilege (WinError 1314) unavailable")
+        raise
 
     called: list[Path] = []
     monkeypatch.setattr(
