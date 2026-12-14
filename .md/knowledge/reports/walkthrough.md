@@ -1,4 +1,28 @@
-# Walkthrough: Phát Hành Tính Năng PR #79 — Dọn 24 Vị Trí Bold-Glue `____`, Gỡ `_recheck_parity_nfc` & Đồng Bộ Fallback CI (2026-11-24)
+# Walkthrough: Phát Hành Tính Năng PR #94 — Đồng Bộ Hub `PEER_HANDSHAKE` (`41c39cc8`) & Skip Windows Symlink Tests (`WinError 1314`) (2026-12-14)
+
+> **Mục tiêu:** Ghi nhận kết quả đồng bộ Spoke `/ccba-update-spoke` từ Hub `ccba-agent-platform@41c39cc8` (cập nhật `28` skills, `2` rules, `PEER_HANDSHAKE.md`) và xử lý graceful `pytest.skip` khi gặp `OSError: [WinError 1314]` (Windows non-admin chưa cấp quyền symlink) trong `2` unit test symlink.
+> **Trạng thái:** ✅ **MERGED VÀO MAIN (`PR #94`, Squash Commit `e046e0a`)**
+> - **Spoke PR #94:** [vvChu/ccba-legal-knowledge#94](https://github.com/vvChu/ccba-legal-knowledge/pull/94) — Feature Commits: `2924feb`, `1f82948` → Squash Merge Commit: `e046e0a` (`2026-12-14`, `6/6` CI Checks Passed, `CodeRabbit` skipped, `0` Copilot comments)
+> - **Branch cleanup:** Đã xóa local & remote `chore/spoke-sync-41c39cc8`
+
+## 1. Tóm Tắt Thay Đổi (`PR #94`, `3` tệp, `+17/-7`)
+- **Đồng bộ từ Hub (`ccba-agent-platform@41c39cc8`):**
+  - Cập nhật [`.md/peer_exchange/PEER_HANDSHAKE.md`](../../peer_exchange/PEER_HANDSHAKE.md) (`+5/-5` dòng) và các skills/rules cục bộ trong `.agents/` (`.gitignore`).
+- **Xử lý `WinError 1314` trong 2 unit test symlink:**
+  - [`tests/unit/test_cross_links_and_vault.py`](../../../tests/unit/test_cross_links_and_vault.py) và [`tests/unit/test_verify_pdf_scripts.py`](../../../tests/unit/test_verify_pdf_scripts.py): bắt `OSError` với `winerror == 1314` và gọi `pytest.skip(...)` trên Windows non-admin, giữ nguyên kiểm thử đầy đủ trên Linux CI và môi trường có quyền symlink.
+
+## 2. Ma Trận Nghiệm Thu Kiểm Định (`PR #94`)
+
+| Cổng Kiểm Định | Lệnh Thực Thi | Kết Quả | Trạng Thái |
+| :--- | :--- | :--- | :---: |
+| **TRIHT Pre & Post Cleanliness** | `check_release_cleanliness.py --phase pre/post --repo-root .` | Clean 100%, 100% Hermetic | ✅ **PASSED** |
+| **Unit Tests** | `python -m pytest tests/unit -q` | `177 passed, 2 skipped` (`1.28s`) | ✅ **PASSED** |
+| **Cleanliness & Import Depth** | `check_spoke_cleanliness.py` + `check_hub_import_depth.py` | Script Budget `15/15`, `52` file(s) `0` vi phạm | ✅ **PASSED** |
+| **GitHub Actions CI & Review** | `gh pr checks 94` + `audit_pr_comments.py` | `6/6` CI Checks Passed, `0` review blockers | ✅ **PASSED** |
+
+---
+
+## Lịch Sử Trước Đó — PR #79 — Dọn 24 Vị Trí Bold-Glue `____`, Gỡ `_recheck_parity_nfc` & Đồng Bộ Fallback CI (2026-11-24)
 
 > **Mục tiêu:** Đóng vòng hậu hợp nhất Hub `vvChu/ccba-agent-platform#892` (`PR #895` / `5d1a8af8`), dọn sạch toàn bộ `24` vị trí `____` bold-glue trên `8` văn bản quy phạm `active`, gỡ hàm vá tạm `_recheck_parity_nfc` tại validator Spoke, đồng bộ rule #13 `MALFORMED_BOLD_GLUE` vào nhánh fallback CI và bổ sung kiểm thử hồi quy.
 > **Trạng thái:** ✅ **MERGED VÀO MAIN (`PR #79`, Squash Commit `b0b5d12`)**
