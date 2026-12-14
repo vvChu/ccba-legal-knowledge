@@ -66,7 +66,12 @@ def test_cross_links_detects_broken_anchor_when_bundle_dir_is_relative_or_symlin
 
     # Test with symlinked bundle_dir
     link_bundle = tmp_path / "sym_bundle"
-    link_bundle.symlink_to(real_bundle)
+    try:
+        link_bundle.symlink_to(real_bundle, target_is_directory=True)
+    except OSError as exc:
+        if getattr(exc, "winerror", None) == 1314:
+            pytest.skip("Windows symlink privilege (WinError 1314) unavailable")
+        raise
     assert mod.verify_okf_bundle_links(link_bundle) is False
 
 
