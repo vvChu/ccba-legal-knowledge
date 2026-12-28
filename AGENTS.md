@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **Đây là Repository Spoke Tri thức Pháp lý chính quy của CCBA Agent Platform.**
-> Tất cả dữ liệu tri thức được đóng gói theo tiêu chuẩn **OKF v2.4 Universal Agent-Centric (ADR 0021, ADR 0034, ADR 0035, ADR 0036)**.
+> Tất cả dữ liệu tri thức được đóng gói theo tiêu chuẩn **OKF v2.5 Universal Agent-Centric (ADR 0021, ADR 0034, ADR 0035, ADR 0036, ADR 0046)**.
 
 ---
 
@@ -28,6 +28,7 @@
 15. **Lưu Trữ Song Song & Bảo Tồn Nguồn Gốc PDF (Dual-PDF Archive & Provenance Invariant - ADR 0043):** Đối với các văn bản mà tệp PDF từ TVPL/Công báo là bản scan mờ hoặc lỗi font mã hóa chữ TCVN3, Spoke bắt buộc lưu trữ bản scan gốc dưới tên `sources/<doc_slug>_raw_scan.pdf`. Đồng thời, bản Vector PDF độ nét tuyệt đối (zero-OCR) được xuất từ file DOCX chính quy qua Word COM sẽ được lưu làm `sources/<doc_slug>.pdf` và ghi nhận cờ `pdf_origin: docx_vector_rendered` trong `metadata.yaml`. Cả 2 tệp đều được bảo vệ bởi `.gitignore` và đồng bộ lên Google Drive Vault.
 16. **Định Danh Bảng Quy Chuẩn Đa Phần & Cú Pháp Toán Học Đa Dòng KaTeX (Multi-Part Disambiguation & KaTeX Syntax Hierarchy Invariant - ADR 0044):** Đối với văn bản có nhiều phần độc lập (như QCVN 07:2023/BXD), bảng biểu bắt buộc phải mang tiền tố mã định danh của từng phần (ví dụ: `bang_p01_01.csv`, `bang_07_1_01.csv`) và khai báo trường `part_id` trong `tables_catalog.json`, nghiêm cấm việc ghi đè tên tệp; Đối với công thức toán học, môi trường đa dòng (`aligned`, `cases`, `gather`) bắt buộc phải sử dụng `\qquad (X)` ở cuối dòng thay cho `\tag{...}` nhằm đảm bảo không sinh lỗi bôi đỏ khi hiển thị.
 17. **Quy Chuẩn Đường Dẫn POSIX Toàn Cầu & Bất Biến Đa Nền Tảng (Universal POSIX Path & Cross-Platform Invariant - ADR 0035, ADR 0036):** 100% đường dẫn khai báo trong `legal_registry.yaml` và bundle `metadata.yaml` (`bundle_path`, `pdf_path`, `raw_scan_pdf`, `source_file`, `vault_path`) bắt buộc sử dụng dấu gạch chéo thuận POSIX `/`, nghiêm cấm tuyệt đối rò rỉ ký tự Windows backslash `\`; Toàn bộ pipeline nạp văn bản (`spoke_cli.py ingest`) bắt buộc tự động khử `\`; Gate 1 và Gate 2 cưỡng chế tự động chặn lỗi định dạng đường dẫn nhằm bảo đảm khả năng thực thi đồng nhất trên Linux CI, Windows và macOS.
+18. **Kiến Trúc OKF v2.5 Clean-Slate — Phân Vùng 5-Zone, Trọng Tài PDF 4 Hạng & Ngữ Cảnh Quan Hệ 1-Hop (ADR 0046):** Tiền xử lý nguồn qua `DocxCanonicalSanitizer v2.0` (Tầng 0 `.doc -> .docx` cô lập profile + Tầng 1 phân vùng 5-Zone DOM bảo vệ công thức và tách biệt `FORM_TEMPLATES`); định danh minh bạch 4 hạng `pdf_origin` (`born_digital_signed_pdf`, `born_digital_vector_pdf`, `docx_vector_rendered`, `gazette_scan_pdf`, cấm chấm khống `100%` parity trên bản scan); hợp nhất 1 lược đồ `dict` v2.5 duy nhất cho `tables_catalog.json` (Sub-Gate 13.5 chống nhân ba chuỗi ô) và `templates_catalog.json` với 100% tên biểu mẫu ASCII `^[a-z0-9_]+\.md$` (Sub-Gate 8.4); làm giàu `clauses.json` (`list[dict]`) bằng `breadcrumb`, `pdf_page_start/end`, `adjacency` 1-hop và bản đồ định vị `index.md` ($\le 120$ dòng).
 
 ---
 
