@@ -1,8 +1,11 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Thông tư số 07/2024/TT-BKHĐT quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt động đấu thầu
-description: Thông tư số 07/2024/TT-BKHĐT quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt động đấu thầu
+title: Thông tư số 07/2024/TT-BKHĐT quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh
+  giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt động đấu thầu
+description: Thông tư số 07/2024/TT-BKHĐT quy định chi tiết mẫu hồ sơ yêu cầu, báo
+  cáo đánh giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt động
+  đấu thầu
 tags:
 - vbpl
 - thông_tư
@@ -22,6 +25,7 @@ pdf_anchor:
   path: ./sources/thong_tu_07_2024_tt_bkhdt.pdf
   sha256: 6fb8d9a2108f2a6fe245c594bbd15925e4172801f1d7667a22d13f8158286c84
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 

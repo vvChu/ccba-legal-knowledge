@@ -1,82 +1,305 @@
 {
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_3890_2023",
   "total_tables": 11,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 1 - Hiệu quả chữa cháy của các chất chữa cháy",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 9,
+      "headers": [
+        "Chất chữa cháy",
+        "Hiệu quả chữa cháy các loại đám cháy",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 5,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-4-4"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng A.1 - Đối với nhà",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
+      "title_source": "caption",
+      "rows_count": 55,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Loại nhà",
+        "Hệ thống chữa cháy tự động $^{(1)}$",
+        "Hệ thống báo cháy tự động"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 13,
+      "referenced_by_clauses": [
+        "bang-bang-a-1",
+        "bang-bang-a-3",
+        "muc-4-10"
+      ]
     },
     {
       "table_id": "bang_a_2",
+      "file_stem": "bang_a_2",
       "table_number": "A.2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng A.2 - Đối với hạng mục/khu vực",
-      "csv_file": "tables/csv/bang_a_2.csv",
-      "json_file": "tables/json/bang_a_2.json"
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Hạng mục/khu vực",
+        "Hệ thống chữa cháy tự động",
+        "Hệ thống báo cháy tự động"
+      ],
+      "csv_path": "tables/csv/bang_a_2.csv",
+      "json_path": "tables/json/bang_a_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 13,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": [
+        "bang-bang-a-2",
+        "muc-4-10"
+      ]
     },
     {
       "table_id": "bang_a_3",
+      "file_stem": "bang_a_3",
       "table_number": "A.3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng A.3 - Đối với gian phòng",
-      "csv_file": "tables/csv/bang_a_3.csv",
-      "json_file": "tables/json/bang_a_3.json"
+      "title_source": "caption",
+      "rows_count": 61,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Đối tượng bảo vệ",
+        "Hệ thống chữa cháy tự động",
+        "Hệ thống báo cháy tự động"
+      ],
+      "csv_path": "tables/csv/bang_a_3.csv",
+      "json_path": "tables/json/bang_a_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-a-3",
+        "muc-4-10",
+        "muc-4-11"
+      ]
     },
     {
       "table_id": "bang_b_1",
+      "file_stem": "bang_b_1",
       "table_number": "B.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng B.1 - Quy định về trang bị hệ thống họng nước chữa cháy trong nhà",
-      "csv_file": "tables/csv/bang_b_1.csv",
-      "json_file": "tables/json/bang_b_1.json"
+      "title_source": "caption",
+      "rows_count": 22,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "Loại nhà, công trình",
+        "Quy mô"
+      ],
+      "csv_path": "tables/csv/bang_b_1.csv",
+      "json_path": "tables/json/bang_b_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 18,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "bang-bang-b-1"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng C.1 - Quy định về trang bị hệ thống cấp nước chữa cháy ngoài nhà",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
+      "title_source": "caption",
+      "rows_count": 33,
+      "columns_count": 3,
+      "headers": [
+        "TT",
+        "Loại nhà, công trình",
+        "Quy mô"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 19,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "bang-bang-c-1"
+      ]
     },
     {
       "table_id": "bang_d_1",
+      "file_stem": "bang_d_1",
       "table_number": "D.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng D.1 - Quy định về trang bị phương tiện chữa cháy cơ giới",
-      "csv_file": "tables/csv/bang_d_1.csv",
-      "json_file": "tables/json/bang_d_1.json"
+      "title_source": "caption",
+      "rows_count": 32,
+      "columns_count": 6,
+      "headers": [
+        "TT",
+        "Đối tượng",
+        "Quy mô",
+        "Xe chữa cháy, chiếc",
+        "Tàu chữa cháy, chiếc",
+        "Máy bơm chữa cháy loại khiêng tay, chiếc"
+      ],
+      "csv_path": "tables/csv/bang_d_1.csv",
+      "json_path": "tables/json/bang_d_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 20,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "bang-bang-d-1"
+      ]
     },
     {
       "table_id": "bang_e_1",
+      "file_stem": "bang_e_1",
       "table_number": "E.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng E.1 - Quy định về trang bị dụng cụ phá dỡ thô sơ",
-      "csv_file": "tables/csv/bang_e_1.csv",
-      "json_file": "tables/json/bang_e_1.json"
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Đối tượng",
+        "Quy mô",
+        "Số lượng"
+      ],
+      "csv_path": "tables/csv/bang_e_1.csv",
+      "json_path": "tables/json/bang_e_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "bang-bang-e-1"
+      ]
     },
     {
       "table_id": "bang_f_1",
+      "file_stem": "bang_f_1",
       "table_number": "F.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.1 - Quy định về trang bị mặt nạ lọc độc và mặt nạ phòng độc cách ly",
-      "csv_file": "tables/csv/bang_f_1.csv",
-      "json_file": "tables/json/bang_f_1.json"
+      "title_source": "caption",
+      "rows_count": 16,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Đối tượng",
+        "Quy mô",
+        "Số lượng, chiếc"
+      ],
+      "csv_path": "tables/csv/bang_f_1.csv",
+      "json_path": "tables/json/bang_f_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 22,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": [
+        "bang-bang-f-1"
+      ]
     },
     {
       "table_id": "bang_g_1",
+      "file_stem": "bang_g_1",
       "table_number": "G.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng G.1 - Quy định về trang bị hệ thống loa thông báo và hướng dẫn thoát nạn",
-      "csv_file": "tables/csv/bang_g_1.csv",
-      "json_file": "tables/json/bang_g_1.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "Đối tượng",
+        "Quy mô"
+      ],
+      "csv_path": "tables/csv/bang_g_1.csv",
+      "json_path": "tables/json/bang_g_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 23,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": [
+        "bang-bang-g-1"
+      ]
     },
     {
       "table_id": "bang_h_1",
+      "file_stem": "bang_h_1",
       "table_number": "H.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng H.1 - Quy định về trang bị phương tiện, dụng cụ chữa cháy ban đầu",
-      "csv_file": "tables/csv/bang_h_1.csv",
-      "json_file": "tables/json/bang_h_1.json"
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 5,
+      "headers": [
+        "STT",
+        "Tên hạng mục công trình",
+        "Thùng cát, $m^{3}$",
+        "Xẻng, chiếc",
+        "Chăn sợi 1x2(m), chiếc"
+      ],
+      "csv_path": "tables/csv/bang_h_1.csv",
+      "json_path": "tables/json/bang_h_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 23,
+      "pdf_page_end": 25,
+      "referenced_by_clauses": [
+        "bang-bang-h-1"
+      ]
     }
   ]
 }

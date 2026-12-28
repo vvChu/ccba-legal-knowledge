@@ -31,9 +31,10 @@ source_assets:
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4470_2012/tcvn_4470_2012_raw_scan.pdf
     status: verified
     acquisition_method: official_gazette_scan
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-09-19T12:04:30.000000+00:00'
+extracted_at: '2026-12-28T05:47:05.132386+00:00'
 pdf_origin: docx_vector_rendered
 raw_scan_pdf: sources/tcvn_4470_2012_raw_scan.pdf
+okf_version: '2.5'

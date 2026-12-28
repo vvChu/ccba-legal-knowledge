@@ -1,14 +1,14 @@
 ---
-title: "PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục V"
-type: "form_template"
-usage: "Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM
+  CHUYÊN NGÀNH XÂY DỰNG
+document: 36/2026/TT-BXD
+appendix: Phụ lục V
+type: form_template
+usage: Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# PHỤ LỤC V - PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
+# Phụ lục V — PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
 *(Ban hành kèm theo Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

@@ -1,96 +1,147 @@
 {
   "table_id": "bang_08",
-  "title": "Bảng 08",
-  "rows_count": 11,
+  "table_number": "08",
+  "title": "Bảng 08 (MỤC 1)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 17,
   "columns_count": 6,
   "headers": [
-    "STTSTTSTT",
-    "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ",
-    "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ",
-    "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT",
-    "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ",
-    "KÝ HIỆUKÝKÝ  HIỆUHIỆU"
+    "STT",
+    "NỘI DUNG CHI PHÍ",
+    "GIÁ TRỊ TRƯỚC THUẾ",
+    "THUẾ GTGT",
+    "GIÁ TRỊ SAU THUẾ",
+    "KÝ HIỆU"
   ],
   "records": [
     {
-      "STTSTTSTT": "[1][1][1]",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "[2][2][2]",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "[3][3][3]",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "[4][4][4]",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "[5][5][5]",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "[6][6][6]"
+      "STT": "[1]",
+      "NỘI DUNG CHI PHÍ": "[2]",
+      "GIÁ TRỊ TRƯỚC THUẾ": "[3]",
+      "THUẾ GTGT": "[4]",
+      "GIÁ TRỊ SAU THUẾ": "[5]",
+      "KÝ HIỆU": "[6]"
     },
     {
-      "STTSTTSTT": "111",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí xây dựngChi phí xây dựngChi phí xây dựng",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GXDGGXDXD"
+      "STT": "1",
+      "NỘI DUNG CHI PHÍ": "Chi phí mua sắm thiết bị công trình và thiết bị công nghệ",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GMS"
     },
     {
-      "STTSTTSTT": "222",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí thiết bịChi phí thiết bịChi phí thiết bị",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTBGGTBTB"
+      "STT": "1.1",
+      "NỘI DUNG CHI PHÍ": "Loại thiết bị 1",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "333",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí quản lý dự ánChi phí quản lý dự ánChi phí quản lý dự án",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GQLDAGGQLDAQLDA"
+      "STT": "...",
+      "NỘI DUNG CHI PHÍ": "...",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "444",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí tư vấn xây dựngChi phí tư vấn xây dựngChi phí tư vấn xây dựng",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTVGGTVTV"
+      "STT": "2",
+      "NỘI DUNG CHI PHÍ": "Chi phí gia công, chế tạo thiết bị cần gia công, chế tạo (nếu có)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GGC"
     },
     {
-      "STTSTTSTT": "555",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí khácChi phí khácChi phí khác",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GKGGKK"
+      "STT": "2.1",
+      "NỘI DUNG CHI PHÍ": "Loại thiết bị 1",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "666",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí dự phòng (GDP1 + GDP2)Chi phí dự phòng (GChi phí dự phòng (GDP1 DP1 + G+ GDP2DP2))",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GDPGGDPDP"
+      "STT": "...",
+      "NỘI DUNG CHI PHÍ": "...",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "6.16.16.1",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí dự phòng cho khối lượng, công việc phát sinhChi phí dự phòng cho khối lượng,Chi phí dự phòng cho khối lượng,  công việc phát sinhcông việc phát sinh",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": ""
+      "STT": "3",
+      "NỘI DUNG CHI PHÍ": "Chi phí quản lý mua sắm thiết bị (nếu có)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GQLMSTB"
     },
     {
-      "STTSTTSTT": "6.26.26.2",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí dự phòng cho yếu tố trượt giáChi phí dự phòng cho yếu tố trượtChi phí dự phòng cho yếu tố trượt  giágiá",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": ""
+      "STT": "4",
+      "NỘI DUNG CHI PHÍ": "Chi phí mua bản quyền (nếu có)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GBQ"
     },
     {
-      "STTSTTSTT": "",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "TỔNG CỘNG ( 1+2+3+4+5+6)TỔNG CỘNG ( 1+2+3+4+5+6)TỔNG CỘNG ( 1+2+3+4+5+6)",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GXDCTGGXDCTXDCT"
+      "STT": "5",
+      "NỘI DUNG CHI PHÍ": "Chi phí đào tạo và chuyển giao công nghệ (nếu có)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GĐT"
+    },
+    {
+      "STT": "6",
+      "NỘI DUNG CHI PHÍ": "Chi phí lắp đặt, thí nghiệm, hiệu chỉnh",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GLĐ"
+    },
+    {
+      "STT": "7",
+      "NỘI DUNG CHI PHÍ": "Chi phí chạy thử nghiệm thiết bị theo yêu cầu kỹ thuật",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GCT"
+    },
+    {
+      "STT": "8",
+      "NỘI DUNG CHI PHÍ": "Chi phí vận chuyển",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GVC"
+    },
+    {
+      "STT": "9",
+      "NỘI DUNG CHI PHÍ": "Chi phí vật tư, thiết bị dự phòng (nếu có);",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GVT"
+    },
+    {
+      "STT": "10",
+      "NỘI DUNG CHI PHÍ": "Chi phí khác có liên quan (nếu có)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GK"
+    },
+    {
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "TỔNG CỘNG\n(1+2+3+4+5+6+7+8+9+10)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GTB"
     }
   ],
   "footnotes": []

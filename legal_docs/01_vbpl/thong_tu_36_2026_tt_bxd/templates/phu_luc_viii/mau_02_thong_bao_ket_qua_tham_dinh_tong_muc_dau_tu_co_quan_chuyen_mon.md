@@ -1,15 +1,15 @@
 ---
-title: "Mẫu số 02 - Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 02"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 02 - Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan
+  chuyên môn về xây dựng
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 02
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# MẪU SỐ 02 - THÔNG BÁO KẾT QUẢ THẨM ĐỊNH TỔNG MỨC ĐẦU TƯ XÂY DỰNG CỦA CƠ QUAN CHUYÊN MÔN VỀ XÂY DỰNG
+# Mẫu số 02 — Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng
 *(Kèm theo Phụ lục VIII Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

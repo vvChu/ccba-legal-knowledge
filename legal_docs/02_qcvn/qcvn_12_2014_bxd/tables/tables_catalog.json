@@ -1,143 +1,498 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_12_2014_bxd",
   "total_tables": 17,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Tiết diện nhỏ nhất cho phép của dây dẫn nối đất chôn trong đất",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Tiết diện nhỏ nhất cho phép của dây dẫn nối đất chôn trong đất",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Dây dẫn nối đất",
+        "Có bảo vệ về cơ",
+        "Không có bảo vệ về cơ"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 17,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-2-2-4"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Tiết diện nhỏ nhất cho phép của dây PE",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Tiết diện nhỏ nhất cho phép của dây PE",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Tiết diện của dây dẫn pha, S$mm^{2}$",
+        "Tiết diện nhỏ nhất cho phép của dây PE tương ứng$mm^{2}$ — Dây PE bằng đồng",
+        "Tiết diện nhỏ nhất cho phép của dây PE tương ứng$mm^{2}$ — Dây PE bằng thép"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 17,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-2-2-5-1",
+        "muc-2-2-5-2"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Thời gian cắt lớn nhất áp dụng cho các mạch cuối có dòng điện danh định không quá 32 A",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Thời gian cắt lớn nhất áp dụng cho các mạch cuối có dòng điện danh định không quá 32 A",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 5,
+      "headers": [
+        "Điện áp danh định, U (V)<br>Sơ đồ nối đất",
+        "50< U ≤ 120",
+        "120< U ≤ 230",
+        "230< U ≤ 400",
+        "U >400"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 23,
+      "pdf_page_end": 31,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-2-2-5-4",
+        "muc-2-4-2-7"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Khoảng cách lớn nhất giữa các dây dẫn xuống đất theo cấp của LPS",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Khoảng cách lớn nhất giữa các dây dẫn xuống đất theo cấp của LPS",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 5,
+      "headers": [
+        "Cấp của LPS<sup>(a)</sup>",
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 1,
+      "footnotes": [
+        "(a) Cấp của LPS được xác định theo mức bảo vệ quy định tại mục 8.2 của TCVN 9888-1:2013"
+      ],
+      "pdf_page_start": 31,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "muc-2-8-2-5"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Mã IP thấp nhất cho phép của thiết bị điện",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Mã IP thấp nhất cho phép của thiết bị điện",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 5,
+      "headers": [
+        "Vùng",
+        "Ngoài trời có phun nước khi làm vệ sinh",
+        "Ngoài trời không phun nước",
+        "Trong nhà, có phun nước khi làm vệ sinh",
+        "Trong nhà, không phun nước"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 35,
+      "pdf_page_end": 42,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "muc-2-10-3-7"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6 - Điện trở cách điện thấp nhất cho phép",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6 - Điện trở cách điện thấp nhất cho phép",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Điện áp danh định của mạch điện<br>V",
+        "Điện áp thử nghiệm<br>V",
+        "Điện trở cách điện thấp nhất cho phép<br>MΩ"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 42,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "muc-3-3-4",
+        "muc-3-3-5"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
-      "title": "Bảng C.1 - Độ rọi nhỏ nhất cho phép theo đặc điểm công việc",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
+      "title": "Bảng C.1 - Độ rọi nhỏ nhất cho phép theo đặc điểm công việc",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 5,
+      "headers": [
+        "Kích thước vật cần phân biệt<br>mm",
+        "Cấp công việc",
+        "Phân cấp",
+        "Tính chất thời gian của công việc",
+        "Độ rọi nhỏ nhất cho phép khi chiếu sáng bằng đèn huỳnh quang, đèn compắc<br>lx"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 1,
+      "footnotes": [
+        "Khi có yêu cầu về vệ sinh hoặc chuyên ngành (như phòng ăn, bếp, gian bán hàng của cửa hàng, phòng mổ, gian khán giả, phòng máy, v.v...), được phép tăng trị số độ rọi lên một bậc theo thang độ rọi quy định."
+      ],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "bang-bang-c-2"
+      ]
     },
     {
       "table_id": "bang_c_2",
+      "file_stem": "bang_c_2",
       "table_number": "C.2",
-      "title": "Bảng C.2 - Độ rọi nhỏ nhất cho phép trên bề mặt làm việc khi sử dụng hệ thống chiếu sáng nhân tạo chung trong nhà ở và nhà công cộng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_2.csv",
-      "json_file": "tables/json/bang_c_2.json"
+      "title": "Bảng C.2 - Độ rọi nhỏ nhất cho phép trên bề mặt làm việc khi sử dụng hệ thống chiếu sáng nhân tạo chung trong nhà ở và nhà công cộng",
+      "title_source": "caption",
+      "rows_count": 143,
+      "columns_count": 6,
+      "headers": [
+        "Tên công trình, gian, phòng",
+        "Nhóm phòng",
+        "Cấp công việc",
+        "Mặt phẳng quy định độ rọi - độ cao cách mặt sàn<br>m",
+        "Độ rọi nhỏ nhất cho phép<br>lx",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_c_2.csv",
+      "json_path": "tables/json/bang_c_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 47,
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "bang-bang-c-2"
+      ]
     },
     {
       "table_id": "bang_c_3",
+      "file_stem": "bang_c_3",
       "table_number": "C.3",
-      "title": "Bảng C.3 - Độ rọi nhỏ nhất cho phép tại các diện tích dùng chung trong nhà công cộng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_3.csv",
-      "json_file": "tables/json/bang_c_3.json"
+      "title": "Bảng C.3 - Độ rọi nhỏ nhất cho phép tại các diện tích dùng chung trong nhà công cộng",
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 4,
+      "headers": [
+        "Tên phòng",
+        "Nhóm phòng",
+        "Mặt phẳng quy định độ rọi và độ cao cách mặt sàn<br>m",
+        "Độ rọi nhỏ nhất cho phép<br>lx"
+      ],
+      "csv_path": "tables/csv/bang_c_3.csv",
+      "json_path": "tables/json/bang_c_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 55,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "bang-bang-c-3"
+      ]
     },
     {
       "table_id": "bang_d_1",
+      "file_stem": "bang_d_1",
       "table_number": "D.1",
-      "title": "Bảng D.1 - Những biện pháp cần thiết để hạn chế chói lóa phản xạ từ bề mặt làm việc có đặc tính phản xạ gương và phản xạ hỗn hợp khi phải thực hiện những công việc cấp I, II, III",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_d_1.csv",
-      "json_file": "tables/json/bang_d_1.json"
+      "title": "Bảng D.1 - Những biện pháp cần thiết để hạn chế chói lóa phản xạ từ bề mặt làm việc có đặc tính phản xạ gương và phản xạ hỗn hợp khi phải thực hiện những công việc cấp I, II, III",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 6,
+      "headers": [
+        "Đặc điểm công việc",
+        "Những biện pháp cần thiết để hạn chế chói lóa phản xạ — Nguồn sáng để chiếu sáng bề mặt làm việc",
+        "Những biện pháp cần thiết để hạn chế chói lóa phản xạ — Đèn",
+        "Những biện pháp cần thiết để hạn chế chói lóa phản xạ — Độ chói của bề mặt phát sáng của đèn chiếu sáng tại chỗ $cd/m^{2} \\times 10^{3}$",
+        "Những biện pháp cần thiết để hạn chế chói lóa phản xạ — Vị trí đặt đèn chiếu sáng tại chỗ so với mặt làm việc và người làm việc",
+        "Những biện pháp cần thiết để hạn chế chói lóa phản xạ — Mức nhận thấy sự tương quan giữa độ chói của vật với sàn"
+      ],
+      "csv_path": "tables/csv/bang_d_1.csv",
+      "json_path": "tables/json/bang_d_1.json",
+      "footnotes_count": 1,
+      "footnotes": [
+        "Để chiếu sáng tại chỗ cần sử dụng các bóng đèn hoặc đèn phản xạ gương."
+      ],
+      "pdf_page_start": 56,
+      "pdf_page_end": 64,
+      "referenced_by_clauses": [
+        "bang-bang-d-1"
+      ]
     },
     {
       "table_id": "bang_g_1",
+      "file_stem": "bang_g_1",
       "table_number": "G.1",
-      "title": "Bảng G.1 - Kích thước nhỏ nhất cho phép của các phần tử làm điện cực nối đất làm từ vật liệu thông thường có xét đến khả năng chịu ăn mòn và độ bền cơ",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g_1.csv",
-      "json_file": "tables/json/bang_g_1.json"
+      "title": "Bảng G.1 - Kích thước nhỏ nhất cho phép của các phần tử làm điện cực nối đất làm từ vật liệu thông thường có xét đến khả năng chịu ăn mòn và độ bền cơ",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 8,
+      "headers": [
+        "Vật liệu",
+        "Bề mặt",
+        "Hình dạng",
+        "Kích thước nhỏ nhất cho phép — Đường kính mm",
+        "Kích thước nhỏ nhất cho phép — Tiết diện $mm^{2}$",
+        "Kích thước nhỏ nhất cho phép — Chiều dày mm",
+        "Kích thước nhỏ nhất cho phép — Chiều dày lớp phủ/lớp bọc — Giá trị riêng (µm)",
+        "Kích thước nhỏ nhất cho phép — Chiều dày lớp phủ/lớp bọc — Giá trị trung bình (µm)"
+      ],
+      "csv_path": "tables/csv/bang_g_1.csv",
+      "json_path": "tables/json/bang_g_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 64,
+      "pdf_page_end": 65,
+      "referenced_by_clauses": [
+        "bang-bang-g-1"
+      ]
     },
     {
       "table_id": "bang_h_1",
+      "file_stem": "bang_h_1",
       "table_number": "H.1",
-      "title": "Bảng H.1 - Các giá trị của hệ số k đối với dây dẫn",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_h_1.csv",
-      "json_file": "tables/json/bang_h_1.json"
+      "title": "Bảng H.1 - Các giá trị của hệ số k đối với dây dẫn",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 7,
+      "headers": [
+        "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$",
+        "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — ≤ 300",
+        "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — >300",
+        "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo 90 °C — ≤ 300",
+        "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo 90 °C — >300",
+        "Loại cách điện của dây dẫn — EPR XLPENhựa nhiệt cứng",
+        "Loại cách điện của dây dẫn — Cao su 60 °C Nhựa nhiệt cứng"
+      ],
+      "csv_path": "tables/csv/bang_h_1.csv",
+      "json_path": "tables/json/bang_h_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 65,
+      "pdf_page_end": 67,
+      "referenced_by_clauses": [
+        "bang-bang-h-1"
+      ]
     },
     {
       "table_id": "bang_i_1",
+      "file_stem": "bang_i_1",
       "table_number": "I.1",
-      "title": "Bảng I.1 - Các quá điện áp tạm thời trong lưới hạ áp",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_i_1.csv",
-      "json_file": "tables/json/bang_i_1.json"
+      "title": "Bảng I.1 - Các quá điện áp tạm thời trong lưới hạ áp",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 5,
+      "headers": [
+        "Sơ đồ nối đất",
+        "Các phương án nối đất",
+        "$U_{1}$",
+        "$U_{2}$",
+        "$U_{f}$"
+      ],
+      "csv_path": "tables/csv/bang_i_1.csv",
+      "json_path": "tables/json/bang_i_1.json",
+      "footnotes_count": 2,
+      "footnotes": [
+        "(a) Không cần xem xét.",
+        "(b) Khi tồn tại sự cố chạm đất tại thiết bị điện."
+      ],
+      "pdf_page_start": 67,
+      "pdf_page_end": 68,
+      "referenced_by_clauses": [
+        "bang-bang-i-1",
+        "hinh-i_1"
+      ]
     },
     {
       "table_id": "bang_k_1",
+      "file_stem": "bang_k_1",
       "table_number": "K.1",
-      "title": "Bảng K.1 - Điện áp chịu đựng tần số công nghiệp cho phép",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_k_1.csv",
-      "json_file": "tables/json/bang_k_1.json"
+      "title": "Bảng K.1 - Điện áp chịu đựng tần số công nghiệp cho phép",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Thời gian của sự cố chạm đất mạng cao áp<br>s",
+        "Điện áp chịu đựng cho phép trên thiết bị của hệ thống điện nhà<br>V"
+      ],
+      "csv_path": "tables/csv/bang_k_1.csv",
+      "json_path": "tables/json/bang_k_1.json",
+      "footnotes_count": 2,
+      "footnotes": [
+        "$U_{0}$ - Điện áp danh định pha-pha với lưới điện không có dây trung tính.",
+        "Dòng thứ nhất của Bảng liên quan đến hệ thống có thời gian cắt dài, ví dụ hệ thống cao áp trung tính cách đất hoặc nối đất qua cuộn kháng (cuộn dập hồ quang); Dòng thứ hai của Bảng liên quan đến hệ thống có thời gian cắt ngắn, ví dụ hệ thống cao áp nối đất trực tiếp hoặc qua tổng trở nhỏ; Cả hai dòng đều liên quan đến tiêu chuẩn thiết kế cách điện của thiết bị hạ áp khi có quá áp tạm thời."
+      ],
+      "pdf_page_start": 68,
+      "pdf_page_end": 69,
+      "referenced_by_clauses": [
+        "bang-bang-k-1",
+        "muc-2-7-1-3",
+        "muc-2-7-1-4"
+      ]
     },
     {
       "table_id": "bang_l_1",
+      "file_stem": "bang_l_1",
       "table_number": "L.1",
-      "title": "Bảng L.1 - Điện áp chịu xung yêu cầu của thiết bị",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_l_1.csv",
-      "json_file": "tables/json/bang_l_1.json"
+      "title": "Bảng L.1 - Điện áp chịu xung yêu cầu của thiết bị",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 6,
+      "headers": [
+        "Điện áp danh định của hệ thống điện nhàV — Hệ thống ba pha",
+        "Điện áp danh định của hệ thống điện nhàV — Hệ thống một pha có điểm giữa",
+        "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp IV",
+        "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp III",
+        "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp II",
+        "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp I"
+      ],
+      "csv_path": "tables/csv/bang_l_1.csv",
+      "json_path": "tables/json/bang_l_1.json",
+      "footnotes_count": 1,
+      "footnotes": [
+        "(a) Điện áp chịu xung này được áp dụng giữa các dây tải điện và dây PE."
+      ],
+      "pdf_page_start": 69,
+      "pdf_page_end": 70,
+      "referenced_by_clauses": [
+        "bang-bang-l-1"
+      ]
     },
     {
       "table_id": "bang_m_1",
+      "file_stem": "bang_m_1",
       "table_number": "M.1",
-      "title": "Bảng M.1 - Vật liệu, cấu hình và tiết diện nhỏ nhất cho phép của dây thu sét, dây dẫn xuống đất của LPS",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_m_1.csv",
-      "json_file": "tables/json/bang_m_1.json"
+      "title": "Bảng M.1 - Vật liệu, cấu hình và tiết diện nhỏ nhất cho phép của dây thu sét, dây dẫn xuống đất của LPS",
+      "title_source": "caption",
+      "rows_count": 22,
+      "columns_count": 3,
+      "headers": [
+        "Vật liệu",
+        "Cấu hình",
+        "Tiết diện nhỏ nhất cho phép<br>$mm^{2}$"
+      ],
+      "csv_path": "tables/csv/bang_m_1.csv",
+      "json_path": "tables/json/bang_m_1.json",
+      "footnotes_count": 3,
+      "footnotes": [
+        "(a) 50 mm² (đường kính 8 mm) có thể giảm xuống 25 mm² đối với các ứng dụng trong đó độ bền cơ không phải là yêu cầu quan trọng. Cần phải xem xét trường hợp này để giảm khoảng cách giữa các kẹp định vị.",
+        "(b) Dùng cho kim thu sét và điện cực đất. Đối với kim thu sét trong trường hợp ứng suất cơ học như tải trọng do gió không quan trọng, đường kính 9,5 mm, chiều dài kim 1 m có thể được sử dụng.",
+        "(c) Nếu các yêu cầu về nhiệt và cơ là quan trọng thì phải tăng các trị số này lên thành 75 mm²."
+      ],
+      "pdf_page_start": 70,
+      "pdf_page_end": 71,
+      "referenced_by_clauses": [
+        "bang-bang-m-1"
+      ]
     },
     {
       "table_id": "bang_m_2",
+      "file_stem": "bang_m_2",
       "table_number": "M.2",
-      "title": "Bảng M.2 - Vật liệu, cấu hình và tiết diện nhỏ nhất cho phép của cực nối đất của LPS",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_m_2.csv",
-      "json_file": "tables/json/bang_m_2.json"
+      "title": "Bảng M.2 - Vật liệu, cấu hình và tiết diện nhỏ nhất cho phép của cực nối đất của LPS",
+      "title_source": "caption",
+      "rows_count": 19,
+      "columns_count": 5,
+      "headers": [
+        "Vật liệu",
+        "Cấu hình",
+        "Kích thước nhỏ nhất cho phép — Đường kính điện cực mm",
+        "Kích thước nhỏ nhất cho phép — Tiết diện dây nối đất$mm^{2}$",
+        "Kích thước nhỏ nhất cho phép — Tấm nối đất mm"
+      ],
+      "csv_path": "tables/csv/bang_m_2.csv",
+      "json_path": "tables/json/bang_m_2.json",
+      "footnotes_count": 3,
+      "footnotes": [
+        "(a) Tấm lưới với tổng chiều dài dây dẫn không quá 4,8 m.",
+        "(b) Các hình dạng mặt cắt khác nhau phải có tiết diện nhỏ nhất là 290 mm² và độ dày nhỏ nhất là 3 mm.",
+        "(c) Sâu 50 mm ngầm trong bê tông."
+      ],
+      "pdf_page_start": 71,
+      "pdf_page_end": 76,
+      "referenced_by_clauses": [
+        "bang-bang-m-2"
+      ]
     }
   ]
 }

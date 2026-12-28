@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 03:2023/BCA — Quy chuẩn kỹ thuật quốc gia về Phương tiện phòng cháy và
   chữa cháy
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/qcvn_03_2023_bca.pdf
   sha256: e1d0d1961ef9bd97ce4ded969ac84a91b24be0e73fdaf0c9da18027426a1387f
   cong_bao_number: 56/2023/TT-BCA
+  pdf_origin: born_digital_vector_pdf
 relations:
   replaces: QCVN-03-2021-BCA
 artifacts:

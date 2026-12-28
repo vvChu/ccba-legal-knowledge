@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_38_2026_tt_bxd",
+  "total_templates": 8,
+  "templates": [
+    {
+      "template_id": "phu_luc_i_dinh_muc_du_toan_khao_sat_xay_dung",
+      "code": "Phụ lục I",
+      "title": "ĐỊNH MỨC DỰ TOÁN KHẢO SÁT XÂY DỰNG CÔNG TRÌNH",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i_dinh_muc_du_toan_khao_sat_xay_dung.md",
+      "sha256": "017c811184487574dfdd0a6537e4cf96358fce88fc90e9937934513570c00a99",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_dinh_muc_du_toan_xay_dung_cong_trinh",
+      "code": "Phụ lục II",
+      "title": "ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii_dinh_muc_du_toan_xay_dung_cong_trinh.md",
+      "sha256": "c49e61299a6b6393fe4e610bada01e2ca2c5627611ed33fb9b1925a3ec5e4d0f",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_dinh_muc_du_toan_lap_dat_he_thong_ky_thuat",
+      "code": "Phụ lục III",
+      "title": "ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT HỆ THỐNG KỸ THUẬT CỦA CÔNG TRÌNH",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii_dinh_muc_du_toan_lap_dat_he_thong_ky_thuat.md",
+      "sha256": "c65716448b584425ff9573fc922a217a85418617600fc14a5ed4c8b3e0d1a089",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iv_dinh_muc_du_toan_lap_dat_may_va_thiet_bi_cong_nghe",
+      "code": "Phụ lục IV",
+      "title": "ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ",
+      "appendix_id": "phu_luc_iv",
+      "rel_path": "templates/phu_luc_iv_dinh_muc_du_toan_lap_dat_may_va_thiet_bi_cong_nghe.md",
+      "sha256": "da1f0e14f1ad63443fe8459a9a1f9c11236c4959d52fefbf9998f2335e3be523",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-4"
+      ]
+    },
+    {
+      "template_id": "phu_luc_v_dinh_muc_du_toan_thi_nghiem_chuyen_nganh_xay_dung",
+      "code": "Phụ lục V",
+      "title": "ĐỊNH MỨC DỰ TOÁN THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG",
+      "appendix_id": "phu_luc_v",
+      "rel_path": "templates/phu_luc_v_dinh_muc_du_toan_thi_nghiem_chuyen_nganh_xay_dung.md",
+      "sha256": "316443e4eb44d3d84dc4e4827f4db1244b8e6c9856978d74b3f68712482298b4",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-5"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vi_dinh_muc_du_toan_sua_chua_va_bao_duong_cong_trinh",
+      "code": "Phụ lục VI",
+      "title": "ĐỊNH MỨC DỰ TOÁN SỬA CHỮA VÀ BẢO DƯỠNG CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": "phu_luc_vi",
+      "rel_path": "templates/phu_luc_vi_dinh_muc_du_toan_sua_chua_va_bao_duong_cong_trinh.md",
+      "sha256": "df806494c49d6c8284adc7f43df65dcff38b2d144f49c1e43018824c5c21e756",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-6"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vii_dinh_muc_su_dung_vat_lieu_xay_dung",
+      "code": "Phụ lục VII",
+      "title": "ĐỊNH MỨC SỬ DỤNG VẬT LIỆU XÂY DỰNG",
+      "appendix_id": "phu_luc_vii",
+      "rel_path": "templates/phu_luc_vii_dinh_muc_su_dung_vat_lieu_xay_dung.md",
+      "sha256": "8001578e6ba5c16898c104366c3b163c4fb2b4d1e2ed267a71484a82b75e08bb",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-7"
+      ]
+    },
+    {
+      "template_id": "phu_luc_viii_dinh_muc_chi_phi_quan_ly_du_an_va_tu_van_xay_dung",
+      "code": "Phụ lục VIII",
+      "title": "ĐỊNH MỨC CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG",
+      "appendix_id": "phu_luc_viii",
+      "rel_path": "templates/phu_luc_viii_dinh_muc_chi_phi_quan_ly_du_an_va_tu_van_xay_dung.md",
+      "sha256": "17cc5958e443a062ceb5b8deccd601137163a24e747e7ca472e0ab033eb385d4",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-1-khoan-8"
+      ]
+    }
+  ]
+}

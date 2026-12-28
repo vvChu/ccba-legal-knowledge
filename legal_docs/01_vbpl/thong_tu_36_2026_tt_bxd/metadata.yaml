@@ -19,7 +19,7 @@ legal_basis:
 - doc_id: nghị_định_số_206_2026_nđ_cp_quy_định_chi_tiết_về_q
   title: Nghị định số 206/2026/NĐ-CP quy định chi tiết về quản lý chi phí đầu tư xây
     dựng
-replaces: &id001
+replaces:
 - 11/2021/TT-BXD
 - 14/2023/TT-BXD
 - 60/2025/TT-BXD
@@ -30,6 +30,7 @@ source_assets:
     sha256: 6ef24aa5112ab267fbad9c66f5b17fbc7c8b7c9015ae370f71864d327febd20c
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_36_2026_tt_bxd/thong_tu_36_2026_tt_bxd.pdf
     status: verified
+    origin: born_digital_vector_pdf
   docx:
     sha256: 89df583067507576e3a192adcad16b2262374a1de9ce0f5eb99fbd3331419e7d
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_36_2026_tt_bxd/thong_tu_36_2026_tt_bxd.docx
@@ -37,7 +38,12 @@ source_assets:
 source_url: https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Thong-tu-36-2026-TT-BXD-quan-ly-chi-phi-dau-tu-xay-dung-712408.aspx
 relations:
   guided_by: nghi_dinh_206_2026_nd_cp
-  replaces: *id001
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-05T01:30:13.506554+00:00'
+  replaces:
+  - 11/2021/TT-BXD
+  - 14/2023/TT-BXD
+  - 60/2025/TT-BXD
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:45:58.579420+00:00'
+okf_version: '2.5'
+pdf_origin: born_digital_vector_pdf

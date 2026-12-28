@@ -1,79 +1,269 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_13_2018_bxd",
   "total_tables": 9,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Quy định đối với khoảng cách phòng cháy chữa cháy đối với khu đất lưu giữ ô-tô vận chuyển nhiên liệu và chất bôi trơn",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Quy định đối với khoảng cách phòng cháy chữa cháy đối với khu đất lưu giữ ô-tô vận chuyển nhiên liệu và chất bôi trơn",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 4,
+      "headers": [
+        "Tổng dung tích các chất lỏng dễ cháy, $m^{3}$",
+        "Khoảng cách từ gara ô-tô tới nhà và công trình và khoảng cách giữa các gara ô-tô, m — Nhà và bậc chịu lửa — I, II",
+        "Khoảng cách từ gara ô-tô tới nhà và công trình và khoảng cách giữa các gara ô-tô, m — Nhà và bậc chịu lửa — III",
+        "Khoảng cách từ gara ô-tô tới nhà và công trình và khoảng cách giữa các gara ô-tô, m — Nhà và bậc chịu lửa — IV, V"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-2-1-9"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Quy định về bố trí khoang đệm ngăn cháy trong gara ô-tô dạng kín",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Quy định về bố trí khoang đệm ngăn cháy trong gara ô-tô dạng kín",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 4,
+      "headers": [
+        "Loại gara ô-tô",
+        "Giới hạn chịu lửa của các kết cấu bao che (các vách ngăn cháy), phút, không nhỏ hơn — Tường",
+        "Giới hạn chịu lửa của các kết cấu bao che (các vách ngăn cháy), phút, không nhỏ hơn — Cổng",
+        "Yêu cầu bố trí khoang đệm"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-2-2-1-12"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Khoảng cách đến lối thoát hiểm",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Khoảng cách đến lối thoát hiểm",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Loại gara ô-tô",
+        "Khoảng cách đến lối thoát hiểm gần nhất, khi bố trí chỗ lưu giữ xe (m) — Giữa các lối thoát hiểm",
+        "Khoảng cách đến lối thoát hiểm gần nhất, khi bố trí chỗ lưu giữ xe (m) — Tại phần cụt của gian phòng"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-2-2-1-14"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Diện tích khoang cháy và số tầng lớn nhất cho phép của gara ô-tô ngầm chứa xe con",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Diện tích khoang cháy và số tầng lớn nhất cho phép của gara ô-tô ngầm chứa xe con",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 4,
+      "headers": [
+        "Bậc chịu lửa của nhà (công trình)",
+        "Cấp nguy hiểm cháy kết cấu của nhà<br>(công trình)",
+        "Số tầng ngầm tối đa cho phép",
+        "Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy, $m^{2}$"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "muc-2-2-2"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Diện tích khoang cháy và số tầng lớn nhất cho phép của gara ô-tô dạng kín trên mặt đất chứa xe con",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Diện tích khoang cháy và số tầng lớn nhất cho phép của gara ô-tô dạng kín trên mặt đất chứa xe con",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 5,
+      "headers": [
+        "Bậc chịu lửa của nhà (công trình)",
+        "Cấp nguy hiểm cháy kết cấu của nhà (công trình)",
+        "Số tầng tối đa cho phép",
+        "Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy, $m^{2}$ — Nhà một tầng",
+        "Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy, $m^{2}$ — Nhà nhiều tầng"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "muc-2-2-3-1"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6 - Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6 - Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 5,
+      "headers": [
+        "Bậc chịu lửa của nhà (công trình)",
+        "Cấp nguy hiểm cháy kết cấu của nhà (công trình)",
+        "Số tầng tối đa cho phép",
+        "Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy, m2 — Nhà một tầng",
+        "Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy, m2 — Nhà nhiều tầng"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "muc-2-2-4-1"
+      ]
     },
     {
       "table_id": "bang_07",
+      "file_stem": "bang_07",
       "table_number": "7",
-      "title": "Bảng 7 - Lưu lượng nước cho chữa cháy ngoài nhà đối với gara ô-tô trên mặt đất dạng kín hoặc hở",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_07.csv",
-      "json_file": "tables/json/bang_07.json"
+      "title": "Bảng 7 - Lưu lượng nước cho chữa cháy ngoài nhà đối với gara ô-tô trên mặt đất dạng kín hoặc hở",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 6,
+      "headers": [
+        "Bậc chịu lửa của nhà",
+        "Cấp nguy hiểm cháy kết cấu của nhà",
+        "Lượng nước tiêu thụ cho việc chữa cháy bên ngoài gara ô-tô cho một đám cháy, l/s, với khối tích của nhà (khoang cháy), nghìn $m^{3}$ — Tới 5",
+        "Lượng nước tiêu thụ cho việc chữa cháy bên ngoài gara ô-tô cho một đám cháy, l/s, với khối tích của nhà (khoang cháy), nghìn $m^{3}$ — Cao hơn 5 đến 20",
+        "Lượng nước tiêu thụ cho việc chữa cháy bên ngoài gara ô-tô cho một đám cháy, l/s, với khối tích của nhà (khoang cháy), nghìn $m^{3}$ — Cao hơn 20 đến 50",
+        "Lượng nước tiêu thụ cho việc chữa cháy bên ngoài gara ô-tô cho một đám cháy, l/s, với khối tích của nhà (khoang cháy), nghìn $m^{3}$ — Cao hơn 50"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-07",
+        "muc-2-3-2-5"
+      ]
     },
     {
       "table_id": "bang_08",
+      "file_stem": "bang_08",
       "table_number": "8",
-      "title": "Bảng 8 - Loại và các đặc trưng của hệ thống báo cháy",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_08.csv",
-      "json_file": "tables/json/bang_08.json"
+      "title": "Bảng 8 - Loại và các đặc trưng của hệ thống báo cháy",
+      "title_source": "caption",
+      "rows_count": 14,
+      "columns_count": 7,
+      "headers": [
+        "TT",
+        "Đặc trưng của các hệ thống báo cháy",
+        "Loại của hệ thống báo cháy — 1",
+        "Loại của hệ thống báo cháy — 2",
+        "Loại của hệ thống báo cháy — 3",
+        "Loại của hệ thống báo cháy — 4",
+        "Loại của hệ thống báo cháy — 5"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "muc-2-3-5-5"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
-      "title": "Bảng A.1 - Quy định về khoảng cách đến các lối xe ra vào của gara ô-tô ngầm",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
+      "title": "Bảng A.1 - Quy định về khoảng cách đến các lối xe ra vào của gara ô-tô ngầm",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 7,
+      "headers": [
+        "Nhà (công trình)",
+        "Khoảng cách, m — từ các gara ô-tô và bãi xe hở có sức chứa — Từ 10 chỗ trở xuống",
+        "Khoảng cách, m — từ các gara ô-tô và bãi xe hở có sức chứa — 11 đến 50 chỗ",
+        "Khoảng cách, m — từ các gara ô-tô và bãi xe hở có sức chứa — 51 đến 100 chỗ",
+        "Khoảng cách, m — từ các gara ô-tô và bãi xe hở có sức chứa — 101 đến 300 chỗ",
+        "Khoảng cách, m — từ các trạm phục vụ kỹ thuật có sức chứa — Từ 10 chỗ trở xuống",
+        "Khoảng cách, m — từ các trạm phục vụ kỹ thuật có sức chứa — 11 đến 30 chỗ"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 8,
+      "footnotes": [
+        "Chú dẫn: * Được xác định theo thỏa thuận với các cơ quan quản lý nhà nước về vệ sinh dịch tễ;",
+        "** Đối với các gara ô-tô có bậc chịu lửa bậc III - V, thì các khoảng cách lấy không nhỏ hơn 12 m.",
+        "CHÚ THÍCH 1: Khoảng cách được tính từ các cửa sổ của nhà ở, nhà công cộng và từ các đường ranh giới khu đất của các trường học, nhà trẻ và cơ quan y tế đến tường của các gara ô-tô hoặc đường ranh giới của bãi xe hở.",
+        "CHÚ THÍCH 2: Khoảng cách từ các khối nhà ở tới các bãi xe hở có sức chứa từ 101 đến 300 xe đặt theo chiều dọc nhà lấy không nhỏ hơn 50 m.",
+        "CHÚ THÍCH 3: Đối với các gara ô-tô có bậc chịu lửa bậc I - II thì các khoảng cách nêu trong Bảng A.1, được phép giảm xuống 25% khi trong các gara ô-tô không có các cửa sổ mở được hoặc khi các lối vào của gara ô-tô ở phía các nhà ở, nhà công cộng.",
+        "CHÚ THÍCH 4: Các gara ô-tô và các bãi xe hở để lưu giữ xe con có sức chứa hơn 300 xe và các trạm phục vụ kỹ thuật có sức chứa hơn 30 chỗ phải bố trí ngoài các vùng dân cư trên khoảng cách không nhỏ hơn 50 m cách các nhà ở.",
+        "CHÚ THÍCH 5: Đối với các gara ô-tô có sức chứa lớn hơn 10 xe nêu trong Bảng A.1, thì các khoảng cách cho phép lấy theo nội suy.",
+        "CHÚ THÍCH 6: Trong các gara ô-tô một tầng dạng ngăn thuộc sở hữu của công dân, cho phép có các đường chạy đà."
+      ],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-a-1",
+        "muc-a-2"
+      ]
     }
   ]
 }

@@ -39,7 +39,8 @@ raw_scan_pdf: legal_docs/03_tcvn/tcvn_14496_2025/sources/tcvn_14496_2025_raw_sca
 url: https://thuvienphapluat.vn/TCVN/Linh-vuc-khac/TCVN-14496-2025-He-thong-chua-chay-tu-dong-bang-nuoc-cho-nha-kho-922039.aspx
 cong_bao_date: null
 pdf_tier: 3
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-11-22T03:33:57.966178+00:00'
+extracted_at: '2026-12-28T05:47:00.013814+00:00'
+okf_version: '2.5'

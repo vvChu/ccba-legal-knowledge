@@ -1,18 +1,56 @@
-# Gói Tri Thức Quy Chuẩn / Tiêu Chuẩn OKF v2.2: qcvn_02_2022_bxd
+# Bản Đồ Định Vị Gói Tri Thức OKF v2.5 Universal: QCVN 02:2022/BXD
 
 > [!NOTE]
-> **Tài liệu:** qcvn_02_2022_bxd
-> **Cơ quan ban hành:** Bộ Khoa học và Công nghệ (Tổng cục Tiêu chuẩn Đo lường Chất lượng).
-> **Hiệu lực:** 2021-12-31.
-> **Mỏ neo PDF Công báo:** [qcvn_02_2022_bxd.pdf](./sources/qcvn_02_2022_bxd.pdf) *(SHA-256: `verified`)*.
+> **Văn bản:** QCVN 02:2022/BXD - Quy chuẩn kỹ thuật quốc gia về số liệu điều kiện tự nhiên dùng trong xây dựng
+> **Cơ quan ban hành:** Bộ Xây dựng (Người ký: Bộ trưởng Bộ Xây dựng).
+> **Hiệu lực:** 2023-03-26 (`status: active`).
+> **Mỏ neo PDF Số hóa Vector gốc (`born_digital_vector_pdf`):** [qcvn_02_2022_bxd.pdf](./sources/qcvn_02_2022_bxd.pdf) *(SHA-256: `0375f3b798e01dfde379710648c8024edc71b5718ec5ee4f0e405764620c7a7d`)*. 
 
 ---
 
-## 📑 Danh Mục Thành Phần Gói Tri Thức (OKF v2.2 Bundle)
+## 1. Thành Phần Giao Diện Agent (OKF v2.5 Universal Compartments)
 
-- [Toàn văn Quy chuẩn (Markdown OKF v2.2)](./qcvn_02_2022_bxd.md) — Thân văn bản quy phạm thuần khiết có gắn thẻ neo `#muc-X`.
-- [Metadata Pháp lý & Đồ thị (YAML)](./metadata.yaml) — Đặc tả thuộc tính văn bản.
-- [Cây Cú Pháp Điều Khoản (AST Clauses JSON)](./clauses.json) — 119 nodes điều khoản phục vụ AI QC & RAG.
-- [Bộ Đánh Giá Độ Chính Xác (QA Benchmark)](./qa_benchmark.json) — 119 cặp câu hỏi - câu trả lời đối soát.
-- [Bảng Tra Cứu Số Hóa (Tables Directory)](./tables/) — 49 Bảng tra cứu số học (CSV + JSON).
-- [Hệ Thống Phụ Lục Quy Chuẩn (Annexes Directory)](./annexes/) — 02 Phụ lục kỹ thuật quy phạm (Phụ lục A, Phụ lục B).
+- [Toàn văn Quy phạm](./qcvn_02_2022_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
+- [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `120` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `120` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `49` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `2` phụ lục quy phạm độc lập.
+
+## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
+
+- [1.1  Phạm vi điều chỉnh](./qcvn_02_2022_bxd.md#muc-1-1) `[L184–L185]` *(tr. 6)*
+- [1.1.1  Quy chuẩn kỹ thuật này quy định các số liệu điều kiện tự nhiên áp dụng trong việc lập, thẩm định, ](./qcvn_02_2022_bxd.md#muc-1-1-1) `[L188–L189]` *(tr. 12)*
+- [1.1.2  Trong một số trường hợp riêng biệt, cho phép sử dụng số liệu gió, động đất và các số liệu điều kiệ](./qcvn_02_2022_bxd.md#muc-1-1-2) `[L192–L193]` *(tr. 12)*
+- [1.2  Đối tượng áp dụng](./qcvn_02_2022_bxd.md#muc-1-2) `[L196–L200]` *(tr. 12)*
+- [1.3  Giải thích từ ngữ](./qcvn_02_2022_bxd.md#muc-1-3) `[L203–L207]` *(tr. 12)*
+- [1.3.1  Áp thấp nhiệt đới](./qcvn_02_2022_bxd.md#muc-1-3-1) `[L210–L214]` *(tr. 12)*
+- [1.3.2  Bão](./qcvn_02_2022_bxd.md#muc-1-3-2) `[L217–L221]`
+- [1.3.3  Chấn tâm](./qcvn_02_2022_bxd.md#muc-1-3-3) `[L224–L228]`
+- [1.3.4  Chấn tiêu](./qcvn_02_2022_bxd.md#muc-1-3-4) `[L231–L235]`
+- [1.3.5  Cường độ chấn động trên bề mặt (ký hiệu I)](./qcvn_02_2022_bxd.md#muc-1-3-5) `[L238–L242]` *(tr. 13)*
+- [1.3.6  Dông](./qcvn_02_2022_bxd.md#muc-1-3-6) `[L245–L249]`
+- [1.3.7  Động đất](./qcvn_02_2022_bxd.md#muc-1-3-7) `[L252–L256]`
+- [1.3.8  Độ lớn động đất (ký hiệu là M)](./qcvn_02_2022_bxd.md#muc-1-3-8) `[L259–L263]` *(tr. 13)*
+- [1.3.9  Độ muối khí quyển](./qcvn_02_2022_bxd.md#muc-1-3-9) `[L266–L270]` *(tr. 13)*
+- [1.3.10  Lốc](./qcvn_02_2022_bxd.md#muc-1-3-10) `[L273–L277]`
+- [1.3.11  Lũ](./qcvn_02_2022_bxd.md#muc-1-3-11) `[L280–L293]`
+- *(… và 102 điều/mục khác trong `clauses.json`)*
+
+## 3. Bảng Tra Cứu Trọng Tâm (`49` bảng)
+
+- [`bang_01`](./tables/csv/bang_01.csv): Bang 01
+- [`bang_02`](./tables/csv/bang_02.csv): Bang 02
+- [`bang_03`](./tables/csv/bang_03.csv): Bang 03
+- [`bang_04`](./tables/csv/bang_04.csv): Bang 04
+- [`bang_05`](./tables/csv/bang_05.csv): Bang 05
+- [`bang_06`](./tables/csv/bang_06.csv): Bang 06
+- [`bang_07`](./tables/csv/bang_07.csv): Bang 07
+- [`bang_08`](./tables/csv/bang_08.csv): Bang 08
+- [`bang_09`](./tables/csv/bang_09.csv): Bang 09
+- [`bang_10`](./tables/csv/bang_10.csv): Bang 10
+- *(Xem đầy đủ `49` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
+
+## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
+
+- **Thay thế / Bãi bỏ:** `QCVN 02:2009/BXD`

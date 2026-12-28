@@ -49,9 +49,10 @@ relations:
     pdf_sha256: 4863c9fa9cc07c9379c1e33c5c1b4981a4fea2de773cbe0edc96a6f65eb7055b
     cong_bao_number: 373/2026
     pdf_status: verified
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-09-07T15:00:00+07:00'
+extracted_at: '2026-12-28T05:46:36.864448+00:00'
 pdf_origin: docx_vector_rendered
 raw_scan_pdf: sources/qcvn_04_2021_bxd_raw_scan.pdf
+okf_version: '2.5'

@@ -1,78 +1,66 @@
 {
   "table_id": "bang_31",
-  "title": "Bảng 31",
-  "rows_count": 10,
-  "columns_count": 5,
+  "table_number": "31",
+  "title": "Bảng 31 (PHỤ LỤC IV)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 5,
+  "columns_count": 9,
   "headers": [
-    "STTSTTSTT",
-    "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ",
-    "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH",
-    "GIÁ TRỊGIÁGIÁ  TRỊTRỊ",
-    "KÝ HIỆUKÝKÝ  HIỆUHIỆU"
+    "STT",
+    "Loại vật liệu",
+    "Đơn vị tính",
+    "Giá vật liệu đến công trình — Giá tại nguồn cung cấp",
+    "Giá vật liệu đến công trình — Chi phí vận chuyển đến công trình (nếu có)",
+    "Giá vật liệu đến công trình — Chi phí bốc xếp (nếu có)",
+    "Chi phí vận chuyển nội bộ công trình (nếu có)",
+    "Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có)",
+    "Giá vật liệu đến hiện trường công trình"
   ],
   "records": [
     {
-      "STTSTTSTT": "III",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí trực tiếpChi phí trực tiếpChi phí trực tiếp",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "TTT"
+      "STT": "[1]",
+      "Loại vật liệu": "[2]",
+      "Đơn vị tính": "[3]",
+      "Giá vật liệu đến công trình — Giá tại nguồn cung cấp": "[4]",
+      "Giá vật liệu đến công trình — Chi phí vận chuyển đến công trình (nếu có)": "[5]",
+      "Giá vật liệu đến công trình — Chi phí bốc xếp (nếu có)": "[6]",
+      "Chi phí vận chuyển nội bộ công trình (nếu có)": "[7]",
+      "Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có)": "[8]",
+      "Giá vật liệu đến hiện trường công trình": "[9] = [4]+[5]+[6] + [7]+[8]"
     },
     {
-      "STTSTTSTT": "IIIIII",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí gián tiếpChi phí gián tiếpChi phí gián tiếp",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "C + TTC + TTC + TT",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTGTGT"
+      "STT": "1",
+      "Loại vật liệu": "",
+      "Đơn vị tính": "",
+      "Giá vật liệu đến công trình — Giá tại nguồn cung cấp": "",
+      "Giá vật liệu đến công trình — Chi phí vận chuyển đến công trình (nếu có)": "",
+      "Giá vật liệu đến công trình — Chi phí bốc xếp (nếu có)": "",
+      "Chi phí vận chuyển nội bộ công trình (nếu có)": "",
+      "Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có)": "",
+      "Giá vật liệu đến hiện trường công trình": ""
     },
     {
-      "STTSTTSTT": "111",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí chungChi phí chungChi phí chung",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "T × Tỷ lệ × 50%T × Tỷ lệ × 50%T × Tỷ lệ × 50%",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "CCC"
+      "STT": "2",
+      "Loại vật liệu": "",
+      "Đơn vị tính": "",
+      "Giá vật liệu đến công trình — Giá tại nguồn cung cấp": "",
+      "Giá vật liệu đến công trình — Chi phí vận chuyển đến công trình (nếu có)": "",
+      "Giá vật liệu đến công trình — Chi phí bốc xếp (nếu có)": "",
+      "Chi phí vận chuyển nội bộ công trình (nếu có)": "",
+      "Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có)": "",
+      "Giá vật liệu đến hiện trường công trình": ""
     },
     {
-      "STTSTTSTT": "222",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí một số công việc không xác định được khối lượng từ thiết kếChi phí một số công việc không xác định được khối lượng từ thiết kếChi phí một số công việc không xác định được khối lượng từ thiết kế",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "T × Tỷ lệ × 50%T × Tỷ lệ × 50%T × Tỷ lệ × 50%",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "TTTTTT"
-    },
-    {
-      "STTSTTSTT": "IIIIIIIII",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "(T + GT) × Tỷ lệ × 50%(T + GT) × Tỷ lệ × 50%(T + GT) × Tỷ lệ × 50%",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "TLTLTL"
-    },
-    {
-      "STTSTTSTT": "",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí xây dựng trước thuếChi phí xây dựng trước thuếChi phí xây dựng trước thuế",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "(T + GT + TL)(T + GT + TL)(T + GT + TL)",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GXDTTGGXDTTXDTT"
-    },
-    {
-      "STTSTTSTT": "IVIVIV",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Thuế giá trị gia tăngThuế giá trị gia tăngThuế giá trị gia tăng",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "GXDTT x TGTGTGGXDTTXDTT  x Tx TGTGTGTGT",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTGTGTGTGTGT"
-    },
-    {
-      "STTSTTSTT": "",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "CHI PHÍ XÂY DỰNG SAU THUẾCHI PHÍ XÂY DỰNG SAUCHI PHÍ XÂY DỰNG SAU  THUẾTHUẾ",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "GXDTT + GTGTGGXDTTXDTT  + G+ GTGTTGT",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": ""
-    },
-    {
-      "STTSTTSTT": "VVV",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí nhà tạm để ở và điều hành thi côngChi phí nhà tạm để ở và Chi phí nhà tạm để ở và điềuđiều  hành thi cônghành thi công",
-      "CÁCH TÍNHCÁCH TÍNHCÁCH TÍNH": "GXDTT x Tỷ lệ x TGTGTGGXDTTXDTT  x Tỷ lệ x Tx Tỷ lệ x TGTGTGTGT",
-      "GIÁ TRỊGIÁGIÁ  TRỊTRỊ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "LTLTLT"
+      "STT": "...",
+      "Loại vật liệu": "",
+      "Đơn vị tính": "",
+      "Giá vật liệu đến công trình — Giá tại nguồn cung cấp": "",
+      "Giá vật liệu đến công trình — Chi phí vận chuyển đến công trình (nếu có)": "",
+      "Giá vật liệu đến công trình — Chi phí bốc xếp (nếu có)": "",
+      "Chi phí vận chuyển nội bộ công trình (nếu có)": "",
+      "Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có)": "",
+      "Giá vật liệu đến hiện trường công trình": ""
     }
   ],
   "footnotes": []

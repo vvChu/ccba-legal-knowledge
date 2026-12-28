@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_10_2025_bca",
+  "total_templates": 1,
+  "templates": [
+    {
+      "template_id": "bieu_mau_hanh_chinh_qcvn_10_2025_bca_quy",
+      "code": "bieu_mau_hanh_chinh_qcvn_10_2025_bca_quy",
+      "title": "Biểu mẫu Hành chính — QCVN 10:2025/BCA Quy chuẩn kỹ thuật quốc gia QCVN 10:2025/BCA về trang bị, bố trí phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho n",
+      "appendix_id": null,
+      "rel_path": "templates/bieu_mau_hanh_chinh_qcvn_10_2025_bca_quy.md",
+      "sha256": "8a8228f8d7716406f38a3abb2880f8c0d2c8b6b46530a078698640fc8f15ee2c",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

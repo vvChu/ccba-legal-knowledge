@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 210/2026/NĐ-CP về Hợp đồng xây dựng
 description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng
@@ -22,8 +22,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_210_2026_nd_cp.pdf
-  sha256: b60801b38a87cd6dfe0a3f680999aa1f7ca3d48306f86825c9e2765ff993d598
+  sha256: 5668eef549d08dcb1955c209581bfda0092029d4657bef95e51b85959485b3d9
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by

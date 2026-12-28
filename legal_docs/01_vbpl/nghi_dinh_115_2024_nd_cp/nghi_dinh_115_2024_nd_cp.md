@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Văn bản quy phạm pháp luật NGHI_DINH_115_2024_ND_CP
 description: Văn bản quy phạm pháp luật NGHI_DINH_115_2024_ND_CP
@@ -19,8 +19,9 @@ effective_date: '2026-09-26'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_115_2024_nd_cp.pdf
-  sha256: UNVERIFIED
+  sha256: ed1fc87cb35b04c515ce65b79b69c4736b7a9cac959c6666a733d18dd4f4de6d
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_vector_pdf
 ---
 
 Chương I

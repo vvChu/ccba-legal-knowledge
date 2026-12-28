@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02/QTDA - Văn bản đề nghị quyết toán hợp đồng"
-document: "193/2026/NĐ-CP"
-form_number: "Mẫu số 02/QTDA"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 02/QTDA - Mẫu số 02/QTDA - Văn bản đề nghị quyết toán hợp đồng
+document: 193/2026/NĐ-CP
+form_number: Mẫu số 02/QTDA
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu Số 02/QTDA - Văn Bản Đề Nghị Quyết Toán Hợp Đồng
+# Mẫu số 02/QTDA — Mẫu số 02/QTDA - Văn bản đề nghị quyết toán hợp đồng
 *(Kèm theo Nghị định số 193/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*
-
 ---
 
 Mẫu số 02/QTDA

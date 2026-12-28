@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 40/2026/TT-BXD hướng dẫn xác định chi phí bảo trì công trình xây dựng
 description: Tài liệu Thông tư quy định chính quy trong hệ thống tri thức xây dựng
@@ -24,6 +24,7 @@ pdf_anchor:
   path: ./sources/thong_tu_40_2026_tt_bxd.pdf
   sha256: 5f0cceab8d62dae9d46bb333eeb3ea227129e029d1bbf971304714ee62702fcf
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 relations:
 - target_id: nghi_dinh_207_2026_nd_cp
   relation_type: guided_by
@@ -162,7 +163,7 @@ artifacts:
 > [!TIP]
 > Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_i_tổng_hợp_chi_phí_bảo_trì_công_trình_xây_.md)**
-- 📄 **[Phụ lục II: DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH](./templates/phu_luc_ii_dự_toán_chi_phí_bảo_dưỡng_công_trình.md)**
-- 📄 **[Phụ lục III: DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_iii_dự_toán_chi_phí_sửa_chữa_công_trình_xây_.md)**
-- 📄 **[Phụ lục IV: CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH](./templates/phu_luc_iv_chi_phí_quản_lý_của_chủ_sở_hữu_chủ_sử_dụ.md)**
+- 📄 **[Phụ lục I: TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_i_tong_hop_chi_phi_bao_tri_cong_trinh_xay_dung.md)**
+- 📄 **[Phụ lục II: DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH](./templates/phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh.md)**
+- 📄 **[Phụ lục III: DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung.md)**
+- 📄 **[Phụ lục IV: CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH](./templates/phu_luc_iv_chi_phi_quan_ly_cua_chu_so_huu_chu_su_dung.md)**

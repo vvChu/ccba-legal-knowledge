@@ -1,319 +1,1010 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_4470_2012",
   "total_tables": 39,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Quy mô tối thiểu và chỉ tiêu diện tích đất xây dựng bệnh viện",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Quy mô tối thiểu và chỉ tiêu diện tích đất xây dựng bệnh viện",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Số giường bệnh<br>giường",
+        "Diện tích sàn xây dựng bình quân<br>$m^{2}$/giường bệnh",
+        "Diện tích đất<br>ha"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-5-1-4"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Khoảng cách ly vệ sinh, an toàn giữa nhà và công trình đối với nhà bệnh nhân",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Khoảng cách ly vệ sinh, an toàn giữa nhà và công trình đối với nhà bệnh nhân",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Loại nhà / công trình",
+        "Khoảng cách ly vệ sinh nhỏ nhất<br>(m)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-5-2-6"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Số lượng chỗ khám bệnh tối thiểu",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Số lượng chỗ khám bệnh tối thiểu",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 4,
+      "headers": [
+        "Chuyên khoa",
+        "Số chỗ khám bệnh tối thiểu<br>(chỗ)",
+        "Tỷ lệ<br>(%)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 7,
+      "pdf_page_end": 8,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-6-2-2"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Diện tích các phòng trong Khoa Khám bệnh đa khoa và điều trị ngoại trú",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Diện tích các phòng trong Khoa Khám bệnh đa khoa và điều trị ngoại trú",
+      "title_source": "caption",
+      "rows_count": 66,
+      "columns_count": 2,
+      "headers": [
+        "Tẻn khoa, phòng",
+        "Diện tích"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 8,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "muc-6-2-7"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Cơ cấu tỷ lệ giường lưu tối thiểu của các chuyên khoa",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Cơ cấu tỷ lệ giường lưu tối thiểu của các chuyên khoa",
+      "title_source": "caption",
+      "rows_count": 21,
+      "columns_count": 3,
+      "headers": [
+        "Tên khoa",
+        "Số giường<br>(giường)",
+        "Tỷ lệ<br>(%)"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "muc-6-3-1-3"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6 - Diện tích phòng bệnh nhân trong Khu Điều trị nội trú",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6 - Diện tích phòng bệnh nhân trong Khu Điều trị nội trú",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "muc-6-3-1-5",
+        "muc-6-3-3-4"
+      ]
     },
     {
       "table_id": "bang_07",
+      "file_stem": "bang_07",
       "table_number": "7",
-      "title": "Bảng 7 - Diện tích các phòng phục vụ sinh hoạt của bệnh nhân Khu Điều trị nội trú",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_07.csv",
-      "json_file": "tables/json/bang_07.json"
+      "title": "Bảng 7 - Diện tích các phòng phục vụ sinh hoạt của bệnh nhân Khu Điều trị nội trú",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Diện tích",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": [
+        "bang-bang-07",
+        "muc-6-3-1-7"
+      ]
     },
     {
       "table_id": "bang_08",
+      "file_stem": "bang_08",
       "table_number": "8",
-      "title": "Bảng 8 - Diện tích các phòng trong đơn nguyên điều trị nội trú",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_08.csv",
-      "json_file": "tables/json/bang_08.json"
+      "title": "Bảng 8 - Diện tích các phòng trong đơn nguyên điều trị nội trú",
+      "title_source": "caption",
+      "rows_count": 21,
+      "columns_count": 4,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$/phòng)",
+        "Ghi chú",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 11,
+      "pdf_page_end": 13,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "muc-6-3-1-8",
+        "muc-6-3-2-5",
+        "muc-6-3-5-2"
+      ]
     },
     {
       "table_id": "bang_09",
+      "file_stem": "bang_09",
       "table_number": "9",
-      "title": "Bảng 9 - Diện tích tối thiểu các phòng trong bộ phận đỡ đẻ của khoa Phụ sản",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_09.csv",
-      "json_file": "tables/json/bang_09.json"
+      "title": "Bảng 9 - Diện tích tối thiểu các phòng trong bộ phận đỡ đẻ của khoa Phụ sản",
+      "title_source": "caption",
+      "rows_count": 18,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Diện tích tối thiểu",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 13,
+      "pdf_page_end": 14,
+      "referenced_by_clauses": [
+        "bang-bang-09",
+        "muc-6-3-6-2"
+      ]
     },
     {
       "table_id": "bang_10",
+      "file_stem": "bang_10",
       "table_number": "10",
-      "title": "Bảng 10 - Diện tích tối thiểu các phòng trong đơn nguyên điều trị phụ khoa",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_10.csv",
-      "json_file": "tables/json/bang_10.json"
+      "title": "Bảng 10 - Diện tích tối thiểu các phòng trong đơn nguyên điều trị phụ khoa",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Diện tích tối thiểu",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_10.csv",
+      "json_path": "tables/json/bang_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
+      "referenced_by_clauses": [
+        "bang-bang-10",
+        "muc-6-3-6-5"
+      ]
     },
     {
       "table_id": "bang_11",
+      "file_stem": "bang_11",
       "table_number": "11",
-      "title": "Bảng 11 - Diện tích tối thiểu các phòng phục vụ sinh hoạt của khoa Nhi",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_11.csv",
-      "json_file": "tables/json/bang_11.json"
+      "title": "Bảng 11 - Diện tích tối thiểu các phòng phục vụ sinh hoạt của khoa Nhi",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Chỉ tiêu diện tích ($m^{2}$/phòng) — Cho trẻ sơ sinh",
+        "Chỉ tiêu diện tích ($m^{2}$/phòng) — Cho trẻ nhỏ"
+      ],
+      "csv_path": "tables/csv/bang_11.csv",
+      "json_path": "tables/json/bang_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 14,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "bang-bang-11",
+        "muc-6-3-7-2"
+      ]
     },
     {
       "table_id": "bang_12",
+      "file_stem": "bang_12",
       "table_number": "12",
-      "title": "Bảng 12 - Diện tích tối thiểu các phòng dành cho trẻ sơ sinh",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_12.csv",
-      "json_file": "tables/json/bang_12.json"
+      "title": "Bảng 12 - Diện tích tối thiểu các phòng dành cho trẻ sơ sinh",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Diện tích",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_12.csv",
+      "json_path": "tables/json/bang_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "bang-bang-12",
+        "muc-6-3-7-3"
+      ]
     },
     {
       "table_id": "bang_13",
+      "file_stem": "bang_13",
       "table_number": "13",
-      "title": "Bảng 13 - Diện tích các phòng điều trị trong khoa Mắt",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_13.csv",
-      "json_file": "tables/json/bang_13.json"
+      "title": "Bảng 13 - Diện tích các phòng điều trị trong khoa Mắt",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích"
+      ],
+      "csv_path": "tables/csv/bang_13.csv",
+      "json_path": "tables/json/bang_13.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "bang-bang-13",
+        "muc-6-3-8-1"
+      ]
     },
     {
       "table_id": "bang_14",
+      "file_stem": "bang_14",
       "table_number": "14",
-      "title": "Bảng 14 - Diện tích tối thiểu các phòng điều trị trong khoa Tai - Mũi - Họng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_14.csv",
-      "json_file": "tables/json/bang_14.json"
+      "title": "Bảng 14 - Diện tích tối thiểu các phòng điều trị trong khoa Tai - Mũi - Họng",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_14.csv",
+      "json_path": "tables/json/bang_14.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 15,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-14",
+        "muc-6-3-9-1"
+      ]
     },
     {
       "table_id": "bang_15",
+      "file_stem": "bang_15",
       "table_number": "15",
-      "title": "Bảng 15 - Diện tích tối thiểu các phòng điều trị trong khoa Răng - Hàm - Mặt",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_15.csv",
-      "json_file": "tables/json/bang_15.json"
+      "title": "Bảng 15 - Diện tích tối thiểu các phòng điều trị trong khoa Răng - Hàm - Mặt",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_15.csv",
+      "json_path": "tables/json/bang_15.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-15",
+        "muc-6-3-10-1"
+      ]
     },
     {
       "table_id": "bang_16",
+      "file_stem": "bang_16",
       "table_number": "16",
-      "title": "Bảng 16 - Diện tích các phòng phục vụ sinh hoạt của khoa Truyền nhiễm",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_16.csv",
-      "json_file": "tables/json/bang_16.json"
+      "title": "Bảng 16 - Diện tích các phòng phục vụ sinh hoạt của khoa Truyền nhiễm",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$/phòng)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_16.csv",
+      "json_path": "tables/json/bang_16.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-16",
+        "muc-6-3-11-2"
+      ]
     },
     {
       "table_id": "bang_17",
+      "file_stem": "bang_17",
       "table_number": "17",
-      "title": "Bảng 17 - Diện tích tối thiểu các phòng trong Khoa Cấp cứu",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_17.csv",
-      "json_file": "tables/json/bang_17.json"
+      "title": "Bảng 17 - Diện tích tối thiểu các phòng trong Khoa Cấp cứu",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 2,
+      "headers": [
+        "Tên phòng",
+        "Diện tích"
+      ],
+      "csv_path": "tables/csv/bang_17.csv",
+      "json_path": "tables/json/bang_17.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": [
+        "bang-bang-17",
+        "muc-6-3-12-5"
+      ]
     },
     {
       "table_id": "bang_18",
+      "file_stem": "bang_18",
       "table_number": "18",
-      "title": "Bảng 18 - Diện tích các phòng trong Khoa Hồi sức tích cực - chống độc",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_18.csv",
-      "json_file": "tables/json/bang_18.json"
+      "title": "Bảng 18 - Diện tích các phòng trong Khoa Hồi sức tích cực - chống độc",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Diện tích<br>($m^{2}$/phòng)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_18.csv",
+      "json_path": "tables/json/bang_18.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 18,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": [
+        "bang-bang-18",
+        "muc-6-3-13-8"
+      ]
     },
     {
       "table_id": "bang_19",
+      "file_stem": "bang_19",
       "table_number": "19",
-      "title": "Bảng 19 - Diện tích các phòng điều trị trong khoa Y học cổ truyền",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_19.csv",
-      "json_file": "tables/json/bang_19.json"
+      "title": "Bảng 19 - Diện tích các phòng điều trị trong khoa Y học cổ truyền",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_19.csv",
+      "json_path": "tables/json/bang_19.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 18,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "bang-bang-19",
+        "muc-6-3-14"
+      ]
     },
     {
       "table_id": "bang_20",
+      "file_stem": "bang_20",
       "table_number": "20",
-      "title": "Bảng 20 - Số chỗ điều trị tối thiểu trong khoa Vật lý trị liệu - phục hồi chức năng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_20.csv",
-      "json_file": "tables/json/bang_20.json"
+      "title": "Bảng 20 - Số chỗ điều trị tối thiểu trong khoa Vật lý trị liệu - phục hồi chức năng",
+      "title_source": "caption",
+      "rows_count": 14,
+      "columns_count": 2,
+      "headers": [
+        "Tên phòng",
+        "Số chỗ<br>(chỗ)"
+      ],
+      "csv_path": "tables/csv/bang_20.csv",
+      "json_path": "tables/json/bang_20.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 19,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "bang-bang-20",
+        "muc-6-3-15-1"
+      ]
     },
     {
       "table_id": "bang_21",
+      "file_stem": "bang_21",
       "table_number": "21",
-      "title": "Bảng 21 - Diện tích tối thiểu các phòng trong Khoa vật lý trị liệu - phục hồi chức năng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_21.csv",
-      "json_file": "tables/json/bang_21.json"
+      "title": "Bảng 21 - Diện tích tối thiểu các phòng trong Khoa vật lý trị liệu - phục hồi chức năng",
+      "title_source": "caption",
+      "rows_count": 25,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Diện tích tối thiểu<br>($m^{2}$/phòng)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_21.csv",
+      "json_path": "tables/json/bang_21.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 19,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": [
+        "bang-bang-21",
+        "muc-6-3-15-2"
+      ]
     },
     {
       "table_id": "bang_22",
+      "file_stem": "bang_22",
       "table_number": "22",
-      "title": "Bảng 22 - Diện tích tối thiểu các phòng trong Khoa phẫu thuật - gây mê hồi sức",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_22.csv",
-      "json_file": "tables/json/bang_22.json"
+      "title": "Bảng 22 - Diện tích tối thiểu các phòng trong Khoa phẫu thuật - gây mê hồi sức",
+      "title_source": "caption",
+      "rows_count": 27,
+      "columns_count": 2,
+      "headers": [
+        "Tên khoa, phòng",
+        "Diện tích tối thiểu<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_22.csv",
+      "json_path": "tables/json/bang_22.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 21,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": [
+        "bang-bang-22",
+        "muc-6-4-1-4"
+      ]
     },
     {
       "table_id": "bang_23",
+      "file_stem": "bang_23",
       "table_number": "23",
-      "title": "Bảng 23 - Diện tích tối thiểu các phòng trong Khu vực kỹ thuật của khoa Chẩn đoán hình ảnh",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_23.csv",
-      "json_file": "tables/json/bang_23.json"
+      "title": "Bảng 23 - Diện tích tối thiểu các phòng trong Khu vực kỹ thuật của khoa Chẩn đoán hình ảnh",
+      "title_source": "caption",
+      "rows_count": 23,
+      "columns_count": 2,
+      "headers": [
+        "Tên khoa, phòng",
+        "Diện tích"
+      ],
+      "csv_path": "tables/csv/bang_23.csv",
+      "json_path": "tables/json/bang_23.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 23,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "bang-bang-23",
+        "muc-6-4-2-8"
+      ]
     },
     {
       "table_id": "bang_24",
+      "file_stem": "bang_24",
       "table_number": "24",
-      "title": "Bảng 24 - Diện tích tối thiểu của khu vực hành chính, phụ trợ khoa Chẩn đoán hình ảnh",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_24.csv",
-      "json_file": "tables/json/bang_24.json"
+      "title": "Bảng 24 - Diện tích tối thiểu của khu vực hành chính, phụ trợ khoa Chẩn đoán hình ảnh",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 3,
+      "headers": [
+        "Đơn vị chẩn đoán hình ảnh",
+        "Diện tích<br>($m^{2}$/phòng)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_24.csv",
+      "json_path": "tables/json/bang_24.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 24,
+      "pdf_page_end": 25,
+      "referenced_by_clauses": [
+        "bang-bang-24",
+        "muc-6-4-2-13"
+      ]
     },
     {
       "table_id": "bang_25",
+      "file_stem": "bang_25",
       "table_number": "25",
-      "title": "Bảng 25 - Diện tích tối thiểu các phòng trong các khoa Xét nghiệm",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_25.csv",
-      "json_file": "tables/json/bang_25.json"
+      "title": "Bảng 25 - Diện tích tối thiểu các phòng trong các khoa Xét nghiệm",
+      "title_source": "caption",
+      "rows_count": 44,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Diện tích<br>($m^{2}$/phòng)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_25.csv",
+      "json_path": "tables/json/bang_25.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 25,
+      "pdf_page_end": 26,
+      "referenced_by_clauses": [
+        "bang-bang-25",
+        "muc-6-4-3-6"
+      ]
     },
     {
       "table_id": "bang_26",
+      "file_stem": "bang_26",
       "table_number": "26",
-      "title": "Bảng 26 - Diện tích tối thiểu các phòng trong Ngân hàng máu",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_26.csv",
-      "json_file": "tables/json/bang_26.json"
+      "title": "Bảng 26 - Diện tích tối thiểu các phòng trong Ngân hàng máu",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Diện tích<br>($m^{2}$/phòng)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_26.csv",
+      "json_path": "tables/json/bang_26.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 26,
+      "pdf_page_end": 27,
+      "referenced_by_clauses": [
+        "bang-bang-26",
+        "muc-6-4-4-4"
+      ]
     },
     {
       "table_id": "bang_27",
+      "file_stem": "bang_27",
       "table_number": "27",
-      "title": "Bảng 27 - Diện tích tối thiểu các phòng trong khoa Giải phẫu bệnh",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_27.csv",
-      "json_file": "tables/json/bang_27.json"
+      "title": "Bảng 27 - Diện tích tối thiểu các phòng trong khoa Giải phẫu bệnh",
+      "title_source": "caption",
+      "rows_count": 21,
+      "columns_count": 2,
+      "headers": [
+        "Tên khoa, phòng",
+        "Diện tích<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_27.csv",
+      "json_path": "tables/json/bang_27.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 27,
+      "pdf_page_end": 28,
+      "referenced_by_clauses": [
+        "bang-bang-27",
+        "muc-6-4-5-3"
+      ]
     },
     {
       "table_id": "bang_28",
+      "file_stem": "bang_28",
       "table_number": "28",
-      "title": "Bảng 28 - Diện tích tối thiểu các phòng trong khoa Nội soi",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_28.csv",
-      "json_file": "tables/json/bang_28.json"
+      "title": "Bảng 28 - Diện tích tối thiểu các phòng trong khoa Nội soi",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 2,
+      "headers": [
+        "Tên khoa, phòng",
+        "Diện tích tối thiểu<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_28.csv",
+      "json_path": "tables/json/bang_28.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
+      "referenced_by_clauses": [
+        "bang-bang-28",
+        "muc-6-4-7-4"
+      ]
     },
     {
       "table_id": "bang_29",
+      "file_stem": "bang_29",
       "table_number": "29",
-      "title": "Bảng 29 - Diện tích tối thiểu các phòng trong khoa Thăm dò chức năng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_29.csv",
-      "json_file": "tables/json/bang_29.json"
+      "title": "Bảng 29 - Diện tích tối thiểu các phòng trong khoa Thăm dò chức năng",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 2,
+      "headers": [
+        "Tên khoa, phòng",
+        "Diện tích<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_29.csv",
+      "json_path": "tables/json/bang_29.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 28,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": [
+        "bang-bang-29",
+        "muc-6-4-8-3"
+      ]
     },
     {
       "table_id": "bang_30",
+      "file_stem": "bang_30",
       "table_number": "30",
-      "title": "Bảng 30 - Diện tích tối thiểu các phòng trong khoa Dược",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_30.csv",
-      "json_file": "tables/json/bang_30.json"
+      "title": "Bảng 30 - Diện tích tối thiểu các phòng trong khoa Dược",
+      "title_source": "caption",
+      "rows_count": 34,
+      "columns_count": 2,
+      "headers": [
+        "Tên khoa, phòng",
+        "Diện tích tối thiểu<br>($m^{2}$/phòng)"
+      ],
+      "csv_path": "tables/csv/bang_30.csv",
+      "json_path": "tables/json/bang_30.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 29,
+      "pdf_page_end": 30,
+      "referenced_by_clauses": [
+        "bang-bang-30",
+        "muc-6-4-9"
+      ]
     },
     {
       "table_id": "bang_31",
+      "file_stem": "bang_31",
       "table_number": "31",
-      "title": "Bảng 31 - Diện tích tối thiểu các phòng trong Khoa dinh dưỡng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_31.csv",
-      "json_file": "tables/json/bang_31.json"
+      "title": "Bảng 31 - Diện tích tối thiểu các phòng trong Khoa dinh dưỡng",
+      "title_source": "caption",
+      "rows_count": 27,
+      "columns_count": 2,
+      "headers": [
+        "Tên khoa, phòng",
+        "Diện tích<br>($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_31.csv",
+      "json_path": "tables/json/bang_31.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 30,
+      "pdf_page_end": 31,
+      "referenced_by_clauses": [
+        "bang-bang-31",
+        "muc-6-4-10-2"
+      ]
     },
     {
       "table_id": "bang_32",
+      "file_stem": "bang_32",
       "table_number": "32",
-      "title": "Bảng 32 - Diện tích thiết kế bộ phận giặt là",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_32.csv",
-      "json_file": "tables/json/bang_32.json"
+      "title": "Bảng 32 - Diện tích thiết kế bộ phận giặt là",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_32.csv",
+      "json_path": "tables/json/bang_32.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 31,
+      "pdf_page_end": 31,
+      "referenced_by_clauses": [
+        "bang-bang-32",
+        "muc-6-4-11-4"
+      ]
     },
     {
       "table_id": "bang_33",
+      "file_stem": "bang_33",
       "table_number": "33",
-      "title": "Bảng 33 - Tiêu chuẩn diện tích tối thiểu theo các chức danh trong khu Hành chính quản trị",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_33.csv",
-      "json_file": "tables/json/bang_33.json"
+      "title": "Bảng 33 - Tiêu chuẩn diện tích tối thiểu theo các chức danh trong khu Hành chính quản trị",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$/người)"
+      ],
+      "csv_path": "tables/csv/bang_33.csv",
+      "json_path": "tables/json/bang_33.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 31,
+      "pdf_page_end": 32,
+      "referenced_by_clauses": [
+        "bang-bang-33",
+        "muc-6-5-2"
+      ]
     },
     {
       "table_id": "bang_34",
+      "file_stem": "bang_34",
       "table_number": "34",
-      "title": "Bảng 34 - Diện tích tối thiểu của một số phòng chức năng trong bệnh viện",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_34.csv",
-      "json_file": "tables/json/bang_34.json"
+      "title": "Bảng 34 - Diện tích tối thiểu của một số phòng chức năng trong bệnh viện",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_34.csv",
+      "json_path": "tables/json/bang_34.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 32,
+      "pdf_page_end": 32,
+      "referenced_by_clauses": [
+        "bang-bang-34",
+        "muc-6-5-3"
+      ]
     },
     {
       "table_id": "bang_35",
+      "file_stem": "bang_35",
       "table_number": "35",
-      "title": "Bảng 35 - Diện tích các gian kho và xưởng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_35.csv",
-      "json_file": "tables/json/bang_35.json"
+      "title": "Bảng 35 - Diện tích các gian kho và xưởng",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_35.csv",
+      "json_path": "tables/json/bang_35.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 32,
+      "pdf_page_end": 33,
+      "referenced_by_clauses": [
+        "bang-bang-35",
+        "muc-6-6-3"
+      ]
     },
     {
       "table_id": "bang_36",
+      "file_stem": "bang_36",
       "table_number": "36",
-      "title": "Bảng 36 - Diện tích tối thiểu các bộ phận trong khu Dịch vụ tổng hợp",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_36.csv",
-      "json_file": "tables/json/bang_36.json"
+      "title": "Bảng 36 - Diện tích tối thiểu các bộ phận trong khu Dịch vụ tổng hợp",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Diện tích<br>($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_36.csv",
+      "json_path": "tables/json/bang_36.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 33,
+      "pdf_page_end": 34,
+      "referenced_by_clauses": [
+        "bang-bang-36",
+        "muc-6-6-6"
+      ]
     },
     {
       "table_id": "bang_37",
+      "file_stem": "bang_37",
       "table_number": "37",
-      "title": "Bảng 37 - Độ rọi tối thiểu các khu vực trong bệnh viện",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_37.csv",
-      "json_file": "tables/json/bang_37.json"
+      "title": "Bảng 37 - Độ rọi tối thiểu các khu vực trong bệnh viện",
+      "title_source": "caption",
+      "rows_count": 56,
+      "columns_count": 3,
+      "headers": [
+        "Khu vực",
+        "Độ rọi tối thiểu<br>(lux)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_37.csv",
+      "json_path": "tables/json/bang_37.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 34,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": [
+        "bang-bang-37",
+        "muc-7-4-4",
+        "muc-7-4-9"
+      ]
     },
     {
       "table_id": "bang_38",
+      "file_stem": "bang_38",
       "table_number": "38",
-      "title": "Bảng 38 - Nhiệt độ, độ ẩm quy định trong Bệnh viện",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_38.csv",
-      "json_file": "tables/json/bang_38.json"
+      "title": "Bảng 38 - Nhiệt độ, độ ẩm quy định trong Bệnh viện",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 5,
+      "headers": [
+        "Khu vực",
+        "Nhiệt độ<br>(°C)",
+        "Độ ẩm<br>(%)",
+        "Số lần luân chuyển không khí/ giờ<br>(lần/giờ)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_38.csv",
+      "json_path": "tables/json/bang_38.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 37,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "bang-bang-38",
+        "muc-7-5-6"
+      ]
     },
     {
       "table_id": "bang_k_1",
+      "file_stem": "bang_k_1",
       "table_number": "K.1",
-      "title": "Bảng K.1 - Hướng mở cửa sổ các gian phòng chủ yếu trong bệnh viện",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_k_1.csv",
-      "json_file": "tables/json/bang_k_1.json"
+      "title": "Bảng K.1 - Hướng mở cửa sổ các gian phòng chủ yếu trong bệnh viện",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 4,
+      "headers": [
+        "Loại phòng",
+        "Hướng cửa sổ — Có lợi",
+        "Hướng cửa sổ — Cho phép",
+        "Hướng cửa sổ — Bất lợi"
+      ],
+      "csv_path": "tables/csv/bang_k_1.csv",
+      "json_path": "tables/json/bang_k_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-k-1"
+      ]
     }
   ]
 }

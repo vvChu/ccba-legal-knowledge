@@ -1,7 +1,6 @@
-# PHU LUC 01 THONG BAO KHAO SAT SU QUAN TAM PPP
+# Biểu mẫu: MẪU THÔNG BÁO KHẢO SÁT SỰ QUAN TÂM DỰ ÁN PPP (Webform trên Hệ thống)
 
 *(Ban hành kèm theo Thông tư số 98/2025/TT-BTC ngày 27/10/2025 của Bộ trưởng Bộ Tài chính)*
-
 ---
 
 Phụ lục I

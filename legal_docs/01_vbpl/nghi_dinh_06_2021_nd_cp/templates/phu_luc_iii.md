@@ -1,9 +1,8 @@
-# Phụ lục III: KẾ HOẠCH TỔNG HỢP VỀ AN TOÀN
+# Biểu mẫu: KẾ HOẠCH TỔNG HỢP VỀ AN TOÀN
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số III
-
 ---
 
 __PHỤ LỤC III__

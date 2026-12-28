@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 10:2024/BXD — Quy chuẩn kỹ thuật quốc gia về Xây dựng công trình đảm bảo
   tiếp cận sử dụng
@@ -21,8 +21,9 @@ effective_date: '2025-02-01'
 status: active
 pdf_anchor:
   path: ./sources/qcvn_10_2024_bxd.pdf
-  sha256: 217a148a6bdc600064c2f350d7b1cb6a996f7ed095bcba373d29125feaf37960
+  sha256: 6faaf96c921cb3de362f15a46e2c1f2802912f07591bfbefc62b52d60dd0f82f
   cong_bao_number: 06/2024/TT-BXD
+  pdf_origin: docx_vector_rendered
 relations:
   replaces: QCVN-10-2014-BXD
 artifacts:

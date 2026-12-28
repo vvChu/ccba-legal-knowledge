@@ -1,0 +1,42 @@
+{
+  "table_id": "bang_04",
+  "table_number": "04",
+  "title": "Bảng số 4 (Phần kinh phí không dùng để mua sắm;)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 6,
+  "columns_count": 3,
+  "headers": [
+    "STT",
+    "Nội dung",
+    "Giá trị"
+  ],
+  "records": [
+    {
+      "STT": "1",
+      "Nội dung": "",
+      "Giá trị": ""
+    },
+    {
+      "STT": "2",
+      "Nội dung": "",
+      "Giá trị": ""
+    },
+    {
+      "STT": "3",
+      "Nội dung": "",
+      "Giá trị": ""
+    },
+    {
+      "STT": "...",
+      "Nội dung": "",
+      "Giá trị": ""
+    },
+    {
+      "STT": "Tổng giá trị [kết chuyển sang Bảng số 5]",
+      "Nội dung": "Tổng giá trị [kết chuyển sang Bảng số 5]",
+      "Giá trị": ""
+    }
+  ],
+  "footnotes": []
+}

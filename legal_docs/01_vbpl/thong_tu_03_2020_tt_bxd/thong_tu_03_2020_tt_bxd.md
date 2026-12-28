@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Thông tư số 03/2020/TT-BXD quy định về hồ sơ thiết kế kiến trúc và mẫu chứng chỉ hành nghề kiến trúc
-description: Thông tư số 03/2020/TT-BXD quy định về hồ sơ thiết kế kiến trúc và mẫu chứng chỉ hành nghề kiến trúc
+title: Thông tư số 03/2020/TT-BXD quy định về hồ sơ thiết kế kiến trúc và mẫu chứng
+  chỉ hành nghề kiến trúc
+description: Thông tư số 03/2020/TT-BXD quy định về hồ sơ thiết kế kiến trúc và mẫu
+  chứng chỉ hành nghề kiến trúc
 tags:
 - vbpl
 - thông_tư
@@ -23,6 +25,7 @@ pdf_anchor:
   path: ./sources/thong_tu_03_2020_tt_bxd.pdf
   sha256: e60e186732095e1f89795a874d68a4be4ca381e1b649eae4c840ba54a39693b4
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 # __Chương I__

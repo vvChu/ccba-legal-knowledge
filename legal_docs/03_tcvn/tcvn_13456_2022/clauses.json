@@ -3,414 +3,905 @@
     "clause_id": "muc-1",
     "anchor": "muc-1",
     "title": "1  PHAM VI AP DUNG",
+    "breadcrumb": "TCVN 13456:2022 > 1  PHAM VI AP DUNG",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 62,
-    "line_end": 65
+    "line_start": 63,
+    "line_end": 66,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-2",
     "anchor": "muc-2",
     "title": "2  TÀI LIỆU VIỆN DẪN",
+    "breadcrumb": "TCVN 13456:2022 > 2  TÀI LIỆU VIỆN DẪN",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 68,
-    "line_end": 81
+    "line_start": 69,
+    "line_end": 82,
+    "pdf_page_start": 1,
+    "pdf_page_end": 2,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 4879:1989",
+        "TCVN 5053:1990",
+        "TCVN 7722-2",
+        "TCVN 8092:2009"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-3",
     "anchor": "muc-3",
     "title": "3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
+    "breadcrumb": "TCVN 13456:2022 > 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 84,
-    "line_end": 103
+    "line_start": 85,
+    "line_end": 104,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-3-4",
     "anchor": "muc-3-4",
     "title": "3.4  Chiếu sáng đường thoát nạn (escape route lighting)",
+    "breadcrumb": "TCVN 13456:2022 > 3.4  Chiếu sáng đường thoát nạn (escape route lighting)",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 106,
-    "line_end": 157
+    "line_start": 107,
+    "line_end": 158,
+    "pdf_page_start": 2,
+    "pdf_page_end": 4,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 4879:1989",
+        "TCVN 8092:2009"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-3-13",
     "anchor": "muc-3-13",
     "title": "3.13  Độ chói (luminance)",
+    "breadcrumb": "TCVN 13456:2022 > 3.4  Chiếu sáng đường thoát nạn (escape route lighting) > 3.13  Độ chói (luminance)",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 160,
-    "line_end": 169
+    "line_start": 161,
+    "line_end": 170,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-3-15",
     "anchor": "muc-3-15",
     "title": "3.15  |",
+    "breadcrumb": "TCVN 13456:2022 > 3.13  Độ chói (luminance) > 3.15  |",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 172,
-    "line_end": 177
+    "line_start": 173,
+    "line_end": 178,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4",
     "anchor": "muc-4",
     "title": "4  QUY ĐỊNH CHUNG",
+    "breadcrumb": "TCVN 13456:2022 > 3.15  | > 4  QUY ĐỊNH CHUNG",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 180,
-    "line_end": 181
+    "line_start": 181,
+    "line_end": 182,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4-1",
     "anchor": "muc-4-1",
     "title": "4.1  Việc thiết kế, lắp đặt phương tiện chiếu sáng và chỉ dẫn thoát nạn phải tuân thủ các yêu cầu, quy định của các quy chuẩn, tiêu chuẩn, quy phạm hiện hành có liên quan.",
+    "breadcrumb": "TCVN 13456:2022 > 3.15  | > 4.1  Việc thiết kế, lắp đặt phương tiện chiếu sáng và chỉ dẫn thoát nạn phải tuân thủ các yêu cầu, q",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 184,
-    "line_end": 185
+    "line_start": 185,
+    "line_end": 186,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4-2",
     "anchor": "muc-4-2",
     "title": "4.2  Phương tiện chiếu sang sự cố và chỉ dẫn thoát nạn bao gồm: đèn chiếu sáng sự có; biển báo an toàn; sơ đồ chỉ dẫn thoát nạn..",
+    "breadcrumb": "TCVN 13456:2022 > 4.1  Việc thiết kế, lắp đặt phương tiện chiếu sáng và chỉ dẫn thoát nạn phải tuân thủ các  > 4.2  Phương tiện chiếu sang sự cố và chỉ dẫn thoát nạn bao gồm: đèn chiếu sáng sự có; biển báo an to",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 188,
-    "line_end": 189
+    "line_start": 189,
+    "line_end": 190,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4-3",
     "anchor": "muc-4-3",
     "title": "4.3  Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn phải được lựa chọn, trang bị phù hợp để đảm bảo tầm nhìn thoát nạn, chỉ thị rõ ràng đường thoát nạn, cảnh báo những vị trí có nguy cơ gây nguy hiểm trong quá trình thoát nạn và nhận biết các vị trí trang bị các thiết bị phòng cháy và chữa cháy.",
+    "breadcrumb": "TCVN 13456:2022 > 4.2  Phương tiện chiếu sang sự cố và chỉ dẫn thoát nạn bao gồm: đèn chiếu sáng sự có; biển > 4.3  Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn phải được lựa chọn, trang bị phù hợp để đảm b",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 192,
-    "line_end": 193
+    "line_start": 193,
+    "line_end": 194,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4-4",
     "anchor": "muc-4-4",
     "title": "4.4  Lắp đặt đèn chiếu sáng sự cố và biển báo an toàn phải phù hợp theo quy định của TCVN 7722-",
+    "breadcrumb": "TCVN 13456:2022 > 4.3  Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn phải được lựa chọn, trang bị phù hợ > 4.4  Lắp đặt đèn chiếu sáng sự cố và biển báo an toàn phải phù hợp theo quy định của TCVN 7722-",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 196,
-    "line_end": 199
+    "line_start": 197,
+    "line_end": 200,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 7722"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4-5",
     "anchor": "muc-4-5",
     "title": "4.5  Đèn chiếu sáng sự cố và biển báo an toàn có nguồn điện dự phòng phải đảm bảo thời gian hoạt động 6n định liên tục tối thiểu là 120 min khi có sự cố cháy, nỗ.",
+    "breadcrumb": "TCVN 13456:2022 > 4.4  Lắp đặt đèn chiếu sáng sự cố và biển báo an toàn phải phù hợp theo quy định của TCVN  > 4.5  Đèn chiếu sáng sự cố và biển báo an toàn có nguồn điện dự phòng phải đảm bảo thời gian hoạt độn",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 202,
-    "line_end": 203
+    "line_start": 203,
+    "line_end": 204,
+    "pdf_page_start": 4,
+    "pdf_page_end": 5,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4-6",
     "anchor": "muc-4-6",
     "title": "4.6  Biển báo an toàn phải được nhìn thấy rõ ràng các chữ “LOI RA” hoặc chữ \"EXIT”, ký hiệu hình học khác thích hợp. Màu sắc của bién báo an toàn: màu nền là màu xanh lá cây; màu chữ và ký hiệu hình học là mau trắng.",
+    "breadcrumb": "TCVN 13456:2022 > 4.5  Đèn chiếu sáng sự cố và biển báo an toàn có nguồn điện dự phòng phải đảm bảo thời gia > 4.6  Biển báo an toàn phải được nhìn thấy rõ ràng các chữ “LOI RA” hoặc chữ \"EXIT”, ký hiệu hình học",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 206,
-    "line_end": 207
+    "line_start": 207,
+    "line_end": 208,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5",
     "anchor": "muc-5",
     "title": "5  YÊU CẦU THIẾT KẾ, LẮP ĐẶT",
+    "breadcrumb": "TCVN 13456:2022 > 4.6  Biển báo an toàn phải được nhìn thấy rõ ràng các chữ “LOI RA” hoặc chữ \"EXIT”, ký hiệ > 5  YÊU CẦU THIẾT KẾ, LẮP ĐẶT",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 210,
-    "line_end": 211
+    "line_start": 211,
+    "line_end": 212,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1",
     "anchor": "muc-5-1",
     "title": "5.1  Chiếu sáng sự có",
+    "breadcrumb": "TCVN 13456:2022 > 4.6  Biển báo an toàn phải được nhìn thấy rõ ràng các chữ “LOI RA” hoặc chữ \"EXIT”, ký hiệ > 5.1  Chiếu sáng sự có",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 214,
-    "line_end": 215
+    "line_start": 215,
+    "line_end": 216,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1-1",
     "anchor": "muc-5-1-1",
     "title": "5.1.1  Đèn chiếu sáng sự cố phải được lắp đặt cho các khu vực của nhà va công trình tại các vị trí sau:",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > 5.1.1  Đèn chiếu sáng sự cố phải được lắp đặt cho các khu vực của nhà va công trình tại các vị trí s",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 218,
-    "line_end": 239
+    "line_start": 219,
+    "line_end": 240,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1-2",
     "anchor": "muc-5-1-2",
     "title": "5.1.2  Chiếu sáng sự cố đường thoát nan",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > 5.1.2  Chiếu sáng sự cố đường thoát nan",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 242,
-    "line_end": 249
+    "line_start": 243,
+    "line_end": 250,
+    "pdf_page_start": 5,
+    "pdf_page_end": 6,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1-3",
     "anchor": "muc-5-1-3",
     "title": "5.1.3  Chiếu sáng sự có gian phòng",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > 5.1.3  Chiếu sáng sự có gian phòng",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 252,
-    "line_end": 255
+    "line_start": 253,
+    "line_end": 256,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1-4",
     "anchor": "muc-5-1-4",
     "title": "5.1.4  Tỉ lệ giữa độ rọi lớn nhát và độ rọi nhỏ nhát dọc theo đường tâm của đường thoát nạn và chiếu sáng khoảng trống (chống hoảng loạn) không được lớn hơn 40:1.",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > 5.1.4  Tỉ lệ giữa độ rọi lớn nhát và độ rọi nhỏ nhát dọc theo đường tâm của đường thoát nạn và chiếu",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 258,
-    "line_end": 261
+    "line_start": 259,
+    "line_end": 262,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1-5",
     "anchor": "muc-5-1-5",
     "title": "5.1.5  Phải đảm bảo giảm thiểu nguy cơ gây lóa tạm thời bằng cách hạn chế cường độ sáng ở giai đoạn phát sáng cực đại trong chế độ hoạt động khi có sự cố của mỗi đèn thuộc phạm vi quan sát. Cụ thẻ:",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > 5.1.5  Phải đảm bảo giảm thiểu nguy cơ gây lóa tạm thời bằng cách hạn chế cường độ sáng ở giai đoạn ",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 264,
-    "line_end": 275
+    "line_start": 265,
+    "line_end": 276,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
+    "adjacency": {
+      "tables": [
+        "bang_01"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-1",
     "anchor": "hinh-1",
     "title": "![Hình 1](figures/images/hinh_1.png)",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > ![Hình 1](figures/images/hinh_1.png)",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 278,
-    "line_end": 290
+    "line_start": 279,
+    "line_end": 291,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-2",
     "anchor": "hinh-2",
     "title": "![Hình 2](figures/images/hinh_2.png)",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > ![Hình 2](figures/images/hinh_2.png)",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 293,
-    "line_end": 301
+    "line_start": 294,
+    "line_end": 302,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "bang-bang-01",
     "anchor": "bang-bang-01",
     "title": "Bảng 1 - Giới hạn gây lóa tạm thời",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > Bảng 1 - Giới hạn gây lóa tạm thời",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 304,
-    "line_end": 316
+    "line_start": 305,
+    "line_end": 317,
+    "pdf_page_start": 6,
+    "pdf_page_end": 7,
+    "adjacency": {
+      "tables": [
+        "bang_01"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1-6",
     "anchor": "muc-5-1-6",
     "title": "5.1.6  Các tủ trung tâm báo cháy, nút án báo cháy va các phương tiện chữa cháy phải luôn được chiếu sáng day đủ dé có thé dễ dàng xác định vi tri và néu không nằm trên đường thoát nạn hoặc không nằm trong một phạm vi khoảng trống thì phải được chiếu sáng tối thiểu 5 lux tại mặt sàn (xem hình A.4).",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > 5.1.6  Các tủ trung tâm báo cháy, nút án báo cháy va các phương tiện chữa cháy phải luôn được chiếu ",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 319,
-    "line_end": 320
+    "line_start": 320,
+    "line_end": 321,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2",
     "anchor": "muc-5-2",
     "title": "5.2  Chỉ dẫn thoát nạn",
+    "breadcrumb": "TCVN 13456:2022 > 5.1  Chiếu sáng sự có > 5.2  Chỉ dẫn thoát nạn",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 323,
-    "line_end": 324
+    "line_start": 324,
+    "line_end": 325,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-1",
     "anchor": "muc-5-2-1",
     "title": "5.2.1  Biển báo chỉ dẫn lối ra thoát nạn",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.1  Biển báo chỉ dẫn lối ra thoát nạn",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 327,
-    "line_end": 332
+    "line_start": 328,
+    "line_end": 333,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-2",
     "anchor": "muc-5-2-2",
     "title": "5.2.2  Biển báo chỉ hướng thoát nạn Lắp đặt biển báo chỉ hướng thoát nạn trên đường thoát nạn, ở trong gian phòng và tất cả các vị trí mà tầm nhìn bị che khuất không thé phát hiện được các lối ra thoát nạn. Có thể không cần bố trí biển chỉ hướng thoát nạn, trong các trường hợp sau: - Sân vườn, khu vực sân thượng không có mái che.",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.2  Biển báo chỉ hướng thoát nạn Lắp đặt biển báo chỉ hướng thoát nạn trên đường thoát nạn, ở tro",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 335,
-    "line_end": 338
+    "line_start": 336,
+    "line_end": 339,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-3",
     "anchor": "muc-5-2-3",
     "title": "5.2.3  Biển báo an toàn tam thấp",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.3  Biển báo an toàn tam thấp",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 341,
-    "line_end": 348
+    "line_start": 342,
+    "line_end": 349,
+    "pdf_page_start": 7,
+    "pdf_page_end": 8,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-4",
     "anchor": "muc-5-2-4",
     "title": "5.2.4  Độ chói",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.4  Độ chói",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 351,
-    "line_end": 358
+    "line_start": 352,
+    "line_end": 359,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-5",
     "anchor": "muc-5-2-5",
     "title": "5.2.5  Tính đồng đều",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.5  Tính đồng đều",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 361,
-    "line_end": 368
+    "line_start": 362,
+    "line_end": 369,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-6",
     "anchor": "muc-5-2-6",
     "title": "5.2.6  Biển báo an toàn bố tri dọc theo đường thoát nạn phải đáp ứng TCVN 8092:2009 (ISO",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.6  Biển báo an toàn bố tri dọc theo đường thoát nạn phải đáp ứng TCVN 8092:2009 (ISO",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 371,
-    "line_end": 376
+    "line_start": 372,
+    "line_end": 377,
+    "pdf_page_start": 8,
+    "pdf_page_end": 9,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 5053:1990",
+        "TCVN 8092:2009"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-7",
     "anchor": "muc-5-2-7",
     "title": "5.2.7  Chiều cao của biển báo an toàn tương ứng với khoảng cách nhìn Chiều cao nhỏ nhất của biển báo an toàn được xác định theo công thức sau: n=!",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.7  Chiều cao của biển báo an toàn tương ứng với khoảng cách nhìn Chiều cao nhỏ nhất của biển báo",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 379,
-    "line_end": 390
+    "line_start": 380,
+    "line_end": 391,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-3",
     "anchor": "hinh-3",
     "title": "![Hình 3](figures/images/hinh_3.png)",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > ![Hình 3](figures/images/hinh_3.png)",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CQXD",
-    "line_start": 393,
-    "line_end": 401
+    "line_start": 394,
+    "line_end": 402,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-8",
     "anchor": "muc-5-2-8",
     "title": "5.2.8  Chiều cao lắp đặt biển báo an toàn",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.8  Chiều cao lắp đặt biển báo an toàn",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 404,
-    "line_end": 407
+    "line_start": 405,
+    "line_end": 408,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2-9",
     "anchor": "muc-5-2-9",
     "title": "5.2.9  Sơ đồ chỉ dẫn thoát nạn",
+    "breadcrumb": "TCVN 13456:2022 > 5.2  Chỉ dẫn thoát nạn > 5.2.9  Sơ đồ chỉ dẫn thoát nạn",
     "source_file": "tcvn_13456_2022.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 410,
-    "line_end": 434
+    "line_start": 411,
+    "line_end": 435,
+    "pdf_page_start": 9,
+    "pdf_page_end": 10,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 4879:1989",
+        "TCVN 5053"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "phu-luc-a",
     "anchor": "phu-luc-a",
     "title": "PHỤ LỤC A (tham khảo) — Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn...... 12 Thư mục tài liệu tham khảo. ........................... -- -- --- (2E SE 1311 16111115 11 11 g3 011 1 1 1g g1 3 1 x kry 16",
+    "breadcrumb": "TCVN 13456:2022 > Phụ lục (phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v) > PHỤ LỤC A (tham khảo) — Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn...... 12 Th",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 15
+    "line_end": 15,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "phu-luc-a-muc-1",
     "anchor": "phu-luc-a-muc-1",
     "title": "1  PHAM VI AP DUNG",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn.. > 1  PHAM VI AP DUNG",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v.md",
     "jurisdiction": "CQXD",
     "line_start": 18,
-    "line_end": 21
+    "line_end": 21,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "phu-luc-a-muc-2",
     "anchor": "phu-luc-a-muc-2",
     "title": "2  TÀI LIỆU VIỆN DẪN",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn.. > 2  TÀI LIỆU VIỆN DẪN",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v.md",
     "jurisdiction": "CQXD",
     "line_start": 24,
-    "line_end": 37
+    "line_end": 37,
+    "pdf_page_start": 1,
+    "pdf_page_end": 2,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 4879:1989",
+        "TCVN 5053:1990",
+        "TCVN 7722-2",
+        "TCVN 8092:2009"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "phu-luc-a-muc-3",
     "anchor": "phu-luc-a-muc-3",
     "title": "3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn.. > 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v.md",
     "jurisdiction": "CQXD",
     "line_start": 40,
-    "line_end": 59
+    "line_end": 59,
+    "pdf_page_start": 2,
+    "pdf_page_end": 5,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "phu-luc-a-muc-4",
     "anchor": "phu-luc-a-muc-4",
     "title": "4  QUY ĐỊNH CHUNG",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn.. > 3.15  | > 4  QUY ĐỊNH CHUNG",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v.md",
     "jurisdiction": "CQXD",
     "line_start": 136,
-    "line_end": 137
+    "line_end": 137,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "phu-luc-a-muc-5",
     "anchor": "phu-luc-a-muc-5",
     "title": "5  YÊU CẦU THIẾT KẾ, LẮP ĐẶT",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn.. > 4.6  Biển báo an toàn phải được nhìn thấy rõ ràng các chữ “LOI RA” hoặc chữ \"EXIT”, ký hiệ > 5  YÊU CẦU THIẾT KẾ, LẮP ĐẶT",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v.md",
     "jurisdiction": "CONG_AN",
     "line_start": 166,
-    "line_end": 167
+    "line_end": 167,
+    "pdf_page_start": 5,
+    "pdf_page_end": 11,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-a_3",
     "anchor": "hinh-a_3",
     "title": "![Hình A.3](../figures/images/hinh_a_3.png)",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh hoạ về phương tiện chiếu sáng sự cố và chi dẫn thoát nạ > ![Hình A.3](../figures/images/hinh_a_3.png)",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_ve_phuong_tien_chieu_sang_su_c.md",
     "jurisdiction": "CQXD",
     "line_start": 14,
-    "line_end": 24
+    "line_end": 24,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 13486:2022"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-a_4",
     "anchor": "hinh-a_4",
     "title": "![Hình A.4](../figures/images/hinh_a_4.png)",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh hoạ về phương tiện chiếu sáng sự cố và chi dẫn thoát nạ > ![Hình A.4](../figures/images/hinh_a_4.png)",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_ve_phuong_tien_chieu_sang_su_c.md",
     "jurisdiction": "CQXD",
     "line_start": 27,
-    "line_end": 35
+    "line_end": 35,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-a_5",
     "anchor": "hinh-a_5",
     "title": "![Hình A.5](../figures/images/hinh_a_5.png)",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh hoạ về phương tiện chiếu sáng sự cố và chi dẫn thoát nạ > ![Hình A.5](../figures/images/hinh_a_5.png)",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_ve_phuong_tien_chieu_sang_su_c.md",
     "jurisdiction": "CQXD",
     "line_start": 38,
-    "line_end": 56
+    "line_end": 56,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-a_7",
     "anchor": "hinh-a_7",
     "title": "![Hình A.7](../figures/images/hinh_a_7.png)",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh hoạ về phương tiện chiếu sáng sự cố và chi dẫn thoát nạ > ![Hình A.7](../figures/images/hinh_a_7.png)",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_ve_phuong_tien_chieu_sang_su_c.md",
     "jurisdiction": "CQXD",
     "line_start": 59,
-    "line_end": 75
+    "line_end": 75,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-a_8",
     "anchor": "hinh-a_8",
     "title": "![Hình A.8](../figures/images/hinh_a_8.png)",
+    "breadcrumb": "TCVN 13456:2022 > PHỤ LỤC A (tham khảo) — Ví dụ minh hoạ về phương tiện chiếu sáng sự cố và chi dẫn thoát nạ > ![Hình A.8](../figures/images/hinh_a_8.png)",
     "source_file": "annexes/phu_luc_a_vi_du_minh_hoa_ve_phuong_tien_chieu_sang_su_c.md",
     "jurisdiction": "CQXD",
     "line_start": 78,
-    "line_end": 98
+    "line_end": 98,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "QCVN 06:2021/BXD",
+        "QCVN 22:2016/BYT",
+        "TCVN 3890:2009"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   }
 ]

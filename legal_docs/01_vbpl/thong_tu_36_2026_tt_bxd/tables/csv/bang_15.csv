@@ -1,8 +1,10 @@
-﻿STTSTTSTT,NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ,GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ,THUẾ GTGTTHUẾTHUẾ  GTGTGTGT,GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ,KÝ HIỆUKÝKÝ  HIỆUHIỆU
-[1][1][1],[2][2][2],[3][3][3],[4][4][4],[5][5][5],[6][6][6]
-111,Chi phí bảo hiểm công trìnhChi phí bảo hiểm công trìnhChi phí bảo hiểm công trình,,,,
-222,Phí thẩm định thiết kếPhí thẩm định thiết kếPhí thẩm định thiết kế,,,,
-333,Chi phí kiểm tra công tác nghiệm thuChi phí kiểm tra công tác nghiệmChi phí kiểm tra công tác nghiệm  thuthu,,,,
-.........,.........,,,,
-.........,Các loại chi phí khác có liên quanCác loạiCác loại chi phí khác có liên quan chi phí khác có liên quan,,,,
-,TỔNG CỘNGTỔNG CỘNGTỔNG CỘNG,,,,GKGGKK
+﻿STT,NỘI DUNG CHI PHÍ,GIÁ TRỊ TRƯỚC THUẾ,THUẾ GTGT,GIÁ TRỊ SAU THUẾ,KÝ HIỆU
+[1],[2],[3],[4],[5],[6]
+1,Chi phí công việc thi công xây dựng,,,,GTCXD
+2,"Chi phí công việc cung cấp vật tư, thiết bị",,,,"GCCVT,TB"
+3,Chi phí công việc lắp đặt thiết bị,,,,GLĐTB
+4,Chi phí công việc tư vấn xây dựng,,,,GTV
+5,Chi phí dự phòng (GDP1 + GDP2),,,,GDP
+5.1,"Chi phí dự phòng cho khối lượng, công việc phát sinh",,,,GDP1
+5.2,Chi phí dự phòng cho yếu tố trượt giá,,,,GDP2
+,TỔNG CỘNG ( 1+2+3+4+5),,,,GGT

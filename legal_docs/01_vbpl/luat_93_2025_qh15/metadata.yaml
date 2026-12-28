@@ -14,10 +14,10 @@ legal_basis:
     một số điều theo Nghị quyết số 203/2025/QH15
 replaces:
 - 29/2013/QH13
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-11-23T09:17:28.768259+00:00'
+extracted_at: '2026-12-28T05:44:06.377394+00:00'
 issued_by: Quốc hội
 issued_date: '2025-06-27'
 published_date: ''
@@ -26,6 +26,7 @@ source_assets:
     sha256: 18e9ba52ff3a0eb6f43f20d723bb42a4cb95d2f91e1c02752b831ae055fdb2f9
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_93_2025_qh15/luat_93_2025_qh15.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: c54c348ab97c9b44e9da3177f36e8483534bc56b96109a3a67180eb8dbbf661a
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_93_2025_qh15/luat_93_2025_qh15.docx
@@ -38,3 +39,5 @@ relations:
   - nghi_dinh_268_2025_nd_cp
   replaces:
   - 29/2013/QH13
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

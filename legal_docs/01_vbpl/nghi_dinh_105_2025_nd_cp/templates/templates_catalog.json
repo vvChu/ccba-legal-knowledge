@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_105_2025_nd_cp",
+  "total_templates": 4,
+  "templates": [
+    {
+      "template_id": "mau_pc11_van_ban_de_nghi_tham_dinh_thiet_ke_ve_pccc",
+      "code": "Mẫu số PC11",
+      "title": "Văn bản đề nghị thẩm định thiết kế về phòng cháy và chữa cháy của Chủ đầu tư",
+      "appendix_id": null,
+      "rel_path": "templates/mau_pc11_van_ban_de_nghi_tham_dinh_thiet_ke_ve_pccc.md",
+      "sha256": "6e7992483d3f485cf14385f9d166fc7e826138e0d8bd2f416f3252cebc7bf1bf",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_pc12_giay_chung_nhan_tham_duyet_thiet_ke_ve_pccc",
+      "code": "Mẫu số PC12",
+      "title": "Giấy chứng nhận thẩm duyệt thiết kế về PCCC / Văn bản thẩm duyệt thiết kế về PCCC",
+      "appendix_id": null,
+      "rel_path": "templates/mau_pc12_giay_chung_nhan_tham_duyet_thiet_ke_ve_pccc.md",
+      "sha256": "2599ee7c469b55df6e89a271146e08c7f0d3d3ed144b574e71e4f00796f0ca0d",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_pc13_ket_qua_tu_tham_dinh_thiet_ke_pccc",
+      "code": "Mẫu số PC13",
+      "title": "Văn bản kết quả tự thẩm định thiết kế phòng cháy và chữa cháy của Chủ đầu tư",
+      "appendix_id": null,
+      "rel_path": "templates/mau_pc13_ket_qua_tu_tham_dinh_thiet_ke_pccc.md",
+      "sha256": "c2610cb68519c1dced1c9cd3877fe6cd512e600da28d278636521011b1d25a6d",
+      "pdf_page_start": 53,
+      "pdf_page_end": 103,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_pc14_van_ban_chap_thuan_ket_qua_nghiem_thu_ve_pccc",
+      "code": "Mẫu số PC14",
+      "title": "Văn bản chấp thuận kết quả nghiệm thu về phòng cháy và chữa cháy",
+      "appendix_id": null,
+      "rel_path": "templates/mau_pc14_van_ban_chap_thuan_ket_qua_nghiem_thu_ve_pccc.md",
+      "sha256": "acc518e3504c98957e8494bf500a129c83e25c6f7f3366a48be34070f095fc35",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

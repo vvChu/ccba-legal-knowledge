@@ -1,0 +1,72 @@
+{
+  "table_id": "bang_08",
+  "table_number": "08",
+  "title": "Bảng 08 (Điều 5. Hiệu lực thi hành)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 6,
+  "columns_count": 8,
+  "headers": [
+    "Số TT",
+    "Tên cá nhân, đơn vị thực hiện",
+    "Nội dung công việc, hợp đồng thực hiện",
+    "Giá trị đề nghị quyết toán",
+    "Số vốn đã giải ngân",
+    "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải thu",
+    "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải trả",
+    "Ghi chú"
+  ],
+  "records": [
+    {
+      "Số TT": "1",
+      "Tên cá nhân, đơn vị thực hiện": "2",
+      "Nội dung công việc, hợp đồng thực hiện": "3",
+      "Giá trị đề nghị quyết toán": "4",
+      "Số vốn đã giải ngân": "5",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải thu": "6 = 5-4",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải trả": "7 = 4-5",
+      "Ghi chú": "8"
+    },
+    {
+      "Số TT": "1",
+      "Tên cá nhân, đơn vị thực hiện": "Nguyễn Văn A",
+      "Nội dung công việc, hợp đồng thực hiện": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Số vốn đã giải ngân": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải thu": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải trả": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "2",
+      "Tên cá nhân, đơn vị thực hiện": "Công ty B",
+      "Nội dung công việc, hợp đồng thực hiện": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Số vốn đã giải ngân": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải thu": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải trả": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "3",
+      "Tên cá nhân, đơn vị thực hiện": "…",
+      "Nội dung công việc, hợp đồng thực hiện": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Số vốn đã giải ngân": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải thu": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải trả": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "Tổng cộng",
+      "Tên cá nhân, đơn vị thực hiện": "Tổng cộng",
+      "Nội dung công việc, hợp đồng thực hiện": "Tổng cộng",
+      "Giá trị đề nghị quyết toán": "",
+      "Số vốn đã giải ngân": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải thu": "",
+      "Công nợ đến ngày khoá sổ lập báo cáo quyết toán — Phải trả": "",
+      "Ghi chú": ""
+    }
+  ],
+  "footnotes": []
+}

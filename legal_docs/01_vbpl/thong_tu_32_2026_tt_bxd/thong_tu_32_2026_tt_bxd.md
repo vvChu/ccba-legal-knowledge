@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 32/2026/TT-BXD quy định chi tiết một số điều của Nghị định 207/2026/NĐ-CP
   về quản lý chất lượng
@@ -24,6 +24,7 @@ pdf_anchor:
   path: ./sources/thong_tu_32_2026_tt_bxd.pdf
   sha256: ea27c3c8030538e7c0c025b8fd29884f938c3b2cb95ab8182b5a58b420ab2790
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 relations:
 - target_id: nghi_dinh_207_2026_nd_cp
   relation_type: guided_by

@@ -1,16 +1,17 @@
 ---
-title: "Mẫu số 02.QĐ/QT-QLDA — Quyết định phê duyệt quyết toán thu, chi năm"
-document_number: "79/2026/TT-BTC"
-form_number: "Mẫu số 02.QĐ/QT-QLDA"
-type: "form_template"
+title: Mẫu số 02.QĐ/QT-QLDA - Mẫu số 02.QĐ/QT-QLDA — Quyết định phê duyệt quyết toán
+  thu, chi năm
+document_number: 79/2026/TT-BTC
+form_number: Mẫu số 02.QĐ/QT-QLDA
+type: form_template
+document: 79/2026/TT-BTC
 ---
 
-# Mẫu số 02.QĐ/QT-QLDA
+# Mẫu số 02.QĐ/QT-QLDA — Mẫu số 02.QĐ/QT-QLDA — Quyết định phê duyệt quyết toán thu, chi năm
 ## QUYẾT ĐỊNH PHÊ DUYỆT QUYẾT TOÁN THU, CHI NĂM
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 79/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 Mẫu số: 02.QĐ/QT-QLDA

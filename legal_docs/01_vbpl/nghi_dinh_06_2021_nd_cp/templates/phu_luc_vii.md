@@ -1,9 +1,8 @@
-# Phụ lục VII: *(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)*
+# Biểu mẫu: ……., ngày……. tháng……. năm……… THÔNG BÁO
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số VII
-
 ---
 
 __PHỤ LỤC VII__

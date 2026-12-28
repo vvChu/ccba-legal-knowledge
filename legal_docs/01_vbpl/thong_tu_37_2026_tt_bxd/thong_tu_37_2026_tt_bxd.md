@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 37/2026/TT-BXD hướng dẫn phương pháp xác định định mức dự toán và
   chỉ tiêu kinh tế kỹ thuật
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_37_2026_tt_bxd.pdf
   sha256: beb581cec6b66d74a774c69b8d4d744710f641a9d59a25a82cfce1487e04bd3f
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 relations:
 - target_id: nghi_dinh_206_2026_nd_cp
   relation_type: guided_by

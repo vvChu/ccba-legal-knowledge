@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 24/2024/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành
   Luật Đấu thầu về lựa chọn nhà thầu
@@ -22,8 +22,9 @@ effective_date: '2024-02-27'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_24_2024_nd_cp.pdf
-  sha256: 810b9139d0074b49ab5b873667793d4c52433fc365fbfec787db408c17a1b104
+  sha256: 0ddc02e55b53db8fec465ea3acdf35e0ede867d29f0a604f5ac5052ea77157c2
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Dau-thau-2023-22-2023-QH15
   relation_type: guided_by

@@ -1,620 +1,747 @@
 {
   "table_id": "bang_03",
-  "title": "Bảng 03",
-  "rows_count": 122,
+  "table_number": "03",
+  "title": "Bảng 03 (PHỤ LỤC II)",
+  "title_source": "section_context",
+  "archetype": "FOOTNOTE_RICH",
+  "rows_count": 146,
   "columns_count": 4,
   "headers": [
-    "STTSTTSTT",
-    "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
-    "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
-    "Ghi chúGhi chúGhi chú"
+    "STT",
+    "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
+    "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
+    "Ghi chú"
   ],
   "records": [
     {
-      "STTSTTSTT": "III",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Thẩm định nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạch đô thị và nông thôn (đối với các quy hoạch có yêu cầu phải lập nhiệm vụ)Thẩm định nhiệm vụ quy hoạch, Thẩm định nhiệm vụ quy hoạch, điềuđiều chỉnh nhiệm vụ quy hoạch đô thị và nông thôn (đối với các quy hoạch có yêu cầu phải lập nhiệm vụ) chỉnh nhiệm vụ quy hoạch đô thị và nông thôn (đối với các quy hoạch có yêu cầu phải lập nhiệm vụ)",
-      "Ghi chúGhi chúGhi chú": "- Kết quả giải quyết thủ tục do Cơ quan thẩm định nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạch thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.- Kết quả giải quyết thủ tục do Cơ quan thẩm định nhiệm vụ quy- Kết quả giải quyết thủ tục do Cơ quan thẩm định nhiệm vụ quy  hoạch,hoạch,  điềuđiều  chỉnhchỉnh  nhiệm vụnhiệm vụ  quyquy  hoạchhoạch  thựcthực  hiện,hiện,  ban hành,ban hành,  chuẩnchuẩn  hhóaóa  dữdữ  liệuliệu  vào Hệvào Hệ  thốngthống  thôngthông  tintin  vềvề  hoạt động xây dựng.hoạt động xây dựng.- Kết quả thủ tục do cơ quan lập quy hoạch thực hiện, cập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành- Kết quả thủ tục do cơ- Kết quả thủ tục do cơ  quan lậpquan lập  quyquy  hoạchhoạch  thựcthực  hiện,hiện,  cập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngànhcập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành"
+      "STT": "I",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Thủ tục thẩm định/thẩm định điều chỉnh Báo cáo nghiên cứu khả thi đầu tư xây dựng; thẩm định/thẩm định điều chỉnh Báo cáo kinh tế - kỹ thuật đầu tư xây dựng\nGhi chú:\n(i) Đối với thủ tục thẩm định do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng, tổ chức, cá nhân đề nghị thực hiện thủ tục có trách nhiệm nhập dữ liệu về dự án đầu tư xây dựng, công trình xây dựng vào Hệ thống thông tin về hoạt động xây dựng theo quy định. Trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, cơ quan giải quyết thủ tục có trách nhiệm kiểm tra, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 4 Điều 3 Thông tư này).\n(ii) Đối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này).",
+      "Ghi chú": "Thủ tục thẩm định/thẩm định điều chỉnh Báo cáo nghiên cứu khả thi đầu tư xây dựng; thẩm định/thẩm định điều chỉnh Báo cáo kinh tế - kỹ thuật đầu tư xây dựng\nGhi chú:\n(i) Đối với thủ tục thẩm định do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng, tổ chức, cá nhân đề nghị thực hiện thủ tục có trách nhiệm nhập dữ liệu về dự án đầu tư xây dựng, công trình xây dựng vào Hệ thống thông tin về hoạt động xây dựng theo quy định. Trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, cơ quan giải quyết thủ tục có trách nhiệm kiểm tra, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 4 Điều 3 Thông tư này).\n(ii) Đối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này)."
     },
     {
-      "STTSTTSTT": "111",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu chungDữ liệu chungDữ liệu chung",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu chungDữ liệu chungDữ liệu chung"
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.11.11.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  đểđể  khởikhởi  tạotạo  mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchmã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch"
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn tỉnh/thành phố, xã/phường/đặc khu]",
+      "Ghi chú": "- Ghi thông tin về lô/ô đất,... trong trường hợp chỉ thẩm định đối với một hoặc một số công trình của dự án\n- Điểm đầu, điểm cuối và tóm tắt hướng tuyến công trình, một số điểm khống chế đối với công trình xây dựng theo tuyến.\n- File bản vẽ định vị công trình, hoặc file tọa độ công trình"
     },
     {
-      "STTSTTSTT": "1.21.21.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn tỉnh/thành phố, xã/phường hoặc nhập thông tin địa điểm quy hoạch đối với quy hoạch liên phường, liên xã][Chọn tỉnh[Chọn tỉnh//thành phốthành phố, xã, xã//phường hoặc nhập thông tin địa phường hoặc nhập thông tin địa điểmđiểm quy hoạch đối với quy quy hoạch đối với quy  hoạch liên phường, liên xã]hoạch liên phường, liên xã]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  đểđể  khởikhởi  tạotạo  mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchmã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch"
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]\nLiên kết với Mã số dự án đầu tư đã được khởi tạo theo pháp luật về xây dựng",
+      "Ghi chú": "Đối với trường hợp đã khởi tạo mã định danh đối với thủ tục trước đó"
     },
     {
-      "STTSTTSTT": "1.31.31.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn cấp độ quy hoạch][Chọn cấp độ quy hoạch][Chọn cấp độ quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  đểđể  khởikhởi  tạotạo  mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchmã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch"
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]\nLiên kết với Mã số dự án đầu tư đã được khởi tạo theo pháp luật về đầu tư",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.41.41.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại quy hoạch][Chọn loại quy hoạch][Chọn loại quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  đểđể  khởikhởi  tạotạo  mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchmã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch"
+      "STT": "5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]\nLiên kết với số đơn vị có quan hệ với ngân sách theo pháp luật về đầu tư công",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.51.51.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại lập mới hoặc điều chỉnh cục bộ hoặc điều chỉnh tổng thể][Chọn loại lập mới hoặc [Chọn loại lập mới hoặc điềuđiều chỉnh cục bộ hoặc  chỉnh cục bộ hoặc điềuđiều chỉnh tổng thể] chỉnh tổng thể]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  đểđể  khởikhởi  tạotạo  mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchmã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch"
+      "STT": "6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.61.61.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu (theo hecta)][Nhập dữ liệu (theo hecta)[Nhập dữ liệu (theo hecta)]]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  đểđể  khởikhởi  tạotạo  mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchmã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch"
+      "STT": "7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.71.71.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  đểđể  khởikhởi  tạotạo  mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchmã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch"
+      "STT": "8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": "Nhập dữ liệu theo quy định tại Phụ lục III kèm theo Thông tư này"
     },
     {
-      "STTSTTSTT": "222",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu chi tiếtDữ liệu chi tiếtDữ liệu chi tiết",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu chi tiếtDữ liệu chi tiếtDữ liệu chi tiết"
+      "STT": "9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập tên cơ quan]\n[Nhập mã số doanh nghiệp hoặc mã số thuế]",
+      "Ghi chú": "Chủ đầu tư hoặc cơ quan, tổ chức, cá nhân được người quyết định đầu tư hoặc cơ quan có thẩm quyền giao nhiệm vụ chuẩn bị dự án trong trường hợp chưa xác định được chủ đầu tư"
     },
     {
-      "STTSTTSTT": "2.12.12.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "10",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Chọn trong các ô: Quan trọng quốc gia/A/B/C",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.22.22.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "11",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Chọn trong các loại dự án đầu tư xây dựng quy định tại Nghị định số 217/2026/NĐ-CP ngày 19/6/2026 của Chính phủ quy định chi tiết một số điều của Luật Xây dựng về quản lý hoạt động xây dựng",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.32.32.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "12",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Chọn trong các loại công trình xây dựng quy định tại Nghị định quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng số 207/2026/NĐ-CP và Thông tư hướng dẫn Nghị định.",
+      "Ghi chú": "Các công trình xây dựng thuộc dự án đầu tư xây dựng được tự động khởi tạo mã định danh trong Hệ thống thông tin về hoạt động xây dựng"
     },
     {
-      "STTSTTSTT": "2.42.42.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "13",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Chọn trong các ô: Đặc biệt/I/II/III/IV",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.52.52.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "14",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập diện tích]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.62.62.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính][Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản[Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản  chính]chính]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "15",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập giá trị]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.72.72.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập mã định danh nhiệm vụ quy hoạch, quy hoạch có liên quan][Nhập mã định danh nhiệm vụ quy hoạch,[Nhập mã định danh nhiệm vụ quy hoạch,  quy hoạch có liên quan]quy hoạch có liên quan]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "16",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập giá trị]",
+      "Ghi chú": "Trường hợp thẩm định đối với một hoặc một số công trình của dự án"
     },
     {
-      "STTSTTSTT": "2.82.82.8",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "17",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn trong các ô]\nVốn đầu tư công/vốn chi thường xuyên từ ngân sách nhà nước/vốn ngân sách nhà nước khác/vốn khác/thực hiện theo phương thức PPP",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.92.92.9",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "18",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn từ ngày/tháng/năm]\nđến [Chọn ngày/tháng/năm]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.102.102.10",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "19",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Đính kèm file danh mục quy chuẩn, tiêu chuẩn áp dụng] (file định dạng pdf/excel/word)",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.112.112.11",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Hồ sơ thẩm định nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạchHồ sơ thẩm định nhiệm vụ quy hoạch, Hồ sơ thẩm định nhiệm vụ quy hoạch, điềuđiều chỉnh nhiệm vụ quy hoạch chỉnh nhiệm vụ quy hoạch",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "20",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "aaa",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[các tệp tin (file) bản vẽ và văn bản được in ấn thành một phần của hồ sơ bản giấy không bao gồm các văn bản, tài liệu liên quan theo quy định của pháp luật về quy hoạch đô thị và nông thôn][các tệp tin (file) bản vẽ và văn bản được in ấn thành một [các tệp tin (file) bản vẽ và văn bản được in ấn thành một phầnphần của hồ sơ bản giấy không bao gồm các văn bản, tài liệu liên quan theo quy định của pháp  của hồ sơ bản giấy không bao gồm các văn bản, tài liệu liên quan theo quy định của pháp luậtluật về quy hoạch đô thị và nông thôn] về quy hoạch đô thị và nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  thẩmthẩm  định nhiệm vụ quy hoạchđịnh nhiệm vụ quy hoạch"
+      "STT": "20.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "bbb",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được số hóa, quét (scan) từ hồ sơ bằng bản giấy hoặc chứng thực điện tử theo quy định của pháp luật về quy hoạch đô thị và nông thôn][Các tệp tin (file) được số hóa, quét (scan) từ hồ sơ bằng bản giấy[Các tệp tin (file) được số hóa, quét (scan) từ hồ sơ bằng bản giấy  hoặc chứng thực điện tử theo quy định của pháp hoặc chứng thực điện tử theo quy định của pháp luậtluật về quy hoạch đô thị và nông thôn] về quy hoạch đô thị và nông thôn]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "20.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "ccc",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được chuyển đổi thành dữ liệu địa lý từ cơ sở dữ liệu gốc theo quy định của pháp luật về quy hoạch đô thị và nông thôn][Các tệp tin (file) được chuyển đổi thành dữ liệu địa lý từ cơ sở dữ liệu gốc theo quy định của pháp [Các tệp tin (file) được chuyển đổi thành dữ liệu địa lý từ cơ sở dữ liệu gốc theo quy định của pháp luậtluật về quy hoạch đô thị và nông thôn] về quy hoạch đô thị và nông thôn]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "20.3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "333",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục"
+      "STT": "20.4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "3.13.13.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản][Nhập[Nhập  số:..,số:..,  ngàyngày  .... tháng.... tháng  ........  năm....,năm....,  cơ quan ban hành văn bản]cơ quan ban hành văn bản][Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính][Đính[Đính  kèmkèm  filefile  đượcđược  ký sốký số  hoặchoặc  đượcđược  chứng thựcchứng thực  bảnbản  sao điệnsao điện  tửtử  từ bản chính]từ bản chính]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "20.5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "3.23.23.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức thẩm định nhiệm vụ quy hoạch có trách nhiệm, phối hợp với cơ quan tổ chức lập nhiệm vụ quy hoạch để cập nhật hồ sơ quy hoạch đã được thẩm định vào Cơ sở dữ liệu quốc gia về hoạt động xây dựngCơCơ  quanquan  tổtổ  chứcchức  thẩmthẩm  định nhiệm vụ quy hoạch có trách nhiệm,định nhiệm vụ quy hoạch có trách nhiệm,  phốiphối  hợphợp  vớivới  cơ quan tổcơ quan tổ  chứcchức  lậplập  nhiệmnhiệm  vụvụ  quy hoạchquy hoạch  đểđể  cậpcập  nhậtnhật  hồhồ  sơsơ  quy hoạch đã được thẩm định vào Cơ sở dữ liệu quốc gia về hoạt động xây dựngquy hoạch đã được thẩm định vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng"
+      "STT": "20.6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "IIIIII",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Thẩm định quy hoạch, điều chỉnh quy hoạch đô thị và nông thônThẩm định quy hoạch, Thẩm định quy hoạch, điềuđiều chỉnh quy hoạch đô thị và nông thôn chỉnh quy hoạch đô thị và nông thôn",
-      "Ghi chúGhi chúGhi chú": "- Kết quả giải quyết thủ tục do Cơ quan thẩm định quy hoạch, điều chỉnh quy hoạch thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.- Kết quả giải quyết thủ tục do Cơ quan thẩm định quy hoạch, - Kết quả giải quyết thủ tục do Cơ quan thẩm định quy hoạch, điềuđiều  chỉnhchỉnh  quyquy  hoạchhoạch  thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.- Kết quả thủ tục do cơ quan lập quy hoạch thực hiện, cập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành- Kết quả thủ tục do cơ- Kết quả thủ tục do cơ  quan lậpquan lập  quyquy  hoạchhoạch  thựcthực  hiện,hiện,  cập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngànhcập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành"
+      "STT": "20.7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "111",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu chungDữ liệu chungDữ liệu chung",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu chungDữ liệu chungDữ liệu chung"
+      "STT": "20.8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "1.11.11.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "20.9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "1.21.21.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "21",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.31.31.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn tỉnh/thành phố, xã/phường hoặc nhập thông tin địa điểm quy hoạch đối với quy hoạch liên phường, liên xã][Chọn[Chọn  tỉnhtỉnh//thànhthành  phố, xãphố, xã//phườngphường  hoặchoặc  nhập thôngnhập thông  tintin  địađịa  điểmđiểm  quy hoạch đối với quy hoạch liên phường, liên xã]quy hoạch đối với quy hoạch liên phường, liên xã]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "21.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Tải vào hệ thống file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": "- Văn bản về chủ trương đầu tư xây dựng dự án hoặc văn bản phê duyệt thông tin dự án hoặc quyết định phê duyệt Đề án du lịch sinh thái, nghỉ dưỡng, giải trí trong rừng đối với dự án du lịch sinh thái, nghỉ dưỡng, giải trí trong rừng theo quy định của pháp luật về lâm nghiệp;\n- Giấy phép đầu tư, Giấy chứng nhận ưu đãi đầu tư, Giấy chứng nhận đầu tư, Giấy chứng nhận đăng ký đầu tư, Quyết định phê duyệt kết quả trúng đấu giá quyền sử dụng đất, trúng đấu thầu dự án có sử dụng đất hoặc văn bản pháp lý khác có giá trị tương đương đối với dự án thuộc trường hợp được chuyển tiếp theo quy định pháp luật về đầu tư không có yêu cầu phải thực hiện chấp thuận chủ trương đầu tư;"
     },
     {
-      "STTSTTSTT": "1.41.41.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn cấp độ quy hoạch][Chọn[Chọn  cấpcấp  độđộ  quy hoạch]quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "21.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Tải vào hệ thống file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.51.51.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại quy hoạch][Chọn loại quy hoạch][Chọn loại quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "21.3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập các mã dữ liệu quy hoạch có liên quan quy hoạch chung, quy hoạch phân khu, quy hoạch chi tiết, …] (nếu có) hoặc liên kết với Hệ thống thông tin và cơ sở dữ liệu quốc gia về quy hoạch.\n- Trường hợp chưa có trên hệ thống [Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "1.61.61.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại lập mới hoặc điều chỉnh cục bộ hoặc điều chỉnh tổng thể][Chọn loại lập mới hoặc [Chọn loại lập mới hoặc điềuđiều  chỉnhchỉnh  cụccục  bộbộ  hoặc hoặc điềuđiều chỉnh tổng thể] chỉnh tổng thể]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "21.4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Tải vào hệ thống file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": "Liên kết với dữ liệu của cơ quan có thẩm quyền (nếu có)"
     },
     {
-      "STTSTTSTT": "1.71.71.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu (theo hecta)][Nhập[Nhập  dữdữ  liệuliệu  (theo hecta)(theo hecta)]]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "21.5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Tải vào hệ thống file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": "Trường hợp dự án không thuộc khu vực hoặc đối tượng có yêu cầu lấy ý kiến thống nhất về bề mặt quản lý\nđộ cao công trình tại giai đoạn phê duyệt quy hoạch xây dựng"
     },
     {
-      "STTSTTSTT": "1.81.81.8",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch (đối với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thốngCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu để khởi tạo mã định danh trên Hệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạchhoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch  (đối(đối  với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)với các quy hoạch không yêu cầu lập nhiệm vụ quy hoạch)"
+      "STT": "21.6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "222",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "21.7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.12.12.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "22",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.22.22.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "22.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.32.32.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "22.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Đính kèm file được xác nhận]\n- Kèm theo file định dạng BIM đối với trường hợp công trình bắt buộc phải áp dụng BIM",
+      "Ghi chú": "- Thành phần bản vẽ theo quy định tại Nghị định về quản lý hoạt động xây dựng theo định dạng pdf, cad, BIM được các bên có liên quan (nếu có) xác thực theo quy định (chủ đầu tư, tư vấn thiết kế, tư vấn thẩm tra, cơ quan thẩm định) trong đó thể hiện tổng mặt bằng dự án, thiết kế kiến trúc gồm mặt bằng, mặt đứng, mặt cắt công trình; giải pháp thiết kế chính kết cấu phần móng, phần thân; các sơ đồ nguyên lý của hệ thống cơ điện, thiết kế giải pháp chính phòng cháy chữa cháy.\n- Khi cơ quan chuẩn bị dự án nộp bản vẽ thiết kế xây dựng cho cơ quan chuyên môn về xây dựng thì phải đăng tải các bản vẽ đã đóng dấu vào Hệ thống thông tin về hoạt động xây dựng."
     },
     {
-      "STTSTTSTT": "2.42.42.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "II",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Phê duyệt/ phê duyệt điều chỉnh dự án đầu tư xây dựng; Phê duyệt/phê duyệt điều chỉnh\nBáo cáo kinh tế - kỹ thuật đầu tư xây dựng\nGhi chú:\nĐối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này).",
+      "Ghi chú": "Phê duyệt/ phê duyệt điều chỉnh dự án đầu tư xây dựng; Phê duyệt/phê duyệt điều chỉnh\nBáo cáo kinh tế - kỹ thuật đầu tư xây dựng\nGhi chú:\nĐối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này)."
     },
     {
-      "STTSTTSTT": "2.52.52.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.62.62.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập giá trị tổng mức đầu tư: ... tỷ đồng]\nĐính kèm file tổng mức đầu tư định dạng excel và bản chụp scan Hồ sơ tổng mức đầu tư được phê duyệt bởi cơ quan có thẩm quyền theo quy định pháp luật về quản lý chi phí đầu tư xây dựng.",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.72.72.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Số quyết định][Số quyết định][Số quyết định]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Đính kèm file được xác nhận]\n- Kèm theo file định dạng BIM đối với trường hợp công trình bắt buộc phải áp dụng BIM",
+      "Ghi chú": "Thành phần bản vẽ theo quy định tại Nghị định về quản lý hoạt động xây dựng theo định dạng pdf, cad, BIM được các bên có liên quan (nếu có) xác thực theo quy định (chủ đầu tư, tư vấn thiết kế, tư vấn thẩm tra, cơ quan thẩm định) trong đó thể hiện tổng mặt bằng dự án, thiết kế kiến trúc gồm mặt bằng, mặt đứng, mặt cắt công trình; giải pháp thiết kế chính kết cấu phần móng, phần thân; các sơ đồ nguyên lý của hệ thống cơ điện, thiết kế giải pháp chính phòng cháy chữa cháy."
     },
     {
-      "STTSTTSTT": "2.82.82.8",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của hồ sơ theo quy định quản lý theo quy hoạch][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của hồ sơ theo quy định quản lý theo quy hoạch][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của hồ sơ theo quy định quản lý theo quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.92.92.9",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính][Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính][Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": "Lấy theo quy định tại phụ lục III kèm theo Thông tư này"
     },
     {
-      "STTSTTSTT": "2.102.102.10",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của quy chế quản lý kiến trúc][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của quy chế quản lý kiến trúc][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của quy chế quản lý kiến trúc]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "III",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Thẩm định hoặc thẩm định điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt\nGhi chú:\nĐối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này).",
+      "Ghi chú": "Thẩm định hoặc thẩm định điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt\nGhi chú:\nĐối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này)."
     },
     {
-      "STTSTTSTT": "2.112.112.11",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập mã định danh của các nhiệm vụ quy hoạch, quy hoạch có liên quan][Nhập mã định danh của các nhiệm vụ quy hoạch, quy hoạch có liên quan][Nhập mã định danh của các nhiệm vụ quy hoạch, quy hoạch có liên quan]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu tên công trình]",
+      "Ghi chú": "Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo"
     },
     {
-      "STTSTTSTT": "2.122.122.12",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn tỉnh/thành phố, xã/phường/đặc khu]/hoặc trích xuất từ dữ liệu dự án đã liên kết (nếu có)]",
+      "Ghi chú": "Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo"
     },
     {
-      "STTSTTSTT": "2.132.132.13",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]\nLiên kết với Mã định danh dự án đã được khởi tạo (đã thẩm định, thẩm định điều chỉnh)",
+      "Ghi chú": "Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo"
     },
     {
-      "STTSTTSTT": "2.142.142.14",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Chủ đầu tư]",
+      "Ghi chú": "Hệ thống tự động hiển thị tên tổ chức khi đã kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế."
     },
     {
-      "STTSTTSTT": "2.152.152.15",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Hồ sơ thẩm định quy hoạch, điều chỉnh quy hoạchHồ sơ thẩm định quy hoạch, Hồ sơ thẩm định quy hoạch, điềuđiều chỉnh quy hoạch chỉnh quy hoạch",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Chọn trong các loại quy định tại Quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng số 207/2026/NĐ-CP và quy định của Bộ trưởng Bộ Xây dựng về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "aaa",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[các tệp tin (file) bản vẽ và văn bản được in ấn thành một phần của hồ sơ bản giấy không bao gồm các văn bản, tài liệu liên quan theo quy định của pháp luật về quy hoạch đô thị và nông thôn][các tệp tin (file) bản vẽ và[các tệp tin (file) bản vẽ và  vănvăn  bảnbản  đượcđược  inin  ấn thànhấn thành  mộtmột  phầnphần  củacủa  hồ sơhồ sơ  bảnbản  giấygiấy  khôngkhông  bao gồm các văn bản, tài liệu liên quan theo quy định củabao gồm các văn bản, tài liệu liên quan theo quy định của  pháppháp  luậtluật  vềvề  quy hoạchquy hoạch  đôđô  thịthị  vàvà  nông thôn]nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch cóCơ quan tổ chức lập quy hoạch có  tráchtrách  nhiệmnhiệm  nhậpnhập  dữdữ  liệu trênliệu trên  HệHệ  thốngthống  thôngthông  tintin  về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhvề hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn cấp công trình] (Đặc biệt, I, II, III, IV]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "bbb",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được số hóa, quét (scan) từ hồ sơ bằng bản giấy hoặc chứng thực điện tử theo quy định của pháp luật về quy hoạch đô thị và nông thôn][Các[Các  tệptệp  tintin  (file)(file)  được số hóa, quét (scan) từ hồ sơđược số hóa, quét (scan) từ hồ sơ  bằngbằng  bảnbản  giấygiấy  hoặc chứng thực điện tử theo quyhoặc chứng thực điện tử theo quy  địnhđịnh  củacủa  pháppháp  luậtluật về về  quyquy  hoạchhoạch  đôđô  thịthị  và nông thôn]và nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch cóCơ quan tổ chức lập quy hoạch có  tráchtrách  nhiệmnhiệm  nhậpnhập  dữdữ  liệu trênliệu trên  HệHệ  thốngthống  thôngthông  tintin  về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhvề hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính] Liên kết với dữ liệu của cơ quan có thẩm quyền về PCCC (nếu có)",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "ccc",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được chuyển đổi thành dữ liệu địa lý từ cơ sở dữ liệu gốc theo quy định của pháp luật về quy hoạch đô thị và nông thôn][Các[Các  tệptệp  tintin  (file)(file)  được chuyển đổi thành dữ liệu địađược chuyển đổi thành dữ liệu địa  lýlý  từtừ  cơcơ  sởsở  dữdữ  liệu gốcliệu gốc  theotheo  quyquy  địnhđịnh  của phápcủa pháp  luậtluật  vềvề  quyquy  hoạch đô thị và nông thôn]hoạch đô thị và nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch cóCơ quan tổ chức lập quy hoạch có  tráchtrách  nhiệmnhiệm  nhậpnhập  dữdữ  liệu trênliệu trên  HệHệ  thốngthống  thôngthông  tintin  về hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy địnhvề hoạt động xây dựng khi trình thẩm định nhiệm vụ quy hoạch theo quy định"
+      "STT": "8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]\nLiên kết với dữ liệu của cơ quan có thẩm quyền về bảo vệ môi trường (nếu có)",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "333",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục"
+      "STT": "9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "3.13.13.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản] [Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính][Nhậ[Nhậpp  số:..,số:..,  ngàyngày  .... tháng.... tháng  ........  năm....,năm....,  cơ quan ban hành văn bản] [Đínhcơ quan ban hành văn bản] [Đính  kèmkèm  filefile  đượcđược  kýký  sốsố  hoặchoặc  đượcđược  chứngchứng  thựcthực  bảnbản  sao điệnsao điện  tửtử  từ bản chính]từ bản chính]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "10",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "3.23.23.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức thẩm định quy hoạch có trách nhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơ quy hoạch đã được thẩm định vào Cơ sở dữ liệu quốc gia về hoạt động xây dựngCơCơ  quanquan  tổtổ  chứcchức  thẩmthẩm  định quyđịnh quy  hoạchhoạch  cócó  tráchtrách  nhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơnhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơ  quyquy  hoạchhoạch  đãđã  đượcđược  thẩm địnhthẩm định  vàovào  CơCơ  sởsở  dữdữ  liệuliệu  quốc gia về hoạt động xây dựngquốc gia về hoạt động xây dựng"
+      "STT": "11",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "IIIIIIIII",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Phê duyệt nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạch đô thị và nông thôn (đối với các quy hoạch có yêu cầu phải lập nhiệm vụ quy hoạch)PhêPhê  duyệtduyệt  nhiệmnhiệm  vụvụ  quyquy  hoạch,hoạch,  điềuđiều  chỉnh nhiệm vụ quy hoạch đô thị và nông thôn (đối với các quy hoạch có yêu cầu phải lập nhiệm vụ quy hoạch)chỉnh nhiệm vụ quy hoạch đô thị và nông thôn (đối với các quy hoạch có yêu cầu phải lập nhiệm vụ quy hoạch)",
-      "Ghi chúGhi chúGhi chú": "- Kết quả giải quyết thủ tục do Cơ quan phê duyệt nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạch thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.- Kết quả giải quyết thủ tục do Cơ quan phê duyệt nhiệm vụ quy- Kết quả giải quyết thủ tục do Cơ quan phê duyệt nhiệm vụ quy  hoạch,hoạch,  điềuđiều  chỉnhchỉnh  nhiệm vụnhiệm vụ  quyquy  hoạchhoạch  thựcthực  hiện,hiện,  ban hành,ban hành,  chuẩnchuẩn  hóahóa  dữdữ  liệuliệu  vào Hệvào Hệ  thốngthống  thôngthông  tintin  vềvề  hoạt động xây dựng.hoạt động xây dựng.- Kết quả thủ tục do cơ quan lập nhiệm vụ quy hoạch thực hiện, cập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành- Kết quả thủ tục do cơ- Kết quả thủ tục do cơ  quan lập nhiệm vụ quy hoạchquan lập nhiệm vụ quy hoạch  thực hiện,thực hiện,  cậpcập  nhậtnhật  vàovào  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựng để tạo lập Cơ sở dữ liệu chuyên ngànhxây dựng để tạo lập Cơ sở dữ liệu chuyên ngành"
+      "STT": "11.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "111",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu chungDữ liệu chungDữ liệu chung",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu chungDữ liệu chungDữ liệu chung"
+      "STT": "11.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên hệ thống.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "1.11.11.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "11.3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "1.21.21.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "11.4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "1.31.31.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn tỉnh/thành phố, xã/phường hoặc nhập thông tin địa điểm quy hoạch đối với quy hoạch liên phường, liên xã][Chọn[Chọn  tỉnhtỉnh//thànhthành  phố, xãphố, xã//phườngphường  hoặchoặc  nhập thôngnhập thông  tintin  địađịa  điểmđiểm  quy hoạch đối với quy hoạch liên phường, liên xã]quy hoạch đối với quy hoạch liên phường, liên xã]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "11.5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "1.41.41.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn cấp độ quy hoạch][Chọn[Chọn  cấpcấp  độđộ  quy hoạchquy hoạch]]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "11.6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "1.51.51.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại quy hoạch][Chọn loại quy hoạch][Chọn loại quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "11.7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "1.61.61.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại lập mới hoặc điều chỉnh cục bộ hoặc điều chỉnh tổng thể][Chọn loại lập mới hoặc [Chọn loại lập mới hoặc điềuđiều  chỉnhchỉnh  cụccục  bộbộ  hoặc hoặc điềuđiều chỉnh tổng thể] chỉnh tổng thể]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "11.8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "1.71.71.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu (theo hecta)][Nhập[Nhập  dữdữ  liệuliệu  (theo hecta)(theo hecta)]]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "11.9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "1.81.81.8",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "IV",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Quyết định phê duyệt hoặc phê duyệt điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt\nGhi chú:\nĐối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này).",
+      "Ghi chú": "Quyết định phê duyệt hoặc phê duyệt điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt\nGhi chú:\nĐối với thủ tục thẩm định do tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, tổ chức, cá nhân có trách nhiệm nhập, cập nhật, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. Việc phê duyệt dữ liệu được thực hiện tự động trên Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 5 Điều 3 Thông tư này)."
     },
     {
-      "STTSTTSTT": "222",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu chi tiếtDữ liệu chi tiếtDữ liệu chi tiết",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu chi tiếtDữ liệu chi tiếtDữ liệu chi tiết"
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.12.12.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ[Nhập dữ  liệuliệu  hoặchoặc  Mã đăng ký kinh doanh (nếu có)]Mã đăng ký kinh doanh (nếu có)]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập giá trị dự toán xây dựng công trình: ... tỷ đồng] Đính kèm file dự toán xây dựng công trình định dạng excel và bản chụp scan Hồ sơ dự toán xây dựng công trình được phê duyệt bởi cơ quan có thẩm quyền theo quy định pháp luật về quản lý chi phí đầu tư xây dựng.",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.22.22.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Đính kèm file được xác nhận]\n- Kèm theo file định dạng BIM đối với trường hợp công trình bắt buộc phải áp dụng BIM",
+      "Ghi chú": "Thành phần bản vẽ theo quy định tại Nghị định về quản lý hoạt động xây dựng theo định dạng pdf, cad, BIM được các bên có liên quan (nếu có) xác thực theo quy định (chủ đầu tư, tư vấn thiết kế, tư vấn thẩm tra, cơ quan thẩm định) trong đó thể hiện tổng mặt bằng dự án, thiết kế kiến trúc gồm mặt bằng, mặt đứng, mặt cắt công trình; giải pháp thiết kế chính kết cấu phần móng, phần thân; các sơ đồ nguyên lý của hệ thống cơ điện, thiết kế giải pháp chính phòng cháy chữa cháy.\n- Ngay sau khi phê duyệt hoặc phê duyệt điều chỉnh thiết kế xây dựng triển khai sau khi dự án được phê duyệt, Chủ đầu tư có trách nhiệm đăng tải dữ liệu của bản vẽ thiết kế xây dựng đã được đóng dấu phê duyệt vào Hệ thống thông tin về hoạt động xây dựng."
     },
     {
-      "STTSTTSTT": "2.32.32.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": "Lấy theo quy định tại phụ lục III kèm theo Thông tư này"
     },
     {
-      "STTSTTSTT": "2.42.42.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "V",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Cấp giấy phép xây dựng\nĐối với thủ tục cấp giấy phép xây dựng do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng, tổ chức, cá nhân đề nghị thực hiện thủ tục có trách nhiệm nhập dữ liệu về công trình xây dựng vào Hệ thống thông tin về hoạt động xây dựng theo quy định. Trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, cơ quan giải quyết thủ tục có trách nhiệm kiểm tra, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 4 Điều 3 Thông tư này).",
+      "Ghi chú": "Cấp giấy phép xây dựng\nĐối với thủ tục cấp giấy phép xây dựng do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng, tổ chức, cá nhân đề nghị thực hiện thủ tục có trách nhiệm nhập dữ liệu về công trình xây dựng vào Hệ thống thông tin về hoạt động xây dựng theo quy định. Trong thời hạn 05 ngày làm việc kể từ khi ban hành kết quả thủ tục, cơ quan giải quyết thủ tục có trách nhiệm kiểm tra, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 4 Điều 3 Thông tư này)."
     },
     {
-      "STTSTTSTT": "2.52.52.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.62.62.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính][Đính[Đính  kèmkèm  filefile  đượcđược  ký số hoặc Chứng thực bản sao điện tử từ bản chính]ký số hoặc Chứng thực bản sao điện tử từ bản chính]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn cấp công trình] (Đặc biệt, I, II, III, IV]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.72.72.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập mã định danh của nhiệm vụ quy hoạch, quy hoạch có liên quan][Nhập mã định danh của nhiệm vụ quy hoạch, quy hoạch có liên quan][Nhập mã định danh của nhiệm vụ quy hoạch, quy hoạch có liên quan]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn tỉnh/thành phố, xã/phường/đặc khu]/hoặc trích xuất từ dữ liệu dự án đã liên kết (nếu có)",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.82.82.8",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập[Nhập  dữdữ  liệuliệu  mãmã  số chứngsố chứng  chỉchỉ  hànhhành  nghề hoạt động xây dựng]nghề hoạt động xây dựng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập mã số doanh nghiệp/mã số thuế đối với chủ đầu tư là tổ chức]\n[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu đối với chủ đầu tư là cá nhân]\n[Nhập dữ liệu tên chủ đầu tư]",
+      "Ghi chú": "- Đối với cá nhân khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, Hệ thống thông tin về hoạt động xây dựng tự động hiển thị tên cá nhân khi đã liên kết hệ thống.\n- Đối với tổ chức hệ thống tự động hiển thị tên tổ chức khi đã kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế."
     },
     {
-      "STTSTTSTT": "2.92.92.9",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập[Nhập  dữdữ  liệuliệu  mãmã  số chứngsố chứng  chỉchỉ  hànhhành  nghề hoạt động xây dựnghề hoạt động xây dựng]ng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu][1]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.102.102.10",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản][Nhập[Nhập  số:..,số:..,  ngàyngày  .... tháng.... tháng  ........  năm....,năm....,  cơ quan ban hành văn bản]cơ quan ban hành văn bản][Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính][Đính[Đính  kèmkèm  filefile  đượcđược  ký sốký số  hoặchoặc  đượcđược  chứng thựcchứng thực  bảnbản  sao điệnsao điện  tửtử  từ bản chính]từ bản chính]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file Giấy tờ hợp pháp về đất đai] hoặc liên kết với dữ liệu về đất đai (nếu có)",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.112.112.11",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập tên tổ chức, cá nhân tham gia khảo sát, lập, thẩm tra thiết kế]\n[Nhập mã số doanh nghiệp/mã số thuế đối với nhà thầu khảo sát, lập, thẩm tra thiết kế]\n[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu đối với cá nhân tham gia khảo sát, lập, thẩm tra thiết kế]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, Hệ thống thông tin về hoạt động xây dựng tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "2.122.122.12",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Hồ sơ phê duyệt nhiệm vụ quy hoạch, điều chỉnh nhiệm vụ quy hoạchHồ sơ phê duyệt nhiệm vụ quy hoạch, Hồ sơ phê duyệt nhiệm vụ quy hoạch, điềuđiều chỉnh nhiệm vụ quy hoạch chỉnh nhiệm vụ quy hoạch",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\nNhập dữ liệu về lỗi vi phạm hành chính về xây dựng/tích hợp từ hệ thống khác có liên quan",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "aaa",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[các tệp tin (file) bản vẽ và văn bản được in ấn thành một phần của hồ sơ bản giấy không bao gồm các văn bản, tài liệu liên quan theo quy định của pháp luật về quy hoạch đô thị và nông thôn][các tệp tin (file) bản vẽ và[các tệp tin (file) bản vẽ và  vănvăn  bảnbản  đượcđược  inin  ấn thànhấn thành  mộtmột  phầnphần  củacủa  hồ sơhồ sơ  bảnbản  giấygiấy  khôngkhông  bao gồm các văn bản, tài liệu liên quan theo quy định củabao gồm các văn bản, tài liệu liên quan theo quy định của  pháppháp  luậtluật  vềvề  quy hoạchquy hoạch  đôđô  thịthị  vàvà  nông thôn]nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": "Đối với trường hợp dự án do Chủ đầu tư tự thực hiện Thẩm định/thẩm định điều chỉnh Báo cáo nghiên cứu khả thi đầu tư xây dựng; thẩm định/thẩm định điều chỉnh Báo cáo kinh tế - kỹ thuật đầu tư xây dựng."
     },
     {
-      "STTSTTSTT": "bbb",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được số hóa, quét (scan) từ hồ sơ bằng bản giấy hoặc chứng thực điện tử theo quy định của pháp luật về quy hoạch đô thị và nông thôn][[CácCác  tệptệp  tintin  (file)(file)  được số hóa, quét (scan) từ hồ sơđược số hóa, quét (scan) từ hồ sơ  bằngbằng  bảnbản  giấygiấy  hoặc chứng thực điện tử theo quyhoặc chứng thực điện tử theo quy  địnhđịnh  củacủa  pháppháp  luậtluật về về  quyquy  hoạchhoạch  đôđô  thịthị  và nông thôn]và nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "10",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": "Đối với trường hợp Báo cáo kinh tế - kỹ thuật đầu tư xây dựng."
     },
     {
-      "STTSTTSTT": "ccc",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được chuyển đổi thành dữ liệu địa lý từ cơ sở dữ liệu gốc theo quy định của pháp luật về quy hoạch đô thị và nông thôn][Các[Các  tệptệp  tintin  (file)(file)  được chuyển đổi thành dữ liệu địađược chuyển đổi thành dữ liệu địa  lýlý  từtừ  cơcơ  sởsở  dữdữ  liệu gốcliệu gốc  theotheo  quyquy  địnhđịnh  của phápcủa pháp  luậtluật  vềvề  quyquy  hoạch đô thị và nông thôn]hoạch đô thị và nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập nhiệm vụ quy hoạch có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt nhiệm vụ quy hoạch theo quy địnhCơ quan tổ chức lập nhiệm vụ quyCơ quan tổ chức lập nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm nhậpnhiệm nhập  dữdữ  liệuliệu  trêntrên  HệHệ  thống thôngthống thông  tintin  vềvề  hoạthoạt  độngđộng  xây dựngxây dựng  khikhi  trìnhtrình  phêphê  duyệt nhiệm vụ quy hoạch theo quy địnhduyệt nhiệm vụ quy hoạch theo quy định"
+      "STT": "11",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "333",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục"
+      "STT": "11.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file Văn bản Giấy phép xây dựng được ký số hoặc Chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "3.13.13.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản][Nhập[Nhập  số:..,số:..,  ngàyngày  .... tháng.... tháng  ........  năm....,năm....,  cơ quan ban hành văn bản]cơ quan ban hành văn bản][Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính][Đính[Đính  kèmkèm  filefile  đượcđược  ký sốký số  hoặchoặc  đượcđược  chứng thựcchứng thực  bảnbản  sao điệnsao điện  tửtử  từ bản chính]từ bản chính]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "11.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Đính kèm file được xác nhận]\n- Kèm theo file định dạng BIM đối với trường hợp công trình bắt buộc phải áp dụng BIM",
+      "Ghi chú": "- Thành phần bản vẽ theo quy định tại Nghị định về quản lý hoạt động xây dựng theo định dạng pdf, cad, BIM được các bên có liên quan (nếu có) xác thực theo quy định (chủ đầu tư, tư vấn thiết kế, tư vấn thẩm tra, cơ quan thẩm định) trong đó thể hiện tổng mặt bằng dự án, thiết kế kiến trúc gồm mặt bằng, mặt đứng, mặt cắt công trình; giải pháp thiết kế chính kết cấu phần móng, phần thân; các sơ đồ nguyên lý của hệ thống cơ điện, thiết kế giải pháp chính phòng cháy chữa cháy.\n- Ngay sau khi bản vẽ thiết kế xây được xác nhận theo Giấy phép xây dựng, Cơ quan cấp giấy phép xây dựng có trách nhiệm đăng tải bản vẽ thiết kế xây dựng đã được xác nhận vào Hệ thống thông tin về hoạt động xây dựng."
     },
     {
-      "STTSTTSTT": "3.23.23.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "",
-      "Ghi chúGhi chúGhi chú": "Cơ quan thẩm định nhiệm vụ quy hoạch có trách nhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơ nhiệm vụ quy hoạch đã được phê duyệt vào Cơ sở dữ liệu quốc gia về hoạt động xây dựngCơ quan thẩm định nhiệm vụ quyCơ quan thẩm định nhiệm vụ quy  hoạchhoạch  cócó  tráchtrách  nhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơnhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơ  nhiệmnhiệm  vụvụ  quyquy  hoạchhoạch  đã được phê duyệt vào Cơ sở dữ liệu quốc gia về hoạt động xây dựngđã được phê duyệt vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng"
+      "STT": "VI",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Thông báo khởi công công trình xây dựng (nếu có)\n[Nhập số:.., ngày .... tháng .... năm...., tổ chức/cá nhân ban hành văn bản]\nĐối với thủ tục thông báo khởi công do cơ quan quản lý nhà nước về xây dựng có thẩm quyền tại địa phương (nơi được xây dựng công trình) tiếp nhận, tổ chức, cá nhân gửi Thông báo có trách nhiệm nhập dữ liệu từ khoản 1 đến khoản 10 của Mục này vào Hệ thống thông tin về hoạt động xây dựng theo quy định.Trong thời hạn 05 ngày làm việc kể từ khi tiếp nhận Thông báo khởi công, cơ quan quản lý nhà nước về xây dựng có thẩm quyền tại địa phương (nơi được xây dựng công trình) kiểm tra, phê duyệt dữ liệu theo kết quả thủ tục đã được tổ chức, cá nhân nhập, cập nhật vào Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 4 Điều 3 Thông tư này).",
+      "Ghi chú": "Thông báo khởi công công trình xây dựng (nếu có)\n[Nhập số:.., ngày .... tháng .... năm...., tổ chức/cá nhân ban hành văn bản]\nĐối với thủ tục thông báo khởi công do cơ quan quản lý nhà nước về xây dựng có thẩm quyền tại địa phương (nơi được xây dựng công trình) tiếp nhận, tổ chức, cá nhân gửi Thông báo có trách nhiệm nhập dữ liệu từ khoản 1 đến khoản 10 của Mục này vào Hệ thống thông tin về hoạt động xây dựng theo quy định.Trong thời hạn 05 ngày làm việc kể từ khi tiếp nhận Thông báo khởi công, cơ quan quản lý nhà nước về xây dựng có thẩm quyền tại địa phương (nơi được xây dựng công trình) kiểm tra, phê duyệt dữ liệu theo kết quả thủ tục đã được tổ chức, cá nhân nhập, cập nhật vào Hệ thống thông tin về hoạt động xây dựng. (theo quy định tại khoản 4 Điều 3 Thông tư này)."
     },
     {
-      "STTSTTSTT": "IVIVIV",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Phê duyệt quy hoạch, điều chỉnh quy hoạch đô thị và nông thônPhê duyệt quy hoạch, Phê duyệt quy hoạch, điềuđiều chỉnh quy hoạch đô thị và nông t chỉnh quy hoạch đô thị và nông thônhôn",
-      "Ghi chúGhi chúGhi chú": "- Kết quả giải quyết thủ tục do Cơ quan phê duyệt quy hoạch, điều chỉnh quy hoạch thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.- Kết quả giải quyết thủ tục do Cơ quan phê duyệt quy hoạch, - Kết quả giải quyết thủ tục do Cơ quan phê duyệt quy hoạch, điềuđiều  chỉnhchỉnh  quyquy  hoạchhoạch  thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.thực hiện, ban hành, chuẩn hóa dữ liệu vào Hệ thống thông tin về hoạt động xây dựng.- Kết quả thủ tục do cơ quan lập quy hoạch thực hiện, cập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành- Kết quả thủ tục do cơ- Kết quả thủ tục do cơ  quan lậpquan lập  quyquy  hoạchhoạch  thựcthực  hiện,hiện,  cập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngànhcập nhật vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu chuyên ngành"
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "111",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu chungDữ liệu chungDữ liệu chung",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu chungDữ liệu chungDữ liệu chung"
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]\nLiên kết với Mã định danh dự án đã được khởi tạo (đã thẩm định, thẩm định điều chỉnh)",
+      "Ghi chú": "Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo"
     },
     {
-      "STTSTTSTT": "1.11.11.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]\nLiên kết với Mã định danh công trình đã được khởi tạo (đã thẩm định, thẩm định điều chỉnh)",
+      "Ghi chú": "Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo."
     },
     {
-      "STTSTTSTT": "1.21.21.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn cấp công trình] (Đặc biệt, I, II, III, IV]",
+      "Ghi chú": "Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo."
     },
     {
-      "STTSTTSTT": "1.31.31.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn tỉnh/thành phố, xã/phường hoặc nhập thông tin địa điểm quy hoạch đối với quy hoạch liên phường, liên xã][Chọn[Chọn  tỉnhtỉnh//thànhthành  phố, xãphố, xã//phườngphường  hoặchoặc  nhập thôngnhập thông  tintin  địađịa  điểmđiểm  quy hoạch đối với quy hoạch liên phường, liên xã]quy hoạch đối với quy hoạch liên phường, liên xã]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn tỉnh/thành phố, xã/phường/đặc khu]/hoặc trích xuất từ dữ liệu dự án đã liên kết (nếu có)",
+      "Ghi chú": "Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo."
     },
     {
-      "STTSTTSTT": "1.41.41.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn cấp độ quy hoạch][Chọn[Chọn  cấpcấp  độđộ  quy hoạch]quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập mã số doanh nghiệp hoặc mã số thuế đối với chủ đầu tư là tổ chức]\n[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu đối với chủ đầu tư là cá nhân]",
+      "Ghi chú": "- Đối với cá nhân khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, Hệ thống thông tin về hoạt động xây dựng tự động hiển thị tên cá nhân khi đã liên kết hệ thống."
     },
     {
-      "STTSTTSTT": "1.51.51.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại quy hoạch][Chọn loại quy hoạch][Chọn loại quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập tên Chủ đầu tư]",
+      "Ghi chú": "- Đối với tổ chức hệ thống tự động hiển thị tên tổ chức khi đã kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế."
     },
     {
-      "STTSTTSTT": "1.61.61.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Chọn loại lập mới hoặc điều chỉnh cục bộ hoặc điều chỉnh tổng thể][Chọn loại lập mới hoặc [Chọn loại lập mới hoặc điềuđiều  chỉchỉnhnh  cụccục  bộbộ  hoặc hoặc điềuđiều chỉnh tổng thể] chỉnh tổng thể]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Nhập mã số doanh nghiệp hoặc mã số thuế]\n- [Nhập tên Nhà thầu]",
+      "Ghi chú": "Trường hợp hệ thống kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế thì hệ thống tự động điền tên tổ chức"
     },
     {
-      "STTSTTSTT": "1.71.71.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu (theo hecta)][Nhập[Nhập  dữdữ  liệuliệu  (theo hecta)(theo hecta)]]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": "- Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo (nếu có).\n- Trường hợp chưa có thông tin chủ đầu tư nhập theo quy định tại Phụ lục III Thông tư này đối với dự án, công trình hoặc theo Dữ liệu chủ yếu được lấy theo giấy phép xây dựng được cấp đối với đối tượng phải cấp giấy phép xây dựng."
     },
     {
-      "STTSTTSTT": "1.81.81.8",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn từ ngày/tháng/năm]\nđến [Chọn ngày/tháng/năm]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "222",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu chi tiếtDữ liệu chi tiếtDữ liệu chi tiết",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu chi tiếtDữ liệu chi tiếtDữ liệu chi tiết"
+      "STT": "10",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Đính kèm file được xác nhận]\n- Kèm theo file định dạng BIM đối với trường hợp công trình bắt buộc phải áp dụng BIM",
+      "Ghi chú": "Thành phần bản vẽ theo quy định tại Nghị định về quản lý hoạt động xây dựng theo định dạng pdf, cad, BIM được các bên có liên quan (nếu có) xác thực theo quy định của pháp luật có liên quan trong đó thể hiện tổng mặt bằng dự án, thiết kế kiến trúc gồm mặt bằng, mặt đứng, mặt cắt công trình; giải pháp thiết kế chính kết cấu phần móng, phần thân; các sơ đồ nguyên lý của hệ thống cơ điện, thiết kế giải pháp chính phòng cháy chữa cháy.\n- Chủ đầu tư cập nhật bản vẽ thiết kế xây dựng được xác nhận vào Hệ thống thông tin về hoạt động xây dựng đồng thời khi nộp thông báo khởi công xây dựng"
     },
     {
-      "STTSTTSTT": "2.12.12.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "VII",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Vi phạm hành chính về xây dựng",
+      "Ghi chú": "Nhập dữ liệu về lỗi vi phạm hành chính về xây dựng/tích hợp từ hệ thống khác có liên quan."
     },
     {
-      "STTSTTSTT": "2.22.22.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)][Nhập dữ liệu hoặc Mã đăng ký kinh doanh (nếu có)]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "VIII",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Thông báo kết quả kiểm tra công tác nghiệm thu hoàn thành hạng mục công trình/công trình xây dựng hoặc Thông báo kết luận của Hội đồng kiểm tra nhà nước về công tác nghiệm thu công trình xây dựng\n- Trường hợp đã khởi tạo mã định danh, hệ thống tự động cập nhật các trường dữ liệu đã có. Người đề nghị thực hiện thủ tục cập nhật các thông tin. Cơ quan có thẩm quyền giải quyết thủ tục kiểm tra xác thực trên hệ thống để khởi tạo mã và thực hiện các thủ tục tiếp theo.\n(i) Đối với thủ tục do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng ban hành kết quả, cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng có trách nhiệm xem xét, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng (theo quy định tại khoản 4 Điều 3 Thông tư này).\n(ii) Đối với trường hợp chủ đầu tư tự tổ chức nghiệm thu (không thuộc trường hợp kiểm tra công tác kiểm tra của cơ quan chuyên môn về xây dựng/Hội đồng kiểm tra nhà nước về công tác nghiệm thu công trình xây dựng), tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành biên bản nghiệm thu hoàn thành hạng mục, công trình xây dựng, tổ chức, cá nhân có trách nhiệm nhập, cập nhật dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng (theo quy định tại khoản 5 Điều 3 Thông tư này).",
+      "Ghi chú": "Thông báo kết quả kiểm tra công tác nghiệm thu hoàn thành hạng mục công trình/công trình xây dựng hoặc Thông báo kết luận của Hội đồng kiểm tra nhà nước về công tác nghiệm thu công trình xây dựng\n- Trường hợp đã khởi tạo mã định danh, hệ thống tự động cập nhật các trường dữ liệu đã có. Người đề nghị thực hiện thủ tục cập nhật các thông tin. Cơ quan có thẩm quyền giải quyết thủ tục kiểm tra xác thực trên hệ thống để khởi tạo mã và thực hiện các thủ tục tiếp theo.\n(i) Đối với thủ tục do cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng ban hành kết quả, cơ quan nhà nước có thẩm quyền, cơ quan chuyên môn về xây dựng có trách nhiệm xem xét, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng (theo quy định tại khoản 4 Điều 3 Thông tư này).\n(ii) Đối với trường hợp chủ đầu tư tự tổ chức nghiệm thu (không thuộc trường hợp kiểm tra công tác kiểm tra của cơ quan chuyên môn về xây dựng/Hội đồng kiểm tra nhà nước về công tác nghiệm thu công trình xây dựng), tổ chức, cá nhân thực hiện, ban hành kết quả, được thu thập để tạo lập Cơ sở dữ liệu chuyên ngành, trong thời hạn 05 ngày làm việc kể từ khi ban hành biên bản nghiệm thu hoàn thành hạng mục, công trình xây dựng, tổ chức, cá nhân có trách nhiệm nhập, cập nhật dữ liệu theo kết quả thủ tục đã ban hành vào Hệ thống thông tin về hoạt động xây dựng (theo quy định tại khoản 5 Điều 3 Thông tư này)."
     },
     {
-      "STTSTTSTT": "2.32.32.3",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.42.42.4",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn tỉnh/thành phố, xã/phường/đặc khu]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.52.52.5",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập mã định danh công trình xây dựng]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.62.62.6",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn loại công trình/cấp công trình]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.72.72.7",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Số quyết định][Số quyết định][Số quyết định]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập thông tin]",
+      "Ghi chú": "- Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo (nếu có).\n- Trường hợp chưa có thông tin chủ đầu tư nhập theo quy định tại phụ lục III Thông tư này đối với dự án, công trình hoặc theo Dữ liệu chủ yếu được lấy theo giấy phép xây dựng được cấp đối với đối tượng phải cấp giấy phép xây dựng."
     },
     {
-      "STTSTTSTT": "2.82.82.8",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của hồ sơ theo quy định quản lý theo quy hoạch][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của hồ sơ theo quy định quản lý theo quy hoạch][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của hồ sơ theo quy định quản lý theo quy hoạch]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập tên cơ quan]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.92.92.9",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính][Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính][Đính kèm file được ký số hoặc Chứng thực bản sao điện tử từ bản chính]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập tên tổ chức/cá nhân] [Nhập mã số thuế đối với chủ đầu tư là tổ chức]\n[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu đối với chủ đầu tư là cá nhân]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.102.102.10",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của quy chế quản lý kiến trúc][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của quy chế quản lý kiến trúc][Nhập file hồ sơ đã được chứng thực điện tử và file dữ liệu điện tử của quy chế quản lý kiến trúc]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Chọn trong các ô: Chấp thuận/Chấp thuận từng phần/Chấp thuận có điều kiện/Không chấp thuận",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.112.112.11",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập mã định danh của các nhiệm vụ quy hoạch, quy hoạch có liên quan][Nhập mã định danh của các nhiệm vụ quy hoạch, quy hoạch có liên quan][Nhập mã định danh của các nhiệm vụ quy hoạch, quy hoạch có liên quan]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập thông tin]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.122.122.12",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "10",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn: ngày/tháng/năm]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "2.132.132.13",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng][Nhập dữ liệu mã số chứng chỉ hành nghề hoạt động xây dựng]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "11",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "+ [Nhập hoặc liên kết mã số doanh nghiệp hoặc mã số thuế]\n+ [Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "2.142.142.14",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản][Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản][Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản][Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính][Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính][Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "12",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "+ [Nhập hoặc liên kết mã số doanh nghiệp hoặc mã số thuế]\n+ [Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu]",
+      "Ghi chú": "- Khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, hệ thống tự động hiển thị năng lực của cá nhân đã được xác thực trên Hệ thống thông tin về hoạt động xây dựng.\n- Trường hợp chưa có dữ liệu về chứng chỉ hành nghề hoạt động xây dựng trên Hệ thống thông tin về hoạt động xây dựng, nhập Mã số chứng chỉ hành nghề hoạt động xây dựng để khởi tạo Mã định danh năng lực hoạt động xây dựng của cá nhân (định danh cá nhân/Số hộ chiếu)."
     },
     {
-      "STTSTTSTT": "2.152.152.15",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập dữ liệu][Nhập dữ liệu][Nhập dữ liệu]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "13",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[nhập ngày ... tháng .... năm hoàn công]\n[Đính kèm file bản vẽ được ký số hoặc Chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": "- Quy cách, thành phần bản vẽ hoàn công theo quy định của Chính phủ về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng, bao gồm các bản vẽ: mặt bằng, mặt đứng, mặt cắt công trình, các sơ đồ nguyên lý của hệ thống cơ điện, phòng cháy chữa cháy; sơ đồ công nghệ, bản vẽ dây chuyền công nghệ đối với công trình có yêu cầu công nghệ,.\n- Ngay sau khi nghiệm thu hoàn thành hạng mục công trình, công trình xây dựng, Chủ đầu tư có trách nhiệm đăng tải bản vẽ hoàn công được xác nhận theo quy định vào Hệ thống thông tin về hoạt động xây dựng"
     },
     {
-      "STTSTTSTT": "2.162.162.16",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Hồ sơ phê duyệt quy hoạch, điều chỉnh quy hoạchHồ sơ phê duyệt quy hoạch, Hồ sơ phê duyệt quy hoạch, điềuđiều chỉnh quy hoạch chỉnh quy hoạch",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "14",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "aaa",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[các tệp tin (file) bản vẽ và văn bản được in ấn thành một phần của hồ sơ bản giấy không bao gồm các văn bản, tài liệu liên quan theo quy định của pháp luật về quy hoạch đô thị và nông thôn][các tệp tin (file) bản vẽ và[các tệp tin (file) bản vẽ và  vănvăn  bảnbản  đượcđược  inin  ấn thànhấn thành  mộtmột  phầnphần  củacủa  hồ sơhồ sơ  bảnbản  giấygiấy  khôngkhông  bao gồm các văn bản, tài liệu liên quan theo quy định củabao gồm các văn bản, tài liệu liên quan theo quy định của  pháppháp  luậtluật  vềvề  quy hoạchquy hoạch  đôđô  thịthị  vàvà  nông thôn]nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "14.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "bbb",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được số hóa, quét (scan) từ hồ sơ bằng bản giấy hoặc chứng thực điện tử theo quy định của pháp luật về quy hoạch đô thị và nông thôn][Các[Các  tệptệp  tintin  (file)(file)  được số hóa, quét (scan) từ hồ sơđược số hóa, quét (scan) từ hồ sơ  bằngbằng  bảnbản  giấygiấy  hoặc chứng thực điện tử theo quyhoặc chứng thực điện tử theo quy  địnhđịnh  củacủa  pháppháp  luậtluật về về  quyquy  hoạchhoạch  đôđô  thịthị  và nông thôn]và nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "14.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "- [Đính kèm file được xác nhận]\n- Kèm theo file định dạng BIM đối với trường hợp công trình bắt buộc phải áp dụng BIM",
+      "Ghi chú": "Thành phần bản vẽ theo quy định tại Nghị định về quản lý hoạt động xây dựng theo định dạng pdf, cad, BIM được các bên có liên quan (nếu có) xác thực theo quy định (chủ đầu tư, tư vấn thiết kế, tư vấn thẩm tra, cơ quan thẩm định) trong đó thể hiện được mặt bằng, mặt đứng, mặt cắt công trình, các sơ đồ nguyên lý của hệ thống cơ điện, phòng cháy chữa cháy."
     },
     {
-      "STTSTTSTT": "ccc",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Các tệp tin (file) được chuyển đổi thành dữ liệu địa lý từ cơ sở dữ liệu gốc theo quy định của pháp luật về quy hoạch đô thị và nông thôn][Các[Các  tệptệp  tintin  (file)(file)  được chuyển đổi thành dữ liệu địađược chuyển đổi thành dữ liệu địa  lýlý  từtừ  cơcơ  sởsở  dữdữ  liệu gốcliệu gốc  theotheo  quyquy  địnhđịnh  của phápcủa pháp  luậtluật  vềvề  quyquy  hoạch đô thị và nông thôn]hoạch đô thị và nông thôn]",
-      "Ghi chúGhi chúGhi chú": "Cơ quan tổ chức lập quy hoạch đô thị và nông thôn có trách nhiệm nhập dữ liệu trên Hệ thống thông tin về hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhCơ quan tổ chức lập quy hoạch đôCơ quan tổ chức lập quy hoạch đô  thịthị  vàvà  nôngnông  thônthôn  cócó  trách nhiệmtrách nhiệm  nhậpnhập  dữdữ  liệuliệu  trêntrên  Hệ thốngHệ thống  thôngthông  tin vềtin về  hoạt động xây dựng khi trình phê duyệt quy hoạch theo quy địnhhoạt động xây dựng khi trình phê duyệt quy hoạch theo quy định"
+      "STT": "14.3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "333",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục",
-      "Ghi chúGhi chúGhi chú": "Dữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tụcDữ liệu kết quả giải quyết thủ tục"
+      "STT": "14.4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "3.13.13.1",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản][Nhập[Nhập  số:..,số:..,  ngàyngày  .... tháng.... tháng  ........  năm....,năm....,  cơ quan ban hành văn bản]cơ quan ban hành văn bản][Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính][Đính[Đính  kèmkèm  filefile  đượcđược  ký sốký số  hoặchoặc  đượcđược  chứng thựcchứng thực  bảnbản  sao điệnsao điện  tửtử  từ bản chính]từ bản chính]",
-      "Ghi chúGhi chúGhi chú": ""
+      "STT": "14.5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
     },
     {
-      "STTSTTSTT": "3.23.23.2",
-      "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thônNội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn": "",
-      "Ghi chúGhi chúGhi chú": "Cơ quan thẩm định quy hoạch có trách nhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơ quy hoạch đã được phê duyệt vào Cơ sở dữ liệu quốc gia về hoạt động xây dựngCơ quan thẩm định quy hoạch có tráchCơ quan thẩm định quy hoạch có trách  nhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơ quy hoạch đã được phê duyệt vào Cơ sở dữ liệu quốc gia về hoạt động xây dựngnhiệm, phối hợp với cơ quan tổ chức lập quy hoạch để cập nhật hồ sơ quy hoạch đã được phê duyệt vào Cơ sở dữ liệu quốc gia về hoạt động xây dựng"
+      "STT": "14.6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "15",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "IX",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "Cho ý kiến về việc kéo dài thời hạn sử dụng của công trình hết thời hạn sử dụng theo thiết kế nhưng có nhu cầu sử dụng tiếp (trừ trường hợp nhà ở riêng lẻ)\nĐối với thủ tục do cơ quan nhà nước có thẩm quyền theo quy định tại Nghị định số 207/2026/NĐ-CP ngày 15/6/2026 về việc quy định chi tiết một số điều của luật xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng có trách nhiệm xem xét, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng (theo quy định tại khoản 4 Điều 3 Thông tư này).",
+      "Ghi chú": "Cho ý kiến về việc kéo dài thời hạn sử dụng của công trình hết thời hạn sử dụng theo thiết kế nhưng có nhu cầu sử dụng tiếp (trừ trường hợp nhà ở riêng lẻ)\nĐối với thủ tục do cơ quan nhà nước có thẩm quyền theo quy định tại Nghị định số 207/2026/NĐ-CP ngày 15/6/2026 về việc quy định chi tiết một số điều của luật xây dựng về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng có trách nhiệm xem xét, chuẩn hóa, phê duyệt dữ liệu theo kết quả thủ tục vào Hệ thống thông tin về hoạt động xây dựng để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng (theo quy định tại khoản 4 Điều 3 Thông tư này)."
+    },
+    {
+      "STT": "1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập dữ liệu]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn tỉnh/thành phố, xã/phường/đặc khu và nhập địa chỉ chi tiết]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập mã định danh công trình xây dựng]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "4",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập mã số doanh nghiệp hoặc mã số thuế đối với tổ chức]\n[Nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu đối với cá nhân]\n[Nhập tên tổ chức/cá nhân]",
+      "Ghi chú": "- Đối với cá nhân khi nhập Số định danh cá nhân/Số căn cước/Số hộ chiếu, Hệ thống thông tin về hoạt động xây dựng tự động hiển thị tên cá nhân khi đã liên kết hệ thống.\n- Đối với tổ chức hệ thống tự động hiển thị tên tổ chức khi đã kết nối với Hệ thống thông tin quốc gia về đăng ký doanh nghiệp, Hệ thống ứng dụng đăng ký thuế."
+    },
+    {
+      "STT": "5",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Chọn loại công trình/cấp công trình]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "6",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập thông tin]",
+      "Ghi chú": "- Được đồng bộ từ thông tin công trình thuộc dự án đã được khởi tạo (nếu có).\n- Trường hợp chưa có thông tin chủ đầu tư nhập theo quy định tại phụ lục III Thông tư này đối với dự án, công trình hoặc theo Dữ liệu chủ yếu được lấy theo giấy phép xây dựng được cấp đối với đối tượng phải cấp giấy phép xây dựng"
+    },
+    {
+      "STT": "7",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập năm]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "8",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập năm]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "9",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số năm/thời điểm kết thúc thời hạn sử dụng]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "10",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập tên cơ quan]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "11",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số văn bản, ngày ban hành]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "12",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập thông tin]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "13",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập thông tin]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "14",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "14.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm....]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "14.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm....]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "14.3",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "15",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "15.1",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm....]\n[Đính kèm file được ký số hoặc được chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "15.2",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Đính kèm file được xác nhận theo quy định]",
+      "Ghi chú": ""
+    },
+    {
+      "STT": "X",
+      "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án": "[Nhập số:.., ngày .... tháng .... năm...., cơ quan ban hành văn bản]\n[Đính kèm file Văn bản được ký số hoặc Chứng thực bản sao điện tử từ bản chính]",
+      "Ghi chú": "UBND cấp tỉnh được cung cấp tài khoản để nhập, cập nhật dữ liệu khi tiếp nhận báo cáo sự cố."
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Ghi chú:",
+    "+ Đối với trường hợp đã thực hiện các thủ tục trước đó, tổ chức đề nghị thực hiện thủ tục nhập mã số dự án đầu tư xây dựng đã có trên hệ thống (nếu có); các trường dữ liệu được hệ thống tự động cập nhật vào bảng dữ liệu điều chỉnh; tổ chức đề nghị thực hiện thủ tục rà soát, cập nhật các nội dung điều chỉnh.",
+    "+ Trường hợp chưa đủ cơ sở để phê duyệt dữ liệu lên Hệ thống thông tin về hoạt động xây dựng, cơ quan giải quyết thủ tục, phê duyệt dữ liệu lên Hệ thống phải có Văn bản gửi cơ quan, tổ chức đề nghị thực hiện thủ tục để thông báo rõ lý do về việc chưa phê duyệt dữ liệu lên Hệ thống và hướng dẫn nội dung phải chỉnh sửa, hoàn thiện bảo đảm việc nhập, cập nhật dữ liệu lên Hệ thống theo quy định."
+  ]
 }

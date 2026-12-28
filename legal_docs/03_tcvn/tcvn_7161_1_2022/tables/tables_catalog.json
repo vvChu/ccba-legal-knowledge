@@ -1,151 +1,492 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_7161_1_2022",
   "total_tables": 18,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Danh mục chất khí chữa cháy",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Danh mục chất khí chữa cháy",
+      "title_source": "caption",
+      "rows_count": 18,
+      "columns_count": 5,
+      "headers": [
+        "Khí chữa cháy",
+        "Tên hóa học",
+        "Công thức",
+        "CAS số",
+        "Tiêu chuẩn áp dụng"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-1",
+        "muc-3"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Các phòng ngừa tối thiểu về an toàn",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Các phòng ngừa tối thiểu về an toàn",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Nồng độ lớn nhất",
+        "Cơ cấu thời gian trễ",
+        "Bộ chuyển mạch tự động/bằng tay",
+        "Cơ cấu khóa ngắt"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-5-2-2",
+        "muc-5-2-3"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số của độ cao",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số của độ cao",
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 5,
+      "headers": [
+        "",
+        "",
+        "",
+        "NOAEL",
+        "LOAEL"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "formula-2",
+        "formula-c_2",
+        "muc-7-6-1"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng thông thường",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng thông thường",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 3,
+      "headers": [
+        "Điện áp danh định lớn nhất, kV",
+        "Khoảng hở nhỏ nhất từ bất kỳ điểm nào trên hoặc gần thiết bị cố định mà ở đó một người có thể đứng được $^{a)}$ — tới vật dẫn điện hở gần nhất (khoảng cách với bộ phận), m",
+        "Khoảng hở nhỏ nhất từ bất kỳ điểm nào trên hoặc gần thiết bị cố định mà ở đó một người có thể đứng được $^{a)}$ — tới phần gần nhất không nối đất của bộ phận cách điện $^{b)}$ đỡ dây dẫn có dòng điện chạy qua (khoảng cách tới đất), m"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "muc-5-4",
+        "muc-7-6-1"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Khoảng cách lớn nhất giữa các giá đỡ đường ống",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Khoảng cách lớn nhất giữa các giá đỡ đường ống",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Đường kính danh nghĩa của ống, mm<br>DN",
+        "Khoảng cách lớn nhất giữa các giá đỡ đường ống, m"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "muc-6-3-4"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 6 - Hệ số hiệu chỉnh",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
-    },
-    {
-      "table_id": "bang_phu_luc_1",
-      "table_number": "PL1",
-      "title": "Bảng Phụ lục 1",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_1.csv",
-      "json_file": "tables/json/bang_phu_luc_1.json"
-    },
-    {
-      "table_id": "bang_phu_luc_1_2",
-      "table_number": "PL1_2",
-      "title": "Bảng Phụ lục 1 (Phần 2)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_1_2.csv",
-      "json_file": "tables/json/bang_phu_luc_1_2.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Độ cao tương đương<br>m",
+        "Hệ số hiệu chỉnh"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "muc-7-7",
+        "muc-g-5-2-5"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
-      "title": "Bảng C.1 - Các thử nghiệm được tiến hành",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
+      "title": "Bảng C.1 - Các thử nghiệm được tiến hành",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 4,
+      "headers": [
+        "Mục tiêu của thử nghiệm",
+        "Kích thước cấu kiện bao che",
+        "Đám cháy thử",
+        "Viện dẫn điều"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "muc-c-2-1"
+      ]
     },
     {
       "table_id": "bang_c_2",
+      "file_stem": "bang_c_2",
       "table_number": "C.2",
-      "title": "Bảng C.2 - Các tính chất của vật liệu polime",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_2.csv",
-      "json_file": "tables/json/bang_c_2.json"
+      "title": "Bảng C.2 - Các tính chất của vật liệu polime",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 9,
+      "headers": [
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Nhiên liệu",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Màu sắc",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Mật độ, g/$m^{3}$",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Thời gian đốt cháy — s",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Thời gian đốt cháy — Dung sai",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Tốc độ thoát nhiệt trung bình trong 180 s — kW/$m^{2}$",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Tốc độ thoát nhiệt trung bình trong 180 s — Dung sai",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Nhiệt hiệu dụng của sự cháy — MJ/kg",
+        "Đốt trong nhiệt lượng kế hình Cone 25 kW/$m^{2}$ (ISO 5660-1) — Nhiệt hiệu dụng của sự cháy — Dung sai"
+      ],
+      "csv_path": "tables/csv/bang_c_2.csv",
+      "json_path": "tables/json/bang_c_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-c-2",
+        "muc-c-6-3-2-2"
+      ]
     },
     {
       "table_id": "bang_e_1",
+      "file_stem": "bang_e_1",
       "table_number": "E.1",
-      "title": "Bảng E.1 - Các ký hiệu, đại lượng và đơn vị",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_e_1.csv",
-      "json_file": "tables/json/bang_e_1.json"
+      "title": "Bảng E.1 - Các ký hiệu, đại lượng và đơn vị",
+      "title_source": "caption",
+      "rows_count": 43,
+      "columns_count": 3,
+      "headers": [
+        "Ký hiệu",
+        "Đại lượng",
+        "Đơn vị"
+      ],
+      "csv_path": "tables/csv/bang_e_1.csv",
+      "json_path": "tables/json/bang_e_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-e-1",
+        "muc-e-2-8-2"
+      ]
     },
     {
       "table_id": "bang_e_2",
+      "file_stem": "bang_e_2",
       "table_number": "E.2",
-      "title": "Bảng E.2 - Giá trị thông số độ dày ($I_{t}$) và thông số vị trí ($I_{p}$)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_e_2.csv",
-      "json_file": "tables/json/bang_e_2.json"
+      "title": "Bảng E.2 - Giá trị thông số độ dày ($I_{t}$) và thông số vị trí ($I_{p}$)",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 3,
+      "headers": [
+        "Chất chữa cháy",
+        "$I_{t}$",
+        "$I_{p}$"
+      ],
+      "csv_path": "tables/csv/bang_e_2.csv",
+      "json_path": "tables/json/bang_e_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-e-2",
+        "formula-e_10"
+      ]
     },
     {
       "table_id": "bang_g_1",
+      "file_stem": "bang_g_1",
       "table_number": "G.1",
-      "title": "Bảng G.1 - Thông tin về tính độc hại của các khí chữa cháy halocacbon",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g_1.csv",
-      "json_file": "tables/json/bang_g_1.json"
+      "title": "Bảng G.1 - Thông tin về tính độc hại của các khí chữa cháy halocacbon",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 4,
+      "headers": [
+        "Khí chữa cháy",
+        "LC50 hoặc ALC<br>%",
+        "NOAEL<br>%",
+        "LOAEL<br>%"
+      ],
+      "csv_path": "tables/csv/bang_g_1.csv",
+      "json_path": "tables/json/bang_g_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-g-1",
+        "muc-g-4-1-1",
+        "muc-g-4-3-2",
+        "muc-g-4-3-3",
+        "muc-g-4-3-4"
+      ]
     },
     {
       "table_id": "bang_g_2",
+      "file_stem": "bang_g_2",
       "table_number": "G.2",
-      "title": "Bảng G.2 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC -125",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g_2.csv",
-      "json_file": "tables/json/bang_g_2.json"
+      "title": "Bảng G.2 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC -125",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 3,
+      "headers": [
+        "Nồng độ của HFC - 125 — % thể tích",
+        "Nồng độ của HFC - 125 — ppm",
+        "Thời gian tiếp xúc của con người, min"
+      ],
+      "csv_path": "tables/csv/bang_g_2.csv",
+      "json_path": "tables/json/bang_g_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-g-2",
+        "muc-g-4-2-3",
+        "muc-g-4-2-5",
+        "muc-g-4-3-3",
+        "muc-g-4-3-4",
+        "muc-g-4-3-5"
+      ]
     },
     {
       "table_id": "bang_g_3",
+      "file_stem": "bang_g_3",
       "table_number": "G.3",
-      "title": "Bảng G.3 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-127ea",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g_3.csv",
-      "json_file": "tables/json/bang_g_3.json"
+      "title": "Bảng G.3 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-127ea",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 3,
+      "headers": [
+        "Nồng độ của HFC - 127 ea — % thể tích",
+        "Nồng độ của HFC - 127 ea — ppm",
+        "Thời gian tiếp xúc của con người, min"
+      ],
+      "csv_path": "tables/csv/bang_g_3.csv",
+      "json_path": "tables/json/bang_g_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-g-3"
+      ]
     },
     {
       "table_id": "bang_g_4",
+      "file_stem": "bang_g_4",
       "table_number": "G.4",
-      "title": "Bảng G.4 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-236 fa",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g_4.csv",
-      "json_file": "tables/json/bang_g_4.json"
+      "title": "Bảng G.4 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-236 fa",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 3,
+      "headers": [
+        "Nồng độ của HFC - 236 fa — % thể tích",
+        "Nồng độ của HFC - 236 fa — ppm",
+        "Thời gian tiếp xúc của con người, min"
+      ],
+      "csv_path": "tables/csv/bang_g_4.csv",
+      "json_path": "tables/json/bang_g_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-g-4"
+      ]
     },
     {
       "table_id": "bang_g_5",
+      "file_stem": "bang_g_5",
       "table_number": "G.5",
-      "title": "Bảng G.5 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của $CF_{3}$ I",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g_5.csv",
-      "json_file": "tables/json/bang_g_5.json"
+      "title": "Bảng G.5 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của $CF_{3}$ I",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 3,
+      "headers": [
+        "Nồng độ của $CF_{3}$ I — % thể tích",
+        "Nồng độ của $CF_{3}$ I — ppm",
+        "Thời gian tiếp xúc của con người, min"
+      ],
+      "csv_path": "tables/csv/bang_g_5.csv",
+      "json_path": "tables/json/bang_g_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-g-5",
+        "muc-g-4-2-5",
+        "muc-g-4-3-3",
+        "muc-g-4-3-4"
+      ]
     },
     {
       "table_id": "bang_g_6",
+      "file_stem": "bang_g_6",
       "table_number": "G.6",
-      "title": "Bảng G.6 - Ảnh hưởng sinh lý học của khí trơ chữa cháy",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_6.csv",
-      "json_file": "tables/json/bang_g_6.json"
+      "title": "Bảng G.6 - Ảnh hưởng sinh lý học của khí trơ chữa cháy",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Khí chữa cháy",
+        "Mức không bị ảnh hưởng $^{a}$<br>,%",
+        "Mức thấp ảnh hưởng thấp $^{a}$<br>,%"
+      ],
+      "csv_path": "tables/csv/bang_g_6.csv",
+      "json_path": "tables/json/bang_g_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-g-6",
+        "muc-g-5-1-1"
+      ]
+    },
+    {
+      "table_id": "bang_phu_luc_1",
+      "file_stem": "bang_phu_luc_1",
+      "table_number": "PL1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục 1",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "a) Lò nung và tủ chứa nhiên liệu",
+        "b) Chi tiết của chén nung"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_1.csv",
+      "json_path": "tables/json/bang_phu_luc_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_phu_luc_1_2",
+      "file_stem": "bang_phu_luc_1_2",
+      "table_number": "PL1_2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục 1 (Phần 2)",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "1  Giắc chỉnh cao độ<br>2  Thiết bị đo lưu lượng<br>3  Không khí<br>4  Chất chữa cháy",
+        "5  Dây làm nóng giữa lớp vách bên trong và lớp vách bên ngoài<br>6  Cặp nhiệt điện<br>7  Đầu cấp nhiệt"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_1_2.csv",
+      "json_path": "tables/json/bang_phu_luc_1_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

@@ -1,7 +1,6 @@
-# Mẫu số 01: Đơn đề nghị công nhận tổ chức đủ điều kiện sát hạch cấp CCHN kiến trúc
+# Mẫu số 01: ĐƠN ĐỀ NGHỊ Công nhận tổ chức xã hội - nghề nghiệp, cơ sở nghiên cứu, cơ sở đào tạo đủ điều kiện thực hiện sát hạch cấp chứng chỉ hành nghề kiến trúc
 
 *(Kèm theo Nghị định số 85/2020/NĐ-CP ngày 17 tháng 7 năm 2020 của Chính phủ)*
-
 ---
 
 **TÊN TỔ CHỨC**  

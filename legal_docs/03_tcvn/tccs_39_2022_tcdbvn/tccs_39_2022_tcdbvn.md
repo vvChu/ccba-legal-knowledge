@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_tcvn
 title: TCCS 39 2022 TCDBVN — tccs_39_2022_tcdbvn
 description: TCCS 39 2022 TCDBVN — tccs_39_2022_tcdbvn
@@ -19,8 +19,9 @@ effective_date: ''
 status: active
 pdf_anchor:
   path: ./sources/tccs_39_2022_tcdbvn.pdf
-  sha256: ''
+  sha256: 63aa6bbd0dc83685aa34b49c70169f25e8555138adf72e7bd02b3f7171fad8e0
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

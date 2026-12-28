@@ -27,10 +27,13 @@ source_assets:
     status: verified
     acquisition_method: official_gazette_scan
 source_url: https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Nghi-dinh-105-2025-ND-CP-huong-dan-Luat-Phong-chay-chua-chay-va-cuu-nan-cuu-ho-657317.aspx
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-05T01:30:13.506554+00:00'
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:44:18.354315+00:00'
 pdf_origin: docx_vector_rendered
 raw_scan_pdf: sources/nghi_dinh_105_2025_nd_cp_raw_scan.pdf
 verification_scope:
-  normative_body_pages: [1, 37]
+  normative_body_pages:
+  - 1
+  - 37
+okf_version: '2.5'

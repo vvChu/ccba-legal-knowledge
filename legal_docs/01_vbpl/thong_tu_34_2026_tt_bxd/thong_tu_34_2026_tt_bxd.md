@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 34/2026/TT-BXD quy định chi tiết về cấp công trình xây dựng phục vụ
   quản lý hoạt động xây dựng
@@ -24,6 +24,7 @@ pdf_anchor:
   path: ./sources/thong_tu_34_2026_tt_bxd.pdf
   sha256: b65419b559da67420d9b6b0681ddfa695c29ad8b3ae270ed70b2a545f6a17aae
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 relations:
 - target_id: nghi_dinh_207_2026_nd_cp
   relation_type: guided_by
@@ -205,6 +206,6 @@ b) Việc điều chỉnh thiết kế xây dựng làm thay đổi về mức �
 > [!TIP]
 > Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT](./templates/phu_luc_i_phân_cấp_công_trình_xây_dựng_theo_mức_độ.md)**
-- 📄 **[Phụ lục II: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU](./templates/phu_luc_ii_phân_cấp_công_trình_xây_dựng_theo_quy_mô.md)**
-- 📄 **[Phụ lục III: VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN LÝ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iii_ví_dụ_xác_định_cấp_công_trình_và_áp_dụng.md)**
+- 📄 **[Phụ lục I: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT](./templates/phu_luc_i_phan_cap_cong_trinh_xay_dung_theo_muc_do.md)**
+- 📄 **[Phụ lục II: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU](./templates/phu_luc_ii_phan_cap_cong_trinh_xay_dung_theo_quy_mo.md)**
+- 📄 **[Phụ lục III: VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN LÝ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iii_vi_du_xac_dinh_cap_cong_trinh_va_ap_dung.md)**

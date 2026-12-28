@@ -1,20 +1,64 @@
-[
-  {
-    "table_id": "bang_dinh_muc_hao_phi_ca_may_chuong_1",
-    "file_stem": "bang_dinh_muc_hao_phi_ca_may_chuong_1",
-    "title": "Định mức hao phí ca máy - Chương I",
-    "columns_count": 9,
-    "rows_count": 664,
-    "csv_path": "tables/csv/bang_dinh_muc_hao_phi_ca_may_chuong_1.csv",
-    "json_path": "tables/json/bang_dinh_muc_hao_phi_ca_may_chuong_1.json"
-  },
-  {
-    "table_id": "bang_dinh_muc_hao_phi_ca_may_chuong_2",
-    "file_stem": "bang_dinh_muc_hao_phi_ca_may_chuong_2",
-    "title": "Định mức hao phí ca máy - Chương II",
-    "columns_count": 7,
-    "rows_count": 278,
-    "csv_path": "tables/csv/bang_dinh_muc_hao_phi_ca_may_chuong_2.csv",
-    "json_path": "tables/json/bang_dinh_muc_hao_phi_ca_may_chuong_2.json"
-  }
-]
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_37_2026_tt_bxd",
+  "total_tables": 2,
+  "tables": [
+    {
+      "table_id": "bang_dinh_muc_hao_phi_ca_may_chuong_1",
+      "file_stem": "bang_dinh_muc_hao_phi_ca_may_chuong_1",
+      "table_number": "dinh_muc_hao_phi_ca_may_chuong_1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Định mức hao phí ca máy - Chương I",
+      "title_source": "caption",
+      "rows_count": 664,
+      "columns_count": 9,
+      "headers": [
+        "Mã hiệu",
+        "Loại máy và thiết bị",
+        "Số ca năm",
+        "Định mức (%)",
+        "Định mức (%)",
+        "Định mức (%)",
+        "Định mức tiêu hao nhiên liệu, năng lượng (1ca)",
+        "Nhân công vận hành, điều khiển máy",
+        "Nguyên giá tham khảo (1.000 VND)"
+      ],
+      "csv_path": "tables/csv/bang_dinh_muc_hao_phi_ca_may_chuong_1.csv",
+      "json_path": "tables/json/bang_dinh_muc_hao_phi_ca_may_chuong_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_dinh_muc_hao_phi_ca_may_chuong_2",
+      "file_stem": "bang_dinh_muc_hao_phi_ca_may_chuong_2",
+      "table_number": "dinh_muc_hao_phi_ca_may_chuong_2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Định mức hao phí ca máy - Chương II",
+      "title_source": "caption",
+      "rows_count": 278,
+      "columns_count": 7,
+      "headers": [
+        "Mã hiệu",
+        "Loại máy và thiết bị",
+        "Số ca năm",
+        "Định mức (%)",
+        "Định mức (%)",
+        "Định mức (%)",
+        "Nguyên giá tham khảo (1000 VND)"
+      ],
+      "csv_path": "tables/csv/bang_dinh_muc_hao_phi_ca_may_chuong_2.csv",
+      "json_path": "tables/json/bang_dinh_muc_hao_phi_ca_may_chuong_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

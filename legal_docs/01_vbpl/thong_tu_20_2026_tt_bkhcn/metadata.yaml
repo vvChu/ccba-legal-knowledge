@@ -23,13 +23,13 @@ legal_basis:
   title: Nghị định số 55/2025/NĐ-CP của Chính phủ quy định chức năng, nhiệm vụ, quyền
     hạn và cơ cấu tổ chức của Bộ Khoa học và Công nghệ
 - doc_id: nghị_quyết_số_66.18_2026_nq_cp
-  title: Nghị quyết số 66.18/2026/NQ-CP của Chính phủ quy định về phân quyền, cắt giảm,
-    đơn giản hóa thủ tục hành chính, điều kiện kinh doanh
+  title: Nghị quyết số 66.18/2026/NQ-CP của Chính phủ quy định về phân quyền, cắt
+    giảm, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh
 replaces: []
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-11-23T09:29:15.998156+00:00'
+extracted_at: '2026-12-28T05:45:53.212678+00:00'
 issued_by: Bộ Khoa học và Công nghệ
 issued_date: '2026-05-20'
 published_date: ''
@@ -38,6 +38,7 @@ source_assets:
     sha256: e2c5d447f79de67f40573d40a59bedfb9983afc56ea9209938dc9fc18f9bcb2c
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_20_2026_tt_bkhcn/thong_tu_20_2026_tt_bkhcn.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: d5d66a279b57e6f58cee075352b0b30fe2e45fb17c16fce354fcf663a570d4ca
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_20_2026_tt_bkhcn/thong_tu_20_2026_tt_bkhcn.docx
@@ -52,3 +53,5 @@ relations:
   - 10/2026/TT-BKHCN
   related_statutes:
   - nghi_dinh_267_2025_nd_cp
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

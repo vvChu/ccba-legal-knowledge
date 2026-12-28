@@ -1,11 +1,14 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "26.26.26.",
-    "Quy hoạch tổng thể hệ thống đô thị và nông thôn Quy hoạch tổng thể hệ thống đô Quy hoạch tổng thể hệ thống đô thị và nông thôn thị và nông thôn"
+    "26.",
+    "Quy hoạch tổng thể hệ thống đô thị và nông thôn"
   ],
   "records": [],
   "footnotes": []

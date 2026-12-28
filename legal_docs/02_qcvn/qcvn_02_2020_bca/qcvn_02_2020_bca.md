@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: Quy chuẩn kỹ thuật quốc gia về Trạm bơm nước chữa cháy
 description: Quy chuẩn kỹ thuật quốc gia về Trạm bơm nước chữa cháy
@@ -21,6 +21,7 @@ pdf_anchor:
   path: ./sources/qcvn_02_2020_bca.pdf
   sha256: 4a3da1f3731afa58741b02600a2f747e0629f6320c8458052249c436d9c8fd6f
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_vector_pdf
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

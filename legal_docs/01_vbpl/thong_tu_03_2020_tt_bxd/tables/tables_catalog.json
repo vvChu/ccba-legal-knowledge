@@ -1,27 +1,34 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
-  "total_tables": 2,
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_03_2020_tt_bxd",
+  "total_tables": 1,
   "tables": [
     {
       "table_id": "bang_01",
-      "title": "Bảng 01",
-      "rows": 33,
-      "cols": 6,
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (PHỤ LỤC I)",
+      "title_source": "section_context",
+      "rows_count": 33,
+      "columns_count": 6,
+      "headers": [
+        "STT",
+        "Nơi cấp",
+        "Ký hiệu",
+        "STT",
+        "Nơi cấp",
+        "Ký hiệu"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_01.csv",
-      "json": "tables/json/bang_01.json"
-    },
-    {
-      "table_id": "bang_03",
-      "title": "Bảng 03",
-      "rows": 2,
-      "cols": 2,
-      "footnotes_count": 0,
-      "footnotes": [],
-      "csv": "tables/csv/bang_03.csv",
-      "json": "tables/json/bang_03.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

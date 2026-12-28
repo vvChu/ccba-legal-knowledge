@@ -1,6 +1,7 @@
 id: QCVN-12-2014-BXD
 document_number: QCVN 12:2014/BXD
-title: "QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng"
+title: QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và
+  nhà công cộng
 type: Quy chuẩn kỹ thuật quốc gia
 issued_by: Bộ Xây dựng
 issued_date: '2014-12-29'
@@ -24,8 +25,11 @@ source_assets:
     sha256: 2e5901ad41314759851c6e6e910cd5e151cb5193e0b4556311a4afccb076363e
     vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_12_2014_bxd/qcvn_12_2014_bxd.pdf
     status: verified
+    origin: born_digital_vector_pdf
 relations: {}
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-09-06T13:33:58.487679+00:00'
+extracted_at: '2026-12-28T05:46:46.034250+00:00'
+okf_version: '2.5'
+pdf_origin: born_digital_vector_pdf

@@ -1,0 +1,14 @@
+{
+  "table_id": "bang_01",
+  "table_number": "01",
+  "title": "Bảng 01 (Điều 6. Lập dự toán thu)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 1,
+  "columns_count": 1,
+  "headers": [
+    "GQLDA (CĐT) = GQLDA + GTV + GK - GT"
+  ],
+  "records": [],
+  "footnotes": []
+}

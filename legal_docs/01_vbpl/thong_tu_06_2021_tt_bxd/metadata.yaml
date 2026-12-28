@@ -21,6 +21,7 @@ source_assets:
     sha256: 5e64b48bcfa9660ac17df2019c6b9c95e01d49e181bbe650c9fbd9eed33ce817
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_06_2021_tt_bxd/thong_tu_06_2021_tt_bxd.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 636322ad85d7731be6bbb2eb191801683723d7a579f69afbefdcdf8fdf89f40e
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_06_2021_tt_bxd/thong_tu_06_2021_tt_bxd.docx
@@ -52,7 +53,9 @@ legal_basis:
 replaces:
 - 03/2016/TT-BXD
 - 07/2019/TT-BXD
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-11T05:07:16.014706+00:00'
+extracted_at: '2026-12-28T05:45:47.178208+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

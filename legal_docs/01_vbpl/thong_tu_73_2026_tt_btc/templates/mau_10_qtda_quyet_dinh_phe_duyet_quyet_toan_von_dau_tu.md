@@ -1,16 +1,16 @@
 ---
-title: "Mẫu số 10/QTDA — Quyết định phê duyệt quyết toán vốn đầu tư"
-document_number: "73/2026/TT-BTC"
-form_number: "Mẫu số 10/QTDA"
-type: "form_template"
+title: Mẫu số 10/QTDA - Mẫu số 10/QTDA — Quyết định phê duyệt quyết toán vốn đầu tư
+document_number: 73/2026/TT-BTC
+form_number: Mẫu số 10/QTDA
+type: form_template
+document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 10/QTDA
+# Mẫu số 10/QTDA — Mẫu số 10/QTDA — Quyết định phê duyệt quyết toán vốn đầu tư
 ## QUYẾT ĐỊNH PHÊ DUYỆT QUYẾT TOÁN VỐN ĐẦU TƯ
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 73/2026/TT-BTC ngày 25 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 

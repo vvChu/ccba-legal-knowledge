@@ -3,270 +3,602 @@
     "clause_id": "muc-1",
     "anchor": "muc-1",
     "title": "1  PHẠM VI ÁP DỤNG",
+    "breadcrumb": "TCVN 9411:2012 > 1  PHẠM VI ÁP DỤNG",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 55,
-    "line_end": 58
+    "line_start": 58,
+    "line_end": 61,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-2",
     "anchor": "muc-2",
     "title": "2  TÀI LIỆU VIỆN DẪN",
+    "breadcrumb": "TCVN 9411:2012 > 2  TÀI LIỆU VIỆN DẪN",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 61,
-    "line_end": 90
+    "line_start": 64,
+    "line_end": 93,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 2622",
+        "TCVN 4474",
+        "TCVN 4513",
+        "TCVN 4605",
+        "TCVN 5687",
+        "TCVN 7447",
+        "TCVN 9385"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-3",
     "anchor": "muc-3",
     "title": "3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
+    "breadcrumb": "TCVN 9411:2012 > 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 93,
-    "line_end": 120
+    "line_start": 96,
+    "line_end": 123,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-4",
     "anchor": "muc-4",
     "title": "4  QUY ĐỊNH CHUNG",
+    "breadcrumb": "TCVN 9411:2012 > 4  QUY ĐỊNH CHUNG",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 123,
-    "line_end": 166
+    "line_start": 126,
+    "line_end": 169,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5",
     "anchor": "muc-5",
     "title": "5  YÊU CẦU VỀ QUY HOẠCH",
+    "breadcrumb": "TCVN 9411:2012 > 5  YÊU CẦU VỀ QUY HOẠCH",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 169,
-    "line_end": 200
+    "line_start": 172,
+    "line_end": 203,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-1",
     "anchor": "hinh-1",
     "title": "![Hình 1](figures/images/hinh_1.png)",
+    "breadcrumb": "TCVN 9411:2012 > ![Hình 1](figures/images/hinh_1.png)",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 203,
-    "line_end": 217
+    "line_start": 206,
+    "line_end": 221,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_01"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "bang-bang-01",
     "anchor": "bang-bang-01",
     "title": "Bảng 1 - Kích thước vạt góc tính từ điểm giao nhau với các lộ giới",
+    "breadcrumb": "TCVN 9411:2012 > Bảng 1 - Kích thước vạt góc tính từ điểm giao nhau với các lộ giới",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 220,
-    "line_end": 246
+    "line_start": 224,
+    "line_end": 250,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_01"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-2",
     "anchor": "hinh-2",
     "title": "![Hình 2](figures/images/hinh_2.png)",
+    "breadcrumb": "TCVN 9411:2012 > ![Hình 2](figures/images/hinh_2.png)",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 249,
-    "line_end": 349
+    "line_start": 253,
+    "line_end": 353,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-6",
     "anchor": "muc-6",
     "title": "6  YÊU CẦU VỀ KIẾN TRÚC",
+    "breadcrumb": "TCVN 9411:2012 > 6  YÊU CẦU VỀ KIẾN TRÚC",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 352,
-    "line_end": 437
+    "line_start": 356,
+    "line_end": 441,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-3",
     "anchor": "hinh-3",
     "title": "![Hình 3](figures/images/hinh_3.png)",
+    "breadcrumb": "TCVN 9411:2012 > ![Hình 3](figures/images/hinh_3.png)",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 440,
-    "line_end": 466
+    "line_start": 444,
+    "line_end": 470,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-4",
     "anchor": "hinh-4",
     "title": "![Hình 4](figures/images/hinh_4.png)",
+    "breadcrumb": "TCVN 9411:2012 > ![Hình 4](figures/images/hinh_4.png)",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 469,
-    "line_end": 495
+    "line_start": 473,
+    "line_end": 499,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-5",
     "anchor": "hinh-5",
     "title": "![Hình 5](figures/images/hinh_5.png)",
+    "breadcrumb": "TCVN 9411:2012 > ![Hình 5](figures/images/hinh_5.png)",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 498,
-    "line_end": 524
+    "line_start": 502,
+    "line_end": 528,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_02"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "bang-bang-02",
     "anchor": "bang-bang-02",
     "title": "Bảng 2 - Độ vươn tối đa của ban công",
+    "breadcrumb": "TCVN 9411:2012 > Bảng 2 - Độ vươn tối đa của ban công",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 527,
-    "line_end": 556
+    "line_start": 531,
+    "line_end": 560,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_02"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-6",
     "anchor": "hinh-6",
     "title": "![Hình 6](figures/images/hinh_6.png)",
+    "breadcrumb": "TCVN 9411:2012 > ![Hình 6](figures/images/hinh_6.png)",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 559,
-    "line_end": 587
+    "line_start": 563,
+    "line_end": 591,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "hinh-7",
     "anchor": "hinh-7",
     "title": "![Hình 7](figures/images/hinh_7.png)",
+    "breadcrumb": "TCVN 9411:2012 > ![Hình 7](figures/images/hinh_7.png)",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 590,
-    "line_end": 628
+    "line_start": 594,
+    "line_end": 632,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-7",
     "anchor": "muc-7",
     "title": "7  YÊU CẦU VỀ HỆ THỐNG KỸ THUẬT VÀ VỆ SINH MÔI TRƯỜNG",
+    "breadcrumb": "TCVN 9411:2012 > 7  YÊU CẦU VỀ HỆ THỐNG KỸ THUẬT VÀ VỆ SINH MÔI TRƯỜNG",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 631,
-    "line_end": 714
+    "line_start": 635,
+    "line_end": 718,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_03"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 4474",
+        "TCVN 4513",
+        "TCVN 5687",
+        "TCVN 7447",
+        "TCVN 9385"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "bang-bang-03",
     "anchor": "bang-bang-03",
     "title": "Bảng 3 - Giới hạn tiện nghi vi khí hậu bên trong nhà ở",
+    "breadcrumb": "TCVN 9411:2012 > Bảng 3 - Giới hạn tiện nghi vi khí hậu bên trong nhà ở",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 717,
-    "line_end": 737
+    "line_start": 721,
+    "line_end": 741,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_03"
+      ],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 4605"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-8",
     "anchor": "muc-8",
     "title": "8  YÊU CẦU VỀ PHÒNG CHÁY",
+    "breadcrumb": "TCVN 9411:2012 > 8  YÊU CẦU VỀ PHÒNG CHÁY",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 740,
-    "line_end": 751
+    "line_start": 744,
+    "line_end": 755,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 2622"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-9",
     "anchor": "muc-9",
     "title": "9  YÊU CẦU VỀ CÔNG TÁC HOÀN THIỆN VÀ CẢNH QUAN ĐÔ THỊ",
+    "breadcrumb": "TCVN 9411:2012 > 9  YÊU CẦU VỀ CÔNG TÁC HOÀN THIỆN VÀ CẢNH QUAN ĐÔ THỊ",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 754,
-    "line_end": 793
+    "line_start": 758,
+    "line_end": 797,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "QCVN 06"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-1",
     "anchor": "muc-5-1",
     "title": "5.1  Yêu cầu về lô đất xây dựng",
+    "breadcrumb": "TCVN 9411:2012 > 5.1  Yêu cầu về lô đất xây dựng",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 816,
-    "line_end": 817
+    "line_start": 820,
+    "line_end": 821,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-2",
     "anchor": "muc-5-2",
     "title": "5.2  Yêu cầu về khoảng lùi",
+    "breadcrumb": "TCVN 9411:2012 > 5.1  Yêu cầu về lô đất xây dựng > 5.2  Yêu cầu về khoảng lùi",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 820,
-    "line_end": 821
+    "line_start": 824,
+    "line_end": 825,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-3",
     "anchor": "muc-5-3",
     "title": "5.3  Yêu cầu về tầm nhìn",
+    "breadcrumb": "TCVN 9411:2012 > 5.2  Yêu cầu về khoảng lùi > 5.3  Yêu cầu về tầm nhìn",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 824,
-    "line_end": 825
+    "line_start": 828,
+    "line_end": 829,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-4",
     "anchor": "muc-5-4",
     "title": "5.4  Yêu cầu về khoảng cách và quan hệ với công trình bên cạnh",
+    "breadcrumb": "TCVN 9411:2012 > 5.3  Yêu cầu về tầm nhìn > 5.4  Yêu cầu về khoảng cách và quan hệ với công trình bên cạnh",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 828,
-    "line_end": 829
+    "line_start": 832,
+    "line_end": 833,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-5-5",
     "anchor": "muc-5-5",
     "title": "5.5  Yêu cầu về chiều cao",
+    "breadcrumb": "TCVN 9411:2012 > 5.4  Yêu cầu về khoảng cách và quan hệ với công trình bên cạnh > 5.5  Yêu cầu về chiều cao",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 832,
-    "line_end": 833
+    "line_start": 836,
+    "line_end": 837,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-7-1",
     "anchor": "muc-7-1",
     "title": "7.1  Yêu cầu thiết kế hệ thống cấp nước",
+    "breadcrumb": "TCVN 9411:2012 > 5.5  Yêu cầu về chiều cao > 7.1  Yêu cầu thiết kế hệ thống cấp nước",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 844,
-    "line_end": 845
+    "line_start": 848,
+    "line_end": 849,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-7-2",
     "anchor": "muc-7-2",
     "title": "7.2  Yêu cầu thiết kế hệ thống thoát nước",
+    "breadcrumb": "TCVN 9411:2012 > 7.1  Yêu cầu thiết kế hệ thống cấp nước > 7.2  Yêu cầu thiết kế hệ thống thoát nước",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 848,
-    "line_end": 849
+    "line_start": 852,
+    "line_end": 853,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-7-3",
     "anchor": "muc-7-3",
     "title": "7.3  Yêu cầu về thiết kế điện chiếu sáng",
+    "breadcrumb": "TCVN 9411:2012 > 7.2  Yêu cầu thiết kế hệ thống thoát nước > 7.3  Yêu cầu về thiết kế điện chiếu sáng",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 852,
-    "line_end": 853
+    "line_start": 856,
+    "line_end": 857,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-7-4",
     "anchor": "muc-7-4",
     "title": "7.4  Yêu cầu thiết kế hệ thống thông tin liên lạc, viễn thông và hệ thống kỹ thuật khác",
+    "breadcrumb": "TCVN 9411:2012 > 7.3  Yêu cầu về thiết kế điện chiếu sáng > 7.4  Yêu cầu thiết kế hệ thống thông tin liên lạc, viễn thông và hệ thống kỹ thuật khác",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 856,
-    "line_end": 857
+    "line_start": 860,
+    "line_end": 861,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-7-5",
     "anchor": "muc-7-5",
     "title": "7.5  Yêu cầu thông gió và điều hoà không khí",
+    "breadcrumb": "TCVN 9411:2012 > 7.4  Yêu cầu thiết kế hệ thống thông tin liên lạc, viễn thông và hệ thống kỹ thuật khác > 7.5  Yêu cầu thông gió và điều hoà không khí",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 860,
-    "line_end": 861
+    "line_start": 864,
+    "line_end": 865,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   },
   {
     "clause_id": "muc-7-6",
     "anchor": "muc-7-6",
     "title": "7.6  Thoát khói, khí",
+    "breadcrumb": "TCVN 9411:2012 > 7.5  Yêu cầu thông gió và điều hoà không khí > 7.6  Thoát khói, khí",
     "source_file": "tcvn_9411_2012.md",
     "jurisdiction": "CQXD",
-    "line_start": 864,
-    "line_end": 865
+    "line_start": 868,
+    "line_end": 869,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
   }
 ]

@@ -1,7 +1,8 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Quyết định 38/2026/QĐ-UBND quy định một số nội dung về quản lý quy hoạch đô thị và nông thôn, kiến trúc trên địa bàn thành phố Hà Nội
+title: Quyết định 38/2026/QĐ-UBND quy định một số nội dung về quản lý quy hoạch đô
+  thị và nông thôn, kiến trúc trên địa bàn thành phố Hà Nội
 id: vn_hn_qd_38_2026_qd_ubnd
 doc_id: vn_hn_qd_38_2026_qd_ubnd
 document_number: 38/2026/QĐ-UBND
@@ -16,8 +17,9 @@ administrative_tier: PROVINCIAL
 authority_type: delegation
 pdf_anchor:
   path: ./sources/702686.pdf
-  sha256: d826eaf192b238acd1b465854babc8a884d8e12e2d330ecc4c262ed64eb8767b
+  sha256: 799a6ab5a7b5223690255e3cd0ffe2bd38f4b0739c17bd7a0934ae4a005b3fdd
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 ---
 
 # 38/2026/QĐ-UBND

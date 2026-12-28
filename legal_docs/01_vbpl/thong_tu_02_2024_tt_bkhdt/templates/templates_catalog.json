@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_02_2024_tt_bkhdt",
+  "total_templates": 2,
+  "templates": [
+    {
+      "template_id": "phu_luc_1",
+      "code": "phu_luc_1",
+      "title": "CHƯƠNG TRÌNH KHUNG ĐÀO TẠO, BỒI DƯỠNG NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_1.md",
+      "sha256": "8688f73cfa3d60ba2257c8e666da4d198ede284a2b4abaa5fa45f1640db76683",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_2",
+      "code": "phu_luc_2",
+      "title": "CHỨNG CHỈ NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU ĐỐI VỚI [CƠ QUAN CẤP CHỨNG CHỈ]",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_2.md",
+      "sha256": "2447096a0ecd7dd430c56ab28060174bf46e01f50dbe7e427200b84962a1eca3",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

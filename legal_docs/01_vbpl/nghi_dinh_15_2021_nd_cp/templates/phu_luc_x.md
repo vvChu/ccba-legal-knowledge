@@ -1,9 +1,8 @@
-# Phụ lục X: DANH MỤC CÔNG TRÌNH ẢNH HƯỞNG LỚN ĐẾN AN TOÀN, LỢI ÍCH CỘNG ĐỒNG
+# Biểu mẫu: DANH MỤC CÔNG TRÌNH ẢNH HƯỞNG LỚN ĐẾN AN TOÀN, LỢI ÍCH CỘNG ĐỒNG (Kèm theo Nghị định số 15/2021/NĐ-CP ngày 03 tháng 3 năm 2021 của Chính phủ)
 
 > [!NOTE]
 > **Văn bản ban hành:** 15/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số X
-
 ---
 
 __PHỤ LỤC X__

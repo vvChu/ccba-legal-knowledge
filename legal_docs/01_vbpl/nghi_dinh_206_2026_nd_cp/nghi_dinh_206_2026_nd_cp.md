@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 206/2026/NĐ-CP về Quản lý chi phí đầu tư xây dựng
 description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng
@@ -23,8 +23,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_206_2026_nd_cp.pdf
-  sha256: 160aebe33b6981e7111ce327cacc675447d736fb10a519bdfef2a8db02131373
+  sha256: b673a4c95431edad0c9c34eb5b2b6321b2c84eb0d2ea954ca82a8e4f051546a5
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by

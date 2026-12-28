@@ -1,0 +1,48 @@
+{
+  "table_id": "bang_3_7",
+  "table_number": "3.7",
+  "title": "Bảng 3.7: ĐỊNH MỨC CHI PHÍ NHÀ TẠM ĐỂ Ở VÀ ĐIỀU HÀNH THI CÔNG",
+  "title_source": "caption",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 4,
+  "columns_count": 7,
+  "headers": [
+    "STT",
+    "Loại công trình",
+    "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 15",
+    "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100",
+    "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500",
+    "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000",
+    "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000"
+  ],
+  "records": [
+    {
+      "STT": "[1]",
+      "Loại công trình": "[2]",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 15": "[3]",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100": "[4]",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500": "[5]",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000": "[6]",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000": "[7]"
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình xây dựng theo tuyến",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 15": "2,2",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100": "2,0",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500": "1,9",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000": "1,8",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000": "1,7"
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình xây dựng còn lại",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 15": "1,1",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100": "1,0",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500": "0,95",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000": "0,9",
+      "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000": "0,85"
+    }
+  ],
+  "footnotes": []
+}

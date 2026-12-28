@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 13:2018/BXD — Quy chuẩn kỹ thuật quốc gia về Gara ô tô
 description: QCVN 13:2018/BXD — Quy chuẩn kỹ thuật quốc gia về Gara ô tô
@@ -19,8 +19,9 @@ effective_date: '2019-03-15'
 status: active
 pdf_anchor:
   path: ./sources/qcvn_13_2018_bxd.pdf
-  sha256: 7ba60f4ae39d8b2bbad9858171682d1061f1e0e4f08b15dc4dd89cd30089903f
+  sha256: 6b5a5a7d9f05cba125ab025062c90a1bac109c83543ce25ab2d41f0eaedd21ec
   cong_bao_number: 12/2018/TT-BXD
+  pdf_origin: docx_vector_rendered
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

@@ -1,7 +1,6 @@
-# Mẫu số 05: Tờ khai đăng ký sát hạch cấp chứng chỉ hành nghề kiến trúc
+# Mẫu số 05: TỜ KHAI ĐĂNG KÝ SÁT HẠCH CẤP CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
 
 *(Kèm theo Nghị định số 85/2020/NĐ-CP ngày 17 tháng 7 năm 2020 của Chính phủ)*
-
 ---
 
 **CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM**  

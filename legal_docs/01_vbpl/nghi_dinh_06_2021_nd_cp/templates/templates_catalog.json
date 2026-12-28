@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_06_2021_nd_cp",
+  "total_templates": 9,
+  "templates": [
+    {
+      "template_id": "phu_luc_i",
+      "code": "phu_luc_i",
+      "title": "PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_i.md",
+      "sha256": "827b0306d34c1c7d13053e84c1c2cb830749e8150360ecd922978db91ea6f709",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_ii",
+      "code": "phu_luc_ii",
+      "title": "NHẬT KÝ THI CÔNG XÂY DỰNG CÔNG TRÌNH",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_ii.md",
+      "sha256": "704094c878ee9246d9053b94f5a5e1276f2f1b8dad395afdc9b749bf7f4c19e0",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_iii",
+      "code": "phu_luc_iii",
+      "title": "KẾ HOẠCH TỔNG HỢP VỀ AN TOÀN",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_iii.md",
+      "sha256": "25cf919baf4b4d9c830bc76c26920ffb7d9238ea97f09b3cb4ecfd5bfdbd6d9b",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_iv",
+      "code": "phu_luc_iv",
+      "title": "……., ngày……. tháng……. năm……… BÁO CÁO ĐỊNH KỲ VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH/HẠNG MỤC CÔNG TRÌNH",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_iv.md",
+      "sha256": "480c4f03cad83de364a87a7347de79dd8892e104ef28549b608844d6192749ee",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_ix",
+      "code": "phu_luc_ix",
+      "title": "DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, VẬN HÀNH VÀ BẢO TRÌ CÔNG TRÌNH",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_ix.md",
+      "sha256": "c7919017badaf3cb935645a18e6ea377df6a2f74c7b20a9d2fc2e9b15efab903",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_v",
+      "code": "phu_luc_v",
+      "title": "……., ngày……. tháng……. năm……… THÔNG BÁO KHỞI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_v.md",
+      "sha256": "ac8f298a0c2e7241dd83d0be469bf959a92d3e4638221f3491899f8db55eafb3",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_vi",
+      "code": "phu_luc_vi",
+      "title": "……., ngày……. tháng……. năm……… BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_vi.md",
+      "sha256": "ee55133125729b5532eb8857c329afdd58e26c134ff4158820326b59a897385b",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_vii",
+      "code": "phu_luc_vii",
+      "title": "……., ngày……. tháng……. năm……… THÔNG BÁO",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_vii.md",
+      "sha256": "1d0b1bc29b6a60d672d69b3221c52699fcb21e5a351fc508a67fc18970bb1f96",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_viii",
+      "code": "phu_luc_viii",
+      "title": "DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_viii.md",
+      "sha256": "0085a94fd716f321b0b62ba58ad4f82fa44b988d50a8987716459ae47b1a3690",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

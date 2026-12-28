@@ -1,0 +1,54 @@
+{
+  "table_id": "bang_03",
+  "table_number": "03",
+  "title": "Bảng 03 (Điều 5. Hiệu lực thi hành)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 6,
+  "columns_count": 5,
+  "headers": [
+    "Số TT",
+    "Tên văn bản",
+    "Số, ngày, tháng, năm ban hành",
+    "Cơ quan ban hành",
+    "Ghi chú"
+  ],
+  "records": [
+    {
+      "Số TT": "I\n1\n2\n3\n…",
+      "Tên văn bản": "Các văn bản pháp lý\n…\n…\n…\n…",
+      "Số, ngày, tháng, năm ban hành": "",
+      "Cơ quan ban hành": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "II",
+      "Tên văn bản": "Hợp đồng, phụ lục hợp đồng (nếu có), hợp đồng bổ sung (nếu có)",
+      "Số, ngày, tháng, năm ban hành": "",
+      "Cơ quan ban hành": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "1\n2\n3",
+      "Tên văn bản": "…\n…\n…",
+      "Số, ngày, tháng, năm ban hành": "",
+      "Cơ quan ban hành": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "III",
+      "Tên văn bản": "Kết luận của các cơ quan Thanh tra, Kiểm toán nhà nước, kiểm tra, kết quả điều tra của các cơ quan pháp luật\n(Trường hợp không có thì phải ghi cụ thể là “không có”)",
+      "Số, ngày, tháng, năm ban hành": "",
+      "Cơ quan ban hành": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "1\n2\n3",
+      "Tên văn bản": "…\n…\n…",
+      "Số, ngày, tháng, năm ban hành": "",
+      "Cơ quan ban hành": "",
+      "Ghi chú": ""
+    }
+  ],
+  "footnotes": []
+}

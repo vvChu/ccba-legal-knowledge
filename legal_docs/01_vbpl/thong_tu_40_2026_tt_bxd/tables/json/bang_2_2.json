@@ -1,0 +1,28 @@
+{
+  "table_id": "bang_2_2",
+  "table_number": "2.2",
+  "title": "Bảng 2.2. ĐỊNH MỨC CHI PHÍ GIÁN TIẾP",
+  "title_source": "caption",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 2,
+  "columns_count": 6,
+  "headers": [
+    "STT",
+    "Nội dung",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤15",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤50",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤100",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — >100"
+  ],
+  "records": [
+    {
+      "STT": "1",
+      "Nội dung": "Định mức tỷ lệ (%) chi phí gián tiếp",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤15": "66",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤50": "63",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤100": "60",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — >100": "56"
+    }
+  ],
+  "footnotes": []
+}

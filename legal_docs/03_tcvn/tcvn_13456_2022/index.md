@@ -1,31 +1,47 @@
-# TCVN 13456:2022 — Phòng cháy chữa cháy — Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn — Yêu cầu thiết kế, lắp đặt
+# Bản Đồ Định Vị Gói Tri Thức OKF v2.5 Universal: TCVN 13456:2022
 
 > [!NOTE]
-> **Mã số:** TCVN 13456:2022  
-> **Cơ quan ban hành:** Bộ Khoa học và Công nghệ (Quyết định số 234/QĐ-BKHCN ngày 01/03/2022)  
-> **Cơ quan chủ trì biên soạn:** Cục Cảnh sát Phòng cháy, chữa cháy và cứu nạn, cứu hộ (Bộ Công an)  
-> **Ngày ban hành:** 01/03/2022  
-> **Ngày có hiệu lực:** 01/03/2022  
-> **Trạng thái:** Còn hiệu lực  
-> **Tài liệu nguồn:** `sources/tcvn_13456_2022.pdf` (Vector rendered) & `sources/tcvn_13456_2022_raw_scan.pdf` (Dual-PDF Archive theo ADR 0043)
+> **Văn bản:** Phòng cháy chữa cháy — Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn — Yêu cầu thiết kế, lắp đặt
+> **Cơ quan ban hành:** Bộ Khoa học và Công nghệ (Người ký: Bộ Khoa học và Công nghệ).
+> **Hiệu lực:** 2022-03-01 (`status: active`).
+> **Mỏ neo PDF Vector Kết xuất Song song (Dual-PDF) (`docx_vector_rendered`):** [tcvn_13456_2022.pdf](./sources/tcvn_13456_2022.pdf) *(SHA-256: `89018531d7f1b10fe6e4e096567e863d5621ce60751d1b53a9b3e642cb35fd74`)*. 
 
 ---
 
-## 📑 Mục lục Tiêu chuẩn
+## 1. Thành Phần Giao Diện Agent (OKF v2.5 Universal Compartments)
 
-- **1. Phạm vi áp dụng:** Thiết kế, lắp đặt phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn cho gian phòng, nhà và công trình xây dựng mới, cải tạo, sửa chữa hoặc thay đổi công năng.
-- **2. Tài liệu viện dẫn:** TCVN 7722-2-22:2013, ISO 3864-1, TCVN 4379:1989, TCVN 8092:2009, TCVN 5053:1990.
-- **3. Thuật ngữ và định nghĩa:** Chiếu sáng khẩn cấp, chiếu sáng sự cố, chiếu sáng thoát nạn, biển báo an toàn, thời gian hoạt động danh định.
-- **4. Quy định chung:** Phân vùng chiếu sáng, nguồn cấp điện liên tục tối thiểu $\ge 2\text{h} - 3\text{h}$.
-- **5. Yêu cầu thiết kế, lắp đặt chiếu sáng sự cố:** Vị trí lắp đặt, độ rọi tối thiểu tại sàn thoát nạn, độ rọi điểm có nguy cơ cao.
-- **6. Yêu cầu thiết kế, lắp đặt biển báo chỉ dẫn thoát nạn:** Kích thước, khoảng cách nhận biết, chiều cao treo lắp đặt.
-- **Phụ lục A:** Sơ đồ hướng dẫn lắp đặt và phân vùng thoát nạn.
+- [Toàn văn Quy phạm](./tcvn_13456_2022.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
+- [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `46` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `46` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `2` phụ lục quy phạm độc lập.
+- [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
----
+## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-## 📂 Ngăn kéo Dữ liệu Chuyên dụng (OKF v2.4 Universal Compartments)
+- [1  PHAM VI AP DUNG](./tcvn_13456_2022.md#muc-1) `[L63–L66]`
+- [2  TÀI LIỆU VIỆN DẪN](./tcvn_13456_2022.md#muc-2) `[L69–L82]` *(tr. 1)*
+- [3  THUẬT NGỮ VÀ ĐỊNH NGHĨA](./tcvn_13456_2022.md#muc-3) `[L85–L104]` *(tr. 2)*
+- [3.4  Chiếu sáng đường thoát nạn (escape route lighting)](./tcvn_13456_2022.md#muc-3-4) `[L107–L158]` *(tr. 2)*
+- [3.13  Độ chói (luminance)](./tcvn_13456_2022.md#muc-3-13) `[L161–L170]` *(tr. 4)*
+- [3.15  |](./tcvn_13456_2022.md#muc-3-15) `[L173–L178]`
+- [4  QUY ĐỊNH CHUNG](./tcvn_13456_2022.md#muc-4) `[L181–L182]`
+- [4.1  Việc thiết kế, lắp đặt phương tiện chiếu sáng và chỉ dẫn thoát nạn phải tuân thủ các yêu cầu, quy đị](./tcvn_13456_2022.md#muc-4-1) `[L185–L186]` *(tr. 4)*
+- [4.2  Phương tiện chiếu sang sự cố và chỉ dẫn thoát nạn bao gồm: đèn chiếu sáng sự có; biển báo an toàn; s](./tcvn_13456_2022.md#muc-4-2) `[L189–L190]` *(tr. 4)*
+- [4.3  Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn phải được lựa chọn, trang bị phù hợp để đảm bảo tầ](./tcvn_13456_2022.md#muc-4-3) `[L193–L194]` *(tr. 4)*
+- [4.4  Lắp đặt đèn chiếu sáng sự cố và biển báo an toàn phải phù hợp theo quy định của TCVN 7722-](./tcvn_13456_2022.md#muc-4-4) `[L197–L200]` *(tr. 4)*
+- [4.5  Đèn chiếu sáng sự cố và biển báo an toàn có nguồn điện dự phòng phải đảm bảo thời gian hoạt động 6n ](./tcvn_13456_2022.md#muc-4-5) `[L203–L204]` *(tr. 4)*
+- [4.6  Biển báo an toàn phải được nhìn thấy rõ ràng các chữ “LOI RA” hoặc chữ "EXIT”, ký hiệu hình học khác](./tcvn_13456_2022.md#muc-4-6) `[L207–L208]` *(tr. 5)*
+- [5  YÊU CẦU THIẾT KẾ, LẮP ĐẶT](./tcvn_13456_2022.md#muc-5) `[L211–L212]` *(tr. 5)*
+- [5.1  Chiếu sáng sự có](./tcvn_13456_2022.md#muc-5-1) `[L215–L216]` *(tr. 5)*
+- [5.1.1  Đèn chiếu sáng sự cố phải được lắp đặt cho các khu vực của nhà va công trình tại các vị trí sau:](./tcvn_13456_2022.md#muc-5-1-1) `[L219–L240]` *(tr. 5)*
+- *(… và 19 điều/mục khác trong `clauses.json`)*
 
-- **Thân tiêu chuẩn:** [`tcvn_13456_2022.md`](./tcvn_13456_2022.md)
-- **Cây điều khoản AST:** [`clauses.json`](./clauses.json)
-- **Bộ câu hỏi Q&A Benchmark:** [`qa_benchmark.json`](./qa_benchmark.json)
-- **Kho nguồn:** [`sources/`](./sources/)
+## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
+
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Giới hạn gây lóa tạm thời
+
+## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
+
+- **Căn cứ ban hành:** `quyet_dinh_234_qd_bkhcn_2022`

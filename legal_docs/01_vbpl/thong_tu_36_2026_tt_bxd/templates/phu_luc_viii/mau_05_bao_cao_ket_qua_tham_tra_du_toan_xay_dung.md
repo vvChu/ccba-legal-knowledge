@@ -1,15 +1,14 @@
 ---
-title: "Mẫu số 05 - Báo cáo kết quả thẩm tra dự toán xây dựng công trình"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 05"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 05 - Báo cáo kết quả thẩm tra dự toán xây dựng công trình
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 05
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# MẪU SỐ 05 - BÁO CÁO KẾT QUẢ THẨM TRA DỰ TOÁN XÂY DỰNG CÔNG TRÌNH
+# Mẫu số 05 — Báo cáo kết quả thẩm tra dự toán xây dựng công trình
 *(Kèm theo Phụ lục VIII Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

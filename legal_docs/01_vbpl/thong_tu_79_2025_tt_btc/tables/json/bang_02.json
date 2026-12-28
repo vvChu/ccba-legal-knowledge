@@ -1,0 +1,102 @@
+{
+  "table_id": "bang_02",
+  "table_number": "02",
+  "title": "Bảng 02 (Phần này giới thiệu khái quát thông tin về dự án như sau:)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 10,
+  "columns_count": 7,
+  "headers": [
+    "Nội dung thống kê",
+    "Tổng số",
+    "Hàng hóa",
+    "Xây lắp",
+    "Phi tư vấn",
+    "Tư vấn",
+    "Hỗn hợp"
+  ],
+  "records": [
+    {
+      "Nội dung thống kê": "Tổng số gói thầu",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Tổng số gói thầu đã có kết quả lựa chọn nhà thầu",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Tỷ lệ tiết kiệm trung bình",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Số lượng nhà thầu trung bình tham gia đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, chào giá trực tuyến theo quy trình thông thường",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Tỷ lệ gói thầu đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, chào giá trực tuyến theo quy trình thông thường chỉ có 01 nhà thầu tham dự trên tổng số gói thầu",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Tỷ lệ gói thầu có kiến nghị về hồ sơ mời thầu",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Tỷ lệ gói thầu có kiến nghị về các nội dung khác trong quá trình tổ chức lựa chọn nhà thầu, kết quả lựa chọn nhà thầu",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Số lần không trả lời yêu cầu làm rõ hồ sơ mời thầu",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    },
+    {
+      "Nội dung thống kê": "Số lần không trả lời kiến nghị về hồ sơ mời thầu, các nội dung khác trong quá trình tổ chức lựa chọn nhà thầu và kết quả lựa chọn nhà thầu",
+      "Tổng số": "",
+      "Hàng hóa": "",
+      "Xây lắp": "",
+      "Phi tư vấn": "",
+      "Tư vấn": "",
+      "Hỗn hợp": ""
+    }
+  ],
+  "footnotes": []
+}

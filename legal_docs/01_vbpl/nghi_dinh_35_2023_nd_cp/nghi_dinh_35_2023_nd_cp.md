@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định 35/2023/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng
-description: Nghị định 35/2023/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng
+title: Nghị định 35/2023/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định thuộc
+  lĩnh vực quản lý nhà nước của Bộ Xây dựng
+description: Nghị định 35/2023/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định
+  thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng
 tags:
 - vbpl
 - nghị_định
@@ -21,6 +23,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_35_2023_nd_cp.pdf
   sha256: 281639861503b2297d584a775c6118adc4be380ba48fcba4c1ba5136850f040e
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 

@@ -32,10 +32,12 @@ laws:
       sha256: 845027819231cccc087ba21c6a959b9a670ced96fc9da9e34185e30eef182d45
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_nha_o_2023_27_2023_qh15/luat_nha_o_2023_27_2023_qh15.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 20e094b919ac9b2acef4ded15040ee3b2c9043776cdbff57d12eba01ad906305
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_nha_o_2023_27_2023_qh15/luat_nha_o_2023_27_2023_qh15.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: Luat-Dat-dai-2024-31-2024-QH15-523642
   document_number: 31/2024/QH15
   type: Luật
@@ -58,10 +60,12 @@ laws:
       sha256: a626dcf54621f31a567c22957d65546f8f35a95bdc250b8cd77fc7fff8966398
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_dat_dai_2024_31_2024_qh15/luat_dat_dai_2024_31_2024_qh15.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 65500a3ff2553d7bd85ea5175f7cff526cb80e75d863c9b913bb9fef09f7a6d9
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_dat_dai_2024_31_2024_qh15/luat_dat_dai_2024_31_2024_qh15.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: TT-79-2025-TT-BTC
   document_number: 79/2025/TT-BTC
   type: Thông tư
@@ -88,11 +92,12 @@ laws:
       sha256: 0c13a7f6c2029a5a5ce2ede3851616aa3b290d3a0618fe15a6c96d0f2690c35a
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_79_2025_tt_btc/thong_tu_79_2025_tt_btc.pdf
       status: verified
-      origin: official_gazette_pdf
+      origin: born_digital_signed_pdf
     docx:
       sha256: b54d46c92d116d88deff8ea2ff6105d52a1c4c5e88886036d2f28910d64d3fa9
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_79_2025_tt_btc/thong_tu_79_2025_tt_btc.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: Luat-Phong-chay-chua-chay-va-cuu-nan-cuu-ho-2024-55-2024-QH15-621347
   document_number: 55/2024/QH15
   type: Luật
@@ -118,10 +123,12 @@ laws:
       sha256: 706a8bfbb2328ca11e2e54bd44849b22854256a2d68240cdf8fa320909c6f90b
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_phong_chay_chua_chay_va_cuu_nan_cuu_ho_2024_55_2024_qh1/luat_55_2024_qh15.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 6c306d82325a341fdd4b736809a9b7e4b2cbb4af8df918c57b82478475e6685f
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_phong_chay_chua_chay_va_cuu_nan_cuu_ho_2024_55_2024_qh1/luat_phong_chay_chua_chay_va_cuu_nan_cuu_ho_2024_55_2024_qh1.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: Luat-Xay-dung-2025-135-2025-QH15
   document_number: 135/2025/QH15
   type: Luật
@@ -175,6 +182,7 @@ laws:
       sha256: 05acbb409d643d4705af537edf881b1147f5262646c5c5ad2ddf853827e272e9
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_xay_dung_2025_135_2025_qh15/luat_xay_dung_2025_135_2025_qh15.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: d480938ffa90ec9b2ba5a37eb5c5112b4418f741a6ebd7c9a9d035361deb689c
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_xay_dung_2025_135_2025_qh15/luat_135_2025_qh15.docx
@@ -216,6 +224,7 @@ laws:
       sha256: f51f78ef955652fadc67325700ebc345af6cfd3ba4c365e676b69b1e18dbac2a
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_dau_thau_2023_22_2023_qh15/luat_dau_thau_2023_22_2023_qh15.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 9e884a9ba5d9cf4841e3c816618efe67b515dd1a609d59c8cc24eb076add32b5
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_dau_thau_2023_22_2023_qh15/luat_22_2023_qh15.docx
@@ -251,10 +260,12 @@ laws:
       sha256: 364ebb2459cf4f3638d31690682a362c7fb47e3fc30161f56574eabf43226bf3
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_57_2024_qh15/luat_57_2024_qh15.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: b289728758ddf81fa4e99edfb6e76c49376f92052edb4b0ee36705d179a7eef4
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_57_2024_qh15/luat_57_2024_qh15.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: luat_90_2025_qh15
   document_number: 90/2025/QH15
   type: Luật
@@ -282,10 +293,12 @@ laws:
       sha256: 6f278580537185266af63c1dadc0c4262252e608929570b4b3d60c466bc6a60c
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_90_2025_qh15/luat_90_2025_qh15.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 2fcef30caf63d964df14b8d66f4241e6bcdd7af1c7f290b29ada04de4a9383db
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_90_2025_qh15/luat_90_2025_qh15.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_217_2026_nd_cp
   document_number: 217/2026/NĐ-CP
   title: Nghị định 217/2026/NĐ-CP về Quản lý dự án đầu tư xây dựng
@@ -314,6 +327,7 @@ laws:
       sha256: a3742e98f30a3a7c4048ad0d975d679e0bde5590f7666cb16ef7f74a5846b8ee
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_217_2026_nd_cp/nghi_dinh_217_2026_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 0e72ea3e16f596bd9f8023293f5946a452e841be1d07a7fac600f40a5e8b650a
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_217_2026_nd_cp/nghi_dinh_217_2026_nd_cp.docx
@@ -350,6 +364,7 @@ laws:
       sha256: 06d622660e8bb486109e8f1e17ca881cad3b40826952edc12b15ddc775bd8fbb
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_207_2026_nd_cp/nghi_dinh_207_2026_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 6075a48964e1a8ffe84e6d1106a53fd3b724505f566fe4ec9c6847f8fe6e6ec0
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_207_2026_nd_cp/nghi_dinh_207_2026_nd_cp.docx
@@ -388,6 +403,7 @@ laws:
       sha256: c2449b8bf63ec3e7ce6ea095091f979ffbc90509eecd32bd0c26e46950513def
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_212_2026_nd_cp/nghi_dinh_212_2026_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: bb9b651e55140864032987139230c72ff55e1bac6c4459dfa26431300e5d59a1
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_212_2026_nd_cp/nghi_dinh_212_2026_nd_cp.docx
@@ -423,6 +439,7 @@ laws:
       sha256: b673a4c95431edad0c9c34eb5b2b6321b2c84eb0d2ea954ca82a8e4f051546a5
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_206_2026_nd_cp/nghi_dinh_206_2026_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 59417a6321ae8bff4b71da893e86e4d286e16a2d7a9589c6d4fd23e37587b79b
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_206_2026_nd_cp/nghi_dinh_206_2026_nd_cp.docx
@@ -460,6 +477,7 @@ laws:
       sha256: 5668eef549d08dcb1955c209581bfda0092029d4657bef95e51b85959485b3d9
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_210_2026_nd_cp/nghi_dinh_210_2026_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: b60801b38a87cd6dfe0a3f680999aa1f7ca3d48306f86825c9e2765ff993d598
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_210_2026_nd_cp/nghi_dinh_210_2026_nd_cp_raw_scan.pdf
@@ -489,9 +507,10 @@ laws:
   source_file_size_kb: 12.8
   source_assets:
     pdf:
-      sha256: df417e2903348560a7641b9f4308be938ae0a173c57a7630ce7687687cf71769
+      sha256: d2d6bbc450291b8b55c825cbd6affbd349b5ebbd5047d13ae3ebfcf7f0e01150
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_209_2026_nd_cp/nghi_dinh_209_2026_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: cf2185c2bb12a463cb89bab82ed89316c6bb4d05f97a61e214e973f0a16f7ba2
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_209_2026_nd_cp/nghi_dinh_209_2026_nd_cp.docx
@@ -522,9 +541,10 @@ laws:
   source_file_size_kb: 61.6
   source_assets:
     pdf:
-      sha256: a0a064fc9401ed4cc860100b171adad3258219086b3563abd37b3a8806630a4e
+      sha256: 66c91e4659f294ca57654e398b6cb158fb7c55d2cd140b7019a341d8e02c9c65
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_193_2026_nd_cp/nghi_dinh_193_2026_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: cee7740353d88125e2072827758fa9dfe45f831c8370dc94d3eb6ca45458c0f2
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_193_2026_nd_cp/nghi_dinh_193_2026_nd_cp.docx
@@ -552,9 +572,10 @@ laws:
   sha256: 4bfbb20fac8b961afe92a8f9e3329cf078636df503bcfc391aa45ea2df0257ec
   source_assets:
     pdf:
-      sha256: f4f8993ffe37a93d26f335571793d3369a69737b0ed26504aba486ae38343f6a
+      sha256: 6808c77f7438e0a15d7fc688726be181f476d958cf5f907ebc184afc0dc87262
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_105_2025_nd_cp/nghi_dinh_105_2025_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
   pdf_origin: docx_vector_rendered
   raw_scan_pdf: legal_docs/01_vbpl/nghi_dinh_105_2025_nd_cp/sources/nghi_dinh_105_2025_nd_cp_raw_scan.pdf
 - id: nghi_dinh_24_2024_nd_cp
@@ -584,6 +605,7 @@ laws:
       sha256: 0ddc02e55b53db8fec465ea3acdf35e0ede867d29f0a604f5ac5052ea77157c2
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_24_2024_nd_cp/nghi_dinh_24_2024_nd_cp.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: a74c52aa0a1c21f86a096971f3a972bebe46ac3c195bbe5c60b4b5da0853bd7f
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_24_2024_nd_cp/nghi_dinh_24_2024_nd_cp.docx
@@ -621,10 +643,12 @@ laws:
       sha256: 8512ccb3393c2d1f833a7de251ac46a9847a0d0da154a33004210651def327d7
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_101_2026_tt_bqp/thong_tu_101_2026_tt_bqp.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: f174b547c868d88a1d4d41abb14f3d29123f2ed8a92caefa8e11c15e6931e884
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_101_2026_tt_bqp/thong_tu_101_2026_tt_bqp.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: thong_tu_32_2026_tt_bxd
   document_number: 32/2026/TT-BXD
   title: Thông tư 32/2026/TT-BXD quy định chi tiết một số điều của Nghị định 207/2026/NĐ-CP
@@ -652,10 +676,12 @@ laws:
       sha256: ea27c3c8030538e7c0c025b8fd29884f938c3b2cb95ab8182b5a58b420ab2790
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_32_2026_tt_bxd/thong_tu_32_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: abde74431a6960442c414673a19ea8e6b451c99c883dd68b5601590ab2c4ea32
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_32_2026_tt_bxd/thong_tu_32_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_33_2026_tt_bxd
   document_number: 33/2026/TT-BXD
   title: Thông tư 33/2026/TT-BXD về đánh giá an toàn công trình trong quá trình khai
@@ -683,10 +709,12 @@ laws:
       sha256: 73b9b92da82b5a2ca53f7c0b53936fdd35eec0fd40b24a44d00179fe1ff62399
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_33_2026_tt_bxd/thong_tu_33_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: 9367ee8a8ae0df89b1e2c91f0ff84e7fb312dfe18d154a342046c039b22de185
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_33_2026_tt_bxd/thong_tu_33_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_34_2026_tt_bxd
   document_number: 34/2026/TT-BXD
   title: Thông tư 34/2026/TT-BXD quy định chi tiết về cấp công trình xây dựng phục
@@ -715,10 +743,12 @@ laws:
       sha256: b65419b559da67420d9b6b0681ddfa695c29ad8b3ae270ed70b2a545f6a17aae
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_34_2026_tt_bxd/thong_tu_34_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: e32ebf134ce9485fe3b03be826549edf5690365e55c8f020eaf3974bb661b9e4
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_34_2026_tt_bxd/thong_tu_34_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_36_2026_tt_bxd
   document_number: 36/2026/TT-BXD
   title: Thông tư 36/2026/TT-BXD hướng dẫn xác định và quản lý chi phí đầu tư xây
@@ -748,10 +778,12 @@ laws:
       sha256: 6ef24aa5112ab267fbad9c66f5b17fbc7c8b7c9015ae370f71864d327febd20c
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_36_2026_tt_bxd/thong_tu_36_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 89df583067507576e3a192adcad16b2262374a1de9ce0f5eb99fbd3331419e7d
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_36_2026_tt_bxd/thong_tu_36_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: thong_tu_37_2026_tt_bxd
   document_number: 37/2026/TT-BXD
   title: Thông tư 37/2026/TT-BXD hướng dẫn phương pháp xác định định mức dự toán và
@@ -782,10 +814,12 @@ laws:
       sha256: beb581cec6b66d74a774c69b8d4d744710f641a9d59a25a82cfce1487e04bd3f
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_37_2026_tt_bxd/thong_tu_37_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: e89f23bf792854d1cc0535d3c7f1b3328c60eafc57c0834b09928473a1cc5e36
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_37_2026_tt_bxd/thong_tu_37_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_38_2026_tt_bxd
   document_number: 38/2026/TT-BXD
   title: Thông tư 38/2026/TT-BXD ban hành hệ thống định mức xây dựng quốc gia
@@ -815,6 +849,8 @@ laws:
       sha256: 79d952610a16a3556f9903f37383259a1a2c01f6aef13c03042b449462ae54ef
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_38_2026_tt_bxd/thong_tu_38_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_vector_pdf
+  pdf_origin: born_digital_vector_pdf
 - id: thong_tu_39_2026_tt_bxd
   document_number: 39/2026/TT-BXD
   title: Thông tư 39/2026/TT-BXD hướng dẫn cơ sở dữ liệu quốc gia về hoạt động xây
@@ -842,10 +878,12 @@ laws:
       sha256: fcbd63740d9d284018c986e44ffea60ec9836120e0cad0d595e54b78dd660396
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_39_2026_tt_bxd/thong_tu_39_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: 975834ef42aa0c7f72720d3b1b178e8628079e0b6da89c293e9c04b375f6893e
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_39_2026_tt_bxd/thong_tu_39_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_40_2026_tt_bxd
   document_number: 40/2026/TT-BXD
   title: Thông tư 40/2026/TT-BXD hướng dẫn xác định chi phí bảo trì công trình xây
@@ -873,10 +911,12 @@ laws:
       sha256: 5f0cceab8d62dae9d46bb333eeb3ea227129e029d1bbf971304714ee62702fcf
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_40_2026_tt_bxd/thong_tu_40_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: 1cd42693c2c0f805b14e3b0cda9be6b9fcf78a2f8c66e854b863d0265613dee4
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_40_2026_tt_bxd/thong_tu_40_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_41_2026_tt_bxd
   document_number: 41/2026/TT-BXD
   title: Thông tư 41/2026/TT-BXD về quản lý chất lượng sản phẩm, hàng hóa vật liệu
@@ -904,10 +944,12 @@ laws:
       sha256: 5fd3c24a5062d11526ba966c6a7e8933f389bb5df7cb26a26cbac34a6a85ff30
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_41_2026_tt_bxd/thong_tu_41_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: dc6bc2ebcaf83d15e153e3b567a6d24bc0f7e5f0359cf2f388dd1b120a79788f
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_41_2026_tt_bxd/thong_tu_41_2026_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_73_2026_tt_btc
   document_number: 73/2026/TT-BTC
   title: Thông tư 73/2026/TT-BTC quy định hệ thống mẫu biểu trong công tác quyết toán
@@ -936,6 +978,7 @@ laws:
       sha256: cfe773380ebcf65f10760a5c5264d441c47f571c011682e087e8025e36fd0ab1
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_73_2026_tt_btc/thong_tu_73_2026_tt_btc.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 5f39e1b1c5da80c374b896d42d5035d269dfd344c66f521878061274cb8bf435
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_73_2026_tt_btc/thong_tu_73_2026_tt_btc.docx
@@ -973,6 +1016,7 @@ laws:
       sha256: 284e2f3c62a0a42babc4853f69c554fb894e7c8b89c3006d1d80e6947b709daf
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_79_2026_tt_btc/thong_tu_79_2026_tt_btc.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 5476b800d1d32cba5137c97271da0f2297baabbc5106aecdd7e79e02e4bc924a
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_79_2026_tt_btc/thong_tu_79_2026_tt_btc.docx
@@ -1010,6 +1054,7 @@ laws:
       sha256: 307cbfe4c251983d9a45d76218655ad28118b766c096b88afff3f4574a68f30b
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_01_2021_bxd/qcvn_01_2021_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: d99bc333dade2c16b607e135bd6c94728aef926ac556b1e459c020d1bf47026e
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_01_2021_bxd/qcvn_01_2021_bxd_raw_scan.pdf
@@ -1041,10 +1086,12 @@ laws:
       sha256: 0375f3b798e01dfde379710648c8024edc71b5718ec5ee4f0e405764620c7a7d
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_02_2022_bxd/qcvn_02_2022_bxd.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: f4aba3c7ee8f9f04f5515fdd27e2930d9ef7ca71dd88f75fa2538ba883fd927f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_02_2022_bxd/qcvn_02_2022_bxd.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: QCVN-03-2022-BXD
   document_number: QCVN 03:2022/BXD
   title: QCVN 03:2022/BXD — Quy chuẩn kỹ thuật quốc gia về Phân cấp công trình phục
@@ -1073,6 +1120,7 @@ laws:
       sha256: d009707dae04dd80deb77b72b529cbf5d7be65b7af2b43dc3874863037075b51
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_03_2022_bxd/qcvn_03_2022_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: f0f1a871b1a73ac209911f508ab8f64999ec39237a6538d2b71a08a5b277e380
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_03_2022_bxd/qcvn_03_2022_bxd_raw_scan.pdf
@@ -1117,6 +1165,7 @@ laws:
       sha256: c34d11842766492d9acd48ef27c738ab9b4a0431cf12228e93fe7b2537752524
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_04_2021_bxd/qcvn_04_2021_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: 4827e5ff550a4e12c5e43e062ea723b3764b084f7e1d38f58fa38ff2bdab0311
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_04_2021_bxd/qcvn_04_2021_bxd_raw_scan.pdf
@@ -1155,6 +1204,7 @@ laws:
       sha256: 16739a493072fd11246bb00f3a3747529ba9389ccde3742df1363984a0f2f0b8
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     amendment_pdf:
       sha256: 61228c151c373924bdad12965fe3f04768c85cd74fef36c9ae80432eb6954a4a
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_06_2022_bxd/sd1_2023_qcvn_06_2022_bxd.pdf
@@ -1197,6 +1247,7 @@ laws:
       sha256: 1766dc54506c0c249ff940e560090e2ab670170737b716785fa72ae217d43951
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_09_2017_bxd/qcvn_09_2017_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: bcfe880f97b9c27a7d4948334392679dc557e6e6572243925d39f5e0d9673402
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_09_2017_bxd/qcvn_09_2017_bxd_raw_scan.pdf
@@ -1285,12 +1336,14 @@ laws:
       sha256: e1d0d1961ef9bd97ce4ded969ac84a91b24be0e73fdaf0c9da18027426a1387f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_03_2023_bca/qcvn_03_2023_bca.pdf
       status: verified
+      origin: born_digital_vector_pdf
   relations:
     replaces: QCVN-03-2021-BCA
   okf_spec: v2.4 Universal
   converter_version: 0.4.0
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-09-14T15:12:00.000000+00:00'
+  pdf_origin: born_digital_vector_pdf
 - id: QCVN-07-2023-BXD
   document_number: QCVN 07:2023/BXD
   title: QCVN 07:2023/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ
@@ -1319,6 +1372,7 @@ laws:
       sha256: 0c191f4c008671255aeffd08d334edc2da0c4b1410a2c7f006bfe813e5676435
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_07_2023_bxd/qcvn_07_2023_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: bf4612e32fba3a63314191181060e1fc1a986877a909819642cf20a6450fe2e3
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_07_2023_bxd/qcvn_07_2023_bxd_raw_scan.pdf
@@ -1359,6 +1413,7 @@ laws:
       sha256: 6faaf96c921cb3de362f15a46e2c1f2802912f07591bfbefc62b52d60dd0f82f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_10_2024_bxd/qcvn_10_2024_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: 217a148a6bdc600064c2f350d7b1cb6a996f7ed095bcba373d29125feaf37960
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_10_2024_bxd/qcvn_10_2024_bxd_raw_scan.pdf
@@ -1399,12 +1454,14 @@ laws:
       sha256: 68f56e36b6ce9d5f4244154249db15e62eaae32bcaaa29013b47d5305dfddcba
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_10_2025_bca/qcvn_10_2025_bca.pdf
       status: verified
+      origin: born_digital_vector_pdf
   relations:
     replaces: TCVN-3890-2023
   okf_spec: v2.4 Universal
   converter_version: 0.4.0
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-09-05T17:30:00.000000+00:00'
+  pdf_origin: born_digital_vector_pdf
 - id: QCVN-13-2018-BXD
   document_number: QCVN 13:2018/BXD
   title: QCVN 13:2018/BXD — Quy chuẩn kỹ thuật quốc gia về Gara ô tô
@@ -1431,6 +1488,7 @@ laws:
       sha256: 6b5a5a7d9f05cba125ab025062c90a1bac109c83543ce25ab2d41f0eaedd21ec
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_13_2018_bxd/qcvn_13_2018_bxd.pdf
       status: verified
+      origin: docx_vector_rendered
     raw_scan:
       sha256: 7ba60f4ae39d8b2bbad9858171682d1061f1e0e4f08b15dc4dd89cd30089903f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_13_2018_bxd/qcvn_13_2018_bxd_raw_scan.pdf
@@ -1470,11 +1528,13 @@ laws:
       sha256: 2e5901ad41314759851c6e6e910cd5e151cb5193e0b4556311a4afccb076363e
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_12_2014_bxd/qcvn_12_2014_bxd.pdf
       status: verified
+      origin: born_digital_vector_pdf
   relations: {}
   okf_spec: v2.4 Universal
   converter_version: 0.4.0
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-09-06T10:45:00.000000+00:00'
+  pdf_origin: born_digital_vector_pdf
 - id: QCVN-16-2023-BXD
   document_number: QCVN 16:2023/BXD
   title: Quy chuẩn kỹ thuật quốc gia về Sản phẩm, hàng hóa vật liệu xây dựng
@@ -1492,7 +1552,7 @@ laws:
   replaces: QCVN 16:2019/BXD
   pdf_path: legal_docs/02_qcvn/qcvn_16_2023_bxd/sources/qcvn_16_2023_bxd.pdf
   pdf_sha256: 5ea5429a6fd59de8c9b0d897b8f7ebe1ea78830ba51259aa3979074720983be5
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_signed_pdf
   cong_bao_number: 857+858/2023
   pdf_status: verified
   source_file: legal_docs/02_qcvn/qcvn_16_2023_bxd/sources/qcvn_16_2023_bxd.docx
@@ -1501,7 +1561,7 @@ laws:
       sha256: 5ea5429a6fd59de8c9b0d897b8f7ebe1ea78830ba51259aa3979074720983be5
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_16_2023_bxd/qcvn_16_2023_bxd.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_signed_pdf
     docx:
       sha256: 1287b8dcd338f8af8b9312c8fdca1a0c7b6abbccc367cf4e212fd956c6e4e17e
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_16_2023_bxd/qcvn_16_2023_bxd.docx
@@ -1523,7 +1583,7 @@ laws:
   replaces: QCVN 18:2014/BXD
   pdf_path: legal_docs/02_qcvn/qcvn_18_2021_bxd/sources/qcvn_18_2021_bxd.pdf
   pdf_sha256: af4410e65b5e6b227b7d5ff70f87cf3834dc0c0a8868d0b38b850b9e62cd9fd6
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_vector_pdf
   cong_bao_number: 33+34/2022
   pdf_status: verified
   source_file: legal_docs/02_qcvn/qcvn_18_2021_bxd/sources/qcvn_18_2021_bxd.docx
@@ -1532,7 +1592,7 @@ laws:
       sha256: af4410e65b5e6b227b7d5ff70f87cf3834dc0c0a8868d0b38b850b9e62cd9fd6
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_18_2021_bxd/qcvn_18_2021_bxd.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_vector_pdf
     docx:
       sha256: f8bd1971b63782152ba0d60991e1bdf4478b9baa2840caf36bc1f58c7f0fab12
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_18_2021_bxd/qcvn_18_2021_bxd.docx
@@ -1564,6 +1624,7 @@ laws:
       sha256: 799a6ab5a7b5223690255e3cd0ffe2bd38f4b0739c17bd7a0934ae4a005b3fdd
       vault_path: CCBA_Legal_Vault/01_vbpl/vn_hn_qd_38_2026_qd_ubnd/vn_hn_qd_38_2026_qd_ubnd.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: d6d6ce7b610434c20c078750a5344d2a8f9eaee133cc9ca3626fa58d6ef37fa5
       vault_path: CCBA_Legal_Vault/01_vbpl/vn_hn_qd_38_2026_qd_ubnd/vn_hn_qd_38_2026_qd_ubnd.docx
@@ -1607,10 +1668,12 @@ laws:
       sha256: 4bfc31972c1bf9222365fa5b6e30769cf4e8bab77b2ed9c664b1306fbb7b9ff9
       vault_path: CCBA_Legal_Vault/01_vbpl/10_2021_nd_cp/10_2021_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: fe681f6743cbfa149780f84bdb9afe8f2c5a2ea1f54d7cbc061715fc63cc88ad
       vault_path: CCBA_Legal_Vault/01_vbpl/10_2021_nd_cp/10_2021_nd_cp.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_339_2026_nd_cp
   document_number: 339/2026/NĐ-CP
   type: Nghị định
@@ -1638,6 +1701,7 @@ laws:
       sha256: 24842822059419ff9dc97b08bb35a0a118e89cd72201f4719e07a526011feb0b
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_339_2026_nd_cp/nghi_dinh_339_2026_nd_cp.pdf
       status: pending_acquisition
+      origin: gazette_scan_pdf
     docx:
       sha256: bd8568ccd6f9037977a65bc836b924b0486525a2229777aaf5a12b8925f6d75e
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_339_2026_nd_cp/nghi_dinh_339_2026_nd_cp.docx
@@ -1645,6 +1709,7 @@ laws:
   doc_id: nghi_dinh_339_2026_nd_cp
   category: 01_vbpl
   doc_type: vbpl
+  pdf_origin: gazette_scan_pdf
 - id: thong_tu_06_2021_tt_bxd
   document_number: 06/2021/TT-BXD
   type: Thông tư
@@ -1668,6 +1733,7 @@ laws:
       sha256: 5e64b48bcfa9660ac17df2019c6b9c95e01d49e181bbe650c9fbd9eed33ce817
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_06_2021_tt_bxd/thong_tu_06_2021_tt_bxd.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 636322ad85d7731be6bbb2eb191801683723d7a579f69afbefdcdf8fdf89f40e
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_06_2021_tt_bxd/thong_tu_06_2021_tt_bxd.docx
@@ -1706,6 +1772,7 @@ laws:
   sha256: 636322ad85d7731be6bbb2eb191801683723d7a579f69afbefdcdf8fdf89f40e
   source_file_size_kb: 68.1
   published_date: '2021-06-30'
+  pdf_origin: gazette_scan_pdf
 - id: quyet_dinh_1812_qd_bxd_2026
   document_number: 1812/QĐ-BXD
   type: Quyết định
@@ -1735,6 +1802,7 @@ laws:
       sha256: db769ac3c9f7795152aa7f8989b71974e9e2e18ef5afe0a87b8737a77627942e
       vault_path: CCBA_Legal_Vault/01_vbpl/quyet_dinh_1812_qd_bxd_2026/quyet_dinh_1812_qd_bxd_2026.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: d6e7c7d3fdd25a187fe66eeddfaf843741dc8054e575b0a0718652ed1f6a2e19
       vault_path: CCBA_Legal_Vault/01_vbpl/quyet_dinh_1812_qd_bxd_2026/quyet_dinh_1812_qd_bxd_2026.docx
@@ -1784,6 +1852,7 @@ laws:
     href: https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Quyet-dinh-2629-QD-TTg-2025-phe-duyet-Chuong-trinh-phat-trien-Chinh-phu-so-682760.aspx
     relationship: Guides
   pdf_tier: 1
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_31_2026_tt_bxd
   document_number: 31/2026/TT-BXD
   type: Thông tư
@@ -1812,6 +1881,7 @@ laws:
       sha256: 4863c9fa9cc07c9379c1e33c5c1b4981a4fea2de773cbe0edc96a6f65eb7055b
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_31_2026_tt_bxd/thong_tu_31_2026_tt_bxd.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: c060c2cafe5201227391ef75635c7463ce5fd335a785eb9f80fb0a4586196ebc
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_31_2026_tt_bxd/thong_tu_31_2026_tt_bxd.docx
@@ -1819,6 +1889,7 @@ laws:
   url: https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Thong-tu-31-2026-TT-BXD-sua-doi-01-2026-QCVN-04-2021-BXD-Nha-chung-cu-711082.aspx
   cong_bao_date: null
   pdf_tier: 1
+  pdf_origin: born_digital_vector_pdf
 - id: quyet_dinh_258_qd_ttg_2023
   document_number: 258/QĐ-TTg
   type: Quyết định
@@ -1845,6 +1916,7 @@ laws:
       sha256: e41d6a7f53322ac320a0aa5712ffe93378f9fd1a8f50adbeaaa9e677c53a49e8
       vault_path: CCBA_Legal_Vault/01_vbpl/quyet_dinh_258_qd_ttg_2023/quyet_dinh_258_qd_ttg_2023.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: c2e70d324c0eb1dab75ca2b1694e920270421aa2d8107264ee25c57e13ec0314
       vault_path: CCBA_Legal_Vault/01_vbpl/quyet_dinh_258_qd_ttg_2023/quyet_dinh_258_qd_ttg_2023.docx
@@ -1852,6 +1924,7 @@ laws:
   url: https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Quyet-dinh-258-QD-TTg-2023-ap-dung-Mo-hinh-thong-tin-cong-trinh-BIM-trong-hoat-dong-xay-dung-559799.aspx
   cong_bao_date: null
   pdf_tier: 1
+  pdf_origin: born_digital_vector_pdf
 - id: luat_93_2025_qh15
   document_number: 93/2025/QH15
   type: Luật
@@ -1882,6 +1955,7 @@ laws:
       sha256: 18e9ba52ff3a0eb6f43f20d723bb42a4cb95d2f91e1c02752b831ae055fdb2f9
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_93_2025_qh15/luat_93_2025_qh15.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: c54c348ab97c9b44e9da3177f36e8483534bc56b96109a3a67180eb8dbbf661a
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_93_2025_qh15/luat_93_2025_qh15.docx
@@ -1889,6 +1963,7 @@ laws:
   url: https://thuvienphapluat.vn/van-ban/Linh-vuc-khac/Luat-Khoa-hoc-Cong-nghe-va-Doi-moi-sang-tao-2025-so-93-2025-QH15-581164.aspx
   cong_bao_date: null
   pdf_tier: 1
+  pdf_origin: gazette_scan_pdf
 - id: thong_tu_20_2026_tt_bkhcn
   document_number: 20/2026/TT-BKHCN
   type: Thông tư
@@ -1923,6 +1998,7 @@ laws:
       sha256: e2c5d447f79de67f40573d40a59bedfb9983afc56ea9209938dc9fc18f9bcb2c
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_20_2026_tt_bkhcn/thong_tu_20_2026_tt_bkhcn.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: d5d66a279b57e6f58cee075352b0b30fe2e45fb17c16fce354fcf663a570d4ca
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_20_2026_tt_bkhcn/thong_tu_20_2026_tt_bkhcn.docx
@@ -1930,6 +2006,7 @@ laws:
   url: https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-20-2026-TT-BKHCN-sua-doi-cac-Thong-tu-de-cat-giam-thu-tuc-hanh-chinh-706286.aspx
   cong_bao_date: null
   pdf_tier: 1
+  pdf_origin: gazette_scan_pdf
 - id: thong_tu_09_2023_tt_bxd
   document_number: 09/2023/TT-BXD
   type: Thông tư
@@ -1942,7 +2019,8 @@ laws:
   relations:
     amends:
     - QCVN-06-2022-BXD
-  title: Thông tư 09/2023/TT-BXD ban hành Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình
+  title: Thông tư 09/2023/TT-BXD ban hành Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn
+    kỹ thuật quốc gia về an toàn cháy cho nhà và công trình
   bundle_path: legal_docs/01_vbpl/thong_tu_09_2023_tt_bxd/
   source_url: https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-09-2023-TT-BXD-sua-doi-1-2023-QCVN-06-2022-BXD-an-toan-chay-cho-nha-cong-trinh-583536.aspx
   pdf_path: legal_docs/01_vbpl/thong_tu_09_2023_tt_bxd/sources/thong_tu_09_2023_tt_bxd.pdf
@@ -1954,9 +2032,11 @@ laws:
       sha256: 61228c151c373924bdad12965fe3f04768c85cd74fef36c9ae80432eb6954a4a
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_09_2023_tt_bxd/thong_tu_09_2023_tt_bxd.pdf
       status: verified
+      origin: born_digital_vector_pdf
   doc_id: thong_tu_09_2023_tt_bxd
   category: 01_vbpl
   doc_type: vbpl
+  pdf_origin: born_digital_vector_pdf
 standards:
 - id: TCVN-7336-2021
   document_number: TCVN 7336:2021
@@ -1980,6 +2060,8 @@ standards:
       sha256: 77bb1cad1efdaefae6f32baddf238351aa1ef6309735532625cbf5fd608e596f
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7336_2021/tcvn_7336_2021.pdf
       status: verified
+      origin: born_digital_vector_pdf
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-2737-2023
   document_number: TCVN 2737:2023
   title: TCVN 2737:2023 Tải trọng và tác động
@@ -2001,6 +2083,7 @@ standards:
       sha256: 725cdc3dd6f2911871266dac32b942a656a370c2be39d453e1c4bd1265d37e90
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_2737_2023/tcvn_2737_2023.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: ae8d99a6e567d1f9864487bc7b9e0158ce0d3a7ee90677b42db8f1b9fccda6b5
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_2737_2023/tcvn_2737_2023.docx
@@ -2035,6 +2118,7 @@ standards:
       sha256: a66ec8bd1d7a41b9d9452f23762eff0bf6b13432d130be38d827bca7b5430eb0
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_3890_2023/tcvn_3890_2023.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 0cea22adf1c8241c9a41c0b8843eebd111b8afba7704498d7be87048106b0fbe
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_3890_2023/tcvn_3890_2023.docx
@@ -2067,6 +2151,7 @@ standards:
       sha256: 09f232314e39626aa1d48b8b120fa306981555a72f3e75f3968bb8fc92318b75
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5738_2021/tcvn_5738_2021.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: ae3c6382be521a2e598d613283ede57989beece24f9eb81d48a29322c99aeee0
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5738_2021/tcvn_5738_2021.docx
@@ -2098,6 +2183,7 @@ standards:
       sha256: 43ab2c26c98157d9e147628d2c03f7a4c7f6ebe8d6f7ff9e9a3e96c891d6f3fe
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5574_2018/tcvn_5574_2018.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 2a26b68bdb7e1b3d18c3ef7dc549e32115ee2ccc5580fd32c126ee1ecddd53fc
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5574_2018/tcvn_5574_2018.docx
@@ -2129,10 +2215,12 @@ standards:
       sha256: ec8a1fa7e5a02a286c9908c5a0d4163bc0f9e9d578b9499266dc2da9a5dc2723
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5687_2024/tcvn_5687_2024.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 4c88fc26a87dd4f58d009d9960be404f0f6491d0126c8594f09d0a50bc25a9cd
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5687_2024/tcvn_5687_2024.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-9385-2012
   document_number: TCVN 9385:2012
   title: TCVN 9385:2012 Chống sét cho công trình xây dựng - Hướng dẫn thiết kế, kiểm
@@ -2155,10 +2243,12 @@ standards:
       sha256: c70245de52d83f842f5dbb424810be53edf3793580ef1cbad8c6ce2027751145
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9385_2012/tcvn_9385_2012.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 9eee614cbf5ef79b034e78ad1558ac25dc30bc47a4c3ffae190ce423479d9d9b
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9385_2012/tcvn_9385_2012.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-5575-2024
   document_number: TCVN 5575:2024
   title: TCVN 5575:2024 Thiết kế kết cấu thép
@@ -2180,10 +2270,12 @@ standards:
       sha256: d3e647a3e9282c1761d6bcd407bedf2dbe7096760ef5473b4c8ab15ed72cb3ae
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5575_2024/tcvn_5575_2024.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 283d169ee622a0d50143df62224c9cd3235511b2b4c2ef5f9b2d764c902594aa
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5575_2024/tcvn_5575_2024.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-9386-2025
   document_number: TCVN 9386:2025
   title: 'TCVN 9386:2025 Thiết kế kết cấu chịu động đất - Phần 1: Quy định chung,
@@ -2206,10 +2298,12 @@ standards:
       sha256: 726a43400d4ccbbffae2d163df58843eec9d06a222f835c4439bb40f36e3c689
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9386_2025/tcvn_9386_2025.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 9018c5d7864c7c101b61ed087499f2ee4e85e624859af5b65620d8ec55538018
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9386_2025/tcvn_9386_2025.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-4513-1988
   document_number: TCVN 4513:1988
   title: TCVN 4513:1988 Cấp nước bên trong - Tiêu chuẩn thiết kế
@@ -2231,10 +2325,12 @@ standards:
       sha256: 3e14f31c27ca71cd5caa6326ec22b6f90f467c751ccc8a7108885db2811f7f4c
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4513_1988/tcvn_4513_1988.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: a63eaf24b0efc957d03faf532bdfa8ad18dd130f368b5aaf88394349a53c9ca5
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4513_1988/tcvn_4513_1988.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-4474-1987
   document_number: TCVN 4474:1987
   title: TCVN 4474:1987 Thoát nước bên trong - Tiêu chuẩn thiết kế
@@ -2256,10 +2352,12 @@ standards:
       sha256: 784ffaa13b597ba0a9d3c2f086ed2f3b511edbdfc61e81911a952e48db60cc0c
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4474_1987/tcvn_4474_1987.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: e76b6def0e2db544525a6151170b11926006ba4998f0eeb654dbc2bc63e2bc13
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4474_1987/tcvn_4474_1987.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-10304-2014
   document_number: TCVN 10304:2014
   title: TCVN 10304:2014 Móng cọc - Tiêu chuẩn thiết kế
@@ -2281,10 +2379,12 @@ standards:
       sha256: 6aa781e27949748eb06ea62962c5bd4c7f3f8e8e73d35dda02c5457e5b21c31e
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_10304_2014/tcvn_10304_2014.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: e93bbb4b82732aefcc1ee5b6f7cfca56401486da440daa408b04595613820a75
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_10304_2014/tcvn_10304_2014.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-9362-2012
   document_number: TCVN 9362:2012
   title: TCVN 9362:2012 Tiêu chuẩn thiết kế nền nhà và công trình
@@ -2306,10 +2406,12 @@ standards:
       sha256: bcb96afacabb51b0b17d3e9033d94219491ae9a9ef5efb8a643dfbd0491971df
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9362_2012/tcvn_9362_2012.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 177dfb1e776428514f12d8d0d0cf454ed39d7c576b50d9dbffd0b0e52f9cf983
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9362_2012/tcvn_9362_2012.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-4601-2012
   document_number: TCVN 4601:2012
   title: TCVN 4601:2012 Công sở cơ quan hành chính nhà nước - Yêu cầu thiết kế
@@ -2331,6 +2433,7 @@ standards:
       sha256: bbcc3be6473283733fe4a42b9a57a03bed5105d3f53c8638f6841121c1441389
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4601_2012/tcvn_4601_2012.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 3c1c798991ab5abe63b7338f4bd09073a6876515ad3e3be3485047371bf37472
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4601_2012/tcvn_4601_2012.docx
@@ -2368,6 +2471,7 @@ standards:
       sha256: 877ad610a52fca09b1878af740f4e5d1d72959f96dcc81faced0995c4288d0b1
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4470_2012/tcvn_4470_2012.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: f7e1b4d23c74ef1c98bf9d361204f331a45eee095bcddd97cd1d59983a694ce9
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4470_2012/tcvn_4470_2012.docx
@@ -2405,6 +2509,7 @@ standards:
       sha256: d5179fb71ed83cb53e43874b7eda18ad56db22dd0d8360d99e982a783379d5ee
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_3981_1985/tcvn_3981_1985.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 46575b1c876bb2bce47808182de845a266fe6c1a25b63fee000c136cf4e57bef
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_3981_1985/tcvn_3981_1985.docx
@@ -2414,6 +2519,7 @@ standards:
   converter_version: 0.4.0
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-09-19T12:08:30.000000+00:00'
+  pdf_origin: born_digital_vector_pdf
 - id: TCVN-ISO-19650-1-2021
   document_number: TCVN ISO 19650-1:2021
   title: 'TCVN 14177-1:2024 (TCVN ISO 19650-1:2021) Tổ chức và số hóa thông tin về
@@ -2437,6 +2543,7 @@ standards:
       sha256: abb3189b57d3556fb0b7f5f303902fe09bf664316a7e047faf648c154ee19689
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_iso_19650_1_2021/tcvn_iso_19650_1_2021.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 05086347524e89210b20a39aac7d75bac8f8f86a88e269eb25e7efa1d220a9f8
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_iso_19650_1_2021/tcvn_iso_19650_1_2021.docx
@@ -2475,6 +2582,7 @@ standards:
       sha256: 2c5f16fc80ca058998fc4cb86173418cfe8bd4246beca24e0b3d11cd10048522
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_iso_19650_2_2021/tcvn_iso_19650_2_2021.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 6d8e19e330cb20a6ce457efe17a5ad557d088037a59dd462579cd558e9fa9d52
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_iso_19650_2_2021/tcvn_iso_19650_2_2021.docx
@@ -2513,11 +2621,13 @@ standards:
       sha256: 975e4fa8ed20c3f9bce7a20fb232ce2180a8a43b6718307743360b8063086719
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_13967_2024/tcvn_13967_2024.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 86c85b83016b854cc04f04d89f376c1cae3e2d322a47bcddfa320aee5c0c11a6
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_13967_2024/tcvn_13967_2024.docx
       status: verified
   relations: {}
+  pdf_origin: gazette_scan_pdf
 - id: tcvn_9411_2012
   document_number: TCVN 9411:2012
   title: Tiêu chuẩn quốc gia TCVN 9411:2012 về Nhà ở liên kế - Tiêu chuẩn thiết kế
@@ -2540,11 +2650,13 @@ standards:
       sha256: f6bcc3778b5c23c8a0b2ae805633cb6eaa5e09abc0165e7051b51db44cc754ff
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9411_2012/tcvn_9411_2012.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: e41c8573b5d05ff8f9659b8e12ee267aaade5420e3be0dbee2a9bea093e87a23
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9411_2012/tcvn_9411_2012.docx
       status: verified
   relations: {}
+  pdf_origin: gazette_scan_pdf
 - id: tcvn_5065_1990
   document_number: TCVN 5065:1990
   title: Tiêu chuẩn Việt Nam TCVN 5065:1990 về Khách sạn - Tiêu chuẩn thiết kế
@@ -2567,11 +2679,13 @@ standards:
       sha256: 1a9772549507c803f865be36bf350aef8960f50b270810f9f658a5d6a9bfdfcf
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5065_1990/tcvn_5065_1990.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 6cd3188c288bf01f875ccc2946f2b5ae401652542bc996862173dc0610279525
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5065_1990/tcvn_5065_1990.docx
       status: verified
   relations: {}
+  pdf_origin: born_digital_vector_pdf
 - id: tcvn_8793_2011
   document_number: TCVN 8793:2011
   title: Tiêu chuẩn quốc gia TCVN 8793:2011 về Trường tiểu học - Yêu cầu thiết kế
@@ -2594,11 +2708,13 @@ standards:
       sha256: a13628d29cdf5b7bc781e3ef96fafbf71bd9f738c4f46612599c8b4278fef126
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_8793_2011/tcvn_8793_2011.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: 0be095ac55e8e487f6672e1d7fb914c4593c12d9400dc228e34151eb5a19dcf0
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_8793_2011/tcvn_8793_2011.docx
       status: verified
   relations: {}
+  pdf_origin: born_digital_vector_pdf
 - id: qcvn_02_2020_bca
   document_number: QCVN 02:2020/BCA
   type: Quy chuẩn kỹ thuật
@@ -2625,10 +2741,12 @@ standards:
       sha256: 4a3da1f3731afa58741b02600a2f747e0629f6320c8458052249c436d9c8fd6f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_02_2020_bca/qcvn_02_2020_bca.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: d21aeef240cdea2cd2b258ec828e82864035310242921f3e6f4e2c077073e2de
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_02_2020_bca/qcvn_02_2020_bca.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: tcvn_13456_2022
   document_number: TCVN 13456:2022
   type: Tiêu chuẩn quốc gia
@@ -2656,10 +2774,12 @@ standards:
       sha256: 89018531d7f1b10fe6e4e096567e863d5621ce60751d1b53a9b3e642cb35fd74
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_13456_2022/tcvn_13456_2022.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 9ac82137e6a83aea3630f054cfc2661bbfb086532fc6a2a82ac6bf98f8903c5c
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_13456_2022/tcvn_13456_2022.docx
       status: verified
+  pdf_origin: docx_vector_rendered
 - id: tcvn_6379_2024
   document_number: TCVN 6379:2024
   type: Tiêu chuẩn quốc gia
@@ -2692,6 +2812,7 @@ standards:
       sha256: c087cd9b8ece3446466cd9451d3abaf1e46f789bbdaf13d6dbe006002401c70b
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_6379_2024/tcvn_6379_2024.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 81eb09be0f6e3e5e5dd2cc5d5eb45b38ebc03afa039d01e884c80a1205c2e829
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_6379_2024/tcvn_6379_2024.docx
@@ -2731,6 +2852,7 @@ standards:
       sha256: e7a5a7e04db5077db4450c16d1a10baea938afa1db4d64f1eef1f0361158b1d9
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7568_14_2025/tcvn_7568_14_2025.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 894ec5bc1eb2e888655a268560eb59cc4fdd490f811cdf4d2def19cee62ebc0b
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7568_14_2025/tcvn_7568_14_2025.docx
@@ -2769,6 +2891,7 @@ standards:
       sha256: 4855817e65d92d0a3a610c256002089f4253ecd72e1469cb57613bcceb8bc9ff
       vault_path: CCBA_Legal_Vault/03_tcvn/tccs_41_2022_tcdbvn/tccs_41_2022_tcdbvn.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: 1f5b70987832048800d83697bc82e3784cc3d6fb2310e1207fa39b588bfd5fd1
       vault_path: CCBA_Legal_Vault/03_tcvn/tccs_41_2022_tcdbvn/tccs_41_2022_tcdbvn.docx
@@ -2807,6 +2930,7 @@ standards:
       sha256: 63aa6bbd0dc83685aa34b49c70169f25e8555138adf72e7bd02b3f7171fad8e0
       vault_path: CCBA_Legal_Vault/03_tcvn/tccs_39_2022_tcdbvn/tccs_39_2022_tcdbvn.pdf
       status: verified
+      origin: docx_vector_rendered
     docx:
       sha256: cb8a2eb536d4c076d91c86536e21c01f35983aa1fe6646135882fb36c4a9901e
       vault_path: CCBA_Legal_Vault/03_tcvn/tccs_39_2022_tcdbvn/tccs_39_2022_tcdbvn.docx
@@ -2839,6 +2963,7 @@ standards:
       sha256: ad62a4417b9a598dd82c2e55cff72080babeeb24ac05d3f778bafc847f22ec20
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_01_2020_bct/qcvn_01_2020_bct.pdf
       status: verified
+      origin: gazette_scan_pdf
   relations:
     replaces:
     - QCVN 01:2013/BCT
@@ -2848,6 +2973,7 @@ standards:
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-10-11T07:39:28.085340+00:00'
   published_date: '2020-06-30'
+  pdf_origin: gazette_scan_pdf
 - id: qcvn_26_2025_bnnmt
   document_number: QCVN 26:2025/BNNMT
   title: QCVN 26:2025/BNNMT — Quy chuẩn kỹ thuật quốc gia về Tiếng ồn
@@ -2875,6 +3001,7 @@ standards:
       sha256: 834b612ff96c3e6752052f508671881e25f101cf36b581db19d3452dcefc253f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_26_2025_bnnmt/qcvn_26_2025_bnnmt.pdf
       status: verified
+      origin: gazette_scan_pdf
   relations:
     replaces:
     - QCVN 26:2010/BTNMT
@@ -2883,6 +3010,7 @@ standards:
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-10-11T07:48:48.809701+00:00'
   published_date: '2025-05-15'
+  pdf_origin: gazette_scan_pdf
 - id: tcvn_14176_2_2024
   document_number: TCVN 14176-2:2024
   type: Tiêu chuẩn quốc gia
@@ -2911,7 +3039,7 @@ standards:
       sha256: a161bb397542f3a29ea1c9233e0dc0dccbd7030ad9eb1fe8bc7e638e6c45ebf7
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_14176_2_2024/tcvn_14176_2_2024.pdf
       status: verified
-      origin: docx_vector_rendered
+      origin: born_digital_vector_pdf
   relations:
     references:
     - ISO 12006-2:2015
@@ -2922,6 +3050,7 @@ standards:
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-10-11T08:19:44.000000+00:00'
   published_date: '2024-05-15'
+  pdf_origin: born_digital_vector_pdf
 - id: tcvn_7114_1_2008
   document_number: TCVN 7114-1:2008
   type: Tiêu chuẩn quốc gia
@@ -2943,6 +3072,7 @@ standards:
       sha256: 5af190e7c55c0d94c074dc97948cd7ecb8acee35eb21fe5b7f119270c7f94b7a
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7114_1_2008/tcvn_7114_1_2008.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 2ef4cafe50740ad7b3a2d8c626f8601e9672770ab52063a063829e2f1f362015
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7114_1_2008/tcvn_7114_1_2008.docx
@@ -2957,6 +3087,7 @@ standards:
   sha256: 2ef4cafe50740ad7b3a2d8c626f8601e9672770ab52063a063829e2f1f362015
   source_file_size_kb: 56.3
   published_date: '2008-12-31'
+  pdf_origin: gazette_scan_pdf
 - id: tcvn_7161_1_2022
   document_number: TCVN 7161-1:2022
   type: Tiêu chuẩn quốc gia
@@ -2979,6 +3110,7 @@ standards:
       sha256: 5dd92375b2c203bd59bbbd202426380d40cabdb550cf39d46dc14315d93f9712
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7161_1_2022/tcvn_7161_1_2022.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 66b2abd251bbd5735b664df642a2ee1be50b8991eb38ce37295849195b30dd1f
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7161_1_2022/tcvn_7161_1_2022.docx
@@ -2993,6 +3125,7 @@ standards:
   sha256: 66b2abd251bbd5735b664df642a2ee1be50b8991eb38ce37295849195b30dd1f
   source_file_size_kb: 2060.1
   published_date: '2022-12-28'
+  pdf_origin: gazette_scan_pdf
 - id: tcvn_9361_2012
   document_number: TCVN 9361:2012
   type: Tiêu chuẩn quốc gia
@@ -3020,6 +3153,7 @@ standards:
       sha256: b86edb953d0e26e732bdee0129340a4efc6fe7df3e9024cf48f2cc98e23cc95d
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9361_2012/tcvn_9361_2012.pdf
       status: verified
+      origin: born_digital_vector_pdf
   relations:
     replaces:
     - TCXD 79:1980
@@ -3028,6 +3162,7 @@ standards:
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-10-11T08:09:37.495675+00:00'
   published_date: '2012-12-27'
+  pdf_origin: born_digital_vector_pdf
 - id: tcvn_9377_1_2012
   document_number: TCVN 9377-1:2012
   type: Tiêu chuẩn quốc gia
@@ -3056,6 +3191,7 @@ standards:
       sha256: fbb35f4d5cabfec6089a5735682933dcc852a2b6eaed5b445de098fb317a287e
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9377_1_2012/tcvn_9377_1_2012.pdf
       status: verified
+      origin: gazette_scan_pdf
   relations:
     replaces:
     - TCXDVN 303:2004
@@ -3064,6 +3200,7 @@ standards:
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-10-11T08:15:22.000000+00:00'
   published_date: '2012-12-28'
+  pdf_origin: gazette_scan_pdf
 - id: tcvn_9381_2012
   document_number: TCVN 9381:2012
   type: Tiêu chuẩn quốc gia
@@ -3091,6 +3228,7 @@ standards:
       sha256: e4e679ffa146bcf6cb92bed9400632fe8d09900eec7a2674c8c97d2802a4b853
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9381_2012/tcvn_9381_2012.pdf
       status: verified
+      origin: gazette_scan_pdf
   relations:
     replaces:
     - TCXDVN 373:2006
@@ -3099,6 +3237,7 @@ standards:
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-10-11T08:13:37.769592+00:00'
   published_date: '2012-12-28'
+  pdf_origin: gazette_scan_pdf
 - id: tcvn_14496_2025
   document_number: TCVN 14496:2025
   type: Tiêu chuẩn quốc gia
@@ -3159,7 +3298,7 @@ decrees:
     amended_by: 349/2026/NĐ-CP
   pdf_path: legal_docs/01_vbpl/nghi_dinh_214_2025_nd_cp/sources/nghi_dinh_214_2025_nd_cp.pdf
   pdf_sha256: dd30ec23ec4fc4a53a08b78a7f1f7268b4e73e0d469ad1eb62c74f3a24a9dc56
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_vector_pdf
   cong_bao_number: 1063-1068/2025
   pdf_status: verified
   source_file: legal_docs/01_vbpl/nghi_dinh_214_2025_nd_cp/sources/nghi_dinh_214_2025_nd_cp.docx
@@ -3168,7 +3307,7 @@ decrees:
       sha256: dd30ec23ec4fc4a53a08b78a7f1f7268b4e73e0d469ad1eb62c74f3a24a9dc56
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_214_2025_nd_cp/nghi_dinh_214_2025_nd_cp.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_vector_pdf
     docx:
       sha256: 6001565125a01385a5d5eb14a83143a6da08db1e2375c4e5dd04d0784f20d0a0
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_214_2025_nd_cp/nghi_dinh_214_2025_nd_cp.docx
@@ -3201,10 +3340,12 @@ decrees:
       sha256: d5f6e3793e80919e5e193b2a327a39d387e7b1edb64c6a00bda6545d3123988c
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_349_2026_nd_cp/nghi_dinh_349_2026_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: a57b2383c1e28e385ab65bdcc5f56a3583b93a0e12c94653869f63d63e97a39e
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_349_2026_nd_cp/nghi_dinh_349_2026_nd_cp.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_115_2024_nd_cp
   document_number: 115/2024/NĐ-CP
   title: Nghị định số 115/2024/NĐ-CP quy định chi tiết một số điều và biện pháp thi
@@ -3224,7 +3365,7 @@ decrees:
     - 225/2025/NĐ-CP
   pdf_path: legal_docs/01_vbpl/nghi_dinh_115_2024_nd_cp/sources/nghi_dinh_115_2024_nd_cp.pdf
   pdf_sha256: ed1fc87cb35b04c515ce65b79b69c4736b7a9cac959c6666a733d18dd4f4de6d
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_vector_pdf
   cong_bao_number: 1067-1070/2024
   pdf_status: verified
   source_file: legal_docs/01_vbpl/nghi_dinh_115_2024_nd_cp/sources/nghi_dinh_115_2024_nd_cp.docx
@@ -3233,7 +3374,7 @@ decrees:
       sha256: ed1fc87cb35b04c515ce65b79b69c4736b7a9cac959c6666a733d18dd4f4de6d
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_115_2024_nd_cp/nghi_dinh_115_2024_nd_cp.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_vector_pdf
     docx:
       sha256: 4ce6f5c5882731eed08c45b46a27dde33e27bb3fb9a0258591b998778e1f5927
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_115_2024_nd_cp/nghi_dinh_115_2024_nd_cp.docx
@@ -3256,7 +3397,7 @@ decrees:
       title: Nghị định quy định chi tiết một số điều của Luật Kiến trúc
   pdf_path: legal_docs/01_vbpl/luat_kien_truc_2019_40_2019_qh14/sources/luat_kien_truc_2019_40_2019_qh14.pdf
   pdf_sha256: 10bb5db9417584cf889d15dafd3efda19150af96159b20ba98d74b6f6387f2e1
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_signed_pdf
   cong_bao_number: 673+674/2019
   pdf_status: verified
   source_file: legal_docs/01_vbpl/luat_kien_truc_2019_40_2019_qh14/sources/luat_kien_truc_2019_40_2019_qh14.docx
@@ -3265,7 +3406,7 @@ decrees:
       sha256: 10bb5db9417584cf889d15dafd3efda19150af96159b20ba98d74b6f6387f2e1
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_kien_truc_2019_40_2019_qh14/luat_kien_truc_2019_40_2019_qh14.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_signed_pdf
     docx:
       sha256: d0f245071868fa34f63b7e461dc94f536d4a25bef5db03ce1d37ca303e7219f1
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_kien_truc_2019_40_2019_qh14/luat_kien_truc_2019_40_2019_qh14.docx
@@ -3286,7 +3427,7 @@ decrees:
     replaces: 38/2010/NĐ-CP
   pdf_path: legal_docs/01_vbpl/nghi_dinh_85_2020_nd_cp/sources/nghi_dinh_85_2020_nd_cp.pdf
   pdf_sha256: cc3b9a839f502827f9e20b44c459ede5eeb42c62efe7cb5e9827f401686b12ed
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_signed_pdf
   cong_bao_number: 733+734/2020
   pdf_status: verified
   source_file: legal_docs/01_vbpl/nghi_dinh_85_2020_nd_cp/sources/nghi_dinh_85_2020_nd_cp.docx
@@ -3295,7 +3436,7 @@ decrees:
       sha256: cc3b9a839f502827f9e20b44c459ede5eeb42c62efe7cb5e9827f401686b12ed
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_85_2020_nd_cp/nghi_dinh_85_2020_nd_cp.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_signed_pdf
     docx:
       sha256: 87e3dbb7985a3aaa806a1b97b6e36c8edecf48e6e4503cc0c6a13a8f1e366f34
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_85_2020_nd_cp/nghi_dinh_85_2020_nd_cp.docx
@@ -3321,7 +3462,7 @@ decrees:
     - 225/2025/NĐ-CP
   pdf_path: legal_docs/01_vbpl/nghi_dinh_23_2024_nd_cp/sources/nghi_dinh_23_2024_nd_cp.pdf
   pdf_sha256: d22742cd3391b4b37a135989453aa7ca176fce439297362253a86c54e86ecd86
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_signed_pdf
   cong_bao_number: 411+412/2024
   pdf_status: verified
   source_file: legal_docs/01_vbpl/nghi_dinh_23_2024_nd_cp/sources/nghi_dinh_23_2024_nd_cp.docx
@@ -3330,7 +3471,7 @@ decrees:
       sha256: d22742cd3391b4b37a135989453aa7ca176fce439297362253a86c54e86ecd86
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_23_2024_nd_cp/nghi_dinh_23_2024_nd_cp.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_signed_pdf
     docx:
       sha256: b1a1ba2e778c1a453b1684d2b668eedc4045f34174c8bd1f819974a8d86b2e93
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_23_2024_nd_cp/nghi_dinh_23_2024_nd_cp.docx
@@ -3354,7 +3495,7 @@ decrees:
     replaces: 15/2024/TT-BKHĐT
   pdf_path: legal_docs/01_vbpl/thong_tu_98_2025_tt_btc/sources/thong_tu_98_2025_tt_btc.pdf
   pdf_sha256: f937fe2bd6f212abaeaa788c86f0ddd9814f91fa9f609e835df50c88279b2aa3
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_signed_pdf
   cong_bao_number: 1603+1604/2025
   pdf_status: verified
   source_file: legal_docs/01_vbpl/thong_tu_98_2025_tt_btc/sources/thong_tu_98_2025_tt_btc.docx
@@ -3363,7 +3504,7 @@ decrees:
       sha256: f937fe2bd6f212abaeaa788c86f0ddd9814f91fa9f609e835df50c88279b2aa3
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_98_2025_tt_btc/thong_tu_98_2025_tt_btc.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_signed_pdf
     docx:
       sha256: 78a73866ed86296817a81fd6e7dbd3615453386f351a70fd932f18d995c2666f
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_98_2025_tt_btc/thong_tu_98_2025_tt_btc.docx
@@ -3384,7 +3525,7 @@ decrees:
   replaces: Luật Quy hoạch đô thị 30/2009/QH12
   pdf_path: legal_docs/01_vbpl/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15/sources/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15.pdf
   pdf_sha256: 15706e80c1dcb2429338f0bffdc248bb0abebd28e9df7c980efc8f55eaab91a1
-  pdf_origin: official_gazette_vector
+  pdf_origin: born_digital_signed_pdf
   cong_bao_number: 1529+1530/2024
   pdf_status: verified
   source_file: legal_docs/01_vbpl/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15/sources/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15.docx
@@ -3393,7 +3534,7 @@ decrees:
       sha256: 15706e80c1dcb2429338f0bffdc248bb0abebd28e9df7c980efc8f55eaab91a1
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15.pdf
       status: verified
-      origin: official_gazette_vector
+      origin: born_digital_signed_pdf
     docx:
       sha256: a58cc2bdd323cb287bce5967ae3c0a452679a8fb29a9347cf2dd7bd4ef052bd6
       vault_path: CCBA_Legal_Vault/01_vbpl/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15.docx
@@ -3427,10 +3568,12 @@ decrees:
       sha256: 1fe2ad8a1dfb4e470f22228998fc0561c4e41118e6032b00bad590146be7bfd9
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_225_2025_nd_cp/nghi_dinh_225_2025_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 88445d9e31f4e7072ee20fec19f12f920072d37a047eb1ec7153e95976d27654
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_225_2025_nd_cp/nghi_dinh_225_2025_nd_cp.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_17_2025_nd_cp
   document_number: 17/2025/NĐ-CP
   title: Nghị định số 17/2025/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định
@@ -3460,10 +3603,12 @@ decrees:
       sha256: 714aeee15f2835a713702275f92dc8a5aff20945153d3ffcc73f9adbf5035c8c
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_17_2025_nd_cp/nghi_dinh_17_2025_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 34c27f153203f409617b1d13ceeb66dcf3cc1047ea9df8c18848dbd8c80ad610
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_17_2025_nd_cp/nghi_dinh_17_2025_nd_cp.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: thong_tu_05_2024_tt_bkhdt
   document_number: 05/2024/TT-BKHĐT
   title: Thông tư số 05/2024/TT-BKHĐT quy định về quản lý và sử dụng các chi phí trong
@@ -3490,10 +3635,12 @@ decrees:
       sha256: 32f072b20f42cde91e574d90f326938fd219096da261fe282346da3e21f9c7e8
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_05_2024_tt_bkhdt/thong_tu_05_2024_tt_bkhdt.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 06b0727a6d6725c3334066a7345d6cff96ffe6a5b185048bf1bbdc8ca15ddf2c
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_05_2024_tt_bkhdt/thong_tu_05_2024_tt_bkhdt.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: thong_tu_07_2024_tt_bkhdt
   document_number: 07/2024/TT-BKHĐT
   title: Thông tư số 07/2024/TT-BKHĐT quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo
@@ -3520,10 +3667,12 @@ decrees:
       sha256: 6fb8d9a2108f2a6fe245c594bbd15925e4172801f1d7667a22d13f8158286c84
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_07_2024_tt_bkhdt/thong_tu_07_2024_tt_bkhdt.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: ea619382dde5eff0ad9356a17876020cb69211515d5f86ec0c4f0e99062b71df
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_07_2024_tt_bkhdt/thong_tu_07_2024_tt_bkhdt.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: thong_tu_03_2020_tt_bxd
   document_number: 03/2020/TT-BXD
   title: Thông tư số 03/2020/TT-BXD quy định về hồ sơ thiết kế kiến trúc và mẫu chứng
@@ -3549,10 +3698,12 @@ decrees:
       sha256: e60e186732095e1f89795a874d68a4be4ca381e1b649eae4c840ba54a39693b4
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_03_2020_tt_bxd/thong_tu_03_2020_tt_bxd.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 0ab78c6aac4929a181401c4cd79947ef48b72a1b1a54964314692f244e3ac4cb
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_03_2020_tt_bxd/thong_tu_03_2020_tt_bxd.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: 14_vbhn_bgddt
   document_number: 14/VBHN-BGDĐT
   title: Văn bản hợp nhất 14/VBHN-BGDĐT Thông tư ban hành Quy định tiêu chuẩn cơ sở
@@ -3577,6 +3728,7 @@ decrees:
       sha256: 104f8f9211776f4ad73a056841c0129a77e16b2c7cb0f6c5b45231b7c6b6a06a
       vault_path: CCBA_Legal_Vault/01_vbpl/14_vbhn_bgddt/14_vbhn_bgddt.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: 61a875615f729be7eed34b1e36e576c77cd7af954b9da5c8194d04c8082820a4
       vault_path: CCBA_Legal_Vault/01_vbpl/14_vbhn_bgddt/14_vbhn_bgddt.docx
@@ -3585,6 +3737,7 @@ decrees:
     consolidates:
     - 13/2020/TT-BGDĐT
     - 23/2024/TT-BGDĐT
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_105_2025_tt_btc
   document_number: 105/2025/TT-BTC
   title: Thông tư số 105/2025/TT-BTC sửa đổi, bổ sung một số điều của Thông tư số
@@ -3612,10 +3765,12 @@ decrees:
       sha256: 4ac6f1b0553b79834df8ea40f7c499592e2995f194692453ea92c5bf16efe6f8
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_105_2025_tt_btc/thong_tu_105_2025_tt_btc.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 4c447feee5d36ad7c95cea77ee3a2b9efcb0844cd360a506a381328b27b324d1
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_105_2025_tt_btc/thong_tu_105_2025_tt_btc.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: thong_tu_08_2021_tt_bxd
   document_number: 08/2021/TT-BXD
   title: Thông tư số 08/2021/TT-BXD hướng dẫn phương pháp xác định chi phí lập và
@@ -3641,10 +3796,12 @@ decrees:
       sha256: 63723fea05200b2670d4ebac2abc3f27c5f02aa3a16b26d2d64e07061e85537b
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_08_2021_tt_bxd/thong_tu_08_2021_tt_bxd.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 3fdc2cd0bdc5658e9726c91dfff47e96f4a70b353cf87f1820b22406bf1317d5
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_08_2021_tt_bxd/thong_tu_08_2021_tt_bxd.docx
       status: verified
+  pdf_origin: gazette_scan_pdf
 - id: 83_vbhn_tt_bxd
   document_number: 83/VBHN-TT-BXD
   title: Văn bản hợp nhất 83/2026/VBHN-TT-BXD Thông tư quy định về hồ sơ thiết kế
@@ -3673,10 +3830,12 @@ decrees:
       sha256: ab01b488765ba5d78b9ee0f4ea63d76f75431e38cb218a8dad22ac2d08c40da0
       vault_path: CCBA_Legal_Vault/01_vbpl/83_vbhn_tt_bxd/83_vbhn_tt_bxd.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: f0c321faee74352fff1c70c9aa3b1db1d152d94edd380c683dc782d4b7e09c36
       vault_path: CCBA_Legal_Vault/01_vbpl/83_vbhn_tt_bxd/83_vbhn_tt_bxd.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_02_2024_tt_bkhdt
   document_number: 02/2024/TT-BKHĐT
   title: Thông tư số 02/2024/TT-BKHĐT quy định về hoạt động đào tạo, bồi dưỡng kiến
@@ -3702,10 +3861,12 @@ decrees:
       sha256: 3c1b65a8e204cf88c1d39aae3625085d196916aaf05e9c1f5f1e9acb294496f6
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_02_2024_tt_bkhdt/thong_tu_02_2024_tt_bkhdt.pdf
       status: verified
+      origin: born_digital_signed_pdf
     docx:
       sha256: cd7786b9ed2f13dab92b0dcae3feff45c756bf622253d6e6019cc16705a37f3e
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_02_2024_tt_bkhdt/thong_tu_02_2024_tt_bkhdt.docx
       status: verified
+  pdf_origin: born_digital_signed_pdf
 - id: thong_tu_03_2024_tt_bkhdt
   document_number: 03/2024/TT-BKHĐT
   title: Thông tư số 03/2024/TT-BKHĐT quy định mẫu hồ sơ đấu thầu lựa chọn nhà đầu
@@ -3732,10 +3893,12 @@ decrees:
       sha256: d027cc1dbabbd33b72207aa62ddd1df1e4f4a0afd29d66aa504f53a892b3476a
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_03_2024_tt_bkhdt/thong_tu_03_2024_tt_bkhdt.pdf
       status: verified
+      origin: born_digital_vector_pdf
     docx:
       sha256: e59f7518b3fbdec8fcca8e8e10287fdd40883c92a01ff204e47938519dc370f9
       vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_03_2024_tt_bkhdt/thong_tu_03_2024_tt_bkhdt.docx
       status: verified
+  pdf_origin: born_digital_vector_pdf
 - id: nghi_dinh_267_2025_nd_cp
   document_number: 267/2025/NĐ-CP
   type: Nghị định
@@ -3771,6 +3934,7 @@ decrees:
       sha256: cab99dad7ec00774636da92d862306c17b8726c3ef84395ca0d1c2f787cb32f4
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_267_2025_nd_cp/nghi_dinh_267_2025_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 8744720a4253c6c7c60f98edf97a2abc3141a1097d66f0ca78d5679f51364848
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_267_2025_nd_cp/nghi_dinh_267_2025_nd_cp.docx
@@ -3778,6 +3942,7 @@ decrees:
   url: https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Nghi-dinh-267-2025-ND-CP-huong-dan-Luat-Khoa-hoc-cong-nghe-va-doi-moi-sang-tao-677731.aspx
   cong_bao_date: null
   pdf_tier: 1
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_268_2025_nd_cp
   document_number: 268/2025/NĐ-CP
   type: Nghị định
@@ -3811,6 +3976,7 @@ decrees:
       sha256: 28c8bc46044ff70c2e10fa33b6c0f93472288b03b16771b8f2b3ef6b997a1332
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_268_2025_nd_cp/nghi_dinh_268_2025_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 084d96e6389d6ee834dbe406686c55e723e1e206fc524f701aacdc3ecef7d13f
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_268_2025_nd_cp/nghi_dinh_268_2025_nd_cp.docx
@@ -3818,6 +3984,7 @@ decrees:
   url: https://thuvienphapluat.vn/van-ban/Linh-vuc-khac/Nghi-dinh-268-2025-ND-CP-huong-dan-Luat-Khoa-hoc-cong-nghe-khuyen-khich-hoat-dong-khoa-hoc-677733.aspx
   cong_bao_date: null
   pdf_tier: 1
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_35_2023_nd_cp
   document_number: 35/2023/NĐ-CP
   type: Nghị định
@@ -3861,6 +4028,7 @@ decrees:
       sha256: 281639861503b2297d584a775c6118adc4be380ba48fcba4c1ba5136850f040e
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_35_2023_nd_cp/nghi_dinh_35_2023_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: f690ba116e14633a9cf618501c27e48264513fa1614f1663af26401dbc1473fb
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_35_2023_nd_cp/nghi_dinh_35_2023_nd_cp.docx
@@ -3868,6 +4036,7 @@ decrees:
   doc_id: nghi_dinh_35_2023_nd_cp
   category: 01_vbpl
   doc_type: vbpl
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_06_2021_nd_cp
   document_number: 06/2021/NĐ-CP
   type: Nghị định
@@ -3901,6 +4070,7 @@ decrees:
       sha256: 43b09a651ff6af9da823693c3809e41ac18cd47f979b7ef75367673adf56ae98
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_06_2021_nd_cp/nghi_dinh_06_2021_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 83d5813ca6fa8a356f1d71ebf2107c6e40defd4726abb6d34c082248362db5db
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_06_2021_nd_cp/nghi_dinh_06_2021_nd_cp.docx
@@ -3908,6 +4078,7 @@ decrees:
   doc_id: nghi_dinh_06_2021_nd_cp
   category: 01_vbpl
   doc_type: vbpl
+  pdf_origin: gazette_scan_pdf
 - id: nghi_dinh_15_2021_nd_cp
   document_number: 15/2021/NĐ-CP
   type: Nghị định
@@ -3927,7 +4098,8 @@ decrees:
     - 42/2017/NĐ-CP
     amended_by:
     - 35/2023/NĐ-CP
-  title: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng
+  title: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án
+    đầu tư xây dựng
   bundle_path: legal_docs/01_vbpl/nghi_dinh_15_2021_nd_cp/
   source_url: https://thuvienphapluat.vn/van-ban/dau-tu/Nghi-dinh-15-2021-ND-CP-huong-dan-mot-so-noi-dung-quan-ly-du-an-dau-tu-xay-dung-466771.aspx
   sha256: 2c9e3a1af5061d3e09e53d7946df3eb8be7ac503974e343e8e0b44deefdc3a98
@@ -3942,6 +4114,7 @@ decrees:
       sha256: 37b51716194dc45788f1b234f1cb53006204e47247bed11022524ed41102721f
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_15_2021_nd_cp/nghi_dinh_15_2021_nd_cp.pdf
       status: verified
+      origin: gazette_scan_pdf
     docx:
       sha256: 2c9e3a1af5061d3e09e53d7946df3eb8be7ac503974e343e8e0b44deefdc3a98
       vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_15_2021_nd_cp/nghi_dinh_15_2021_nd_cp.docx
@@ -3949,3 +4122,4 @@ decrees:
   doc_id: nghi_dinh_15_2021_nd_cp
   category: 01_vbpl
   doc_type: vbpl
+  pdf_origin: gazette_scan_pdf

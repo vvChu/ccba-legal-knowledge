@@ -29,16 +29,20 @@ relations:
   replaced_by: nghi_dinh_206_2026_nd_cp
 clauses_count: 249
 qa_count: 249
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-09-22T00:29:31.488183+00:00'
+extracted_at: '2026-12-28T05:44:00.419471+00:00'
 source_assets:
   pdf:
     sha256: 4bfc31972c1bf9222365fa5b6e30769cf4e8bab77b2ed9c664b1306fbb7b9ff9
     vault_path: CCBA_Legal_Vault/01_vbpl/10_2021_nd_cp/10_2021_nd_cp.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: fe681f6743cbfa149780f84bdb9afe8f2c5a2ea1f54d7cbc061715fc63cc88ad
     vault_path: CCBA_Legal_Vault/01_vbpl/10_2021_nd_cp/10_2021_nd_cp.docx
     status: verified
+issued_by: CHÍNH PHỦ
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

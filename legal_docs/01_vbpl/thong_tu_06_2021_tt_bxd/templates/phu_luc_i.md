@@ -1,9 +1,8 @@
-# Phụ lục I: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT
+# Biểu mẫu: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT
 
 > [!NOTE]
 > **Văn bản ban hành:** thong_tu_06_2021_tt_bxd
 > **Phụ lục:** Phụ lục số I
-
 ---
 
 __PHỤ LỤC I__

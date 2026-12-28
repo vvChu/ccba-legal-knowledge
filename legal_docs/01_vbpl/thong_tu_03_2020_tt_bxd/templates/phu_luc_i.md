@@ -1,9 +1,8 @@
-# Phụ lục I: *(Kèm theo Thông tư số 03/2020/TT-BXD ngày 28 tháng 7 năm 2020 của Bộ Xây dựng)*
+# Biểu mẫu: (Kèm theo Thông tư số 03/2020/TT-BXD ngày 28 tháng 7 năm 2020 của Bộ Xây dựng) KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
 
 > [!NOTE]
 > **Văn bản ban hành:** thong_tu_03_2020_tt_bxd
 > **Phụ lục:** Phụ lục số I
-
 ---
 
 __PHỤ LỤC I__

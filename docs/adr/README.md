@@ -6,7 +6,7 @@ Tài liệu này lưu trữ toàn bộ các Quyết định Kiến trúc (ADRs) 
 
 ---
 
-## 📑 Danh Mục Quyết Định Kiến Trúc (0001 — 0045)
+## 📑 Danh Mục Quyết Định Kiến Trúc (0001 — 0046)
 
 ### Trụ Cột 1: Tiêu Chuẩn Định Dạng Tri Thức OKF v2.4 Universal & Biểu Mẫu
 | Mã ADR | Tiêu đề | Trạng thái | Ngày ban hành |
@@ -31,6 +31,7 @@ Tài liệu này lưu trữ toàn bộ các Quyết định Kiến trúc (ADRs) 
 | [ADR 0041](0041-universal-deterministic-table-knowledge-extraction-architecture.md) | Kiến Trúc Bóc Tách Tri Thức Bảng Biểu Xác Định Toàn Cầu (Universal Deterministic Table Knowledge Extraction Architecture) | ✅ ACCEPTED | 2026-09-03 |
 | [ADR 0042](0042-canonical-openxml-sanitization-and-hybrid-dual-engine.md) | Chuẩn Hóa Cấu Trúc OpenXML DOM & Động Cơ Lai Ghép DOCX-PDF Hai Tầng (Canonical OpenXML Sanitization & Hybrid Dual-Engine Architecture) | ✅ ACCEPTED | 2026-09-07 |
 | [ADR 0044](0044-multipart-disambiguation-and-katex-syntax-hierarchy.md) | Định Danh Bảng Quy Chuẩn Đa Phần & Cú Pháp Toán Học Đa Dòng KaTeX (Multi-Part Disambiguation & KaTeX Syntax Hierarchy Invariant) | ✅ ACCEPTED | 2026-09-14 |
+| [ADR 0046](0046-okf-v2-5-clean-slate-context-and-pdf-grounding.md) | Kiến Trúc OKF v2.5 Clean-Slate — Tiền Xử Lý 5-Zone OpenXML, Đối Chứng PDF Số Hóa 4 Hạng & Ngữ Cảnh Quan Hệ 1-Hop | ✅ ACCEPTED | 2026-12-28 |
 
 ---
 

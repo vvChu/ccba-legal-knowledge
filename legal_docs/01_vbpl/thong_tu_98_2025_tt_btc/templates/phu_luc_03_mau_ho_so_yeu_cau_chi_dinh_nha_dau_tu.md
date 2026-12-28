@@ -1,7 +1,6 @@
-# PHU LUC 03 MAU HO SO YEU CAU CHI DINH NHA DAU TU
+# Biểu mẫu: MẪU HỒ SƠ MỜI THẦU DỰ ÁN PPP (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)
 
 *(Ban hành kèm theo Thông tư số 98/2025/TT-BTC ngày 27/10/2025 của Bộ trưởng Bộ Tài chính)*
-
 ---
 
 Phụ lục III

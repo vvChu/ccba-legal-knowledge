@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024 (Số 55/2024/QH15)
 description: Tài liệu Luật quy định chính quy trong hệ thống tri thức xây dựng CCBA.
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/luat_55_2024_qh15.pdf
   sha256: 706a8bfbb2328ca11e2e54bd44849b22854256a2d68240cdf8fa320909c6f90b
   cong_bao_number: 1187+1188/2024
+  pdf_origin: born_digital_vector_pdf
 artifacts:
   templates_dir: ./templates/
   tables_dir: ./tables/

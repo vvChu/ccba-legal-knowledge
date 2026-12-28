@@ -19,10 +19,15 @@ from typing import Any, Dict
 import yaml
 
 try:
-    from ccba_legal.constants import CURRENT_CONVERTER_VERSION, CURRENT_OKF_SPEC
+    from ccba_legal.constants import (
+        CURRENT_CONVERTER_VERSION,
+        CURRENT_OKF_SPEC,
+        CURRENT_OKF_VERSION,
+    )
 except ImportError:
-    CURRENT_OKF_SPEC = "v2.4 Universal"
-    CURRENT_CONVERTER_VERSION = "0.4.0"
+    CURRENT_OKF_VERSION = "2.5"
+    CURRENT_OKF_SPEC = "v2.5 Universal"
+    CURRENT_CONVERTER_VERSION = "0.5.0"
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -309,11 +314,11 @@ def generate_provenance_report_md(records: list[dict[str, Any]]) -> str:
     )
 
     lines = [
-        "# Hàng Đợi Di Trú & Kiểm Toán Nguồn Gốc Tri Thức (OKF v2.4 Universal Provenance Queue)",
+        f"# Hàng Đợi Di Trú & Kiểm Toán Nguồn Gốc Tri Thức (OKF {CURRENT_OKF_SPEC} Provenance Queue)",
         "",
         "> [!IMPORTANT]",
-        "> **Tài liệu kiểm toán nguồn gốc độc lập của CCBA Legal Spoke (Gate 15 ADR 0036 - ADR 0042).**",
-        "> Tuyệt đối không chạy script đóng dấu khống (False Attestation). Mọi việc cấp tem `okf_spec: v2.4 Universal`",
+        "> **Tài liệu kiểm toán nguồn gốc độc lập của CCBA Legal Spoke (Gate 15 ADR 0036 - ADR 0046).**",
+        f"> Tuyệt đối không chạy script đóng dấu khống (False Attestation). Mọi việc cấp tem `okf_spec: {CURRENT_OKF_SPEC}`",
         "> bắt buộc phải tuân theo Chiến lược Di trú Phân tầng (Tiered Migration Protocol).",
         "",
         f"- **Thời điểm quét:** `{now_str}`",
@@ -428,7 +433,7 @@ def run_provenance_audit(
                         r["extracted_at"] = now_iso
                         r["prov_status"] = "VERIFIED"
                         r["status_label"] = "✅ VERIFIED"
-                        r["action"] = "Attested & Certified (OKF v2.4 Universal)"
+                        r["action"] = f"Attested & Certified (OKF {CURRENT_OKF_SPEC})"
                         attested_count += 1
                     except Exception as exc:
                         print(f"Lỗi cấp tem cho {r['slug']}: {exc}")
@@ -966,6 +971,1064 @@ def _recompute_registry_summary(reg_data: dict[str, Any]) -> None:
     summary["total_documents"] = len(all_entries)
 
 
+def _dump_yaml_clean(payload: dict[str, Any]) -> str:
+    """Serialize dictionary to UTF-8 YAML without emitting &id001/*id001 aliases."""
+    dumper_cls = type(
+        "_NoAliasDumper",
+        (yaml.SafeDumper,),
+        {"ignore_aliases": lambda self, data: True},
+    )
+    return str(
+        yaml.dump(
+            payload,
+            Dumper=dumper_cls,
+            allow_unicode=True,
+            sort_keys=False,
+            indent=2,
+        )
+    )
+
+
+def _calc_file_sha256(file_p: Path) -> str:
+    """Compute hex SHA-256 digest of a file on disk."""
+    import hashlib
+
+    digest = hashlib.sha256()
+    with open(file_p, "rb") as fh:
+        while chunk := fh.read(65536):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+_AGENCY_PLACEHOLDER_TITLE_RE = re.compile(
+    r"^(?:cơ\s+quan|tên\s+cơ\s+quan|tên\s+tổ\s+chức|nhà\s+thầu|chủ\s+đầu\s+tư|"
+    r"ủy\s+ban\s+nhân\s+dân|ubnd|bộ\s+xây\s+dựng|sở\s+xây\s+dựng|cộng\s+hòa\s+xã\s+hội|"
+    r"độc\s+lập|tên\s+đơn\s+vị|đơn\s+vị\s+trình|người\s+quyết\s+định\s+đầu\s+tư)\b",
+    re.IGNORECASE,
+)
+
+_TPL_SKIP_LINE_RE = re.compile(
+    r"(?:cộng\s+hòa\s+xã\s+hội\s+chủ\s+nghĩa\s+việt\s+nam|"
+    r"độc\s+lập\s*[\-–—]\s*tự\s+do\s*[\-–—]\s*hạnh\s+phúc|"
+    r"^\(?ban\s+hành\s+kèm\s+theo\b|^kèm\s+theo\s+(?:nghị\s+định|thông\s+tư|quyết\s+định)\b|"
+    r"^tên\s+cơ\s+quan|^cơ\s+quan\s+chủ\s+quản|^cơ\s+quan\s+ban\s+hành|^cơ\s+quan\s+cấp|"
+    r"^cơ\s+quan\s+phê\s+duyệt$|^\[?thủ\s+trưởng\b|^người\s+đại\s+diện\b|"
+    r"^tên\s+tổ\s+chức|^nhà\s+thầu(?:\s+thẩm\s+tra|\s+thi\s+công|\s+tư\s+vấn)?$|^chủ\s+đầu\s+tư$|"
+    r"^\(?hoặc\s+số\s*:|^số\s*:|ngày\s*\.{2,}|ngày\s+…|ngày\s+tháng\s+năm|^kính\s+gửi\s*:|"
+    r"^căn\s+cứ\s+|^thực\s+hiện\s+)",
+    re.IGNORECASE,
+)
+
+
+def _refine_existing_template_title(old_title: str, body: str, fallback: str) -> str:
+    """Preserve clean template titles while replacing Quốc hiệu / agency-box placeholders."""
+    stripped_old = re.sub(
+        r"^(?:Phụ\s+lục\s+[IVXLCDM0-9]+\s*[-–—:]\s*)?(?:Mẫu\s+số\s+[0-9A-Za-z._\-]+\s*[-–—:]\s*)",
+        "",
+        old_title.strip(),
+        flags=re.IGNORECASE,
+    ).strip()
+    if (
+        stripped_old
+        and len(stripped_old) >= 6
+        and not _AGENCY_PLACEHOLDER_TITLE_RE.match(stripped_old)
+    ):
+        return stripped_old[:160]
+
+    cleaned: list[str] = []
+    for raw in body.splitlines()[:36]:
+        s = raw.strip()
+        if not s or re.match(r"^\|?[\s:\-\|]+\|?$", s):
+            continue
+        if s.startswith("|") and s.endswith("|"):
+            cells = [c.strip() for c in s.strip("|").split("|") if c.strip()]
+            if len(cells) >= 2:
+                continue
+            s = cells[0] if cells else ""
+        line = re.sub(r"<[^>]+>", " ", s)
+        line = re.sub(r"^#+\s*|__|\*", "", line)
+        line = re.sub(r"\(\d+\)|\[\d+\]", "", line)
+        line = re.sub(r"([A-ZÀ-ỸĐ]{2,})\d+\b", r"\1", line)
+        line = " ".join(line.replace("\\", "").split()).strip(" _-–—:.")
+        if line:
+            cleaned.append(line)
+
+    start_idx = 0
+    has_slogan = False
+    for idx, ln in enumerate(cleaned[:20]):
+        low = ln.lower()
+        if "độc lập" in low and "hạnh phúc" in low:
+            start_idx = idx + 1
+            has_slogan = True
+            break
+
+    if not has_slogan and cleaned:
+        m_in = re.match(
+            r"^(?:Phụ\s+lục\s+[IVXLCDM0-9]+\s*[—\-:]\s*)?Mẫu\s+số\s+[0-9A-Za-z._\-]+[\.\:\s\-–—]+(.+)$",
+            cleaned[0],
+            re.IGNORECASE,
+        )
+        if m_in:
+            cand = m_in.group(1).strip(" _-–—:.")
+            if (
+                len(cand) >= 6
+                and not _TPL_SKIP_LINE_RE.search(cand)
+                and not cand.lower().startswith(("bắt buộc", "áp dụng"))
+            ):
+                return cand[:160]
+
+    picked: list[str] = []
+    for ln in cleaned[start_idx:]:
+        low = ln.lower()
+        if re.match(r"^(?:phụ\s+lục\s+[ivxlcdm0-9]+|mẫu\s+số\b)", low):
+            continue
+        if len(ln) <= 4 and ln.upper() != "ĐƠN":
+            continue
+        if re.fullmatch(r"[\._\-\s/0-9…]+", ln):
+            continue
+        if _TPL_SKIP_LINE_RE.search(ln):
+            if picked:
+                break
+            continue
+        if picked and (
+            low.startswith(("1.", "i.", "phần i", "mục 1", "- ", "+ "))
+            or len(" ".join(picked)) > 95
+        ):
+            break
+        picked.append(ln)
+        if len(picked) >= 2 and not picked[0].isupper():
+            break
+        if len(picked) >= 3:
+            break
+    if picked:
+        return " ".join(picked)[:160]
+    return (stripped_old or fallback)[:160]
+
+
+def _bundle_has_dirty_tables(bundle_dir: Path) -> bool:
+    """Return True if any CSV cell, footnote, or filename in tables/ requires DOCX re-extraction."""
+    import csv as import_csv
+
+    csv_dir = bundle_dir / "tables" / "csv"
+    if not csv_dir.is_dir():
+        return False
+    csv_files = sorted(csv_dir.glob("*.csv"))
+    if not csv_files:
+        return False
+    for cp in csv_files:
+        if cp.stem in ("bang_s", "bang_T") or not re.fullmatch(r"^[a-z0-9_]+$", cp.stem):
+            return True
+        with open(cp, encoding="utf-8-sig", newline="") as fh:
+            for row in import_csv.reader(fh):
+                for cell in row:
+                    if LegalSpokeValidator._detect_cell_triplication(cell):
+                        return True
+    cat_file = bundle_dir / "tables" / "tables_catalog.json"
+    if cat_file.is_file():
+        try:
+            cdata = json.loads(cat_file.read_text(encoding="utf-8"))
+            tlist = cdata.get("tables", []) if isinstance(cdata, dict) else cdata
+            for item in tlist:
+                if isinstance(item, dict):
+                    for fn in item.get("footnotes") or []:
+                        if isinstance(fn, str) and LegalSpokeValidator._detect_cell_triplication(fn):
+                            return True
+        except (OSError, json.JSONDecodeError):
+            return True
+    return False
+
+
+def _extract_md_table_headings(md_path: Path) -> dict[str, str]:
+    """Collect 'Bảng X -> full heading title' map from a bundle's primary Markdown."""
+    heading_map: dict[str, str] = {}
+    if not md_path.is_file():
+        return heading_map
+    for line in md_path.read_text(encoding="utf-8").splitlines():
+        s = line.strip()
+        if not s.startswith("#"):
+            continue
+        clean = re.sub(r"<[^>]+>", "", s).lstrip("#").replace("**", "").replace("__", "").strip()
+        m = re.match(r"^(Bảng\s+([0-9A-Za-z.\-_]+))\s*[:.\-–—]\s*(.+)$", clean, re.IGNORECASE)
+        if m and len(m.group(3).strip()) >= 4:
+            num_tok = m.group(2).strip(".-").lower()
+            full_t = f"Bảng {m.group(2).strip('.-')} — {m.group(3).strip()}"
+            heading_map[num_tok] = full_t[:160]
+            heading_map[f"bang_{num_tok.replace('.', '_')}"] = full_t[:160]
+    return heading_map
+
+
+def _fingerprint_csv_tokens(csv_path: Path) -> set[str]:
+    """Extract normalized word tokens from the top rows of a CSV for content-aware link pairing."""
+    import csv as csv_mod
+
+    if not csv_path.is_file():
+        return set()
+    tokens: set[str] = set()
+    try:
+        with open(csv_path, encoding="utf-8-sig", newline="") as fh:
+            for r_idx, row in enumerate(csv_mod.reader(fh)):
+                if r_idx >= 6:
+                    break
+                for cell in row:
+                    for tok in re.findall(r"[A-Za-zÀ-ỹĐđ0-9]{2,}", cell.lower()):
+                        tokens.add(tok)
+    except OSError:
+        return set()
+    return tokens
+
+
+def _pair_old_table_refs_to_extracted(
+    bundle_dir: Path,
+    staging_dir: Path,
+    old_refs: list[str],
+    extracted: list[dict[str, Any]],
+) -> dict[str, str]:
+    """Pair old referenced CSV paths to newly extracted tables by content similarity and stem."""
+    if not old_refs:
+        return {}
+    if not extracted or len(extracted) < len(old_refs):
+        raise RuntimeError(
+            f"Ambiguous table link remap in '{bundle_dir.name}': {len(old_refs)} referenced CSVs vs {len(extracted)} extracted."
+        )
+
+    new_tokens_list = [
+        _fingerprint_csv_tokens(staging_dir / str(t.get("csv_path") or ""))
+        for t in extracted
+    ]
+    used_indices: set[int] = set()
+    remap: dict[str, str] = {}
+
+    for pos_idx, old_ref in enumerate(old_refs):
+        old_toks = _fingerprint_csv_tokens(bundle_dir / old_ref)
+        old_stem = Path(old_ref).stem
+        ranked: list[tuple[float, int]] = []
+        for n_idx, new_tbl in enumerate(extracted):
+            if n_idx in used_indices:
+                continue
+            new_toks = new_tokens_list[n_idx]
+            if old_toks and new_toks:
+                score = len(old_toks & new_toks) / max(1, len(old_toks | new_toks))
+            else:
+                score = 1.0 if Path(str(new_tbl.get("csv_path") or "")).stem == old_stem else 0.0
+            if Path(str(new_tbl.get("csv_path") or "")).stem == old_stem:
+                score += 0.15
+            if len(old_refs) == len(extracted) and n_idx == pos_idx:
+                score += 0.05
+            ranked.append((round(score, 4), n_idx))
+
+        ranked.sort(key=lambda pair: (-pair[0], pair[1]))
+        if not ranked or ranked[0][0] < 0.30:
+            raise RuntimeError(
+                f"Failed to pair table reference '{old_ref}' in '{bundle_dir.name}' (best_score={ranked[0][0] if ranked else 0.0})."
+            )
+        if len(ranked) >= 2 and abs(ranked[0][0] - ranked[1][0]) < 0.02:
+            raise RuntimeError(
+                f"Ambiguous table reference pairing for '{old_ref}' in '{bundle_dir.name}' ({ranked[0]} vs {ranked[1]})."
+            )
+
+        best_idx = ranked[0][1]
+        used_indices.add(best_idx)
+        chosen = extracted[best_idx]
+        new_csv = str(chosen.get("csv_path") or "")
+        if new_csv and old_ref != new_csv:
+            remap[old_ref] = new_csv
+            old_json = (
+                old_ref.replace("tables/csv/", "tables/json/").removesuffix(".csv")
+                + ".json"
+            )
+            new_json = str(chosen.get("json_path") or "")
+            if new_json:
+                remap[old_json] = new_json
+    return remap
+
+
+def _stage_clean_tables(
+    bundle_dir: Path,
+    staging_dir: Path,
+    docx_path: Path | None,
+    is_vbhn: bool,
+    primary_md_text: str,
+) -> tuple[dict[str, str], int]:
+    """Stage OKF v2.5 tables/ compartment (re-extracting dirty tables or normalizing clean catalogs)."""
+    import csv as csv_mod
+    from ccba_legal import (
+        DocxCanonicalSanitizer,
+        classify_and_extract_tables,
+        write_tables_catalog_v25,
+    )
+
+    link_remap: dict[str, str] = {}
+    src_tables = bundle_dir / "tables"
+    if not src_tables.is_dir():
+        return link_remap, 0
+
+    if _bundle_has_dirty_tables(bundle_dir) and not is_vbhn and docx_path and docx_path.is_file():
+        old_refs = list(
+            dict.fromkeys(
+                re.findall(
+                    r"tables/csv/[a-zA-Z0-9_.-]+\.csv",
+                    primary_md_text,
+                )
+            )
+        )
+        sanitizer = DocxCanonicalSanitizer()
+        stream = sanitizer.sanitize(docx_path)
+        extracted = classify_and_extract_tables(stream, staging_dir)
+        if extracted:
+            write_tables_catalog_v25(staging_dir, extracted, doc_id=bundle_dir.name)
+        if old_refs:
+            link_remap = _pair_old_table_refs_to_extracted(
+                bundle_dir, staging_dir, old_refs, extracted
+            )
+        return link_remap, len(extracted)
+
+    dst_tables = staging_dir / "tables"
+    shutil.copytree(src_tables, dst_tables)
+    csv_dir = dst_tables / "csv"
+    csv_files = sorted(csv_dir.glob("*.csv")) if csv_dir.is_dir() else []
+    if not csv_files:
+        return link_remap, 0
+
+    heading_map = _extract_md_table_headings(bundle_dir / f"{bundle_dir.name}.md")
+    existing_by_stem: dict[str, dict[str, Any]] = {}
+    cat_file = dst_tables / "tables_catalog.json"
+    if cat_file.is_file():
+        try:
+            raw_cat = json.loads(cat_file.read_text(encoding="utf-8"))
+            raw_items = raw_cat.get("tables", []) if isinstance(raw_cat, dict) else raw_cat
+            for item in raw_items:
+                if isinstance(item, dict):
+                    for k in ("file_stem", "table_id", "id", "csv_path", "csv_file"):
+                        if item.get(k):
+                            existing_by_stem[Path(str(item[k])).stem] = item
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    bare_re = re.compile(r"^Bảng\s+[0-9A-Za-z.\-_]+\.?$", re.IGNORECASE)
+    normalized_entries: list[dict[str, Any]] = []
+    for cp in csv_files:
+        stem = cp.stem
+        prev = dict(existing_by_stem.get(stem, {}))
+        with open(cp, encoding="utf-8-sig", newline="") as fh:
+            rows = [r for r in csv_mod.reader(fh) if any(c.strip() for c in r)]
+        headers = rows[0] if rows else []
+        data_rows = max(0, len(rows) - 1)
+
+        json_p = dst_tables / "json" / f"{stem}.json"
+        j_meta: dict[str, Any] = {}
+        if json_p.is_file():
+            try:
+                loaded_j = json.loads(json_p.read_text(encoding="utf-8"))
+                if isinstance(loaded_j, dict):
+                    j_meta = loaded_j
+            except (OSError, json.JSONDecodeError):
+                pass
+
+        raw_title = str(prev.get("title") or j_meta.get("title") or f"Bảng {stem.removeprefix('bang_')}").strip()
+        title_src = str(prev.get("title_source") or "caption")
+        if bare_re.match(raw_title):
+            num_key = str(prev.get("table_number") or stem.removeprefix("bang_")).lower()
+            if stem.lower() in heading_map:
+                raw_title = heading_map[stem.lower()]
+                title_src = "markdown_heading"
+            elif num_key in heading_map:
+                raw_title = heading_map[num_key]
+                title_src = "markdown_heading"
+            elif headers and len(set(h.strip() for h in headers if h.strip())) == 1:
+                banner = next(h.strip() for h in headers if h.strip())
+                if len(banner) >= 8:
+                    raw_title = f"{raw_title.rstrip('.')} — {banner[:120]}"
+                    title_src = "banner_row"
+
+        footnotes = prev.get("footnotes") or j_meta.get("footnotes") or []
+        normalized_entries.append(
+            {
+                "table_id": str(prev.get("table_id") or prev.get("id") or stem),
+                "file_stem": stem,
+                "table_number": str(prev.get("table_number") or stem.removeprefix("bang_")),
+                "part_id": prev.get("part_id") or j_meta.get("part_id"),
+                "archetype": str(prev.get("archetype") or j_meta.get("archetype") or "FLAT_MATRIX"),
+                "title": raw_title,
+                "title_source": title_src,
+                "rows_count": int(prev.get("rows_count") or data_rows),
+                "columns_count": int(prev.get("columns_count") or len(headers)),
+                "headers": prev.get("headers") or headers,
+                "csv_path": f"tables/csv/{cp.name}",
+                "json_path": f"tables/json/{stem}.json" if json_p.is_file() else "",
+                "footnotes": footnotes if isinstance(footnotes, list) else [],
+            }
+        )
+
+    write_tables_catalog_v25(staging_dir, normalized_entries, doc_id=bundle_dir.name)
+    return link_remap, len(normalized_entries)
+
+
+def _stage_clean_templates(
+    bundle_dir: Path,
+    staging_dir: Path,
+    doc_num_str: str,
+) -> tuple[dict[str, str], int]:
+    """Stage pure-ASCII templates/ files preserving verbatim form bodies + templates_catalog.json."""
+    import hashlib
+    from ccba_legal import sanitize_slug, write_templates_catalog_v25
+
+    link_remap: dict[str, str] = {}
+    src_tpl_dir = bundle_dir / "templates"
+    if not src_tpl_dir.is_dir():
+        return link_remap, 0
+    tpl_files = sorted(src_tpl_dir.rglob("*.md"))
+    if not tpl_files:
+        return link_remap, 0
+
+    dst_tpl_dir = staging_dir / "templates"
+    used_per_subdir: dict[str, dict[str, int]] = {}
+    catalog_entries: list[dict[str, Any]] = []
+
+    for tf in tpl_files:
+        old_rel = str(tf.relative_to(bundle_dir)).replace("\\", "/")
+        rel_sub = tf.parent.relative_to(src_tpl_dir)
+        sub_key = str(rel_sub).replace("\\", "/")
+        sub_used = used_per_subdir.setdefault(sub_key, {})
+
+        raw_txt = tf.read_text(encoding="utf-8")
+        fm_dict: dict[str, Any] = {}
+        mid_block = ""
+        body_txt = raw_txt
+        layout_kind = "raw"
+        if raw_txt.startswith("---\n"):
+            parts = raw_txt.split("\n---\n", 2)
+            if len(parts) == 3:
+                loaded_fm = yaml.safe_load(parts[0][4:])
+                if isinstance(loaded_fm, dict):
+                    fm_dict = loaded_fm
+                mid_block = parts[1]
+                body_txt = parts[2]
+                layout_kind = "fm_h1"
+        elif "\n---\n" in raw_txt:
+            mid_block, body_txt = raw_txt.split("\n---\n", 1)
+            layout_kind = "hdr_only"
+
+        old_title = str(fm_dict.get("title") or "").strip()
+        clean_title = _refine_existing_template_title(old_title, body_txt, tf.stem)
+
+        form_num = str(fm_dict.get("form_number") or "").strip()
+        appendix_str = str(fm_dict.get("appendix") or "").strip()
+        if not appendix_str and sub_key != "." and sub_key.startswith("phu_luc_"):
+            appendix_str = f"Phụ lục {sub_key.removeprefix('phu_luc_').upper()}"
+
+        m_prefix = re.match(r"^((?:mau_[0-9a-z]+|phu_luc_[ivxlcdm0-9]+))_(.*)$", tf.stem, re.IGNORECASE)
+        if m_prefix:
+            prefix = sanitize_slug(m_prefix.group(1), max_len=20)
+            if not form_num and prefix.startswith("mau_"):
+                form_num = f"Mẫu số {prefix.removeprefix('mau_').upper()}"
+        elif form_num:
+            num_tok = sanitize_slug(re.sub(r"^mẫu\s+số\s*", "", form_num, flags=re.I), max_len=12)
+            prefix = f"mau_{num_tok}"
+        else:
+            prefix = ""
+
+        if re.fullmatch(r"^[a-z0-9_]+$", tf.stem) and not _AGENCY_PLACEHOLDER_TITLE_RE.match(
+            re.sub(r"^(?:Mẫu\s+số\s+\S+\s*[-–—:]\s*)", "", old_title, flags=re.I).strip()
+        ):
+            base_stem = tf.stem
+        else:
+            title_slug = sanitize_slug(clean_title, max_len=44)
+            base_stem = f"{prefix}_{title_slug}".strip("_") if prefix else title_slug
+            base_stem = re.sub(r"_+", "_", base_stem) or "bieu_mau"
+
+        cnt = sub_used.get(base_stem, 0) + 1
+        sub_used[base_stem] = cnt
+        final_stem = base_stem if cnt == 1 else f"{base_stem}_{cnt}"
+
+        target_subdir = dst_tpl_dir if sub_key == "." else (dst_tpl_dir / rel_sub)
+        target_subdir.mkdir(parents=True, exist_ok=True)
+        out_path = target_subdir / f"{final_stem}.md"
+
+        display_label = f"{form_num} - {clean_title}" if form_num else clean_title
+        if layout_kind == "fm_h1":
+            fm_dict["title"] = display_label
+            if doc_num_str and not fm_dict.get("document"):
+                fm_dict["document"] = doc_num_str
+            new_mid_lines = []
+            replaced_h1 = False
+            for ln in mid_block.splitlines():
+                if not replaced_h1 and ln.lstrip().startswith("# "):
+                    h1_prefix = form_num if form_num else (appendix_str or "Biểu mẫu")
+                    new_mid_lines.append(f"# {h1_prefix} — {clean_title}" if clean_title not in h1_prefix else f"# {clean_title}")
+                    replaced_h1 = True
+                else:
+                    new_mid_lines.append(ln)
+            new_txt = f"---\n{_dump_yaml_clean(fm_dict).strip()}\n---\n" + "\n".join(new_mid_lines) + f"\n---\n{body_txt}"
+        elif layout_kind == "hdr_only":
+            new_hdr_lines = []
+            replaced_h1 = False
+            for ln in mid_block.splitlines():
+                if not replaced_h1 and ln.lstrip().startswith("# "):
+                    prefix_lbl = f"{appendix_str} — {form_num}" if (appendix_str and form_num) else (form_num or appendix_str or "Biểu mẫu")
+                    new_hdr_lines.append(f"# {prefix_lbl}: {clean_title}")
+                    replaced_h1 = True
+                else:
+                    new_hdr_lines.append(ln)
+            new_txt = "\n".join(new_hdr_lines) + f"\n---\n{body_txt}"
+        else:
+            new_txt = raw_txt
+
+        out_path.write_text(new_txt, encoding="utf-8")
+        new_rel = str(out_path.relative_to(staging_dir)).replace("\\", "/")
+        if old_rel != new_rel:
+            link_remap[old_rel] = new_rel
+
+        app_id = sanitize_slug(appendix_str, max_len=20) if appendix_str else (sub_key if sub_key != "." else None)
+        code_str = form_num or appendix_str or final_stem
+        catalog_entries.append(
+            {
+                "template_id": f"{app_id}_{final_stem}" if (app_id and sub_key != ".") else final_stem,
+                "code": code_str,
+                "title": clean_title,
+                "appendix_id": app_id,
+                "rel_path": new_rel,
+                "sha256": hashlib.sha256(new_txt.encode("utf-8")).hexdigest(),
+            }
+        )
+
+    write_templates_catalog_v25(staging_dir, catalog_entries, doc_id=bundle_dir.name)
+    return link_remap, len(catalog_entries)
+
+
+def _extract_md_pdf_anchor_sha(md_path: Path) -> str:
+    """Read existing pdf_anchor.sha256 from a primary Markdown file's YAML frontmatter."""
+    if not md_path.is_file():
+        return ""
+    try:
+        txt = md_path.read_text(encoding="utf-8")
+    except OSError:
+        return ""
+    if not txt.startswith("---\n"):
+        return ""
+    parts = txt.split("\n---\n", 2)
+    if len(parts) < 2:
+        return ""
+    try:
+        fm = yaml.safe_load(parts[0][4:])
+    except yaml.YAMLError:
+        return ""
+    if isinstance(fm, dict) and isinstance(fm.get("pdf_anchor"), dict):
+        return str(fm["pdf_anchor"].get("sha256") or "").strip()
+    return ""
+
+
+def _patch_primary_md_frontmatter_and_links(
+    md_text: str,
+    pdf_sha: str,
+    pdf_origin: str,
+    link_remap: dict[str, str],
+) -> str:
+    """Update only YAML frontmatter v2.5 fields and remapped body links without clobbering hex SHA."""
+    def _apply_body_remap(body_str: str) -> str:
+        if not link_remap:
+            return body_str
+        alts = "|".join(re.escape(k) for k in sorted(link_remap, key=len, reverse=True))
+        remap_pat = re.compile(rf"(?<![A-Za-z0-9_./\-])(?:{alts})(?![A-Za-z0-9_.\-])")
+        return remap_pat.sub(lambda m: link_remap[m.group(0)], body_str)
+
+    if not md_text.startswith("---\n"):
+        return _apply_body_remap(md_text)
+    parts = md_text.split("\n---\n", 2)
+    if len(parts) < 2:
+        return _apply_body_remap(md_text)
+    try:
+        fm = yaml.safe_load(parts[0][4:])
+    except yaml.YAMLError:
+        return _apply_body_remap(md_text)
+    if not isinstance(fm, dict):
+        return _apply_body_remap(md_text)
+
+    fm["okf_version"] = CURRENT_OKF_VERSION
+    if "schema" in fm:
+        fm["schema"] = "https://ccba.vn/schemas/okf/v2.5/normative-doc.json"
+    is_hex_sha = bool(re.fullmatch(r"[0-9a-fA-F]{64}", pdf_sha))
+    if isinstance(fm.get("pdf_anchor"), dict) or is_hex_sha:
+        anchor = dict(fm.get("pdf_anchor") or {})
+        existing_anchor_sha = str(anchor.get("sha256") or "").strip()
+        if is_hex_sha or not re.fullmatch(r"[0-9a-fA-F]{64}", existing_anchor_sha):
+            anchor["sha256"] = pdf_sha
+        anchor["pdf_origin"] = pdf_origin
+        fm["pdf_anchor"] = anchor
+
+    raw_rest = parts[1] if len(parts) == 2 else f"{parts[1]}\n---\n{parts[2]}"
+    patched_rest = _apply_body_remap(raw_rest)
+    return f"---\n{_dump_yaml_clean(fm).strip()}\n---\n{patched_rest}"
+
+
+def _backup_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
+    """Snapshot mutable OKF compartments before v2.5 swap so rollback is instant."""
+    if backup_dir.exists():
+        shutil.rmtree(backup_dir)
+    backup_dir.mkdir(parents=True, exist_ok=True)
+    for fname in (
+        f"{bundle_dir.name}.md",
+        "index.md",
+        "metadata.yaml",
+        "clauses.json",
+        "qa_benchmark.json",
+    ):
+        fp = bundle_dir / fname
+        if fp.is_file():
+            shutil.copy2(fp, backup_dir / fname)
+    for dname in ("tables", "templates"):
+        dp = bundle_dir / dname
+        if dp.is_dir():
+            shutil.copytree(dp, backup_dir / dname)
+
+
+def _restore_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
+    """Restore pre-upgrade bundle state from backup_dir upon error or gate failure."""
+    for dname in ("tables", "templates", ".staging_v25", ".tables_staging"):
+        dp = bundle_dir / dname
+        if dp.exists():
+            shutil.rmtree(dp, ignore_errors=True)
+    for dname in ("tables", "templates"):
+        bdp = backup_dir / dname
+        if bdp.is_dir():
+            shutil.copytree(bdp, bundle_dir / dname)
+    for fname in (
+        f"{bundle_dir.name}.md",
+        "index.md",
+        "metadata.yaml",
+        "clauses.json",
+        "qa_benchmark.json",
+    ):
+        bfp = backup_dir / fname
+        if bfp.is_file():
+            shutil.copy2(bfp, bundle_dir / fname)
+
+
+def _upgrade_single_bundle_v25(
+    root_dir: Path,
+    category: str,
+    bundle_dir: Path,
+    reg_data: dict[str, Any],
+    reg_lookup: dict[str, str],
+    *,
+    dry_run: bool = False,
+    keep_backups: bool = False,
+) -> dict[str, Any]:
+    """Transactionally upgrade one OKF bundle to v2.5 and enforce 15-Gate scoped pass."""
+    from ccba_legal import (
+        build_agent_index_md,
+        classify_pdf_origin,
+        generate_bundle_ast_and_qa,
+    )
+
+    slug = bundle_dir.name
+    now_iso = datetime.now(timezone.utc).isoformat()
+    meta_path = bundle_dir / "metadata.yaml"
+    old_meta: dict[str, Any] = (
+        yaml.safe_load(meta_path.read_text(encoding="utf-8")) or {}
+        if meta_path.is_file()
+        else {}
+    )
+    sec_key, reg_idx = _find_existing_registry_entry(reg_data, slug, old_meta)
+    reg_entry: dict[str, Any] = (
+        reg_data[sec_key][reg_idx]
+        if (sec_key is not None and reg_idx >= 0)
+        else {}
+    )
+    reg_snapshot = json.loads(json.dumps(reg_entry)) if reg_entry else None
+
+    if category == "04_appendices":
+        if not dry_run and meta_path.is_file():
+            old_meta["okf_version"] = CURRENT_OKF_VERSION
+            old_meta["okf_spec"] = CURRENT_OKF_SPEC
+            meta_path.write_text(_dump_yaml_clean(old_meta), encoding="utf-8")
+        return {"slug": slug, "category": category, "status": "internal_updated", "tables": 0, "templates": 0}
+
+    sources_dir = bundle_dir / "sources"
+    pdf_candidates = (
+        sorted(p for p in sources_dir.glob("*.pdf") if not p.name.endswith("_raw_scan.pdf"))
+        if sources_dir.is_dir()
+        else []
+    )
+    pdf_path = (
+        (sources_dir / f"{slug}.pdf")
+        if (sources_dir / f"{slug}.pdf").is_file()
+        else (pdf_candidates[0] if pdf_candidates else None)
+    )
+    raw_scans = sorted(sources_dir.glob("*_raw_scan.pdf")) if sources_dir.is_dir() else []
+    raw_scan_path = raw_scans[0] if raw_scans else None
+    docx_candidates = sorted(sources_dir.glob("*.docx")) if sources_dir.is_dir() else []
+    docx_path = (
+        (sources_dir / f"{slug}.docx")
+        if (sources_dir / f"{slug}.docx").is_file()
+        else (docx_candidates[0] if docx_candidates else None)
+    )
+
+    declared_origin = str(old_meta.get("pdf_origin") or reg_entry.get("pdf_origin") or "").strip() or None
+    pdf_origin = classify_pdf_origin(pdf_path, raw_scan_path, declared_origin=declared_origin)
+    if pdf_path and pdf_path.is_file():
+        pdf_sha = _calc_file_sha256(pdf_path)
+    else:
+        fm_sha_cand = _extract_md_pdf_anchor_sha(bundle_dir / f"{slug}.md")
+        meta_sa_sha = (
+            old_meta.get("source_assets", {}).get("pdf", {}).get("sha256")
+            if isinstance(old_meta.get("source_assets"), dict)
+            and isinstance(old_meta["source_assets"].get("pdf"), dict)
+            else None
+        )
+        reg_sa_sha = (
+            reg_entry.get("source_assets", {}).get("pdf", {}).get("sha256")
+            if isinstance(reg_entry.get("source_assets"), dict)
+            and isinstance(reg_entry["source_assets"].get("pdf"), dict)
+            else None
+        )
+        hex_candidates: dict[str, str] = {}
+        for label, cand_raw in (
+            ("metadata.pdf_sha256", old_meta.get("pdf_sha256")),
+            ("metadata.source_assets.pdf.sha256", meta_sa_sha),
+            ("registry.pdf_sha256", reg_entry.get("pdf_sha256")),
+            ("registry.source_assets.pdf.sha256", reg_sa_sha),
+            (f"{slug}.md.pdf_anchor.sha256", fm_sha_cand),
+        ):
+            cand_s = str(cand_raw or "").strip().lower()
+            if re.fullmatch(r"[0-9a-f]{64}", cand_s):
+                hex_candidates[label] = cand_s
+        distinct_hex = sorted(set(hex_candidates.values()))
+        if len(distinct_hex) > 1:
+            raise RuntimeError(
+                f"Pre-existing PDF SHA-256 split-brain in '{slug}' without local PDF referee: {hex_candidates}"
+            )
+        pdf_sha = distinct_hex[0] if distinct_hex else "UNVERIFIED"
+
+    is_vbhn = (bundle_dir / "bang_so_sanh_thay_doi.md").is_file() or (
+        isinstance(old_meta.get("verification_scope"), dict)
+        and old_meta["verification_scope"].get("type") == "vbhn_consolidation"
+    )
+    dirty_tbl = _bundle_has_dirty_tables(bundle_dir) and not is_vbhn and bool(docx_path)
+    if dry_run:
+        return {
+            "slug": slug,
+            "category": category,
+            "status": "dry_run",
+            "pdf_origin": pdf_origin,
+            "reextract_tables": dirty_tbl,
+        }
+
+    backup_dir = root_dir / ".md" / "scratch" / "backup_v25" / slug
+    staging_dir = bundle_dir / ".staging_v25"
+    _backup_mutable_bundle_state(bundle_dir, backup_dir)
+    registry_file = root_dir / "legal_registry.yaml"
+    md_data_reg = root_dir / ".md" / "data" / "legal_registry.yaml"
+
+    try:
+        if staging_dir.exists():
+            shutil.rmtree(staging_dir)
+        staging_dir.mkdir(parents=True, exist_ok=True)
+
+        primary_md_path = bundle_dir / f"{slug}.md"
+        primary_md_text = (
+            primary_md_path.read_text(encoding="utf-8")
+            if primary_md_path.is_file()
+            else ""
+        )
+        doc_num_str = str(
+            old_meta.get("document_number") or reg_entry.get("document_number") or slug
+        ).strip()
+
+        tbl_remap, tbl_cnt = _stage_clean_tables(
+            bundle_dir, staging_dir, docx_path, is_vbhn, primary_md_text
+        )
+        tpl_remap, tpl_cnt = _stage_clean_templates(bundle_dir, staging_dir, doc_num_str)
+        combined_remap = {**tbl_remap, **tpl_remap}
+
+        new_meta = dict(old_meta)
+        if not new_meta.get("id"):
+            new_meta["id"] = reg_entry.get("id") or slug
+        if not new_meta.get("document_number") and reg_entry.get("document_number"):
+            new_meta["document_number"] = reg_entry["document_number"]
+        if not new_meta.get("title") and reg_entry.get("title"):
+            new_meta["title"] = reg_entry["title"]
+        if reg_entry.get("status"):
+            new_meta["status"] = reg_entry["status"]
+
+        if docx_path and docx_path.is_file() and (
+            not new_meta.get("issued_by")
+            or not new_meta.get("signer")
+            or new_meta.get("signer") == "Đang cập nhật"
+        ):
+            hints = _extract_docx_header_hints(docx_path)
+            if not new_meta.get("issued_by") and hints.get("issued_by"):
+                new_meta["issued_by"] = hints["issued_by"]
+
+        new_meta["okf_version"] = CURRENT_OKF_VERSION
+        new_meta["okf_spec"] = CURRENT_OKF_SPEC
+        new_meta["converter_version"] = CURRENT_CONVERTER_VERSION
+        new_meta["extracted_at"] = now_iso
+        new_meta["pdf_origin"] = pdf_origin
+        is_valid_hex_sha = bool(re.fullmatch(r"[0-9a-fA-F]{64}", pdf_sha))
+        if is_valid_hex_sha or not new_meta.get("pdf_sha256"):
+            new_meta["pdf_sha256"] = pdf_sha
+        for p_field in ("pdf_path", "raw_scan_pdf", "source_file", "bundle_path"):
+            if isinstance(new_meta.get(p_field), str):
+                new_meta[p_field] = new_meta[p_field].replace("\\", "/")
+        if isinstance(new_meta.get("source_assets"), dict):
+            sa = json.loads(json.dumps(new_meta["source_assets"]))
+            if isinstance(sa.get("pdf"), dict):
+                if is_valid_hex_sha:
+                    sa["pdf"]["sha256"] = pdf_sha
+                sa["pdf"]["origin"] = pdf_origin
+            new_meta["source_assets"] = sa
+
+        # Load old clauses custom domain attributes before AST refresh (handles both list and dict roots)
+        old_clauses: list[dict[str, Any]] = []
+        clauses_path = bundle_dir / "clauses.json"
+        if clauses_path.is_file():
+            try:
+                loaded_c = json.loads(clauses_path.read_text(encoding="utf-8"))
+                if isinstance(loaded_c, list):
+                    old_clauses = [c for c in loaded_c if isinstance(c, dict)]
+                elif isinstance(loaded_c, dict):
+                    raw_nodes = (
+                        loaded_c.get("clauses")
+                        if isinstance(loaded_c.get("clauses"), list)
+                        else loaded_c.get("nodes", [])
+                    )
+                    if isinstance(raw_nodes, list):
+                        old_clauses = [c for c in raw_nodes if isinstance(c, dict)]
+            except (OSError, json.JSONDecodeError):
+                old_clauses = []
+        old_by_id = {str(c.get("clause_id")): c for c in old_clauses if c.get("clause_id")}
+
+        # Swap staged tables, templates, metadata.yaml, and patched <slug>.md
+        if (bundle_dir / "tables").exists():
+            shutil.rmtree(bundle_dir / "tables")
+        if (staging_dir / "tables").is_dir():
+            shutil.move(str(staging_dir / "tables"), str(bundle_dir / "tables"))
+
+        if (bundle_dir / "templates").exists():
+            shutil.rmtree(bundle_dir / "templates")
+        if (staging_dir / "templates").is_dir():
+            shutil.move(str(staging_dir / "templates"), str(bundle_dir / "templates"))
+
+        if primary_md_path.is_file():
+            patched_md = _patch_primary_md_frontmatter_and_links(
+                primary_md_text, pdf_sha, pdf_origin, combined_remap
+            )
+            if patched_md != primary_md_text:
+                primary_md_path.write_text(patched_md, encoding="utf-8")
+
+        meta_path.write_text(_dump_yaml_clean(new_meta), encoding="utf-8")
+        shutil.rmtree(staging_dir, ignore_errors=True)
+
+        # Refresh clauses.json (breadcrumb + pdf_page_start/end + 1-hop adjacency) & qa_benchmark.json
+        cb_num = str(
+            new_meta.get("cong_bao_number")
+            or reg_entry.get("cong_bao_number")
+            or next((c.get("cong_bao_number") for c in old_clauses if c.get("cong_bao_number")), "")
+            or ("Đang cập nhật" if category == "02_qcvn" else "")
+        ).strip()
+        new_clauses, _ = generate_bundle_ast_and_qa(
+            bundle_dir=bundle_dir,
+            output_dir=bundle_dir,
+            doc_title=str(new_meta.get("title") or doc_num_str),
+            cong_bao_number=cb_num or None,
+            registry_lookup=reg_lookup,
+        )
+
+        valid_jurs = {"CQXD", "CONG_AN", "CHU_DAU_TU_TU_THAM_DINH"}
+        default_jur = next(
+            (str(c.get("jurisdiction")) for c in old_clauses if c.get("jurisdiction") in valid_jurs),
+            "CONG_AN" if "bca" in slug else "CQXD",
+        )
+        if new_clauses:
+            for c_item in new_clauses:
+                cid = str(c_item.get("clause_id") or "")
+                prev_c = old_by_id.get(cid)
+                if prev_c:
+                    for keep_k in ("jurisdiction", "cong_bao_number", "compliance_severity", "grace_period_end"):
+                        if prev_c.get(keep_k):
+                            c_item[keep_k] = prev_c[keep_k]
+                if category == "02_qcvn":
+                    if c_item.get("jurisdiction") not in valid_jurs:
+                        c_item["jurisdiction"] = default_jur
+                    if not c_item.get("cong_bao_number"):
+                        c_item["cong_bao_number"] = cb_num or "Đang cập nhật"
+            clauses_path.write_text(
+                json.dumps(new_clauses, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+        elif old_clauses:
+            for c_item in old_clauses:
+                c_item.setdefault("breadcrumb", f"{doc_num_str} > {c_item.get('title', '')}".strip(" >"))
+                c_item.setdefault("pdf_page_start", None)
+                c_item.setdefault("pdf_page_end", None)
+                c_item.setdefault(
+                    "adjacency",
+                    {"tables": [], "templates": [], "internal_refs": [], "external_refs": []},
+                )
+            clauses_path.write_text(
+                json.dumps(old_clauses, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+
+        index_md = build_agent_index_md(bundle_dir, new_meta, spec_version=CURRENT_OKF_SPEC)
+        (bundle_dir / "index.md").write_text(index_md, encoding="utf-8")
+
+        # Sync registry entry in memory & disk before running scoped 15-Gate validator
+        if reg_entry:
+            reg_entry["pdf_origin"] = pdf_origin
+            if pdf_sha != "UNVERIFIED":
+                reg_entry["pdf_sha256"] = pdf_sha
+            if isinstance(reg_entry.get("source_assets"), dict):
+                reg_sa = json.loads(json.dumps(reg_entry["source_assets"]))
+                if isinstance(reg_sa.get("pdf"), dict):
+                    if pdf_sha != "UNVERIFIED":
+                        reg_sa["pdf"]["sha256"] = pdf_sha
+                    reg_sa["pdf"]["origin"] = pdf_origin
+                reg_entry["source_assets"] = reg_sa
+            for p_field in ("bundle_path", "pdf_path", "raw_scan_pdf", "source_file"):
+                if isinstance(reg_entry.get(p_field), str):
+                    reg_entry[p_field] = reg_entry[p_field].replace("\\", "/")
+            _recompute_registry_summary(reg_data)
+            registry_file.write_text(_dump_yaml_clean(reg_data), encoding="utf-8")
+            if md_data_reg.is_file():
+                shutil.copy2(registry_file, md_data_reg)
+
+        validator = LegalSpokeValidator(root_dir, target_bundle=slug, no_cache=True)
+        validator.validate_registry()
+        validator.validate_okf_bundles()
+        validator.validate_table_attachments()
+        validator.validate_fake_data_gate()
+        validator.validate_pdf_metadata_and_ast_enrichment()
+        validator.validate_pure_normative_body_gate()
+        validator.validate_template_and_table_integrity()
+        validator.validate_visual_parity()
+        validator.validate_docx_to_markdown_verbatim_parity()
+        validator.validate_multimodal_assets_and_cards_gate()
+        validator.validate_table_knowledge_and_matrix_regularity()
+        validator.validate_katex_syntax_integrity()
+        validator.validate_provenance_and_version_attestation()
+
+        unexpected_warns = [
+            w for w in validator.warnings if not w.startswith("[VBHN Telemetry]")
+        ]
+        if validator.errors or unexpected_warns:
+            raise RuntimeError(
+                f"Scoped 15-Gate failed for '{slug}': errors={validator.errors}, warnings={unexpected_warns}"
+            )
+
+        if not keep_backups and backup_dir.exists():
+            shutil.rmtree(backup_dir, ignore_errors=True)
+
+        return {
+            "slug": slug,
+            "category": category,
+            "status": "upgraded",
+            "pdf_origin": pdf_origin,
+            "reextracted_tables": dirty_tbl,
+            "tables": tbl_cnt,
+            "templates": tpl_cnt,
+            "clauses": len(new_clauses) if new_clauses else len(old_clauses),
+        }
+    except Exception:
+        _restore_mutable_bundle_state(bundle_dir, backup_dir)
+        if reg_snapshot is not None and sec_key is not None and reg_idx >= 0:
+            reg_data[sec_key][reg_idx] = reg_snapshot
+            _recompute_registry_summary(reg_data)
+            registry_file.write_text(_dump_yaml_clean(reg_data), encoding="utf-8")
+            if md_data_reg.is_file():
+                shutil.copy2(registry_file, md_data_reg)
+        raise
+
+
+def run_okf_v25_upgrade(
+    root_dir: Path,
+    *,
+    target_bundle: str | None = None,
+    dry_run: bool = False,
+    keep_backups: bool = False,
+    skip_upgraded: bool = False,
+) -> int:
+    """Upgrade one or all Spoke bundles to OKF v2.5 with per-bundle transactional rollback."""
+    registry_file = root_dir / "legal_registry.yaml"
+    reg_data: dict[str, Any] = (
+        yaml.safe_load(registry_file.read_text(encoding="utf-8")) or {}
+        if registry_file.is_file()
+        else {}
+    )
+    reg_lookup: dict[str, str] = {}
+    for item in _collect_registry_items(reg_data):
+        dnum = str(item.get("document_number") or "").strip()
+        did = str(item.get("id") or "").strip()
+        if dnum and did:
+            reg_lookup[dnum] = did
+
+    legal_docs_dir = root_dir / "legal_docs"
+    targets: list[tuple[str, Path]] = []
+    for cat in ("01_vbpl", "02_qcvn", "03_tcvn", "04_appendices"):
+        cat_dir = legal_docs_dir / cat
+        if not cat_dir.is_dir():
+            continue
+        for b_dir in sorted(cat_dir.iterdir()):
+            if not b_dir.is_dir() or b_dir.name.startswith("."):
+                continue
+            if target_bundle and b_dir.name != target_bundle:
+                continue
+            targets.append((cat, b_dir))
+
+    if not targets:
+        print(f"[ERROR] Target bundle not found: {target_bundle}", file=sys.stderr)
+        return 1
+
+    results: list[dict[str, Any]] = []
+    for idx, (cat, b_dir) in enumerate(targets, 1):
+        if skip_upgraded and not target_bundle:
+            mp = b_dir / "metadata.yaml"
+            if mp.is_file():
+                try:
+                    cur_m = yaml.safe_load(mp.read_text(encoding="utf-8")) or {}
+                    if isinstance(cur_m, dict) and str(cur_m.get("okf_spec") or "") == CURRENT_OKF_SPEC:
+                        if not _bundle_has_dirty_tables(b_dir):
+                            tbl_cat_p = b_dir / "tables" / "tables_catalog.json"
+                            bad_doc_id = False
+                            if tbl_cat_p.is_file():
+                                tc_obj = json.loads(tbl_cat_p.read_text(encoding="utf-8"))
+                                bad_doc_id = isinstance(tc_obj, dict) and tc_obj.get("doc_id") == ".staging_v25"
+                            if not bad_doc_id:
+                                results.append({"slug": b_dir.name, "status": "already_v25"})
+                                continue
+                except Exception:
+                    pass
+        res = _upgrade_single_bundle_v25(
+            root_dir,
+            cat,
+            b_dir,
+            reg_data,
+            reg_lookup,
+            dry_run=dry_run,
+            keep_backups=keep_backups,
+        )
+        results.append(res)
+        print(
+            f"[{idx}/{len(targets)}] {cat}/{b_dir.name}: {res['status']} "
+            f"(pdf_origin={res.get('pdf_origin', 'n/a')}, tables={res.get('tables', 0)}, templates={res.get('templates', 0)})"
+        )
+
+    if not dry_run:
+        global_validator = LegalSpokeValidator(root_dir, no_cache=True)
+        global_validator.validate_spoke_cleanliness()
+        global_validator.validate_adr_parity_and_sync()
+        if global_validator.errors:
+            print(f"[ERROR] Global Spoke Cleanliness / ADR gates failed: {global_validator.errors}", file=sys.stderr)
+            return 1
+        if not keep_backups:
+            backup_root = root_dir / ".md" / "scratch" / "backup_v25"
+            if backup_root.is_dir() and not any(backup_root.iterdir()):
+                backup_root.rmdir()
+
+    print(f"\n[OKF v2.5 UPGRADE COMPLETE]: Processed {len(results)} bundle(s) with 0 gate errors.")
+    return 0
+
+
 def main() -> None:
     """Main CLI entrypoint for Spoke Facade."""
     parser = argparse.ArgumentParser(
@@ -976,13 +2039,45 @@ def main() -> None:
     # Command: validate
     validate_parser = subparsers.add_parser(
         "validate",
-        help="Run 15-Gate Master integrity and schema validation checks (ADR 0038 - ADR 0042)",
+        help="Run 15-Gate Master integrity and schema validation checks (ADR 0038 - ADR 0046)",
     )
     validate_parser.add_argument(
         "--bundle",
         type=str,
         default=None,
         help="Validate a specific document bundle (scoped validation)",
+    )
+    validate_parser.add_argument(
+        "--no-cache",
+        action="store_true",
+        help="Disable Gate 9/11 content-hash delta cache and force full re-validation",
+    )
+
+    # Command: upgrade-v25
+    upgrade_parser = subparsers.add_parser(
+        "upgrade-v25",
+        help="Transactional per-bundle upgrade to OKF v2.5 Universal (ADR 0046)",
+    )
+    upgrade_parser.add_argument(
+        "--bundle",
+        type=str,
+        default=None,
+        help="Upgrade a single target bundle slug (e.g. thong_tu_34_2026_tt_bxd)",
+    )
+    upgrade_parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Preview per-bundle OKF v2.5 upgrade actions without modifying files",
+    )
+    upgrade_parser.add_argument(
+        "--keep-backups",
+        action="store_true",
+        help="Retain .md/scratch/backup_v25/<slug>/ snapshots after validation",
+    )
+    upgrade_parser.add_argument(
+        "--skip-upgraded",
+        action="store_true",
+        help="Skip bundles already stamped and validated at OKF v2.5 Universal",
     )
 
     # Command: stats
@@ -1115,9 +2210,23 @@ def main() -> None:
         sys.exit(0)
 
     elif args.command == "validate":
-        validator = LegalSpokeValidator(root_dir, target_bundle=args.bundle)
+        validator = LegalSpokeValidator(
+            root_dir,
+            target_bundle=args.bundle,
+            no_cache=args.no_cache,
+        )
         success = validator.run_all_checks()
         sys.exit(0 if success else 1)
+
+    elif args.command == "upgrade-v25":
+        code = run_okf_v25_upgrade(
+            root_dir,
+            target_bundle=args.bundle,
+            dry_run=args.dry_run,
+            keep_backups=args.keep_backups,
+            skip_upgraded=args.skip_upgraded,
+        )
+        sys.exit(code)
 
     elif args.command == "stats":
         print_stats_report(root_dir)

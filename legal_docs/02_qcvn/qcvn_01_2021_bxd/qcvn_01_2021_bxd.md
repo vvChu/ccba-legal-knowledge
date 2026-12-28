@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 01:2021/BXD — Quy chuẩn kỹ thuật quốc gia về Quy hoạch xây dựng
 description: Quy chuẩn kỹ thuật quốc gia quy định các mức giới hạn của đặc tính kỹ
@@ -24,8 +24,9 @@ effective_date: '2021-07-05'
 status: active
 pdf_anchor:
   path: ./sources/qcvn_01_2021_bxd.pdf
-  sha256: d99bc333dade2c16b607e135bd6c94728aef926ac556b1e459c020d1bf47026e
+  sha256: 307cbfe4c251983d9a45d76218655ad28118b766c096b88afff3f4574a68f30b
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
   replaces:
   - id: QCVN-01-2019-BXD

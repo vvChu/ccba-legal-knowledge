@@ -1,9 +1,8 @@
-# Phụ lục II: ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TIỂU HỌC
+# Biểu mẫu: ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TIỂU HỌC
 
 > [!NOTE]
 > **Văn bản ban hành:** 14_vbhn_bgddt
 > **Phụ lục:** Phụ lục số II
-
 ---
 
 __PHỤ LỤC II__

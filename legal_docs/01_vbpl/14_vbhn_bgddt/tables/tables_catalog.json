@@ -1,50 +1,112 @@
-[
-  {
-    "table_id": "bang_01",
-    "file_stem": "bang_01",
-    "title": "Bảng 01",
-    "columns_count": 6,
-    "rows_count": 23,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_01.json",
-    "csv_path": "tables/csv/bang_01.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_02",
-    "file_stem": "bang_02",
-    "title": "Bảng 02",
-    "columns_count": 6,
-    "rows_count": 34,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_02.json",
-    "csv_path": "tables/csv/bang_02.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_03",
-    "file_stem": "bang_03",
-    "title": "Bảng 03",
-    "columns_count": 6,
-    "rows_count": 38,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_03.json",
-    "csv_path": "tables/csv/bang_03.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_04",
-    "file_stem": "bang_04",
-    "title": "Bảng 04",
-    "columns_count": 6,
-    "rows_count": 40,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_04.json",
-    "csv_path": "tables/csv/bang_04.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  }
-]
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "14_vbhn_bgddt",
+  "total_tables": 4,
+  "tables": [
+    {
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01",
+      "title_source": "caption",
+      "rows_count": 23,
+      "columns_count": 6,
+      "headers": [
+        "STT",
+        "Các hạng mục công trình",
+        "Tiêu chuẩn tối thiểu",
+        "Tiêu chuẩn mức độ 1",
+        "Tiêu chuẩn mức độ 2",
+        "Chú thích"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_02",
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02",
+      "title_source": "caption",
+      "rows_count": 34,
+      "columns_count": 6,
+      "headers": [
+        "STT",
+        "Các hạng mục công trình",
+        "Tiêu chuẩn tối thiểu",
+        "Tiêu chuẩn mức độ 1",
+        "Tiêu chuẩn mức độ 2",
+        "Chú thích"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 03",
+      "title_source": "caption",
+      "rows_count": 38,
+      "columns_count": 6,
+      "headers": [
+        "STT",
+        "Các hạng mục công trình",
+        "Tiêu chuẩn tối thiểu",
+        "Tiêu chuẩn mức độ 1",
+        "Tiêu chuẩn mức độ 2",
+        "Chú thích"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_04",
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 04",
+      "title_source": "caption",
+      "rows_count": 40,
+      "columns_count": 6,
+      "headers": [
+        "STT",
+        "Các hạng mục công trình",
+        "Tiêu chuẩn tối thiểu",
+        "Tiêu chuẩn mức độ 1",
+        "Tiêu chuẩn mức độ 2",
+        "Chú thích"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_207_2026_nd_cp",
+  "total_templates": 10,
+  "templates": [
+    {
+      "template_id": "phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung",
+      "code": "Phụ lục I",
+      "title": "PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung.md",
+      "sha256": "a84e3df1e8395144b202fa806c9fc85c5f743e94076167de57e496037595ce1a",
+      "pdf_page_start": 62,
+      "pdf_page_end": 69,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay",
+      "code": "Phụ lục II",
+      "title": "*(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md",
+      "sha256": "33dc45c2590fd9a97f8ba180946f0ed18a3586f0f6242bafc07858c2312d4451",
+      "pdf_page_start": 69,
+      "pdf_page_end": 71,
+      "referenced_by_clauses": [
+        "dieu-15-khoan-13"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_bien_phap_bao_dam_an_toan_trong_thi_cong",
+      "code": "Phụ lục III",
+      "title": "BIỆN PHÁP BẢO ĐẢM AN TOÀN TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii_bien_phap_bao_dam_an_toan_trong_thi_cong.md",
+      "sha256": "6ef97cb5cb067cd8e57bed9c1e4517d10d3dff945013db8646b4800add0e22b2",
+      "pdf_page_start": 71,
+      "pdf_page_end": 73,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-18"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iv_bao_cao_ve_cong_tac_giam_sat_thi_cong_xay",
+      "code": "Phụ lục IV",
+      "title": "BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH",
+      "appendix_id": "phu_luc_iv",
+      "rel_path": "templates/phu_luc_iv_bao_cao_ve_cong_tac_giam_sat_thi_cong_xay.md",
+      "sha256": "896226e0ffcac956463c8420d42d88ae4f0c28b5bcb8e6511247d895005ec059",
+      "pdf_page_start": 73,
+      "pdf_page_end": 77,
+      "referenced_by_clauses": [
+        "dieu-20-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_v_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay",
+      "code": "Phụ lục V",
+      "title": "*(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*",
+      "appendix_id": "phu_luc_v",
+      "rel_path": "templates/phu_luc_v_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md",
+      "sha256": "aab925f6f4e0684197a86275f163a7dc2249d51eb67b5f4a122645197d211f75",
+      "pdf_page_start": 77,
+      "pdf_page_end": 79,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vi_bao_cao_hoan_thanh_thi_cong_xay_dung_hang",
+      "code": "Phụ lục VI",
+      "title": "BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": "phu_luc_vi",
+      "rel_path": "templates/phu_luc_vi_bao_cao_hoan_thanh_thi_cong_xay_dung_hang.md",
+      "sha256": "9c05145fda115c9c455bd853521c0553ed2f018c31d7c65932aae8282c4ac1e8",
+      "pdf_page_start": 79,
+      "pdf_page_end": 80,
+      "referenced_by_clauses": [
+        "dieu-27-khoan-4"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vii_danh_muc_ho_so_hoan_thanh_cong_trinh",
+      "code": "Phụ lục VII",
+      "title": "DANH MỤC HỒ SƠ HOÀN THÀNH CÔNG TRÌNH",
+      "appendix_id": "phu_luc_vii",
+      "rel_path": "templates/phu_luc_vii_danh_muc_ho_so_hoan_thanh_cong_trinh.md",
+      "sha256": "d29314d81f0241596bb39938287365aa70a7596a4a991186906af27ecb6c3a6d",
+      "pdf_page_start": 80,
+      "pdf_page_end": 83,
+      "referenced_by_clauses": [
+        "dieu-11-khoan-1",
+        "dieu-28-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_viii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay",
+      "code": "Phụ lục VIII",
+      "title": "*(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*",
+      "appendix_id": "phu_luc_viii",
+      "rel_path": "templates/phu_luc_viii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md",
+      "sha256": "11b89604685ee04271066d374816ce89c59a724e4d3510ec312cdf07c944c6ae",
+      "pdf_page_start": 83,
+      "pdf_page_end": 85,
+      "referenced_by_clauses": [
+        "dieu-27-khoan-4"
+      ]
+    },
+    {
+      "template_id": "phu_luc_x_danh_muc_ho_so_phuc_vu_quan_ly_su_dung",
+      "code": "Phụ lục X",
+      "title": "DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": "phu_luc_x",
+      "rel_path": "templates/phu_luc_x_danh_muc_ho_so_phuc_vu_quan_ly_su_dung.md",
+      "sha256": "cc0a2c337959f0140e2077a2274bc0aa736cae7c52d79688aba1287b7d156a71",
+      "pdf_page_start": 85,
+      "pdf_page_end": 86,
+      "referenced_by_clauses": [
+        "dieu-30-khoan-5",
+        "dieu-31-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_xi_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay",
+      "code": "Phụ lục XI",
+      "title": "*(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*",
+      "appendix_id": "phu_luc_xi",
+      "rel_path": "templates/phu_luc_xi_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md",
+      "sha256": "33577183a6b211d8e9a20da9b8d0f839d623d7ed38a78bb9c13d12b9398f6992",
+      "pdf_page_start": 86,
+      "pdf_page_end": 89,
+      "referenced_by_clauses": []
+    }
+  ]
+}

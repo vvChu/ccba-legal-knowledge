@@ -1,8 +1,12 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định số 225/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 23/2024/NĐ-CP và Nghị định số 115/2024/NĐ-CP quy định chi tiết thi hành Luật Đấu thầu về lựa chọn nhà đầu tư
-description: Nghị định số 225/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 23/2024/NĐ-CP và Nghị định số 115/2024/NĐ-CP quy định chi tiết thi hành Luật Đấu thầu về lựa chọn nhà đầu tư
+title: Nghị định số 225/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 23/2024/NĐ-CP
+  và Nghị định số 115/2024/NĐ-CP quy định chi tiết thi hành Luật Đấu thầu về lựa chọn
+  nhà đầu tư
+description: Nghị định số 225/2025/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định
+  số 23/2024/NĐ-CP và Nghị định số 115/2024/NĐ-CP quy định chi tiết thi hành Luật
+  Đấu thầu về lựa chọn nhà đầu tư
 tags:
 - vbpl
 - nghị_định
@@ -21,6 +25,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_225_2025_nd_cp.pdf
   sha256: 1fe2ad8a1dfb4e470f22228998fc0561c4e41118e6032b00bad590146be7bfd9
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 

@@ -1,9 +1,8 @@
-# Phụ lục VIII: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG, CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG
+# Biểu mẫu: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG, CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG (Kèm theo Nghị định số 15/2021/NĐ-CP ngày 03 tháng 3 năm 2021 của 
 
 > [!NOTE]
 > **Văn bản ban hành:** 15/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số VIII
-
 ---
 
 __PHỤ LỤC VIII__

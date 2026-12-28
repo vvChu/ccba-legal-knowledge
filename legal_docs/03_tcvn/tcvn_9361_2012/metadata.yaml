@@ -1,7 +1,7 @@
 id: tcvn_9361_2012
-document_number: "TCVN 9361:2012"
+document_number: TCVN 9361:2012
 type: Tiêu chuẩn quốc gia
-title: "TCVN 9361:2012 — Công tác nền móng - Thi công và nghiệm thu"
+title: TCVN 9361:2012 — Công tác nền móng - Thi công và nghiệm thu
 status: active
 issued_by: Bộ Khoa học và Công nghệ
 signer: Tổng cục Tiêu chuẩn Đo lường Chất lượng
@@ -25,10 +25,13 @@ source_assets:
     sha256: b86edb953d0e26e732bdee0129340a4efc6fe7df3e9024cf48f2cc98e23cc95d
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9361_2012/tcvn_9361_2012.pdf
     status: verified
+    origin: born_digital_vector_pdf
 relations:
   replaces:
   - TCXD 79:1980
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-11T08:09:37.495675+00:00'
+extracted_at: '2026-12-28T05:47:27.896024+00:00'
+okf_version: '2.5'
+pdf_origin: born_digital_vector_pdf

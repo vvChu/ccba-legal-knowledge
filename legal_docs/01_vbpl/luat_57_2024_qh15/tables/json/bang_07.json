@@ -1,11 +1,14 @@
 {
   "table_id": "bang_07",
-  "title": "Bảng 07",
+  "table_number": "07",
+  "title": "Bảng 07 (Điều 6. Quy định chuyển tiếp)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "E-pas: 113577E-pas: 113577E-pas: 113577",
-    "CHỦ TỊCH QUỐC HỘI     Trần Thanh MẫnCHỦ TỊCH QUỐC HỘICHỦ TỊCH QUỐC HỘI     Trần Thanh MẫnTrần Thanh Mẫn"
+    "E-pas: 113577",
+    "CHỦ TỊCH QUỐC HỘI\nTrần Thanh Mẫn"
   ],
   "records": [],
   "footnotes": []

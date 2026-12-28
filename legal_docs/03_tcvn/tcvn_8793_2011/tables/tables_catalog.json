@@ -1,31 +1,87 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_8793_2011",
   "total_tables": 3,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Chiều cao thông thuỷ của các phòng trong trường tiểu học",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Chiều cao thông thuỷ của các phòng trong trường tiểu học",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Tên phòng",
+        "Chiều cao thông thuỷ"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 4,
+      "pdf_page_end": 8,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-5-1-7"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Chỉ tiêu độ rọi tối thiểu và chất lượng chiếu sáng trong trường tiểu học",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Chỉ tiêu độ rọi tối thiểu và chất lượng chiếu sáng trong trường tiểu học",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 6,
+      "headers": [
+        "Loại phòng",
+        "Độ rọi<br>(lux)",
+        "Mật độ công suất tối đa (W/$m^{2}$)",
+        "Chỉ số chói lóa (URG)",
+        "Chỉ số hiện màu (Ra)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 8,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-6-2-6"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Chiều rộng tối thiểu của các lối đi trên đường thoát nạn",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Chiều rộng tối thiểu của các lối đi trên đường thoát nạn",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Lối đi",
+        "Chiều rộng tối thiểu — 1,20"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-6-4-4"
+      ]
     }
   ]
 }

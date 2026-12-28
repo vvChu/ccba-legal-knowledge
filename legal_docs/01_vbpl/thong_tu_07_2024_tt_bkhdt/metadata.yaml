@@ -1,7 +1,8 @@
 id: thong_tu_07_2024_tt_bkhdt
 document_number: 07/2024/TT-BKHĐT
 type: Thông tư
-title: Thông tư số 07/2024/TT-BKHĐT quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt động đấu thầu
+title: Thông tư số 07/2024/TT-BKHĐT quy định chi tiết mẫu hồ sơ yêu cầu, báo cáo đánh
+  giá, báo cáo thẩm định, kiểm tra, báo cáo tình hình thực hiện hoạt động đấu thầu
 status: active
 issued_by: Bộ Kế hoạch và Đầu tư
 signer: Nguyễn Chí Dũng
@@ -20,13 +21,16 @@ source_assets:
     sha256: 6fb8d9a2108f2a6fe245c594bbd15925e4172801f1d7667a22d13f8158286c84
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_07_2024_tt_bkhdt/thong_tu_07_2024_tt_bkhdt.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: ea619382dde5eff0ad9356a17876020cb69211515d5f86ec0c4f0e99062b71df
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_07_2024_tt_bkhdt/thong_tu_07_2024_tt_bkhdt.docx
     status: verified
 relations:
   guided_by: luat_dau_thau_2023_22_2023_qh15
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-03T04:43:31.818926+00:00'
+extracted_at: '2026-12-28T05:45:48.323459+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

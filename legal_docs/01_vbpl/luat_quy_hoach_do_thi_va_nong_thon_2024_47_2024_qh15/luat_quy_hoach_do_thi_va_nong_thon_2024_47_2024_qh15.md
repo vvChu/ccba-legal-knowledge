@@ -1,8 +1,9 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15
-description: Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15 do Quốc hội ban hành ngày 26/11/2024
+description: Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15 do Quốc hội ban hành
+  ngày 26/11/2024
 tags:
 - vbpl
 - luat
@@ -23,6 +24,7 @@ pdf_anchor:
   path: ./sources/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15.pdf
   sha256: 15706e80c1dcb2429338f0bffdc248bb0abebd28e9df7c980efc8f55eaab91a1
   cong_bao_number: 1529+1530/2024
+  pdf_origin: born_digital_signed_pdf
 artifacts:
   benchmark_file: ./qa_benchmark.json
 ---

@@ -21,6 +21,7 @@ Validates:
 import argparse
 import csv
 from datetime import datetime, timezone
+import hashlib
 import json
 import os
 import re
@@ -47,13 +48,20 @@ try:
         DIR_SOURCES,
         DIR_TEMPLATES,
         GATE_11_MIN_VERBATIM_PARITY,
+        VALID_PDF_ORIGINS,
     )
 except ImportError:
-    CURRENT_OKF_SPEC = "v2.4 Universal"
-    CURRENT_CONVERTER_VERSION = "0.4.0"
+    CURRENT_OKF_SPEC = "v2.5 Universal"
+    CURRENT_CONVERTER_VERSION = "0.5.0"
     DIR_SOURCES = "sources"
     DIR_TEMPLATES = "templates"
     GATE_11_MIN_VERBATIM_PARITY = 98.0
+    VALID_PDF_ORIGINS = (
+        "born_digital_signed_pdf",
+        "born_digital_vector_pdf",
+        "docx_vector_rendered",
+        "gazette_scan_pdf",
+    )
 
 
 # Enforce UTF-8 output encoding for Windows PowerShell compatibility
@@ -69,6 +77,7 @@ class LegalSpokeValidator:
         root_dir: Path,
         target_bundle: Optional[str] = None,
         skip_pdf_vault: bool = False,
+        no_cache: bool = False,
     ) -> None:
         """Initialize validator with project root directory."""
         self.root_dir = root_dir
@@ -76,8 +85,86 @@ class LegalSpokeValidator:
         self.registry_file = root_dir / "legal_registry.yaml"
         self.target_bundle = target_bundle
         self.skip_pdf_vault = skip_pdf_vault or bool(os.getenv("CCBA_SKIP_PDF_VAULT"))
+        self.no_cache = no_cache
         self.errors: List[str] = []
         self.warnings: List[str] = []
+        self._reg_pdf_sha_cache: Optional[Dict[str, str]] = None
+        self._validator_digest = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+        self._delta_cache_path = root_dir / ".md" / "cache" / "validator_delta_cache.json"
+        self._delta_cache: Dict[str, Dict[str, str]] = {"gate9": {}, "gate11": {}}
+        self._delta_cache_dirty = False
+        if self._is_delta_cache_enabled() and self._delta_cache_path.is_file():
+            try:
+                loaded_c = json.loads(self._delta_cache_path.read_text(encoding="utf-8"))
+                if (
+                    isinstance(loaded_c, dict)
+                    and loaded_c.get("validator_sha256") == self._validator_digest
+                ):
+                    for gk in ("gate9", "gate11"):
+                        if isinstance(loaded_c.get(gk), dict):
+                            self._delta_cache[gk] = {
+                                str(k): str(v) for k, v in loaded_c[gk].items()
+                            }
+            except (OSError, json.JSONDecodeError):
+                pass
+
+    def _is_delta_cache_enabled(self) -> bool:
+        """Enable Gate 9/11 content-hash delta cache only on local canonical Spoke runs."""
+        if self.no_cache or os.getenv("CI") or os.getenv("GITHUB_ACTIONS"):
+            return False
+        return self.root_dir.resolve() == _ROOT_DIR.resolve()
+
+    def _save_delta_cache(self) -> None:
+        """Persist updated Gate 9/11 content-hash delta cache atomically."""
+        if not self._delta_cache_dirty or not self._is_delta_cache_enabled():
+            return
+        try:
+            self._delta_cache_path.parent.mkdir(parents=True, exist_ok=True)
+            payload = {
+                "validator_sha256": self._validator_digest,
+                "gate9": self._delta_cache["gate9"],
+                "gate11": self._delta_cache["gate11"],
+            }
+            self._delta_cache_path.write_text(
+                json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            self._delta_cache_dirty = False
+        except OSError:
+            pass
+
+    def _get_registry_pdf_sha_by_slug(self) -> Dict[str, str]:
+        """Map bundle directory slug and doc id to declared pdf_sha256 in legal_registry.yaml."""
+        if self._reg_pdf_sha_cache is not None:
+            return self._reg_pdf_sha_cache
+        mapping: Dict[str, str] = {}
+        if self.registry_file.is_file():
+            try:
+                data = yaml.safe_load(self.registry_file.read_text(encoding="utf-8")) or {}
+                if isinstance(data, dict):
+                    all_docs: List[Any] = []
+                    for sec in ("laws", "decrees", "standards"):
+                        if isinstance(data.get(sec), list):
+                            all_docs.extend(data[sec])
+                    docs_field = data.get("documents", {})
+                    if isinstance(docs_field, dict):
+                        all_docs.extend(docs_field.values())
+                    elif isinstance(docs_field, list):
+                        all_docs.extend(docs_field)
+                    for doc in all_docs:
+                        if not isinstance(doc, dict):
+                            continue
+                        raw_sha = str(doc.get("pdf_sha256") or "").strip()
+                        bp = str(doc.get("bundle_path") or "").strip().strip("/")
+                        if bp:
+                            mapping[Path(bp).name] = raw_sha
+                        did = str(doc.get("id") or "").strip()
+                        if did:
+                            mapping.setdefault(did, raw_sha)
+            except Exception:
+                pass
+        self._reg_pdf_sha_cache = mapping
+        return mapping
 
     def _safe_read_text(self, path: Path) -> Optional[str]:
         """Safely read text file with UTF-8 encoding."""
@@ -392,8 +479,82 @@ class LegalSpokeValidator:
         if index_file.exists():
             self._validate_index_md_links(doc_dir, index_file, b_meta)
 
+        primary_fm: Optional[Dict[str, Any]] = None
         for md_path in main_md_files:
-            self._extract_frontmatter(md_path)
+            fm, _ = self._extract_frontmatter(md_path)
+            if md_path.stem == doc_dir.name and isinstance(fm, dict):
+                primary_fm = fm
+
+        # Sub-Gate 2.3 & 5.5: 4-Tier pdf_origin, index.md ceiling & SHA-256 Quad-Parity Check (ADR 0046)
+        reg_sha_map = self._get_registry_pdf_sha_by_slug()
+        if cat in ["01_vbpl", "02_qcvn", "03_tcvn"] and (b_meta or doc_dir.name in reg_sha_map):
+            is_v25 = str(b_meta.get("okf_spec", "")).strip() == "v2.5 Universal"
+            p_origin = b_meta.get("pdf_origin")
+            if p_origin is not None and str(p_origin).strip() not in VALID_PDF_ORIGINS:
+                self.errors.append(
+                    f"PDF Origin Error [{doc_dir.name}]: Invalid pdf_origin '{p_origin}'; "
+                    f"expected one of {VALID_PDF_ORIGINS} (ADR 0046)."
+                )
+            elif p_origin is None and is_v25:
+                self.errors.append(
+                    f"PDF Origin Error [{doc_dir.name}]: OKF v2.5 bundle missing mandatory 4-tier 'pdf_origin' in metadata.yaml (ADR 0046)."
+                )
+            elif (
+                str(p_origin or "").strip() == "gazette_scan_pdf"
+                and b_meta.get("text_parity_rate") not in (None, "")
+            ):
+                self.errors.append(
+                    f"PDF Origin Parity Error [{doc_dir.name}]: gazette_scan_pdf must have null text_parity_rate, got '{b_meta.get('text_parity_rate')}' (ADR 0046)."
+                )
+
+            hex_shas: Dict[str, str] = {}
+            non_hex_surfaces: Dict[str, str] = {}
+            if doc_dir.name in reg_sha_map:
+                reg_raw = reg_sha_map[doc_dir.name].strip().lower()
+                if re.fullmatch(r"[0-9a-f]{64}", reg_raw):
+                    hex_shas["legal_registry.yaml"] = reg_raw
+                else:
+                    non_hex_surfaces["legal_registry.yaml"] = reg_raw or "<missing>"
+
+            if b_meta:
+                meta_sha = str(b_meta.get("pdf_sha256") or "").strip().lower()
+                if re.fullmatch(r"[0-9a-f]{64}", meta_sha):
+                    hex_shas["metadata.yaml"] = meta_sha
+                else:
+                    non_hex_surfaces["metadata.yaml"] = meta_sha or "<missing>"
+
+            if primary_fm is not None:
+                if isinstance(primary_fm.get("pdf_anchor"), dict):
+                    fm_sha = str(primary_fm["pdf_anchor"].get("sha256") or "").strip().lower()
+                    if re.fullmatch(r"[0-9a-f]{64}", fm_sha):
+                        hex_shas[f"{doc_dir.name}.md"] = fm_sha
+                    else:
+                        non_hex_surfaces[f"{doc_dir.name}.md"] = fm_sha or "<missing>"
+                elif is_v25:
+                    non_hex_surfaces[f"{doc_dir.name}.md"] = "<missing_pdf_anchor>"
+
+            if index_file.exists():
+                idx_txt = self._safe_read_text(index_file) or ""
+                idx_line_cnt = len(idx_txt.splitlines())
+                if is_v25 and idx_line_cnt > 120:
+                    self.errors.append(
+                        f"OKF Index Ceiling Error [{doc_dir.name}]: index.md has {idx_line_cnt} lines (exceeds <= 120 ceiling, ADR 0046)."
+                    )
+                m_idx_sha = re.search(r"SHA-256:\s*`([^`]+)`", idx_txt)
+                if m_idx_sha:
+                    idx_sha = m_idx_sha.group(1).strip().lower()
+                    if re.fullmatch(r"[0-9a-f]{64}", idx_sha):
+                        hex_shas["index.md"] = idx_sha
+                    else:
+                        non_hex_surfaces["index.md"] = idx_sha
+                elif is_v25:
+                    non_hex_surfaces["index.md"] = "<missing_sha_line>"
+
+            if len(set(hex_shas.values())) > 1 or (hex_shas and non_hex_surfaces):
+                merged_view = {**hex_shas, **non_hex_surfaces}
+                self.errors.append(
+                    f"PDF SHA-256 Split-Brain Error [{doc_dir.name}]: Divergent pdf_sha256 across registry/bundle surfaces: {merged_view} (ADR 0046)."
+                )
 
     def _validate_index_md_links(
         self, doc_dir: Path, index_file: Path, b_meta: Dict[str, Any]
@@ -499,7 +660,7 @@ class LegalSpokeValidator:
 
                     for t in tables:
                         if isinstance(t, dict):
-                            csv_rel = t.get("csv_file")
+                            csv_rel = t.get("csv_path") or t.get("csv_file")
                             if csv_rel and not (doc_dir / csv_rel).exists():
                                 self.warnings.append(
                                     f"Table Reference Warning [{doc_dir.name}]: Table asset missing on disk: {csv_rel} (ADR 0044)."
@@ -1210,6 +1371,21 @@ class LegalSpokeValidator:
                     self.warnings.append(
                         f"PDF Metadata Warning [{doc_id}]: Missing 'cong_bao_number' in legal_registry.yaml"
                     )
+                reg_sha = str(item.get("pdf_sha256") or "").strip().lower()
+                reg_is_hex = bool(re.fullmatch(r"[0-9a-f]{64}", reg_sha))
+                if bundle_p:
+                    b_meta_f = self.root_dir / bundle_p.strip("/") / "metadata.yaml"
+                    if b_meta_f.exists():
+                        try:
+                            bm = yaml.safe_load(b_meta_f.read_text(encoding="utf-8")) or {}
+                            bm_sha = str(bm.get("pdf_sha256") or "").strip().lower()
+                            bm_is_hex = bool(re.fullmatch(r"[0-9a-f]{64}", bm_sha))
+                            if (reg_is_hex or bm_is_hex) and bm_sha != reg_sha:
+                                self.errors.append(
+                                    f"PDF SHA-256 Split-Brain Error [{doc_id}]: legal_registry.yaml ('{reg_sha[:12] or '<missing>'}...') != metadata.yaml ('{bm_sha[:12] or '<missing>'}...') (ADR 0046)."
+                                )
+                        except Exception:
+                            pass
 
     def _validate_qcvn_ast_clauses(self, qcvn_dir: Path) -> None:
         """Validate jurisdiction, severity, and Cong Bao numbers in QCVN clauses.json."""
@@ -1502,6 +1678,7 @@ class LegalSpokeValidator:
 
         self._check_form_templates(doc_dir, body_only, templates_dir)
         self._check_broken_pipe_tables(templates_dir)
+        self._check_templates_catalog_and_ascii_slugs(doc_dir, templates_dir)
 
         all_md_files = [primary_md] + (
             sorted(templates_dir.rglob("*.md")) if templates_dir.exists() else []
@@ -1540,6 +1717,85 @@ class LegalSpokeValidator:
                         self.errors.append(
                             f"Broken Table Error [{tmpl_file.relative_to(self.root_dir)}]: Flattened table detected. Must be 2D GFM Table."
                         )
+
+    def _check_templates_catalog_and_ascii_slugs(
+        self, doc_dir: Path, templates_dir: Path
+    ) -> None:
+        """Sub-Gate 8.4: Enforce pure ASCII template filenames and 1:1 templates_catalog.json v2.5."""
+        if not templates_dir.exists():
+            return
+        tpl_mds = sorted(templates_dir.rglob("*.md"))
+        if not tpl_mds:
+            return
+
+        is_v25 = False
+        meta_file = doc_dir / "metadata.yaml"
+        if meta_file.exists():
+            try:
+                m_obj = yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
+                is_v25 = isinstance(m_obj, dict) and str(m_obj.get("okf_spec", "")).strip() == "v2.5 Universal"
+            except Exception:
+                is_v25 = False
+
+        cat_file = templates_dir / "templates_catalog.json"
+        if not is_v25 and not cat_file.exists():
+            return
+
+        for tf in tpl_mds:
+            if not re.fullmatch(r"^[a-z0-9_]+\.md$", tf.name):
+                self.errors.append(
+                    f"Template Filename Error [{doc_dir.name}]: Non-ASCII or non-canonical filename '{tf.name}' "
+                    "(must match ^[a-z0-9_]+\\.md$, ADR 0046 Sub-Gate 8.4)."
+                )
+
+        if not cat_file.exists():
+            self.errors.append(
+                f"Template Catalog Error [{doc_dir.name}]: Missing mandatory 'templates/templates_catalog.json' "
+                f"for {len(tpl_mds)} templates (ADR 0046 Sub-Gate 8.4)."
+            )
+            return
+
+        try:
+            cat_data = json.loads(cat_file.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            self.errors.append(
+                f"Template Catalog Error [{doc_dir.name}]: Failed to parse templates_catalog.json: {exc}"
+            )
+            return
+
+        if not isinstance(cat_data, dict) or not isinstance(cat_data.get("templates"), list):
+            self.errors.append(
+                f"Template Catalog Error [{doc_dir.name}]: templates_catalog.json must be canonical OKF v2.5 dict schema."
+            )
+            return
+
+        entries = [e for e in cat_data["templates"] if isinstance(e, dict)]
+        if len(entries) != len(tpl_mds):
+            self.errors.append(
+                f"Template Catalog Mismatch [{doc_dir.name}]: Catalog lists {len(entries)} templates vs {len(tpl_mds)} .md files on disk."
+            )
+        disk_rels = {str(tf.relative_to(doc_dir)).replace("\\", "/") for tf in tpl_mds}
+        seen_rels: Set[str] = set()
+        dup_rels: Set[str] = set()
+        for entry in entries:
+            rel_p = str(entry.get("rel_path") or "").strip().replace("\\", "/")
+            if not rel_p or not (doc_dir / rel_p).is_file():
+                self.errors.append(
+                    f"Template Catalog Error [{doc_dir.name}]: Catalog rel_path '{rel_p}' missing on disk."
+                )
+                continue
+            if rel_p in seen_rels:
+                dup_rels.add(rel_p)
+            seen_rels.add(rel_p)
+        if dup_rels:
+            self.errors.append(
+                f"Template Catalog Error [{doc_dir.name}]: Duplicate rel_path entries in templates_catalog.json: {sorted(dup_rels)}."
+            )
+        uncataloged = sorted(disk_rels - seen_rels)
+        if uncataloged:
+            self.errors.append(
+                f"Template Catalog Mismatch [{doc_dir.name}]: Uncataloged template .md files on disk: {uncataloged}."
+            )
 
     def _check_uncollapsed_list_items(self, md_path: Path) -> None:
         """Ensure sub-clauses following list items have separating blank lines."""
@@ -1653,13 +1909,20 @@ class LegalSpokeValidator:
         except ImportError:
             from scripts.lint_visual_parity import lint_document
 
+        use_cache = self._is_delta_cache_enabled()
         for md_file in sorted(self.legal_docs_dir.rglob("*.md")):
             if self.target_bundle and self.target_bundle not in md_file.relative_to(self.legal_docs_dir).parts:
                 continue
             rel = md_file.relative_to(self.root_dir)
+            rel_key = rel.as_posix()
             content = self._safe_read_text(md_file)
             if content is None:
                 continue
+
+            file_sha = hashlib.sha256(content.encode("utf-8")).hexdigest()
+            if use_cache and self._delta_cache["gate9"].get(rel_key) == file_sha:
+                continue
+            errs_before = len(self.errors)
 
             content_nfc = unicodedata.normalize("NFC", content)
             for i, line in enumerate(content_nfc.splitlines(), 1):
@@ -1688,6 +1951,11 @@ class LegalSpokeValidator:
             for err in lint_document(md_file):
                 self.errors.append(f"Visual Parity Error [{rel}]: {err}")
 
+            if use_cache and len(self.errors) == errs_before:
+                self._delta_cache["gate9"][rel_key] = file_sha
+                self._delta_cache_dirty = True
+
+        self._save_delta_cache()
         return (len(self.errors), len(self.warnings))
 
     def validate_adr_parity_and_sync(self) -> Tuple[int, int]:
@@ -2023,8 +2291,33 @@ class LegalSpokeValidator:
                     continue
 
                 sources_dir = bundle_dir / DIR_SOURCES
-                if not sources_dir.exists() or not list(sources_dir.glob("*.docx")):
+                docx_list = sorted(sources_dir.glob("*.docx")) if sources_dir.exists() else []
+                if not docx_list:
                     continue
+
+                use_g11_cache = self._is_delta_cache_enabled()
+                bundle_g11_sig = ""
+                if use_g11_cache:
+                    sig_h = hashlib.sha256()
+                    st_d = docx_list[0].stat()
+                    sig_h.update(f"{docx_list[0].name}:{st_d.st_size}:{st_d.st_mtime_ns}\n".encode("utf-8"))
+                    for bf in sorted(bundle_dir.rglob("*.md")) + sorted(
+                        (bundle_dir / "tables").rglob("*.csv")
+                        if (bundle_dir / "tables").exists()
+                        else []
+                    ):
+                        if DIR_SOURCES not in bf.relative_to(bundle_dir).parts:
+                            try:
+                                sig_h.update(bf.relative_to(bundle_dir).as_posix().encode("utf-8"))
+                                sig_h.update(hashlib.sha256(bf.read_bytes()).digest())
+                            except OSError:
+                                pass
+                    bundle_g11_sig = sig_h.hexdigest()
+                    if self._delta_cache["gate11"].get(bundle_dir.name) == bundle_g11_sig:
+                        continue
+
+                errs_before_g11 = len(self.errors)
+                warns_before_g11 = len(self.warnings)
 
                 # Read bundle metadata to check for VBHN consolidation scope (ADR 0037)
                 is_vbhn_consolidation = False
@@ -2103,6 +2396,17 @@ class LegalSpokeValidator:
                             )
                     else:
                         self.errors.append(msg)
+
+                if (
+                    use_g11_cache
+                    and bundle_g11_sig
+                    and len(self.errors) == errs_before_g11
+                    and len(self.warnings) == warns_before_g11
+                ):
+                    self._delta_cache["gate11"][bundle_dir.name] = bundle_g11_sig
+                    self._delta_cache_dirty = True
+
+        self._save_delta_cache()
 
     def validate_multimodal_assets_and_cards_gate(self) -> None:
         """Gate 12: Multimodal Decoupled Asset & SVG/Cards Integrity Gate (ADR 0040).
@@ -2305,6 +2609,28 @@ class LegalSpokeValidator:
         except Exception:
             return set()
 
+    @staticmethod
+    def _detect_cell_triplication(text: str) -> Optional[str]:
+        """Sub-Gate 13.5: Detect CT_Tc.itertext() cell text triplication without Vietnamese word false positives."""
+        if not text or len(text) < 9:
+            return None
+        norm = " ".join(unicodedata.normalize("NFC", text).split())
+        if len(norm) < 9:
+            return None
+        for m3 in re.finditer(
+            r"(?<![A-Za-zÀ-ỹĐđ0-9])([A-Za-zÀ-ỹĐđ][A-Za-zÀ-ỹĐđ0-9 ]{2,60})\1\1(?![A-Za-zÀ-ỹĐđ0-9])",
+            norm,
+        ):
+            tok = m3.group(1).strip().lower()
+            if len(tok) >= 3 and len(set(tok)) >= 2:
+                return m3.group(0)[:60]
+        for m2 in re.finditer(
+            r"(?<![A-Za-zÀ-ỹĐđ0-9])([A-Za-zÀ-ỹĐđ]{2,}(?: [A-Za-zÀ-ỹĐđ0-9,./()\-]+)+)\1",
+            norm,
+        ):
+            return m2.group(0)[:60]
+        return None
+
     def validate_table_knowledge_and_matrix_regularity(self) -> Tuple[int, int]:
         """Gate 13: Table Knowledge Extraction & 2D Matrix Regularity Gate (ADR 0041).
 
@@ -2346,16 +2672,44 @@ class LegalSpokeValidator:
                 else:
                     try:
                         cat_data = json.loads(catalog_file.read_text(encoding="utf-8"))
+                        meta_p = bundle_dir / "metadata.yaml"
+                        is_v25_tbl = False
+                        if meta_p.exists():
+                            try:
+                                bm_t = yaml.safe_load(meta_p.read_text(encoding="utf-8")) or {}
+                                is_v25_tbl = isinstance(bm_t, dict) and str(bm_t.get("okf_spec", "")).strip() == "v2.5 Universal"
+                            except Exception:
+                                is_v25_tbl = False
+                        if isinstance(cat_data, list) and is_v25_tbl:
+                            self.errors.append(
+                                f"Table Matrix Error [{bundle_dir.name}]: Legacy list-schema 'tables_catalog.json' prohibited in OKF v2.5 (ADR 0046 Sub-Gate 13.5)."
+                            )
                         raw_list = (
                             cat_data.get("tables", [])
                             if isinstance(cat_data, dict)
                             else cat_data
                         )
                         for t in raw_list:
-                            tid = t.get("id") or t.get("table_id") or t.get("csv_file")
-                            if tid:
-                                catalog_tables[Path(tid).name] = t
-                                catalog_tables[Path(tid).stem] = t
+                            if not isinstance(t, dict):
+                                continue
+                            for key_cand in (
+                                t.get("id"),
+                                t.get("table_id"),
+                                t.get("file_stem"),
+                                t.get("csv_path"),
+                                t.get("csv_file"),
+                            ):
+                                if key_cand:
+                                    catalog_tables[Path(str(key_cand)).name] = t
+                                    catalog_tables[Path(str(key_cand)).stem] = t
+                            for fn_txt in t.get("footnotes") or []:
+                                if isinstance(fn_txt, str):
+                                    trip_fn = self._detect_cell_triplication(fn_txt)
+                                    if trip_fn:
+                                        self.errors.append(
+                                            f"Table Cell Triplication Error [{bundle_dir.name}/tables_catalog.json]: "
+                                            f"Detected duplicated footnote text '{trip_fn}' (ADR 0046 Sub-Gate 13.5)."
+                                        )
                     except Exception as exc:
                         self.errors.append(
                             f"Table Matrix Error [{bundle_dir.name}]: Failed to parse 'tables_catalog.json': {exc}"
@@ -2393,6 +2747,21 @@ class LegalSpokeValidator:
 
                         ragged_rows = []
                         footnote_leaks = []
+                        triplicated_sample: Optional[str] = None
+                        for row_c in rows:
+                            if triplicated_sample is not None:
+                                break
+                            for cell_c in row_c:
+                                trip = self._detect_cell_triplication(cell_c)
+                                if trip:
+                                    triplicated_sample = trip
+                                    break
+                        if triplicated_sample is not None:
+                            self.errors.append(
+                                f"Table Cell Triplication Error [{rel_csv}]: Detected duplicated/triplicated cell text "
+                                f"'{triplicated_sample}' (ADR 0046 Sub-Gate 13.5)."
+                            )
+
                         for row_idx, row in enumerate(rows[1:], start=2):
                             if len(row) != header_cols:
                                 ragged_rows.append((row_idx, len(row), header_cols))
@@ -2710,12 +3079,18 @@ def main() -> None:
         action="store_true",
         help="Skip missing local vector PDF checks (e.g. when Google Drive Vault is unmounted locally)",
     )
+    parser.add_argument(
+        "--no-cache",
+        action="store_true",
+        help="Disable Gate 9/11 content-hash delta cache and force full re-validation",
+    )
     args = parser.parse_args()
     root_dir = Path(__file__).resolve().parent.parent
     validator = LegalSpokeValidator(
         root_dir,
         target_bundle=args.bundle,
         skip_pdf_vault=args.skip_pdf_vault,
+        no_cache=args.no_cache,
     )
     success = validator.run_all_checks()
     sys.exit(0 if success else 1)

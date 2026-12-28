@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_40_2026_tt_bxd",
+  "total_templates": 4,
+  "templates": [
+    {
+      "template_id": "phu_luc_i_tong_hop_chi_phi_bao_tri_cong_trinh_xay_dung",
+      "code": "Phụ lục I",
+      "title": "TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i_tong_hop_chi_phi_bao_tri_cong_trinh_xay_dung.md",
+      "sha256": "e476d315ab2c022be2b56dd494f3369c7927510ac9ee58c3db2d3f8fb2c1a3c9",
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh",
+      "code": "Phụ lục II",
+      "title": "DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh.md",
+      "sha256": "eb50635e645a39ae8746672fe379f0c7d86f252fcd9289b54e9a4c565c6b1f94",
+      "pdf_page_start": 6,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-1",
+        "dieu-3-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung",
+      "code": "Phụ lục III",
+      "title": "DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung.md",
+      "sha256": "80e0587832ca5b7c084a8c70b5a9e301e2080315cfca597c2a6f726c39988861",
+      "pdf_page_start": 11,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-1",
+        "dieu-4-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iv_chi_phi_quan_ly_cua_chu_so_huu_chu_su_dung",
+      "code": "Phụ lục IV",
+      "title": "CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH",
+      "appendix_id": "phu_luc_iv",
+      "rel_path": "templates/phu_luc_iv_chi_phi_quan_ly_cua_chu_so_huu_chu_su_dung.md",
+      "sha256": "e4a9d3e1e6fb56a5bae0506c7cf0a40ca90f5077dca103516423cae7b9ef7340",
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "dieu-5-khoan-3"
+      ]
+    }
+  ]
+}

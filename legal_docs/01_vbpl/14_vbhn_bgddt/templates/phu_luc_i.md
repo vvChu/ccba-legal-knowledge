@@ -1,9 +1,8 @@
-# Phụ lục I: ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG MẦM NON
+# Biểu mẫu: ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG MẦM NON
 
 > [!NOTE]
 > **Văn bản ban hành:** 14_vbhn_bgddt
 > **Phụ lục:** Phụ lục số I
-
 ---
 
 __PHỤ LỤC I__

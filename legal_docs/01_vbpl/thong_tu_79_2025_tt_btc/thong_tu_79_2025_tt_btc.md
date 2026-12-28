@@ -1,13 +1,15 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Thông tư 79/2025/TT-BTC hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và các mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia
-description: Tài liệu Thông tư quy định chính quy về đăng tải thông tin và biểu mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia.
+title: Thông tư 79/2025/TT-BTC hướng dẫn việc cung cấp, đăng tải thông tin về đấu
+  thầu và các mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia
+description: Tài liệu Thông tư quy định chính quy về đăng tải thông tin và biểu mẫu
+  hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia.
 tags:
-  - dau_thau
-  - e_hsmt
-  - thong_tu
-  - bo_tai_chinh
+- dau_thau
+- e_hsmt
+- thong_tu
+- bo_tai_chinh
 timestamp: '2026-09-26T00:00:00Z'
 resource: legal_docs/01_vbpl/thong_tu_79_2025_tt_btc/thong_tu_79_2025_tt_btc.md
 id: thong_tu_79_2025_tt_btc
@@ -23,9 +25,10 @@ pdf_anchor:
   path: ./sources/thong_tu_79_2025_tt_btc.pdf
   sha256: 0c13a7f6c2029a5a5ce2ede3851616aa3b290d3a0618fe15a6c96d0f2690c35a
   cong_bao_number: 1127+1128/2025
+  pdf_origin: born_digital_signed_pdf
 relations:
-  - target_id: 22/2024/TT-BKHĐT
-    relation_type: replaces
+- target_id: 22/2024/TT-BKHĐT
+  relation_type: replaces
 ---
 
 # __Chương I__

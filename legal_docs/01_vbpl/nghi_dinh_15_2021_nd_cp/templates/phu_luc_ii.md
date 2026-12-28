@@ -1,9 +1,8 @@
-# Phụ lục II: MẪU CÁC VĂN BẢN TRONG QUY TRÌNH CẤP GIẤY PHÉP XÂY DỰNG
+# Biểu mẫu: MẪU CÁC VĂN BẢN TRONG QUY TRÌNH CẤP GIẤY PHÉP XÂY DỰNG (Kèm theo Nghị định số 15/2021/NĐ-CP ngày 03 tháng 3 năm 2021 của Chính phủ)
 
 > [!NOTE]
 > **Văn bản ban hành:** 15/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số II
-
 ---
 
 __PHỤ LỤC II__

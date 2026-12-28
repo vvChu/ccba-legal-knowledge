@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 339/2026/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực xây dựng
 description: Nghị định 339/2026/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực
@@ -22,6 +22,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_339_2026_nd_cp.pdf
   sha256: 24842822059419ff9dc97b08bb35a0a118e89cd72201f4719e07a526011feb0b
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 relations: 16/2022/NĐ-CP
 ---
 

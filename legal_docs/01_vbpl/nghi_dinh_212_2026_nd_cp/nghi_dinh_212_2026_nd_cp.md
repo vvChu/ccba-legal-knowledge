@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 212/2026/NĐ-CP về Điều kiện năng lực hoạt động xây dựng & CSDL quốc
   gia
@@ -22,8 +22,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_212_2026_nd_cp.pdf
-  sha256: 3a52a394b8b1909f1337127df69db87ac840243154620aaa95b41e96808a09f9
+  sha256: c2449b8bf63ec3e7ce6ea095091f979ffbc90509eecd32bd0c26e46950513def
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by
@@ -1504,8 +1505,8 @@ Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban 
 > [!TIP]
 > Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_i_chuyên_môn_và_lĩnh_vực_cấp_chứng_chỉ_hàn.md)**
-- 📄 **[Phụ lục II: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_ii_lĩnh_vực_và_phạm_vi_hoạt_động_xây_dựng_c.md)**
+- 📄 **[Phụ lục I: CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_i_chuyen_mon_va_linh_vuc_cap_chung_chi_hanh.md)**
+- 📄 **[Phụ lục II: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_ii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md)**
 - 📄 **[Phụ lục III - Mẫu 01: .............., ngày ... tháng ... năm ...](./templates/phu_luc_iii/mau_01_ngày_tháng_năm.md)**
 - 📄 **[Phụ lục III - Mẫu 02: .............., ngày ... tháng ... năm ...](./templates/phu_luc_iii/mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh_nghe.md)**
 - 📄 **[Phụ lục III - Mẫu 03: MẪU CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iii/mau_03_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung.md)**
@@ -1519,4 +1520,4 @@ Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban 
 - 📄 **[Phụ lục III - Mẫu 11: ĐƠN ĐỀ NGHỊ](./templates/phu_luc_iii/mau_11_don_de_nghi_dieu_chinh_giay_phep_hoat_dong_xay_dung.md)**
 - 📄 **[Phụ lục III - Mẫu 12: TỔ CHỨC/CÁ NHÂN](./templates/phu_luc_iii/mau_12_thong_bao_tinh_hinh_hoat_dong_cua_nha_thau_nuoc_ngoai.md)**
 - 📄 **[Phụ lục III - Mẫu 13: CÔNG TY.........](./templates/phu_luc_iii/mau_13_thong_bao_van_phong_dieu_hanh_cua_nha_thau_nuoc_ngoai.md)**
-- 📄 **[Phụ lục IV: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iv_ký_hiệu_nơi_cấp_chứng_chỉ_hành_nghề_hoạt.md)**
+- 📄 **[Phụ lục IV: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iv_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat.md)**

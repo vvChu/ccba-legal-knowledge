@@ -1,11 +1,14 @@
 {
   "table_id": "bang_02",
-  "title": "Bảng 02",
+  "table_number": "02",
+  "title": "Bảng 02 (Điều 260. Quy định chuyển tiếp một số trường hợp khác khi Luật này có hiệu lực thi hành)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
     "",
-    "CHỦ TỊCH QUỐC HỘI     Vương Đình HuệCHỦ TỊCH QUỐC HỘICHỦ TỊCH QUỐC HỘI     Vương Đình HuệVương Đình Huệ"
+    "CHỦ TỊCH QUỐC HỘI\nVương Đình Huệ"
   ],
   "records": [],
   "footnotes": []

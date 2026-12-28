@@ -1,9 +1,8 @@
-# Phụ lục I — Mẫu số 02: THÔNG BÁO KẾT QUẢ THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI ĐẦU TƯ XÂY DỰNG
+# Phụ lục I — Mẫu số 02: V/v thông báo kết quả thẩm định báo cáo nghiên cứu khả thi ĐTXD dự án
 
 > [!NOTE]
 > **Văn bản ban hành:** 15/2021/NĐ-CP
 > **Biểu mẫu:** Mẫu số 02 thuộc Phụ lục I
-
 ---
 
 __Mẫu số 02__

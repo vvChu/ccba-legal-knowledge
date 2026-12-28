@@ -33,7 +33,7 @@ legal_basis:
 - doc_id: nghị_định_số_33_2025_nđ_cp_của_chính_phủ_quy_định_
   title: Nghị định số 33/2025/NĐ-CP của Chính phủ quy định chức năng, nhiệm vụ, quyền
     hạn và cơ cấu tổ chức của Bộ Xây dựng
-replaces: &id001
+replaces:
 - 24/2025/TT-BXD
 bundle_path: legal_docs/01_vbpl/thong_tu_39_2026_tt_bxd/
 cong_bao_number: Đang cập nhật
@@ -42,6 +42,7 @@ source_assets:
     sha256: fcbd63740d9d284018c986e44ffea60ec9836120e0cad0d595e54b78dd660396
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_39_2026_tt_bxd/thong_tu_39_2026_tt_bxd.pdf
     status: verified
+    origin: born_digital_signed_pdf
   docx:
     sha256: 975834ef42aa0c7f72720d3b1b178e8628079e0b6da89c293e9c04b375f6893e
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_39_2026_tt_bxd/thong_tu_39_2026_tt_bxd.docx
@@ -49,7 +50,10 @@ source_assets:
 source_url: https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Thong-tu-39-2026-TT-BXD-co-so-du-lieu-quoc-gia-hoat-dong-xay-dung-712407.aspx
 relations:
   guided_by: nghi_dinh_212_2026_nd_cp
-  replaces: *id001
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-05T01:30:13.506554+00:00'
+  replaces:
+  - 24/2025/TT-BXD
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:46:10.330133+00:00'
+okf_version: '2.5'
+pdf_origin: born_digital_signed_pdf

@@ -1,5 +1,7 @@
-﻿STTSTTSTT,Loại vật liệuLoại vật liệuLoại vật liệu,Đơn vị tínhĐơn vị tínhĐơn vị tính,Giá vật liệu đến công trìnhGiá vật liệu đến công trìnhGiá vật liệu đến công trình — Giá tại nguồn cung cấpGiá tại nguồn cung cấpGiá tại nguồn cung cấp,Giá vật liệu đến công trìnhGiá vật liệu đến công trìnhGiá vật liệu đến công trình — Chi phí vận chuyển đến công trình (nếu có)Chi phí vận chuyển đến công trìnhChi phí vận chuyển đến công trình  (nếu có)(nếu có),Giá vật liệu đến công trìnhGiá vật liệu đến công trìnhGiá vật liệu đến công trình — Chi phí bốc xếp (nếu có)Chi phíChi phí  bốc xếpbốc xếp  (nếu có)(nếu có),Chi phí vận chuyển nội bộ công trình (nếu có)Chi phí vận chuyển nội bộ công trình (nếu có)Chi phí vận chuyển nội bộ công trình (nếu có),Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có)Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có)Chi phí hao hụt bảo quản tại hiện trường công trình (nếu có),Giá vật liệu đến hiện trường công trìnhGiá vật liệu đến hiện trường công trìnhGiá vật liệu đến hiện trường công trình
-[1][1][1],[2][2][2],[3][3][3],[4][4][4],[5][5][5],[6][6][6],[7][7][7],[8][8][8],[9] = [4]+[5]+[6] + [7]+[8][9] = [4]+[5]+[6] + [7]+[8][9] = [4]+[5]+[6] + [7]+[8]
-111,,,,,,,,
-222,,,,,,,,
-.........,,,,,,,,
+﻿TÊN NHÓM CÔNG TÁC XÂY DỰNG,MÃ HIỆU GIÁ CÔNG TÁC XÂY DỰNG,TÊN CÔNG TÁC,TÊN CÔNG TÁC,ĐƠN VỊ TÍNH,KHỐI LƯỢNG,GIÁ YẾU TỐ CHI PHÍ — VẬT LIỆU,GIÁ YẾU TỐ CHI PHÍ — NHÂN CÔNG,GIÁ YẾU TỐ CHI PHÍ — MÁY THI CÔNG,THÀNH TIỀN — VẬT LIỆU,THÀNH TIỀN — NHÂ N CÔNG,THÀNH TIỀN — MÁY THI CÔNG
+[1],[2],[3],[3],[4],[5],[6],[7],[8],[9],[10],[11]
+Giá nhóm công tác xây dựng 1,DG.1,,,,,,,,,,
+Giá nhóm công tác xây dựng 1,DG.2,,,,,,,,,,
+Giá nhóm công tác xây dựng 1,...,,,,,,,,,,
+Giá nhóm công tác xây dựng 1,TỔNG CỘNG,TỔNG CỘNG,TỔNG CỘNG,,,,,,VL,NC,M
+Giá nhóm công tác xây dựng 2,…,…,,,,,,,,,

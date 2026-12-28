@@ -1,9 +1,8 @@
-# Phụ lục II: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU
+# Biểu mẫu: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU
 
 > [!NOTE]
 > **Văn bản ban hành:** thong_tu_06_2021_tt_bxd
 > **Phụ lục:** Phụ lục số II
-
 ---
 
 __PHỤ LỤC II__

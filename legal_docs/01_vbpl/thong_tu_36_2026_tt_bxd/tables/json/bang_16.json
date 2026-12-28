@@ -1,11 +1,14 @@
 {
   "table_id": "bang_16",
-  "title": "Bảng 16",
+  "table_number": "16",
+  "title": "Bảng 16 (MỤC 2)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "NGƯỜI LẬP (Ký, họ tên)NGƯỜI LẬP NGƯỜI LẬP(Ký, họ tên)(Ký, họ tên)",
-    "NGƯỜI CHỦ TRÌ (Ký, họ tên)NGƯỜI CHỦ TRÌ NGƯỜI CHỦ TRÌ(Ký, họ tên)(Ký, họ tên)"
+    "NGƯỜI LẬP\n(Ký, họ tên)",
+    "NGƯỜI CHỦ TRÌ\n(Ký, họ tên)"
   ],
   "records": [],
   "footnotes": []

@@ -32,8 +32,9 @@ source_assets:
     vault_path: CCBA_Legal_Vault/01_vbpl/vn_hn_qd_38_2026_qd_ubnd/vn_hn_qd_38_2026_qd_ubnd_raw_scan.pdf
     status: verified
     acquisition_method: official_gazette_scan
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-16T15:45:00.000000+00:00'
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:46:20.539627+00:00'
 pdf_origin: docx_vector_rendered
 raw_scan_pdf: sources/vn_hn_qd_38_2026_qd_ubnd_raw_scan.pdf
+okf_version: '2.5'

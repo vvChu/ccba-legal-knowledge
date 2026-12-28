@@ -1,0 +1,47 @@
+{
+  "table_id": "bang_19",
+  "table_number": "19",
+  "title": "Bảng 19 (Điều 3: Chủ đầu tư, Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi )",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 5,
+  "columns_count": 5,
+  "headers": [
+    "Số TT",
+    "Tên dự án được giao quản lý",
+    "Tỷ lệ phân bổ (%)",
+    "Giá trị phân bổ (đồng)",
+    "Ghi chú"
+  ],
+  "records": [
+    {
+      "Số TT": "",
+      "Tên dự án được giao quản lý": "Tổng cộng",
+      "Tỷ lệ phân bổ (%)": "100",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "1",
+      "Tên dự án được giao quản lý": "Dự án A",
+      "Tỷ lệ phân bổ (%)": "",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "2",
+      "Tên dự án được giao quản lý": "Dự án B",
+      "Tỷ lệ phân bổ (%)": "",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    },
+    {
+      "Số TT": "3",
+      "Tên dự án được giao quản lý": "....",
+      "Tỷ lệ phân bổ (%)": "",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    }
+  ],
+  "footnotes": []
+}

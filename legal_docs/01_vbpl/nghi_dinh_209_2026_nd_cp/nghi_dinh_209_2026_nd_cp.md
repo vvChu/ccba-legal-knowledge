@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 209/2026/NĐ-CP về Quản lý vật liệu xây dựng
 description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng
@@ -21,8 +21,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_209_2026_nd_cp.pdf
-  sha256: df417e2903348560a7641b9f4308be938ae0a173c57a7630ce7687687cf71769
+  sha256: d2d6bbc450291b8b55c825cbd6affbd349b5ebbd5047d13ae3ebfcf7f0e01150
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by

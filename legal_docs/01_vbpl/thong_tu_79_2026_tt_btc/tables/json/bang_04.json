@@ -1,58 +1,71 @@
 {
   "table_id": "bang_04",
-  "title": "Bảng 04",
-  "rows_count": 10,
+  "table_number": "04",
+  "title": "Bảng 04 (Điều 17. Tổ chức thực hiện)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 12,
   "columns_count": 3,
   "headers": [
-    "Số TTSố TTSố TT",
-    "Số phụ lụcSố phụ lụcSố phụ lục",
-    "Tên mẫu biểuTên mẫu biểuTên mẫu biểu"
+    "Số TT",
+    "Nội dung",
+    "Ký hiệu"
   ],
   "records": [
     {
-      "Số TTSố TTSố TT": "111",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 01(i)/DT-QLDAMẫu số: 01(i)/DT-QLDAMẫu số: 01(i)/DT-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Bảng tính chi phí tư vấn, quản lý dự án (lập riêng cho từng dự án).Bảng tính chi phí tư vấn, quản lý dự án (lập riêng cho từng dự án).Bảng tính chi phí tư vấn, quản lý dự án (lập riêng cho từng dự án)."
+      "Số TT": "I",
+      "Nội dung": "Chi phí quản lý dự án:",
+      "Ký hiệu": "GQLDA"
     },
     {
-      "Số TTSố TTSố TT": "222",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 02/DT-QLDAMẫu số: 02/DT-QLDAMẫu số: 02/DT-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Bảng tính lương năm.Bảng tính lương năm.Bảng tính lương năm."
+      "Số TT": "II",
+      "Nội dung": "Các khoản chi phí tư vấn do chủ đầu tư, BQLDA tự thực hiện:",
+      "Ký hiệu": "GTV"
     },
     {
-      "Số TTSố TTSố TT": "333",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 03/DT-QLDAMẫu số: 03/DT-QLDAMẫu số: 03/DT-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Dự toán thu, chi quản lý dự án năm.Dự toán thu, chi quản lý dự án năm.Dự toán thu, chi quản lý dự án năm."
+      "Số TT": "1",
+      "Nội dung": "......",
+      "Ký hiệu": ""
     },
     {
-      "Số TTSố TTSố TT": "444",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 01/QĐ-QLDAMẫu số: 01/QĐ-QLDAMẫu số: 01/QĐ-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Quyết định phê duyệt dự toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm I.Quyết định phê duyệt dự toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm I.Quyết định phê duyệt dự toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm I."
+      "Số TT": "...",
+      "Nội dung": "......",
+      "Ký hiệu": ""
     },
     {
-      "Số TTSố TTSố TT": "555",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 02/QĐ-QLDAMẫu số: 02/QĐ-QLDAMẫu số: 02/QĐ-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Quyết định phê duyệt dự toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II.Quyết định phê duyệt dự toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II.Quyết định phê duyệt dự toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II."
+      "Số TT": "III",
+      "Nội dung": "Chi khác do chủ đầu tư, BQLDA được phép thực hiện theo quy định của pháp luật (nếu có):",
+      "Ký hiệu": "GK"
     },
     {
-      "Số TTSố TTSố TT": "666",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 01/QT-QLDAMẫu số: 01/QT-QLDAMẫu số: 01/QT-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Báo cáo quyết toán thu, chi quản lý dự án năm của Chủ đầu tư, Ban quản lý dự án nhóm I.Báo cáo quyết toán thu, chi quản lý dự án năm của Chủ đầu tư, Ban quản lý dự án nhóm I.Báo cáo quyết toán thu, chi quản lý dự án năm của Chủ đầu tư, Ban quản lý dự án nhóm I."
+      "Số TT": "1",
+      "Nội dung": "......",
+      "Ký hiệu": ""
     },
     {
-      "Số TTSố TTSố TT": "777",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 01.QĐ/QT-QLDAMẫu số: 01.QĐ/QT-QLDAMẫu số: 01.QĐ/QT-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Quyết định phê duyệt quyết toán thu, chi quản lý dự án năm của Chủ đầu tư, Ban quản lý dự án nhóm I.Quyết định phê duyệt quyết toán thu, chi quản lý dự án năm của Chủ đầu tư, Ban quản lý dự án nhóm I.Quyết định phê duyệt quyết toán thu, chi quản lý dự án năm của Chủ đầu tư, Ban quản lý dự án nhóm I."
+      "Số TT": "...",
+      "Nội dung": "......",
+      "Ký hiệu": ""
     },
     {
-      "Số TTSố TTSố TT": "888",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 02/QT-QLDAMẫu số: 02/QT-QLDAMẫu số: 02/QT-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Báo cáo quyết toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II.Báo cáo quyết toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II.Báo cáo quyết toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II."
+      "Số TT": "IV",
+      "Nội dung": "Dự kiến những công việc thuộc chi phí QLDA cần phải thuê tư vấn (nếu có):",
+      "Ký hiệu": "GT"
     },
     {
-      "Số TTSố TTSố TT": "999",
-      "Số phụ lụcSố phụ lụcSố phụ lục": "Mẫu số: 02.QĐ/QT-QLDAMẫu số: 02.QĐ/QT-QLDAMẫu số: 02.QĐ/QT-QLDA",
-      "Tên mẫu biểuTên mẫu biểuTên mẫu biểu": "Quyết định phê duyệt quyết toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II.Quyết định phê duyệt quyết toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II.Quyết định phê duyệt quyết toán thu, chi quản lý dự án năm của Ban quản lý dự án nhóm II."
+      "Số TT": "1",
+      "Nội dung": "......",
+      "Ký hiệu": ""
+    },
+    {
+      "Số TT": "...",
+      "Nội dung": "......",
+      "Ký hiệu": ""
+    },
+    {
+      "Số TT": "V",
+      "Nội dung": "Tổng mức kinh phí do chủ đầu tư, BQLDA được sử dụng\n(V = I + II + III - IV)\nGQLDA (CĐT) = GQLDA + GTV + GK - GT\nTrong đó: - Chủ đầu tư sử dụng:\n- BQLDA sử dụng:",
+      "Ký hiệu": "GQLDA (CĐT)"
     }
   ],
   "footnotes": []

@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_79_2025_tt_btc",
+  "total_templates": 5,
+  "templates": [
+    {
+      "template_id": "mau_01a_to_trinh_ke_hoach_tong_the",
+      "code": "Mẫu số 01A",
+      "title": "Mẫu Tờ trình kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01A)",
+      "appendix_id": "mau_01a_to_trinh",
+      "rel_path": "templates/mau_01a_to_trinh_ke_hoach_tong_the.md",
+      "sha256": "a3a6cb8095a11e4dd3cfbfbc5286b22515572eb40bc3140a8c4dbf2904e51f00",
+      "pdf_page_start": 36,
+      "pdf_page_end": 43,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-1"
+      ]
+    },
+    {
+      "template_id": "mau_01b_quyet_dinh_duyet_ke_hoach_tong_the",
+      "code": "Mẫu số 01B",
+      "title": "Mẫu Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01B)",
+      "appendix_id": "mau_01b_quyet_dinh",
+      "rel_path": "templates/mau_01b_quyet_dinh_duyet_ke_hoach_tong_the.md",
+      "sha256": "6baf14d4242362a231357acfc53455c1f06a9f7e65df5273cc9c867675383377",
+      "pdf_page_start": 43,
+      "pdf_page_end": 44,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-1"
+      ]
+    },
+    {
+      "template_id": "mau_02a_to_trinh_ke_hoach_lcnt",
+      "code": "Mẫu số 02A",
+      "title": "Mẫu Tờ trình kế hoạch lựa chọn nhà thầu (Mẫu 02A)",
+      "appendix_id": "mau_02a_to_trinh",
+      "rel_path": "templates/mau_02a_to_trinh_ke_hoach_lcnt.md",
+      "sha256": "5ccd48bd0889704be59e4a4c7d90da6958e7510f6453db5e1bbeedcbf7c26232",
+      "pdf_page_start": 44,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-2"
+      ]
+    },
+    {
+      "template_id": "mau_02b_quyet_dinh_duyet_ke_hoach_lcnt",
+      "code": "Mẫu số 02B",
+      "title": "Mẫu Quyết định phê duyệt kế hoạch lựa chọn nhà thầu (Mẫu 02B)",
+      "appendix_id": "mau_02b_quyet_dinh",
+      "rel_path": "templates/mau_02b_quyet_dinh_duyet_ke_hoach_lcnt.md",
+      "sha256": "9e5c7ce1dbba640a2f3d2ef3cfc043923f5f41bac31a5946adeea79ee7c0c104",
+      "pdf_page_start": 56,
+      "pdf_page_end": 95,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-2"
+      ]
+    },
+    {
+      "template_id": "mau_03a_e_hsmt_xay_lap",
+      "code": "Mẫu số 03A",
+      "title": "Mẫu E-HSMT Gói thầu Xây lắp qua mạng một giai đoạn một túi hồ sơ (Mẫu 3A)",
+      "appendix_id": "mau_03a_e_hsmt_xay",
+      "rel_path": "templates/mau_03a_e_hsmt_xay_lap.md",
+      "sha256": "af7df6061814d7e9ac82a25586442a69b79f0befb1189175d4909b38f04a5096",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

@@ -1,17 +1,37 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "quyet_dinh_1812_qd_bxd_2026",
   "total_tables": 1,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 01",
-      "rows": 176,
-      "cols": 9,
+      "title_source": "caption",
+      "rows_count": 175,
+      "columns_count": 9,
+      "headers": [
+        "TT — I",
+        "Tên trường kỹ thuật — Lĩnh vực quy hoạch đô thị và nông thôn",
+        "Tên nghiệp vụ — Lĩnh vực quy hoạch đô thị và nông thôn",
+        "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn",
+        "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn",
+        "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn",
+        "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn",
+        "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_01.csv",
-      "json": "tables/json/bang_01.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

@@ -17,7 +17,7 @@ source_assets:
     sha256: af4410e65b5e6b227b7d5ff70f87cf3834dc0c0a8868d0b38b850b9e62cd9fd6
     vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_18_2021_bxd/qcvn_18_2021_bxd.pdf
     status: verified
-    origin: official_gazette_vector
+    origin: born_digital_vector_pdf
   docx:
     sha256: f8bd1971b63782152ba0d60991e1bdf4478b9baa2840caf36bc1f58c7f0fab12
     vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_18_2021_bxd/qcvn_18_2021_bxd.docx
@@ -27,7 +27,8 @@ relations:
   replaces: QCVN 18:2014/BXD
   promulgated_by: 16/2021/TT-BXD
 replaces: QCVN 18:2014/BXD
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-26T22:01:00+07:00'
-pdf_origin: official_gazette_vector
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:46:50.020346+00:00'
+pdf_origin: born_digital_vector_pdf
+okf_version: '2.5'

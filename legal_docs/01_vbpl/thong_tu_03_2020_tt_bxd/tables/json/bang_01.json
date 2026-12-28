@@ -1,176 +1,179 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (PHỤ LỤC I)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 33,
   "columns_count": 6,
   "headers": [
-    "STTSTTSTT",
-    "Nơi cấpNơi cấpNơi cấp",
-    "Ký hiệuKý hiệuKý hiệu",
-    "STTSTTSTT",
-    "Nơi cấpNơi cấpNơi cấp",
-    "Ký hiệuKý hiệuKý hiệu"
+    "STT",
+    "Nơi cấp",
+    "Ký hiệu",
+    "STT",
+    "Nơi cấp",
+    "Ký hiệu"
   ],
   "records": [
     {
-      "STTSTTSTT": "333333",
-      "Nơi cấpNơi cấpNơi cấp": "Kon TumKon TumKon Tum",
-      "Ký hiệuKý hiệuKý hiệu": "KOTKOTKOT"
+      "STT": "33",
+      "Nơi cấp": "Kon Tum",
+      "Ký hiệu": "KOT"
     },
     {
-      "STTSTTSTT": "343434",
-      "Nơi cấpNơi cấpNơi cấp": "Lai ChâuLai ChâuLai Châu",
-      "Ký hiệuKý hiệuKý hiệu": "LACLACLAC"
+      "STT": "34",
+      "Nơi cấp": "Lai Châu",
+      "Ký hiệu": "LAC"
     },
     {
-      "STTSTTSTT": "353535",
-      "Nơi cấpNơi cấpNơi cấp": "Lâm ĐồngLâm ĐồngLâm Đồng",
-      "Ký hiệuKý hiệuKý hiệu": "LADLADLAD"
+      "STT": "35",
+      "Nơi cấp": "Lâm Đồng",
+      "Ký hiệu": "LAD"
     },
     {
-      "STTSTTSTT": "363636",
-      "Nơi cấpNơi cấpNơi cấp": "Lạng SơnLạng SơnLạng Sơn",
-      "Ký hiệuKý hiệuKý hiệu": "LASLASLAS"
+      "STT": "36",
+      "Nơi cấp": "Lạng Sơn",
+      "Ký hiệu": "LAS"
     },
     {
-      "STTSTTSTT": "373737",
-      "Nơi cấpNơi cấpNơi cấp": "Lào CaiLào CaiLào Cai",
-      "Ký hiệuKý hiệuKý hiệu": "LCALCALCA"
+      "STT": "37",
+      "Nơi cấp": "Lào Cai",
+      "Ký hiệu": "LCA"
     },
     {
-      "STTSTTSTT": "383838",
-      "Nơi cấpNơi cấpNơi cấp": "Long AnLong AnLong An",
-      "Ký hiệuKý hiệuKý hiệu": "LOALOALOA"
+      "STT": "38",
+      "Nơi cấp": "Long An",
+      "Ký hiệu": "LOA"
     },
     {
-      "STTSTTSTT": "393939",
-      "Nơi cấpNơi cấpNơi cấp": "Nam ĐịnhNam ĐịnhNam Định",
-      "Ký hiệuKý hiệuKý hiệu": "NADNADNAD"
+      "STT": "39",
+      "Nơi cấp": "Nam Định",
+      "Ký hiệu": "NAD"
     },
     {
-      "STTSTTSTT": "404040",
-      "Nơi cấpNơi cấpNơi cấp": "Nghệ AnNghệ AnNghệ An",
-      "Ký hiệuKý hiệuKý hiệu": "NGANGANGA"
+      "STT": "40",
+      "Nơi cấp": "Nghệ An",
+      "Ký hiệu": "NGA"
     },
     {
-      "STTSTTSTT": "414141",
-      "Nơi cấpNơi cấpNơi cấp": "Ninh BìnhNinh BìnhNinh Bình",
-      "Ký hiệuKý hiệuKý hiệu": "NIBNIBNIB"
+      "STT": "41",
+      "Nơi cấp": "Ninh Bình",
+      "Ký hiệu": "NIB"
     },
     {
-      "STTSTTSTT": "424242",
-      "Nơi cấpNơi cấpNơi cấp": "Ninh ThuậnNinh ThuậnNinh Thuận",
-      "Ký hiệuKý hiệuKý hiệu": "NITNITNIT"
+      "STT": "42",
+      "Nơi cấp": "Ninh Thuận",
+      "Ký hiệu": "NIT"
     },
     {
-      "STTSTTSTT": "434343",
-      "Nơi cấpNơi cấpNơi cấp": "Phú ThọPhú ThọPhú Thọ",
-      "Ký hiệuKý hiệuKý hiệu": "PHTPHTPHT"
+      "STT": "43",
+      "Nơi cấp": "Phú Thọ",
+      "Ký hiệu": "PHT"
     },
     {
-      "STTSTTSTT": "444444",
-      "Nơi cấpNơi cấpNơi cấp": "Phú YênPhú YênPhú Yên",
-      "Ký hiệuKý hiệuKý hiệu": "PHYPHYPHY"
+      "STT": "44",
+      "Nơi cấp": "Phú Yên",
+      "Ký hiệu": "PHY"
     },
     {
-      "STTSTTSTT": "454545",
-      "Nơi cấpNơi cấpNơi cấp": "Quảng BìnhQuảng BìnhQuảng Bình",
-      "Ký hiệuKý hiệuKý hiệu": "QUBQUBQUB"
+      "STT": "45",
+      "Nơi cấp": "Quảng Bình",
+      "Ký hiệu": "QUB"
     },
     {
-      "STTSTTSTT": "464646",
-      "Nơi cấpNơi cấpNơi cấp": "Quảng NamQuảng NamQuảng Nam",
-      "Ký hiệuKý hiệuKý hiệu": "QUNQUNQUN"
+      "STT": "46",
+      "Nơi cấp": "Quảng Nam",
+      "Ký hiệu": "QUN"
     },
     {
-      "STTSTTSTT": "474747",
-      "Nơi cấpNơi cấpNơi cấp": "Quảng NgãiQuảng NgãiQuảng Ngãi",
-      "Ký hiệuKý hiệuKý hiệu": "QNGQNGQNG"
+      "STT": "47",
+      "Nơi cấp": "Quảng Ngãi",
+      "Ký hiệu": "QNG"
     },
     {
-      "STTSTTSTT": "484848",
-      "Nơi cấpNơi cấpNơi cấp": "Quảng NinhQuảng NinhQuảng Ninh",
-      "Ký hiệuKý hiệuKý hiệu": "QNIQNIQNI"
+      "STT": "48",
+      "Nơi cấp": "Quảng Ninh",
+      "Ký hiệu": "QNI"
     },
     {
-      "STTSTTSTT": "494949",
-      "Nơi cấpNơi cấpNơi cấp": "Quảng TrịQuảng TrịQuảng Trị",
-      "Ký hiệuKý hiệuKý hiệu": "QTRQTRQTR"
+      "STT": "49",
+      "Nơi cấp": "Quảng Trị",
+      "Ký hiệu": "QTR"
     },
     {
-      "STTSTTSTT": "505050",
-      "Nơi cấpNơi cấpNơi cấp": "Sóc TrăngSóc TrăngSóc Trăng",
-      "Ký hiệuKý hiệuKý hiệu": "SOTSOTSOT"
+      "STT": "50",
+      "Nơi cấp": "Sóc Trăng",
+      "Ký hiệu": "SOT"
     },
     {
-      "STTSTTSTT": "515151",
-      "Nơi cấpNơi cấpNơi cấp": "Sơn LaSơn LaSơn La",
-      "Ký hiệuKý hiệuKý hiệu": "SOLSOLSOL"
+      "STT": "51",
+      "Nơi cấp": "Sơn La",
+      "Ký hiệu": "SOL"
     },
     {
-      "STTSTTSTT": "525252",
-      "Nơi cấpNơi cấpNơi cấp": "Tây NinhTây NinhTây Ninh",
-      "Ký hiệuKý hiệuKý hiệu": "TANTANTAN"
+      "STT": "52",
+      "Nơi cấp": "Tây Ninh",
+      "Ký hiệu": "TAN"
     },
     {
-      "STTSTTSTT": "535353",
-      "Nơi cấpNơi cấpNơi cấp": "Thái BìnhThái BìnhThái Bình",
-      "Ký hiệuKý hiệuKý hiệu": "THBTHBTHB"
+      "STT": "53",
+      "Nơi cấp": "Thái Bình",
+      "Ký hiệu": "THB"
     },
     {
-      "STTSTTSTT": "545454",
-      "Nơi cấpNơi cấpNơi cấp": "Thái NguyênThái NguyênThái Nguyên",
-      "Ký hiệuKý hiệuKý hiệu": "THNTHNTHN"
+      "STT": "54",
+      "Nơi cấp": "Thái Nguyên",
+      "Ký hiệu": "THN"
     },
     {
-      "STTSTTSTT": "555555",
-      "Nơi cấpNơi cấpNơi cấp": "Thanh HóaThanh HóaThanh Hóa",
-      "Ký hiệuKý hiệuKý hiệu": "THHTHHTHH"
+      "STT": "55",
+      "Nơi cấp": "Thanh Hóa",
+      "Ký hiệu": "THH"
     },
     {
-      "STTSTTSTT": "565656",
-      "Nơi cấpNơi cấpNơi cấp": "Thừa Thiên HuếThừa Thiên HuếThừa Thiên Huế",
-      "Ký hiệuKý hiệuKý hiệu": "TTHTTHTTH"
+      "STT": "56",
+      "Nơi cấp": "Thừa Thiên Huế",
+      "Ký hiệu": "TTH"
     },
     {
-      "STTSTTSTT": "575757",
-      "Nơi cấpNơi cấpNơi cấp": "Tiền GiangTiền GiangTiền Giang",
-      "Ký hiệuKý hiệuKý hiệu": "TIGTIGTIG"
+      "STT": "57",
+      "Nơi cấp": "Tiền Giang",
+      "Ký hiệu": "TIG"
     },
     {
-      "STTSTTSTT": "585858",
-      "Nơi cấpNơi cấpNơi cấp": "TP. Hồ Chí MinhTP. Hồ Chí MinhTP. Hồ Chí Minh",
-      "Ký hiệuKý hiệuKý hiệu": "HCMHCMHCM"
+      "STT": "58",
+      "Nơi cấp": "TP. Hồ Chí Minh",
+      "Ký hiệu": "HCM"
     },
     {
-      "STTSTTSTT": "595959",
-      "Nơi cấpNơi cấpNơi cấp": "Trà VinhTrà VinhTrà Vinh",
-      "Ký hiệuKý hiệuKý hiệu": "TRVTRVTRV"
+      "STT": "59",
+      "Nơi cấp": "Trà Vinh",
+      "Ký hiệu": "TRV"
     },
     {
-      "STTSTTSTT": "606060",
-      "Nơi cấpNơi cấpNơi cấp": "Tuyên QuangTuyên QuangTuyên Quang",
-      "Ký hiệuKý hiệuKý hiệu": "TUQTUQTUQ"
+      "STT": "60",
+      "Nơi cấp": "Tuyên Quang",
+      "Ký hiệu": "TUQ"
     },
     {
-      "STTSTTSTT": "616161",
-      "Nơi cấpNơi cấpNơi cấp": "Vĩnh LongVĩnh LongVĩnh Long",
-      "Ký hiệuKý hiệuKý hiệu": "VILVILVIL"
+      "STT": "61",
+      "Nơi cấp": "Vĩnh Long",
+      "Ký hiệu": "VIL"
     },
     {
-      "STTSTTSTT": "626262",
-      "Nơi cấpNơi cấpNơi cấp": "Vĩnh PhúcVĩnh PhúcVĩnh Phúc",
-      "Ký hiệuKý hiệuKý hiệu": "VIPVIPVIP"
+      "STT": "62",
+      "Nơi cấp": "Vĩnh Phúc",
+      "Ký hiệu": "VIP"
     },
     {
-      "STTSTTSTT": "636363",
-      "Nơi cấpNơi cấpNơi cấp": "Yên BáiYên BáiYên Bái",
-      "Ký hiệuKý hiệuKý hiệu": "YEBYEBYEB"
+      "STT": "63",
+      "Nơi cấp": "Yên Bái",
+      "Ký hiệu": "YEB"
     },
     {
-      "STTSTTSTT": "",
-      "Nơi cấpNơi cấpNơi cấp": "",
-      "Ký hiệuKý hiệuKý hiệu": ""
+      "STT": "",
+      "Nơi cấp": "",
+      "Ký hiệu": ""
     }
   ],
   "footnotes": []

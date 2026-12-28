@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định số 17/2025/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu
-description: Nghị định số 17/2025/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu
+title: Nghị định số 17/2025/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định quy
+  định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu
+description: Nghị định số 17/2025/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị
+  định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu
 tags:
 - vbpl
 - nghị_định
@@ -21,6 +23,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_17_2025_nd_cp.pdf
   sha256: 714aeee15f2835a713702275f92dc8a5aff20945153d3ffcc73f9adbf5035c8c
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 

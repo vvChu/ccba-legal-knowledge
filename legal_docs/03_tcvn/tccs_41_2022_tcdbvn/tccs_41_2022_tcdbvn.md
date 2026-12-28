@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_tcvn
 title: Tiêu chuẩn khảo sát, thiết kế nền đường ô tô trên nền đất yếu
 description: Tiêu chuẩn khảo sát, thiết kế nền đường ô tô trên nền đất yếu
@@ -21,6 +21,7 @@ pdf_anchor:
   path: ./sources/tccs_41_2022_tcdbvn.pdf
   sha256: 4855817e65d92d0a3a610c256002089f4253ecd72e1469cb57613bcceb8bc9ff
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

@@ -1,9 +1,8 @@
-# Phụ lục II: *(Kèm theo Thông tư số 03/2020/TT-BXD ngày 28 tháng 7 năm 2020 của Bộ Xây dựng)*
+# Biểu mẫu: CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
 
 > [!NOTE]
 > **Văn bản ban hành:** 83_vbhn_tt_bxd
 > **Phụ lục:** Phụ lục số II
-
 ---
 
 __PHỤ LỤC II__

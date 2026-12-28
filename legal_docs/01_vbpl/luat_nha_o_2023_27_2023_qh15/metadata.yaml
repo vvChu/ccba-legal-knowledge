@@ -8,6 +8,7 @@ source_assets:
     sha256: 845027819231cccc087ba21c6a959b9a670ced96fc9da9e34185e30eef182d45
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_nha_o_2023_27_2023_qh15/luat_nha_o_2023_27_2023_qh15.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 20e094b919ac9b2acef4ded15040ee3b2c9043776cdbff57d12eba01ad906305
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_nha_o_2023_27_2023_qh15/luat_nha_o_2023_27_2023_qh15.docx
@@ -24,7 +25,9 @@ status: active
 source_url: https://thuvienphapluat.vn/van-ban/Bat-dong-san/Luat-Nha-o-27-2023-QH15-528669.aspx
 relations:
   replaces: 65/2014/QH13
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-03T00:32:50.711085+00:00'
+extracted_at: '2026-12-28T05:44:11.787589+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

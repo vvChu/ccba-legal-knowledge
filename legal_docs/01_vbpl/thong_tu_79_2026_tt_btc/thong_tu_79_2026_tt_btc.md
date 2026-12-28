@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 79/2026/TT-BTC quy định thu, chi của Chủ đầu tư, Ban QLDA sử dụng
   vốn ngân sách nhà nước
@@ -22,8 +22,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/thong_tu_79_2026_tt_btc.pdf
-  sha256: ccd9cd294aabe6603bada057d2511902ab883d376a090f43698165db3cb5fcc4
+  sha256: 284e2f3c62a0a42babc4853f69c554fb894e7c8b89c3006d1d80e6947b709daf
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: nghi_dinh_193_2026_nd_cp
   relation_type: guided_by

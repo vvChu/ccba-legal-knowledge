@@ -1,0 +1,42 @@
+{
+  "table_id": "bang_2_3",
+  "table_number": "2.3",
+  "title": "Bảng 2.3. ĐỊNH MỨC THU NHẬP CHỊU THUẾ TÍNH TRƯỚC",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 6,
+  "columns_count": 3,
+  "headers": [
+    "STT",
+    "Loại công trình[1]",
+    "Thu nhập chịu thuế tính trước"
+  ],
+  "records": [
+    {
+      "STT": "1",
+      "Loại công trình[1]": "Công trình dân dụng",
+      "Thu nhập chịu thuế tính trước": "5,5"
+    },
+    {
+      "STT": "2",
+      "Loại công trình[1]": "Công trình công nghiệp",
+      "Thu nhập chịu thuế tính trước": "6,0"
+    },
+    {
+      "STT": "3",
+      "Loại công trình[1]": "Công trình giao thông",
+      "Thu nhập chịu thuế tính trước": "6,0"
+    },
+    {
+      "STT": "4",
+      "Loại công trình[1]": "Công trình nông nghiệp và môi trường",
+      "Thu nhập chịu thuế tính trước": "5,5"
+    },
+    {
+      "STT": "5",
+      "Loại công trình[1]": "Công trình hạ tầng kỹ thuật",
+      "Thu nhập chịu thuế tính trước": "5,5"
+    }
+  ],
+  "footnotes": []
+}

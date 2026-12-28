@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Văn bản quy phạm pháp luật 83_VBHN_TT_BXD
 description: Văn bản quy phạm pháp luật 83_VBHN_TT_BXD
@@ -19,8 +19,9 @@ effective_date: '2026-10-03'
 status: active
 pdf_anchor:
   path: ./sources/83_vbhn_tt_bxd.pdf
-  sha256: UNVERIFIED
+  sha256: ab01b488765ba5d78b9ee0f4ea63d76f75431e38cb218a8dad22ac2d08c40da0
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 ---
 
 # __Chương I__

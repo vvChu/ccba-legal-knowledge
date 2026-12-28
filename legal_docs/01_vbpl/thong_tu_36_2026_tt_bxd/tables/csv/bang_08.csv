@@ -1,11 +1,18 @@
-﻿STTSTTSTT,NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ,GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ,THUẾ GTGTTHUẾTHUẾ  GTGTGTGT,GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ,KÝ HIỆUKÝKÝ  HIỆUHIỆU
-[1][1][1],[2][2][2],[3][3][3],[4][4][4],[5][5][5],[6][6][6]
-111,Chi phí xây dựngChi phí xây dựngChi phí xây dựng,,,,GXDGGXDXD
-222,Chi phí thiết bịChi phí thiết bịChi phí thiết bị,,,,GTBGGTBTB
-333,Chi phí quản lý dự ánChi phí quản lý dự ánChi phí quản lý dự án,,,,GQLDAGGQLDAQLDA
-444,Chi phí tư vấn xây dựngChi phí tư vấn xây dựngChi phí tư vấn xây dựng,,,,GTVGGTVTV
-555,Chi phí khácChi phí khácChi phí khác,,,,GKGGKK
-666,Chi phí dự phòng (GDP1 + GDP2)Chi phí dự phòng (GChi phí dự phòng (GDP1 DP1 + G+ GDP2DP2)),,,,GDPGGDPDP
-6.16.16.1,"Chi phí dự phòng cho khối lượng, công việc phát sinhChi phí dự phòng cho khối lượng,Chi phí dự phòng cho khối lượng,  công việc phát sinhcông việc phát sinh",,,,
-6.26.26.2,Chi phí dự phòng cho yếu tố trượt giáChi phí dự phòng cho yếu tố trượtChi phí dự phòng cho yếu tố trượt  giágiá,,,,
-,TỔNG CỘNG ( 1+2+3+4+5+6)TỔNG CỘNG ( 1+2+3+4+5+6)TỔNG CỘNG ( 1+2+3+4+5+6),,,,GXDCTGGXDCTXDCT
+﻿STT,NỘI DUNG CHI PHÍ,GIÁ TRỊ TRƯỚC THUẾ,THUẾ GTGT,GIÁ TRỊ SAU THUẾ,KÝ HIỆU
+[1],[2],[3],[4],[5],[6]
+1,Chi phí mua sắm thiết bị công trình và thiết bị công nghệ,,,,GMS
+1.1,Loại thiết bị 1,,,,
+...,...,,,,
+2,"Chi phí gia công, chế tạo thiết bị cần gia công, chế tạo (nếu có)",,,,GGC
+2.1,Loại thiết bị 1,,,,
+...,...,,,,
+3,Chi phí quản lý mua sắm thiết bị (nếu có),,,,GQLMSTB
+4,Chi phí mua bản quyền (nếu có),,,,GBQ
+5,Chi phí đào tạo và chuyển giao công nghệ (nếu có),,,,GĐT
+6,"Chi phí lắp đặt, thí nghiệm, hiệu chỉnh",,,,GLĐ
+7,Chi phí chạy thử nghiệm thiết bị theo yêu cầu kỹ thuật,,,,GCT
+8,Chi phí vận chuyển,,,,GVC
+9,"Chi phí vật tư, thiết bị dự phòng (nếu có);",,,,GVT
+10,Chi phí khác có liên quan (nếu có),,,,GK
+,"TỔNG CỘNG
+(1+2+3+4+5+6+7+8+9+10)",,,,GTB

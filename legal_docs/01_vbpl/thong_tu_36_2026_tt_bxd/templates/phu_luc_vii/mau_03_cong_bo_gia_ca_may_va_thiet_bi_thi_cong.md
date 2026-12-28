@@ -1,15 +1,15 @@
 ---
-title: "Mẫu số 03 - Công bố giá ca máy và thiết bị thi công năm trên địa bàn tỉnh/thành phố"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VII"
-form_number: "Mẫu số 03"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 03 - Công bố giá ca máy và thiết bị thi công năm trên địa bàn tỉnh/thành
+  phố
+document: 36/2026/TT-BXD
+appendix: Phụ lục VII
+form_number: Mẫu số 03
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# MẪU SỐ 03 - CÔNG BỐ GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG NĂM TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
+# Mẫu số 03 — Công bố giá ca máy và thiết bị thi công năm trên địa bàn tỉnh/thành phố
 *(Kèm theo Phụ lục VII Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

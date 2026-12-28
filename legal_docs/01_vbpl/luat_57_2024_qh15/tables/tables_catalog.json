@@ -1,77 +1,163 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "luat_57_2024_qh15",
   "total_tables": 7,
   "tables": [
     {
       "table_id": "bang_01",
-      "title": "Bảng 01",
-      "rows": 1,
-      "cols": 2,
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "26.",
+        "Quy hoạch tổng thể hệ thống đô thị và nông thôn"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_01.csv",
-      "json": "tables/json/bang_01.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_02",
-      "title": "Bảng 02",
-      "rows": 3,
-      "cols": 2,
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02 (Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch)",
+      "title_source": "section_context",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "29.",
+        "Quy hoạch điều tra cơ bản địa chất, khoáng sản"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_02.csv",
-      "json": "tables/json/bang_02.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_03",
-      "title": "Bảng 03",
-      "rows": 1,
-      "cols": 3,
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 03 (Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "11.",
+        "Quy hoạch đô thị và nông thôn",
+        "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_03.csv",
-      "json": "tables/json/bang_03.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_04",
-      "title": "Bảng 04",
-      "rows": 1,
-      "cols": 2,
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 04 (Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "50",
+        "Hoạt động phát điện, truyền tải điện, phân phối điện, bán buôn điện, bán lẻ điện"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_04.csv",
-      "json": "tables/json/bang_04.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_05",
-      "title": "Bảng 05",
-      "rows": 5,
-      "cols": 2,
+      "file_stem": "bang_05",
+      "table_number": "05",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 05 (Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư)",
+      "title_source": "section_context",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "115",
+        "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_05.csv",
-      "json": "tables/json/bang_05.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_06",
-      "title": "Bảng 06",
-      "rows": 6,
-      "cols": 2,
+      "file_stem": "bang_06",
+      "table_number": "06",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 06 (Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư)",
+      "title_source": "section_context",
+      "rows_count": 6,
+      "columns_count": 2,
+      "headers": [
+        "90a",
+        "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_06.csv",
-      "json": "tables/json/bang_06.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_07",
-      "title": "Bảng 07",
-      "rows": 1,
-      "cols": 2,
+      "file_stem": "bang_07",
+      "table_number": "07",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 07 (Điều 6. Quy định chuyển tiếp)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "E-pas: 113577",
+        "CHỦ TỊCH QUỐC HỘI\nTrần Thanh Mẫn"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_07.csv",
-      "json": "tables/json/bang_07.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

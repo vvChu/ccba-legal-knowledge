@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 31/2026/TT-BXD ban hành Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn
   kỹ thuật quốc gia về Nhà chung cư
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_31_2026_tt_bxd.pdf
   sha256: 4863c9fa9cc07c9379c1e33c5c1b4981a4fea2de773cbe0edc96a6f65eb7055b
   cong_bao_number: null
+  pdf_origin: born_digital_vector_pdf
 ---
 
 

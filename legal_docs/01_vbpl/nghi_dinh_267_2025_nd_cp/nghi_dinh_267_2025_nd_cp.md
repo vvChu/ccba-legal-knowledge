@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 267/2025/NĐ-CP quy định chi tiết và hướng dẫn một số điều của Luật
   Khoa học, công nghệ và đổi mới sáng tạo về chương trình, nhiệm vụ khoa học, công
@@ -27,6 +27,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_267_2025_nd_cp.pdf
   sha256: cab99dad7ec00774636da92d862306c17b8726c3ef84395ca0d1c2f787cb32f4
   cong_bao_number: null
+  pdf_origin: gazette_scan_pdf
 relations:
 - target_id: 08/2014/NĐ-CP
   relation_type: replaces

@@ -1,7 +1,8 @@
 id: nghi_dinh_35_2023_nd_cp
 document_number: 35/2023/NĐ-CP
 type: Nghị định
-title: Nghị định 35/2023/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng
+title: Nghị định 35/2023/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định thuộc
+  lĩnh vực quản lý nhà nước của Bộ Xây dựng
 status: partially_expired
 effective_date: '2023-06-20'
 signer: Trần Hồng Hà
@@ -42,10 +43,10 @@ legal_basis:
     lực, Luật Doanh nghiệp, Luật Thuế tiêu thụ đặc biệt và Luật Thi hành án dân sự
     ngày 11 tháng 01 năm 2022
 replaces: []
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-11-24T01:32:29.926095+00:00'
+extracted_at: '2026-12-28T05:44:45.456179+00:00'
 issued_by: Chính phủ
 issued_date: '2023-06-20'
 published_date: ''
@@ -53,7 +54,8 @@ corrigendum:
   document_number: 333/CP-CN
   issued_date: '2023-07-13'
   issued_by: Chính phủ
-  note: Đính chính khoản 5 Điều 6 (bỏ cụm từ "khoản 2 Điều 5," còn lại "5. Bãi bỏ khoản 2 Điều 9.")
+  note: Đính chính khoản 5 Điều 6 (bỏ cụm từ "khoản 2 Điều 5," còn lại "5. Bãi bỏ
+    khoản 2 Điều 9.")
   attachment_path: legal_docs/01_vbpl/nghi_dinh_35_2023_nd_cp/sources/attachments/vb_333_cp_cn_dinh_chinh_nd_35_2023.pdf
   attachment_sha256: b103b37d6c440c89bb7b75ae71cd013ed4ea5ef169a211d53563d9ad4b85611d
 source_assets:
@@ -61,6 +63,7 @@ source_assets:
     sha256: 281639861503b2297d584a775c6118adc4be380ba48fcba4c1ba5136850f040e
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_35_2023_nd_cp/nghi_dinh_35_2023_nd_cp.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: f690ba116e14633a9cf618501c27e48264513fa1614f1663af26401dbc1473fb
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_35_2023_nd_cp/nghi_dinh_35_2023_nd_cp.docx
@@ -85,3 +88,5 @@ relations:
   - 207/2026/NĐ-CP
   - 210/2026/NĐ-CP
   - 217/2026/NĐ-CP
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

@@ -1,9 +1,8 @@
-# Phụ lục II: *(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)*
+# Biểu mẫu: NHẬT KÝ THI CÔNG XÂY DỰNG CÔNG TRÌNH
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số II
-
 ---
 
 __PHỤ LỤC II__

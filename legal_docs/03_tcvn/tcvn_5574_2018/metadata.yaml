@@ -8,7 +8,7 @@ signer: Bộ Khoa học và Công nghệ
 issued_date: '2018-12-28'
 effective_date: '2018-12-28'
 status: active
-okf_version: v2.4
+okf_version: '2.5'
 sources:
   docx:
     file_name: tcvn_5574_2018.docx
@@ -48,9 +48,9 @@ source_assets:
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5574_2018/tcvn_5574_2018_raw_scan.pdf
     status: verified
     acquisition_method: official_gazette_scan
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-09-07T15:00:00+07:00'
+extracted_at: '2026-12-28T05:47:11.497611+00:00'
 pdf_origin: docx_vector_rendered
 raw_scan_pdf: sources/tcvn_5574_2018_raw_scan.pdf

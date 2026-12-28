@@ -1,15 +1,14 @@
 ---
-title: "Mẫu số 01 - Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 01"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 01 - Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 01
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# MẪU SỐ 01 - BÁO CÁO KẾT QUẢ THẨM TRA TỔNG MỨC ĐẦU TƯ XÂY DỰNG
+# Mẫu số 01 — Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng
 *(Kèm theo Phụ lục VIII Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

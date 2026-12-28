@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 38/2026/TT-BXD ban hành hệ thống định mức xây dựng quốc gia
 description: Tài liệu Thông tư quy định chính quy trong hệ thống tri thức xây dựng
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_38_2026_tt_bxd.pdf
   sha256: 79d952610a16a3556f9903f37383259a1a2c01f6aef13c03042b449462ae54ef
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_vector_pdf
 relations:
 - target_id: nghi_dinh_206_2026_nd_cp
   relation_type: guided_by

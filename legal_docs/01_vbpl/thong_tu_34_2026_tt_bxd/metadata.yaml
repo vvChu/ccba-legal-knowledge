@@ -28,7 +28,7 @@ legal_basis:
 - doc_id: nghị_định_số_33_2025_nđ_cp_của_chính_phủ_quy_định_
   title: Nghị định số 33/2025/NĐ-CP của Chính phủ quy định chức năng, nhiệm vụ, quyền
     hạn và cơ cấu tổ chức của Bộ Xây dựng
-replaces: &id001
+replaces:
 - 06/2021/TT-BXD
 - 02/2025/TT-BXD
 bundle_path: legal_docs/01_vbpl/thong_tu_34_2026_tt_bxd/
@@ -38,6 +38,7 @@ source_assets:
     sha256: b65419b559da67420d9b6b0681ddfa695c29ad8b3ae270ed70b2a545f6a17aae
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_34_2026_tt_bxd/thong_tu_34_2026_tt_bxd.pdf
     status: verified
+    origin: born_digital_signed_pdf
   docx:
     sha256: e32ebf134ce9485fe3b03be826549edf5690365e55c8f020eaf3974bb661b9e4
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_34_2026_tt_bxd/thong_tu_34_2026_tt_bxd.docx
@@ -45,7 +46,11 @@ source_assets:
 source_url: https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Thong-tu-34-2026-TT-BXD-quy-dinh-chi-tiet-cap-cong-trinh-712306.aspx
 relations:
   guided_by: nghi_dinh_207_2026_nd_cp
-  replaces: *id001
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-05T01:30:13.506554+00:00'
+  replaces:
+  - 06/2021/TT-BXD
+  - 02/2025/TT-BXD
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:45:57.132062+00:00'
+okf_version: '2.5'
+pdf_origin: born_digital_signed_pdf

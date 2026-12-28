@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Văn bản quy phạm pháp luật THONG_TU_08_2021_TT_BXD
 description: Văn bản quy phạm pháp luật THONG_TU_08_2021_TT_BXD
@@ -19,8 +19,9 @@ effective_date: '2026-10-03'
 status: active
 pdf_anchor:
   path: ./sources/thong_tu_08_2021_tt_bxd.pdf
-  sha256: UNVERIFIED
+  sha256: 63723fea05200b2670d4ebac2abc3f27c5f02aa3a16b26d2d64e07061e85537b
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 

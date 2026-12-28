@@ -1,0 +1,49 @@
+{
+  "table_id": "bang_01_2",
+  "table_number": "01",
+  "title": "Bảng số 1 (Phần kinh phí không dùng để mua sắm;)",
+  "title_source": "section_context",
+  "archetype": "FOOTNOTE_RICH",
+  "rows_count": 5,
+  "columns_count": 5,
+  "headers": [
+    "STT",
+    "Nội dung công việc hoặc tên gói thầu(2)",
+    "Đơn vị thực hiện(3)",
+    "Giá trị(4)",
+    "Văn bản phê duyệt(5)"
+  ],
+  "records": [
+    {
+      "STT": "1",
+      "Nội dung công việc hoặc tên gói thầu(2)": "",
+      "Đơn vị thực hiện(3)": "",
+      "Giá trị(4)": "",
+      "Văn bản phê duyệt(5)": ""
+    },
+    {
+      "STT": "2",
+      "Nội dung công việc hoặc tên gói thầu(2)": "",
+      "Đơn vị thực hiện(3)": "",
+      "Giá trị(4)": "",
+      "Văn bản phê duyệt(5)": ""
+    },
+    {
+      "STT": "…",
+      "Nội dung công việc hoặc tên gói thầu(2)": "",
+      "Đơn vị thực hiện(3)": "",
+      "Giá trị(4)": "",
+      "Văn bản phê duyệt(5)": ""
+    },
+    {
+      "STT": "Tổng giá trị [kết chuyển sang nội dung tương ứng của Bảng số 5]",
+      "Nội dung công việc hoặc tên gói thầu(2)": "Tổng giá trị [kết chuyển sang nội dung tương ứng của Bảng số 5]",
+      "Đơn vị thực hiện(3)": "Tổng giá trị [kết chuyển sang nội dung tương ứng của Bảng số 5]",
+      "Giá trị(4)": "",
+      "Văn bản phê duyệt(5)": ""
+    }
+  ],
+  "footnotes": [
+    "Ghi chú:"
+  ]
+}

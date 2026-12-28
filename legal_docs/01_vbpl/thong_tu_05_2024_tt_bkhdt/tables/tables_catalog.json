@@ -1,47 +1,100 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_05_2024_tt_bkhdt",
   "total_tables": 4,
   "tables": [
     {
-      "table_id": "bang_02",
-      "title": "Bảng 02",
-      "rows": 8,
-      "cols": 3,
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (PHỤ LỤC I.)",
+      "title_source": "section_context",
+      "rows_count": 8,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "NỘI DUNG THU",
+        "SỐ TIỀN"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_02.csv",
-      "json": "tables/json/bang_02.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_02",
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02 (PHỤ LỤC I.)",
+      "title_source": "section_context",
+      "rows_count": 12,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "NỘI DUNG CHI",
+        "SỐ TIỀN"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_03",
-      "title": "Bảng 03",
-      "rows": 12,
-      "cols": 3,
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 03 (PHỤ LỤC II.)",
+      "title_source": "section_context",
+      "rows_count": 8,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "NỘI DUNG THU",
+        "SỐ TIỀN"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_03.csv",
-      "json": "tables/json/bang_03.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_04",
-      "title": "Bảng 04",
-      "rows": 8,
-      "cols": 3,
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 04 (PHỤ LỤC II.)",
+      "title_source": "section_context",
+      "rows_count": 12,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "NỘI DUNG CHI",
+        "SỐ TIỀN"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_04.csv",
-      "json": "tables/json/bang_04.json"
-    },
-    {
-      "table_id": "bang_05",
-      "title": "Bảng 05",
-      "rows": 12,
-      "cols": 3,
-      "footnotes_count": 0,
-      "footnotes": [],
-      "csv": "tables/csv/bang_05.csv",
-      "json": "tables/json/bang_05.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

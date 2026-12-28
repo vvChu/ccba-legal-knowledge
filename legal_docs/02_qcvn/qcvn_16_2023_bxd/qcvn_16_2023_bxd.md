@@ -1,7 +1,8 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
-title: QCVN 16:2023/BXD — Quy chuẩn kỹ thuật quốc gia về Sản phẩm, hàng hóa vật liệu xây dựng
+title: QCVN 16:2023/BXD — Quy chuẩn kỹ thuật quốc gia về Sản phẩm, hàng hóa vật liệu
+  xây dựng
 description: QCVN 16:2023/BXD ban hành kèm theo Thông tư 04/2023/TT-BXD ngày 30/06/2023
 tags:
 - qcvn
@@ -21,6 +22,7 @@ pdf_anchor:
   path: ./sources/qcvn_16_2023_bxd.pdf
   sha256: 5ea5429a6fd59de8c9b0d897b8f7ebe1ea78830ba51259aa3979074720983be5
   cong_bao_number: 857+858/2023
+  pdf_origin: born_digital_signed_pdf
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

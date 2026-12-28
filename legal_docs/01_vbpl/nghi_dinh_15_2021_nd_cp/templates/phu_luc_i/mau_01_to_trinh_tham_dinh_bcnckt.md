@@ -1,9 +1,8 @@
-# Phụ lục I — Mẫu số 01: TỜ TRÌNH THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI ĐẦU TƯ XÂY DỰNG
+# Phụ lục I — Mẫu số 01: TỜ TRÌNH Thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng
 
 > [!NOTE]
 > **Văn bản ban hành:** 15/2021/NĐ-CP
 > **Biểu mẫu:** Mẫu số 01 thuộc Phụ lục I
-
 ---
 
 __Mẫu số 01__

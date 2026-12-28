@@ -1,0 +1,48 @@
+{
+  "table_id": "bang_2_4",
+  "table_number": "2.4",
+  "title": "Bảng 2.4. ĐỊNH MỨC CHI PHÍ NHÀ TẠM",
+  "title_source": "caption",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 4,
+  "columns_count": 7,
+  "headers": [
+    "STT",
+    "Loại công trình",
+    "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤ 15",
+    "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤100",
+    "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤500",
+    "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤1000",
+    "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — >1000"
+  ],
+  "records": [
+    {
+      "STT": "[1]",
+      "Loại công trình": "[2]",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤ 15": "[3]",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤100": "[4]",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤500": "[5]",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤1000": "[6]",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — >1000": "[7]"
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình xây dựng theo tuyến",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤ 15": "2,2",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤100": "2,0",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤500": "1,9",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤1000": "1,8",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — >1000": "1,7"
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình xây dựng còn lại",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤ 15": "1,1",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤100": "1,0",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤500": "0,95",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤1000": "0,9",
+      "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — >1000": "0,85"
+    }
+  ],
+  "footnotes": []
+}

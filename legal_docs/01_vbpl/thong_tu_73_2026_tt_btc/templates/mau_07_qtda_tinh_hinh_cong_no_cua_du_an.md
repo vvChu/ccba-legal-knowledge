@@ -1,16 +1,16 @@
 ---
-title: "Mẫu số 07/QTDA — Tình hình công nợ của dự án"
-document_number: "73/2026/TT-BTC"
-form_number: "Mẫu số 07/QTDA"
-type: "form_template"
+title: Mẫu số 07/QTDA - Mẫu số 07/QTDA — Tình hình công nợ của dự án
+document_number: 73/2026/TT-BTC
+form_number: Mẫu số 07/QTDA
+type: form_template
+document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 07/QTDA
+# Mẫu số 07/QTDA — Mẫu số 07/QTDA — Tình hình công nợ của dự án
 ## TÌNH HÌNH CÔNG NỢ CỦA DỰ ÁN
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 73/2026/TT-BTC ngày 25 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 

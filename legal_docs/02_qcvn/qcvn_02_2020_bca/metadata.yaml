@@ -16,11 +16,11 @@ legal_basis:
     an
 relations:
   issued_with: 52/2020/TT-BCA
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-03T10:37:24+00:00'
-pdf_origin: official_vector_pdf
+extracted_at: '2026-12-28T05:46:23.763002+00:00'
+pdf_origin: born_digital_vector_pdf
 bundle_path: legal_docs/02_qcvn/qcvn_02_2020_bca/
 source_file: legal_docs/02_qcvn/qcvn_02_2020_bca/sources/qcvn_02_2020_bca.docx
 sha256: d21aeef240cdea2cd2b258ec828e82864035310242921f3e6f4e2c077073e2de
@@ -34,3 +34,5 @@ source_assets:
     sha256: 4a3da1f3731afa58741b02600a2f747e0629f6320c8458052249c436d9c8fd6f
     status: verified
     vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_02_2020_bca/qcvn_02_2020_bca.pdf
+    origin: born_digital_vector_pdf
+okf_version: '2.5'

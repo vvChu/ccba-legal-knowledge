@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 39/2026/TT-BXD hướng dẫn cơ sở dữ liệu quốc gia về hoạt động xây dựng
 description: Tài liệu Thông tư quy định chính quy trong hệ thống tri thức xây dựng
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_39_2026_tt_bxd.pdf
   sha256: fcbd63740d9d284018c986e44ffea60ec9836120e0cad0d595e54b78dd660396
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 relations:
 - target_id: nghi_dinh_212_2026_nd_cp
   relation_type: guided_by
@@ -387,10 +388,10 @@ d) Tổ chức đào tạo, bồi dưỡng, hướng dẫn cán bộ, công ch�
 > [!TIP]
 > Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN](./templates/phu_luc_i_dữ_liệu_về_quy_hoạch_đô_thị_và_nông_thôn.md)**
-- 📄 **[Phụ lục III: THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG](./templates/phu_luc_iii_thông_số_chủ_yếu_về_quy_mô_đầu_tư_xây_dự.md)**
-- 📄 **[Phụ lục IV - Mẫu 01: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_01_tên_cơ_quan_tổ_chức.md)**
-- 📄 **[Phụ lục IV - Mẫu 02: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_02_tên_cơ_quan_tổ_chức.md)**
-- 📄 **[Phụ lục IV - Mẫu 03: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_03_tên_cơ_quan_tổ_chức.md)**
-- 📄 **[Phụ lục V - Mẫu 01: ..., ngày ...tháng ... năm …](./templates/phu_luc_v/mau_01_ngày_tháng_năm.md)**
-- 📄 **[Phụ lục V - Mẫu 02: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_v/mau_02_cơ_quan_đơn_vị.md)**
+- 📄 **[Phụ lục I: DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN](./templates/phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon.md)**
+- 📄 **[Phụ lục III: THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG](./templates/phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung.md)**
+- 📄 **[Phụ lục IV - Mẫu 01: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_01_phieu_de_nghi_dang_tai_thong_tin.md)**
+- 📄 **[Phụ lục IV - Mẫu 02: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_02_phieu_dang_ky_tai_khoan.md)**
+- 📄 **[Phụ lục IV - Mẫu 03: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_03_phieu_thay_doi_thong_tin_tai_khoan.md)**
+- 📄 **[Phụ lục V - Mẫu 01: ..., ngày ...tháng ... năm …](./templates/phu_luc_v/mau_01_ngay_thang_nam.md)**
+- 📄 **[Phụ lục V - Mẫu 02: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_v/mau_02_van_ban_dien_tu_cung_cap_thong_tin_trong.md)**

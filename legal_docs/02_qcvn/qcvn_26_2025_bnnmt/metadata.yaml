@@ -1,6 +1,6 @@
 id: qcvn_26_2025_bnnmt
 document_number: QCVN 26:2025/BNNMT
-title: "QCVN 26:2025/BNNMT — Quy chuẩn kỹ thuật quốc gia về Tiếng ồn"
+title: QCVN 26:2025/BNNMT — Quy chuẩn kỹ thuật quốc gia về Tiếng ồn
 type: Quy chuẩn kỹ thuật quốc gia
 issued_by: Bộ Nông nghiệp và Môi trường
 signer: Lê Công Thành
@@ -25,10 +25,13 @@ source_assets:
     sha256: 834b612ff96c3e6752052f508671881e25f101cf36b581db19d3452dcefc253f
     vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_26_2025_bnnmt/qcvn_26_2025_bnnmt.pdf
     status: verified
+    origin: gazette_scan_pdf
 relations:
   replaces:
   - QCVN 26:2010/BTNMT
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-11T07:48:48.809701+00:00'
+extracted_at: '2026-12-28T05:46:51.910031+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

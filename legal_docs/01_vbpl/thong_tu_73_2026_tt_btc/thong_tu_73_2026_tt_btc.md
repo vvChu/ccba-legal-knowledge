@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 73/2026/TT-BTC quy định hệ thống mẫu biểu trong công tác quyết toán
   vốn đầu tư
@@ -22,8 +22,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/thong_tu_73_2026_tt_btc.pdf
-  sha256: 98585a04eb1174e040409944cdafdb1ce2114d072055b866d24cb5f39ae3a5dd
+  sha256: cfe773380ebcf65f10760a5c5264d441c47f571c011682e087e8025e36fd0ab1
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: nghi_dinh_193_2026_nd_cp
   relation_type: guided_by

@@ -1,14 +1,13 @@
 ---
-title: "Phụ lục III"
-document: "37/2026/TT-BXD"
-appendix: "Phụ lục III"
-type: "form_template"
-usage: "Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Phụ lục III
+document: 37/2026/TT-BXD
+appendix: Phụ lục III
+type: form_template
+usage: Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# PHỤ LỤC III
+# Phụ lục III
 *(Ban hành kèm theo Thông tư số 37/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

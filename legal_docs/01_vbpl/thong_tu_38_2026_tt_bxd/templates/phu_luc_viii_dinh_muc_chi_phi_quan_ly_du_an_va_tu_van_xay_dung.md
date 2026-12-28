@@ -1,20 +1,19 @@
 ---
-title: "ĐỊNH MỨC CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG"
-document: "38/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-type: "norm_template"
-usage: "Định mức xây dựng chuẩn hóa phục vụ AI Copywriting, QC Audit, Dự toán & RAG"
-page_range: "Trang 1846 - 1893 (48 trang PDF Công báo)"
+title: ĐỊNH MỨC CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG
+document: 38/2026/TT-BXD
+appendix: Phụ lục VIII
+type: norm_template
+usage: Định mức xây dựng chuẩn hóa phục vụ AI Copywriting, QC Audit, Dự toán & RAG
+page_range: Trang 1846 - 1893 (48 trang PDF Công báo)
 ---
 
-# PHỤ LỤC VIII - ĐỊNH MỨC CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG
+# Phụ lục VIII — ĐỊNH MỨC CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG
 *(Ban hành kèm theo Thông tư số 38/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
 
 > [!NOTE]
 > **Tập định mức:** ĐỊNH MỨC CHI PHÍ QUẢN LÝ DỰ ÁN VÀ TƯ VẤN ĐẦU TƯ XÂY DỰNG  
 > **Phạm vi tài liệu:** Phụ lục VIII kèm theo Thông tư số 38/2026/TT-BXD (Tổng cộng 48 trang, từ trang 1846 đến 1893 trong PDF Công báo gốc).  
 > **Mỏ neo PDF Công báo:** [`thong_tu_38_2026_tt_bxd.pdf#page=1846`](../thong_tu_38_2026_tt_bxd.pdf#page=1846) *(SHA-256: `79d952610a16a3556f9903f37383259a1a2c01f6aef13c03042b449462ae54ef`)*.
-
 ---
 
 

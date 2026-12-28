@@ -1,8 +1,9 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: Quy chuẩn kỹ thuật quốc gia về An toàn trong thi công xây dựng
-description: Quy chuẩn kỹ thuật quốc gia về An toàn trong thi công xây dựng (QCVN 18:2021/BXD)
+description: Quy chuẩn kỹ thuật quốc gia về An toàn trong thi công xây dựng (QCVN
+  18:2021/BXD)
 tags:
 - qcvn
 - quy_chuan_ky_thuat
@@ -23,6 +24,7 @@ pdf_anchor:
   path: ./sources/qcvn_18_2021_bxd.pdf
   sha256: af4410e65b5e6b227b7d5ff70f87cf3834dc0c0a8868d0b38b850b9e62cd9fd6
   cong_bao_number: 33+34/2022
+  pdf_origin: born_digital_vector_pdf
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

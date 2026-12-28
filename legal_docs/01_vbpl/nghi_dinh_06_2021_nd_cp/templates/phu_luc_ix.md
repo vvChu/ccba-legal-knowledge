@@ -1,9 +1,8 @@
-# Phụ lục IX: DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, VẬN HÀNH VÀ BẢO TRÌ CÔNG TRÌNH
+# Biểu mẫu: DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, VẬN HÀNH VÀ BẢO TRÌ CÔNG TRÌNH
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số IX
-
 ---
 
 __PHỤ LỤC IX__

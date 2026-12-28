@@ -1,16 +1,16 @@
 ---
-title: "Mẫu số 04/QTDA — Chi tiết chi phí đầu tư đề nghị quyết toán"
-document_number: "73/2026/TT-BTC"
-form_number: "Mẫu số 04/QTDA"
-type: "form_template"
+title: Mẫu số 04/QTDA - Mẫu số 04/QTDA — Chi tiết chi phí đầu tư đề nghị quyết toán
+document_number: 73/2026/TT-BTC
+form_number: Mẫu số 04/QTDA
+type: form_template
+document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 04/QTDA
+# Mẫu số 04/QTDA — Mẫu số 04/QTDA — Chi tiết chi phí đầu tư đề nghị quyết toán
 ## CHI TIẾT CHI PHÍ ĐẦU TƯ ĐỀ NGHỊ QUYẾT TOÁN
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 73/2026/TT-BTC ngày 25 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 217/2026/NĐ-CP về Quản lý dự án đầu tư xây dựng
 description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng
@@ -23,8 +23,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_217_2026_nd_cp.pdf
-  sha256: 2a9eb4d4d5ee8b5726f1c906ac0702d00a04a3452efc65f92d87cc3c8071ab0f
+  sha256: a3742e98f30a3a7c4048ad0d975d679e0bde5590f7666cb16ef7f74a5846b8ee
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by
@@ -2466,28 +2467,28 @@ b) Riêng đối với dự án đầu tư xây dựng thuộc địa bàn thàn
 > [!TIP]
 > Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I - Mẫu 01: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_01_cơ_quan_chuẩn_bị_dự_án.md)**
-- 📄 **[Phụ lục I - Mẫu 02: NHÀ THẦU THẨM TRA](./templates/phu_luc_i/mau_02_nhà_thầu_thẩm_tra.md)**
-- 📄 **[Phụ lục I - Mẫu 03: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_03_cơ_quan_chuyên_môn.md)**
-- 📄 **[Phụ lục I - Mẫu 04: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_04_cơ_quan_chuẩn_bị_dự_án.md)**
-- 📄 **[Phụ lục I - Mẫu 05: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_05_cơ_quan_chuẩn_bị_dự_án.md)**
-- 📄 **[Phụ lục I - Mẫu 06: CƠ QUAN/ĐƠN VỊ ĐƯỢC NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ GIAO THẨM ĐỊNH](./templates/phu_luc_i/mau_06_cơ_quan_đơn_vị_được_người_quyết_định_đầu.md)**
-- 📄 **[Phụ lục I - Mẫu 07: CƠ QUAN/ĐƠN VỊ ĐƯỢC NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ GIAO THẨM ĐỊNH](./templates/phu_luc_i/mau_07_cơ_quan_đơn_vị_được_người_quyết_định_đầu.md)**
-- 📄 **[Phụ lục I - Mẫu 08: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_i/mau_08_cơ_quan_đơn_vị.md)**
-- 📄 **[Phụ lục I - Mẫu 09: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_09_cơ_quan_tổ_chức.md)**
-- 📄 **[Phụ lục I - Mẫu 10: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_10_cơ_quan_tổ_chức.md)**
-- 📄 **[Phụ lục I - Mẫu 11: NHÀ THẦU THẨM TRA](./templates/phu_luc_i/mau_11_nhà_thầu_thẩm_tra.md)**
-- 📄 **[Phụ lục I - Mẫu 12: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_i/mau_12_cơ_quan_đơn_vị.md)**
-- 📄 **[Phụ lục I - Mẫu 13: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_13_cơ_quan_tổ_chức.md)**
-- 📄 **[Phụ lục I - Mẫu 14: MẪU DẤU THẨM ĐỊNH, THẨM TRA, PHÊ DUYỆT THIẾT KẾ XÂY DỰNG](./templates/phu_luc_i/mau_14_mẫu_dấu_thẩm_định_thẩm_tra_phê_duyệt_thi.md)**
-- 📄 **[Phụ lục I - Mẫu 15: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_15_cơ_quan_chuyên_môn.md)**
-- 📄 **[Phụ lục I - Mẫu 16: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_16_cơ_quan_chuyên_môn.md)**
-- 📄 **[Phụ lục I - Mẫu 17: CƠ QUAN QUYẾT ĐỊNH](./templates/phu_luc_i/mau_17_cơ_quan_quyết_định.md)**
-- 📄 **[Phụ lục II - Mẫu 01: ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP XÂY DỰNG MỚI](./templates/phu_luc_ii/mau_01_đơn_đề_nghị_cấp_giấy_phép_xây_dựng_mới.md)**
-- 📄 **[Phụ lục II - Mẫu 02: ĐƠN ĐỀ NGHỊ ĐIỀU CHỈNH/GIA HẠN/](./templates/phu_luc_ii/mau_02_đơn_đề_nghị_điều_chỉnh_gia_hạn.md)**
-- 📄 **[Phụ lục II - Mẫu 03: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_03_cơ_quan_cấp_giấy_phép.md)**
-- 📄 **[Phụ lục II - Mẫu 04: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_04_cơ_quan_cấp_giấy_phép.md)**
-- 📄 **[Phụ lục II - Mẫu 05: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_05_cơ_quan_cấp_giấy_phép.md)**
-- 📄 **[Phụ lục II - Mẫu 06: MẪU DẤU CỦA CƠ QUAN THỰC HIỆN CẤP GIẤY PHÉP XÂY DỰNG](./templates/phu_luc_ii/mau_06_mẫu_dấu_của_cơ_quan_thực_hiện_cấp_giấy_p.md)**
+- 📄 **[Phụ lục I - Mẫu 01: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md)**
+- 📄 **[Phụ lục I - Mẫu 02: NHÀ THẦU THẨM TRA](./templates/phu_luc_i/mau_02_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu 03: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_03_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
+- 📄 **[Phụ lục I - Mẫu 04: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_04_v_v_tham_dinh_bao_cao_kinh_te_ky_thuat_ten.md)**
+- 📄 **[Phụ lục I - Mẫu 05: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_05_v_v_tham_dinh_bao_cao_nghien_cuu_kha_thi.md)**
+- 📄 **[Phụ lục I - Mẫu 06: CƠ QUAN/ĐƠN VỊ ĐƯỢC NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ GIAO THẨM ĐỊNH](./templates/phu_luc_i/mau_06_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
+- 📄 **[Phụ lục I - Mẫu 07: CƠ QUAN/ĐƠN VỊ ĐƯỢC NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ GIAO THẨM ĐỊNH](./templates/phu_luc_i/mau_07_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
+- 📄 **[Phụ lục I - Mẫu 08: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_i/mau_08_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
+- 📄 **[Phụ lục I - Mẫu 09: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_09_quyet_dinh_phe_duyet_du_an_du_an_thanh.md)**
+- 📄 **[Phụ lục I - Mẫu 10: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_10_quyet_dinh_phe_duyet_du_an_hang_muc_cong.md)**
+- 📄 **[Phụ lục I - Mẫu 11: NHÀ THẦU THẨM TRA](./templates/phu_luc_i/mau_11_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu 12: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_i/mau_12_v_v_thong_bao_ket_qua_tham_dinh_thiet_ke.md)**
+- 📄 **[Phụ lục I - Mẫu 13: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_13_quyet_dinh_phe_duyet_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu 14: MẪU DẤU THẨM ĐỊNH, THẨM TRA, PHÊ DUYỆT THIẾT KẾ XÂY DỰNG](./templates/phu_luc_i/mau_14_mau_dau_tham_dinh_tham_tra_phe_duyet_thiet.md)**
+- 📄 **[Phụ lục I - Mẫu 15: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_15_phieu_thong_bao_bo_sung_hoan_thien_ho_so.md)**
+- 📄 **[Phụ lục I - Mẫu 16: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_16_phieu_thong_bao_tam_dung_tham_dinh.md)**
+- 📄 **[Phụ lục I - Mẫu 17: CƠ QUAN QUYẾT ĐỊNH](./templates/phu_luc_i/mau_17_quyet_dinh_ban_hanh_lenh_xay_dung_cong.md)**
+- 📄 **[Phụ lục II - Mẫu 01: ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP XÂY DỰNG MỚI](./templates/phu_luc_ii/mau_01_don_de_nghi_cap_giay_phep_xay_dung_moi.md)**
+- 📄 **[Phụ lục II - Mẫu 02: ĐƠN ĐỀ NGHỊ ĐIỀU CHỈNH/GIA HẠN/](./templates/phu_luc_ii/mau_02_don_de_nghi_dieu_chinh_gia_han.md)**
+- 📄 **[Phụ lục II - Mẫu 03: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_03_giay_phep_xay_dung_moi_giay_phep_xay_dung.md)**
+- 📄 **[Phụ lục II - Mẫu 04: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_04_giay_phep_sua_chua_cai_tao_di_doi_giay.md)**
+- 📄 **[Phụ lục II - Mẫu 05: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_05_giay_phep_xay_dung_co_thoi_han.md)**
+- 📄 **[Phụ lục II - Mẫu 06: MẪU DẤU CỦA CƠ QUAN THỰC HIỆN CẤP GIẤY PHÉP XÂY DỰNG](./templates/phu_luc_ii/mau_06_mau_dau_cua_co_quan_thuc_hien_cap_giay.md)**
 - 📄 **[Phụ lục III: PHÂN LOẠI DỰ ÁN ĐẦU TƯ XÂY DỰNG THEO CÔNG NĂNG PHỤC VỤ VÀ TÍNH CHẤT CHUYÊN NGÀNH CỦA CÔNG TRÌNH](./annexes/phu_luc_iii_phan_loai_du_an_theo_cong_nang.md)**
 - 📊 **[bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong](./tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv)**

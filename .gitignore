@@ -71,6 +71,7 @@ legal_docs/**/*.zip
 legal_docs/**/*.rar
 
 # Caches and Scratch
+.md/cache/
 .md/cache/formula_vision/
 .md/cache/vision/
 .md/data/chrome_vip_profile/

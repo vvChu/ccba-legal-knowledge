@@ -1,31 +1,91 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_5065_1990",
   "total_tables": 3,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Các hạng buồng ngủ và diện tích",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Các hạng buồng ngủ và diện tích",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 5,
+      "headers": [
+        "Hạng buồng ngủ của khách sạn",
+        "Số phòng trong buồng",
+        "Số giường trong buồng",
+        "Diện tích ($m^{2}$) — Buồng ngủ",
+        "Diện tích ($m^{2}$) — Khu vệ sinh"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-3-6"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2",
+      "title_source": "caption",
+      "rows_count": 34,
+      "columns_count": 5,
+      "headers": [
+        "Tên các bộ phận",
+        "Khách sạn có quy mô — 150 giường",
+        "Khách sạn có quy mô — 300 giường",
+        "Khách sạn có quy mô — 500 giường",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 2,
+      "pdf_page_end": 3,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-3-9"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "Tên các bộ phận",
+        "Khách sạn có quy mô — Dưới 150 giường",
+        "Khách sạn có quy mô — Dưới 300 giường",
+        "Khách sạn có quy mô — Dưới 500 giường",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 3,
+      "pdf_page_end": 7,
+      "referenced_by_clauses": [
+        "bang-bang-03"
+      ]
     }
   ]
 }

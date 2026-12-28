@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_08_2021_tt_bxd",
+  "total_templates": 2,
+  "templates": [
+    {
+      "template_id": "phu_luc_i",
+      "code": "phu_luc_i",
+      "title": "ĐỊNH MỨC CHI PHÍ LẬP QUY CHẾ QUẢN LÝ KIẾN TRÚC (Kèm theo Thông tư số: 08/2021/TT-BXD ngày 02 tháng 8 năm 2021 của Bộ Xây dựng)",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_i.md",
+      "sha256": "4f183ed62ed297b82b25e31e180c5c712c7a2fa855b32524a4c22dc9451cc194",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_ii",
+      "code": "phu_luc_ii",
+      "title": "HƯỚNG DẪN LẬP DỰ TOÁN CHI PHÍ (Kèm theo Thông tư số: 08/2021/TT-BXD ngày 02 tháng 8 năm 2021 của Bộ Xây dựng)",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_ii.md",
+      "sha256": "bb8b1cfd9126efd26d31468d626c1dc7c23c877cd218b6560eb79b58742637ef",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

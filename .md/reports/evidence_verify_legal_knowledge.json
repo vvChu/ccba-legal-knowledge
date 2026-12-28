@@ -1,17 +1,31 @@
 {
   "schema_version": "1.0",
-  "timestamp": "2026-11-05T07:53:18.866162+00:00",
-  "mode": "cleanliness",
+  "timestamp": "2026-12-28T06:15:31.344282+00:00",
+  "mode": "smoke",
   "bundle": null,
   "overall_status": "PASSED",
   "overall_exit_code": 0,
-  "total_duration_seconds": 0.162,
+  "total_duration_seconds": 12.003,
   "executed_steps": [
     {
       "label": "Spoke Cleanliness Check",
-      "command": "/home/vvc/ccba/ccba-legal-knowledge/.venv/bin/python /home/vvc/ccba/ccba-legal-knowledge/scripts/_guardrails/check_spoke_cleanliness.py",
+      "command": "/home/vvc/ccba/ccba-agent-platform/.venv/bin/python /home/vvc/ccba/ccba-legal-knowledge/scripts/_guardrails/check_spoke_cleanliness.py",
       "exit_code": 0,
-      "duration_seconds": 0.162,
+      "duration_seconds": 0.168,
+      "status": "PASSED"
+    },
+    {
+      "label": "Spoke Unit Test Suite",
+      "command": "/home/vvc/ccba/ccba-agent-platform/.venv/bin/python -m pytest /home/vvc/ccba/ccba-legal-knowledge/tests/unit -q",
+      "exit_code": 0,
+      "duration_seconds": 0.596,
+      "status": "PASSED"
+    },
+    {
+      "label": "Smoke Validation (Skip PDF Vault)",
+      "command": "/home/vvc/ccba/ccba-agent-platform/.venv/bin/python /home/vvc/ccba/ccba-legal-knowledge/scripts/validate_legal_spoke.py --skip-pdf-vault",
+      "exit_code": 0,
+      "duration_seconds": 11.238,
       "status": "PASSED"
     }
   ],

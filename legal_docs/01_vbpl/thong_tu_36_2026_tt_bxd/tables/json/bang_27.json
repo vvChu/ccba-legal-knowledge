@@ -1,43 +1,102 @@
 {
   "table_id": "bang_27",
-  "title": "Bảng 27",
-  "rows_count": 7,
-  "columns_count": 3,
+  "table_number": "27",
+  "title": "Bảng 27 (PHỤ LỤC III)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 13,
+  "columns_count": 5,
   "headers": [
-    "STTSTTSTT",
-    "Loại công trìnhLoại công trìnhLoại công trình",
-    "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước"
+    "STT",
+    "NỘI DUNG CHI PHÍ",
+    "CÁCH TÍNH",
+    "GIÁ TRỊ",
+    "KÝ HIỆU"
   ],
   "records": [
     {
-      "STTSTTSTT": "111",
-      "Loại công trìnhLoại công trìnhLoại công trình": "Công trình dân dụngCông trình dân dụngCông trình dân dụng",
-      "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước": "5,55,55,5"
+      "STT": "I",
+      "NỘI DUNG CHI PHÍ": "Chi phí trực tiếp",
+      "CÁCH TÍNH": "VL + NC + M",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "T"
     },
     {
-      "STTSTTSTT": "222",
-      "Loại công trìnhLoại công trìnhLoại công trình": "Công trình công nghiệpCông trình công nghiệpCông trình công nghiệp",
-      "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước": "6,06,06,0"
+      "STT": "1",
+      "NỘI DUNG CHI PHÍ": "Chi phí vật liệu",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "VL"
     },
     {
-      "STTSTTSTT": "333",
-      "Loại công trìnhLoại công trìnhLoại công trình": "Công trình giao thôngCông trình giao thôngCông trình giao thông",
-      "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước": "6,06,06,0"
+      "STT": "2",
+      "NỘI DUNG CHI PHÍ": "Chi phí nhân công",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "NC"
     },
     {
-      "STTSTTSTT": "444",
-      "Loại công trìnhLoại công trìnhLoại công trình": "Công trình nông nghiệp và môi trườngCông trình nông nghiệp và môi trườngCông trình nông nghiệp và môi trường",
-      "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước": "5,55,55,5"
+      "STT": "3",
+      "NỘI DUNG CHI PHÍ": "Chi phí máy và thiết bị thi công",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "M"
     },
     {
-      "STTSTTSTT": "555",
-      "Loại công trìnhLoại công trìnhLoại công trình": "Công trình hạ tầng kỹ thuậtCông trình hạ tầng kỹ thuậtCông trình hạ tầng kỹ thuật",
-      "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước": "5,55,55,5"
+      "STT": "II",
+      "NỘI DUNG CHI PHÍ": "Chi phí gián tiếp",
+      "CÁCH TÍNH": "C + TT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GT"
     },
     {
-      "STTSTTSTT": "666",
-      "Loại công trìnhLoại công trìnhLoại công trình": "Dự toán lắp đặt thiết bị công nghệ trong các công trình xây dựng; xây lắp đường dây tải điện và trạm biến áp; thí nghiệm hiệu chỉnh điện đường dây và trạm biến áp.Dự toán lắp đặt thiết bị công nghệ trong các công trình xây dựng; xây lắp đường dây tải điện và trạm biến áp; thí nghiệm hiệu chỉnh điện đường dây và trạm biến áp.Dự toán lắp đặt thiết bị công nghệ trong các công trình xây dựng; xây lắp đường dây tải điện và trạm biến áp; thí nghiệm hiệu chỉnh điện đường dây và trạm biến áp.",
-      "Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước": "6,06,06,0"
+      "STT": "1",
+      "NỘI DUNG CHI PHÍ": "Chi phí chung",
+      "CÁCH TÍNH": "T x Tỷ lệ\n(NC x Tỷ lệ)",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "C"
+    },
+    {
+      "STT": "2",
+      "NỘI DUNG CHI PHÍ": "Chi phí một số công việc không xác định được khối lượng từ thiết kế",
+      "CÁCH TÍNH": "T x Tỷ lệ",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "TT"
+    },
+    {
+      "STT": "III",
+      "NỘI DUNG CHI PHÍ": "Thu nhập chịu thuế tính trước",
+      "CÁCH TÍNH": "(T + GT) x Tỷ lệ",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "TL"
+    },
+    {
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng trước thuế",
+      "CÁCH TÍNH": "(T + GT + TL)",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GXDTT"
+    },
+    {
+      "STT": "IV",
+      "NỘI DUNG CHI PHÍ": "Thuế giá trị gia tăng",
+      "CÁCH TÍNH": "GXDTT x TGTGT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GTGT"
+    },
+    {
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "CHI PHÍ XÂY DỰNG SAU THUẾ",
+      "CÁCH TÍNH": "GXDTT + GTGT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": ""
+    },
+    {
+      "STT": "V",
+      "NỘI DUNG CHI PHÍ": "Chi phí nhà tạm để ở và điều hành thi công",
+      "CÁCH TÍNH": "GXDTT x Tỷ lệ x TGTGT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "LT"
     }
   ],
   "footnotes": []

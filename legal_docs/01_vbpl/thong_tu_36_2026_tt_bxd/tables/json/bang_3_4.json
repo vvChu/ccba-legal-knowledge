@@ -1,0 +1,52 @@
+{
+  "table_id": "bang_3_4",
+  "table_number": "3.4",
+  "title": "Bảng 3.4: ĐỊNH MỨC CHI PHÍ CHUNG TÍNH TRÊN CHI PHÍ NHÂN CÔNG",
+  "title_source": "caption",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 5,
+  "columns_count": 6,
+  "headers": [
+    "STT",
+    "Nội dung",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤ 15",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤50",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100",
+    "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100"
+  ],
+  "records": [
+    {
+      "STT": "[1]",
+      "Nội dung": "[2]",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤ 15": "[3]",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤50": "[4]",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100": "[5]",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100": "[6]"
+    },
+    {
+      "STT": "1",
+      "Nội dung": "Bảo dưỡng đường bộ, đường sắt, hệ thống báo hiệu hàng hải",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤ 15": "66",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤50": "63",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100": "60",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100": "56"
+    },
+    {
+      "STT": "2",
+      "Nội dung": "Công trình nông nghiệp và môi trường thực hiện hoàn toàn bằng thủ công",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤ 15": "51",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤50": "48",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100": "45",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100": "42"
+    },
+    {
+      "STT": "3",
+      "Nội dung": "Lắp đặt thiết bị công nghệ trong các công trình xây dựng; xây lắp đường dây tải điện và trạm biến áp; thí nghiệm hiệu chỉnh điện đường dây và trạm biến áp.",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤ 15": "65",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤50": "62",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100": "59",
+      "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100": "55"
+    }
+  ],
+  "footnotes": []
+}

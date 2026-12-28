@@ -19,10 +19,10 @@ legal_basis:
 replaces:
 - 08/2014/NĐ-CP
 - 70/2018/NĐ-CP
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-11-23T09:19:10.015776+00:00'
+extracted_at: '2026-12-28T05:44:41.347033+00:00'
 issued_by: Chính phủ
 issued_date: '2025-10-14'
 published_date: ''
@@ -31,6 +31,7 @@ source_assets:
     sha256: cab99dad7ec00774636da92d862306c17b8726c3ef84395ca0d1c2f787cb32f4
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_267_2025_nd_cp/nghi_dinh_267_2025_nd_cp.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 8744720a4253c6c7c60f98edf97a2abc3141a1097d66f0ca78d5679f51364848
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_267_2025_nd_cp/nghi_dinh_267_2025_nd_cp.docx
@@ -45,3 +46,5 @@ relations:
   - 70/2018/NĐ-CP
   related_statutes:
   - thong_tu_20_2026_tt_bkhcn
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

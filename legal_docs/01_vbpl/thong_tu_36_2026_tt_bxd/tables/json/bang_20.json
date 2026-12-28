@@ -1,11 +1,14 @@
 {
   "table_id": "bang_20",
-  "title": "Bảng 20",
+  "table_number": "20",
+  "title": "Bảng 20 (PHỤ LỤC III)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "NGƯỜI LẬP (Ký, họ tên)NGƯỜI LẬP NGƯỜI LẬP(Ký, họ tên)(Ký, họ tên)",
-    "NGƯỜI CHỦ TRÌ (Ký, họ tên)NGƯỜI CHỦ TRÌ NGƯỜI CHỦ TRÌ(Ký, họ tên)(Ký, họ tên)"
+    "NGƯỜI LẬP\n(Ký, họ tên)",
+    "NGƯỜI CHỦ TRÌ\n(Ký, họ tên)"
   ],
   "records": [],
   "footnotes": []

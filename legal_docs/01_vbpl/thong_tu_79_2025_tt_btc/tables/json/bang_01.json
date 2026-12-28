@@ -1,23 +1,26 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (MỤC LỤC)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 3,
   "columns_count": 3,
   "headers": [
     "col_1",
     "col_2",
-    "TrangTrangTrang"
+    "Trang"
   ],
   "records": [
     {
-      "col_1": "VĂN BẢN QUY PHẠM PHÁP LUẬTVĂN BẢN QUY PHẠM PHÁP LUẬTVĂN BẢN QUY PHẠM PHÁP LUẬTBỘ TÀI CHÍNHBỘ TÀI CHÍNHBỘ TÀI CHÍNH",
-      "col_2": "VĂN BẢN QUY PHẠM PHÁP LUẬTVĂN BẢN QUY PHẠM PHÁP LUẬTVĂN BẢN QUY PHẠM PHÁP LUẬTBỘ TÀI CHÍNHBỘ TÀI CHÍNHBỘ TÀI CHÍNH",
-      "TrangTrangTrang": "VĂN BẢN QUY PHẠM PHÁP LUẬTVĂN BẢN QUY PHẠM PHÁP LUẬTVĂN BẢN QUY PHẠM PHÁP LUẬTBỘ TÀI CHÍNHBỘ TÀI CHÍNHBỘ TÀI CHÍNH"
+      "col_1": "VĂN BẢN QUY PHẠM PHÁP LUẬT\nBỘ TÀI CHÍNH",
+      "col_2": "VĂN BẢN QUY PHẠM PHÁP LUẬT\nBỘ TÀI CHÍNH",
+      "Trang": "VĂN BẢN QUY PHẠM PHÁP LUẬT\nBỘ TÀI CHÍNH"
     },
     {
-      "col_1": "04-8-2025 -04-8-2025 -04-8-2025 -",
-      "col_2": "Thông tư số 79/2025/TT-BTC hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia.Thông tư số 79/2025/TT-BTC hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và Thông tư số 79/2025/TT-BTC hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia.mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia.(Đăng từ Công báo số 1127 + 1128 đến số 1231 + 1232)(Đăng từ Công báo số 1127 + 1128 đến số 1231 + 1232)(Đăng từ Công báo số 1127 + 1128 đến số 1231 + 1232)",
-      "TrangTrangTrang": "222"
+      "col_1": "04-8-2025 -",
+      "col_2": "Thông tư số 79/2025/TT-BTC hướng dẫn việc cung cấp, đăng tải thông tin về đấu thầu và mẫu hồ sơ đấu thầu trên Hệ thống mạng đấu thầu quốc gia.\n(Đăng từ Công báo số 1127 + 1128 đến số 1231 + 1232)",
+      "Trang": "2"
     }
   ],
   "footnotes": []

@@ -1,9 +1,8 @@
-# Phụ lục 1: CHƯƠNG TRÌNH KHUNG ĐÀO TẠO, BỒI DƯỠNG NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU
+# Biểu mẫu: CHƯƠNG TRÌNH KHUNG ĐÀO TẠO, BỒI DƯỠNG NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU
 
 > [!NOTE]
 > **Văn bản ban hành:** thong_tu_02_2024_tt_bkhdt
 > **Phụ lục:** Phụ lục số 1
-
 ---
 
 __PHỤ LỤC 1__

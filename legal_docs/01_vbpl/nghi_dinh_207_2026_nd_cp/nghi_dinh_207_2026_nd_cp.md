@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 207/2026/NĐ-CP về Quản lý chất lượng, thi công & bảo trì công trình
 description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng
@@ -21,8 +21,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_207_2026_nd_cp.pdf
-  sha256: aaedee18527d73ee0f3802dd447f42dd7044c82b06c532dd3c2317aacb78ced5
+  sha256: 06d622660e8bb486109e8f1e17ca881cad3b40826952edc12b15ddc775bd8fbb
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by
@@ -1969,16 +1970,16 @@ b) Trong quá trình cơ quan chuyên môn về xây dựng thuộc bộ quản 
 > [!TIP]
 > Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG](./templates/phu_luc_i_phân_loại_công_trình_theo_công_năng_sử_d.md)**
-- 📄 **[Phụ lục II: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_ii_kèm_theo_nghị_định_số_207_2026_nđ_cp_ngà.md)**
-- 📄 **[Phụ lục III: BIỆN PHÁP BẢO ĐẢM AN TOÀN TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH](./templates/phu_luc_iii_biện_pháp_bảo_đảm_an_toàn_trong_thi_công.md)**
-- 📄 **[Phụ lục IV: BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH](./templates/phu_luc_iv_báo_cáo_về_công_tác_giám_sát_thi_công_xâ.md)**
-- 📄 **[Phụ lục V: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_v_kèm_theo_nghị_định_số_207_2026_nđ_cp_ngà.md)**
-- 📄 **[Phụ lục VI: BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_vi_báo_cáo_hoàn_thành_thi_công_xây_dựng_hạn.md)**
-- 📄 **[Phụ lục VII: DANH MỤC HỒ SƠ HOÀN THÀNH CÔNG TRÌNH](./templates/phu_luc_vii_danh_mục_hồ_sơ_hoàn_thành_công_trình.md)**
-- 📄 **[Phụ lục VIII: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_viii_kèm_theo_nghị_định_số_207_2026_nđ_cp_ngà.md)**
-- 📄 **[Phụ lục X: DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_x_danh_mục_hồ_sơ_phục_vụ_quản_lý_sử_dụng_c.md)**
-- 📄 **[Phụ lục XI: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_xi_kèm_theo_nghị_định_số_207_2026_nđ_cp_ngà.md)**
+- 📄 **[Phụ lục I: PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG](./templates/phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung.md)**
+- 📄 **[Phụ lục II: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_ii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
+- 📄 **[Phụ lục III: BIỆN PHÁP BẢO ĐẢM AN TOÀN TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH](./templates/phu_luc_iii_bien_phap_bao_dam_an_toan_trong_thi_cong.md)**
+- 📄 **[Phụ lục IV: BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH](./templates/phu_luc_iv_bao_cao_ve_cong_tac_giam_sat_thi_cong_xay.md)**
+- 📄 **[Phụ lục V: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_v_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
+- 📄 **[Phụ lục VI: BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_vi_bao_cao_hoan_thanh_thi_cong_xay_dung_hang.md)**
+- 📄 **[Phụ lục VII: DANH MỤC HỒ SƠ HOÀN THÀNH CÔNG TRÌNH](./templates/phu_luc_vii_danh_muc_ho_so_hoan_thanh_cong_trinh.md)**
+- 📄 **[Phụ lục VIII: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_viii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
+- 📄 **[Phụ lục X: DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_x_danh_muc_ho_so_phuc_vu_quan_ly_su_dung.md)**
+- 📄 **[Phụ lục XI: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_xi_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
 - 📊 **[bang_03](./tables/csv/bang_03.csv)**
 - 📊 **[bang_04](./tables/csv/bang_04.csv)**
 - 📊 **[bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong](./tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv)**
