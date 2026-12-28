@@ -1,40 +1,138 @@
 {
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_5738_2021",
   "total_tables": 5,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 1 - Quy định lắp đặt đầu báo cháy khói kiểu điểm",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 4,
+      "headers": [
+        "Độ cao của khu vực bảo vệ (m)",
+        "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)",
+        "Khoảng cách tối đa (m)",
+        "Khoảng cách tối đa (m)"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-6-11",
+        "muc-6-13",
+        "muc-6-6"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 2 - Quy định lắp đặt đầu báo cháy nhiệt kiểu điểm",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Độ cao của khu vực bảo vệ (m)",
+        "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)",
+        "Khoảng cách tối đa (m)",
+        "Khoảng cách tối đa (m)"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 8,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-6-11",
+        "muc-6-15-1"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 3 - Quy định lắp đặt đầu báo cháy khói kiểu hút",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Độ nhạy của đầu báo cháy khói kiểu hút",
+        "Chiều cao tối đa khu vực bảo vệ (m)",
+        "Bán kính bảo vệ của 1 lỗ hút (m)"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 13,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-6-11",
+        "muc-6-17-3",
+        "muc-6-17-4"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng A.1 - Chọn đầu báo cháy tự động theo tính chất các cơ sở được trang bị",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
+      "title_source": "caption",
+      "rows_count": 24,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "Tính chất cơ sở được trang bị",
+        "Thiết bị báo cháy"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_b_1",
+      "file_stem": "bang_b_1",
       "table_number": "B.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng B.1 - Vị trí lắp đặt nút ấn báo cháy tùy thuộc vào mục đích của các tòa nhà và các vị trí",
-      "csv_file": "tables/csv/bang_b_1.csv",
-      "json_file": "tables/json/bang_b_1.json"
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Các vị trí",
+        "Nơi lắp đặt"
+      ],
+      "csv_path": "tables/csv/bang_b_1.csv",
+      "json_path": "tables/json/bang_b_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

@@ -13,10 +13,10 @@ pdf_sha256: 63aa6bbd0dc83685aa34b49c70169f25e8555138adf72e7bd02b3f7171fad8e0
 pdf_status: verified
 legal_basis: []
 replaces: []
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-03T11:06:33.317949+00:00'
+extracted_at: '2026-12-28T05:46:52.890386+00:00'
 published_date: '2022-10-01'
 raw_scan_pdf: legal_docs/03_tcvn/tccs_39_2022_tcdbvn/sources/tccs_39_2022_tcdbvn_raw_scan.pdf
 raw_scan_pdf_sha256: ea81fb023412de5cd7276ba0d82db979f7c671a8e30829f564840e91089df772
@@ -32,7 +32,9 @@ source_assets:
     sha256: 63aa6bbd0dc83685aa34b49c70169f25e8555138adf72e7bd02b3f7171fad8e0
     vault_path: CCBA_Legal_Vault/03_tcvn/tccs_39_2022_tcdbvn/tccs_39_2022_tcdbvn.pdf
     status: verified
+    origin: docx_vector_rendered
   docx:
     sha256: cb8a2eb536d4c076d91c86536e21c01f35983aa1fe6646135882fb36c4a9901e
     vault_path: CCBA_Legal_Vault/03_tcvn/tccs_39_2022_tcdbvn/tccs_39_2022_tcdbvn.docx
     status: verified
+okf_version: '2.5'

@@ -1,9 +1,8 @@
-# Phụ lục I: PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG
+# Biểu mẫu: PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số I
-
 ---
 
 __PHỤ LỤC I__

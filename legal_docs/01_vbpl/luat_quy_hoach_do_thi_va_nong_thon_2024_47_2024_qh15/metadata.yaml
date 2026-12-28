@@ -17,7 +17,7 @@ source_assets:
     sha256: 15706e80c1dcb2429338f0bffdc248bb0abebd28e9df7c980efc8f55eaab91a1
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15.pdf
     status: verified
-    origin: official_gazette_vector
+    origin: born_digital_signed_pdf
   docx:
     sha256: a58cc2bdd323cb287bce5967ae3c0a452679a8fb29a9347cf2dd7bd4ef052bd6
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15/luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15.docx
@@ -26,7 +26,8 @@ source_url: https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Luat-Quy-hoach-do
 replaces: Luật Quy hoạch đô thị 30/2009/QH12
 relations:
   replaces: 30/2009/QH12
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-26T22:08:00+07:00'
-pdf_origin: official_gazette_vector
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:44:14.754230+00:00'
+pdf_origin: born_digital_signed_pdf
+okf_version: '2.5'

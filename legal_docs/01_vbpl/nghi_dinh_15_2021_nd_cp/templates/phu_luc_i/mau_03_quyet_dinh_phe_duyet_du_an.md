@@ -1,9 +1,8 @@
-# Phụ lục I — Mẫu số 03: QUYẾT ĐỊNH PHÊ DUYỆT DỰ ÁN
+# Phụ lục I — Mẫu số 03: QUYẾT ĐỊNH Phê duyệt dự án (tên dự án.....) (CƠ QUAN PHÊ DUYỆT)
 
 > [!NOTE]
 > **Văn bản ban hành:** 15/2021/NĐ-CP
 > **Biểu mẫu:** Mẫu số 03 thuộc Phụ lục I
-
 ---
 
 __Mẫu số 03__

@@ -1,23 +1,59 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_18_2021_bxd",
   "total_tables": 2,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Giới hạn vùng nguy hiểm từ nguy cơ các vật rơi",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Giới hạn vùng nguy hiểm từ nguy cơ các vật rơi",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 3,
+      "headers": [
+        "Độ cao có thể rơi các vật (m)",
+        "Giới hạn vùng nguy hiểm - Kích thước tối thiểu (m) — Đối với công trình đang xây dựng hoặc công trình hiện hữu (tính từ đường chu vi ngoài hoặc các hệ thống bao che)",
+        "Giới hạn vùng nguy hiểm - Kích thước tối thiểu (m) — Khu vực di chuyển, nâng, hạ tải (tính từ đường chu vi ngoài của hình chiếu bằng theo kích thước lớn nhất của vật nâng)"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 20,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": [
+        "bang-bang-01"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Giới hạn vùng nguy hiểm khi thử nghiệm đường ống có áp suất",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Giới hạn vùng nguy hiểm khi thử nghiệm đường ống có áp suất",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 3,
+      "headers": [
+        "Loại đường ống và áp suất thử nghiệm",
+        "Đường kính ống (mm)",
+        "Bán kính vùng nguy hiểm nhỏ nhất tính từ mép ngoài ống (m)"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 21,
+      "pdf_page_end": 154,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "bang-bang-02"
+      ]
     }
   ]
 }

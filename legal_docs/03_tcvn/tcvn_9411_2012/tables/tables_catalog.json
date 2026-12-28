@@ -1,31 +1,88 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9411_2012",
   "total_tables": 3,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Kích thước vạt góc tính từ điểm giao nhau với các lộ giới",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Kích thước vạt góc tính từ điểm giao nhau với các lộ giới",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Góc cắt giao nhau với lộ giới",
+        "Kích thước vạt góc"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "hinh-1"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Độ vươn tối đa của ban công",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Độ vươn tối đa của ban công",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Chiều rộng lộ giới",
+        "Độ vươn ra tối đa"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "hinh-5"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Giới hạn tiện nghi vi khí hậu bên trong nhà ở",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Giới hạn tiện nghi vi khí hậu bên trong nhà ở",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 7,
+      "headers": [
+        "Các thời kỳ trong năm",
+        "Nhiệt độ không khí $^{0}$C — Tiện nghi",
+        "Nhiệt độ không khí $^{0}$C — Giới hạn cho phép",
+        "Độ ẩm tương đối % — Tiện nghi",
+        "Độ ẩm tương đối % — Giới hạn cho phép",
+        "Tốc độ chuyển động của không khí m/s — Tiện nghi",
+        "Tốc độ chuyển động của không khí m/s — Giới hạn cho phép"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-7"
+      ]
     }
   ]
 }

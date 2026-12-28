@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định 105/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ
-description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng CCBA.
+title: Nghị định 105/2025/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành
+  Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ
+description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng
+  CCBA.
 tags:
 - an_toan_chay
 - nghi_dinh
@@ -23,6 +25,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_105_2025_nd_cp.pdf
   sha256: 6808c77f7438e0a15d7fc688726be181f476d958cf5f907ebc184afc0dc87262
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Phong-chay-chua-chay-va-cuu-nan-cuu-ho-2024-55-2024-QH15-621347
   relation_type: guided_by

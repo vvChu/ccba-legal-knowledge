@@ -1,23 +1,62 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_6379_2024",
   "total_tables": 2,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Thông số và kích thước cơ bản của trụ nước chữa cháy",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Thông số và kích thước cơ bản của trụ nước chữa cháy",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 3,
+      "headers": [
+        "Tên thông số",
+        "Trụ nổi",
+        "Trụ ngầm"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 2,
+      "pdf_page_end": 4,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-4",
+        "muc-5-4"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Cơ tính cơ bản của hợp kim đồng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Cơ tính cơ bản của hợp kim đồng",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Độ bền kéo, σ_k, kG/mm²",
+        "Độ giãn dài tương đối, δ, %",
+        "Độ cứng HB, kG/mm²"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 4,
+      "pdf_page_end": 6,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-5-13",
+        "muc-5-16"
+      ]
     }
   ]
 }

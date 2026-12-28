@@ -1,15 +1,15 @@
 ---
-title: "Mẫu số 07 - Báo cáo kết quả thẩm định dự toán xây dựng công trình của Chủ đầu tư / cơ quan chuyên môn trực thuộc người quyết định đầu tư"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 07"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 07 - Báo cáo kết quả thẩm định dự toán xây dựng công trình của Chủ đầu
+  tư / cơ quan chuyên môn trực thuộc người quyết định đầu tư
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 07
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# MẪU SỐ 07 - BÁO CÁO KẾT QUẢ THẨM ĐỊNH DỰ TOÁN XÂY DỰNG CÔNG TRÌNH CỦA CHỦ ĐẦU TƯ / CƠ QUAN CHUYÊN MÔN TRỰC THUỘC NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ
+# Mẫu số 07 — Báo cáo kết quả thẩm định dự toán xây dựng công trình của Chủ đầu tư / cơ quan chuyên môn trực thuộc người quyết định đầu tư
 *(Kèm theo Phụ lục VIII Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

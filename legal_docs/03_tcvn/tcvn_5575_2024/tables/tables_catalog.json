@@ -1,887 +1,3165 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
-  "total_tables": 110,
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_5575_2024",
+  "total_tables": 107,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Hệ số điều kiện làm việc $\\gamma_{c}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Hệ số điều kiện làm việc $\\gamma_{c}$",
+      "title_source": "caption",
+      "rows_count": 19,
+      "columns_count": 2,
+      "headers": [
+        "Cấu kiện kết cấu",
+        "Giá trị $\\gamma_{c}$"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 12,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "formula-188",
+        "formula-i_23",
+        "muc-14-3-4",
+        "muc-18-3-2",
+        "muc-4-3-2"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Cường độ tính toán của thép cán, thép uốn định hình và thép ống",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Cường độ tính toán của thép cán, thép uốn định hình và thép ống",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Trạng thái ứng suất",
+        "Công thức tính các cường độ tính toán"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "bang-bang-b-13",
+        "muc-6-1"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Hệ số độ tin cậy của thép cán, thép uốn định hình và thép ống",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Hệ số độ tin cậy của thép cán, thép uốn định hình và thép ống",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Điều kiện kiểm soát",
+        "Giá trị $\\gamma_{m}$"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-6-1"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Cường độ tính toán của liên kết hàn",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Cường độ tính toán của liên kết hàn",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 4,
+      "headers": [
+        "Dạng liên kết",
+        "Trạng thái ứng suất",
+        "Đặc điểm của cường độ tính toán",
+        "Cường độ tính toán của liên kết hàn"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "bang-bang-c-1",
+        "muc-6-3"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Cường độ tính toán của liên kết một bu lông",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Cường độ tính toán của liên kết một bu lông",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 8,
+      "headers": [
+        "Trạng thái làm việc",
+        "Ký hiệu",
+        "Cường độ tính toán — chịu cắt và kéo của bu lông có cấp độ bền — 5.6",
+        "Cường độ tính toán — chịu cắt và kéo của bu lông có cấp độ bền — 5.8",
+        "Cường độ tính toán — chịu cắt và kéo của bu lông có cấp độ bền — 8.8",
+        "Cường độ tính toán — chịu cắt và kéo của bu lông có cấp độ bền — 10.9",
+        "Cường độ tính toán — chịu cắt và kéo của bu lông có cấp độ bền — 12.9",
+        "Cường độ tính toán — chịu ép mặt của các cấu kiện được liên kết"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "bang-bang-c-4",
+        "bang-bang-c-5",
+        "muc-6-4"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6 - Các hệ số $\\alpha_{1}$, $\\alpha_{2}$ và β",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6 - Các hệ số $\\alpha_{1}$, $\\alpha_{2}$ và β",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 7,
+      "headers": [
+        "Hệ số",
+        "Giá trị $\\alpha_{1}$, $\\alpha_{2}$, β — khi dùng một bu lông và khoảng cách a bằng — 1,35d 1)",
+        "Giá trị $\\alpha_{1}$, $\\alpha_{2}$, β — khi dùng một bu lông và khoảng cách a bằng — 1,5d",
+        "Giá trị $\\alpha_{1}$, $\\alpha_{2}$, β — khi dùng một bu lông và khoảng cách a bằng — 2d",
+        "Giá trị $\\alpha_{1}$, $\\alpha_{2}$, β — khi a ≥ 1,5d và s ≥ 2d với số bu lông trong một hàng bằng — 2",
+        "Giá trị $\\alpha_{1}$, $\\alpha_{2}$, β — khi a ≥ 1,5d và s ≥ 2d với số bu lông trong một hàng bằng — 3",
+        "Giá trị $\\alpha_{1}$, $\\alpha_{2}$, β — khi a ≥ 1,5d và s ≥ 2d với số bu lông trong một hàng bằng — 4"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "formula-5"
+      ]
     },
     {
       "table_id": "bang_07",
+      "file_stem": "bang_07",
       "table_number": "7",
-      "title": "Bảng 7 - Các hệ số α và β",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_07.csv",
-      "json_file": "tables/json/bang_07.json"
+      "title": "Bảng 7 - Các hệ số α và β",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Ký hiệu",
+        "Hình dạng",
+        "Giá trị",
+        "Giá trị"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 19,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": [
+        "bang-bang-07",
+        "formula-8",
+        "muc-18-3-16",
+        "muc-8-4-5"
+      ]
     },
     {
       "table_id": "bang_08",
+      "file_stem": "bang_08",
       "table_number": "8",
-      "title": "Bảng 8 - Độ mảnh quy đổi của cấu kiện tiết diện rỗng $\\lambda_{ef}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_08.csv",
-      "json_file": "tables/json/bang_08.json"
+      "title": "Bảng 8 - Độ mảnh quy đổi của cấu kiện tiết diện rỗng $\\lambda_{ef}$",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 11,
+      "headers": [
+        "Tiết diện — Loại",
+        "Tiết diện — Sơ đồ",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 21,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "muc-16-10",
+        "muc-16-11",
+        "muc-16-5",
+        "muc-16-8",
+        "muc-16-9",
+        "muc-7-2-2-1",
+        "muc-7-2-2-2",
+        "muc-9-3-2",
+        "muc-9-3-3"
+      ]
     },
     {
       "table_id": "bang_09",
+      "file_stem": "bang_09",
       "table_number": "9",
-      "title": "Bảng 9 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén đúng tâm có tiết diện đặc $\\bar{\\lambda}_{uw}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_09.csv",
-      "json_file": "tables/json/bang_09.json"
+      "title": "Bảng 9 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén đúng tâm có tiết diện đặc $\\bar{\\lambda}_{uw}$",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 4,
+      "headers": [
+        "Tiết diện — $\\text{工字钢截面形式}$",
+        "Độ mảnh quy ước của cấu kiện, $\\bar{\\lambda}$ — ≤ 2,0 — > 2,0",
+        "Độ mảnh quy ước giới hạn của bản bụng, $\\bar{\\lambda}_{uw}$ — 1,30 + 0,15 $\\bar{\\lambda}^2$ — 1,20 + 0,35 $\\bar{\\lambda}$ ≤ 2,3",
+        "Độ mảnh quy ước giới hạn của bản bụng, $\\bar{\\lambda}_{uw}$ — (22) — (23)"
+      ],
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 24,
+      "pdf_page_end": 26,
+      "referenced_by_clauses": [
+        "bang-bang-09",
+        "muc-7-3-11",
+        "muc-7-3-2",
+        "muc-7-3-9"
+      ]
     },
     {
       "table_id": "bang_10",
+      "file_stem": "bang_10",
       "table_number": "10",
-      "title": "Bảng 10 - Độ mảnh quy ước giới hạn của phần vươn cánh cấu kiện chịu nén đúng tâm có tiết diện đặc $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_10.csv",
-      "json_file": "tables/json/bang_10.json"
+      "title": "Bảng 10 - Độ mảnh quy ước giới hạn của phần vươn cánh cấu kiện chịu nén đúng tâm có tiết diện đặc $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Tiết diện — $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
+        "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — 0,36 + 0,10$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,43 + 0,08$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,40 + 0,07$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
+        "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — (36) — (37) — (38)"
+      ],
+      "csv_path": "tables/csv/bang_10.csv",
+      "json_path": "tables/json/bang_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 26,
+      "pdf_page_end": 34,
+      "referenced_by_clauses": [
+        "bang-bang-10",
+        "muc-7-3-10",
+        "muc-7-3-8"
+      ]
     },
     {
       "table_id": "bang_11",
+      "file_stem": "bang_11",
       "table_number": "11",
-      "title": "Bảng 11 - Hệ số $c_{\\omega}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_11.csv",
-      "json_file": "tables/json/bang_11.json"
+      "title": "Bảng 11 - Hệ số $c_{\\omega}$",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 12,
+      "headers": [
+        "$\\frac{M_x}{c_x W_{xn,\\min} f_{yd} \\gamma_c}$",
+        "0",
+        "0,1",
+        "0,2",
+        "0,3",
+        "0,4",
+        "0,5",
+        "0,6",
+        "0,7",
+        "0,8",
+        "0,9",
+        "0,99"
+      ],
+      "csv_path": "tables/csv/bang_11.csv",
+      "json_path": "tables/json/bang_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-11",
+        "formula-52"
+      ]
     },
     {
       "table_id": "bang_12",
+      "file_stem": "bang_12",
       "table_number": "12",
-      "title": "Bảng 12 - Độ mảnh quy ước giới hạn của cánh chịu nén của dầm cán hoặc dầm hàn $\\overline{\\lambda}_{ub}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_12.csv",
-      "json_file": "tables/json/bang_12.json"
+      "title": "Bảng 12 - Độ mảnh quy ước giới hạn của cánh chịu nén của dầm cán hoặc dầm hàn $\\overline{\\lambda}_{ub}$",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Vị trí đặt tải trọng — 1. Ở cánh trên",
+        "Giá trị $\\overline{\\lambda}_{ub}$ — $0,35 + 0,0032\\frac{b}{t} + \\left(0,76 - 0,02\\frac{b}{t}\\right)\\frac{b}{h}$",
+        "Giá trị $\\overline{\\lambda}_{ub}$ — (70)"
+      ],
+      "csv_path": "tables/csv/bang_12.csv",
+      "json_path": "tables/json/bang_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 34,
+      "pdf_page_end": 39,
+      "referenced_by_clauses": [
+        "bang-bang-12",
+        "muc-8-4-4",
+        "muc-8-4-6"
+      ]
     },
     {
       "table_id": "bang_13",
+      "file_stem": "bang_13",
       "table_number": "13",
-      "title": "Bảng 13 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện đối xứng khi $\\sigma_{loc}$ = 0",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_13.csv",
-      "json_file": "tables/json/bang_13.json"
+      "title": "Bảng 13 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện đối xứng khi $\\sigma_{loc}$ = 0",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 8,
+      "headers": [
+        "Liên kết cánh với bụng dầm",
+        "Giá trị $c_{cr}$ khi δ bằng — ≤ 0,8",
+        "Giá trị $c_{cr}$ khi δ bằng — 1,0",
+        "Giá trị $c_{cr}$ khi δ bằng — 2,0",
+        "Giá trị $c_{cr}$ khi δ bằng — 4,0",
+        "Giá trị $c_{cr}$ khi δ bằng — 6,0",
+        "Giá trị $c_{cr}$ khi δ bằng — 10,0",
+        "Giá trị $c_{cr}$ khi δ bằng — ≥ 30,0"
+      ],
+      "csv_path": "tables/csv/bang_13.csv",
+      "json_path": "tables/json/bang_13.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-13",
+        "bang-bang-17",
+        "muc-8-5-4"
+      ]
     },
     {
       "table_id": "bang_14",
+      "file_stem": "bang_14",
       "table_number": "14",
-      "title": "Bảng 14 - Hệ số β",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_14.csv",
-      "json_file": "tables/json/bang_14.json"
+      "title": "Bảng 14 - Hệ số β",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Dầm",
+        "Điều kiện làm việc của cánh chịu nén",
+        "β"
+      ],
+      "csv_path": "tables/csv/bang_14.csv",
+      "json_path": "tables/json/bang_14.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-14",
+        "formula-83"
+      ]
     },
     {
       "table_id": "bang_15",
+      "file_stem": "bang_15",
       "table_number": "15",
-      "title": "Bảng 15 - Hệ số $c_{1}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_15.csv",
-      "json_file": "tables/json/bang_15.json"
+      "title": "Bảng 15 - Hệ số $c_{1}$",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 11,
+      "headers": [
+        "ρ",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,50",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,67",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,80",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,00",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,20",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,40",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,60",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,80",
+        "Giá trị $c_{1}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 2,00"
+      ],
+      "csv_path": "tables/csv/bang_15.csv",
+      "json_path": "tables/json/bang_15.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-15",
+        "formula-93",
+        "muc-8-5-5"
+      ]
     },
     {
       "table_id": "bang_16",
+      "file_stem": "bang_16",
       "table_number": "16",
-      "title": "Bảng 16 - Hệ số $c_{2}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_16.csv",
-      "json_file": "tables/json/bang_16.json"
+      "title": "Bảng 16 - Hệ số $c_{2}$",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 9,
+      "headers": [
+        "δ",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,67",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,80",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,00",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,20",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 1,40",
+        "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 1,60"
+      ],
+      "csv_path": "tables/csv/bang_16.csv",
+      "json_path": "tables/json/bang_16.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-16",
+        "formula-93",
+        "muc-8-5-5"
+      ]
     },
     {
       "table_id": "bang_17",
+      "file_stem": "bang_17",
       "table_number": "17",
-      "title": "Bảng 17 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện đối xứng khi $\\sigma_{loc}$ ≠ 0",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_17.csv",
-      "json_file": "tables/json/bang_17.json"
+      "title": "Bảng 17 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện đối xứng khi $\\sigma_{loc}$ ≠ 0",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 9,
+      "headers": [
+        "a/$h_{ef}$ hoặc a/(2$h_{c}$)",
+        "≤ 0,8",
+        "0,9",
+        "1,0",
+        "1,2",
+        "1,4",
+        "1,6",
+        "1,8",
+        "≥ 2,0"
+      ],
+      "csv_path": "tables/csv/bang_17.csv",
+      "json_path": "tables/json/bang_17.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-16",
+        "bang-bang-17",
+        "muc-8-5-6"
+      ]
     },
     {
       "table_id": "bang_18",
+      "file_stem": "bang_18",
       "table_number": "18",
-      "title": "Bảng 18 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện chữ I không đối xứng với cánh chịu nén mở rộng khi $\\sigma_{loc}$ = 0",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_18.csv",
-      "json_file": "tables/json/bang_18.json"
+      "title": "Bảng 18 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện chữ I không đối xứng với cánh chịu nén mở rộng khi $\\sigma_{loc}$ = 0",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 7,
+      "headers": [
+        "α",
+        "1,0",
+        "1,2",
+        "1,4",
+        "1,6",
+        "1,8",
+        "2,0"
+      ],
+      "csv_path": "tables/csv/bang_18.csv",
+      "json_path": "tables/json/bang_18.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-18",
+        "bang-bang-23",
+        "formula-84"
+      ]
     },
     {
       "table_id": "bang_19",
+      "file_stem": "bang_19",
       "table_number": "19",
-      "title": "Bảng 19 - Hệ số α",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_19.csv",
-      "json_file": "tables/json/bang_19.json"
+      "title": "Bảng 19 - Hệ số α",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 9,
+      "headers": [
+        "$\\tau / f_v$",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 2,2",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 2,5",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 3,0",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 3,5",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 4,0",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 4,5",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 5,0",
+        "Giá trị α khi $\\overline{\\lambda}_w$ bằng — 5,5"
+      ],
+      "csv_path": "tables/csv/bang_19.csv",
+      "json_path": "tables/json/bang_19.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 39,
+      "pdf_page_end": 42,
+      "referenced_by_clauses": [
+        "bang-bang-19",
+        "formula-85",
+        "formula-97"
+      ]
     },
     {
       "table_id": "bang_20",
+      "file_stem": "bang_20",
       "table_number": "20",
-      "title": "Bảng 20 - Mô men quán tính của sườn cứng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_20.csv",
-      "json_file": "tables/json/bang_20.json"
+      "title": "Bảng 20 - Mô men quán tính của sườn cứng",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 5,
+      "headers": [
+        "$h_{1}$/$h_{ef}$",
+        "Mô men quán tính — của sườn cứng ngang, $I_{r}$",
+        "Mô men quán tính — của sườn cứng dọc, $I_{rL}$ — yêu cầu",
+        "Mô men quán tính — của sườn cứng dọc, $I_{rL}$ — giới hạn — tối thiểu",
+        "Mô men quán tính — của sườn cứng dọc, $I_{rL}$ — giới hạn — tối đa"
+      ],
+      "csv_path": "tables/csv/bang_20.csv",
+      "json_path": "tables/json/bang_20.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 42,
+      "pdf_page_end": 45,
+      "referenced_by_clauses": [
+        "bang-bang-20",
+        "muc-8-5-15"
+      ]
     },
     {
       "table_id": "bang_21",
+      "file_stem": "bang_21",
       "table_number": "21",
-      "title": "Bảng 21 - Mô men uốn M",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_21.csv",
-      "json_file": "tables/json/bang_21.json"
+      "title": "Bảng 21 - Mô men uốn M",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Độ lệch tâm tương đối $m_{max}$",
+        "Giá trị M khi độ mảnh quy ước của cấu kiện — $\\bar{\\lambda}$ < 4",
+        "Giá trị M khi độ mảnh quy ước của cấu kiện — $\\bar{\\lambda}$> 4"
+      ],
+      "csv_path": "tables/csv/bang_21.csv",
+      "json_path": "tables/json/bang_21.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 45,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": [
+        "bang-bang-21",
+        "muc-9-2-3"
+      ]
     },
     {
       "table_id": "bang_22",
+      "file_stem": "bang_22",
       "table_number": "22",
-      "title": "Bảng 22 - Các hệ số α và β",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_22.csv",
-      "json_file": "tables/json/bang_22.json"
+      "title": "Bảng 22 - Các hệ số α và β",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 6,
+      "headers": [
+        "Loại tiết diện",
+        "Sơ đồ tiết diện và độ lệch tâm",
+        "Giá trị các hệ số — α khi — $m_{x}$ ≤ 1",
+        "Giá trị các hệ số — α khi — 1 < $m_{x}$ ≤ 5",
+        "Giá trị các hệ số — β khi — $\\overline{\\lambda}_y$ ≤ 3,14",
+        "Giá trị các hệ số — β khi — $\\overline{\\lambda}_y$ > 3,14"
+      ],
+      "csv_path": "tables/csv/bang_22.csv",
+      "json_path": "tables/json/bang_22.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 46,
+      "pdf_page_end": 49,
+      "referenced_by_clauses": [
+        "bang-bang-22",
+        "formula-111",
+        "formula-118",
+        "muc-9-2-9"
+      ]
     },
     {
       "table_id": "bang_23",
+      "file_stem": "bang_23",
       "table_number": "23",
-      "title": "Bảng 23 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén lệch tâm (hoặc nén uốn) $\\lambda _{uw}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_23.csv",
-      "json_file": "tables/json/bang_23.json"
+      "title": "Bảng 23 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén lệch tâm (hoặc nén uốn) $\\lambda _{uw}$",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 5,
+      "headers": [
+        "Loại tiết diện",
+        "Sơ đồ tiết diện và độ lệch tâm",
+        "Điều kiện áp dụng các công thức",
+        "Điều kiện áp dụng các công thức",
+        "Độ mảnh quy ước giới hạn của bản bụng, $\\lambda _{uw}$"
+      ],
+      "csv_path": "tables/csv/bang_23.csv",
+      "json_path": "tables/json/bang_23.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 49,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": [
+        "bang-bang-23",
+        "muc-9-4-2",
+        "muc-9-4-5",
+        "muc-9-4-6",
+        "muc-9-4-9"
+      ]
     },
     {
       "table_id": "bang_24",
+      "file_stem": "bang_24",
       "table_number": "24",
-      "title": "Bảng 24 - Độ mảnh quy ước giới hạn của phần vươn cánh $\\lambda _{uf}$ hoặc bản cánh $\\lambda _{uf,1}$ của cấu kiện chịu nén lệch tâm (hoặc nén uốn)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_24.csv",
-      "json_file": "tables/json/bang_24.json"
+      "title": "Bảng 24 - Độ mảnh quy ước giới hạn của phần vươn cánh $\\lambda _{uf}$ hoặc bản cánh $\\lambda _{uf,1}$ của cấu kiện chịu nén lệch tâm (hoặc nén uốn)",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 4,
+      "headers": [
+        "Loại tiết diện",
+        "Sơ đồ tiết diện và độ lệch tâm",
+        "Điều kiện áp dụng các công thức",
+        "Giá trị $\\lambda _{uf}$ hoặc $\\lambda _{uf,1}$ khi 0,8 ≤ $\\lambda _{x}$ ($\\lambda _{y}$) ≤ 4"
+      ],
+      "csv_path": "tables/csv/bang_24.csv",
+      "json_path": "tables/json/bang_24.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 51,
+      "pdf_page_end": 52,
+      "referenced_by_clauses": [
+        "bang-bang-24",
+        "muc-9-4-7",
+        "muc-9-4-8",
+        "muc-9-4-9"
+      ]
     },
     {
       "table_id": "bang_25",
+      "file_stem": "bang_25",
       "table_number": "25",
-      "title": "Bảng 25 - Chiều dài tính toán của các thanh chịu nén trong giàn phẳng và hệ giằng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_25.csv",
-      "json_file": "tables/json/bang_25.json"
+      "title": "Bảng 25 - Chiều dài tính toán của các thanh chịu nén trong giàn phẳng và hệ giằng",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 4,
+      "headers": [
+        "Phương uốn dọc của các thanh trong giàn phẳng và hệ giằng",
+        "Các giá trị $L_{ef}$ và $L_{ef,1}$ của — thanh cánh",
+        "Các giá trị $L_{ef}$ và $L_{ef,1}$ của — thanh xiên gối tựa, thanh đứng gối tựa",
+        "Các giá trị $L_{ef}$ và $L_{ef,1}$ của — các thanh bụng khác"
+      ],
+      "csv_path": "tables/csv/bang_25.csv",
+      "json_path": "tables/json/bang_25.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 52,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "bang-bang-25",
+        "hinh-15",
+        "muc-10-1-1",
+        "muc-i-2-1-5"
+      ]
     },
     {
       "table_id": "bang_26",
+      "file_stem": "bang_26",
       "table_number": "26",
-      "title": "Bảng 26 - Chiều dài tính toán ngoài mặt phẳng giàn $L_{ef,1}$ của các thanh trong hệ thanh bụng chữ thập",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_26.csv",
-      "json_file": "tables/json/bang_26.json"
+      "title": "Bảng 26 - Chiều dài tính toán ngoài mặt phẳng giàn $L_{ef,1}$ của các thanh trong hệ thanh bụng chữ thập",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 4,
+      "headers": [
+        "Kết cấu nút giao các thanh của hệ thanh bụng chữ thập",
+        "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — chịu kéo",
+        "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — không chịu lực",
+        "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — chịu nén"
+      ],
+      "csv_path": "tables/csv/bang_26.csv",
+      "json_path": "tables/json/bang_26.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 54,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "bang-bang-26",
+        "muc-10-1-3",
+        "muc-16-13"
+      ]
     },
     {
       "table_id": "bang_27",
+      "file_stem": "bang_27",
       "table_number": "27",
-      "title": "Bảng 27 - Chiều dài tính toán $L_{ef}$ của các thanh trong kết cấu lưới thanh không gian",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_27.csv",
-      "json_file": "tables/json/bang_27.json"
+      "title": "Bảng 27 - Chiều dài tính toán $L_{ef}$ của các thanh trong kết cấu lưới thanh không gian",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 2,
+      "headers": [
+        "Các thanh của kết cấu lưới thanh không gian",
+        "Giá trị $L_{ef}$"
+      ],
+      "csv_path": "tables/csv/bang_27.csv",
+      "json_path": "tables/json/bang_27.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 54,
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "bang-bang-27",
+        "muc-10-2-1"
+      ]
     },
     {
       "table_id": "bang_28",
+      "file_stem": "bang_28",
       "table_number": "28",
-      "title": "Bảng 28 - Chiều dài tính toán $L_{ef}$ và bán kính quán tính i của các thanh trong kết cấu không gian rỗng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_28.csv",
-      "json_file": "tables/json/bang_28.json"
+      "title": "Bảng 28 - Chiều dài tính toán $L_{ef}$ và bán kính quán tính i của các thanh trong kết cấu không gian rỗng",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "Các thanh của kết cấu không gian rỗng",
+        "Các thanh chịu nén và các thanh không chịu lực — $L_{ef}$",
+        "Các thanh chịu nén và các thanh không chịu lực — i",
+        "Các thanh chịu kéo — $L_{ef}$",
+        "Các thanh chịu kéo — i"
+      ],
+      "csv_path": "tables/csv/bang_28.csv",
+      "json_path": "tables/json/bang_28.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 55,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "bang-bang-28",
+        "muc-10-2-3",
+        "muc-10-2-4"
+      ]
     },
     {
       "table_id": "bang_29",
+      "file_stem": "bang_29",
       "table_number": "29",
-      "title": "Bảng 29 - Chiều dài quy ước của thanh xiên $L_{dc}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_29.csv",
-      "json_file": "tables/json/bang_29.json"
+      "title": "Bảng 29 - Chiều dài quy ước của thanh xiên $L_{dc}$",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 4,
+      "headers": [
+        "Kết cấu nút giao các thanh xiên của hệ thanh bụng",
+        "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — chịu kéo",
+        "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — không chịu lực",
+        "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — chịu nén"
+      ],
+      "csv_path": "tables/csv/bang_29.csv",
+      "json_path": "tables/json/bang_29.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "bang-bang-28",
+        "bang-bang-29",
+        "bang-bang-30"
+      ]
     },
     {
       "table_id": "bang_30",
+      "file_stem": "bang_30",
       "table_number": "30",
-      "title": "Bảng 30 - Hệ số chiều dài tính toán của thanh xiên µ$_{d}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_30.csv",
-      "json_file": "tables/json/bang_30.json"
+      "title": "Bảng 30 - Hệ số chiều dài tính toán của thanh xiên µ$_{d}$",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 5,
+      "headers": [
+        "Liên kết của thanh xiên với các thanh cánh",
+        "Giá trị n",
+        "Giá trị µ$_{d}$ khi L/$i_{min}$ bằng — ≤ 60",
+        "Giá trị µ$_{d}$ khi L/$i_{min}$ bằng — > 60; ≤ 160",
+        "Giá trị µ$_{d}$ khi L/$i_{min}$ bằng — > 160"
+      ],
+      "csv_path": "tables/csv/bang_30.csv",
+      "json_path": "tables/json/bang_30.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 56,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "bang-bang-28",
+        "bang-bang-30",
+        "muc-10-2-4"
+      ]
     },
     {
       "table_id": "bang_31",
+      "file_stem": "bang_31",
       "table_number": "31",
-      "title": "Bảng 31 - Hệ số chiều dài tính toán µ của cột tiết diện không đổi phụ thuộc vào điều kiện liên kết ở hai đầu cột và loại tải trọng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_31.csv",
-      "json_file": "tables/json/bang_31.json"
+      "title": "Bảng 31 - Hệ số chiều dài tính toán µ của cột tiết diện không đổi phụ thuộc vào điều kiện liên kết ở hai đầu cột và loại tải trọng",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 9,
+      "headers": [
+        "Sơ đồ liên kết cột và loại tải trọng — Hệ số µ",
+        "$N$ — 1,0",
+        "$N$ — 0,7",
+        "0,5",
+        "2,0",
+        "1,0",
+        "$N$ — 2,0",
+        "$N_{\\max}$ — 0,725",
+        "$N_{\\max}$ — 1,12"
+      ],
+      "csv_path": "tables/csv/bang_31.csv",
+      "json_path": "tables/json/bang_31.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 57,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "bang-bang-31",
+        "muc-10-3-3"
+      ]
     },
     {
       "table_id": "bang_32",
+      "file_stem": "bang_32",
       "table_number": "32",
-      "title": "Bảng 32 - Hệ số chiều dài tính toán µ của cột tiết diện không đổi trong mặt phẳng khung với tải trọng tác dụng như nhau vào các nút nằm trên cùng một mức cao độ",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_32.csv",
-      "json_file": "tables/json/bang_32.json"
+      "title": "Bảng 32 - Hệ số chiều dài tính toán µ của cột tiết diện không đổi trong mặt phẳng khung với tải trọng tác dụng như nhau vào các nút nằm trên cùng một mức cao độ",
+      "title_source": "caption",
+      "rows_count": 28,
+      "columns_count": 4,
+      "headers": [
+        "Sơ đồ khung",
+        "Hệ số — p",
+        "Hệ số — n",
+        "Hệ số µ"
+      ],
+      "csv_path": "tables/csv/bang_32.csv",
+      "json_path": "tables/json/bang_32.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 57,
+      "pdf_page_end": 60,
+      "referenced_by_clauses": [
+        "bang-bang-32",
+        "muc-10-3-4"
+      ]
     },
     {
       "table_id": "bang_33",
+      "file_stem": "bang_33",
       "table_number": "33",
-      "title": "Bảng 33 - Độ mảnh giới hạn của cấu kiện chịu nén $\\lambda_{u}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_33.csv",
-      "json_file": "tables/json/bang_33.json"
+      "title": "Bảng 33 - Độ mảnh giới hạn của cấu kiện chịu nén $\\lambda_{u}$",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 2,
+      "headers": [
+        "Cấu kiện kết cấu",
+        "Giá trị $\\lambda_{u}$"
+      ],
+      "csv_path": "tables/csv/bang_33.csv",
+      "json_path": "tables/json/bang_33.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 60,
+      "pdf_page_end": 61,
+      "referenced_by_clauses": [
+        "bang-bang-33",
+        "muc-10-4-1"
+      ]
     },
     {
       "table_id": "bang_34",
+      "file_stem": "bang_34",
       "table_number": "34",
-      "title": "Bảng 34 - Độ mảnh giới hạn của cấu kiện chịu kéo $\\lambda_{u}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_34.csv",
-      "json_file": "tables/json/bang_34.json"
+      "title": "Bảng 34 - Độ mảnh giới hạn của cấu kiện chịu kéo $\\lambda_{u}$",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 4,
+      "headers": [
+        "Cấu kiện kết cấu",
+        "Giá trị $\\lambda_{u}$ khi kết cấu chịu tải trọng — động đặt trực tiếp lên kết cấu",
+        "Giá trị $\\lambda_{u}$ khi kết cấu chịu tải trọng — tĩnh",
+        "Giá trị $\\lambda_{u}$ khi kết cấu chịu tải trọng — cầu trục (xem CHÚ THÍCH 4) và toa tàu"
+      ],
+      "csv_path": "tables/csv/bang_34.csv",
+      "json_path": "tables/json/bang_34.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 61,
+      "pdf_page_end": 62,
+      "referenced_by_clauses": [
+        "bang-bang-34",
+        "muc-10-4-1"
+      ]
     },
     {
       "table_id": "bang_35",
+      "file_stem": "bang_35",
       "table_number": "35",
-      "title": "Bảng 35 - Hệ số điều kiện làm việc của kết cấu $\\gamma_{c}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_35.csv",
-      "json_file": "tables/json/bang_35.json"
+      "title": "Bảng 35 - Hệ số điều kiện làm việc của kết cấu $\\gamma_{c}$",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Cấu kiện",
+        "Giá trị $\\gamma_{c}$"
+      ],
+      "csv_path": "tables/csv/bang_35.csv",
+      "json_path": "tables/json/bang_35.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 62,
+      "pdf_page_end": 63,
+      "referenced_by_clauses": [
+        "bang-bang-35",
+        "muc-11-1-1"
+      ]
     },
     {
       "table_id": "bang_36",
+      "file_stem": "bang_36",
       "table_number": "36",
-      "title": "Bảng 36 - Hệ số c",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_36.csv",
-      "json_file": "tables/json/bang_36.json"
+      "title": "Bảng 36 - Hệ số c",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 10,
+      "headers": [
+        "r/t",
+        "100",
+        "200",
+        "300",
+        "400",
+        "600",
+        "800",
+        "1 000",
+        "1 500",
+        "2 500"
+      ],
+      "csv_path": "tables/csv/bang_36.csv",
+      "json_path": "tables/json/bang_36.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 63,
+      "pdf_page_end": 67,
+      "referenced_by_clauses": [
+        "bang-bang-36",
+        "muc-11-2-1"
+      ]
     },
     {
       "table_id": "bang_37",
+      "file_stem": "bang_37",
       "table_number": "37",
-      "title": "Bảng 37 - Cường độ chịu mỏi tính toán $f_{fat}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_37.csv",
-      "json_file": "tables/json/bang_37.json"
+      "title": "Bảng 37 - Cường độ chịu mỏi tính toán $f_{fat}$",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 6,
+      "headers": [
+        "Nhóm cấu kiện",
+        "Giá trị $f_{fat}$ khi cường tiêu chuẩn theo giới hạn bền $f_{u}$, MPa — ≤ 420",
+        "Giá trị $f_{fat}$ khi cường tiêu chuẩn theo giới hạn bền $f_{u}$, MPa — > 420; ≤ 440",
+        "Giá trị $f_{fat}$ khi cường tiêu chuẩn theo giới hạn bền $f_{u}$, MPa — > 440; ≤ 520",
+        "Giá trị $f_{fat}$ khi cường tiêu chuẩn theo giới hạn bền $f_{u}$, MPa — > 520; ≤ 580",
+        "Giá trị $f_{fat}$ khi cường tiêu chuẩn theo giới hạn bền $f_{u}$, MPa — > 580; ≤ 675"
+      ],
+      "csv_path": "tables/csv/bang_37.csv",
+      "json_path": "tables/json/bang_37.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 67,
+      "pdf_page_end": 69,
+      "referenced_by_clauses": [
+        "bang-bang-37",
+        "bang-bang-h",
+        "muc-12-1-2"
+      ]
     },
     {
       "table_id": "bang_38",
+      "file_stem": "bang_38",
       "table_number": "38",
-      "title": "Bảng 38 - Hệ số $\\gamma_{fat}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_38.csv",
-      "json_file": "tables/json/bang_38.json"
+      "title": "Bảng 38 - Hệ số $\\gamma_{fat}$",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Trạng thái ứng suất (đối với $\\sigma_{max}$)",
+        "Hệ số không đối xứng ứng suất, ρ",
+        "Công thức tính hệ số $\\gamma_{fat}$"
+      ],
+      "csv_path": "tables/csv/bang_38.csv",
+      "json_path": "tables/json/bang_38.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-38",
+        "muc-12-1-2"
+      ]
     },
     {
       "table_id": "bang_39",
+      "file_stem": "bang_39",
       "table_number": "39",
-      "title": "Bảng 39 - Độ thắt tương đối $\\psi_{zn}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_39.csv",
-      "json_file": "tables/json/bang_39.json"
+      "title": "Bảng 39 - Độ thắt tương đối $\\psi_{zn}$",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Cấp chất lượng",
+        "Giá trị $\\psi_{zn}$, không nhỏ hơn — Giá trị trung bình của kết quả thử 3 mẫu thử",
+        "Giá trị $\\psi_{zn}$, không nhỏ hơn — Giá trị đơn lẻ"
+      ],
+      "csv_path": "tables/csv/bang_39.csv",
+      "json_path": "tables/json/bang_39.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 69,
+      "pdf_page_end": 70,
+      "referenced_by_clauses": [
+        "bang-bang-39",
+        "formula-173"
+      ]
     },
     {
       "table_id": "bang_40",
+      "file_stem": "bang_40",
       "table_number": "40",
-      "title": "Bảng 40 - Độ thắt tương đối",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_40.csv",
-      "json_file": "tables/json/bang_40.json"
+      "title": "Bảng 40 - Độ thắt tương đối",
+      "title_source": "caption",
+      "rows_count": 30,
+      "columns_count": 3,
+      "headers": [
+        "Yếu tố ảnh hưởng",
+        "Yếu tố ảnh hưởng",
+        "Độ thắt tương đối, %"
+      ],
+      "csv_path": "tables/csv/bang_40.csv",
+      "json_path": "tables/json/bang_40.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 70,
+      "pdf_page_end": 72,
+      "referenced_by_clauses": [
+        "bang-bang-40",
+        "formula-174"
+      ]
     },
     {
       "table_id": "bang_41",
+      "file_stem": "bang_41",
       "table_number": "41",
-      "title": "Bảng 41 - Chiều cao đường hàn góc tối thiểu $h_{f}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_41.csv",
-      "json_file": "tables/json/bang_41.json"
+      "title": "Bảng 41 - Chiều cao đường hàn góc tối thiểu $h_{f}$",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 8,
+      "headers": [
+        "Dạng liên kết",
+        "Phương pháp hàn",
+        "Giá trị $h_{f}$, mm, khi chiều dày cấu kiện được hàn dày nhất T 1) , mm — ≥ 4; ≤ 5",
+        "Giá trị $h_{f}$, mm, khi chiều dày cấu kiện được hàn dày nhất T 1) , mm — ≥ 6; ≤ 10",
+        "Giá trị $h_{f}$, mm, khi chiều dày cấu kiện được hàn dày nhất T 1) , mm — ≥ 11; ≤ 16",
+        "Giá trị $h_{f}$, mm, khi chiều dày cấu kiện được hàn dày nhất T 1) , mm — ≥ 17; ≤ 22",
+        "Giá trị $h_{f}$, mm, khi chiều dày cấu kiện được hàn dày nhất T 1) , mm — ≥ 23; ≤ 32",
+        "Giá trị $h_{f}$, mm, khi chiều dày cấu kiện được hàn dày nhất T 1) , mm — ≥ 33; ≤ 40"
+      ],
+      "csv_path": "tables/csv/bang_41.csv",
+      "json_path": "tables/json/bang_41.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 72,
+      "pdf_page_end": 72,
+      "referenced_by_clauses": [
+        "bang-bang-41",
+        "muc-14-1-7"
+      ]
     },
     {
       "table_id": "bang_42",
+      "file_stem": "bang_42",
       "table_number": "42",
-      "title": "Bảng 42 - Các hệ số $\\beta_{f}$ và $\\beta_{s}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_42.csv",
-      "json_file": "tables/json/bang_42.json"
+      "title": "Bảng 42 - Các hệ số $\\beta_{f}$ và $\\beta_{s}$",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 7,
+      "headers": [
+        "Phương pháp hàn, đường kính que (dây) hàn d, mm",
+        "Vị trí đường hàn 1)",
+        "Hệ số",
+        "Giá trị các hệ số $\\beta_{f}$ và $\\beta_{s}$ khi chiều cao đường hàn góc $h_{f}$, mm — ≥ 3; ≤ 8",
+        "Giá trị các hệ số $\\beta_{f}$ và $\\beta_{s}$ khi chiều cao đường hàn góc $h_{f}$, mm — ≥ 9; ≤ 12",
+        "Giá trị các hệ số $\\beta_{f}$ và $\\beta_{s}$ khi chiều cao đường hàn góc $h_{f}$, mm — ≥ 14; ≤16",
+        "Giá trị các hệ số $\\beta_{f}$ và $\\beta_{s}$ khi chiều cao đường hàn góc $h_{f}$, mm — > 16"
+      ],
+      "csv_path": "tables/csv/bang_42.csv",
+      "json_path": "tables/json/bang_42.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 72,
+      "pdf_page_end": 76,
+      "referenced_by_clauses": [
+        "bang-bang-42",
+        "formula-177",
+        "muc-14-1-7",
+        "muc-14-1-8"
+      ]
     },
     {
       "table_id": "bang_43",
+      "file_stem": "bang_43",
       "table_number": "43",
-      "title": "Bảng 43 - Khoảng cách bố trí bu lông",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_43.csv",
-      "json_file": "tables/json/bang_43.json"
+      "title": "Bảng 43 - Khoảng cách bố trí bu lông",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Khoảng cách và giới hạn chảy của các cấu kiện được liên kết",
+        "Khoảng cách bố trí bu lông"
+      ],
+      "csv_path": "tables/csv/bang_43.csv",
+      "json_path": "tables/json/bang_43.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 76,
+      "pdf_page_end": 78,
+      "referenced_by_clauses": [
+        "bang-bang-43",
+        "muc-14-2-2",
+        "muc-14-2-8",
+        "muc-14-3-2",
+        "muc-15-9-11",
+        "muc-16-17"
+      ]
     },
     {
       "table_id": "bang_44",
+      "file_stem": "bang_44",
       "table_number": "44",
-      "title": "Bảng 44 - Hệ số điều kiện làm việc của liên kết bu lông",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_44.csv",
-      "json_file": "tables/json/bang_44.json"
+      "title": "Bảng 44 - Hệ số điều kiện làm việc của liên kết bu lông",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Đặc điểm của liên kết",
+        "Giá trị $\\gamma_{b}$"
+      ],
+      "csv_path": "tables/csv/bang_44.csv",
+      "json_path": "tables/json/bang_44.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 78,
+      "pdf_page_end": 79,
+      "referenced_by_clauses": [
+        "bang-bang-44",
+        "formula-188",
+        "muc-16-19"
+      ]
     },
     {
       "table_id": "bang_45",
+      "file_stem": "bang_45",
       "table_number": "45",
-      "title": "Bảng 45 - Hệ số ma sát μ và hệ số $\\gamma_{h}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_45.csv",
-      "json_file": "tables/json/bang_45.json"
+      "title": "Bảng 45 - Hệ số ma sát μ và hệ số $\\gamma_{h}$",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Phương pháp gia công (làm sạch) bề mặt được liên kết",
+        "Hệ số ma sát μ",
+        "Hệ số $\\gamma_{h}$ khi kiểm soát lực siết bu lông bằng mô men siết và chênh lệch giữa đường kính danh định của lỗ và bu lông δ, mm, khi có tải trọng — động và δ = (3 đến 6); tĩnh và δ = (5 đến 6)",
+        "Hệ số $\\gamma_{h}$ khi kiểm soát lực siết bu lông bằng mô men siết và chênh lệch giữa đường kính danh định của lỗ và bu lông δ, mm, khi có tải trọng — động và δ = 1; tĩnh và δ = (1 đến 4)"
+      ],
+      "csv_path": "tables/csv/bang_45.csv",
+      "json_path": "tables/json/bang_45.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 79,
+      "pdf_page_end": 80,
+      "referenced_by_clauses": [
+        "bang-bang-45",
+        "muc-14-3-3"
+      ]
     },
     {
       "table_id": "bang_46",
+      "file_stem": "bang_46",
       "table_number": "46",
-      "title": "Bảng 46 - Các công thức tính toán liên kết cánh với bụng của dầm tổ hợp",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_46.csv",
-      "json_file": "tables/json/bang_46.json"
+      "title": "Bảng 46 - Các công thức tính toán liên kết cánh với bụng của dầm tổ hợp",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Đặc điểm của tải trọng",
+        "Dạng liên kết cánh với bụng",
+        "Công thức tính"
+      ],
+      "csv_path": "tables/csv/bang_46.csv",
+      "json_path": "tables/json/bang_46.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 80,
+      "pdf_page_end": 81,
+      "referenced_by_clauses": [
+        "bang-bang-46",
+        "muc-14-4-1",
+        "muc-7-1-2-4"
+      ]
     },
     {
       "table_id": "bang_47",
+      "file_stem": "bang_47",
       "table_number": "47",
-      "title": "Bảng 47 - Khoảng cách lớn nhất $L_{u}$ giữa các khe nhiệt của các khung thép nhà một tầng và công trình",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_47.csv",
-      "json_file": "tables/json/bang_47.json"
+      "title": "Bảng 47 - Khoảng cách lớn nhất $L_{u}$ giữa các khe nhiệt của các khung thép nhà một tầng và công trình",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 5,
+      "headers": [
+        "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi",
+        "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
+        "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
+        "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
+        "Giá trị $L_{u}$ — 230 — 150 — 90"
+      ],
+      "csv_path": "tables/csv/bang_47.csv",
+      "json_path": "tables/json/bang_47.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 81,
+      "pdf_page_end": 90,
+      "referenced_by_clauses": [
+        "bang-bang-47",
+        "muc-15-1"
+      ]
     },
     {
       "table_id": "bang_48",
+      "file_stem": "bang_48",
       "table_number": "48",
-      "title": "Bảng 48 - Hệ số điều kiện làm việc $\\gamma_{c}$ khi thiết kế cột điện",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_48.csv",
-      "json_file": "tables/json/bang_48.json"
+      "title": "Bảng 48 - Hệ số điều kiện làm việc $\\gamma_{c}$ khi thiết kế cột điện",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 2,
+      "headers": [
+        "Cấu kiện kết cấu",
+        "Giá trị $\\gamma_{c}$"
+      ],
+      "csv_path": "tables/csv/bang_48.csv",
+      "json_path": "tables/json/bang_48.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 90,
+      "pdf_page_end": 94,
+      "referenced_by_clauses": [
+        "bang-bang-48",
+        "muc-16-4",
+        "muc-4-3-2"
+      ]
     },
     {
       "table_id": "bang_49",
+      "file_stem": "bang_49",
       "table_number": "49",
-      "title": "Bảng 49 - Độ lệch đỉnh cột và độ võng của xà ngang",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_49.csv",
-      "json_file": "tables/json/bang_49.json"
+      "title": "Bảng 49 - Độ lệch đỉnh cột và độ võng của xà ngang",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 7,
+      "headers": [
+        "Kết cấu và phương lệch",
+        "Độ lệch tương đối của đỉnh cột (so với chiều cao)",
+        "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp",
+        "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn",
+        "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp",
+        "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn",
+        "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn"
+      ],
+      "csv_path": "tables/csv/bang_49.csv",
+      "json_path": "tables/json/bang_49.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 94,
+      "pdf_page_end": 95,
+      "referenced_by_clauses": [
+        "bang-bang-49",
+        "muc-16-15"
+      ]
     },
     {
       "table_id": "bang_50",
+      "file_stem": "bang_50",
       "table_number": "50",
-      "title": "Bảng 50 - Hệ số điều kiện làm việc $\\gamma_{c}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_50.csv",
-      "json_file": "tables/json/bang_50.json"
+      "title": "Bảng 50 - Hệ số điều kiện làm việc $\\gamma_{c}$",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 2,
+      "headers": [
+        "Các cấu kiện kết cấu",
+        "Giá trị $\\gamma_{c}$"
+      ],
+      "csv_path": "tables/csv/bang_50.csv",
+      "json_path": "tables/json/bang_50.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 95,
+      "pdf_page_end": 103,
+      "referenced_by_clauses": [
+        "bang-bang-50",
+        "muc-17-6"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
-      "title": "Bảng A.1 - Nhóm kết cấu thép theo công năng sử dụng, điều kiện làm việc và sự có mặt của liên kết hàn",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
+      "title": "Bảng A.1 - Nhóm kết cấu thép theo công năng sử dụng, điều kiện làm việc và sự có mặt của liên kết hàn",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Nhóm kết cấu thép",
+        "Tên các kết cấu thép"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 103,
+      "pdf_page_end": 104,
+      "referenced_by_clauses": [
+        "bang-bang-39",
+        "bang-bang-a-1",
+        "muc-10-4-2",
+        "muc-14-1-10",
+        "muc-14-1-5",
+        "muc-14-1-9",
+        "muc-15-4-15",
+        "muc-15-9-3",
+        "muc-18-2-2",
+        "muc-18-3-1",
+        "muc-18-3-13",
+        "muc-18-3-7",
+        "muc-18-3-9",
+        "muc-5-1-2"
+      ]
     },
     {
       "table_id": "bang_b_1",
+      "file_stem": "bang_b_1",
       "table_number": "B.1",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
       "title": "Bảng B.1 - Các tính chất vật lý của vật liệu dùng cho kết cấu thép",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_1.csv",
-      "json_file": "tables/json/bang_b_1.json"
-    },
-    {
-      "table_id": "bang_b_2",
-      "table_number": "B.2",
-      "title": "Bảng B.2 - Giới hạn chảy và giới hạn bền kéo của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_2.csv",
-      "json_file": "tables/json/bang_b_2.json"
-    },
-    {
-      "table_id": "bang_b_3",
-      "table_number": "B.3",
-      "title": "Bảng B.3 - Độ giãn dài tương đối của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_3.csv",
-      "json_file": "tables/json/bang_b_3.json"
-    },
-    {
-      "table_id": "bang_b_4",
-      "table_number": "B.4",
-      "title": "Bảng B.4 - Độ dai va đập của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_4.csv",
-      "json_file": "tables/json/bang_b_4.json"
-    },
-    {
-      "table_id": "bang_b_5",
-      "table_number": "B.5",
-      "title": "Bảng B.5 - Tính chất cơ học của thép kết cấu thường hóa ở nhiệt độ phòng theo TCVN 9986-3:2014 (ISO 630-3:2012)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_5.csv",
-      "json_file": "tables/json/bang_b_5.json"
-    },
-    {
-      "table_id": "bang_b_6",
-      "table_number": "B.6",
-      "title": "Bảng B.6 - Tính chất cơ học của thép tấm mỏng cán nóng chất lượng kết cấu theo TCVN 6522:2018 (ISO 4995:2014)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_6.csv",
-      "json_file": "tables/json/bang_b_6.json"
-    },
-    {
-      "table_id": "bang_b_7",
-      "table_number": "B.7",
-      "title": "Bảng B.7 - Tính chất cơ học của thép tấm mỏng cán nóng chất lượng kết cấu có giới hạn chảy cao theo TCVN 6523:2018 (ISO 4996:2014)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_7.csv",
-      "json_file": "tables/json/bang_b_7.json"
-    },
-    {
-      "table_id": "bang_b_8",
-      "table_number": "B.8",
-      "title": "Bảng B.8 - Tính chất cơ học của thép hình cho kết cấu công dụng chung theo TCVN 7571:2019 (các phần 1, 2, 11, 15) và TCVN 7571-16:2017",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_8.csv",
-      "json_file": "tables/json/bang_b_8.json"
-    },
-    {
-      "table_id": "bang_b_9",
-      "table_number": "B.9",
-      "title": "Bảng B.9 - Tính chất cơ học của thép hình cho kết cấu hàn theo TCVN 7571:2019 (các phần 1, 2, 11, 15) và TCVN 7571-16:2017",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_9.csv",
-      "json_file": "tables/json/bang_b_9.json"
+      "title_source": "caption",
+      "rows_count": 14,
+      "columns_count": 2,
+      "headers": [
+        "Các tính chất vật lý",
+        "Giá trị"
+      ],
+      "csv_path": "tables/csv/bang_b_1.csv",
+      "json_path": "tables/json/bang_b_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 104,
+      "pdf_page_end": 107,
+      "referenced_by_clauses": [
+        "bang-bang-b-1",
+        "muc-5-1-1"
+      ]
     },
     {
       "table_id": "bang_b_10",
+      "file_stem": "bang_b_10",
       "table_number": "B.10",
-      "title": "Bảng B.10 - Tính chất cơ học của thép hình cho kết cấu xây dựng theo TCVN 7571:2019 (các phần 1, 2, 11, 15) và TCVN 7571-16:2017",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_10.csv",
-      "json_file": "tables/json/bang_b_10.json"
+      "title": "Bảng B.10 - Tính chất cơ học của thép hình cho kết cấu xây dựng theo TCVN 7571:2019 (các phần 1, 2, 11, 15) và TCVN 7571-16:2017",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 7,
+      "headers": [
+        "Ký hiệu loại thép hình",
+        "Giới hạn chảy nhỏ nhất, MPa — ≤ 16",
+        "Giới hạn chảy nhỏ nhất, MPa — > 16; ≤ 40",
+        "Giới hạn bền kéo, MPa",
+        "Độ giãn dài tương đối nhỏ nhất, % — < 6",
+        "Độ giãn dài tương đối nhỏ nhất, % — ≥ 6; ≤ 16",
+        "Độ giãn dài tương đối nhỏ nhất, % — > 16; ≤ 50"
+      ],
+      "csv_path": "tables/csv/bang_b_10.csv",
+      "json_path": "tables/json/bang_b_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 107,
+      "pdf_page_end": 108,
+      "referenced_by_clauses": [
+        "bang-bang-b-10"
+      ]
     },
     {
       "table_id": "bang_b_11",
+      "file_stem": "bang_b_11",
       "table_number": "B.11",
-      "title": "Bảng B.11 - Tính chất cơ học của thép ống, thép hộp làm bằng thép không hợp kim theo TCVN 11228-1:2015 (ISO 12633-1:2011)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_11.csv",
-      "json_file": "tables/json/bang_b_11.json"
+      "title": "Bảng B.11 - Tính chất cơ học của thép ống, thép hộp làm bằng thép không hợp kim theo TCVN 11228-1:2015 (ISO 12633-1:2011)",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 7,
+      "headers": [
+        "Ký hiệu loại thép",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40",
+        "Giới hạn bền kéo, MPa, cho chiều dày danh nghĩa, mm — < 3",
+        "Giới hạn bền kéo, MPa, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 40",
+        "Độ giãn dài tương đối nhỏ nhất, % — dọc — cho chiều dày danh nghĩa, mm — ≤ 40",
+        "Độ giãn dài tương đối nhỏ nhất, % — ngang — cho chiều dày danh nghĩa, mm — ≤ 40"
+      ],
+      "csv_path": "tables/csv/bang_b_11.csv",
+      "json_path": "tables/json/bang_b_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 108,
+      "pdf_page_end": 108,
+      "referenced_by_clauses": [
+        "bang-bang-b-11"
+      ]
     },
     {
       "table_id": "bang_b_12",
+      "file_stem": "bang_b_12",
       "table_number": "B.12",
-      "title": "Bảng B.12 - Tính chất cơ học của thép ống, thép hộp làm bằng thép hạt mịn theo TCVN 11228-1:2015 (ISO 12633-1:2011)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_12.csv",
-      "json_file": "tables/json/bang_b_12.json"
+      "title": "Bảng B.12 - Tính chất cơ học của thép ống, thép hộp làm bằng thép hạt mịn theo TCVN 11228-1:2015 (ISO 12633-1:2011)",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 6,
+      "headers": [
+        "Ký hiệu loại thép",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40",
+        "Giới hạn bền kéo, MPa",
+        "Độ giãn dài tương đối nhỏ nhất, %, — dọc — cho chiều dày danh nghĩa, mm — ≤ 65",
+        "Độ giãn dài tương đối nhỏ nhất, %, — ngang — cho chiều dày danh nghĩa, mm — ≤ 65"
+      ],
+      "csv_path": "tables/csv/bang_b_12.csv",
+      "json_path": "tables/json/bang_b_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 108,
+      "pdf_page_end": 108,
+      "referenced_by_clauses": [
+        "bang-bang-b-12"
+      ]
     },
     {
       "table_id": "bang_b_13",
+      "file_stem": "bang_b_13",
       "table_number": "B.13",
-      "title": "Bảng B.13 - Cường độ tính toán của thép cán khi ép mặt tì đầu, ép cục bộ trong ổ trục, ép theo đường kính con lăn",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_13.csv",
-      "json_file": "tables/json/bang_b_13.json"
+      "title": "Bảng B.13 - Cường độ tính toán của thép cán khi ép mặt tì đầu, ép cục bộ trong ổ trục, ép theo đường kính con lăn",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Giới hạn bền kéo, fu",
+        "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$",
+        "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$",
+        "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$"
+      ],
+      "csv_path": "tables/csv/bang_b_13.csv",
+      "json_path": "tables/json/bang_b_13.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 108,
+      "pdf_page_end": 108,
+      "referenced_by_clauses": [
+        "bang-bang-b-13",
+        "muc-6-1"
+      ]
+    },
+    {
+      "table_id": "bang_b_2",
+      "file_stem": "bang_b_2",
+      "table_number": "B.2",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.2 - Giới hạn chảy và giới hạn bền kéo của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 8,
+      "headers": [
+        "Mác",
+        "Chất lượng",
+        "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — ≤ 16",
+        "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40",
+        "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 40; ≤ 63",
+        "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 63; ≤ 80",
+        "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 80; ≤100",
+        "Giới hạn bền kéo, MPa, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 100"
+      ],
+      "csv_path": "tables/csv/bang_b_2.csv",
+      "json_path": "tables/json/bang_b_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 105,
+      "pdf_page_end": 105,
+      "referenced_by_clauses": [
+        "bang-bang-b-2"
+      ]
+    },
+    {
+      "table_id": "bang_b_3",
+      "file_stem": "bang_b_3",
+      "table_number": "B.3",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.3 - Độ giãn dài tương đối của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 6,
+      "headers": [
+        "Mác",
+        "Chất lượng",
+        "Vị trí của mẫu thử 1)",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 3; ≤ 40",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 63",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100"
+      ],
+      "csv_path": "tables/csv/bang_b_3.csv",
+      "json_path": "tables/json/bang_b_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 105,
+      "pdf_page_end": 105,
+      "referenced_by_clauses": [
+        "bang-bang-b-3"
+      ]
+    },
+    {
+      "table_id": "bang_b_4",
+      "file_stem": "bang_b_4",
+      "table_number": "B.4",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.4 - Độ dai va đập của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 4,
+      "headers": [
+        "Mác",
+        "Chất lượng",
+        "Nhiệt độ, $^{o}$C",
+        "Năng lượng va đập nhỏ nhất, J, cho chiều dày danh nghĩa, mm 1) , 2) — ≤ 150"
+      ],
+      "csv_path": "tables/csv/bang_b_4.csv",
+      "json_path": "tables/json/bang_b_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 105,
+      "pdf_page_end": 106,
+      "referenced_by_clauses": [
+        "bang-bang-b-4"
+      ]
+    },
+    {
+      "table_id": "bang_b_5",
+      "file_stem": "bang_b_5",
+      "table_number": "B.5",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.5 - Tính chất cơ học của thép kết cấu thường hóa ở nhiệt độ phòng theo TCVN 9986-3:2014 (ISO 630-3:2012)",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 11,
+      "headers": [
+        "Mác",
+        "Chất lượng",
+        "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16",
+        "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40",
+        "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 40; ≤ 63",
+        "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 63; ≤ 80",
+        "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 80; ≤ 100",
+        "Giới hạn bền kéo, MPa, cho chiều dày danh nghĩa, mm — ≤ 100",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≤ 16",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 16; ≤ 40",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 80"
+      ],
+      "csv_path": "tables/csv/bang_b_5.csv",
+      "json_path": "tables/json/bang_b_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 106,
+      "pdf_page_end": 106,
+      "referenced_by_clauses": [
+        "bang-bang-b-5"
+      ]
+    },
+    {
+      "table_id": "bang_b_6",
+      "file_stem": "bang_b_6",
+      "table_number": "B.6",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.6 - Tính chất cơ học của thép tấm mỏng cán nóng chất lượng kết cấu theo TCVN 6522:2018 (ISO 4995:2014)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 5,
+      "headers": [
+        "Mác",
+        "Giới hạn chảy nhỏ nhất, MPa",
+        "Giới hạn bền kéo, MPa",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — < 3",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 6"
+      ],
+      "csv_path": "tables/csv/bang_b_6.csv",
+      "json_path": "tables/json/bang_b_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 106,
+      "pdf_page_end": 106,
+      "referenced_by_clauses": [
+        "bang-bang-b-6"
+      ]
+    },
+    {
+      "table_id": "bang_b_7",
+      "file_stem": "bang_b_7",
+      "table_number": "B.7",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.7 - Tính chất cơ học của thép tấm mỏng cán nóng chất lượng kết cấu có giới hạn chảy cao theo TCVN 6523:2018 (ISO 4996:2014)",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 5,
+      "headers": [
+        "Mác",
+        "Giới hạn chảy nhỏ nhất, MPa",
+        "Giới hạn bền kéo, MPa",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — < 3",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 6"
+      ],
+      "csv_path": "tables/csv/bang_b_7.csv",
+      "json_path": "tables/json/bang_b_7.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 106,
+      "pdf_page_end": 107,
+      "referenced_by_clauses": [
+        "bang-bang-b-7"
+      ]
+    },
+    {
+      "table_id": "bang_b_8",
+      "file_stem": "bang_b_8",
+      "table_number": "B.8",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.8 - Tính chất cơ học của thép hình cho kết cấu công dụng chung theo TCVN 7571:2019 (các phần 1, 2, 11, 15) và TCVN 7571-16:2017",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 7,
+      "headers": [
+        "Ký hiệu loại thép hình",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40",
+        "Giới hạn bền kéo, MPa",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≤ 5",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 5; ≤ 16",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 16; ≤ 50"
+      ],
+      "csv_path": "tables/csv/bang_b_8.csv",
+      "json_path": "tables/json/bang_b_8.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 107,
+      "pdf_page_end": 107,
+      "referenced_by_clauses": [
+        "bang-bang-b-8"
+      ]
+    },
+    {
+      "table_id": "bang_b_9",
+      "file_stem": "bang_b_9",
+      "table_number": "B.9",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng B.9 - Tính chất cơ học của thép hình cho kết cấu hàn theo TCVN 7571:2019 (các phần 1, 2, 11, 15) và TCVN 7571-16:2017",
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 7,
+      "headers": [
+        "Ký hiệu loại thép hình",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16",
+        "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40",
+        "Giới hạn bền kéo, MPa",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≤ 5",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 5; ≤ 16",
+        "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 16; ≤ 50"
+      ],
+      "csv_path": "tables/csv/bang_b_9.csv",
+      "json_path": "tables/json/bang_b_9.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 107,
+      "pdf_page_end": 110,
+      "referenced_by_clauses": [
+        "bang-bang-b-9"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
-      "title": "Bảng C.1 - Cường độ tiêu chuẩn theo giới hạn bền $f_{wun}$ và cường độ chịu kéo tính toán $f_{wf}$ của kim loại hàn trong liên kết hàn góc",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
+      "title": "Bảng C.1 - Cường độ tiêu chuẩn theo giới hạn bền $f_{wun}$ và cường độ chịu kéo tính toán $f_{wf}$ của kim loại hàn trong liên kết hàn góc",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Loại que hàn<br>(TCVN 3223:2000)",
+        "Cường độ tiêu chuẩn theo giới hạn bền, $f_{wun}$",
+        "Cường độ chịu kéo tính toán,<br>$f_{wf}$"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 110,
+      "pdf_page_end": 110,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "muc-6-3"
+      ]
     },
     {
       "table_id": "bang_c_2",
+      "file_stem": "bang_c_2",
       "table_number": "C.2",
-      "title": "Bảng C.2 - Yêu cầu đối với bu lông trong các điều kiện áp dụng khác nhau",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_2.csv",
-      "json_file": "tables/json/bang_c_2.json"
+      "title": "Bảng C.2 - Yêu cầu đối với bu lông trong các điều kiện áp dụng khác nhau",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Cấp độ bền của bu lông trong các kết cấu khi bu lông làm việc — chịu kéo",
+        "Cấp độ bền của bu lông trong các kết cấu khi bu lông làm việc — chịu cắt"
+      ],
+      "csv_path": "tables/csv/bang_c_2.csv",
+      "json_path": "tables/json/bang_c_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 110,
+      "pdf_page_end": 110,
+      "referenced_by_clauses": [
+        "bang-bang-c-2",
+        "muc-16-3",
+        "muc-5-2-2-1"
+      ]
     },
     {
       "table_id": "bang_c_3",
+      "file_stem": "bang_c_3",
       "table_number": "C.3",
-      "title": "Bảng C.3 - Mác thép làm bu lông móng và điều kiện áp dụng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_3.csv",
-      "json_file": "tables/json/bang_c_3.json"
+      "title": "Bảng C.3 - Mác thép làm bu lông móng và điều kiện áp dụng",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Kết cấu",
+        "Mác thép theo TCVN 9986-2:2013 (ISO 630-2:2011) khi nhiệt độ tính toán ≥ - 45 °C"
+      ],
+      "csv_path": "tables/csv/bang_c_3.csv",
+      "json_path": "tables/json/bang_c_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 110,
+      "pdf_page_end": 110,
+      "referenced_by_clauses": [
+        "bang-bang-c-3",
+        "muc-5-2-2-3"
+      ]
     },
     {
       "table_id": "bang_c_4",
+      "file_stem": "bang_c_4",
       "table_number": "C.4",
-      "title": "Bảng C.4 - Các cường độ tiêu chuẩn của thép làm bu lông ($f_{ub}$, $f_{yb}$), cường độ chịu cắt tính toán $f_{vb}$ và chịu kéo tính toán $f_{tb}$ của liên kết một bu lông",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_4.csv",
-      "json_file": "tables/json/bang_c_4.json"
+      "title": "Bảng C.4 - Các cường độ tiêu chuẩn của thép làm bu lông ($f_{ub}$, $f_{yb}$), cường độ chịu cắt tính toán $f_{vb}$ và chịu kéo tính toán $f_{tb}$ của liên kết một bu lông",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 5,
+      "headers": [
+        "Cấp độ bền của bu lông",
+        "Các cường độ tiêu chuẩn — $f_{ub}$",
+        "Các cường độ tiêu chuẩn — $f_{yb}$",
+        "Các cường độ tính toán — $f_{vb}$",
+        "Các cường độ tính toán — $f_{tb}$"
+      ],
+      "csv_path": "tables/csv/bang_c_4.csv",
+      "json_path": "tables/json/bang_c_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 110,
+      "pdf_page_end": 110,
+      "referenced_by_clauses": [
+        "bang-bang-c-4",
+        "muc-6-4"
+      ]
     },
     {
       "table_id": "bang_c_5",
+      "file_stem": "bang_c_5",
       "table_number": "C.5",
-      "title": "Bảng C.5 - Cường độ chịu ép mặt tính toán $f_{cb}$ của các cấu kiện được liên kết bằng bu lông",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_5.csv",
-      "json_file": "tables/json/bang_c_5.json"
+      "title": "Bảng C.5 - Cường độ chịu ép mặt tính toán $f_{cb}$ của các cấu kiện được liên kết bằng bu lông",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Giới hạn bền kéo của thép làm cấu kiện được liên kết, $f_{u}$",
+        "Giá trị $f_{cb}$ của các cấu kiện được liên kết bằng bu lông cấp chính xác — A",
+        "Giá trị $f_{cb}$ của các cấu kiện được liên kết bằng bu lông cấp chính xác — B"
+      ],
+      "csv_path": "tables/csv/bang_c_5.csv",
+      "json_path": "tables/json/bang_c_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 110,
+      "pdf_page_end": 111,
+      "referenced_by_clauses": [
+        "bang-bang-c-5",
+        "muc-6-4"
+      ]
     },
     {
       "table_id": "bang_c_6",
+      "file_stem": "bang_c_6",
       "table_number": "C.6",
-      "title": "Bảng C.6 - Diện tích tiết diện bu lông",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_6.csv",
-      "json_file": "tables/json/bang_c_6.json"
+      "title": "Bảng C.6 - Diện tích tiết diện bu lông",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 11,
+      "headers": [
+        "Đường kính $d_{b}$, mm",
+        "16",
+        "(18)",
+        "20",
+        "(22)",
+        "24",
+        "(27)",
+        "30",
+        "36",
+        "42",
+        "48"
+      ],
+      "csv_path": "tables/csv/bang_c_6.csv",
+      "json_path": "tables/json/bang_c_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 111,
+      "pdf_page_end": 111,
+      "referenced_by_clauses": [
+        "bang-bang-c-6",
+        "formula-188",
+        "muc-14-3-3"
+      ]
+    },
+    {
+      "table_id": "bang_d",
+      "file_stem": "bang_d",
+      "table_number": "D",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng D - 4 (kết thúc)",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 9,
+      "headers": [
+        "$\\bar{\\lambda}_{\\text{ef}}$",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 7,0",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 8,0",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 9,0",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 10",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 12",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 14",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 17",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 20"
+      ],
+      "csv_path": "tables/csv/bang_d.csv",
+      "json_path": "tables/json/bang_d.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_d_1",
+      "file_stem": "bang_d_1",
       "table_number": "D.1",
-      "title": "Bảng D.1 - Hệ số ổn định khi nén đúng tâm φ",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_d_1.csv",
-      "json_file": "tables/json/bang_d_1.json"
+      "title": "Bảng D.1 - Hệ số ổn định khi nén đúng tâm φ",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 8,
+      "headers": [
+        "Độ mảnh quy ước $` delimiters. So, the final string is `$",
+        "Giá trị φ đối với loại tiết diện — a",
+        "Giá trị φ đối với loại tiết diện — b",
+        "Giá trị φ đối với loại tiết diện — c",
+        "Độ mảnh quy ước $` delimiters. So, the final string is `$",
+        "Giá trị φ đối với loại tiết diện — a",
+        "Giá trị φ đối với loại tiết diện — b",
+        "Giá trị φ đối với loại tiết diện — c"
+      ],
+      "csv_path": "tables/csv/bang_d_1.csv",
+      "json_path": "tables/json/bang_d_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 111,
+      "pdf_page_end": 112,
+      "referenced_by_clauses": [
+        "bang-bang-d-1",
+        "formula-8"
+      ]
     },
     {
       "table_id": "bang_d_2",
+      "file_stem": "bang_d_2",
       "table_number": "D.2",
-      "title": "Bảng D.2 - Hệ số ảnh hưởng của hình dạng tiết diện η",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_d_2.csv",
-      "json_file": "tables/json/bang_d_2.json"
+      "title": "Bảng D.2 - Hệ số ảnh hưởng của hình dạng tiết diện η",
+      "title_source": "caption",
+      "rows_count": 21,
+      "columns_count": 8,
+      "headers": [
+        "Loại tiết diện",
+        "Sơ đồ tiết diện và độ lệch tâm",
+        "$` delimiters as requested.$",
+        "Giá trị η khi — 0 ≤ $` as requested.$ ≤ 5 — 0,1 ≤ m ≤ 5",
+        "Giá trị η khi — 0 ≤ $` as requested.$ ≤ 5 — 5 < m ≤ 20",
+        "Giá trị η khi — $` as requested.$ > 5 — 0,1 ≤ m ≤ 5",
+        "Giá trị η khi — $` as requested.$ > 5 — 0,1 ≤ m ≤ 5",
+        "Giá trị η khi — $` as requested.$ > 5 — 5 < m ≤ 20"
+      ],
+      "csv_path": "tables/csv/bang_d_2.csv",
+      "json_path": "tables/json/bang_d_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 112,
+      "pdf_page_end": 113,
+      "referenced_by_clauses": [
+        "bang-bang-d-2",
+        "formula-109",
+        "formula-116",
+        "muc-9-1-3"
+      ]
     },
     {
       "table_id": "bang_d_3",
+      "file_stem": "bang_d_3",
       "table_number": "D.3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng D.3 - Hệ số ổn định khi nén lệch tâm $\\varphi_{e}$ của cấu kiện tiết diện bụng đặc trong mặt phẳng tác dụng của mô men uốn trùng với mặt phẳng đối xứng",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_3.csv",
-      "json_file": "tables/json/bang_d_3.json"
-    },
-    {
-      "table_id": "bang_d",
-      "table_number": "D",
-      "title": "Bảng D - 3 (tiếp theo)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d.csv",
-      "json_file": "tables/json/bang_d.json"
-    },
-    {
-      "table_id": "bang_d",
-      "table_number": "D",
-      "title": "Bảng D - 3 (kết thúc)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_d.csv",
-      "json_file": "tables/json/bang_d.json"
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 10,
+      "headers": [
+        "Độ mảnh quy ước, $` as requested.$",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 0,1",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 0,25",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 0,5",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 0,75",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 1,0",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 1,25",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 1,5",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 1,75",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối quy đổi $m_{ef}$ bằng — 2,0"
+      ],
+      "csv_path": "tables/csv/bang_d_3.csv",
+      "json_path": "tables/json/bang_d_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 113,
+      "pdf_page_end": 114,
+      "referenced_by_clauses": [
+        "bang-bang-d-3",
+        "formula-108",
+        "formula-120"
+      ]
     },
     {
       "table_id": "bang_d_4",
+      "file_stem": "bang_d_4",
       "table_number": "D.4",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng D.4 - Hệ số ổn định khi nén lệch tâm $\\varphi_{e}$ của cấu kiện tiết diện rỗng trong mặt phẳng tác dụng của mô men uốn trùng với mặt phẳng đối xứng",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_4.csv",
-      "json_file": "tables/json/bang_d_4.json"
-    },
-    {
-      "table_id": "bang_d",
-      "table_number": "D",
-      "title": "Bảng D - 4 (tiếp theo)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d.csv",
-      "json_file": "tables/json/bang_d.json"
-    },
-    {
-      "table_id": "bang_d",
-      "table_number": "D",
-      "title": "Bảng D - 4 (kết thúc)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_d.csv",
-      "json_file": "tables/json/bang_d.json"
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 10,
+      "headers": [
+        "$\\bar{\\lambda}_{\\text{ef}}$",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,5",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,75",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 1,0",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 1,25",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 1,5",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 1,75",
+        "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0"
+      ],
+      "csv_path": "tables/csv/bang_d_4.csv",
+      "json_path": "tables/json/bang_d_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 114,
+      "pdf_page_end": 116,
+      "referenced_by_clauses": [
+        "bang-bang-d-4",
+        "muc-9-3-2"
+      ]
     },
     {
       "table_id": "bang_d_5",
+      "file_stem": "bang_d_5",
       "table_number": "D.5",
-      "title": "Bảng D.5 - Độ lệch tâm tương đối quy đổi $m_{ef}$ của cấu kiện chịu nén lệch tâm hai đầu khớp",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_5.csv",
-      "json_file": "tables/json/bang_d_5.json"
+      "title": "Bảng D.5 - Độ lệch tâm tương đối quy đổi $m_{ef}$ của cấu kiện chịu nén lệch tâm hai đầu khớp",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 13,
+      "headers": [
+        "$\\delta = \\frac{M_2}{M_1}$",
+        "$\\bar{\\lambda}$",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 0,1",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 0,5",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 1,0",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 1,5",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 2,0",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 3,0",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 4,0",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 5,0",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 7,0",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 10,0",
+        "Giá trị $m_{ef}$ khi $m_{ef,1}$ bằng — 20,0"
+      ],
+      "csv_path": "tables/csv/bang_d_5.csv",
+      "json_path": "tables/json/bang_d_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 116,
+      "pdf_page_end": 118,
+      "referenced_by_clauses": [
+        "bang-bang-d-5",
+        "muc-9-2-3"
+      ]
     },
     {
       "table_id": "bang_d_6",
+      "file_stem": "bang_d_6",
       "table_number": "D.6",
-      "title": "Bảng D.6 - Các hệ số ω, α, β",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_6.csv",
-      "json_file": "tables/json/bang_d_6.json"
+      "title": "Bảng D.6 - Các hệ số ω, α, β",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 5,
+      "headers": [
+        "Tiết diện — Loại",
+        "Tiết diện — Sơ đồ",
+        "ω",
+        "α",
+        "β"
+      ],
+      "csv_path": "tables/csv/bang_d_6.csv",
+      "json_path": "tables/json/bang_d_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 118,
+      "pdf_page_end": 119,
+      "referenced_by_clauses": [
+        "bang-bang-d-6",
+        "muc-d-6-1",
+        "muc-d-6-2",
+        "muc-d-6-3"
+      ]
     },
     {
       "table_id": "bang_e_1",
+      "file_stem": "bang_e_1",
       "table_number": "E.1",
-      "title": "Bảng E.1 - Các hệ số $c_{x}$ , $c_{y}$ , n",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_e_1.csv",
-      "json_file": "tables/json/bang_e_1.json"
+      "title": "Bảng E.1 - Các hệ số $c_{x}$ , $c_{y}$ , n",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 6,
+      "headers": [
+        "Loại tiết diện",
+        "Sơ đồ tiết diện",
+        "$\\frac{A_f}{A_w}$",
+        "Giá trị lớn nhất của các hệ số — $c_{x}$",
+        "Giá trị lớn nhất của các hệ số — $c_{y}$",
+        "Giá trị lớn nhất của các hệ số — n khi $M_{y}$ = 0 1)"
+      ],
+      "csv_path": "tables/csv/bang_e_1.csv",
+      "json_path": "tables/json/bang_e_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 119,
+      "pdf_page_end": 120,
+      "referenced_by_clauses": [
+        "bang-bang-e-1",
+        "formula-104",
+        "formula-120",
+        "formula-50",
+        "formula-54",
+        "formula-76b",
+        "muc-18-3-16",
+        "muc-8-2-4"
+      ]
     },
     {
       "table_id": "bang_e_2",
+      "file_stem": "bang_e_2",
       "table_number": "E.2",
-      "title": "Bảng E.2 - Các hệ số $\\alpha_{1}$, $\\alpha_{2}$, $\\alpha_{3}$ để tính uốn bản chữ nhật kê bốn cạnh và ba cạnh",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_e_2.csv",
-      "json_file": "tables/json/bang_e_2.json"
+      "title": "Bảng E.2 - Các hệ số $\\alpha_{1}$, $\\alpha_{2}$, $\\alpha_{3}$ để tính uốn bản chữ nhật kê bốn cạnh và ba cạnh",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 14,
+      "headers": [
+        "Bản — Kê bốn cạnh",
+        "Bản — $\\alpha_{1}$ — $\\alpha_{2}$",
+        "Khi b/a bằng — 1,0 — 0,048",
+        "Khi b/a bằng — 1,1 — 0,055 — 0,049",
+        "Khi b/a bằng — 1,2 — 0,063 — 0,050",
+        "Khi b/a bằng — 1,3 — 0,069 — 0,050",
+        "Khi b/a bằng — 1,4 — 0,075 — 0,050",
+        "Khi b/a bằng — 1,5 — 0,081 — 0,050",
+        "Khi b/a bằng — 1,6 — 0,086 — 0,049",
+        "Khi b/a bằng — 1,7 — 0,091 — 0,048",
+        "Khi b/a bằng — 1,8 — 0,094 — 0,048",
+        "Khi b/a bằng — 1,9 — 0,098 — 0,047",
+        "Khi b/a bằng — 2,0 — 0,100 — 0,046",
+        "Khi b/a bằng — > 2,0 — 0,125 — 0,037"
+      ],
+      "csv_path": "tables/csv/bang_e_2.csv",
+      "json_path": "tables/json/bang_e_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 120,
+      "pdf_page_end": 122,
+      "referenced_by_clauses": [
+        "bang-bang-e-2",
+        "formula-100",
+        "muc-18-3-14"
+      ]
     },
     {
       "table_id": "bang_f_1",
+      "file_stem": "bang_f_1",
       "table_number": "F.1",
-      "title": "Bảng F.1 - Hệ số Ψ cho dầm tiết diện chữ I có hai trục đối xứng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_f_1.csv",
-      "json_file": "tables/json/bang_f_1.json"
+      "title": "Bảng F.1 - Hệ số Ψ cho dầm tiết diện chữ I có hai trục đối xứng",
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 9,
+      "headers": [
+        "Số điểm liên kết cánh chịu nén trong nhịp",
+        "Loại tải trọng trong nhịp",
+        "Biểu đồ $M_{x}$ trên đoạn $L_{ef}$ $L$",
+        "$C_{1}$",
+        "$C_{2}$",
+        "Cánh được chất tải",
+        "Giá trị Ψ khi α — ≥ 0,1; ≤ 40",
+        "Giá trị Ψ khi α — > 40; ≤ 400",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_1.csv",
+      "json_path": "tables/json/bang_f_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 122,
+      "pdf_page_end": 123,
+      "referenced_by_clauses": [
+        "bang-bang-f-1",
+        "muc-f-3"
+      ]
     },
     {
       "table_id": "bang_f_2",
+      "file_stem": "bang_f_2",
       "table_number": "F.2",
-      "title": "Bảng F.2 - Hệ số Ψ cho công xôn ngàm cứng có tiết diện chữ I với hai trục đối xứng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_f_2.csv",
-      "json_file": "tables/json/bang_f_2.json"
+      "title": "Bảng F.2 - Hệ số Ψ cho công xôn ngàm cứng có tiết diện chữ I với hai trục đối xứng",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Loại tải trọng",
+        "Cánh được chất tải",
+        "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — ≥ 4; ≤ 28",
+        "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — > 28; ≤ 100"
+      ],
+      "csv_path": "tables/csv/bang_f_2.csv",
+      "json_path": "tables/json/bang_f_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 123,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "bang-bang-f-2"
+      ]
     },
     {
       "table_id": "bang_f_3",
+      "file_stem": "bang_f_3",
       "table_number": "F.3",
-      "title": "Bảng F.3 - Hệ số $\\varphi_{b}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_f_3.csv",
-      "json_file": "tables/json/bang_f_3.json"
+      "title": "Bảng F.3 - Hệ số $\\varphi_{b}$",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Cánh chịu nén",
+        "Giá trị $\\varphi_{b}$ khi giá trị $\\varphi_{2}$ — ≤ 0,85",
+        "Giá trị $\\varphi_{b}$ khi giá trị $\\varphi_{2}$ — > 0,85"
+      ],
+      "csv_path": "tables/csv/bang_f_3.csv",
+      "json_path": "tables/json/bang_f_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-3",
+        "muc-f-4"
+      ]
     },
     {
       "table_id": "bang_f_4",
+      "file_stem": "bang_f_4",
       "table_number": "F.4",
-      "title": "Bảng F.4 - Hệ số B",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_f_4.csv",
-      "json_file": "tables/json/bang_f_4.json"
+      "title": "Bảng F.4 - Hệ số B",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Sơ đồ tiết diện và vị trí đặt tải trọng",
+        "Hệ số B khi tải trọng — tập trung ở giữa nhịp",
+        "Hệ số B khi tải trọng — phân bố đều",
+        "Hệ số B khi tải trọng — gây uốn thuần tuý"
+      ],
+      "csv_path": "tables/csv/bang_f_4.csv",
+      "json_path": "tables/json/bang_f_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 124,
+      "pdf_page_end": 125,
+      "referenced_by_clauses": [
+        "bang-bang-f-4",
+        "muc-f-5"
+      ]
     },
     {
       "table_id": "bang_f_5",
+      "file_stem": "bang_f_5",
       "table_number": "F.5",
-      "title": "Bảng F.5 - Các hệ số C và D",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_f_5.csv",
-      "json_file": "tables/json/bang_f_5.json"
+      "title": "Bảng F.5 - Các hệ số C và D",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Loại tải trọng",
+        "Hệ số C khi tiết diện có dạng — chữ I (n ≤ 0,9)",
+        "Hệ số C khi tiết diện có dạng — chữ T (n = 1,0)",
+        "Hệ số D"
+      ],
+      "csv_path": "tables/csv/bang_f_5.csv",
+      "json_path": "tables/json/bang_f_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 125,
+      "pdf_page_end": 125,
+      "referenced_by_clauses": [
+        "bang-bang-f-5",
+        "muc-f-5"
+      ]
     },
     {
       "table_id": "bang_g_1",
+      "file_stem": "bang_g_1",
       "table_number": "G.1",
-      "title": "Bảng G.1 - Hệ số chiều dài tính toán $\\mu_{1}$ của cột một bậc có đầu trên tự do",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_1.csv",
-      "json_file": "tables/json/bang_g_1.json"
+      "title": "Bảng G.1 - Hệ số chiều dài tính toán $\\mu_{1}$ của cột một bậc có đầu trên tự do",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 22,
+      "headers": [
+        "Sơ đồ tính",
+        "$\\alpha_{1}$",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,1",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,2",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,3",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,4",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,5",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,6",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,7",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,8",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,9",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,2",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,4",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,6",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,8",
+        "Hệ số $\\mu_{1}$ khi n bằng — 2,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 2,5",
+        "Hệ số $\\mu_{1}$ khi n bằng — 5,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 10,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 20,0"
+      ],
+      "csv_path": "tables/csv/bang_g_1.csv",
+      "json_path": "tables/json/bang_g_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 125,
+      "pdf_page_end": 126,
+      "referenced_by_clauses": [
+        "bang-bang-g-1",
+        "bang-bang-g-5",
+        "muc-g-1-1"
+      ]
     },
     {
       "table_id": "bang_g_2",
+      "file_stem": "bang_g_2",
       "table_number": "G.2",
-      "title": "Bảng G.2 - Hệ số chiều dài tính toán $\\mu_{1}$ của cột một bậc có đầu trên ngàm trượt",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_2.csv",
-      "json_file": "tables/json/bang_g_2.json"
+      "title": "Bảng G.2 - Hệ số chiều dài tính toán $\\mu_{1}$ của cột một bậc có đầu trên ngàm trượt",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 22,
+      "headers": [
+        "Sơ đồ tính",
+        "$\\alpha_{1}$",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,1",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,2",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,3",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,4",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,5",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,6",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,7",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,8",
+        "Hệ số $\\mu_{1}$ khi n bằng — 0,9",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,2",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,4",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,6",
+        "Hệ số $\\mu_{1}$ khi n bằng — 1,8",
+        "Hệ số $\\mu_{1}$ khi n bằng — 2,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 2,5",
+        "Hệ số $\\mu_{1}$ khi n bằng — 5,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 10,0",
+        "Hệ số $\\mu_{1}$ khi n bằng — 20,0"
+      ],
+      "csv_path": "tables/csv/bang_g_2.csv",
+      "json_path": "tables/json/bang_g_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 126,
+      "pdf_page_end": 126,
+      "referenced_by_clauses": [
+        "bang-bang-g-2",
+        "bang-bang-g-5",
+        "muc-g-1-1"
+      ]
     },
     {
       "table_id": "bang_g_3",
+      "file_stem": "bang_g_3",
       "table_number": "G.3",
-      "title": "Bảng G.3 - Các hệ số chiều dài tính toán $\\mu_{12}$ và $\\mu_{11}$ của cột một bậc có đầu trên tựa khớp cố định",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_3.csv",
-      "json_file": "tables/json/bang_g_3.json"
+      "title": "Bảng G.3 - Các hệ số chiều dài tính toán $\\mu_{12}$ và $\\mu_{11}$ của cột một bậc có đầu trên tựa khớp cố định",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 17,
+      "headers": [
+        "Sơ đồ tính",
+        "$\\frac{l_2}{l_1}$",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,1",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,2",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,3",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,4",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,5",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,6",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,7",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,8",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 0,9",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 1,0",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 1,2",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 1,4",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 1,6",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 1,8",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi L2/L1 bằng — 2,0"
+      ],
+      "csv_path": "tables/csv/bang_g_3.csv",
+      "json_path": "tables/json/bang_g_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 126,
+      "pdf_page_end": 126,
+      "referenced_by_clauses": [
+        "bang-bang-g-3",
+        "bang-bang-g-5",
+        "muc-g-1-1"
+      ]
     },
     {
       "table_id": "bang_g_4",
+      "file_stem": "bang_g_4",
       "table_number": "G.4",
-      "title": "Bảng G.4 - Các hệ số chiều dài tính toán $\\mu_{12}$ và $\\mu_{11}$ của cột một bậc có đầu trên ngàm cố định",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_4.csv",
-      "json_file": "tables/json/bang_g_4.json"
+      "title": "Bảng G.4 - Các hệ số chiều dài tính toán $\\mu_{12}$ và $\\mu_{11}$ của cột một bậc có đầu trên ngàm cố định",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 17,
+      "headers": [
+        "Sơ đồ tính",
+        "$\\frac{l_2}{l_1}$",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,1",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,2",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,3",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,4",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,5",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,6",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,7",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,8",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 0,9",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 1,0",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 1,2",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 1,4",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 1,6",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 1,8",
+        "Các hệ số $\\mu_{12}$ và $\\mu_{11}$ khi $L_{2}$/$L_{1}$ bằng — 2,0"
+      ],
+      "csv_path": "tables/csv/bang_g_4.csv",
+      "json_path": "tables/json/bang_g_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 126,
+      "pdf_page_end": 128,
+      "referenced_by_clauses": [
+        "bang-bang-g-4",
+        "bang-bang-g-5",
+        "muc-g-1-1"
+      ]
     },
     {
       "table_id": "bang_g_5",
+      "file_stem": "bang_g_5",
       "table_number": "G.5",
-      "title": "Bảng G.5 - Các hệ số $\\mu_{m1}$, $\\mu_{m2}$, $\\mu_{m3}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_5.csv",
-      "json_file": "tables/json/bang_g_5.json"
+      "title": "Bảng G.5 - Các hệ số $\\mu_{m1}$, $\\mu_{m2}$, $\\mu_{m3}$",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Liên kết đầu trên của cột",
+        "Giá trị các hệ số — $\\mu_{m1}$ — với sơ đồ tải trọng — theo Hình G.1b",
+        "Giá trị các hệ số — $\\mu_{m2}$ — với sơ đồ tải trọng — theo Hình G.1c",
+        "Giá trị các hệ số — $\\mu_{m3}$ — với sơ đồ tải trọng — theo Hình G.1d"
+      ],
+      "csv_path": "tables/csv/bang_g_5.csv",
+      "json_path": "tables/json/bang_g_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 128,
+      "pdf_page_end": 129,
+      "referenced_by_clauses": [
+        "bang-bang-g-5",
+        "muc-g-2-1"
+      ]
     },
     {
       "table_id": "bang_g_6",
+      "file_stem": "bang_g_6",
       "table_number": "G.6",
-      "title": "Bảng G.6 - Hệ số chiều dài tính toán μ của cột tiết diện không đổi chịu tải trọng không đều",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_6.csv",
-      "json_file": "tables/json/bang_g_6.json"
+      "title": "Bảng G.6 - Hệ số chiều dài tính toán μ của cột tiết diện không đổi chịu tải trọng không đều",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 5,
+      "headers": [
+        "Sơ đồ tính của cột — Hệ số μ",
+        "$N_{\\max}$ — 1,12",
+        "$N_{\\max}$ — 0,725",
+        "$L, \\ N_{\\text{max}}$ — 0,60",
+        "$N_{\\max}$ — 0,56"
+      ],
+      "csv_path": "tables/csv/bang_g_6.csv",
+      "json_path": "tables/json/bang_g_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 129,
+      "pdf_page_end": 129,
+      "referenced_by_clauses": [
+        "bang-bang-g-6",
+        "muc-10-3-3"
+      ]
     },
     {
       "table_id": "bang_g_7",
+      "file_stem": "bang_g_7",
       "table_number": "G.7",
-      "title": "Bảng G.7 - Hệ số chiều dài tính toán của cột tiết diện không đổi với liên kết đàn hồi hai đầu",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_7.csv",
-      "json_file": "tables/json/bang_g_7.json"
+      "title": "Bảng G.7 - Hệ số chiều dài tính toán của cột tiết diện không đổi với liên kết đàn hồi hai đầu",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 7,
+      "headers": [
+        "Sơ đồ tính tổng quát — $\\text{Không có công thức toán học trong ảnh này.}$",
+        "Công thức tính hệ số µ — $\\sqrt{\\frac{n_1(0{,}25n+1{,}2)+5{,}4(n+4)}{n_1(n+2{,}4)+5{,}4(n+1)}}$ 0,5 ≤ μ ≤ 2,0",
+        "Các trường hợp riêng — 0 ≤ $n_{1}$ ≤ $\\infty$",
+        "Các trường hợp riêng — n = 0 — n = $\\infty$ — $n_{1}$ = 0 — $n_{1}$ = $\\infty$",
+        "Sơ đồ tính — $N$ — $q_1 = 10 \\cdot K \\cdot \\sqrt{P} \\tag{1}$ — $và kết thúc bằng$ — $q_1 = 10 \\cdot K \\cdot \\sqrt{P} \\tag{1}$",
+        "Công thức tính hệ số µ — $`. One detail: Is it `n_1` or just `n`? The subscript `1` is quite clear. Is it `2n_1`? Yes, the `2` is next to `n`. Is it `4.5`? Yes, looks like a decimal point. So the LaTeX string is: `\\sqrt{\\frac{n_1 + 18}{2n_1 + 4.5}};` Wait, looking really closely at the end, it might be a comma or a semicolon. It looks like a semicolon `;`. I will include it. Let's construct the final block.$ (G.6) 0,7 ≤ μ ≤ 2,0 — $\\sqrt{\\frac{0,25n_1 + 5,4}{n_1 + 5,4}}$ (G.7) 0,5 ≤ μ ≤ 2,0 — $\\sqrt{\\frac{n+4}{n+1}};$ (G.8) 1,0 ≤ μ ≤ 2,0 — $0,5 \\sqrt{\\frac{n+4,8}{n+2,4}}$(G.9) 0,5 ≤ μ ≤ 0,7",
+        "Công thức tính hệ số µ — $`. One detail: Is it `n_1` or just `n`? The subscript `1` is quite clear. Is it `2n_1`? Yes, the `2` is next to `n`. Is it `4.5`? Yes, looks like a decimal point. So the LaTeX string is: `\\sqrt{\\frac{n_1 + 18}{2n_1 + 4.5}};` Wait, looking really closely at the end, it might be a comma or a semicolon. It looks like a semicolon `;`. I will include it. Let's construct the final block.$ (G.6) 0,7 ≤ μ ≤ 2,0 — $\\sqrt{\\frac{0,25n_1 + 5,4}{n_1 + 5,4}}$ (G.7) 0,5 ≤ μ ≤ 2,0 — $\\sqrt{\\frac{n+4}{n+1}};$ (G.8) 1,0 ≤ μ ≤ 2,0 — $0,5 \\sqrt{\\frac{n+4,8}{n+2,4}}$(G.9) 0,5 ≤ μ ≤ 0,7"
+      ],
+      "csv_path": "tables/csv/bang_g_7.csv",
+      "json_path": "tables/json/bang_g_7.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 129,
+      "pdf_page_end": 130,
+      "referenced_by_clauses": [
+        "bang-bang-g-7",
+        "bang-bang-g-8",
+        "muc-10-3-3"
+      ]
     },
     {
       "table_id": "bang_g_8",
+      "file_stem": "bang_g_8",
       "table_number": "G.8",
-      "title": "Bảng G.8 - Các hệ số $C_{m}$ và $C_{n}$ của cột khung",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_8.csv",
-      "json_file": "tables/json/bang_g_8.json"
+      "title": "Bảng G.8 - Các hệ số $C_{m}$ và $C_{n}$ của cột khung",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 3,
+      "headers": [
+        "Sơ đồ tính của khung",
+        "Số công thức tính μ theo Bảng G.7",
+        "Giá trị<br>$C_{m}$ và $C_{n}$"
+      ],
+      "csv_path": "tables/csv/bang_g_8.csv",
+      "json_path": "tables/json/bang_g_8.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 130,
+      "pdf_page_end": 131,
+      "referenced_by_clauses": [
+        "bang-bang-g-8"
+      ]
     },
     {
       "table_id": "bang_g_9",
+      "file_stem": "bang_g_9",
       "table_number": "G.9",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng G.9 - Các hệ số chiều dài tính toán μ và $\\mu_{2}$ của các thanh giao nhau",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_9.csv",
-      "json_file": "tables/json/bang_g_9.json"
-    },
-    {
-      "table_id": "bang_h_1",
-      "table_number": "H.1",
-      "title": "Bảng H.1 - Nhóm cấu kiện và liên kết kết cấu khi tính toán chịu mỏi",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_h_1.csv",
-      "json_file": "tables/json/bang_h_1.json"
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 3,
+      "headers": [
+        "Kết cấu nút giao và chất tải các thanh",
+        "Sơ đồ tính toán của kết cấu nút giao",
+        "Các hệ số μ và $\\mu_{2}$"
+      ],
+      "csv_path": "tables/csv/bang_g_9.csv",
+      "json_path": "tables/json/bang_g_9.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 131,
+      "pdf_page_end": 132,
+      "referenced_by_clauses": [
+        "bang-bang-g-9",
+        "muc-g-5"
+      ]
     },
     {
       "table_id": "bang_h",
+      "file_stem": "bang_h",
       "table_number": "H",
-      "title": "Bảng H - 1 (tiếp theo)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_h.csv",
-      "json_file": "tables/json/bang_h.json"
+      "title": "Bảng H - 1 (tiếp theo)",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 3,
+      "headers": [
+        "Sơ đồ cấu kiện và vị trí của tiết diện tính toán",
+        "Đặc điểm của cấu kiện",
+        "Nhóm cấu kiện"
+      ],
+      "csv_path": "tables/csv/bang_h.csv",
+      "json_path": "tables/json/bang_h.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_h_1",
+      "file_stem": "bang_h_1",
+      "table_number": "H.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng H.1 - Nhóm cấu kiện và liên kết kết cấu khi tính toán chịu mỏi",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 3,
+      "headers": [
+        "Sơ đồ cấu kiện và vị trí của tiết diện tính toán",
+        "Đặc điểm của cấu kiện",
+        "Nhóm cấu kiện"
+      ],
+      "csv_path": "tables/csv/bang_h_1.csv",
+      "json_path": "tables/json/bang_h_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 132,
+      "pdf_page_end": 145,
+      "referenced_by_clauses": [
+        "bang-bang-h-1",
+        "muc-12-1-2",
+        "muc-15-2-4"
+      ]
     },
     {
       "table_id": "bang_i_1",
+      "file_stem": "bang_i_1",
       "table_number": "I.1",
-      "title": "Bảng I.1 - Các thông số đường hàn ở “mũi” các thanh bụng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_i_1.csv",
-      "json_file": "tables/json/bang_i_1.json"
+      "title": "Bảng I.1 - Các thông số đường hàn ở “mũi” các thanh bụng",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "α , °",
+        "β , °",
+        "s, mm"
+      ],
+      "csv_path": "tables/csv/bang_i_1.csv",
+      "json_path": "tables/json/bang_i_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 145,
+      "pdf_page_end": 146,
+      "referenced_by_clauses": [
+        "bang-bang-i-1",
+        "muc-i-2-3-6"
+      ]
     },
     {
       "table_id": "bang_i_2",
+      "file_stem": "bang_i_2",
       "table_number": "I.2",
-      "title": "Bảng I.2 - Chiều dài tính toán $L_{ef}$ của các thanh làm bằng thép ống trong kết cấu rỗng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_i_2.csv",
-      "json_file": "tables/json/bang_i_2.json"
+      "title": "Bảng I.2 - Chiều dài tính toán $L_{ef}$ của các thanh làm bằng thép ống trong kết cấu rỗng",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 5,
+      "headers": [
+        "Phương uốn dọc",
+        "Giá trị $L_{ef}$ của — thanh cánh, thanh xiên gối tựa và thanh đứng gối tựa",
+        "Giá trị $L_{ef}$ của — các thanh bụng khác — không/bóp bẹp đầu",
+        "Giá trị $L_{ef}$ của — các thanh bụng khác — có bóp bẹp — một hoặc hai đầu trong các mặt phẳng khác nhau",
+        "Giá trị $L_{ef}$ của — các thanh bụng khác — có bóp bẹp — hai đầu trong một mặt phẳng"
+      ],
+      "csv_path": "tables/csv/bang_i_2.csv",
+      "json_path": "tables/json/bang_i_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 146,
+      "pdf_page_end": 156,
+      "referenced_by_clauses": [
+        "bang-bang-i-2",
+        "muc-i-3-2-2"
+      ]
     },
     {
       "table_id": "bang_i_3",
+      "file_stem": "bang_i_3",
       "table_number": "I.3",
-      "title": "Bảng I.3 - Hệ số $\\epsilon_{ij}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_i_3.csv",
-      "json_file": "tables/json/bang_i_3.json"
+      "title": "Bảng I.3 - Hệ số $\\epsilon_{ij}$",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Vị trí trục thanh tiếp giáp so với trục thanh đang xét",
+        "Dạng nút",
+        "$s_{ij}$",
+        "$\\epsilon_{ij}$"
+      ],
+      "csv_path": "tables/csv/bang_i_3.csv",
+      "json_path": "tables/json/bang_i_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-i-3",
+        "formula-i_46",
+        "formula-i_47"
+      ]
     },
     {
       "table_id": "bang_i_4",
+      "file_stem": "bang_i_4",
       "table_number": "I.4",
-      "title": "Bảng I.4 - Độ mỏng thành tương đối",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_i_4.csv",
-      "json_file": "tables/json/bang_i_4.json"
+      "title": "Bảng I.4 - Độ mỏng thành tương đối",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Giới hạn chảy của thép $f_{y}$, MPa",
+        "Độ mỏng thành tương đối của — thanh cánh, δ = D/t",
+        "Độ mỏng thành tương đối của — thanh tiếp giáp, $\\delta_{d}$ = d/$t_{d}$ — chịu nén",
+        "Độ mỏng thành tương đối của — thanh tiếp giáp, $\\delta_{d}$ = d/$t_{d}$ — chịu kéo"
+      ],
+      "csv_path": "tables/csv/bang_i_4.csv",
+      "json_path": "tables/json/bang_i_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 156,
+      "pdf_page_end": 162,
+      "referenced_by_clauses": [
+        "bang-bang-i-4",
+        "muc-i-3-3-2"
+      ]
     },
     {
       "table_id": "bang_l_1",
+      "file_stem": "bang_l_1",
       "table_number": "L.1",
-      "title": "Bảng L.1 - Các thông số tính toán",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_l_1.csv",
-      "json_file": "tables/json/bang_l_1.json"
+      "title": "Bảng L.1 - Các thông số tính toán",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 6,
+      "headers": [
+        "Các thông số",
+        "Bu lông — chữ L",
+        "Bu lông — không tháo được có bản neo",
+        "Bu lông — tháo được có bản neo",
+        "Bu lông — thẳng",
+        "Bu lông — đầu côn"
+      ],
+      "csv_path": "tables/csv/bang_l_1.csv",
+      "json_path": "tables/json/bang_l_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 162,
+      "pdf_page_end": 163,
+      "referenced_by_clauses": [
+        "bang-bang-l-1",
+        "formula-l_2",
+        "formula-l_6",
+        "muc-l-2-1",
+        "muc-l-4-4",
+        "muc-l-5-1",
+        "muc-l-5-3"
+      ]
     },
     {
       "table_id": "bang_l_2",
+      "file_stem": "bang_l_2",
       "table_number": "L.2",
-      "title": "Bảng L.2 - Hệ số ζ",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_l_2.csv",
-      "json_file": "tables/json/bang_l_2.json"
+      "title": "Bảng L.2 - Hệ số ζ",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 4,
+      "headers": [
+        "Đường kính bu lông, $d_{b}$,<br>mm",
+        "Giá trị ζ",
+        "Đường kính bu lông, $d_{b}$,<br>mm",
+        "Giá trị ζ"
+      ],
+      "csv_path": "tables/csv/bang_l_2.csv",
+      "json_path": "tables/json/bang_l_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 163,
+      "pdf_page_end": 163,
+      "referenced_by_clauses": [
+        "bang-bang-l-2",
+        "formula-l_2"
+      ]
     },
     {
       "table_id": "bang_l_3",
+      "file_stem": "bang_l_3",
       "table_number": "L.3",
-      "title": "Bảng L.3 - Hệ số α",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_l_3.csv",
-      "json_file": "tables/json/bang_l_3.json"
+      "title": "Bảng L.3 - Hệ số α",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Số chu kỳ tải trọng",
+        "Giá trị α"
+      ],
+      "csv_path": "tables/csv/bang_l_3.csv",
+      "json_path": "tables/json/bang_l_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 163,
+      "pdf_page_end": 166,
+      "referenced_by_clauses": [
+        "bang-bang-l-3",
+        "formula-l_2"
+      ]
     },
     {
       "table_id": "bang_m_1",
+      "file_stem": "bang_m_1",
       "table_number": "M.1",
-      "title": "Bảng M.1 - Tính chất cơ học của thép các bon",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_m_1.csv",
-      "json_file": "tables/json/bang_m_1.json"
+      "title": "Bảng M.1 - Tính chất cơ học của thép các bon",
+      "title_source": "caption",
+      "rows_count": 185,
+      "columns_count": 8,
+      "headers": [
+        "Tiêu chuẩn",
+        "Ký hiệu",
+        "Chiều dày tiết diện, mm — nhỏ nhất",
+        "Giới hạn chảy, MPa — nhỏ nhất",
+        "Giới hạn bền kéo, MPa — nhỏ nhất",
+        "Độ giãn dài tương đối, % — nhỏ nhất",
+        "Gia công nhiệt",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_m_1.csv",
+      "json_path": "tables/json/bang_m_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 166,
+      "pdf_page_end": 170,
+      "referenced_by_clauses": [
+        "bang-bang-m-1"
+      ]
     },
     {
       "table_id": "bang_m_2",
+      "file_stem": "bang_m_2",
       "table_number": "M.2",
-      "title": "Bảng M.2 - Tính chất cơ học của thép hợp kim thấp",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_m_2.csv",
-      "json_file": "tables/json/bang_m_2.json"
+      "title": "Bảng M.2 - Tính chất cơ học của thép hợp kim thấp",
+      "title_source": "caption",
+      "rows_count": 60,
+      "columns_count": 7,
+      "headers": [
+        "Tiêu chuẩn",
+        "Ký hiệu",
+        "Chiều dày tiết diện, mm — nhỏ nhất",
+        "Giới hạn chảy, MPa — nhỏ nhất",
+        "Giới hạn bền kéo, MPa — nhỏ nhất",
+        "Độ giãn dài tương đối, % — nhỏ nhất",
+        "Gia công nhiệt"
+      ],
+      "csv_path": "tables/csv/bang_m_2.csv",
+      "json_path": "tables/json/bang_m_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 170,
+      "pdf_page_end": 172,
+      "referenced_by_clauses": [
+        "bang-bang-m-2"
+      ]
     },
     {
       "table_id": "bang_m_3",
+      "file_stem": "bang_m_3",
       "table_number": "M.3",
-      "title": "Bảng M.3 - Tính chất cơ học của thép cán tấm, cán dải rộng đa năng và phôi làm định hình uốn theo GOST 27772-2021",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_m_3.csv",
-      "json_file": "tables/json/bang_m_3.json"
+      "title": "Bảng M.3 - Tính chất cơ học của thép cán tấm, cán dải rộng đa năng và phôi làm định hình uốn theo GOST 27772-2021",
+      "title_source": "caption",
+      "rows_count": 43,
+      "columns_count": 5,
+      "headers": [
+        "Ký hiệu",
+        "Chiều dày tiết diện, mm — nhỏ nhất",
+        "Giới hạn chảy, MPa — nhỏ nhất",
+        "Giới hạn bền kéo, MPa — nhỏ nhất",
+        "Độ giãn dài tương đối, % — nhỏ nhất"
+      ],
+      "csv_path": "tables/csv/bang_m_3.csv",
+      "json_path": "tables/json/bang_m_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 172,
+      "pdf_page_end": 173,
+      "referenced_by_clauses": [
+        "bang-bang-m-3"
+      ]
     },
     {
       "table_id": "bang_m_4",
+      "file_stem": "bang_m_4",
       "table_number": "M.4",
-      "title": "Bảng M.4 - Tính chất cơ học của thép cán hình và cán thanh theo GOST 27772-2021",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_m_4.csv",
-      "json_file": "tables/json/bang_m_4.json"
+      "title": "Bảng M.4 - Tính chất cơ học của thép cán hình và cán thanh theo GOST 27772-2021",
+      "title_source": "caption",
+      "rows_count": 28,
+      "columns_count": 5,
+      "headers": [
+        "Ký hiệu",
+        "Chiều dày tiết diện, mm — nhỏ nhất",
+        "Giới hạn chảy, MPa — nhỏ nhất",
+        "Giới hạn bền kéo, MPa — nhỏ nhất",
+        "Độ giãn dài tương đối, % — nhỏ nhất"
+      ],
+      "csv_path": "tables/csv/bang_m_4.csv",
+      "json_path": "tables/json/bang_m_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 173,
+      "pdf_page_end": 174,
+      "referenced_by_clauses": [
+        "bang-bang-m-4"
+      ]
     },
     {
       "table_id": "bang_m_5",
+      "file_stem": "bang_m_5",
       "table_number": "M.5",
-      "title": "Bảng M.5 - Tính chất cơ học của thép chữ I cánh song song theo GOST R 57837-2017",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_m_5.csv",
-      "json_file": "tables/json/bang_m_5.json"
+      "title": "Bảng M.5 - Tính chất cơ học của thép chữ I cánh song song theo GOST R 57837-2017",
+      "title_source": "caption",
+      "rows_count": 29,
+      "columns_count": 5,
+      "headers": [
+        "Ký hiệu",
+        "Chiều dày tiết diện, mm — nhỏ nhất",
+        "Giới hạn chảy, MPa — nhỏ nhất",
+        "Giới hạn bền kéo, MPa — nhỏ nhất",
+        "Độ giãn dài tương đối, % — nhỏ nhất"
+      ],
+      "csv_path": "tables/csv/bang_m_5.csv",
+      "json_path": "tables/json/bang_m_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 174,
+      "pdf_page_end": 177,
+      "referenced_by_clauses": [
+        "bang-bang-m-5"
+      ]
     }
   ]
 }

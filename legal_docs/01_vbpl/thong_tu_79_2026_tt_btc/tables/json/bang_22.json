@@ -1,0 +1,42 @@
+{
+  "table_id": "bang_22",
+  "table_number": "22",
+  "title": "Bảng 22 (Điều 1: Duyệt quyết toán thu, chi năm....)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 6,
+  "columns_count": 3,
+  "headers": [
+    "STT",
+    "Quỹ",
+    "Quyết toán"
+  ],
+  "records": [
+    {
+      "STT": "1",
+      "Quỹ": "Tổng số (1=2+3+4)",
+      "Quyết toán": ""
+    },
+    {
+      "STT": "2",
+      "Quỹ": "Quỹ phát triển hoạt động sự nghiệp",
+      "Quyết toán": ""
+    },
+    {
+      "STT": "3",
+      "Quỹ": "Quỹ bổ sung thu nhập",
+      "Quyết toán": ""
+    },
+    {
+      "STT": "3",
+      "Quỹ": "Trong đó: Chi thu nhập tăng thêm",
+      "Quyết toán": ""
+    },
+    {
+      "STT": "4",
+      "Quỹ": "Quỹ khen thưởng, Quỹ phúc lợi",
+      "Quyết toán": ""
+    }
+  ],
+  "footnotes": []
+}

@@ -1,20 +1,19 @@
 ---
-title: "ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ"
-document: "38/2026/TT-BXD"
-appendix: "Phụ lục IV"
-type: "norm_template"
-usage: "Định mức xây dựng chuẩn hóa phục vụ AI Copywriting, QC Audit, Dự toán & RAG"
-page_range: "Trang 1154 - 1336 (183 trang PDF Công báo)"
+title: ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ
+document: 38/2026/TT-BXD
+appendix: Phụ lục IV
+type: norm_template
+usage: Định mức xây dựng chuẩn hóa phục vụ AI Copywriting, QC Audit, Dự toán & RAG
+page_range: Trang 1154 - 1336 (183 trang PDF Công báo)
 ---
 
-# PHỤ LỤC IV - ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ
+# Phụ lục IV — ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ
 *(Ban hành kèm theo Thông tư số 38/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
 
 > [!NOTE]
 > **Tập định mức:** ĐỊNH MỨC DỰ TOÁN LẮP ĐẶT MÁY VÀ THIẾT BỊ CÔNG NGHỆ  
 > **Phạm vi tài liệu:** Phụ lục IV kèm theo Thông tư số 38/2026/TT-BXD (Tổng cộng 183 trang, từ trang 1154 đến 1336 trong PDF Công báo gốc).  
 > **Mỏ neo PDF Công báo:** [`thong_tu_38_2026_tt_bxd.pdf#page=1154`](../thong_tu_38_2026_tt_bxd.pdf#page=1154) *(SHA-256: `79d952610a16a3556f9903f37383259a1a2c01f6aef13c03042b449462ae54ef`)*.
-
 ---
 
 ## PHẦN 1: THUYẾT MINH VÀ HƯỚNG DẪN ÁP DỤNG
@@ -53,4 +52,5 @@ Tập định mức dự toán lắp đặt máy và thiết bị công nghệ b
 ## PHẦN 2: CẤU TRÚC HỆ THỐNG ĐỊNH MỨC CHI TIẾT
 
 > [!NOTE]
-> **Chỉ dẫn tra cứu chi tiết:** Bảng số liệu định mức chi tiết cho từng thiết bị công nghệ (MA $ightarrow$ MT) được lưu trữ đầy đủ trong tệp PDF Công báo [`thong_tu_38_2026_tt_bxd.pdf`](../thong_tu_38_2026_tt_bxd.pdf).
+> **Chỉ dẫn tra cứu chi tiết:** Bảng số liệu định mức chi tiết cho từng thiết bị công nghệ (MA $
+ightarrow$ MT) được lưu trữ đầy đủ trong tệp PDF Công báo [`thong_tu_38_2026_tt_bxd.pdf`](../thong_tu_38_2026_tt_bxd.pdf).

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 09:2017/BXD — Quy chuẩn kỹ thuật quốc gia về Các công trình xây dựng sử
   dụng năng lượng hiệu quả
@@ -21,8 +21,9 @@ effective_date: '2018-06-01'
 status: active
 pdf_anchor:
   path: ./sources/qcvn_09_2017_bxd.pdf
-  sha256: bcfe880f97b9c27a7d4948334392679dc557e6e6572243925d39f5e0d9673402
+  sha256: 1766dc54506c0c249ff940e560090e2ab670170737b716785fa72ae217d43951
   cong_bao_number: 15/2017/TT-BXD
+  pdf_origin: docx_vector_rendered
 relations:
   replaces: QCVN-09-2013-BXD
 artifacts:

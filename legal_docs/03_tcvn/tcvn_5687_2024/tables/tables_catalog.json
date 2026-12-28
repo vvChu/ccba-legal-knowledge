@@ -1,143 +1,475 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_5687_2024",
   "total_tables": 17,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Cấp độ kín của đường ống gió",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Cấp độ kín của đường ống gió",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Cấp độ kín",
+        "Áp suất tĩnh, Pa — dương",
+        "Áp suất tĩnh, Pa — âm",
+        "Lượng không khí rò lọt cho phép,$m^{3}$ · $s^{-1}$ · $m^{-2}$"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 12,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-6-11-8",
+        "muc-7-4"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
-      "title": "Bảng A.1 - Các thông số hợp lý của không khí bên trong nhà trong phạm vi không gian hoạt động của nhà ở",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
+      "title": "Bảng A.1 - Các thông số hợp lý của không khí bên trong nhà trong phạm vi không gian hoạt động của nhà ở",
+      "title_source": "caption",
+      "rows_count": 16,
+      "columns_count": 6,
+      "headers": [
+        "Các phòng trong nhà ở",
+        "Nhiệt độ không khí, °C — Tiện nghi",
+        "Nhiệt độ không khí, °C — Giới hạn cho phép",
+        "Vận tốc chuyển động của không khí, m/s — Tiện nghi",
+        "Vận tốc chuyển động của không khí, m/s — Tối đa cho phép",
+        "Độ ẩm tương đối, %"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 19,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "bang-bang-a-1",
+        "muc-a-1"
+      ]
     },
     {
       "table_id": "bang_a_2",
+      "file_stem": "bang_a_2",
       "table_number": "A.2",
-      "title": "Bảng A.2 - Các thông số hợp lý của không khí bên trong nhà trong phạm vi không gian hoạt động của nhà công cộng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_a_2.csv",
-      "json_file": "tables/json/bang_a_2.json"
+      "title": "Bảng A.2 - Các thông số hợp lý của không khí bên trong nhà trong phạm vi không gian hoạt động của nhà công cộng",
+      "title_source": "caption",
+      "rows_count": 23,
+      "columns_count": 6,
+      "headers": [
+        "Các phòng trong nhà công cộng",
+        "Nhiệt độ không khí, °C — Tiện nghi",
+        "Nhiệt độ không khí, °C — Giới hạn cho phép",
+        "Vận tốc chuyển động của không khí, m/s — Tiện nghi",
+        "Vận tốc chuyển động của không khí, m/s — Tối đa cho phép",
+        "Độ ẩm tương đối, %"
+      ],
+      "csv_path": "tables/csv/bang_a_2.csv",
+      "json_path": "tables/json/bang_a_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 20,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": [
+        "bang-bang-a-2",
+        "muc-a-1"
+      ]
     },
     {
       "table_id": "bang_b_1",
+      "file_stem": "bang_b_1",
       "table_number": "B.1",
-      "title": "Bảng B.1 - Các thông số của không khí bên ngoài cho điều hoà không khí theo số giờ không bảo đảm m hoặc xác suất bảo đảm $P_{e}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_b_1.csv",
-      "json_file": "tables/json/bang_b_1.json"
+      "title": "Bảng B.1 - Các thông số của không khí bên ngoài cho điều hoà không khí theo số giờ không bảo đảm m hoặc xác suất bảo đảm $P_{e}$",
+      "title_source": "caption",
+      "rows_count": 406,
+      "columns_count": 7,
+      "headers": [
+        "m,<br>h/năm",
+        "$P_{e}$",
+        "I,<br>kJ/kg (kcal/kg)",
+        "t,<br>°C",
+        "φ,<br>%",
+        "$t_{u}$,<br>°C",
+        "$P_{kq}$,<br>mbar"
+      ],
+      "csv_path": "tables/csv/bang_b_1.csv",
+      "json_path": "tables/json/bang_b_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 21,
+      "pdf_page_end": 31,
+      "referenced_by_clauses": [
+        "bang-bang-b-1"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
-      "title": "Bảng C.1 - Các thông số của không khí bên ngoài cho điều hoà không khí theo các tần suất tích lũy xuất hiện hàng năm $P_{c}$ khác nhau",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
+      "title": "Bảng C.1 - Các thông số của không khí bên ngoài cho điều hoà không khí theo các tần suất tích lũy xuất hiện hàng năm $P_{c}$ khác nhau",
+      "title_source": "caption",
+      "rows_count": 166,
+      "columns_count": 9,
+      "headers": [
+        "$P_{c}$, % — Mùa hè",
+        "$P_{c}$, % — Mùa đông",
+        "$P_{e}$",
+        "Nhiệt độ, °C — Mùa hè — $t_{dry}$",
+        "Nhiệt độ, °C — Mùa hè — $t_{wet}$",
+        "Nhiệt độ, °C — Mùa hè — $t_{wet,coinc}$",
+        "Nhiệt độ, °C — Mùa đông — $t_{dry}$",
+        "Nhiệt độ, °C — Mùa đông — $t_{wet}$",
+        "Nhiệt độ, °C — Mùa đông — $t_{wet,coinc}$"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 31,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "muc-99"
+      ]
     },
     {
       "table_id": "bang_d_1",
+      "file_stem": "bang_d_1",
       "table_number": "D.1",
-      "title": "Bảng D.1 - Giá trị giới hạn tiếp xúc tối đa cho phép các yếu tố hóa học tại nơi làm việc",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_1.csv",
-      "json_file": "tables/json/bang_d_1.json"
+      "title": "Bảng D.1 - Giá trị giới hạn tiếp xúc tối đa cho phép các yếu tố hóa học tại nơi làm việc",
+      "title_source": "caption",
+      "rows_count": 56,
+      "columns_count": 8,
+      "headers": [
+        "Tên hóa chất",
+        "Tên hóa chất tiếng Anh",
+        "Công thức hóa học",
+        "Phân tử lượng",
+        "Số CAS",
+        "Giới hạn tiếp xúc ca làm việc (TWA)",
+        "Giới hạn tiếp xúc ngắn (STEL)",
+        "Nhóm độc tính theo IARC"
+      ],
+      "csv_path": "tables/csv/bang_d_1.csv",
+      "json_path": "tables/json/bang_d_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 35,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": [
+        "bang-bang-d-1"
+      ]
     },
     {
       "table_id": "bang_d_2",
+      "file_stem": "bang_d_2",
       "table_number": "D.2",
-      "title": "Bảng D.2 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi amiăng tại nơi làm việc theo [1]",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_2.csv",
-      "json_file": "tables/json/bang_d_2.json"
+      "title": "Bảng D.2 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi amiăng tại nơi làm việc theo [1]",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Tên chất",
+        "Giới hạn tiếp xúc ca làm việc (TWA)"
+      ],
+      "csv_path": "tables/csv/bang_d_2.csv",
+      "json_path": "tables/json/bang_d_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": [
+        "bang-bang-d-2"
+      ]
     },
     {
       "table_id": "bang_d_3",
+      "file_stem": "bang_d_3",
       "table_number": "D.3",
-      "title": "Bảng D.3 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi silic tại nơi làm việc theo [1]",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_3.csv",
-      "json_file": "tables/json/bang_d_3.json"
+      "title": "Bảng D.3 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi silic tại nơi làm việc theo [1]",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Tên chất",
+        "Giới hạn tiếp xúc ca làm việc (TWA)"
+      ],
+      "csv_path": "tables/csv/bang_d_3.csv",
+      "json_path": "tables/json/bang_d_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": [
+        "bang-bang-d-3"
+      ]
     },
     {
       "table_id": "bang_d_4",
+      "file_stem": "bang_d_4",
       "table_number": "D.4",
-      "title": "Bảng D.4 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi không chứa silic tại nơi làm việc theo [1]",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_4.csv",
-      "json_file": "tables/json/bang_d_4.json"
+      "title": "Bảng D.4 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi không chứa silic tại nơi làm việc theo [1]",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Nhóm",
+        "Tên chất",
+        "Giới hạn tiếp xúc ca làm việc (TWA) — Bụi toàn phần",
+        "Giới hạn tiếp xúc ca làm việc (TWA) — Bụi hô hấp"
+      ],
+      "csv_path": "tables/csv/bang_d_4.csv",
+      "json_path": "tables/json/bang_d_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 37,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": [
+        "bang-bang-d-4"
+      ]
     },
     {
       "table_id": "bang_d_5",
+      "file_stem": "bang_d_5",
       "table_number": "D.5",
-      "title": "Bảng D.5 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi bông tại nơi làm việc theo [1]",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_5.csv",
-      "json_file": "tables/json/bang_d_5.json"
+      "title": "Bảng D.5 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi bông tại nơi làm việc theo [1]",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Tên chất",
+        "Giới hạn tiếp xúc ca làm việc (TWA)"
+      ],
+      "csv_path": "tables/csv/bang_d_5.csv",
+      "json_path": "tables/json/bang_d_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": [
+        "bang-bang-d-5"
+      ]
     },
     {
       "table_id": "bang_d_6",
+      "file_stem": "bang_d_6",
       "table_number": "D.6",
-      "title": "Bảng D.6 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi than tại nơi làm việc theo [1]",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_6.csv",
-      "json_file": "tables/json/bang_d_6.json"
+      "title": "Bảng D.6 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi than tại nơi làm việc theo [1]",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Thông số",
+        "Giới hạn tiếp xúc ca làm việc (TWA)",
+        "Hàm lượng silic tự do"
+      ],
+      "csv_path": "tables/csv/bang_d_6.csv",
+      "json_path": "tables/json/bang_d_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": [
+        "bang-bang-d-6"
+      ]
     },
     {
       "table_id": "bang_e_1",
+      "file_stem": "bang_e_1",
       "table_number": "E.1",
-      "title": "Bảng E.1 - Tiêu chuẩn lưu lượng không khí ngoài cấp cho các phòng điều hòa không khí tiện nghi theo yêu cầu vệ sinh môi trường",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_e_1.csv",
-      "json_file": "tables/json/bang_e_1.json"
+      "title": "Bảng E.1 - Tiêu chuẩn lưu lượng không khí ngoài cấp cho các phòng điều hòa không khí tiện nghi theo yêu cầu vệ sinh môi trường",
+      "title_source": "caption",
+      "rows_count": 66,
+      "columns_count": 5,
+      "headers": [
+        "Tên phòng",
+        "Diện tích 1), $m^{2}$/người",
+        "Lượng không khí ngoài yêu cầu — $m^{3}$/(h·người)",
+        "Lượng không khí ngoài yêu cầu — ($m^{3}$/h·$m^{2}$)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_e_1.csv",
+      "json_path": "tables/json/bang_e_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 38,
+      "pdf_page_end": 40,
+      "referenced_by_clauses": [
+        "bang-bang-e-1"
+      ]
     },
     {
       "table_id": "bang_f_1",
+      "file_stem": "bang_f_1",
       "table_number": "F.1",
-      "title": "Bảng F.1 - Số lần (bội số) trao đổi không khí",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_f_1.csv",
-      "json_file": "tables/json/bang_f_1.json"
+      "title": "Bảng F.1 - Số lần (bội số) trao đổi không khí",
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng, công trình",
+        "Số lần (bội số) trao đổi không khí,<br>lần/h"
+      ],
+      "csv_path": "tables/csv/bang_f_1.csv",
+      "json_path": "tables/json/bang_f_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 40,
+      "pdf_page_end": 43,
+      "referenced_by_clauses": [
+        "bang-bang-f-1"
+      ]
     },
     {
       "table_id": "bang_g_1",
+      "file_stem": "bang_g_1",
       "table_number": "G.1",
-      "title": "Bảng G.1 - Chênh lệch áp suất qua các bộ phận cản khói",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g_1.csv",
-      "json_file": "tables/json/bang_g_1.json"
+      "title": "Bảng G.1 - Chênh lệch áp suất qua các bộ phận cản khói",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Loại công trình",
+        "Chiều cao trần, m",
+        "Chênh lệch áp suất <sup>1)</sup>, Pa"
+      ],
+      "csv_path": "tables/csv/bang_g_1.csv",
+      "json_path": "tables/json/bang_g_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 43,
+      "pdf_page_end": 44,
+      "referenced_by_clauses": [
+        "bang-bang-g-1",
+        "muc-g-7-2"
+      ]
     },
     {
       "table_id": "bang_h_1",
+      "file_stem": "bang_h_1",
       "table_number": "H.1",
-      "title": "Bảng H.1 - Hệ số phụ thuộc vào chiều rộng của cánh cửa đi",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_h_1.csv",
-      "json_file": "tables/json/bang_h_1.json"
+      "title": "Bảng H.1 - Hệ số phụ thuộc vào chiều rộng của cánh cửa đi",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 6,
+      "headers": [
+        "Loại công trình",
+        "Hệ số n tương ứng với chiều rộng B, m — 0,6",
+        "Hệ số n tương ứng với chiều rộng B, m — 0,9",
+        "Hệ số n tương ứng với chiều rộng B, m — 1,2",
+        "Hệ số n tương ứng với chiều rộng B, m — 1,8",
+        "Hệ số n tương ứng với chiều rộng B, m — 2,4"
+      ],
+      "csv_path": "tables/csv/bang_h_1.csv",
+      "json_path": "tables/json/bang_h_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 44,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": [
+        "bang-bang-h-1",
+        "muc-h-1"
+      ]
     },
     {
       "table_id": "bang_j_1",
+      "file_stem": "bang_j_1",
       "table_number": "J.1",
-      "title": "Bảng J.1 - Các loại nguy cơ độc cấp tính và giá trị ước tính độc tính cấp tính (ATE) khi xác định các loại tương ứng",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_j_1.csv",
-      "json_file": "tables/json/bang_j_1.json"
+      "title": "Bảng J.1 - Các loại nguy cơ độc cấp tính và giá trị ước tính độc tính cấp tính (ATE) khi xác định các loại tương ứng",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 6,
+      "headers": [
+        "Đường tiếp xúc",
+        "Loại 1",
+        "Loại 2",
+        "Loại 3",
+        "Loại 4",
+        "Loại 5"
+      ],
+      "csv_path": "tables/csv/bang_j_1.csv",
+      "json_path": "tables/json/bang_j_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 46,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": [
+        "bang-bang-j-1",
+        "muc-j-2-4",
+        "muc-j-3-3",
+        "muc-j-3-4",
+        "muc-j-3-6-1"
+      ]
     },
     {
       "table_id": "bang_j_2",
+      "file_stem": "bang_j_2",
       "table_number": "J.2",
-      "title": "Bảng J.2 - Các yếu tố ghi nhãn cho độc tính cấp tính",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_j_2.csv",
-      "json_file": "tables/json/bang_j_2.json"
+      "title": "Bảng J.2 - Các yếu tố ghi nhãn cho độc tính cấp tính",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 6,
+      "headers": [
+        "Thông tin",
+        "Loại 1",
+        "Loại 2",
+        "Loại 3",
+        "Loại 4",
+        "Loại 5"
+      ],
+      "csv_path": "tables/csv/bang_j_2.csv",
+      "json_path": "tables/json/bang_j_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 51,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "bang-bang-j-2",
+        "muc-j-4-1"
+      ]
     }
   ]
 }

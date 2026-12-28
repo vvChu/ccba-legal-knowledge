@@ -1,7 +1,9 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định số 23/2024/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án thuộc ngành, lĩnh vực quản lý
+title: Nghị định số 23/2024/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành
+  Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án thuộc ngành, lĩnh vực quản
+  lý
 description: Nghị định số 23/2024/NĐ-CP ban hành ngày 27/02/2024
 tags:
 - vbpl
@@ -22,6 +24,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_23_2024_nd_cp.pdf
   sha256: d22742cd3391b4b37a135989453aa7ca176fce439297362253a86c54e86ecd86
   cong_bao_number: 411+412/2024
+  pdf_origin: born_digital_signed_pdf
 ---
 
 # Chương I

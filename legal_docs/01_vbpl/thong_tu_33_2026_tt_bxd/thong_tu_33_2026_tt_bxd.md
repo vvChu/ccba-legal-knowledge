@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 33/2026/TT-BXD về đánh giá an toàn công trình trong quá trình khai
   thác, sử dụng
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_33_2026_tt_bxd.pdf
   sha256: 73b9b92da82b5a2ca53f7c0b53936fdd35eec0fd40b24a44d00179fe1ff62399
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 relations:
 - target_id: nghi_dinh_207_2026_nd_cp
   relation_type: guided_by

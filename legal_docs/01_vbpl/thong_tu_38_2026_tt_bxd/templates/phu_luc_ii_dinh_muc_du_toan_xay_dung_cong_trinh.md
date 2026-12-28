@@ -1,20 +1,19 @@
 ---
-title: "ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH"
-document: "38/2026/TT-BXD"
-appendix: "Phụ lục II"
-type: "norm_template"
-usage: "Định mức xây dựng chuẩn hóa phục vụ AI Copywriting, QC Audit, Dự toán & RAG"
-page_range: "Trang 146 - 869 (724 trang PDF Công báo)"
+title: ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH
+document: 38/2026/TT-BXD
+appendix: Phụ lục II
+type: norm_template
+usage: Định mức xây dựng chuẩn hóa phục vụ AI Copywriting, QC Audit, Dự toán & RAG
+page_range: Trang 146 - 869 (724 trang PDF Công báo)
 ---
 
-# PHỤ LỤC II - ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH
+# Phụ lục II — ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH
 *(Ban hành kèm theo Thông tư số 38/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
 
 > [!NOTE]
 > **Tập định mức:** ĐỊNH MỨC DỰ TOÁN XÂY DỰNG CÔNG TRÌNH  
 > **Phạm vi tài liệu:** Phụ lục II kèm theo Thông tư số 38/2026/TT-BXD (Tổng cộng 724 trang, từ trang 146 đến 869 trong PDF Công báo gốc).  
 > **Mỏ neo PDF Công báo:** [`thong_tu_38_2026_tt_bxd.pdf#page=146`](../thong_tu_38_2026_tt_bxd.pdf#page=146) *(SHA-256: `79d952610a16a3556f9903f37383259a1a2c01f6aef13c03042b449462ae54ef`)*.
-
 ---
 
 ## PHẦN 1: THUYẾT MINH VÀ HƯỚNG DẪN ÁP DỤNG

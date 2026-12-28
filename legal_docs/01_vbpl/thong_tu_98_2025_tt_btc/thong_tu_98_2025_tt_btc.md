@@ -1,7 +1,8 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Thông tư số 98/2025/TT-BTC quy định mẫu hồ sơ đấu thầu lựa chọn nhà đầu tư thực hiện dự án đầu tư theo phương thức PPP, dự án đầu tư kinh doanh
+title: Thông tư số 98/2025/TT-BTC quy định mẫu hồ sơ đấu thầu lựa chọn nhà đầu tư
+  thực hiện dự án đầu tư theo phương thức PPP, dự án đầu tư kinh doanh
 description: Thông tư số 98/2025/TT-BTC ban hành ngày 27/10/2025
 tags:
 - vbpl
@@ -22,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_98_2025_tt_btc.pdf
   sha256: f937fe2bd6f212abaeaa788c86f0ddd9814f91fa9f609e835df50c88279b2aa3
   cong_bao_number: 1603+1604/2025
+  pdf_origin: born_digital_signed_pdf
 ---
 
 # Chương I

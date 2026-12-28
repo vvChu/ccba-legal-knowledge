@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Luật Đấu thầu số 22/2023/QH15
 description: Tài liệu Luật quy định chính quy trong hệ thống tri thức xây dựng CCBA.
@@ -20,8 +20,9 @@ effective_date: '2024-01-01'
 status: active
 pdf_anchor:
   path: ./sources/luat_22_2023_qh15.pdf
-  sha256: 9c6fbdb47b2bc1f51b729443d9bf328d4428a51b3ef34a3d98f65e0499221621
+  sha256: f51f78ef955652fadc67325700ebc345af6cfd3ba4c365e676b69b1e18dbac2a
   cong_bao_number: 789+790/2023
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: 43/2013/QH13
   relation_type: replaces

@@ -1,14 +1,14 @@
 ---
-title: "PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC"
-document: "37/2026/TT-BXD"
-appendix: "Phụ lục I"
-type: "form_template"
-usage: "Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ
+  SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC
+document: 37/2026/TT-BXD
+appendix: Phụ lục I
+type: form_template
+usage: Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Phụ Lục I - PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC
+# Phụ lục I — PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC
 *(Kèm theo 37/2026/TT-BXD)*
-
 ---
 
 __PHỤ LỤC I__

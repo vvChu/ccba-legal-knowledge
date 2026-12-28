@@ -1,17 +1,30 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "luat_93_2025_qh15",
   "total_tables": 1,
   "tables": [
     {
       "table_id": "bang_01",
-      "title": "Bảng 01",
-      "rows": 1,
-      "cols": 2,
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 — CHỦ TỊCH QUỐC HỘITrần Thanh Mẫn",
+      "title_source": "banner_row",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "",
+        "CHỦ TỊCH QUỐC HỘITrần Thanh Mẫn"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_01.csv",
-      "json": "tables/json/bang_01.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

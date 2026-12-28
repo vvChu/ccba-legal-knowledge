@@ -1,9 +1,8 @@
-# Phụ lục VIII: DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP
+# Biểu mẫu: DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số VIII
-
 ---
 
 __PHỤ LỤC VIII__

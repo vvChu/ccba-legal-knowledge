@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 101/2026/TT-BQP quy định chi tiết trong lĩnh vực quốc phòng theo Luật
   Xây dựng 2025
@@ -24,6 +24,7 @@ pdf_anchor:
   path: ./sources/thong_tu_101_2026_tt_bqp.pdf
   sha256: 8512ccb3393c2d1f833a7de251ac46a9847a0d0da154a33004210651def327d7
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_vector_pdf
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by

@@ -1,7 +1,6 @@
-# Phụ lục V: Mẫu Chứng chỉ / Giấy chứng nhận tham gia hoạt động phát triển nghề nghiệp liên tục (CPD) lĩnh vực kiến trúc
+# Mẫu số PHU: CHỨNG CHỈ (HOẶC GIẤY CHỨNG NHẬN) THAM GIA HOẠT ĐỘNG PHÁT TRIỂN NGHỀ NGHIỆP LIÊN TỤC LĨNH VỰC KIẾN TRÚC
 
 *(Kèm theo Nghị định số 85/2020/NĐ-CP ngày 17 tháng 7 năm 2020 của Chính phủ)*
-
 ---
 
 `[CƠ QUAN CHỦ QUẢN]`  

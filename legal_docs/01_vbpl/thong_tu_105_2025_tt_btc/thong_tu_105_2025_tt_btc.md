@@ -1,8 +1,11 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: "Thông tư 105/2025/TT-BTC sửa đổi Thông tư 02/2024/TT-BKHĐT quy định đào tạo, bồi dưỡng kiến thức và thi, cấp chứng chỉ nghiệp vụ chuyên môn về đấu thầu"
-description: "Thông tư số 105/2025/TT-BTC sửa đổi, bổ sung một số điều của Thông tư số 02/2024/TT-BKHĐT quy định hoạt động đào tạo, bồi dưỡng kiến thức và thi, cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu"
+title: Thông tư 105/2025/TT-BTC sửa đổi Thông tư 02/2024/TT-BKHĐT quy định đào tạo,
+  bồi dưỡng kiến thức và thi, cấp chứng chỉ nghiệp vụ chuyên môn về đấu thầu
+description: Thông tư số 105/2025/TT-BTC sửa đổi, bổ sung một số điều của Thông tư
+  số 02/2024/TT-BKHĐT quy định hoạt động đào tạo, bồi dưỡng kiến thức và thi, cấp,
+  thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu
 tags:
 - vbpl
 - thong_tu
@@ -23,6 +26,7 @@ pdf_anchor:
   path: ./sources/thong_tu_105_2025_tt_btc.pdf
   sha256: 4ac6f1b0553b79834df8ea40f7c499592e2995f194692453ea92c5bf16efe6f8
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 <a id="dieu-1"></a>

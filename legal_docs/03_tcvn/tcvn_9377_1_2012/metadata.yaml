@@ -1,7 +1,8 @@
 id: tcvn_9377_1_2012
-document_number: "TCVN 9377-1:2012"
+document_number: TCVN 9377-1:2012
 type: Tiêu chuẩn quốc gia
-title: "TCVN 9377-1:2012 — Công tác hoàn thiện trong xây dựng - Thi công và nghiệm thu - Phần 1: Công tác lát và láng trong xây dựng"
+title: 'TCVN 9377-1:2012 — Công tác hoàn thiện trong xây dựng - Thi công và nghiệm
+  thu - Phần 1: Công tác lát và láng trong xây dựng'
 status: active
 issued_by: Bộ Khoa học và Công nghệ
 signer: Tổng cục Tiêu chuẩn Đo lường Chất lượng
@@ -25,10 +26,13 @@ source_assets:
     sha256: fbb35f4d5cabfec6089a5735682933dcc852a2b6eaed5b445de098fb317a287e
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9377_1_2012/tcvn_9377_1_2012.pdf
     status: verified
+    origin: gazette_scan_pdf
 relations:
   replaces:
   - TCXDVN 303:2004
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-11T08:15:22.000000+00:00'
+extracted_at: '2026-12-28T05:47:31.101460+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

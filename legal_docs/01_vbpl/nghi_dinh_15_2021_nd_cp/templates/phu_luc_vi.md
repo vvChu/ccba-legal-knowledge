@@ -1,9 +1,8 @@
-# Phụ lục VI: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
+# Biểu mẫu: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG (Kèm theo Nghị định số 15/2021/NĐ-CP ngày 03 tháng 3 năm 2021 của Chính phủ)
 
 > [!NOTE]
 > **Văn bản ban hành:** 15/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số VI
-
 ---
 
 __PHỤ LỤC VI__

@@ -1,21 +1,37 @@
-# MỤC LỤC ĐỊNH TUYẾN GÓI TRI THỨC QCVN 04:2021/BXD (OKF v2.4)
+# Bản Đồ Định Vị Gói Tri Thức OKF v2.5 Universal: QCVN 04:2021/BXD
 
-Tài liệu được đóng gói theo chuẩn **OKF v2.4 Universal Agent-Centric**, tối ưu hóa cho AI Agent tra cứu và thẩm tra thiết kế nhà chung cư:
-
-> [!IMPORTANT]
-> **Phân tầng Hiệu lực Pháp lý (ADR-0013 Giai đoạn 1 — Trước `2026-12-15`):**
-> - **Văn bản đang có hiệu lực thi hành hiện tại:** [QCVN 04:2021/BXD (Bản gốc ban hành kèm TT 03/2021/TT-BXD)](sources/qcvn_04_2021_bxd_goc_2021.md), có hiệu lực từ ngày `05/07/2021`.
-> - **Sửa đổi 01:2026 (Thông tư 31/2026/TT-BXD):** Trạng thái `pending_effective` (chưa có hiệu lực) — chỉ bắt đầu có hiệu lực thi hành từ ngày **`15/12/2026`**. Riêng nhà chung cư hiện hữu có thời hạn rà soát, hoàn thiện phương án cải tạo trong **06 tháng** kể từ ngày có hiệu lực (đến hết ngày `15/06/2027`) theo Khoản 2 Điều 2 Thông tư 31/2026/TT-BXD.
-
----
-
-## 🏛️ 1. Thân Quy Chuẩn & Bản Hợp Nhất Dự Kiến
-- [⚖️ **QCVN 04:2021/BXD (Bản Gốc 2021 — Đang Áp Dụng Trước 15/12/2026)**](sources/qcvn_04_2021_bxd_goc_2021.md) — *Ban hành kèm Thông tư 03/2021/TT-BXD ngày 19/05/2021*
-- [📘 **QCVN 04:2021/BXD (Toàn Văn Hợp Nhất Sửa Đổi 01:2026 — Hiệu Lực Từ 15/12/2026)**](qcvn_04_2021_bxd.md) — *Tích hợp [Sửa đổi 01:2026 (TT 31/2026/TT-BXD)](sources/sua_doi_01_2026_qcvn_04_2021_bxd.md); trước `15/12/2026` chỉ sử dụng làm tài liệu chuẩn bị (Advisory Note theo ADR-0013)*
+> [!NOTE]
+> **Văn bản:** QCVN 04:2021/BXD — Quy chuẩn kỹ thuật quốc gia về Nhà chung cư
+> **Cơ quan ban hành:** Bộ Xây dựng.
+> **Hiệu lực:** 2021-07-05 (`status: current`).
+> **Mỏ neo PDF Vector Kết xuất Song song (Dual-PDF) (`docx_vector_rendered`):** [qcvn_04_2021_bxd.pdf](./sources/qcvn_04_2021_bxd.pdf) *(SHA-256: `c34d11842766492d9acd48ef27c738ab9b4a0431cf12228e93fe7b2537752524`)*. 
 
 ---
 
-## 📂 2. Nguồn Lịch Sử & Bảng Đối Chiếu
-- [📜 **Thông tư 31/2026/TT-BXD (Nguyên Văn Ban Hành Sửa Đổi 01:2026 — Hiệu Lực Từ 15/12/2026)**](../../01_vbpl/thong_tu_31_2026_tt_bxd/thong_tu_31_2026_tt_bxd.md) — *Gói tri thức độc lập kèm DOCX & PDF Công báo xác thực SHA-256*
-- [📂 **Thư Mục Lưu Trữ Nguồn Lịch Sử (Văn bản gốc 2021, Sửa đổi 1, PDF Công báo)**](sources/)
-- [🔄 **Bảng So Sánh Đối Chiếu Thay Đổi Sửa Đổi 01:2026**](./bang_so_sanh_thay_doi.md)
+## 1. Thành Phần Giao Diện Agent (OKF v2.5 Universal Compartments)
+
+- [Toàn văn Quy phạm](./qcvn_04_2021_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
+- [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `161` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `161` cặp đối soát.
+- [Ma Trận So Sánh Hợp Nhất VBHN](./bang_so_sanh_thay_doi.md) — Đối chiếu điều khoản sửa đổi/bổ sung.
+
+## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
+
+- [1 QUY ĐỊNH CHUNG](./qcvn_04_2021_bxd.md#muc-1) `[L21–L21]`
+- [1.1 Phạm vi điều chỉnh](./qcvn_04_2021_bxd.md#muc-1-1) `[L23–L23]` *(tr. 2)*
+- [1.1.1](./qcvn_04_2021_bxd.md#muc-1-1-1) `[L25–L27]`
+- [1.1.2](./qcvn_04_2021_bxd.md#muc-1-1-2) `[L29–L31]`
+- [1.1.3 *(Bổ sung bởi Sửa đổi 01:2026 (TT 31/2026/TT-BXD))](./qcvn_04_2021_bxd.md#muc-1-1-3) `[L33–L35]`
+- [1.2 Đối tượng áp dụng](./qcvn_04_2021_bxd.md#muc-1-2) `[L37–L39]` *(tr. 2)*
+- [1.3 Tài liệu viện dẫn](./qcvn_04_2021_bxd.md#muc-1-3) `[L41–L81]` *(tr. 2)*
+- [1.4 Giải thích từ ngữ](./qcvn_04_2021_bxd.md#muc-1-4) `[L83–L85]` *(tr. 2)*
+- [1.4.1 Nhà chung cư](./qcvn_04_2021_bxd.md#muc-1-4-1) `[L87–L91]`
+- [1.4.2 Cụm nhà chung cư](./qcvn_04_2021_bxd.md#muc-1-4-2) `[L93–L95]` *(tr. 5)*
+- [1.4.3 Nhà chung cư hỗn hợp](./qcvn_04_2021_bxd.md#muc-1-4-3) `[L97–L99]` *(tr. 5)*
+- [1.4.4 Phần căn hộ trong nhà chung cư hỗn hợp](./qcvn_04_2021_bxd.md#muc-1-4-4) `[L101–L103]` *(tr. 5)*
+- [1.4.5 Căn hộ](./qcvn_04_2021_bxd.md#muc-1-4-5) `[L105–L107]`
+- [1.4.6 Căn hộ chung cư](./qcvn_04_2021_bxd.md#muc-1-4-6) `[L109–L111]`
+- [1.4.7 Phần chức năng khác](./qcvn_04_2021_bxd.md#muc-1-4-7) `[L113–L115]` *(tr. 6)*
+- [1.4.8 Căn hộ lưu trú](./qcvn_04_2021_bxd.md#muc-1-4-8) `[L117–L119]` *(tr. 6)*
+- *(… và 145 điều/mục khác trong `clauses.json`)*

@@ -1,16 +1,16 @@
 ---
-title: "Mẫu số 01/QT-QLDA — Bảng tổng hợp quyết toán thu, chi năm"
-document_number: "79/2026/TT-BTC"
-form_number: "Mẫu số 01/QT-QLDA"
-type: "form_template"
+title: Mẫu số 01/QT-QLDA - Mẫu số 01/QT-QLDA — Bảng tổng hợp quyết toán thu, chi năm
+document_number: 79/2026/TT-BTC
+form_number: Mẫu số 01/QT-QLDA
+type: form_template
+document: 79/2026/TT-BTC
 ---
 
-# Mẫu số 01/QT-QLDA
+# Mẫu số 01/QT-QLDA — Mẫu số 01/QT-QLDA — Bảng tổng hợp quyết toán thu, chi năm
 ## BẢNG TỔNG HỢP QUYẾT TOÁN THU, CHI NĂM
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 79/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 Mẫu số: 01/QT-QLDA

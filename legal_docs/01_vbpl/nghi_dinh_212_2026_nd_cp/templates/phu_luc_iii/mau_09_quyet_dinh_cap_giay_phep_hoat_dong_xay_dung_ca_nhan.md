@@ -1,15 +1,14 @@
 ---
-title: "Mẫu số 09 - QUYẾT ĐỊNH CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO CÁ NHÂN"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 09"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 09 - QUYẾT ĐỊNH CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO CÁ NHÂN
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 09
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu Số 09 - QUYẾT ĐỊNH CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO CÁ NHÂN
+# Mẫu số 09 — QUYẾT ĐỊNH CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO CÁ NHÂN
 *(Kèm theo Phụ lục III 212/2026/NĐ-CP)*
-
 ---
 
 __Mẫu số 09__

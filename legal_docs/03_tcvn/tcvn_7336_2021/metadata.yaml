@@ -1,6 +1,7 @@
 id: tcvn_7336_2021
 document_number: TCVN 7336:2021
-title: TCVN 7336:2021 — Phòng cháy và chữa cháy - Hệ thống chữa cháy tự động bằng nước, bọt - Yêu cầu thiết kế và lắp đặt
+title: TCVN 7336:2021 — Phòng cháy và chữa cháy - Hệ thống chữa cháy tự động bằng
+  nước, bọt - Yêu cầu thiết kế và lắp đặt
 type: Tiêu chuẩn quốc gia
 issued_by: Bộ Khoa học và Công nghệ
 signer: Tổng cục Tiêu chuẩn Đo lường Chất lượng
@@ -19,7 +20,10 @@ source_assets:
     sha256: 77bb1cad1efdaefae6f32baddf238351aa1ef6309735532625cbf5fd608e596f
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7336_2021/tcvn_7336_2021.pdf
     status: verified
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+    origin: born_digital_vector_pdf
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-09-07T15:00:00+07:00'
+extracted_at: '2026-12-28T05:47:24.369423+00:00'
+okf_version: '2.5'
+pdf_origin: born_digital_vector_pdf

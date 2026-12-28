@@ -1,27 +1,53 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "luat_dat_dai_2024_31_2024_qh15",
   "total_tables": 2,
   "tables": [
     {
       "table_id": "bang_01",
-      "title": "Bảng 01",
-      "rows": 2,
-      "cols": 3,
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (Điều 243. Sửa đổi, bổ sung một số điều của Luật Quy hoạch số 21/2017/QH14 đã được sửa đổi, bổ sung một số điều theo Luật)",
+      "title_source": "section_context",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "TÊN QUY HOẠCH",
+        "VĂN BẢN QUY ĐỊNH"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_01.csv",
-      "json": "tables/json/bang_01.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_02",
-      "title": "Bảng 02",
-      "rows": 1,
-      "cols": 2,
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02 (Điều 260. Quy định chuyển tiếp một số trường hợp khác khi Luật này có hiệu lực thi hành)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "",
+        "CHỦ TỊCH QUỐC HỘI\nVương Đình Huệ"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_02.csv",
-      "json": "tables/json/bang_02.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

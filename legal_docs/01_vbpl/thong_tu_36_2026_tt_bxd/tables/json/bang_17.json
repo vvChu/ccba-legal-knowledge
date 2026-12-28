@@ -1,88 +1,109 @@
 {
   "table_id": "bang_17",
-  "title": "Bảng 17",
-  "rows_count": 10,
-  "columns_count": 6,
+  "table_number": "17",
+  "title": "Bảng 17 (MỤC 3)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 14,
+  "columns_count": 5,
   "headers": [
-    "STTSTTSTT",
-    "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ",
-    "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ",
-    "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT",
-    "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ",
-    "KÝ HIỆUKÝKÝ  HIỆUHIỆU"
+    "STT",
+    "KHOẢN MỤC CHI PHÍ",
+    "CÁCH TÍNH",
+    "GIÁ TRỊ",
+    "KÝ HIỆU"
   ],
   "records": [
     {
-      "STTSTTSTT": "[1][1][1]",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "[2][2][2]",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "[3][3][3]",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "[4][4][4]",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "[5][5][5]",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "[6][6][6]"
+      "STT": "[1]",
+      "KHOẢN MỤC CHI PHÍ": "[2]",
+      "CÁCH TÍNH": "[3]",
+      "GIÁ TRỊ": "[4]",
+      "KÝ HIỆU": "[5]"
     },
     {
-      "STTSTTSTT": "111",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí công việc thi công xây dựngChi phí công việc thi công xây dựngChi phí công việc thi công xây dựng",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTCXDGGTCXDTCXD"
+      "STT": "1",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí trực tiếp",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "Ctt"
     },
     {
-      "STTSTTSTT": "222",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí công việc cung cấp vật tư, thiết bịChi phí công việc cung cấp vật tư, thiết bịChi phí công việc cung cấp vật tư, thiết bị",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GCCVT,TBGGCCVT,TBCCVT,TB"
+      "STT": "1.1",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí nhân sự",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "333",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí công việc lắp đặt thiết bịChi phí công việc lắp đặt thiết bịChi phí công việc lắp đặt thiết bị",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GLĐTBGGLĐTBLĐTB"
+      "STT": "1.2",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí vật liệu (nếu có)",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "444",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí công việc tư vấn xây dựngChi phí công việc tư vấn xây dựngChi phí công việc tư vấn xây dựng",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTVGGTVTV"
+      "STT": "1.3",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí máy, thiết bị (nếu có)",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "555",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí dự phòng (GDP1 + GDP2)Chi phí dự phòng (GChi phí dự phòng (GDP1DP1  + G+ GDP2DP2))",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GDPGGDPDP"
+      "STT": "2",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí khác",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "Ck"
     },
     {
-      "STTSTTSTT": "5.15.15.1",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí dự phòng cho khối lượng, công việc phát sinhChi phí dự phòng cho khối lượng,Chi phí dự phòng cho khối lượng,  công việc phát sinhcông việc phát sinh",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GDP1GGDP1DP1"
+      "STT": "2.1",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí trích nộp cho người lao động",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "5.25.25.2",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí dự phòng cho yếu tố trượt giáChi phí dự phòng cho yếu tố trượt giáChi phí dự phòng cho yếu tố trượt giá",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GDP2GGDP2DP2"
+      "STT": "2.2",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí đi lại, lưu trú",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "TỔNG CỘNG ( 1+2+3+4+5)TỔNG CỘNG ( 1+2+3+4+5)TỔNG CỘNG ( 1+2+3+4+5)",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾGIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GGTGGGTGT"
+      "STT": "…",
+      "KHOẢN MỤC CHI PHÍ": "….",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": ""
+    },
+    {
+      "STT": "3",
+      "KHOẢN MỤC CHI PHÍ": "Thu nhập chịu thuế tính trước (nếu có)",
+      "CÁCH TÍNH": "(Ctt + Ck) x 6%",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "TL"
+    },
+    {
+      "STT": "4",
+      "KHOẢN MỤC CHI PHÍ": "Thuế GTGT (nếu có)",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "T"
+    },
+    {
+      "STT": "5",
+      "KHOẢN MỤC CHI PHÍ": "Chi phí dự phòng",
+      "CÁCH TÍNH": "(Ctt + Ck + TL + T) x Tỷ lệ",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "Cdp"
+    },
+    {
+      "STT": "",
+      "KHOẢN MỤC CHI PHÍ": "TỔNG CỘNG",
+      "CÁCH TÍNH": "Ctt + Ck + TL + T + Cdp",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "CCVXD"
     }
   ],
   "footnotes": []

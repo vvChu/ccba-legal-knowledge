@@ -1,14 +1,13 @@
 ---
-title: "Mẫu Tờ trình kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01A)"
-document: "79/2025/TT-BTC"
-appendix: "mau_01a_to_trinh_ke_hoach_tong_the"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu"
+title: Mẫu số 01A - Mẫu Tờ trình kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01A)
+document: 79/2025/TT-BTC
+appendix: mau_01a_to_trinh_ke_hoach_tong_the
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu
 ---
 
-# Mẫu Tờ trình kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01A)
+# Mẫu số 01A — Mẫu Tờ trình kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01A)
 *(Ban hành kèm theo Thông tư số 79/2025/TT-BTC ngày 04/08/2025 của Bộ Tài chính)*
-
 ---
 
 Mẫu số 01A. Mẫu Tờ trình kế hoạch tổng thể lựa chọn nhà thầu

@@ -1,8 +1,12 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định số 349/2026/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu
-description: Nghị định số 349/2026/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà thầu
+title: Nghị định số 349/2026/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị định
+  quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà
+  thầu
+description: Nghị định số 349/2026/NĐ-CP sửa đổi, bổ sung một số điều của các Nghị
+  định quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn
+  nhà thầu
 tags:
 - vbpl
 - nghị_định
@@ -21,6 +25,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_349_2026_nd_cp.pdf
   sha256: d5f6e3793e80919e5e193b2a327a39d387e7b1edb64c6a00bda6545d3123988c
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 # __Chương I__

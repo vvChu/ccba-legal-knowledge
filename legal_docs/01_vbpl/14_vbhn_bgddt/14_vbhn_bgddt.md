@@ -1,8 +1,12 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: "Văn bản hợp nhất 14/VBHN-BGDĐT Thông tư ban hành Quy định tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học"
-description: "Văn bản hợp nhất 14/VBHN-BGDĐT ban hành Quy định tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học"
+title: Văn bản hợp nhất 14/VBHN-BGDĐT Thông tư ban hành Quy định tiêu chuẩn cơ sở
+  vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường
+  phổ thông có nhiều cấp học
+description: Văn bản hợp nhất 14/VBHN-BGDĐT ban hành Quy định tiêu chuẩn cơ sở vật
+  chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường
+  phổ thông có nhiều cấp học
 tags:
 - vbpl
 - van_ban_hop_nhat
@@ -23,6 +27,7 @@ pdf_anchor:
   path: ./sources/14_vbhn_bgddt.pdf
   sha256: 104f8f9211776f4ad73a056841c0129a77e16b2c7cb0f6c5b45231b7c6b6a06a
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 ---
 
 <a id="dieu-1"></a>

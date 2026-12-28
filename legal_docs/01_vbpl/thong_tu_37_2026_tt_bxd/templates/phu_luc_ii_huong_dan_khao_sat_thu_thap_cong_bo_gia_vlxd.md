@@ -1,14 +1,13 @@
 ---
-title: "HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG"
-document: "37/2026/TT-BXD"
-appendix: "Phụ lục II"
-type: "form_template"
-usage: "Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG
+document: 37/2026/TT-BXD
+appendix: Phụ lục II
+type: form_template
+usage: Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Phụ Lục II - HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG
+# Phụ lục II — HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG
 *(Kèm theo 37/2026/TT-BXD)*
-
 ---
 
 __PHỤ LỤC II__

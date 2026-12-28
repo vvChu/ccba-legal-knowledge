@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng
-description: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng
+title: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án
+  đầu tư xây dựng
+description: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý
+  dự án đầu tư xây dựng
 tags:
 - vbpl
 - nghị_định
@@ -22,6 +24,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_15_2021_nd_cp.pdf
   sha256: 37b51716194dc45788f1b234f1cb53006204e47247bed11022524ed41102721f
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 # __Chương I__

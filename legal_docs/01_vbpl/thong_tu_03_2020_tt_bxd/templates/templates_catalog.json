@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_03_2020_tt_bxd",
+  "total_templates": 2,
+  "templates": [
+    {
+      "template_id": "phu_luc_i",
+      "code": "phu_luc_i",
+      "title": "(Kèm theo Thông tư số 03/2020/TT-BXD ngày 28 tháng 7 năm 2020 của Bộ Xây dựng) KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_i.md",
+      "sha256": "727fff2602462b916fb28bb4b1a9f6fb996c4cf94ffa47314d4083f324db3aa2",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_ii",
+      "code": "phu_luc_ii",
+      "title": "CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_ii.md",
+      "sha256": "011928e46e1b226eaac7a94874540644e3ba5e34ce89240621faa7cc403d11fa",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

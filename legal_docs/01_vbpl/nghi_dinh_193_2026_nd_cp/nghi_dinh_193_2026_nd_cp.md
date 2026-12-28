@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 193/2026/NĐ-CP về Quyết toán vốn đầu tư dự án
 description: Tài liệu Nghị định quy định chính quy trong hệ thống tri thức xây dựng
@@ -21,8 +21,9 @@ effective_date: '2026-07-01'
 status: active
 pdf_anchor:
   path: ./sources/nghi_dinh_193_2026_nd_cp.pdf
-  sha256: a0a064fc9401ed4cc860100b171adad3258219086b3563abd37b3a8806630a4e
+  sha256: 66c91e4659f294ca57654e398b6cb158fb7c55d2cd140b7019a341d8e02c9c65
   cong_bao_number: Đang cập nhật
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: Luat-Xay-dung-2025-135-2025-QH15
   relation_type: guided_by

@@ -20,10 +20,10 @@ legal_basis:
   title: Luật Khoa học, công nghệ và đổi mới sáng tạo số 93/2025/QH15
 replaces:
 - 13/2019/NĐ-CP
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-11-23T09:25:55.942613+00:00'
+extracted_at: '2026-12-28T05:44:42.386401+00:00'
 issued_by: Chính phủ
 issued_date: '2025-10-14'
 published_date: ''
@@ -32,6 +32,7 @@ source_assets:
     sha256: 28c8bc46044ff70c2e10fa33b6c0f93472288b03b16771b8f2b3ef6b997a1332
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_268_2025_nd_cp/nghi_dinh_268_2025_nd_cp.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 084d96e6389d6ee834dbe406686c55e723e1e206fc524f701aacdc3ecef7d13f
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_268_2025_nd_cp/nghi_dinh_268_2025_nd_cp.docx
@@ -43,3 +44,5 @@ relations:
   - luat_93_2025_qh15
   replaces:
   - 13/2019/NĐ-CP
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

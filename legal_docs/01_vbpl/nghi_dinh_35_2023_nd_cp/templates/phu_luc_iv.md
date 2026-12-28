@@ -1,9 +1,8 @@
-# Phụ lục IV: MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ
+# Biểu mẫu: MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ (Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)
 
 > [!NOTE]
 > **Văn bản ban hành:** 35/2023/NĐ-CP
 > **Phụ lục:** Phụ lục số IV
-
 ---
 
 __PHỤ LỤC IV__

@@ -1,55 +1,151 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9381_2012",
   "total_tables": 6,
   "tables": [
     {
       "table_id": "bang_b_1",
+      "file_stem": "bang_b_1",
       "table_number": "B.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng B.1 - Vết nứt do tác động của lực trong kết cấu bê tông cốt thép",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_b_1.csv",
-      "json_file": "tables/json/bang_b_1.json"
-    },
-    {
-      "table_id": "bang_phu_luc_b",
-      "table_number": "PLB",
-      "title": "Bảng Phụ lục B",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_b.csv",
-      "json_file": "tables/json/bang_phu_luc_b.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Loại vết nứt",
+        "Hình dáng vết nứt",
+        "Cấu kiện bê tông cốt thép"
+      ],
+      "csv_path": "tables/csv/bang_b_1.csv",
+      "json_path": "tables/json/bang_b_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-b-1",
+        "muc-b-1-2"
+      ]
     },
     {
       "table_id": "bang_b_2",
+      "file_stem": "bang_b_2",
       "table_number": "B.2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng B.2 - Vết nứt trong dầm bê tông cốt thép",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_b_2.csv",
-      "json_file": "tables/json/bang_b_2.json"
-    },
-    {
-      "table_id": "bang_phu_luc_c",
-      "table_number": "PLC",
-      "title": "Bảng Phụ lục C",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_c.csv",
-      "json_file": "tables/json/bang_phu_luc_c.json"
-    },
-    {
-      "table_id": "bang_phu_luc_c_2",
-      "table_number": "PLC_2",
-      "title": "Bảng Phụ lục C (Phần 2)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_c_2.csv",
-      "json_file": "tables/json/bang_phu_luc_c_2.json"
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 2,
+      "headers": [
+        "Số TT vết nứt<br>(Hình B.3)",
+        "Nguyên nhân có thể gây nên sự hình thành vết nứt"
+      ],
+      "csv_path": "tables/csv/bang_b_2.csv",
+      "json_path": "tables/json/bang_b_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-b-2",
+        "hinh-b_3",
+        "muc-b-5-2"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
-      "title": "Bảng C.1 - Nguyên nhân gây nứt trong tường",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
+      "title": "Bảng C.1 - Nguyên nhân gây nứt trong tường",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 2,
+      "headers": [
+        "Số TT vết nứt<br>(Hình C.1)",
+        "Nguyên nhân có thể gây nứt"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "muc-c-3-4"
+      ]
+    },
+    {
+      "table_id": "bang_phu_luc_b",
+      "file_stem": "bang_phu_luc_b",
+      "table_number": "PLB",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục B",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "a) Bản kê hai cạnh",
+        "c) Bản kê 4 cạnh có $l_{1}$/$l_{2}$ > 2"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_b.csv",
+      "json_path": "tables/json/bang_phu_luc_b.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_phu_luc_c",
+      "file_stem": "bang_phu_luc_c",
+      "table_number": "PLC",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục C",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "a) Vết nứt (2 ÷ 4) trong thể xây",
+        "b) Vết nứt (1) trên bề mặt thể xây"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_c.csv",
+      "json_path": "tables/json/bang_phu_luc_c.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_phu_luc_c_2",
+      "file_stem": "bang_phu_luc_c_2",
+      "table_number": "PLC_2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục C (Phần 2)",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "a) Mặt bằng nhà",
+        "b) Tường trục 2"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_c_2.csv",
+      "json_path": "tables/json/bang_phu_luc_c_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

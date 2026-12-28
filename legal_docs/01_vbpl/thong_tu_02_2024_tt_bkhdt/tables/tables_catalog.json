@@ -1,47 +1,110 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_02_2024_tt_bkhdt",
   "total_tables": 4,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 01",
-      "rows": 4,
-      "cols": 8,
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 8,
+      "headers": [
+        "Stt",
+        "Tên           kỳ thi",
+        "Thời gian tổ chức thi",
+        "Địa điểm tổ chức thi",
+        "Số lượng thí sinh đủ điều kiện dự thi",
+        "Số lượng thí sinh được cấp chứng chỉ",
+        "Tỷ lệ % thí sinh được cấp chứng chỉ",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_01.csv",
-      "json": "tables/json/bang_01.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 02",
-      "rows": 3,
-      "cols": 4,
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 4,
+      "headers": [
+        "Stt",
+        "Nội dung",
+        "Số lượng",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_02.csv",
-      "json": "tables/json/bang_02.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 03",
-      "rows": 4,
-      "cols": 8,
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 8,
+      "headers": [
+        "Stt",
+        "Tên kỳ cấp gia hạn",
+        "Số lượng thí sinh đã được cấp chứng chỉ lần đầu",
+        "Số lượng thí sinh được cấp gia hạn chứng chỉ",
+        "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
+        "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
+        "Ghi chú",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_03.csv",
-      "json": "tables/json/bang_03.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_04",
-      "title": "Bảng 04",
-      "rows": 1,
-      "cols": 2,
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 04 — Đại diện hợp pháp của cơ quan, đơn vị [Ghi tên, chức danh, ký tên và đóng dấu]",
+      "title_source": "banner_row",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "",
+        "Đại diện hợp pháp của cơ quan, đơn vị [Ghi tên, chức danh, ký tên và đóng dấu]"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_04.csv",
-      "json": "tables/json/bang_04.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

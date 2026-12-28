@@ -1,7 +1,6 @@
-# Phụ lục II: HƯỚNG DẪN LẬP HỢP ĐỒNG DỰ ÁN ĐẦU TƯ KINH DOANH
+# Biểu mẫu: HƯỚNG DẪN LẬP HỢP ĐỒNG DỰ ÁN ĐẦU TƯ KINH DOANH (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)
 
 *(Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)*
-
 ---
 
 Phụ lục II

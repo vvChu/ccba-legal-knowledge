@@ -1,223 +1,748 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9386_2025",
   "total_tables": 27,
   "tables": [
     {
       "table_id": "bang_3_1",
+      "file_stem": "bang_3_1",
       "table_number": "3.1",
-      "title": "Bảng 3.1 - Các loại nền đất",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_3_1.csv",
-      "json_file": "tables/json/bang_3_1.json"
+      "title": "Bảng 3.1 - Các loại nền đất",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 5,
+      "headers": [
+        "Loại",
+        "Mô tả",
+        "Các tham số — $v_{s,30}$ (m/s)",
+        "Các tham số — $N_{SPT}$ (nhát/30 cm)",
+        "Các tham số — $C_{u}$ (kPa)"
+      ],
+      "csv_path": "tables/csv/bang_3_1.csv",
+      "json_path": "tables/json/bang_3_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 17,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "bang-bang-3-1",
+        "muc-3-1-2",
+        "muc-9-2-1"
+      ]
     },
     {
       "table_id": "bang_3_2",
+      "file_stem": "bang_3_2",
       "table_number": "3.2",
-      "title": "Bảng 3.2 - Giá trị của các tham số mô tả phổ phản ứng đàn hồi Loại 1",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_3_2.csv",
-      "json_file": "tables/json/bang_3_2.json"
+      "title": "Bảng 3.2 - Giá trị của các tham số mô tả phổ phản ứng đàn hồi Loại 1",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 5,
+      "headers": [
+        "Loại nền đất",
+        "S",
+        "$T_{B}$ (s)",
+        "$T_{C}$ (s)",
+        "$T_{D}$ (s)"
+      ],
+      "csv_path": "tables/csv/bang_3_2.csv",
+      "json_path": "tables/json/bang_3_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 20,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "bang-bang-3-2",
+        "hinh-3_1",
+        "muc-a-2",
+        "muc-b-5"
+      ]
     },
     {
       "table_id": "bang_3_3",
+      "file_stem": "bang_3_3",
       "table_number": "3.3",
-      "title": "Bảng 3.3 - Giá trị của các tham số mô tả phổ phản ứng đàn hồi Loại 2",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_3_3.csv",
-      "json_file": "tables/json/bang_3_3.json"
+      "title": "Bảng 3.3 - Giá trị của các tham số mô tả phổ phản ứng đàn hồi Loại 2",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 5,
+      "headers": [
+        "Loại nền đất",
+        "S",
+        "$T_{B}$ (s)",
+        "$T_{C}$ (s)",
+        "$T_{D}$ (s)"
+      ],
+      "csv_path": "tables/csv/bang_3_3.csv",
+      "json_path": "tables/json/bang_3_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 20,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "bang-bang-3-3",
+        "hinh-3_1",
+        "muc-b-5"
+      ]
     },
     {
       "table_id": "bang_3_4",
+      "file_stem": "bang_3_4",
       "table_number": "3.4",
-      "title": "Bảng 3.4 - Giá trị các tham số mô tả phổ phản ứng đàn hồi theo phương đứng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_3_4.csv",
-      "json_file": "tables/json/bang_3_4.json"
+      "title": "Bảng 3.4 - Giá trị các tham số mô tả phổ phản ứng đàn hồi theo phương đứng",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 5,
+      "headers": [
+        "Loại phổ",
+        "$a_{vg}$/$a_{g}$",
+        "TB<br>(S)",
+        "TC<br>(S)",
+        "TD<br>(S)"
+      ],
+      "csv_path": "tables/csv/bang_3_4.csv",
+      "json_path": "tables/json/bang_3_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 22,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "bang-bang-3-4",
+        "formula-3_11"
+      ]
     },
     {
       "table_id": "bang_3_5",
+      "file_stem": "bang_3_5",
       "table_number": "3.5",
-      "title": "Bảng 3.5 - Các giá trị $\\psi_{2,i}$ đối với nhà",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_3_5.csv",
-      "json_file": "tables/json/bang_3_5.json"
+      "title": "Bảng 3.5 - Các giá trị $\\psi_{2,i}$ đối với nhà",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 2,
+      "headers": [
+        "Tác động",
+        "$\\psi_{2,i}$"
+      ],
+      "csv_path": "tables/csv/bang_3_5.csv",
+      "json_path": "tables/json/bang_3_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 24,
+      "pdf_page_end": 27,
+      "referenced_by_clauses": [
+        "bang-bang-3-5",
+        "bang-bang-4-2",
+        "formula-3_17",
+        "muc-4-2-4"
+      ]
     },
     {
       "table_id": "bang_4_1",
+      "file_stem": "bang_4_1",
       "table_number": "4.1",
-      "title": "Bảng 4.1 - Các hệ quả của tính đều đặn của kết cấu trong phân tích và thiết kế chịu động đất",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_4_1.csv",
-      "json_file": "tables/json/bang_4_1.json"
+      "title": "Bảng 4.1 - Các hệ quả của tính đều đặn của kết cấu trong phân tích và thiết kế chịu động đất",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 5,
+      "headers": [
+        "Tính đều đặn — Mặt bằng",
+        "Tính đều đặn — Mặt đứng",
+        "Được phép đơn giản hóa — Mô hình",
+        "Được phép đơn giản hóa — Phân tích đàn hồi - tuyến tính",
+        "Hệ số ứng xử — (Phân tích tuyến tính)"
+      ],
+      "csv_path": "tables/csv/bang_4_1.csv",
+      "json_path": "tables/json/bang_4_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 27,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": [
+        "bang-bang-4-1",
+        "bang-bang-5-1",
+        "bang-bang-9-1",
+        "muc-4-2-3-1"
+      ]
     },
     {
       "table_id": "bang_4_2",
+      "file_stem": "bang_4_2",
       "table_number": "4.2",
-      "title": "Bảng 4.2 - Giá trị của φ để tính toán $\\psi_{Ei}$",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_4_2.csv",
-      "json_file": "tables/json/bang_4_2.json"
+      "title": "Bảng 4.2 - Giá trị của φ để tính toán $\\psi_{Ei}$",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Loại tác động thay đổi<sup>1)</sup>",
+        "Tầng",
+        "φ"
+      ],
+      "csv_path": "tables/csv/bang_4_2.csv",
+      "json_path": "tables/json/bang_4_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 29,
+      "pdf_page_end": 30,
+      "referenced_by_clauses": [
+        "bang-bang-4-2",
+        "formula-4_2"
+      ]
     },
     {
       "table_id": "bang_4_3",
+      "file_stem": "bang_4_3",
       "table_number": "4.3",
-      "title": "Bảng 4.3 - Cấp hậu quả",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_4_3.csv",
-      "json_file": "tables/json/bang_4_3.json"
+      "title": "Bảng 4.3 - Cấp hậu quả",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 4,
+      "headers": [
+        "Cấp hậu quả<sup>1)</sup>",
+        "Cấp hậu quả<sup>1)</sup>",
+        "Công trình",
+        "Hệ số tầm quan trọng ү$_{I}$"
+      ],
+      "csv_path": "tables/csv/bang_4_3.csv",
+      "json_path": "tables/json/bang_4_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 30,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "bang-bang-4-3",
+        "formula-4_24",
+        "muc-4-2-5",
+        "muc-4-3-3-1"
+      ]
     },
     {
       "table_id": "bang_4_4",
+      "file_stem": "bang_4_4",
       "table_number": "4.4",
-      "title": "Bảng 4.4 - Giá trị $q_{a}$ đối với các bộ phận phi kết cấu",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_4_4.csv",
-      "json_file": "tables/json/bang_4_4.json"
+      "title": "Bảng 4.4 - Giá trị $q_{a}$ đối với các bộ phận phi kết cấu",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Dạng bộ phận phi kết cấu",
+        "$q_{a}$"
+      ],
+      "csv_path": "tables/csv/bang_4_4.csv",
+      "json_path": "tables/json/bang_4_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-4-4",
+        "muc-4-3-5-4"
+      ]
     },
     {
       "table_id": "bang_5_1",
+      "file_stem": "bang_5_1",
       "table_number": "5.1",
-      "title": "Bảng 5.1 - Giá trị cơ bản của hệ số ứng xử, $q_{0}$, cho hệ có sự đều đặn theo mặt đứng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_5_1.csv",
-      "json_file": "tables/json/bang_5_1.json"
+      "title": "Bảng 5.1 - Giá trị cơ bản của hệ số ứng xử, $q_{0}$, cho hệ có sự đều đặn theo mặt đứng",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Loại kết cấu",
+        "Cấp độ dẻo trung bình",
+        "Cấp độ dẻo cao"
+      ],
+      "csv_path": "tables/csv/bang_5_1.csv",
+      "json_path": "tables/json/bang_5_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 47,
+      "pdf_page_end": 83,
+      "referenced_by_clauses": [
+        "bang-bang-5-1",
+        "formula-5_1",
+        "formula-5_5",
+        "muc-5-2-2-1",
+        "muc-5-2-3-5"
+      ]
     },
     {
       "table_id": "bang_6_1",
+      "file_stem": "bang_6_1",
       "table_number": "6.1",
-      "title": "Bảng 6.1 - Các quan niệm thiết kế, cấp độ dẻo và giới hạn trên của giá trị tham chiếu của hệ số ứng xử",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_6_1.csv",
-      "json_file": "tables/json/bang_6_1.json"
+      "title": "Bảng 6.1 - Các quan niệm thiết kế, cấp độ dẻo và giới hạn trên của giá trị tham chiếu của hệ số ứng xử",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Quan niệm thiết kế",
+        "Cấp độ dẻo",
+        "Phạm vi giá trị tham chiếu của hệ số ứng xử q"
+      ],
+      "csv_path": "tables/csv/bang_6_1.csv",
+      "json_path": "tables/json/bang_6_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 83,
+      "pdf_page_end": 85,
+      "referenced_by_clauses": [
+        "bang-bang-6-1",
+        "muc-6-1-2"
+      ]
     },
     {
       "table_id": "bang_6_2",
+      "file_stem": "bang_6_2",
       "table_number": "6.2",
-      "title": "Bảng 6.2 - Giới hạn trên của giá trị tham chiếu của hệ số ứng xử cho hệ kết cấu đều đặn theo phương đứng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_6_2.csv",
-      "json_file": "tables/json/bang_6_2.json"
+      "title": "Bảng 6.2 - Giới hạn trên của giá trị tham chiếu của hệ số ứng xử cho hệ kết cấu đều đặn theo phương đứng",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 3,
+      "headers": [
+        "Dạng kết cấu",
+        "Cấp độ dẻo — DCM",
+        "Cấp độ dẻo — DCH"
+      ],
+      "csv_path": "tables/csv/bang_6_2.csv",
+      "json_path": "tables/json/bang_6_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 85,
+      "pdf_page_end": 86,
+      "referenced_by_clauses": [
+        "bang-bang-6-1",
+        "bang-bang-6-2",
+        "bang-bang-7-2",
+        "hinh-6_1",
+        "muc-6-5-2",
+        "muc-7-3-2"
+      ]
     },
     {
       "table_id": "bang_6_3",
+      "file_stem": "bang_6_3",
       "table_number": "6.3",
-      "title": "Bảng 6.3 - Các yêu cầu về loại tiết diện thép của cấu kiện có khả năng tiêu tán năng lượng theo cấp độ dẻo và giá trị tham chiếu của hệ số ứng xử",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_6_3.csv",
-      "json_file": "tables/json/bang_6_3.json"
+      "title": "Bảng 6.3 - Các yêu cầu về loại tiết diện thép của cấu kiện có khả năng tiêu tán năng lượng theo cấp độ dẻo và giá trị tham chiếu của hệ số ứng xử",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Cấp độ dẻo",
+        "Giá trị tham chiếu của hệ số ứng xử q",
+        "Cấp tiết diện thép yêu cầu"
+      ],
+      "csv_path": "tables/csv/bang_6_3.csv",
+      "json_path": "tables/json/bang_6_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 86,
+      "pdf_page_end": 96,
+      "referenced_by_clauses": [
+        "bang-bang-6-3",
+        "muc-6-5-3",
+        "muc-7-6-1"
+      ]
     },
     {
       "table_id": "bang_7_1",
+      "file_stem": "bang_7_1",
       "table_number": "7.1",
-      "title": "Bảng 7.1 - Các quan niệm thiết kế, cấp độ dẻo và giới hạn trên của giá trị tham chiếu của hệ số ứng xử",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_7_1.csv",
-      "json_file": "tables/json/bang_7_1.json"
+      "title": "Bảng 7.1 - Các quan niệm thiết kế, cấp độ dẻo và giới hạn trên của giá trị tham chiếu của hệ số ứng xử",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Quan niệm thiết kế",
+        "Cấp độ dẻo",
+        "Phạm vi của giá trị tham chiếu của hệ số ứng xử q"
+      ],
+      "csv_path": "tables/csv/bang_7_1.csv",
+      "json_path": "tables/json/bang_7_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 96,
+      "pdf_page_end": 98,
+      "referenced_by_clauses": [
+        "bang-bang-7-1"
+      ]
     },
     {
       "table_id": "bang_7_2",
+      "file_stem": "bang_7_2",
       "table_number": "7.2",
-      "title": "Bảng 7.2 - Giới hạn trên của giá trị tham chiếu của hệ số ứng xử cho hệ kết cấu có tính chất đều đặn theo mặt đứng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_7_2.csv",
-      "json_file": "tables/json/bang_7_2.json"
+      "title": "Bảng 7.2 - Giới hạn trên của giá trị tham chiếu của hệ số ứng xử cho hệ kết cấu có tính chất đều đặn theo mặt đứng",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Dạng kết cấu",
+        "Cấp độ dẻo — DCM",
+        "Cấp độ dẻo — DCH"
+      ],
+      "csv_path": "tables/csv/bang_7_2.csv",
+      "json_path": "tables/json/bang_7_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 98,
+      "pdf_page_end": 102,
+      "referenced_by_clauses": [
+        "bang-bang-7-1",
+        "bang-bang-7-2",
+        "muc-7-5-2"
+      ]
     },
     {
       "table_id": "bang_7_3",
+      "file_stem": "bang_7_3",
       "table_number": "7.3",
-      "title": "Bảng 7.3 - Quan hệ giữa hệ số ứng xử và độ mảnh giới hạn của các bản thép của tiết diện tại vùng tới hạn của kết cấu liên hợp bọc",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_7_3.csv",
-      "json_file": "tables/json/bang_7_3.json"
+      "title": "Bảng 7.3 - Quan hệ giữa hệ số ứng xử và độ mảnh giới hạn của các bản thép của tiết diện tại vùng tới hạn của kết cấu liên hợp bọc",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Cấp độ dẻo — Giá trị tham chiếu của hệ số ứng xử (q)",
+        "DCM — q ≤ Từ 1,5 đến 2",
+        "DCM — Từ 1,5 đến 2 < q < 4",
+        "DCH — q > 4"
+      ],
+      "csv_path": "tables/csv/bang_7_3.csv",
+      "json_path": "tables/json/bang_7_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 102,
+      "pdf_page_end": 104,
+      "referenced_by_clauses": [
+        "bang-bang-7-3",
+        "formula-7_11",
+        "muc-7-10-3",
+        "muc-7-6-1",
+        "muc-7-6-5",
+        "muc-7-6-6"
+      ]
     },
     {
       "table_id": "bang_7_4",
+      "file_stem": "bang_7_4",
       "table_number": "7.4",
-      "title": "Bảng 7.4 - Giá trị giới hạn của tỷ số x/d theo độ dẻo của dầm liên hợp với bản",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_7_4.csv",
-      "json_file": "tables/json/bang_7_4.json"
+      "title": "Bảng 7.4 - Giá trị giới hạn của tỷ số x/d theo độ dẻo của dầm liên hợp với bản",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Cấp độ dẻo",
+        "q",
+        "$f_{y}$<br>N/$mm^{2}$",
+        "Giá trị giới hạn trên x/d"
+      ],
+      "csv_path": "tables/csv/bang_7_4.csv",
+      "json_path": "tables/json/bang_7_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 104,
+      "pdf_page_end": 105,
+      "referenced_by_clauses": [
+        "bang-bang-7-4",
+        "hinh-7_4"
+      ]
     },
     {
       "table_id": "bang_7_5_i",
+      "file_stem": "bang_7_5_i",
       "table_number": "7.5.I",
-      "title": "Bảng 7.5.I - Chiều rộng hữu hiệu $b_{e}$ của bản sàn khi phân tích đàn hồi",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_7_5_i.csv",
-      "json_file": "tables/json/bang_7_5_i.json"
+      "title": "Bảng 7.5.I - Chiều rộng hữu hiệu $b_{e}$ của bản sàn khi phân tích đàn hồi",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "$b_{e}$",
+        "Cấu kiện ngang",
+        "be cho I (phân tích đàn hồi)"
+      ],
+      "csv_path": "tables/csv/bang_7_5_i.csv",
+      "json_path": "tables/json/bang_7_5_i.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 105,
+      "pdf_page_end": 105,
+      "referenced_by_clauses": [
+        "bang-bang-7-5-i",
+        "hinh-7_6"
+      ]
     },
     {
       "table_id": "bang_7_5_ii",
+      "file_stem": "bang_7_5_ii",
       "table_number": "7.5.II",
-      "title": "Bảng 7.5.II - Chiều rộng hữu hiệu $b_{e}$ của bản sàn khi phân tích dẻo",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_7_5_ii.csv",
-      "json_file": "tables/json/bang_7_5_ii.json"
+      "title": "Bảng 7.5.II - Chiều rộng hữu hiệu $b_{e}$ của bản sàn khi phân tích dẻo",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 4,
+      "headers": [
+        "Dấu của mô men uốn",
+        "Vị trí",
+        "Cấu kiện ngang",
+        "$b_{e}$ cho $M_{Rd}$ (phân tích dẻo)"
+      ],
+      "csv_path": "tables/csv/bang_7_5_ii.csv",
+      "json_path": "tables/json/bang_7_5_ii.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 105,
+      "pdf_page_end": 114,
+      "referenced_by_clauses": [
+        "bang-bang-7-5-ii",
+        "formula-c_14",
+        "formula-c_7",
+        "formula-c_9",
+        "muc-c-3-3-2"
+      ]
     },
     {
       "table_id": "bang_8_1",
+      "file_stem": "bang_8_1",
       "table_number": "8.1",
-      "title": "Bảng 8.1 - Quan niệm thiết kế, các dạng kết cấu và trị số giới hạn trên của hệ số ứng xử đối với ba loại cấp độ dẻo",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_8_1.csv",
-      "json_file": "tables/json/bang_8_1.json"
+      "title": "Bảng 8.1 - Quan niệm thiết kế, các dạng kết cấu và trị số giới hạn trên của hệ số ứng xử đối với ba loại cấp độ dẻo",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 3,
+      "headers": [
+        "Quan niệm thiết kế và cấp độ dẻo",
+        "q",
+        "Ví dụ về dạng kết cấu"
+      ],
+      "csv_path": "tables/csv/bang_8_1.csv",
+      "json_path": "tables/json/bang_8_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 114,
+      "pdf_page_end": 115,
+      "referenced_by_clauses": [
+        "bang-bang-8-1",
+        "muc-8-1-3",
+        "muc-8-3"
+      ]
     },
     {
       "table_id": "bang_8_2",
+      "file_stem": "bang_8_2",
       "table_number": "8.2",
-      "title": "Bảng 8.2 - Các dạng kết cấu và giới hạn trên của hệ số ứng xử",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_8_2.csv",
-      "json_file": "tables/json/bang_8_2.json"
+      "title": "Bảng 8.2 - Các dạng kết cấu và giới hạn trên của hệ số ứng xử",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Các dạng kết cấu",
+        "Hệ số ứng xử q"
+      ],
+      "csv_path": "tables/csv/bang_8_2.csv",
+      "json_path": "tables/json/bang_8_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 115,
+      "pdf_page_end": 117,
+      "referenced_by_clauses": [
+        "bang-bang-8-1",
+        "bang-bang-8-2"
+      ]
     },
     {
       "table_id": "bang_9_1",
+      "file_stem": "bang_9_1",
       "table_number": "9.1",
-      "title": "Bảng 9.1 - Các loại kết cấu và giới hạn trên của hệ số ứng xử",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_9_1.csv",
-      "json_file": "tables/json/bang_9_1.json"
+      "title": "Bảng 9.1 - Các loại kết cấu và giới hạn trên của hệ số ứng xử",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Loại kết cấu",
+        "Hệ số ứng xử q"
+      ],
+      "csv_path": "tables/csv/bang_9_1.csv",
+      "json_path": "tables/json/bang_9_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 117,
+      "pdf_page_end": 118,
+      "referenced_by_clauses": [
+        "bang-bang-9-1",
+        "muc-9-3"
+      ]
     },
     {
       "table_id": "bang_9_2",
+      "file_stem": "bang_9_2",
       "table_number": "9.2",
-      "title": "Bảng 9.2 - Các yêu cầu hình học khuyến nghị cho tường",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_9_2.csv",
-      "json_file": "tables/json/bang_9_2.json"
+      "title": "Bảng 9.2 - Các yêu cầu hình học khuyến nghị cho tường",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 4,
+      "headers": [
+        "Loại khối xây",
+        "$t_{ef.min}$<br>mm",
+        "($h_{ef}$/$t_{ef}$)​$_{max}$",
+        "(L/h)$_{min}$​"
+      ],
+      "csv_path": "tables/csv/bang_9_2.csv",
+      "json_path": "tables/json/bang_9_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 118,
+      "pdf_page_end": 120,
+      "referenced_by_clauses": [
+        "bang-bang-9-2",
+        "muc-9-3",
+        "muc-9-5-1"
+      ]
     },
     {
       "table_id": "bang_9_3",
+      "file_stem": "bang_9_3",
       "table_number": "9.3",
-      "title": "Bảng 9.3 - Số tầng trên mặt đất cho phép được khuyến nghị và diện tích tối thiểu của tường chịu cắt đối với “nhà xây đơn giản”",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_9_3.csv",
-      "json_file": "tables/json/bang_9_3.json"
+      "title": "Bảng 9.3 - Số tầng trên mặt đất cho phép được khuyến nghị và diện tích tối thiểu của tường chịu cắt đối với “nhà xây đơn giản”",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 6,
+      "headers": [
+        "Gia tốc ở địa điểm xây dựng $a_{g}$.S — Loại công trình — Khối xây không có cốt thép",
+        "Gia tốc ở địa điểm xây dựng $a_{g}$.S — Số tầng (n) 2) — 1 — 2 — 3",
+        "≤ 0,07k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 2,0 — 3,0",
+        "≤ 0,10k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 2,0 — 2,5 — 5,0",
+        "≤ 0,15k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 3,5 — 5,0 — N/A",
+        "≤ 0,20k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — N/A"
+      ],
+      "csv_path": "tables/csv/bang_9_3.csv",
+      "json_path": "tables/json/bang_9_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 120,
+      "pdf_page_end": 128,
+      "referenced_by_clauses": [
+        "bang-bang-9-3",
+        "muc-9-7-2"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
-      "title": "Bảng A.1 - Các chu kỳ khống chế bổ sung đối với phổ chuyển vị",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
+      "title": "Bảng A.1 - Các chu kỳ khống chế bổ sung đối với phổ chuyển vị",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Dạng nền",
+        "$T_{E}$​ (s)",
+        "$T_{F}$​ (s)"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 128,
+      "pdf_page_end": 137,
+      "referenced_by_clauses": [
+        "bang-bang-a-1",
+        "muc-a-2"
+      ]
     },
     {
       "table_id": "bang_d_1",
+      "file_stem": "bang_d_1",
       "table_number": "D.1",
-      "title": "Bảng D.1 - Cấp hậu quả của công trình xây dựng",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_1.csv",
-      "json_file": "tables/json/bang_d_1.json"
+      "title": "Bảng D.1 - Cấp hậu quả của công trình xây dựng",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Cấp hậu quả",
+        "Cấp hậu quả",
+        "Công trình"
+      ],
+      "csv_path": "tables/csv/bang_d_1.csv",
+      "json_path": "tables/json/bang_d_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 137,
+      "pdf_page_end": 137,
+      "referenced_by_clauses": [
+        "bang-bang-d-1"
+      ]
     },
     {
       "table_id": "bang_e_1",
+      "file_stem": "bang_e_1",
       "table_number": "E.1",
-      "title": "Bảng E.1 - Danh mục các địa danh hành chính cấp tỉnh áp dụng các loại Phổ",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_e_1.csv",
-      "json_file": "tables/json/bang_e_1.json"
+      "title": "Bảng E.1 - Danh mục các địa danh hành chính cấp tỉnh áp dụng các loại Phổ",
+      "title_source": "caption",
+      "rows_count": 35,
+      "columns_count": 2,
+      "headers": [
+        "Địa danh",
+        "Loại phổ áp dụng"
+      ],
+      "csv_path": "tables/csv/bang_e_1.csv",
+      "json_path": "tables/json/bang_e_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 137,
+      "pdf_page_end": 138,
+      "referenced_by_clauses": [
+        "bang-bang-e-1"
+      ]
     }
   ]
 }

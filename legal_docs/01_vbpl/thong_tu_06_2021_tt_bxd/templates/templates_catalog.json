@@ -1,0 +1,41 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_06_2021_tt_bxd",
+  "total_templates": 3,
+  "templates": [
+    {
+      "template_id": "phu_luc_i",
+      "code": "phu_luc_i",
+      "title": "PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_i.md",
+      "sha256": "9c792392cfdc8697a0c061c32be448fc2f00d7c094100b3960e264748c83786d",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_ii",
+      "code": "phu_luc_ii",
+      "title": "PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_ii.md",
+      "sha256": "41733aadf119aaa08042af1865841d9dfc256a44748160227e580728daa8be0a",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_iii",
+      "code": "phu_luc_iii",
+      "title": "VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_iii.md",
+      "sha256": "361b8b97a77c776494c9fe57811d078c8e628c1ee8494bf66853cd79bf5a3377",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

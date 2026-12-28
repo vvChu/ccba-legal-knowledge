@@ -1,18 +1,59 @@
-# Gói Tri Thức Pháp Lý OKF v2.2: 73/2026/TT-BTC
+# Bản Đồ Định Vị Gói Tri Thức OKF v2.5 Universal: 73/2026/TT-BTC
 
 > [!NOTE]
-> **Văn bản:** Thông tư 73/2026/TT-BTC quy định hệ thống mẫu biểu trong công tác quyết toán vốn đầu tư  
-> **Cơ quan ban hành:** Bộ Tài chính (Người ký: KT. Bộ trưởng - Thứ trưởng Tạ Anh Tuấn).  
-> **Ngày ban hành:** 2026-06-25 | **Hiệu lực:** 2026-07-01.  
-> **Mỏ neo PDF Công báo:** [`thong_tu_73_2026_tt_btc.pdf`](./sources/thong_tu_73_2026_tt_btc.pdf) *(SHA-256: `98585a04eb1174e040409944cdafdb1ce2114d072055b866d24cb5f39ae3a5dd`)*.
+> **Văn bản:** Thông tư 73/2026/TT-BTC quy định hệ thống mẫu biểu trong công tác quyết toán vốn đầu tư
+> **Cơ quan ban hành:** Bộ Tài chính (Người ký: Tạ Anh Tuấn).
+> **Hiệu lực:** 2026-07-01 (`status: active`).
+> **Mỏ neo PDF Vector Kết xuất Song song (Dual-PDF) (`docx_vector_rendered`):** [thong_tu_73_2026_tt_btc.pdf](./sources/thong_tu_73_2026_tt_btc.pdf) *(SHA-256: `cfe773380ebcf65f10760a5c5264d441c47f571c011682e087e8025e36fd0ab1`)*. 
 
 ---
 
-## 📑 Danh Mục Thành Phần Gói Tri Thức (OKF v2.2 Bundle)
+## 1. Thành Phần Giao Diện Agent (OKF v2.5 Universal Compartments)
 
-- [Toàn văn Quy phạm (Markdown OKF v2.2)](./thong_tu_73_2026_tt_btc.md) — Thân văn bản quy phạm thuần khiết có gắn thẻ neo `#dieu-X`.
-- [Metadata Pháp lý & Đồ thị (YAML)](./metadata.yaml) — Đặc tả thuộc tính và cây đồ thị `legal_basis`.
-- [Cây Cú Pháp Điều Khoản (AST Clauses JSON)](./clauses.json) — 30 nodes điều khoản phục vụ AI QC & RAG.
-- [Bộ Đánh Giá Độ Chính Xác (QA Benchmark)](./qa_benchmark.json) — 30 cặp câu hỏi - câu trả lời đối soát.
-- [Kho Biểu Mẫu Chuẩn Hóa (Templates Directory)](./templates/) — 12 Biểu mẫu Markdown phục vụ Agent Copywriting & Sinh Hồ Sơ.
-- [Bảng Tra Cứu Kỹ Thuật (Tables Directory)](./tables/) — Thư mục bảng biểu cấu trúc hóa.
+- [Toàn văn Quy phạm](./thong_tu_73_2026_tt_btc.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
+- [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `30` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `30` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `18` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `12` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+
+## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
+
+- [Điều 1. Phạm vi điều chỉnh](./thong_tu_73_2026_tt_btc.md#dieu-1) `[L47–L50]` *(tr. 1)*
+- [Điều 2. Đối tượng áp dụng](./thong_tu_73_2026_tt_btc.md#dieu-2) `[L52–L55]` *(tr. 1)*
+- [Điều 3. Hệ thống mẫu biểu](./thong_tu_73_2026_tt_btc.md#dieu-3) `[L57–L60]` *(tr. 2)*
+- [Điều 4. Sử dụng mẫu biểu](./thong_tu_73_2026_tt_btc.md#dieu-4) `[L98–L99]` *(tr. 2)*
+- [Điều 5. Hiệu lực thi hành](./thong_tu_73_2026_tt_btc.md#dieu-5) `[L125–L126]` *(tr. 3)*
+
+## 3. Bảng Tra Cứu Trọng Tâm (`18` bảng)
+
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 5. Hiệu lực thi hành)
+- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (Điều 5. Hiệu lực thi hành)
+- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (Điều 5. Hiệu lực thi hành)
+- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (Điều 5. Hiệu lực thi hành)
+- [`bang_05`](./tables/csv/bang_05.csv): Bảng 05 (Điều 5. Hiệu lực thi hành)
+- [`bang_06`](./tables/csv/bang_06.csv): Bảng 06 (Điều 5. Hiệu lực thi hành)
+- [`bang_07`](./tables/csv/bang_07.csv): Bảng 07 (Điều 5. Hiệu lực thi hành)
+- [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (Điều 5. Hiệu lực thi hành)
+- [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (Điều 5. Hiệu lực thi hành)
+- [`bang_10`](./tables/csv/bang_10.csv): Bảng 10 (Điều 5. Hiệu lực thi hành)
+- *(Xem đầy đủ `18` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
+
+## 4. Biểu Mẫu Hành Chính (`12` mẫu)
+
+- [Mẫu số 01/QTDA](./templates/mau_01_qtda_bao_cao_tong_hop_quyet_toan_von_dau_tu_du_an.md): Mẫu số 01/QTDA — Báo cáo tổng hợp quyết toán vốn đầu tư dự án
+- [Mẫu số 02/QTDA](./templates/mau_02_qtda_danh_muc_van_ban.md): Mẫu số 02/QTDA — Danh mục văn bản
+- [Mẫu số 03/QTDA](./templates/mau_03_qtda_bang_doi_chieu_so_lieu.md): Mẫu số 03/QTDA — Bảng đối chiếu số liệu
+- [Mẫu số 04/QTDA](./templates/mau_04_qtda_chi_tiet_chi_phi_dau_tu_de_nghi_quyet_toan.md): Mẫu số 04/QTDA — Chi tiết chi phí đầu tư đề nghị quyết toán
+- [Mẫu số 05/QTDA](./templates/mau_05_qtda_chi_tiet_gia_tri_tai_san_hinh_thanh.md): Mẫu số 05/QTDA — Chi tiết giá trị tài sản hình thành
+- [Mẫu số 06/QTDA](./templates/mau_06_qtda_chi_tiet_gia_tri_vat_tu_vat_lieu_thiet_bi_ton_dong.md): Mẫu số 06/QTDA — Chi tiết giá trị vật tư, vật liệu, thiết bị tồn đọng
+- [Mẫu số 07/QTDA](./templates/mau_07_qtda_tinh_hinh_cong_no_cua_du_an.md): Mẫu số 07/QTDA — Tình hình công nợ của dự án
+- [Mẫu số 08/QTDA](./templates/mau_08_qtda_bao_cao_quyet_toan_du_an_chuan_bi_dau_tu.md): Mẫu số 08/QTDA — Báo cáo quyết toán vốn đầu tư dự án (chuẩn bị đầu tư / quy hoạch / dừng thực h
+- [Mẫu số 09/QTDA](./templates/mau_09_qtda_bao_cao_ket_qua_phe_duyet_tong_quyet_toan_du_an_quan_trong_quoc_gia.md): Mẫu số 09/QTDA — Báo cáo kết quả phê duyệt tổng quyết toán vốn đầu tư dự án quan trọng quốc gia
+- [Mẫu số 10/QTDA](./templates/mau_10_qtda_quyet_dinh_phe_duyet_quyet_toan_von_dau_tu.md): Mẫu số 10/QTDA — Quyết định phê duyệt quyết toán vốn đầu tư
+- *(Xem đầy đủ `12` biểu mẫu tại [templates_catalog.json](./templates/templates_catalog.json))*
+
+## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
+
+- **Thay thế / Bãi bỏ:** `27/2025/TT-BTC`, `91/2025/TT-BTC`
+- **Căn cứ ban hành:** `luật_ngân_sách_nhà_nước_số_89_2025_qh15`, `luật_đầu_tư_công_số_58_2024_qh15_được_sửa_đổi_bổ_s`, `luật_ban_hành_văn_bản_quy_phạm_pháp_luật_số_64_202`, `Luat-Xay-dung-2025-135-2025-QH15`, `nghị_định_số_193_2026_nđ_cp_ngày_01_tháng_6_năm_20`, `nghị_định_số_09_2019_nđ_cp_ngày_24_tháng_01_năm_20`

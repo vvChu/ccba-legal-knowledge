@@ -1,7 +1,14 @@
-﻿STTSTTSTT,Loại công trìnhLoại công trìnhLoại công trình,Thu nhập chịu thuế tính trướcThu nhập chịu thuế tính trướcThu nhập chịu thuế tính trước
-111,Công trình dân dụngCông trình dân dụngCông trình dân dụng,"5,55,55,5"
-222,Công trình công nghiệpCông trình công nghiệpCông trình công nghiệp,"6,06,06,0"
-333,Công trình giao thôngCông trình giao thôngCông trình giao thông,"6,06,06,0"
-444,Công trình nông nghiệp và môi trườngCông trình nông nghiệp và môi trườngCông trình nông nghiệp và môi trường,"5,55,55,5"
-555,Công trình hạ tầng kỹ thuậtCông trình hạ tầng kỹ thuậtCông trình hạ tầng kỹ thuật,"5,55,55,5"
-666,Dự toán lắp đặt thiết bị công nghệ trong các công trình xây dựng; xây lắp đường dây tải điện và trạm biến áp; thí nghiệm hiệu chỉnh điện đường dây và trạm biến áp.Dự toán lắp đặt thiết bị công nghệ trong các công trình xây dựng; xây lắp đường dây tải điện và trạm biến áp; thí nghiệm hiệu chỉnh điện đường dây và trạm biến áp.Dự toán lắp đặt thiết bị công nghệ trong các công trình xây dựng; xây lắp đường dây tải điện và trạm biến áp; thí nghiệm hiệu chỉnh điện đường dây và trạm biến áp.,"6,06,06,0"
+﻿STT,NỘI DUNG CHI PHÍ,CÁCH TÍNH,GIÁ TRỊ,KÝ HIỆU
+I,Chi phí trực tiếp,VL + NC + M,,T
+1,Chi phí vật liệu,,,VL
+2,Chi phí nhân công,,,NC
+3,Chi phí máy và thiết bị thi công,,,M
+II,Chi phí gián tiếp,C + TT,,GT
+1,Chi phí chung,"T x Tỷ lệ
+(NC x Tỷ lệ)",,C
+2,Chi phí một số công việc không xác định được khối lượng từ thiết kế,T x Tỷ lệ,,TT
+III,Thu nhập chịu thuế tính trước,(T + GT) x Tỷ lệ,,TL
+,Chi phí xây dựng trước thuế,(T + GT + TL),,GXDTT
+IV,Thuế giá trị gia tăng,GXDTT x TGTGT,,GTGT
+,CHI PHÍ XÂY DỰNG SAU THUẾ,GXDTT + GTGT,,
+V,Chi phí nhà tạm để ở và điều hành thi công,GXDTT x Tỷ lệ x TGTGT,,LT

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Quyết định số 1812/QĐ-BXD ban hành Từ điển dữ liệu Cơ sở dữ liệu quốc gia về
   hoạt động xây dựng và năng lực hành nghề hoạt động xây dựng (Phiên bản 1.0)
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/quyet_dinh_1812_qd_bxd_2026.pdf
   sha256: db769ac3c9f7795152aa7f8989b71974e9e2e18ef5afe0a87b8737a77627942e
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 ---
 
 

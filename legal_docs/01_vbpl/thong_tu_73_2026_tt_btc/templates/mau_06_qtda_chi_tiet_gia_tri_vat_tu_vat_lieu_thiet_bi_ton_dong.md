@@ -1,16 +1,17 @@
 ---
-title: "Mẫu số 06/QTDA — Chi tiết giá trị vật tư, vật liệu, thiết bị tồn đọng"
-document_number: "73/2026/TT-BTC"
-form_number: "Mẫu số 06/QTDA"
-type: "form_template"
+title: Mẫu số 06/QTDA - Mẫu số 06/QTDA — Chi tiết giá trị vật tư, vật liệu, thiết
+  bị tồn đọng
+document_number: 73/2026/TT-BTC
+form_number: Mẫu số 06/QTDA
+type: form_template
+document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 06/QTDA
+# Mẫu số 06/QTDA — Mẫu số 06/QTDA — Chi tiết giá trị vật tư, vật liệu, thiết bị tồn đọng
 ## CHI TIẾT GIÁ TRỊ VẬT TƯ, VẬT LIỆU, THIẾT BỊ TỒN ĐỌNG
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 73/2026/TT-BTC ngày 25 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 

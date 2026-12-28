@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_23_2024_nd_cp",
+  "total_templates": 2,
+  "templates": [
+    {
+      "template_id": "phu_luc_01_bang_theo_doi_tien_do",
+      "code": "phu_luc_01_bang_theo_doi_tien_do",
+      "title": "BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_01_bang_theo_doi_tien_do.md",
+      "sha256": "044032bdd6fb825decd6ceb155a85102bc72dc6f1b9547317d431655d6e0a5cb",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_02_hop_dong_du_an",
+      "code": "phu_luc_02_hop_dong_du_an",
+      "title": "HƯỚNG DẪN LẬP HỢP ĐỒNG DỰ ÁN ĐẦU TƯ KINH DOANH (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_02_hop_dong_du_an.md",
+      "sha256": "ffe9d7cfec77ad5526e95e8df810100e017cfe2483eb888a54e14bd6d0e267dd",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

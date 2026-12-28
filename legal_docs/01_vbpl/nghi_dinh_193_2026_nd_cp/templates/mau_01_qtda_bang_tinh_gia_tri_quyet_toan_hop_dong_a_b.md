@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)"
-document: "193/2026/NĐ-CP"
-form_number: "Mẫu số 01/QTDA"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 01/QTDA - Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa
+  chủ đầu tư và nhà thầu (Quyết toán A - B)
+document: 193/2026/NĐ-CP
+form_number: Mẫu số 01/QTDA
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu Số 01/QTDA - Bảng Tính Giá Trị Quyết Toán Hợp Đồng (Quyết Toán A - B)
+# Mẫu số 01/QTDA — Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)
 *(Kèm theo Nghị định số 193/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*
-
 ---
 
 Mẫu số 01/QTDA

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Văn bản quy phạm pháp luật THONG_TU_02_2024_TT_BKHDT
 description: Văn bản quy phạm pháp luật THONG_TU_02_2024_TT_BKHDT
@@ -19,8 +19,9 @@ effective_date: '2026-10-03'
 status: active
 pdf_anchor:
   path: ./sources/thong_tu_02_2024_tt_bkhdt.pdf
-  sha256: UNVERIFIED
+  sha256: 3c1b65a8e204cf88c1d39aae3625085d196916aaf05e9c1f5f1e9acb294496f6
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 ---
 
 # __Chương I__

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định số 85/2020/NĐ-CP quy định chi tiết một số điều của Luật Kiến trúc
 description: Nghị định số 85/2020/NĐ-CP ban hành ngày 17/07/2020
@@ -22,6 +22,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_85_2020_nd_cp.pdf
   sha256: cc3b9a839f502827f9e20b44c459ede5eeb42c62efe7cb5e9827f401686b12ed
   cong_bao_number: 733+734/2020
+  pdf_origin: born_digital_signed_pdf
 ---
 
 # Chương I - QUY ĐỊNH CHUNG

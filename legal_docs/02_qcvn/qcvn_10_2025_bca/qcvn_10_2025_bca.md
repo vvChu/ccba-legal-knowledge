@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_tcvn
 title: TEMP CONVERT — temp_convert
 description: TEMP CONVERT — temp_convert
@@ -19,8 +19,9 @@ effective_date: ''
 status: active
 pdf_anchor:
   path: ./sources/temp_convert.pdf
-  sha256: ''
+  sha256: 68f56e36b6ce9d5f4244154249db15e62eaae32bcaaa29013b47d5305dfddcba
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_vector_pdf
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

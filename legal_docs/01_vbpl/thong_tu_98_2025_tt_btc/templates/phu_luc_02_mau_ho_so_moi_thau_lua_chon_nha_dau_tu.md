@@ -1,7 +1,6 @@
-# PHU LUC 02 MAU HO SO MOI THAU LUA CHON NHA DAU TU
+# Biểu mẫu: NỘI DUNG TRAO ĐỔI VỀ HỒ SƠ MỜI THẦU ĐỐI VỚI DỰ ÁN ÁP DỤNG HÌNH THỨC ĐÀM PHÁN CẠNH TRANH (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của
 
 *(Ban hành kèm theo Thông tư số 98/2025/TT-BTC ngày 27/10/2025 của Bộ trưởng Bộ Tài chính)*
-
 ---
 
 Phụ lục II

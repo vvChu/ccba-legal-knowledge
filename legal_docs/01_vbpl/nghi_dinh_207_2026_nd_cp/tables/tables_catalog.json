@@ -1,35 +1,79 @@
-[
-  {
-    "table_id": "bang_03",
-    "file_stem": "bang_03",
-    "title": "Bang 03",
-    "columns_count": 3,
-    "rows_count": 0,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_03.json",
-    "csv_path": "tables/csv/bang_03.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_04",
-    "file_stem": "bang_04",
-    "title": "Bang 04",
-    "columns_count": 4,
-    "rows_count": 0,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_04.json",
-    "csv_path": "tables/csv/bang_04.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
-    "file_stem": "bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
-    "title": "Bang Danh Muc Cong Trinh Anh Huong An Toan Cong Dong",
-    "columns_count": 4,
-    "rows_count": 0,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.json",
-    "csv_path": "tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv",
-    "has_normative_conditions": false
-  }
-]
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_207_2026_nd_cp",
+  "total_tables": 3,
+  "tables": [
+    {
+      "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 03",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_04",
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 04",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 4,
+      "headers": [
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
+      "file_stem": "bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
+      "table_number": "danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang Danh Muc Cong Trinh Anh Huong An Toan Cong Dong",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Loại công trình",
+        "Tiêu chí phân cấp",
+        "Quy mô"
+      ],
+      "csv_path": "tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv",
+      "json_path": "tables/json/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

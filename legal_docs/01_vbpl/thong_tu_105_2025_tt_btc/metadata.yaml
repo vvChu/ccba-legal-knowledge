@@ -11,20 +11,23 @@ signer: Bộ trưởng Bộ Tài chính
 pdf_path: ./sources/thong_tu_105_2025_tt_btc.pdf
 pdf_sha256: 4ac6f1b0553b79834df8ea40f7c499592e2995f194692453ea92c5bf16efe6f8
 pdf_status: verified
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
 legal_basis:
 - doc_id: luat_dau_thau_2023_22_2023_qh15
   title: Luật Đấu thầu số 22/2023/QH15
 replaces: []
-extracted_at: '2026-10-03T05:20:00.000000+00:00'
+extracted_at: '2026-12-28T05:45:52.288318+00:00'
 source_assets:
   pdf:
     sha256: 4ac6f1b0553b79834df8ea40f7c499592e2995f194692453ea92c5bf16efe6f8
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_105_2025_tt_btc/thong_tu_105_2025_tt_btc.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 4c447feee5d36ad7c95cea77ee3a2b9efcb0844cd360a506a381328b27b324d1
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_105_2025_tt_btc/thong_tu_105_2025_tt_btc.docx
     status: verified
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 07:2023/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng
   kỹ thuật
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/qcvn_07_2023_bxd.pdf
   sha256: 0c191f4c008671255aeffd08d334edc2da0c4b1410a2c7f006bfe813e5676435
   cong_bao_number: 15/2023/TT-BXD
+  pdf_origin: docx_vector_rendered
 relations:
   replaces: QCVN-07-2016-BXD
 artifacts:

@@ -1,55 +1,173 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_02_2020_bca",
   "total_tables": 6,
   "tables": [
     {
       "table_id": "bang_2_4_1",
+      "file_stem": "bang_2_4_1",
       "table_number": "2.4.1",
-      "title": "Bảng 2.4.1 - Công suất và dòng điện bảo vệ quá tải roto của động cơ điện",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_2_4_1.csv",
-      "json_file": "tables/json/bang_2_4_1.json"
+      "title": "Bảng 2.4.1 - Công suất và dòng điện bảo vệ quá tải roto của động cơ điện",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 3,
+      "headers": [
+        "Công suất định mức động cơ điện",
+        "",
+        "Dòng điện 380V/3 Pha/50Hz bảo vệ<br>quá tải rotor (A)"
+      ],
+      "csv_path": "tables/csv/bang_2_4_1.csv",
+      "json_path": "tables/json/bang_2_4_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-2-4-1"
+      ]
     },
     {
       "table_id": "bang_phu_luc_a",
+      "file_stem": "bang_phu_luc_a",
       "table_number": "PLA",
-      "title": "Bảng Phụ lục A",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_a.csv",
-      "json_file": "tables/json/bang_phu_luc_a.json"
+      "title": "Bảng Phụ lục A",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 8,
+      "headers": [
+        "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)",
+        "Kích thước ống tối thiểu danh định (mm)",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_a.csv",
+      "json_path": "tables/json/bang_phu_luc_a.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_phu_luc_b",
+      "file_stem": "bang_phu_luc_b",
       "table_number": "PLB",
-      "title": "Bảng Phụ lục B",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_b.csv",
-      "json_file": "tables/json/bang_phu_luc_b.json"
+      "title": "Bảng Phụ lục B",
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 8,
+      "headers": [
+        "STT",
+        "Công việc/thiết bị cần bảo<br>dưỡng",
+        "Kiểm<br>tra<br>trực<br>quan",
+        "Kiểm tra<br>bằng<br>thiết bị<br>đo<br>lường",
+        "Thay<br>mới",
+        "Làm<br>vệ<br>sinh",
+        "Kiểm<br>tra<br>hoạt<br>động",
+        "Tần<br>suất<br>bảo<br>dưỡng"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_b.csv",
+      "json_path": "tables/json/bang_phu_luc_b.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_phu_luc_b_2",
+      "file_stem": "bang_phu_luc_b_2",
       "table_number": "PLB_2",
-      "title": "Bảng Phụ lục B (Phần 2)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_b_2.csv",
-      "json_file": "tables/json/bang_phu_luc_b_2.json"
+      "title": "Bảng Phụ lục B (Phần 2)",
+      "title_source": "caption",
+      "rows_count": 19,
+      "columns_count": 8,
+      "headers": [
+        "STT",
+        "Công việc/thiết bị cần bảo<br>dưỡng",
+        "Kiểm<br>tra<br>trực<br>quan",
+        "Kiểm tra<br>bằng<br>thiết bị<br>đo<br>lường",
+        "Thay<br>mới",
+        "Làm<br>vệ<br>sinh",
+        "Kiểm<br>tra<br>hoạt<br>động",
+        "Tần<br>suất<br>bảo<br>dưỡng"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_b_2.csv",
+      "json_path": "tables/json/bang_phu_luc_b_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_phu_luc_b_3",
+      "file_stem": "bang_phu_luc_b_3",
       "table_number": "PLB_3",
-      "title": "Bảng Phụ lục B (Phần 3)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_b_3.csv",
-      "json_file": "tables/json/bang_phu_luc_b_3.json"
+      "title": "Bảng Phụ lục B (Phần 3)",
+      "title_source": "caption",
+      "rows_count": 23,
+      "columns_count": 8,
+      "headers": [
+        "STT",
+        "Công việc/thiết bị cần bảo<br>dưỡng",
+        "Kiểm<br>tra<br>trực<br>quan",
+        "Kiểm tra<br>bằng<br>thiết bị<br>đo<br>lường",
+        "Thay<br>mới",
+        "Làm<br>vệ<br>sinh",
+        "Kiểm<br>tra<br>hoạt<br>động",
+        "Tần<br>suất<br>bảo<br>dưỡng"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_b_3.csv",
+      "json_path": "tables/json/bang_phu_luc_b_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_phu_luc_b_4",
+      "file_stem": "bang_phu_luc_b_4",
       "table_number": "PLB_4",
-      "title": "Bảng Phụ lục B (Phần 4)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_b_4.csv",
-      "json_file": "tables/json/bang_phu_luc_b_4.json"
+      "title": "Bảng Phụ lục B (Phần 4)",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 8,
+      "headers": [
+        "STT",
+        "Công việc/thiết bị cần bảo<br>dưỡng",
+        "Kiểm<br>tra<br>trực<br>quan",
+        "Kiểm tra<br>bằng<br>thiết bị<br>đo<br>lường",
+        "Thay<br>mới",
+        "Làm<br>vệ<br>sinh",
+        "Kiểm<br>tra<br>hoạt<br>động",
+        "Tần<br>suất<br>bảo<br>dưỡng"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_b_4.csv",
+      "json_path": "tables/json/bang_phu_luc_b_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

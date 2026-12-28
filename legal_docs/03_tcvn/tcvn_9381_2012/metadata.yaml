@@ -1,7 +1,7 @@
 id: tcvn_9381_2012
-document_number: "TCVN 9381:2012"
+document_number: TCVN 9381:2012
 type: Tiêu chuẩn quốc gia
-title: "TCVN 9381:2012 — Hướng dẫn đánh giá mức độ nguy hiểm của kết cấu nhà"
+title: TCVN 9381:2012 — Hướng dẫn đánh giá mức độ nguy hiểm của kết cấu nhà
 status: active
 issued_by: Bộ Khoa học và Công nghệ
 signer: Tổng cục Tiêu chuẩn Đo lường Chất lượng
@@ -25,10 +25,13 @@ source_assets:
     sha256: e4e679ffa146bcf6cb92bed9400632fe8d09900eec7a2674c8c97d2802a4b853
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9381_2012/tcvn_9381_2012.pdf
     status: verified
+    origin: gazette_scan_pdf
 relations:
   replaces:
   - TCXDVN 373:2006
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-11T08:13:37.769592+00:00'
+extracted_at: '2026-12-28T05:47:32.047760+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

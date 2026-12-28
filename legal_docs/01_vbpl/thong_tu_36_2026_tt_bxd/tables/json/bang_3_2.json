@@ -1,0 +1,62 @@
+{
+  "table_id": "bang_3_2",
+  "table_number": "3.2",
+  "title": "Bảng 3.2: ĐỊNH MỨC CHI PHÍ CHUNG TRONG GIAI ĐOẠN LẬP TỔNG MỨC ĐẦU TƯ XÂY DỰNG",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 10,
+  "columns_count": 3,
+  "headers": [
+    "TT",
+    "Loại công trình[1] thuộc dự án",
+    "Tỷ lệ (%)"
+  ],
+  "records": [
+    {
+      "TT": "1",
+      "Loại công trình[1] thuộc dự án": "Công trình dân dụng",
+      "Tỷ lệ (%)": "7,3"
+    },
+    {
+      "TT": "",
+      "Loại công trình[1] thuộc dự án": "Riêng công trình tu bổ, phục hồi di tích lịch sử, văn hoá",
+      "Tỷ lệ (%)": "11,6"
+    },
+    {
+      "TT": "2",
+      "Loại công trình[1] thuộc dự án": "Công trình công nghiệp",
+      "Tỷ lệ (%)": "6,2"
+    },
+    {
+      "TT": "",
+      "Loại công trình[1] thuộc dự án": "Riêng công trình xây dựng đường hầm thủy điện, hầm lò",
+      "Tỷ lệ (%)": "7,3"
+    },
+    {
+      "TT": "3",
+      "Loại công trình[1] thuộc dự án": "Công trình giao thông",
+      "Tỷ lệ (%)": "6,2"
+    },
+    {
+      "TT": "",
+      "Loại công trình[1] thuộc dự án": "Riêng công trình hầm giao thông",
+      "Tỷ lệ (%)": "7,3"
+    },
+    {
+      "TT": "4",
+      "Loại công trình[1] thuộc dự án": "Công trình nông nghiệp và môi trường",
+      "Tỷ lệ (%)": "6,1"
+    },
+    {
+      "TT": "",
+      "Loại công trình[1] thuộc dự án": "Riêng công trình đường hầm",
+      "Tỷ lệ (%)": "7,3"
+    },
+    {
+      "TT": "5",
+      "Loại công trình[1] thuộc dự án": "Công trình hạ tầng kỹ thuật",
+      "Tỷ lệ (%)": "5,5"
+    }
+  ],
+  "footnotes": []
+}

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Quyết định 258/QĐ-TTg phê duyệt Lộ trình áp dụng Mô hình thông tin công trình
   (BIM) trong hoạt động xây dựng
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/quyet_dinh_258_qd_ttg_2023.pdf
   sha256: e41d6a7f53322ac320a0aa5712ffe93378f9fd1a8f50adbeaaa9e677c53a49e8
   cong_bao_number: null
+  pdf_origin: born_digital_vector_pdf
 ---
 
 

@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
-title: "QCVN 01:2020/BCT — Quy chuẩn kỹ thuật quốc gia về Yêu cầu thiết kế cửa hàng xăng dầu"
-description: "Quy chuẩn kỹ thuật quốc gia về Yêu cầu thiết kế cửa hàng xăng dầu ban hành kèm Thông tư 15/2020/TT-BCT"
+title: QCVN 01:2020/BCT — Quy chuẩn kỹ thuật quốc gia về Yêu cầu thiết kế cửa hàng
+  xăng dầu
+description: Quy chuẩn kỹ thuật quốc gia về Yêu cầu thiết kế cửa hàng xăng dầu ban
+  hành kèm Thông tư 15/2020/TT-BCT
 tags:
 - qcvn
 - xang_dau
@@ -24,6 +26,7 @@ pdf_anchor:
   path: ./sources/qcvn_01_2020_bct.pdf
   sha256: ad62a4417b9a598dd82c2e55cff72080babeeb24ac05d3f778bafc847f22ec20
   cong_bao_number: 15/2020/TT-BCT
+  pdf_origin: gazette_scan_pdf
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

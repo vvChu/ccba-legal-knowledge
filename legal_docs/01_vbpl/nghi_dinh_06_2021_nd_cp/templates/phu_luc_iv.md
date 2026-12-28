@@ -1,9 +1,8 @@
-# Phụ lục IV: BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
+# Biểu mẫu: ……., ngày……. tháng……. năm……… BÁO CÁO ĐỊNH KỲ VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH/HẠNG MỤC CÔNG TRÌNH
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số IV
-
 ---
 
 __PHỤ LỤC IV__

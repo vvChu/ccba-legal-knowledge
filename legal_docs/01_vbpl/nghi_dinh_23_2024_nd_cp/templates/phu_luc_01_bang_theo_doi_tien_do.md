@@ -1,7 +1,6 @@
-# Phụ lục I: BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ
+# Biểu mẫu: BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)
 
 *(Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)*
-
 ---
 
 Phụ lục I

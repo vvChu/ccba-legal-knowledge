@@ -1,98 +1,180 @@
-[
-  {
-    "table_id": "bang_03",
-    "file_stem": "bang_03",
-    "title": "Bảng 03",
-    "columns_count": 4,
-    "rows_count": 122,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_03.json",
-    "csv_path": "tables/csv/bang_03.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_04",
-    "file_stem": "bang_04",
-    "title": "Bảng 04",
-    "columns_count": 2,
-    "rows_count": 2,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_04.json",
-    "csv_path": "tables/csv/bang_04.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_05",
-    "file_stem": "bang_05",
-    "title": "Bảng 05",
-    "columns_count": 4,
-    "rows_count": 146,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_05.json",
-    "csv_path": "tables/csv/bang_05.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_s",
-    "file_stem": "bang_s",
-    "title": "Bảng số 02. Dữ liệu về năng lực hoạt động xây dựng được thu thập, cập nhật qua thủ tục cấp chứng chỉ hành nghề hoạt động xây dựng để tạo lập cơ sở dữ liệu quốc gia về hoạt động xây dựng",
-    "columns_count": 4,
-    "rows_count": 12,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_s.json",
-    "csv_path": "tables/csv/bang_s.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_07",
-    "file_stem": "bang_07",
-    "title": "Bảng 07",
-    "columns_count": 3,
-    "rows_count": 19,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_07.json",
-    "csv_path": "tables/csv/bang_07.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_08",
-    "file_stem": "bang_08",
-    "title": "Bảng 08",
-    "columns_count": 2,
-    "rows_count": 3,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_08.json",
-    "csv_path": "tables/csv/bang_08.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_15",
-    "file_stem": "bang_15",
-    "title": "Bảng 15",
-    "columns_count": 2,
-    "rows_count": 2,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_15.json",
-    "csv_path": "tables/csv/bang_15.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_18",
-    "file_stem": "bang_18",
-    "title": "Bảng 18",
-    "columns_count": 2,
-    "rows_count": 1,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_18.json",
-    "csv_path": "tables/csv/bang_18.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  }
-]
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_39_2026_tt_bxd",
+  "total_tables": 7,
+  "tables": [
+    {
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (PHỤ LỤC I)",
+      "title_source": "section_context",
+      "rows_count": 122,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
+        "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-4",
+        "dieu-3-khoan-5",
+        "dieu-6-khoan-1"
+      ]
+    },
+    {
+      "table_id": "bang_02",
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02 (PHỤ LỤC II)",
+      "title_source": "section_context",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Bảng số 01",
+        "Dữ liệu về dự án đầu tư xây dựng, công trình xây dựng, năng lực hoạt động xây dựng được thu thập, cập nhật để tạo lập Cơ sở dữ liệu quốc gia về hoạt động xây dựng, Cơ sở dữ liệu chuyên ngành"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-4",
+        "dieu-6-khoan-1"
+      ]
+    },
+    {
+      "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng 03 (PHỤ LỤC II)",
+      "title_source": "section_context",
+      "rows_count": 146,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
+        "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 3,
+      "footnotes": [
+        "Ghi chú:",
+        "+ Đối với trường hợp đã thực hiện các thủ tục trước đó, tổ chức đề nghị thực hiện thủ tục nhập mã số dự án đầu tư xây dựng đã có trên hệ thống (nếu có); các trường dữ liệu được hệ thống tự động cập nhật vào bảng dữ liệu điều chỉnh; tổ chức đề nghị thực hiện thủ tục rà soát, cập nhật các nội dung điều chỉnh.",
+        "+ Trường hợp chưa đủ cơ sở để phê duyệt dữ liệu lên Hệ thống thông tin về hoạt động xây dựng, cơ quan giải quyết thủ tục, phê duyệt dữ liệu lên Hệ thống phải có Văn bản gửi cơ quan, tổ chức đề nghị thực hiện thủ tục để thông báo rõ lý do về việc chưa phê duyệt dữ liệu lên Hệ thống và hướng dẫn nội dung phải chỉnh sửa, hoàn thiện bảo đảm việc nhập, cập nhật dữ liệu lên Hệ thống theo quy định."
+      ],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_02_2",
+      "file_stem": "bang_02_2",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng số 02. Dữ liệu về năng lực hoạt động xây dựng được thu thập, cập nhật qua thủ tục cấp chứng chỉ hành nghề hoạt động xây dựng để tạo lập cơ sở dữ liệu quốc gia về hoạt động xây dựng",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Tên trường dữ liệu",
+        "Mô tả dữ liệu",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_02_2.csv",
+      "json_path": "tables/json/bang_02_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 26,
+      "pdf_page_end": 68,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_05",
+      "file_stem": "bang_05",
+      "table_number": "05",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 05 (PHỤ LỤC III)",
+      "title_source": "section_context",
+      "rows_count": 19,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "Loại dự án đầu tư xây dựng/công trình xây dựng",
+        "Chỉ tiêu, thông số chính"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_06",
+      "file_stem": "bang_06",
+      "table_number": "06",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 06 (PHỤ LỤC IV)",
+      "title_source": "section_context",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Mẫu số 01",
+        "Phiếu đề nghị đăng tải thông tin"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_07",
+      "file_stem": "bang_07",
+      "table_number": "07",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 07 (PHỤ LỤC V)",
+      "title_source": "section_context",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Mẫu số 01",
+        "Văn bản điện tử đề nghị cung cấp thông tin"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

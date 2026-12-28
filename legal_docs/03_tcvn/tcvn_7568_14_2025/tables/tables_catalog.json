@@ -1,25 +1,59 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_7568_14_2025",
   "total_tables": 2,
   "tables": [
     {
       "table_id": "bang_p14_01",
+      "file_stem": "bang_p14_01",
       "table_number": "1",
-      "title": "Bảng 1 - Khoảng cách giữa các đầu báo cháy khói dựa trên mức thay đổi không khí",
+      "part_id": "p14",
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_p14_01.csv",
-      "json_file": "tables/json/bang_p14_01.json",
-      "part_id": "p14"
+      "title": "Bảng 1 - Khoảng cách giữa các đầu báo cháy khói dựa trên mức thay đổi không khí",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Bội số trao đổi khí trên giờ",
+        "Khoảng cách giữa các đầu báo cháy, m",
+        "Khoảng cách từ đầu báo cháy đến tường hoặc vách ngăn, m"
+      ],
+      "csv_path": "tables/csv/bang_p14_01.csv",
+      "json_path": "tables/json/bang_p14_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 25,
+      "pdf_page_end": 27,
+      "referenced_by_clauses": [
+        "bang-bang-p14-01",
+        "muc-5-9-1-1-5"
+      ]
     },
     {
       "table_id": "bang_p14_02",
+      "file_stem": "bang_p14_02",
       "table_number": "2",
-      "title": "Bảng 2 - Quy định lắp đặt đầu báo cháy khói kiểu hút",
+      "part_id": "p14",
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_p14_02.csv",
-      "json_file": "tables/json/bang_p14_02.json",
-      "part_id": "p14"
+      "title": "Bảng 2 - Quy định lắp đặt đầu báo cháy khói kiểu hút",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Độ nhạy của đầu báo cháy khói kiểu hút",
+        "Chiều cao tối đa khu vực bảo vệ (m)",
+        "Bán kính bảo vệ của 1 lỗ hút (m)"
+      ],
+      "csv_path": "tables/csv/bang_p14_02.csv",
+      "json_path": "tables/json/bang_p14_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 27,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": [
+        "bang-bang-p14-02"
+      ]
     }
   ]
 }

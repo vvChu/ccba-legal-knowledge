@@ -1,8 +1,8 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
-title: "QCVN 26:2025/BNNMT — Quy chuẩn kỹ thuật quốc gia về Tiếng ồn"
-description: "Quy chuẩn kỹ thuật quốc gia về Tiếng ồn ban hành kèm Thông tư 01/2025/TT-BNNMT"
+title: QCVN 26:2025/BNNMT — Quy chuẩn kỹ thuật quốc gia về Tiếng ồn
+description: Quy chuẩn kỹ thuật quốc gia về Tiếng ồn ban hành kèm Thông tư 01/2025/TT-BNNMT
 tags:
 - qcvn
 - tieng_on
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/qcvn_26_2025_bnnmt.pdf
   sha256: 834b612ff96c3e6752052f508671881e25f101cf36b581db19d3452dcefc253f
   cong_bao_number: 01/2025/TT-BNNMT
+  pdf_origin: gazette_scan_pdf
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

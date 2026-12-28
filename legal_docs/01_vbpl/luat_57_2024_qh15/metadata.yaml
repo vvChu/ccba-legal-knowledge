@@ -1,7 +1,8 @@
 id: luat_57_2024_qh15
 document_number: 57/2024/QH15
 type: Luật
-title: Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu (Số 57/2024/QH15)
+title: Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu
+  tư theo phương thức đối tác công tư và Luật Đấu thầu (Số 57/2024/QH15)
 status: active
 issued_by: Quốc hội
 signer: Trần Thanh Mẫn
@@ -22,11 +23,14 @@ source_assets:
     sha256: 364ebb2459cf4f3638d31690682a362c7fb47e3fc30161f56574eabf43226bf3
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_57_2024_qh15/luat_57_2024_qh15.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: b289728758ddf81fa4e99edfb6e76c49376f92052edb4b0ee36705d179a7eef4
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_57_2024_qh15/luat_57_2024_qh15.docx
     status: verified
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-03T10:47:05.000000+00:00'
+extracted_at: '2026-12-28T05:44:04.042615+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

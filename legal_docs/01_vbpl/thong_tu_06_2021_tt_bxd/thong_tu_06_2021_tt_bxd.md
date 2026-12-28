@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Thông tư số 06/2021/TT-BXD quy định về phân cấp công trình xây dựng và hướng dẫn áp dụng trong quản lý hoạt động đầu tư xây dựng
-description: Thông tư số 06/2021/TT-BXD quy định về phân cấp công trình xây dựng và hướng dẫn áp dụng trong quản lý hoạt động đầu tư xây dựng
+title: Thông tư số 06/2021/TT-BXD quy định về phân cấp công trình xây dựng và hướng
+  dẫn áp dụng trong quản lý hoạt động đầu tư xây dựng
+description: Thông tư số 06/2021/TT-BXD quy định về phân cấp công trình xây dựng và
+  hướng dẫn áp dụng trong quản lý hoạt động đầu tư xây dựng
 tags:
 - vbpl
 - thông_tư
@@ -21,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_06_2021_tt_bxd.pdf
   sha256: 5e64b48bcfa9660ac17df2019c6b9c95e01d49e181bbe650c9fbd9eed33ce817
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 

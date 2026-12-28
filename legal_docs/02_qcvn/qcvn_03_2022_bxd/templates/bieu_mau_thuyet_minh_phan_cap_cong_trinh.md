@@ -1,7 +1,6 @@
-# BIỂU MẪU THUYẾT MINH PHÂN CẤP CÔNG TRÌNH THEO QCVN 03:2022/BXD
+# Biểu mẫu: I. THÔNG TIN DỰ ÁN VÀ CÔNG TRÌNH Tên dự án: [Tên Dự Án Đầu Tư Xây Dựng] Địa điểm xây dựng: [Địa chỉ / Tỉnh, Thành phố]
 
 ## BẢNG XÁC ĐỊNH CẤP HẬU QUẢ VÀ THỜI HẠN SỬ DỤNG THIẾT KẾ CÔNG TRÌNH
-
 ---
 
 ### I. THÔNG TIN DỰ ÁN VÀ CÔNG TRÌNH

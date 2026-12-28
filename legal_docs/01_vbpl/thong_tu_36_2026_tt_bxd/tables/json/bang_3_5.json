@@ -1,0 +1,62 @@
+{
+  "table_id": "bang_3_5",
+  "table_number": "3.5",
+  "title": "Bảng 3.5: ĐỊNH MỨC CHI PHÍ MỘT SỐ CÔNG VIỆC KHÔNG XÁC ĐỊNH ĐƯỢC KHỐI LƯỢNG TỪ THIẾT KẾ",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 10,
+  "columns_count": 3,
+  "headers": [
+    "STT",
+    "Loại công trình",
+    "Tỷ lệ (%)"
+  ],
+  "records": [
+    {
+      "STT": "[1]",
+      "Loại công trình": "[2]",
+      "Tỷ lệ (%)": "[3]"
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình dân dụng",
+      "Tỷ lệ (%)": "2,5"
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình công nghiệp",
+      "Tỷ lệ (%)": "2,0"
+    },
+    {
+      "STT": "",
+      "Loại công trình": "Riêng công tác xây dựng trong đường hầm thủy điện, hầm lò",
+      "Tỷ lệ (%)": "6,5"
+    },
+    {
+      "STT": "3",
+      "Loại công trình": "Công trình giao thông",
+      "Tỷ lệ (%)": "2,0"
+    },
+    {
+      "STT": "",
+      "Loại công trình": "Riêng công tác xây dựng trong đường hầm giao thông",
+      "Tỷ lệ (%)": "6,5"
+    },
+    {
+      "STT": "4",
+      "Loại công trình": "Công trình nông nghiệp và môi trường",
+      "Tỷ lệ (%)": "2,0"
+    },
+    {
+      "STT": "",
+      "Loại công trình": "Riêng công tác xây dựng trong đường hầm",
+      "Tỷ lệ (%)": "6,5"
+    },
+    {
+      "STT": "5",
+      "Loại công trình": "Công trình hạ tầng kỹ thuật",
+      "Tỷ lệ (%)": "2,0"
+    }
+  ],
+  "footnotes": []
+}

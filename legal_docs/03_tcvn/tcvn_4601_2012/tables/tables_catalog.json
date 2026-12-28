@@ -1,87 +1,271 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_4601_2012",
   "total_tables": 10,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Yêu cầu về chất lượng sử dụng và chất lượng xây dựng công sở cơ quan HCNN theo cấp công trình",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Yêu cầu về chất lượng sử dụng và chất lượng xây dựng công sở cơ quan HCNN theo cấp công trình",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Cấp công trình",
+        "Chất lượng sử dụng",
+        "Chất lượng xây dựng công trình — Niên hạn sử dụng",
+        "Chất lượng xây dựng công trình — Bậc chịu lửa"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 3,
+      "pdf_page_end": 8,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-4-2-3"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Chiều rộng hành lang trong công sở",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Chiều rộng hành lang trong công sở",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Loại hành lang",
+        "Chiều rộng<br>m"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 8,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-7-9-4-5"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Chiều rộng thông thủy cầu thang",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Chiều rộng thông thủy cầu thang",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Loại cầu thang",
+        "Chiều rộng tối thiểu một vế thang"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-7-11-1-4"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Khoảng cách giới hạn cho phép đi theo đường thoát nạn từ cửa ra vào của phòng xa nhất đến lối ra thoát nạn gần nhất",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Khoảng cách giới hạn cho phép đi theo đường thoát nạn từ cửa ra vào của phòng xa nhất đến lối ra thoát nạn gần nhất",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 6,
+      "headers": [
+        "Bậc chịu lửa",
+        "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Đến 2",
+        "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Từ lớn hơn 2 đến 3",
+        "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Từ lớn hơn 3 đến 4",
+        "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Từ lớn hơn 4 đến 5",
+        "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Lớn hơn 5"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 11,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "muc-8-3"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Hệ số độ rọi tự nhiên tối thiểu",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Hệ số độ rọi tự nhiên tối thiểu",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 6,
+      "headers": [
+        "Phân cấp hoạt động thị giác — Mức độ chính xác",
+        "Phân cấp hoạt động thị giác — Kích thước vật phân biệt mm",
+        "Chiếu sáng bên — Độ rọi ánh sáng tự nhiên trong nhà lux",
+        "Chiếu sáng bên — Hệ số độ rơi tự nhiên tối thiểu %",
+        "Chiếu sáng trên — Độ rọi ánh sáng tự nhiên trong nhà lux",
+        "Chiếu sáng trên — Hệ số độ rọi tự nhiên trung bình %"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "muc-9-3"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6 - Độ rọi tối thiểu trên bề mặt làm việc hoặc vật cần phân biệt",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6 - Độ rọi tối thiểu trên bề mặt làm việc hoặc vật cần phân biệt",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Loại phòng",
+        "Dải độ rọi làm việc"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 12,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "muc-9-4"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
-      "title": "Bảng A.1 - Tiêu chuẩn diện tích một chỗ làm việc của cán bộ, công chức trong cơ quan nhà nước",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
-    },
-    {
-      "table_id": "bang_phu_luc_b",
-      "table_number": "PLB",
-      "title": "Bảng Phụ lục B",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_b.csv",
-      "json_file": "tables/json/bang_phu_luc_b.json"
+      "title": "Bảng A.1 - Tiêu chuẩn diện tích một chỗ làm việc của cán bộ, công chức trong cơ quan nhà nước",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 3,
+      "headers": [
+        "Chức danh",
+        "Tiêu chuẩn diện tích từ tối thiểu tới tối đa cho 1 chỗ làm việc<br>$m^{2}$/người",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 15,
+      "pdf_page_end": 17,
+      "referenced_by_clauses": [
+        "bang-bang-a-1"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
-      "title": "Bảng C.1 - Số lượng vốn tài liệu tối thiểu ban đầu của thư viện các cơ quan nhà nước",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
+      "title": "Bảng C.1 - Số lượng vốn tài liệu tối thiểu ban đầu của thư viện các cơ quan nhà nước",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Loại thư viện",
+        "Số lượng vốn tài liệu tối thiểu ban đầu — Số lượng bản sách",
+        "Số lượng vốn tài liệu tối thiểu ban đầu — Số báo, tạp chí"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 17,
+      "pdf_page_end": 17,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "muc-c-7"
+      ]
     },
     {
       "table_id": "bang_d_1",
+      "file_stem": "bang_d_1",
       "table_number": "D.1",
-      "title": "Bảng D.1 - Các thông số về chỉ tiêu nhiệt độ, độ ẩm trong phòng và tiếng ồn cho phép",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_1.csv",
-      "json_file": "tables/json/bang_d_1.json"
+      "title": "Bảng D.1 - Các thông số về chỉ tiêu nhiệt độ, độ ẩm trong phòng và tiếng ồn cho phép",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 6,
+      "headers": [
+        "Tên phòng",
+        "Mùa hè — Nhiệt độ $^{o}$C",
+        "Mùa hè — Độ ẩm tương đối %",
+        "Mùa đông — Nhiệt độ $^{o}$C",
+        "Mùa đông — Độ ẩm tương đối %",
+        "Tiêu chuẩn tiếng ồn cấp âm (A) dB"
+      ],
+      "csv_path": "tables/csv/bang_d_1.csv",
+      "json_path": "tables/json/bang_d_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 17,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": [
+        "bang-bang-d-1"
+      ]
+    },
+    {
+      "table_id": "bang_phu_luc_b",
+      "file_stem": "bang_phu_luc_b",
+      "table_number": "PLB",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục B",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 4,
+      "headers": [
+        "Vệ sinh nam:",
+        "100 người một xí — 35 người một tiểu — Từ 1 đến 3 xí có một bồn rửa tay",
+        "Vệ sinh nữ:",
+        "50 người một xí — 300 người một phòng rửa — Từ 1 đến 3 xí một bồn rửa tay"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_b.csv",
+      "json_path": "tables/json/bang_phu_luc_b.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

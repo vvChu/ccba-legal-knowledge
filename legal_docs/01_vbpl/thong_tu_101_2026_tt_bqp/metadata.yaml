@@ -29,7 +29,7 @@ legal_basis:
     Luật Xây dựng về quản lý hoạt động xây dựng
 - doc_id: nghị_định_số_206_2026_nđ_cp_của_chính_phủ_về_quản_
   title: Nghị định số 206/2026/NĐ-CP của Chính phủ về quản lý chi phí đầu tư xây dựng
-replaces: &id001
+replaces:
 - 106/2021/TT-BQP
 bundle_path: legal_docs/01_vbpl/thong_tu_101_2026_tt_bqp/
 cong_bao_number: Đang cập nhật
@@ -38,6 +38,7 @@ source_assets:
     sha256: 8512ccb3393c2d1f833a7de251ac46a9847a0d0da154a33004210651def327d7
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_101_2026_tt_bqp/thong_tu_101_2026_tt_bqp.pdf
     status: verified
+    origin: born_digital_vector_pdf
   docx:
     sha256: f174b547c868d88a1d4d41abb14f3d29123f2ed8a92caefa8e11c15e6931e884
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_101_2026_tt_bqp/thong_tu_101_2026_tt_bqp.docx
@@ -45,7 +46,10 @@ source_assets:
 source_url: https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-101-2026-TT-BQP-quy-dinh-chi-tiet-linh-vuc-quoc-phong-713990.aspx
 relations:
   guided_by: Luat-Xay-dung-2025-135-2025-QH15
-  replaces: *id001
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-05T01:30:13.506554+00:00'
+  replaces:
+  - 106/2021/TT-BQP
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:45:51.262367+00:00'
+okf_version: '2.5'
+pdf_origin: born_digital_vector_pdf

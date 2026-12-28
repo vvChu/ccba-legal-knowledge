@@ -1,64 +1,75 @@
 {
   "table_id": "bang_13",
-  "title": "Bảng 13",
-  "rows_count": 7,
+  "table_number": "13",
+  "title": "Bảng 13 (MỤC 1)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 8,
   "columns_count": 6,
   "headers": [
-    "STTSTTSTT",
-    "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ",
-    "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ",
-    "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT",
-    "GIÁ TRỊ SAU THUẾGIÁ TRỊGIÁ TRỊ  SAU THUẾSAU THUẾ",
-    "KÝ HIỆUKÝKÝ  HIỆUHIỆU"
+    "STT",
+    "NỘI DUNG CHI PHÍ",
+    "GIÁ TRỊ TRƯỚC THUẾ",
+    "THUẾ GTGT",
+    "GIÁ TRỊ SAU THUẾ",
+    "KÝ HIỆU"
   ],
   "records": [
     {
-      "STTSTTSTT": "[1][1][1]",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "[2][2][2]",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "[3][3][3]",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "[4][4][4]",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊGIÁ TRỊ  SAU THUẾSAU THUẾ": "[5][5][5]",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "[6][6][6]"
+      "STT": "[1]",
+      "NỘI DUNG CHI PHÍ": "[2]",
+      "GIÁ TRỊ TRƯỚC THUẾ": "[3]",
+      "THUẾ GTGT": "[4]",
+      "GIÁ TRỊ SAU THUẾ": "[5]",
+      "KÝ HIỆU": "[6]"
     },
     {
-      "STTSTTSTT": "111",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí thiết kế xây dựng công trìnhChiChi  phíphí  thiếtthiết  kếkế  xâyxây  dựngdựng  công trìnhcông trình",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊGIÁ TRỊ  SAU THUẾSAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTKGGTKTK"
+      "STT": "1",
+      "NỘI DUNG CHI PHÍ": "Chi phí bảo hiểm công trình",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "222",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí giám sát thi công xây dựngChi phí giám sát thi công xâyChi phí giám sát thi công xây  dựngdựng",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊGIÁ TRỊ  SAU THUẾSAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GGSGGGSGS"
+      "STT": "2",
+      "NỘI DUNG CHI PHÍ": "Phí thẩm định thiết kế",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": ".........",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": ".........",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊGIÁ TRỊ  SAU THUẾSAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": ""
+      "STT": "3",
+      "NỘI DUNG CHI PHÍ": "Chi phí kiểm tra công tác nghiệm thu",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": ".........",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "Chi phí tư vấn khác có liên quan đến công trình (nếu có)Chi phí tư vấn khác có liên quan đến công trình (nếu có)Chi phí tư vấn khác có liên quan đến công trình (nếu có)",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊGIÁ TRỊ  SAU THUẾSAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTVKGGTVKTVK"
+      "STT": "...",
+      "NỘI DUNG CHI PHÍ": "...",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     },
     {
-      "STTSTTSTT": "",
-      "NỘI DUNG CHI PHÍNỘI DUNG CHI PHÍNỘI DUNG CHI PHÍ": "TỔNG CỘNGTỔNG CỘNGTỔNG CỘNG",
-      "GIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾGIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGTTHUẾTHUẾ  GTGTGTGT": "",
-      "GIÁ TRỊ SAU THUẾGIÁ TRỊGIÁ TRỊ  SAU THUẾSAU THUẾ": "",
-      "KÝ HIỆUKÝKÝ  HIỆUHIỆU": "GTVGGTVTV"
+      "STT": "...",
+      "NỘI DUNG CHI PHÍ": "Các loại chi phí khác có liên quan",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
+    },
+    {
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "TỔNG CỘNG",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GK"
     }
   ],
   "footnotes": []

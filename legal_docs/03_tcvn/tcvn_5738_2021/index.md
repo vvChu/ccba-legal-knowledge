@@ -1,41 +1,51 @@
-# Gói Tri Thức Quy Chuẩn / Tiêu Chuẩn OKF v2.4: TCVN 5738:2021
+# Bản Đồ Định Vị Gói Tri Thức OKF v2.5 Universal: TCVN 5738:2021
 
 > [!NOTE]
-> **Tài liệu:** TCVN 5738:2021 — Phòng cháy chữa cháy - Hệ thống báo cháy tự động - Yêu cầu kỹ thuật
-> **Cơ quan ban hành:** Bộ Khoa học và Công nghệ (Quyết định số 3456/QĐ-BKHCN).
-> **Hiệu lực:** 2021-12-29.
-> **Mỏ neo PDF Công báo:** [tcvn_5738_2021.pdf](./sources/tcvn_5738_2021.pdf) *(SHA-256: `3c572562ff90cfc8d49c1aaa62c60bca81aaa5fe3f89202374a7701ba3727d0a`)*.
+> **Văn bản:** TCVN 5738:2021 Phòng cháy chữa cháy - Hệ thống báo cháy tự động - Yêu cầu kỹ thuật
+> **Cơ quan ban hành:** Bộ Khoa học và Công nghệ (Người ký: Bộ trưởng Bộ Khoa học và Công nghệ (QĐ 3456/QĐ-BKHCN)).
+> **Hiệu lực:** 2021-12-29 (`status: active`).
+> **Mỏ neo PDF Vector Kết xuất Song song (Dual-PDF) (`docx_vector_rendered`):** [tcvn_5738_2021.pdf](./sources/tcvn_5738_2021.pdf) *(SHA-256: `09f232314e39626aa1d48b8b120fa306981555a72f3e75f3968bb8fc92318b75`)*. 
 
 ---
 
-## 📑 Danh Mục Thành Phần Gói Tri Thức (OKF v2.4 Bundle)
+## 1. Thành Phần Giao Diện Agent (OKF v2.5 Universal Compartments)
 
-- [Toàn văn Tiêu chuẩn (Markdown OKF v2.4)](./tcvn_5738_2021.md) — Thân văn bản quy phạm thuần khiết nguyên văn 100%.
-- [Metadata Pháp lý & Đồ thị (YAML)](./metadata.yaml) — Đặc tả thuộc tính văn bản & nguồn gốc.
-- [Cây Cú Pháp Điều Khoản (AST Clauses JSON)](./clauses.json) — 87 nodes điều khoản phục vụ AI QC & RAG.
-- [Bộ Đánh Giá Độ Chính Xác (QA Benchmark)](./qa_benchmark.json) — 87 cặp câu hỏi - câu trả lời đối soát.
-- [Kho Module Phụ Lục Kỹ Thuật (Annexes Directory)](./annexes/) — 2 Module Phụ lục quy phạm kỹ thuật:
-  - [Phụ lục A - Chọn đầu báo cháy tự động theo tính chất các cơ sở được trang bị](./annexes/phu_luc_a_chon_dau_bao_chay_tu_dong.md)
-  - [Phụ lục B - Vị trí lắp đặt nút ấn báo cháy](./annexes/phu_luc_b_vi_tri_lap_dat_nut_an_bao_chay.md)
-- [Bảng Tra Cứu Số Hóa (Tables Directory)](./tables/) — 5 Bảng tra cứu số học (CSV + JSON).
-- [Hình Ảnh Kỹ Thuật (Figures Directory)](./figures/) — 4 Hình vẽ sơ đồ kỹ thuật.
-- [Ngăn Kéo Nguồn Gốc (Sources Directory)](./sources/) — Tệp gốc DOCX và PDF Công báo số hóa.
+- [Toàn văn Quy phạm](./tcvn_5738_2021.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
+- [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `87` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `87` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `5` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `2` phụ lục quy phạm độc lập.
+- [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
----
+## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-## 📖 MỤC LỤC TIÊU CHUẨN
+- [4.1  Việc thiết kế, lắp đặt hệ thống báo cháy phải tuân thủ các yêu cầu, quy định của các tiêu chuẩn hiện](./tcvn_5738_2021.md#muc-4-1) `[L197–L198]` *(tr. 3)*
+- [4.2  Hệ thống báo cháy phải đáp ứng những yêu cầu sau:](./tcvn_5738_2021.md#muc-4-2) `[L201–L214]` *(tr. 3)*
+- [4.3  Hệ thống báo cháy phải bảo đảm độ tin cậy và thực hiện đầy đủ các chức năng đã được đề ra mà không x](./tcvn_5738_2021.md#muc-4-3) `[L217–L218]` *(tr. 3)*
+- [4.4  Những tác động bên ngoài gây ra sự cố cho một bộ phận của hệ thống không được gây ra những sự cố tiế](./tcvn_5738_2021.md#muc-4-4) `[L221–L222]` *(tr. 3)*
+- [4.5  Hệ thống báo cháy bao gồm các bộ phận cơ bản: Trung tâm báo cháy, đầu báo cháy tự động, hộp nút ấn b](./tcvn_5738_2021.md#muc-4-5) `[L225–L226]` *(tr. 3)*
+- [4.6  Khi lựa chọn loại đầu báo cháy cần lưu ý các vấn đề sau:](./tcvn_5738_2021.md#muc-4-6) `[L229–L230]` *(tr. 3)*
+- [4.6.1  Chọn loại đầu báo cháy khói có độ nhạy phù hợp đối với các loại khói khác nhau.](./tcvn_5738_2021.md#muc-4-6-1) `[L233–L234]` *(tr. 4)*
+- [4.6.2  Sử dụng đầu báo lửa tại những nơi:](./tcvn_5738_2021.md#muc-4-6-2) `[L237–L244]` *(tr. 4)*
+- [4.6.3  Độ nhạy của đầu báo cháy lửa phải tương ứng với phổ phát xạ của ngọn lửa tạo bởi các vật liệu cháy](./tcvn_5738_2021.md#muc-4-6-3) `[L247–L248]` *(tr. 4)*
+- [4.6.4  Sử dụng đầu báo nhiệt ở những nơi khi xảy ra cháy ở giai đoạn ban đầu của đám cháy chủ yếu phát si](./tcvn_5738_2021.md#muc-4-6-4) `[L251–L252]` *(tr. 4)*
+- [4.6.5  Không nên sử dụng đầu báo cháy nhiệt gia tăng hoặc đầu báo cháy nhiệt kép (nhiệt gia tăng và nhiệt](./tcvn_5738_2021.md#muc-4-6-5) `[L255–L258]` *(tr. 4)*
+- [4.6.6  Khi chọn đầu báo cháy nhiệt, cần lưu ý rằng ngưỡng nhiệt độ kích hoạt của đầu báo cháy nhiệt cố đị](./tcvn_5738_2021.md#muc-4-6-6) `[L261–L262]` *(tr. 4)*
+- [4.6.7  Khi không xác định được hiện tượng đặc trưng của sự cháy trong khu vực bảo vệ, nên sử dụng kết hợp](./tcvn_5738_2021.md#muc-4-6-7) `[L265–L270]` *(tr. 4)*
+- [5.1  Trung tâm báo cháy phải có chức năng tự động kiểm tra tín hiệu từ các đầu báo cháy, kênh báo cháy và](./tcvn_5738_2021.md#muc-5-1) `[L273–L274]` *(tr. 4)*
+- [5.2  Trung tâm báo cháy phải đặt ở những nơi thường xuyên có người trực suốt ngày đêm. Trong trường hợp k](./tcvn_5738_2021.md#muc-5-2) `[L277–L280]` *(tr. 4)*
+- [5.3  Trung tâm báo cháy phải được lắp đặt trên tường, vách ngăn, trên bàn tại những nơi không nguy hiểm v](./tcvn_5738_2021.md#muc-5-3) `[L283–L284]` *(tr. 4)*
+- *(… và 69 điều/mục khác trong `clauses.json`)*
 
-* Lời nói đầu
-* 1. Phạm vi áp dụng
-* 2. Tài liệu viện dẫn
-* 3. Thuật ngữ và định nghĩa
-* 4. Quy định chung
-* 5. Yêu cầu thiết kế đối với trung tâm báo cháy
-* 6. Yêu cầu thiết kế đầu báo cháy
-* 7. Yêu cầu thiết kế đối với nút ấn báo cháy
-* 8. Yêu cầu thiết kế đối với cáp, dây tín hiệu và thiết bị điều khiển
-* 9. Yêu cầu thiết kế âm thanh và ánh sáng
-* 10. Yêu cầu thiết kế đối với nguồn điện và tiếp đất bảo vệ
-* Phụ lục A (Tham khảo) - Chọn đầu báo cháy tự động theo tính chất các cơ sở được trang bị
-* Phụ lục B (Tham khảo) - Vị trí lắp đặt nút ấn báo cháy tùy thuộc vào mục đích của các tòa nhà và các vị trí
-* Thư mục tài liệu tham khảo
+## 3. Bảng Tra Cứu Trọng Tâm (`5` bảng)
+
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Quy định lắp đặt đầu báo cháy khói kiểu điểm
+- [`bang_02`](./tables/csv/bang_02.csv): Bảng 2 - Quy định lắp đặt đầu báo cháy nhiệt kiểu điểm
+- [`bang_03`](./tables/csv/bang_03.csv): Bảng 3 - Quy định lắp đặt đầu báo cháy khói kiểu hút
+- [`bang_a_1`](./tables/csv/bang_a_1.csv): Bảng A.1 - Chọn đầu báo cháy tự động theo tính chất các cơ sở được trang bị
+- [`bang_b_1`](./tables/csv/bang_b_1.csv): Bảng B.1 - Vị trí lắp đặt nút ấn báo cháy tùy thuộc vào mục đích của các tòa nhà và các vị trí
+
+## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
+
+- **Thay thế / Bãi bỏ:** `TCVN 5738:2001`

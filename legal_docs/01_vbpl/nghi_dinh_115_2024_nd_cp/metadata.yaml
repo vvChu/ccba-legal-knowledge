@@ -1,6 +1,7 @@
 id: nghi_dinh_115_2024_nd_cp
 document_number: 115/2024/NĐ-CP
-title: Nghị định số 115/2024/NĐ-CP quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất
+title: Nghị định số 115/2024/NĐ-CP quy định chi tiết một số điều và biện pháp thi
+  hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án đầu tư có sử dụng đất
 type: Nghị định
 issued_by: Chính phủ
 signer: Phó Thủ tướng Trần Hồng Hà
@@ -17,7 +18,7 @@ source_assets:
     sha256: ed1fc87cb35b04c515ce65b79b69c4736b7a9cac959c6666a733d18dd4f4de6d
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_115_2024_nd_cp/nghi_dinh_115_2024_nd_cp.pdf
     status: verified
-    origin: official_gazette_vector
+    origin: born_digital_vector_pdf
   docx:
     sha256: 4ce6f5c5882731eed08c45b46a27dde33e27bb3fb9a0258591b998778e1f5927
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_115_2024_nd_cp/nghi_dinh_115_2024_nd_cp.docx
@@ -32,7 +33,8 @@ legal_basis:
 relations:
   guided_by: luat_dau_thau_2023_22_2023_qh15
   amended_by: 225/2025/NĐ-CP
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-26T14:26:09.000000+00:00'
-pdf_origin: official_gazette_vector
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:44:20.862858+00:00'
+pdf_origin: born_digital_vector_pdf
+okf_version: '2.5'

@@ -1,9 +1,8 @@
-# Phụ lục V: *(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)*
+# Biểu mẫu: ……., ngày……. tháng……. năm……… THÔNG BÁO KHỞI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số V
-
 ---
 
 __PHỤ LỤC V__

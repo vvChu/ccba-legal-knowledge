@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 20/2026/TT-BKHCN sửa đổi, bổ sung một số điều của các Thông tư để
   cắt giảm, đơn giản hoá thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ
@@ -25,6 +25,7 @@ pdf_anchor:
   path: ./sources/thong_tu_20_2026_tt_bkhcn.pdf
   sha256: e2c5d447f79de67f40573d40a59bedfb9983afc56ea9209938dc9fc18f9bcb2c
   cong_bao_number: null
+  pdf_origin: gazette_scan_pdf
 ---
 
 # __Chương I__

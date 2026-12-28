@@ -1,14 +1,13 @@
 ---
-title: "Mẫu Tờ trình kế hoạch lựa chọn nhà thầu (Mẫu 02A)"
-document: "79/2025/TT-BTC"
-appendix: "mau_02a_to_trinh_ke_hoach_lcnt"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu"
+title: Mẫu số 02A - Mẫu Tờ trình kế hoạch lựa chọn nhà thầu (Mẫu 02A)
+document: 79/2025/TT-BTC
+appendix: mau_02a_to_trinh_ke_hoach_lcnt
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu
 ---
 
-# Mẫu Tờ trình kế hoạch lựa chọn nhà thầu (Mẫu 02A)
+# Mẫu số 02A — Mẫu Tờ trình kế hoạch lựa chọn nhà thầu (Mẫu 02A)
 *(Ban hành kèm theo Thông tư số 79/2025/TT-BTC ngày 04/08/2025 của Bộ Tài chính)*
-
 ---
 
 Mẫu số 02A. Mẫu tờ trình kế hoạch lựa chọn nhà thầu

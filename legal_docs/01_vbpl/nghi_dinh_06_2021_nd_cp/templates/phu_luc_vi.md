@@ -1,9 +1,8 @@
-# Phụ lục VI: HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
+# Biểu mẫu: ……., ngày……. tháng……. năm……… BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
 
 > [!NOTE]
 > **Văn bản ban hành:** 06/2021/NĐ-CP
 > **Phụ lục:** Phụ lục số VI
-
 ---
 
 __PHỤ LỤC VI__

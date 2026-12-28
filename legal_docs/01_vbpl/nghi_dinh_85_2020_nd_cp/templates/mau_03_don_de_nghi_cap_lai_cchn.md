@@ -1,7 +1,6 @@
-# Mẫu số 03: Đơn đề nghị cấp lại chứng chỉ hành nghề kiến trúc
+# Mẫu số 03: ĐƠN ĐỀ NGHỊ CẤP LẠI CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
 
 *(Kèm theo Nghị định số 85/2020/NĐ-CP ngày 17 tháng 7 năm 2020 của Chính phủ)*
-
 ---
 
 **CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM**  

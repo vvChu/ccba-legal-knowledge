@@ -1,14 +1,13 @@
 ---
-title: "PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG"
-document: "37/2026/TT-BXD"
-appendix: "Phụ lục IV"
-type: "form_template"
-usage: "Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
+document: 37/2026/TT-BXD
+appendix: Phụ lục IV
+type: form_template
+usage: Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Phụ Lục IV - PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
+# Phụ lục IV — PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG
 *(Kèm theo 37/2026/TT-BXD)*
-
 ---
 
 __PHỤ LỤC IV__

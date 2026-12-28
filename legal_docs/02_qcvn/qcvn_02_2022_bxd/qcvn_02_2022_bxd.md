@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 02:2022/BXD — Quy chuẩn kỹ thuật quốc gia về Số liệu điều kiện tự nhiên
   dùng trong xây dựng
@@ -24,6 +24,7 @@ pdf_anchor:
   path: ./sources/qcvn_02_2022_bxd.pdf
   sha256: 0375f3b798e01dfde379710648c8024edc71b5718ec5ee4f0e405764620c7a7d
   cong_bao_number: 1045+1046/2022
+  pdf_origin: born_digital_vector_pdf
 relations:
 - target_id: 68/2006/QH11
   relation_type: related_to

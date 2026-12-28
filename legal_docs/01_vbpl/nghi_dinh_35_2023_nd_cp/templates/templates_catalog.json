@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_35_2023_nd_cp",
+  "total_templates": 11,
+  "templates": [
+    {
+      "template_id": "phu_luc_i_mau_01_don_dang_ky_cap_cap_lai_giay_chung_nhan_du",
+      "code": "Mẫu số 01",
+      "title": "ĐƠN ĐĂNG KÝ CẤP/CẤP LẠI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_01_don_dang_ky_cap_cap_lai_giay_chung_nhan_du.md",
+      "sha256": "e7c7a758a5bdb56a273659909fe14018f9f8918888348ed3c39a629d495df98e",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-38",
+        "dieu-12-khoan-4",
+        "dieu-12-khoan-7",
+        "dieu-8-khoan-8"
+      ]
+    },
+    {
+      "template_id": "phu_luc_i_mau_02_don_dang_ky_bo_sung_sua_doi_giay_chung",
+      "code": "Mẫu số 02",
+      "title": "ĐƠN ĐĂNG KÝ BỔ SUNG, SỬA ĐỔI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_02_don_dang_ky_bo_sung_sua_doi_giay_chung.md",
+      "sha256": "6a48e16e2e0b9efdfedd65dc3192d5ecac88a753bfb684bae10ee73a8685cad0",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-24",
+        "dieu-12-khoan-38",
+        "dieu-12-khoan-4",
+        "dieu-12-khoan-7",
+        "dieu-8-khoan-8"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii",
+      "code": "phu_luc_ii",
+      "title": "GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_ii.md",
+      "sha256": "6b3247087868d02407b4510ed236287fe32ef51414520793f48c06ebb98dc1d1",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_iii",
+      "code": "phu_luc_iii",
+      "title": "NỘI DUNG ĐÁNH GIÁ PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG (Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_iii.md",
+      "sha256": "9c6998282569df775b3b65de88b57b1603c2f8ddc5567dda27057405d33d40ff",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_iv",
+      "code": "phu_luc_iv",
+      "title": "MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ (Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_iv.md",
+      "sha256": "b0a60cb4eb2ea0bfbf98665da1b3f4623ce4991ea67b74321685ce7719ca1a20",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_v",
+      "code": "phu_luc_v",
+      "title": "THÔNG BÁO KẾT QUẢ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_v.md",
+      "sha256": "9862a528beb48458269d1af4e40aa9b133f37c27fbaa8276ac3c8806f902f1b4",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "phu_luc_vi_mau_02_v_v_thong_bao_ket_qua_tham_dinh_bao_cao",
+      "code": "Mẫu số 02",
+      "title": "V/v thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng...(tên dự án)",
+      "appendix_id": "phu_luc_vi",
+      "rel_path": "templates/phu_luc_vi/mau_02_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md",
+      "sha256": "99292fc14759271b49eaedd58977c4b83eae653277bb6b71c1319128683dd91d",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-24",
+        "dieu-12-khoan-38"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vi_mau_02a_v_v_thong_bao_ket_qua_tham_dinh_bao_cao",
+      "code": "Mẫu số 02A",
+      "title": "V/v thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng (tên dự án)",
+      "appendix_id": "phu_luc_vi",
+      "rel_path": "templates/phu_luc_vi/mau_02a_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md",
+      "sha256": "bd47d0a771a5e8388c45d7a220b017c28635d4e88a322d91e9bf10f0f811e758",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-38",
+        "dieu-12-khoan-4"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vi_mau_03_quyet_dinh_phe_duyet_du_an_ten_du_an",
+      "code": "Mẫu số 03",
+      "title": "QUYẾT ĐỊNH Phê duyệt dự án... (tên dự án)",
+      "appendix_id": "phu_luc_vi",
+      "rel_path": "templates/phu_luc_vi/mau_03_quyet_dinh_phe_duyet_du_an_ten_du_an.md",
+      "sha256": "b129923f7d5fba47dc187ae4ffb8304045d483cb4573611399d9313e4e2a953f",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-38"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vi_mau_03a_quyet_dinh_phe_duyet_du_an_ten_du_an",
+      "code": "Mẫu số 03A",
+      "title": "QUYẾT ĐỊNH Phê duyệt dự án... (tên dự án)",
+      "appendix_id": "phu_luc_vi",
+      "rel_path": "templates/phu_luc_vi/mau_03a_quyet_dinh_phe_duyet_du_an_ten_du_an.md",
+      "sha256": "2188c36d8cc942c52a82ac8e21eaf51f76df39d7e9164d828c79da29afb3bba4",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-38",
+        "dieu-12-khoan-4"
+      ]
+    },
+    {
+      "template_id": "phu_luc_vii",
+      "code": "phu_luc_vii",
+      "title": "(Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)",
+      "appendix_id": null,
+      "rel_path": "templates/phu_luc_vii.md",
+      "sha256": "19edc2e8c80eea1dc9816046e3d9a8cb4bbd3e653a6898980a7903da949085df",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

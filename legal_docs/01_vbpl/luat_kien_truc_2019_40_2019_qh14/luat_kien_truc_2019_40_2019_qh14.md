@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Luật Kiến trúc 2019 (Số 40/2019/QH14)
 description: Luật Kiến trúc số 40/2019/QH14 ban hành ngày 13/06/2019
@@ -22,6 +22,7 @@ pdf_anchor:
   path: ./sources/luat_kien_truc_2019_40_2019_qh14.pdf
   sha256: 10bb5db9417584cf889d15dafd3efda19150af96159b20ba98d74b6f6387f2e1
   cong_bao_number: 673+674/2019
+  pdf_origin: born_digital_signed_pdf
 ---
 
 Chương I

@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số PC11 - Văn bản đề nghị thẩm định thiết kế về phòng cháy và chữa cháy của Chủ đầu tư"
-document: "105/2025/NĐ-CP"
-form_number: "Mẫu số PC11"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số PC11 - Văn bản đề nghị thẩm định thiết kế về phòng cháy và chữa cháy
+  của Chủ đầu tư
+document: 105/2025/NĐ-CP
+form_number: Mẫu số PC11
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu Số PC11 - VĂN BẢN ĐỀ NGHỊ THẨM ĐỊNH THIẾT KẾ VỀ PHÒNG CHÁY VÀ CHỮA CHÁY CỦA CHỦ ĐẦU TƯ
+# Mẫu số PC11 — Văn bản đề nghị thẩm định thiết kế về phòng cháy và chữa cháy của Chủ đầu tư
 *(Kèm theo Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ)*
-
 ---
 
 ## 1. THÔNG TIN CƠ BẢN

@@ -1,215 +1,649 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
-  "total_tables": 26,
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9385_2012",
+  "total_tables": 25,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Vật liệu, cấu tạo và tiết diện tối thiểu của kim thu sét, dây dẫn sét, dây xuống và thanh chôn dưới đất.",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Vật liệu, cấu tạo và tiết diện tối thiểu của kim thu sét, dây dẫn sét, dây xuống và thanh chôn dưới đất.",
+      "title_source": "caption",
+      "rows_count": 23,
+      "columns_count": 4,
+      "headers": [
+        "Vật liệu",
+        "Cấu tạo",
+        "Tiết diện tối $thiểu^{a}$ ($mm^{2}$)",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 3,
+      "pdf_page_end": 4,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "formula-3"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Vật liệu, cấu tạo và kích thước tối thiểu của cực nối đất",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Vật liệu, cấu tạo và kích thước tối thiểu của cực nối đất",
+      "title_source": "caption",
+      "rows_count": 19,
+      "columns_count": 6,
+      "headers": [
+        "Vật liệu",
+        "Cấu tạo",
+        "Kích thước tối $thiểu^{a}$ — Cọc nối đất",
+        "Kích thước tối $thiểu^{a}$ — Dây nối đất",
+        "Kích thước tối $thiểu^{a}$ — Tấm nối đất",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 4,
+      "pdf_page_end": 5,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "formula-3"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Độ dày tối thiểu của tấm kim loại sử dụng để lợp mái nhà và tạo thành một phần của hệ thống chống sét",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Độ dày tối thiểu của tấm kim loại sử dụng để lợp mái nhà và tạo thành một phần của hệ thống chống sét",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Vật liệu",
+        "Độ dày tối thiểu<br>(mm)"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "formula-3"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Mối quan hệ giữa số ngày có sét đánh trong 1 năm và số lần sét đánh trên 1 $km^{2}$/năm",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Mối quan hệ giữa số ngày có sét đánh trong 1 năm và số lần sét đánh trên 1 $km^{2}$/năm",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 3,
+      "headers": [
+        "Số ngày có sét đánh trong năm",
+        "Số lần sét đánh trên 1 $km^{2}$ trong năm — Trung bình",
+        "Số lần sét đánh trên 1 $km^{2}$ trong năm — Khoảng giới hạn"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 6,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "bang-bang-04",
+        "hinh-28"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Bảng tra giá trị hệ số A (theo dạng công trình)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Bảng tra giá trị hệ số A (theo dạng công trình)",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 2,
+      "headers": [
+        "Dạng công trình",
+        "Giá trị hệ số A"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "bang-bang-05"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6 - Bảng tra giá trị hệ số B (theo dạng kết cấu công trình)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6 - Bảng tra giá trị hệ số B (theo dạng kết cấu công trình)",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 2,
+      "headers": [
+        "Dạng kết cấu công trình",
+        "Giá trị hệ số B"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "bang-bang-06"
+      ]
     },
     {
       "table_id": "bang_07",
+      "file_stem": "bang_07",
       "table_number": "7",
-      "title": "Bảng 7 - Bảng tra giá trị hệ số C (theo công năng sử dụng)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_07.csv",
-      "json_file": "tables/json/bang_07.json"
+      "title": "Bảng 7 - Bảng tra giá trị hệ số C (theo công năng sử dụng)",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Dạng công năng sử dụng",
+        "Giá trị hệ số C"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "bang-bang-07"
+      ]
     },
     {
       "table_id": "bang_08",
+      "file_stem": "bang_08",
       "table_number": "8",
-      "title": "Bảng 8 - Bảng tra giá trị hệ số D (theo mức độ cách ly)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_08.csv",
-      "json_file": "tables/json/bang_08.json"
+      "title": "Bảng 8 - Bảng tra giá trị hệ số D (theo mức độ cách ly)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Mức độ cách ly",
+        "Giá trị hệ số D"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "bang-bang-c-5"
+      ]
     },
     {
       "table_id": "bang_09",
+      "file_stem": "bang_09",
       "table_number": "9",
-      "title": "Bảng 9 - Bảng tra giá trị hệ số E (theo dạng địa hình)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_09.csv",
-      "json_file": "tables/json/bang_09.json"
+      "title": "Bảng 9 - Bảng tra giá trị hệ số E (theo dạng địa hình)",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Dạng địa hình xây dựng",
+        "Giá trị hệ số E"
+      ],
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 52,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "bang-bang-09",
+        "bang-bang-c-4"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
-      "title": "Bảng A.1 - Khoảng cách các trụ đỡ hệ thống dẫn sét.",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
-    },
-    {
-      "table_id": "bang_b_1",
-      "table_number": "B.1",
-      "title": "Bảng B.1 - Quan hệ đường kính và trọng lượng của cọc nối đất",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_b_1.csv",
-      "json_file": "tables/json/bang_b_1.json"
+      "title": "Bảng A.1 - Khoảng cách các trụ đỡ hệ thống dẫn sét.",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Cách bố trí",
+        "Khoảng cách (mm)"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 52,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "bang-bang-a-1",
+        "formula-a_2"
+      ]
     },
     {
       "table_id": "bang_b",
+      "file_stem": "bang_b",
       "table_number": "B",
-      "title": "Bảng B - 1 chỉ ra rằng trọng lượng của cọc 1,2 m, đường kính 25 mm thì nặng hơn cọc 1,2 m đường kính 13 mm tới 4 lần.",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_b.csv",
-      "json_file": "tables/json/bang_b.json"
+      "title": "Bảng B - 1 chỉ ra rằng trọng lượng của cọc 1,2 m, đường kính 25 mm thì nặng hơn cọc 1,2 m đường kính 13 mm tới 4 lần.",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 1,
+      "headers": [
+        "Các vùng gạch chéo và cột nhô cao cần được đánh giá xem có cần bộ phận thu sét hay không. Trong nhiều trường hợp dây xuống đã đảm bảo thu sét trên các cạnh công trình."
+      ],
+      "csv_path": "tables/csv/bang_b.csv",
+      "json_path": "tables/json/bang_b.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_b_1",
+      "file_stem": "bang_b_1",
+      "table_number": "B.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng B.1 - Quan hệ đường kính và trọng lượng của cọc nối đất",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Đường kính d<br>mm",
+        "Trọng lượng m<br>kg"
+      ],
+      "csv_path": "tables/csv/bang_b_1.csv",
+      "json_path": "tables/json/bang_b_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 54,
+      "pdf_page_end": 62,
+      "referenced_by_clauses": [
+        "bang-bang-b-1",
+        "phu-luc-b"
+      ]
     },
     {
       "table_id": "bang_c_1",
+      "file_stem": "bang_c_1",
       "table_number": "C.1",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
       "title": "Bảng C.1 - Diện tích thu sét hữu dụng của các đường nguồn cấp",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_1.csv",
-      "json_file": "tables/json/bang_c_1.json"
-    },
-    {
-      "table_id": "bang_c_2",
-      "table_number": "C.2",
-      "title": "Bảng C.2 - Diện tích thu sét hữu dụng của các đường dữ liệu",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_2.csv",
-      "json_file": "tables/json/bang_c_2.json"
-    },
-    {
-      "table_id": "bang_c_3",
-      "table_number": "C.3",
-      "title": "Bảng C.3 - Hệ số hiệu chỉnh F (hệ số công trình)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_3.csv",
-      "json_file": "tables/json/bang_c_3.json"
-    },
-    {
-      "table_id": "bang_c_4",
-      "table_number": "C.4",
-      "title": "Bảng C.4 - Hệ số hiệu chỉnh G (hệ số mức độ cách ly)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_4.csv",
-      "json_file": "tables/json/bang_c_4.json"
-    },
-    {
-      "table_id": "bang_c_5",
-      "table_number": "C.5",
-      "title": "Bảng C.5 - Hệ số hiệu chỉnh H (hệ số địa hình)",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_5.csv",
-      "json_file": "tables/json/bang_c_5.json"
-    },
-    {
-      "table_id": "bang_c_6",
-      "table_number": "C.6",
-      "title": "Bảng C.6 - Phân loại công trình và vật chứa",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_6.csv",
-      "json_file": "tables/json/bang_c_6.json"
-    },
-    {
-      "table_id": "bang_c_7",
-      "table_number": "C.7",
-      "title": "Bảng C.7 - Phân loại mức độ phơi trần",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_7.csv",
-      "json_file": "tables/json/bang_c_7.json"
-    },
-    {
-      "table_id": "bang_c_8",
-      "table_number": "C.8",
-      "title": "Bảng C.8 - Chỉ số cực đại của tốc độ tăng di/dt",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_8.csv",
-      "json_file": "tables/json/bang_c_8.json"
-    },
-    {
-      "table_id": "bang_c_8",
-      "table_number": "C.8",
-      "title": "Bảng C.8 - Loại vị trí (trục)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_8.csv",
-      "json_file": "tables/json/bang_c_8.json"
-    },
-    {
-      "table_id": "bang_c_9",
-      "table_number": "C.9",
-      "title": "Bảng C.9 - Loại vị trí B (trục)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_9.csv",
-      "json_file": "tables/json/bang_c_9.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Loại nguồn cấp",
+        "Diện tích thu sét hữu dụng ($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_c_1.csv",
+      "json_path": "tables/json/bang_c_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 62,
+      "pdf_page_end": 79,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "bang-bang-c-7",
+        "hinh-c_4"
+      ]
     },
     {
       "table_id": "bang_c_10",
+      "file_stem": "bang_c_10",
       "table_number": "C.10",
-      "title": "Bảng C.10 - Loại vị trí C (trục)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_10.csv",
-      "json_file": "tables/json/bang_c_10.json"
+      "title": "Bảng C.10 - Loại vị trí C (trục)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Mức độ thử",
+        "Điện áp (kV)",
+        "Dòng (A)"
+      ],
+      "csv_path": "tables/csv/bang_c_10.csv",
+      "json_path": "tables/json/bang_c_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 79,
+      "pdf_page_end": 80,
+      "referenced_by_clauses": [
+        "bang-bang-c-10"
+      ]
     },
     {
       "table_id": "bang_c_11",
+      "file_stem": "bang_c_11",
       "table_number": "C.11",
-      "title": "Bảng C.11 - Loại vị trí C (đường dữ liệu)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_c_11.csv",
-      "json_file": "tables/json/bang_c_11.json"
+      "title": "Bảng C.11 - Loại vị trí C (đường dữ liệu)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Mức độ thử",
+        "Dòng thử xung cao kA",
+        "Thử xông qua điện áp — Điện áp (kV)",
+        "Thử xông qua điện áp — Dòng (A)"
+      ],
+      "csv_path": "tables/csv/bang_c_11.csv",
+      "json_path": "tables/json/bang_c_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 80,
+      "pdf_page_end": 81,
+      "referenced_by_clauses": [
+        "bang-bang-c-10",
+        "bang-bang-c-11"
+      ]
     },
     {
       "table_id": "bang_c_12",
+      "file_stem": "bang_c_12",
       "table_number": "C.12",
-      "title": "Bảng C.12 - Định nghĩa thông số xoay chiều 1,2/50 s",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_c_12.csv",
-      "json_file": "tables/json/bang_c_12.json"
+      "title": "Bảng C.12 - Định nghĩa thông số xoay chiều 1,2/50 s",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 5,
+      "headers": [
+        "Định nghĩa",
+        "Theo BS 923-2 — Thời gian trước s",
+        "Theo BS 923-2 — Thời gian của giá trị bán phần s",
+        "Theo BS 5698-1 — Thời gian tăng từ 10 % lên 90 % s",
+        "Theo BS 5698-1 — Khoảng thời gian 50 % đến 50 % s"
+      ],
+      "csv_path": "tables/csv/bang_c_12.csv",
+      "json_path": "tables/json/bang_c_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 81,
+      "pdf_page_end": 81,
+      "referenced_by_clauses": [
+        "bang-bang-c-12"
+      ]
+    },
+    {
+      "table_id": "bang_c_2",
+      "file_stem": "bang_c_2",
+      "table_number": "C.2",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng C.2 - Diện tích thu sét hữu dụng của các đường dữ liệu",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Loại đường dữ liệu",
+        "Diện tích thu sét hữu dụng ($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_c_2.csv",
+      "json_path": "tables/json/bang_c_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 62,
+      "pdf_page_end": 62,
+      "referenced_by_clauses": [
+        "bang-bang-c-1",
+        "bang-bang-c-2",
+        "bang-bang-c-7"
+      ]
+    },
+    {
+      "table_id": "bang_c_3",
+      "file_stem": "bang_c_3",
+      "table_number": "C.3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng C.3 - Hệ số hiệu chỉnh F (hệ số công trình)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Loại công trình",
+        "Giá trị F"
+      ],
+      "csv_path": "tables/csv/bang_c_3.csv",
+      "json_path": "tables/json/bang_c_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 62,
+      "pdf_page_end": 62,
+      "referenced_by_clauses": [
+        "bang-bang-c-3",
+        "formula-c_1"
+      ]
+    },
+    {
+      "table_id": "bang_c_4",
+      "file_stem": "bang_c_4",
+      "table_number": "C.4",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng C.4 - Hệ số hiệu chỉnh G (hệ số mức độ cách ly)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Loại bao bọc",
+        "Giá trị G"
+      ],
+      "csv_path": "tables/csv/bang_c_4.csv",
+      "json_path": "tables/json/bang_c_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 62,
+      "pdf_page_end": 63,
+      "referenced_by_clauses": [
+        "bang-bang-c-4",
+        "formula-c_1"
+      ]
+    },
+    {
+      "table_id": "bang_c_5",
+      "file_stem": "bang_c_5",
+      "table_number": "C.5",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng C.5 - Hệ số hiệu chỉnh H (hệ số địa hình)",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Loại địa hình",
+        "Giá trị H"
+      ],
+      "csv_path": "tables/csv/bang_c_5.csv",
+      "json_path": "tables/json/bang_c_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 63,
+      "pdf_page_end": 63,
+      "referenced_by_clauses": [
+        "bang-bang-c-5"
+      ]
+    },
+    {
+      "table_id": "bang_c_6",
+      "file_stem": "bang_c_6",
+      "table_number": "C.6",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng C.6 - Phân loại công trình và vật chứa",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Sử dụng công trình và hậu quả của các hư hại tới các đối tượng bên trong",
+        "Chỉ số hậu quả"
+      ],
+      "csv_path": "tables/csv/bang_c_6.csv",
+      "json_path": "tables/json/bang_c_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 63,
+      "pdf_page_end": 63,
+      "referenced_by_clauses": [
+        "bang-bang-c-6",
+        "bang-bang-c-7",
+        "formula-c_2"
+      ]
+    },
+    {
+      "table_id": "bang_c_7",
+      "file_stem": "bang_c_7",
+      "table_number": "C.7",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng C.7 - Phân loại mức độ phơi trần",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 5,
+      "headers": [
+        "Mức độ hư hao",
+        "Mức độ phơi trần — R < 0,005",
+        "Mức độ phơi trần — R = 0,005 ÷ 0,0499",
+        "Mức độ phơi trần — R = 0,05 ÷ 0,499",
+        "Mức độ phơi trần — R > 0,5"
+      ],
+      "csv_path": "tables/csv/bang_c_7.csv",
+      "json_path": "tables/json/bang_c_7.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 63,
+      "pdf_page_end": 79,
+      "referenced_by_clauses": [
+        "bang-bang-c-6",
+        "bang-bang-c-7"
+      ]
+    },
+    {
+      "table_id": "bang_c_8",
+      "file_stem": "bang_c_8",
+      "table_number": "C.8",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng C.8 - Loại vị trí (trục)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Mức độ thử",
+        "Điện áp (kV)",
+        "Dòng (A)"
+      ],
+      "csv_path": "tables/csv/bang_c_8.csv",
+      "json_path": "tables/json/bang_c_8.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 79,
+      "pdf_page_end": 79,
+      "referenced_by_clauses": [
+        "bang-bang-c-8",
+        "hinh-c_17"
+      ]
+    },
+    {
+      "table_id": "bang_c_9",
+      "file_stem": "bang_c_9",
+      "table_number": "C.9",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng C.9 - Loại vị trí B (trục)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Mức độ thử",
+        "Điện áp (kV)",
+        "Dòng (kA)"
+      ],
+      "csv_path": "tables/csv/bang_c_9.csv",
+      "json_path": "tables/json/bang_c_9.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 79,
+      "pdf_page_end": 84,
+      "referenced_by_clauses": [
+        "bang-bang-c-9"
+      ]
     },
     {
       "table_id": "bang_e_1",
+      "file_stem": "bang_e_1",
       "table_number": "E.1",
-      "title": "Bảng E.1 - Mật độ sét trên lãnh thổ Việt Nam",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_e_1.csv",
-      "json_file": "tables/json/bang_e_1.json"
+      "title": "Bảng E.1 - Mật độ sét trên lãnh thổ Việt Nam",
+      "title_source": "caption",
+      "rows_count": 75,
+      "columns_count": 4,
+      "headers": [
+        "TT",
+        "Tỉnh, Thành phố",
+        "Địa điểm<br>(Tên trạm khí tượng)",
+        "Mật độ sét<br>(Số lần/$km^{2}$/năm)"
+      ],
+      "csv_path": "tables/csv/bang_e_1.csv",
+      "json_path": "tables/json/bang_e_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 84,
+      "pdf_page_end": 87,
+      "referenced_by_clauses": [
+        "bang-bang-e-1",
+        "phu-luc-e"
+      ]
     }
   ]
 }

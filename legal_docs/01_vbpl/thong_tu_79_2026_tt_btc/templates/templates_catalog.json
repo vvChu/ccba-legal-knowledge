@@ -1,0 +1,187 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_79_2026_tt_btc",
+  "total_templates": 9,
+  "templates": [
+    {
+      "template_id": "mau_01_qd_qlda_quyet_dinh_phe_duyet_du_toan_thu_chi",
+      "code": "Mẫu số 01/QĐ-QLDA",
+      "title": "Mẫu số 01/QĐ-QLDA — Quyết định phê duyệt dự toán thu, chi năm",
+      "appendix_id": null,
+      "rel_path": "templates/mau_01_qd_qlda_quyet_dinh_phe_duyet_du_toan_thu_chi.md",
+      "sha256": "f53b0487d1659f24431f87e90b56482cf67acbd5920d38c391478c610bd682eb",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-10-khoan-1",
+        "dieu-10-khoan-2",
+        "dieu-10-khoan-4",
+        "dieu-10-khoan-6",
+        "dieu-10-khoan-7",
+        "dieu-12-khoan-1",
+        "dieu-14-khoan-3",
+        "dieu-6",
+        "dieu-9-khoan-2",
+        "dieu-9-khoan-3",
+        "dieu-9-khoan-4"
+      ]
+    },
+    {
+      "template_id": "mau_01_qd_qt_qlda_quyet_dinh_phe_duyet_quyet_toan_thu_chi",
+      "code": "Mẫu số 01.QĐ/QT-QLDA",
+      "title": "Mẫu số 01.QĐ/QT-QLDA — Quyết định phê duyệt quyết toán thu, chi năm",
+      "appendix_id": null,
+      "rel_path": "templates/mau_01_qd_qt_qlda_quyet_dinh_phe_duyet_quyet_toan_thu_chi.md",
+      "sha256": "10581f7af22c80c476cc34b93995d3e6991790dbccd5808e0e5e3675b1fc9408",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-10-khoan-1",
+        "dieu-10-khoan-2",
+        "dieu-10-khoan-4",
+        "dieu-10-khoan-6",
+        "dieu-10-khoan-7",
+        "dieu-12-khoan-1",
+        "dieu-14-khoan-3",
+        "dieu-6",
+        "dieu-9-khoan-2",
+        "dieu-9-khoan-3",
+        "dieu-9-khoan-4"
+      ]
+    },
+    {
+      "template_id": "mau_01_qt_qlda_bang_tong_hop_quyet_toan_thu_chi",
+      "code": "Mẫu số 01/QT-QLDA",
+      "title": "Mẫu số 01/QT-QLDA — Bảng tổng hợp quyết toán thu, chi năm",
+      "appendix_id": null,
+      "rel_path": "templates/mau_01_qt_qlda_bang_tong_hop_quyet_toan_thu_chi.md",
+      "sha256": "7f48efbfefdf9f034274a29e0ac96146988c11d171c33c0b6201103edbae9c2b",
+      "pdf_page_start": 13,
+      "pdf_page_end": 42,
+      "referenced_by_clauses": [
+        "dieu-10-khoan-1",
+        "dieu-10-khoan-2",
+        "dieu-10-khoan-4",
+        "dieu-10-khoan-6",
+        "dieu-10-khoan-7",
+        "dieu-12-khoan-1",
+        "dieu-14-khoan-3",
+        "dieu-6",
+        "dieu-9-khoan-2",
+        "dieu-9-khoan-3",
+        "dieu-9-khoan-4"
+      ]
+    },
+    {
+      "template_id": "mau_01i_dt_qlda_bang_tinh_chi_phi_tu_van_quan_ly_du_an",
+      "code": "Mẫu số 01(i)/DT-QLDA",
+      "title": "Mẫu số 01(i)/DT-QLDA — Bảng tính chi phí tư vấn, quản lý dự án (lập riêng cho từng dự án)",
+      "appendix_id": null,
+      "rel_path": "templates/mau_01i_dt_qlda_bang_tinh_chi_phi_tu_van_quan_ly_du_an.md",
+      "sha256": "6a0f56cc74f91994dcb7d10a27ba77aa1187e5654e5b631225acb29ee2a3c116",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-10-khoan-1",
+        "dieu-10-khoan-2",
+        "dieu-10-khoan-4",
+        "dieu-10-khoan-6",
+        "dieu-10-khoan-7",
+        "dieu-12-khoan-1",
+        "dieu-14-khoan-3",
+        "dieu-6",
+        "dieu-9-khoan-2",
+        "dieu-9-khoan-3",
+        "dieu-9-khoan-4"
+      ]
+    },
+    {
+      "template_id": "mau_02_dt_qlda_bang_tinh_luong_nam",
+      "code": "Mẫu số 02/DT-QLDA",
+      "title": "Mẫu số 02/DT-QLDA — Bảng tính lương năm",
+      "appendix_id": null,
+      "rel_path": "templates/mau_02_dt_qlda_bang_tinh_luong_nam.md",
+      "sha256": "97589b596b42855a705dae8a7ae8f49743fd81c34d4984a667053eb4341f64e5",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-13-khoan-1",
+        "dieu-13-khoan-3",
+        "dieu-13-khoan-4",
+        "dieu-14-khoan-3",
+        "dieu-5-khoan-5",
+        "dieu-9-khoan-2"
+      ]
+    },
+    {
+      "template_id": "mau_02_qd_qlda_quyet_dinh_phe_duyet_du_toan_thu_chi_ban_qlda",
+      "code": "Mẫu số 02/QĐ-QLDA",
+      "title": "Mẫu số 02/QĐ-QLDA — Quyết định phê duyệt dự toán thu, chi của Ban quản lý dự án",
+      "appendix_id": null,
+      "rel_path": "templates/mau_02_qd_qlda_quyet_dinh_phe_duyet_du_toan_thu_chi_ban_qlda.md",
+      "sha256": "c102877c8b4b0209dfbe69c47797a363ec5ed0d730a9eb2f5a90655e467813d1",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-13-khoan-1",
+        "dieu-13-khoan-3",
+        "dieu-13-khoan-4",
+        "dieu-14-khoan-3",
+        "dieu-5-khoan-5",
+        "dieu-9-khoan-2"
+      ]
+    },
+    {
+      "template_id": "mau_02_qd_qt_qlda_quyet_dinh_phe_duyet_quyet_toan_thu_chi_nam",
+      "code": "Mẫu số 02.QĐ/QT-QLDA",
+      "title": "Mẫu số 02.QĐ/QT-QLDA — Quyết định phê duyệt quyết toán thu, chi năm",
+      "appendix_id": null,
+      "rel_path": "templates/mau_02_qd_qt_qlda_quyet_dinh_phe_duyet_quyet_toan_thu_chi_nam.md",
+      "sha256": "5022f7563270b5154c5629e9c36661591e2495a3a5fe7e72704a6327b5ae6c90",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-13-khoan-1",
+        "dieu-13-khoan-3",
+        "dieu-13-khoan-4",
+        "dieu-14-khoan-3",
+        "dieu-5-khoan-5",
+        "dieu-9-khoan-2"
+      ]
+    },
+    {
+      "template_id": "mau_02_qt_qlda_bao_cao_quyet_toan_thu_chi_nam",
+      "code": "Mẫu số 02/QT-QLDA",
+      "title": "Mẫu số 02/QT-QLDA — Báo cáo quyết toán thu, chi năm",
+      "appendix_id": null,
+      "rel_path": "templates/mau_02_qt_qlda_bao_cao_quyet_toan_thu_chi_nam.md",
+      "sha256": "c59be881972ec76df6695df661954bdc97bea693b084d8108ba750b9eeac1eac",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-13-khoan-1",
+        "dieu-13-khoan-3",
+        "dieu-13-khoan-4",
+        "dieu-14-khoan-3",
+        "dieu-5-khoan-5",
+        "dieu-9-khoan-2"
+      ]
+    },
+    {
+      "template_id": "mau_03_dt_qlda_du_toan_thu_chi_quan_ly_du_an_nam",
+      "code": "Mẫu số 03/DT-QLDA",
+      "title": "Mẫu số 03/DT-QLDA — Dự toán thu, chi quản lý dự án năm",
+      "appendix_id": null,
+      "rel_path": "templates/mau_03_dt_qlda_du_toan_thu_chi_quan_ly_du_an_nam.md",
+      "sha256": "9b23aa5051e3022e2fa3ef8a5b9824cc99b172348f546035dc1d75618b0ec269",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-7-khoan-3",
+        "dieu-9-khoan-2",
+        "dieu-9-khoan-3"
+      ]
+    }
+  ]
+}

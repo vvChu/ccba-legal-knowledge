@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Nghị định 268/2025/NĐ-CP quy định chi tiết và hướng dẫn một số điều của Luật
   Khoa học, công nghệ và đổi mới sáng tạo về đổi mới sáng tạo; khuyến khích hoạt động
@@ -29,6 +29,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_268_2025_nd_cp.pdf
   sha256: 28c8bc46044ff70c2e10fa33b6c0f93472288b03b16771b8f2b3ef6b997a1332
   cong_bao_number: null
+  pdf_origin: gazette_scan_pdf
 relations:
 - target_id: 13/2019/NĐ-CP
   relation_type: replaces

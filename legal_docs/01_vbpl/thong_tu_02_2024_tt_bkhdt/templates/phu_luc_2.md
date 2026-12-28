@@ -1,9 +1,8 @@
-# Phụ lục 2: Mẫu chứng chỉ nghiệp vụ chuyên môn về đấu thầu
+# Biểu mẫu: CHỨNG CHỈ NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU ĐỐI VỚI [CƠ QUAN CẤP CHỨNG CHỈ]
 
 > [!NOTE]
 > **Văn bản ban hành:** thong_tu_02_2024_tt_bkhdt
 > **Phụ lục:** Phụ lục số 2
-
 ---
 
 __PHỤ LỤC 2__

@@ -1,9 +1,8 @@
-# Phụ lục III: ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TRUNG HỌC CƠ SỞ
+# Biểu mẫu: ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TRUNG HỌC CƠ SỞ
 
 > [!NOTE]
 > **Văn bản ban hành:** 14_vbhn_bgddt
 > **Phụ lục:** Phụ lục số III
-
 ---
 
 __PHỤ LỤC III__

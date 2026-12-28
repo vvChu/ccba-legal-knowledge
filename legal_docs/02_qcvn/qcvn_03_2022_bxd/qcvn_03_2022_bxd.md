@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 03:2022/BXD — Quy chuẩn kỹ thuật quốc gia về Phân cấp công trình phục
   vụ thiết kế xây dựng
@@ -21,8 +21,9 @@ effective_date: '2023-06-01'
 status: active
 pdf_anchor:
   path: ./sources/qcvn_03_2022_bxd.pdf
-  sha256: f0f1a871b1a73ac209911f508ab8f64999ec39237a6538d2b71a08a5b277e380
+  sha256: d009707dae04dd80deb77b72b529cbf5d7be65b7af2b43dc3874863037075b51
   cong_bao_number: 05/2022/TT-BXD
+  pdf_origin: docx_vector_rendered
 relations:
   replaces: QCVN-03-2012-BXD
 artifacts:

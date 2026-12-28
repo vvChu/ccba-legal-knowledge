@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Nghị định 06/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng
-description: Nghị định 06/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý chất lượng, thi công xây dựng và bảo trì công trình xây dựng
+title: Nghị định 06/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý chất lượng,
+  thi công xây dựng và bảo trì công trình xây dựng
+description: Nghị định 06/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý
+  chất lượng, thi công xây dựng và bảo trì công trình xây dựng
 tags:
 - vbpl
 - nghị_định
@@ -22,6 +24,7 @@ pdf_anchor:
   path: ./sources/nghi_dinh_06_2021_nd_cp.pdf
   sha256: 43b09a651ff6af9da823693c3809e41ac18cd47f979b7ef75367673adf56ae98
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 # __Chương I__

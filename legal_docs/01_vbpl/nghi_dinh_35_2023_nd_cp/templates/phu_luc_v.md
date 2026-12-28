@@ -1,9 +1,8 @@
-# Phụ lục V: *(Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)*
+# Biểu mẫu: THÔNG BÁO KẾT QUẢ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
 
 > [!NOTE]
 > **Văn bản ban hành:** 35/2023/NĐ-CP
 > **Phụ lục:** Phụ lục số V
-
 ---
 
 __PHỤ LỤC V__

@@ -20,12 +20,15 @@ source_assets:
     sha256: f6bcc3778b5c23c8a0b2ae805633cb6eaa5e09abc0165e7051b51db44cc754ff
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9411_2012/tcvn_9411_2012.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: e41c8573b5d05ff8f9659b8e12ee267aaade5420e3be0dbee2a9bea093e87a23
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9411_2012/tcvn_9411_2012.docx
     status: verified
 relations: {}
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-03T04:52:48.000000+00:00'
+extracted_at: '2026-12-28T05:47:38.103987+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

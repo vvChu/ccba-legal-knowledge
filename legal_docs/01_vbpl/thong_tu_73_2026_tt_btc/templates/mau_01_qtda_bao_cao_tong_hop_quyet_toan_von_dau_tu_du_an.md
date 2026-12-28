@@ -1,16 +1,17 @@
 ---
-title: "Mẫu số 01/QTDA — Báo cáo tổng hợp quyết toán vốn đầu tư dự án"
-document_number: "73/2026/TT-BTC"
-form_number: "Mẫu số 01/QTDA"
-type: "form_template"
+title: Mẫu số 01/QTDA - Mẫu số 01/QTDA — Báo cáo tổng hợp quyết toán vốn đầu tư dự
+  án
+document_number: 73/2026/TT-BTC
+form_number: Mẫu số 01/QTDA
+type: form_template
+document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 01/QTDA
+# Mẫu số 01/QTDA — Mẫu số 01/QTDA — Báo cáo tổng hợp quyết toán vốn đầu tư dự án
 ## BÁO CÁO TỔNG HỢP QUYẾT TOÁN VỐN ĐẦU TƯ DỰ ÁN
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 73/2026/TT-BTC ngày 25 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 

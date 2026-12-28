@@ -1,264 +1,1057 @@
 {
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_2737_2023",
   "total_tables": 37,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 1 - Hệ số độ tin cậy về tải trọng $\\gamma_{f}$ của trọng lượng kết cấu và đất",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 2,
+      "headers": [
+        "Kết cấu công trình và loại đất",
+        "Giá trị $\\gamma_{f}$"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 8,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-7-2"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 2 - Giá trị tiêu chuẩn của tải trọng lên sàn khu vực kho",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Khu vực",
+        "Giá trị tải trọng phân bố đều $q_{k,t}$, kN/$m^{2}$",
+        "Giá trị tải trọng tập trung $Q_{k,t}$ , kN"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "formula-4",
+        "muc-8-2-3"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 3 - Hệ số độ tin cậy về tải trọng $\\gamma_{f}$ của lượng thiết bị và vật liệu",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 2,
+      "headers": [
+        "Thiết bị và vật liệu",
+        "Giá trị $\\gamma_{f}$"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-8-2-4"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 4 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn phân bố đều $q_{k,t}$ lên sàn, mái, cầu thang bộ",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title_source": "caption",
+      "rows_count": 40,
+      "columns_count": 2,
+      "headers": [
+        "Khu vực",
+        "Giá trị $q_{k,t}$, kN/$m^{2}$, không nhỏ hơn"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "bang-bang-g-1",
+        "bang-bang-g-2",
+        "bang-bang-g-4",
+        "formula-3",
+        "formula-5",
+        "muc-6-7",
+        "muc-6-8",
+        "muc-8-3-1",
+        "muc-8-3-3"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 5 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn tương đương thẳng đứng phân bố đều và cục bộ lên các sàn (sàn tầng, sàn mái và sàn trên nền đất) của bãi đỗ xe",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 3,
+      "headers": [
+        "Khu vực",
+        "Tải trọng phân bố đều $q_{k,t}$, kN/$m^{2}$, không nhỏ hơn",
+        "Tải trọng tập trung $Q_{k,t}$, kN, không nhỏ hơn"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 12,
+      "pdf_page_end": 13,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "bang-bang-g-4",
+        "formula-4",
+        "muc-8-5-1",
+        "muc-8-5-2",
+        "muc-8-5-3",
+        "muc-8-5-4"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 6 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn lên sàn mái nhà do trực thăng",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 5,
+      "headers": [
+        "Khu vực",
+        "Hạng trực thăng theo trọng lượng cất cánh",
+        "Trọng lượng trực thăng, kN",
+        "Tải trọng cất cánh,<br>$Q_{k,t}$, kN",
+        "Kích thước diện truyền tải,<br>m x m"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 13,
+      "pdf_page_end": 17,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "muc-8-7-1"
+      ]
     },
     {
       "table_id": "bang_07",
+      "file_stem": "bang_07",
       "table_number": "7",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 7 - Giá trị của áp lực gió cơ sở $W_{0}$ theo bản đồ phân vùng áp lực gió trên lãnh thổ Việt Nam",
-      "csv_file": "tables/csv/bang_07.csv",
-      "json_file": "tables/json/bang_07.json"
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 6,
+      "headers": [
+        "Vùng áp lực gió trên bản đồ",
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 17,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "bang-bang-07",
+        "muc-10-2-3",
+        "muc-g-2-5-3-1"
+      ]
     },
     {
       "table_id": "bang_08",
+      "file_stem": "bang_08",
       "table_number": "8",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 8 - Các hệ số $z_{g}$, $z_{min}$ và α",
-      "csv_file": "tables/csv/bang_08.csv",
-      "json_file": "tables/json/bang_08.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 5,
+      "headers": [
+        "Dạng địa hình",
+        "Mô tả dạng địa hình",
+        "Giá trị $z_{g}$, m",
+        "Giá trị $z_{min}$, m",
+        "Giá trị<br>α"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "formula-12",
+        "hinh-d_3",
+        "muc-3-1"
+      ]
     },
     {
       "table_id": "bang_09",
+      "file_stem": "bang_09",
       "table_number": "9",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 9 - Hệ số k($z_{e}$)",
-      "csv_file": "tables/csv/bang_09.csv",
-      "json_file": "tables/json/bang_09.json"
+      "title_source": "caption",
+      "rows_count": 17,
+      "columns_count": 4,
+      "headers": [
+        "Độ cao tương đương $z_{e}$, m",
+        "Giá trị k($z_{e}$) đối với các dạng địa hình",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "bang-bang-09",
+        "hinh-d_3"
+      ]
     },
     {
       "table_id": "bang_10",
+      "file_stem": "bang_10",
       "table_number": "10",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 10 - Giá trị các hệ số cho các dạng địa hình",
-      "csv_file": "tables/csv/bang_10.csv",
-      "json_file": "tables/json/bang_10.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 6,
+      "headers": [
+        "Dạng địa hình",
+        "$c_{r}$",
+        "$\\ell$, m",
+        "$\\bar{\\epsilon}$",
+        "$\\bar{b}$",
+        "ᾱ"
+      ],
+      "csv_path": "tables/csv/bang_10.csv",
+      "json_path": "tables/json/bang_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 20,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": [
+        "bang-bang-10",
+        "formula-14",
+        "formula-17",
+        "formula-eta-h-b-d",
+        "formula-f_2"
+      ]
     },
     {
       "table_id": "bang_a_1",
+      "file_stem": "bang_a_1",
       "table_number": "A.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng A.1 - Trọng lượng đơn vị của một số vật liệu",
-      "csv_file": "tables/csv/bang_a_1.csv",
-      "json_file": "tables/json/bang_a_1.json"
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Vật liệu",
+        "Giá trị"
+      ],
+      "csv_path": "tables/csv/bang_a_1.csv",
+      "json_path": "tables/json/bang_a_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 21,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": [
+        "bang-bang-a-1",
+        "muc-a-1"
+      ]
     },
     {
       "table_id": "bang_b_1",
+      "file_stem": "bang_b_1",
       "table_number": "B.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng B.1 - Danh mục một số cần trục theo nhóm chế độ làm việc",
-      "csv_file": "tables/csv/bang_b_1.csv",
-      "json_file": "tables/json/bang_b_1.json"
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 3,
+      "headers": [
+        "Cần trục",
+        "Nhóm chế độ làm việc",
+        "Điều kiện sử dụng"
+      ],
+      "csv_path": "tables/csv/bang_b_1.csv",
+      "json_path": "tables/json/bang_b_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 21,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": [
+        "bang-bang-b-1",
+        "bang-bang-g-1",
+        "bang-bang-g-3",
+        "muc-9-1"
+      ]
     },
     {
       "table_id": "bang_b_2",
+      "file_stem": "bang_b_2",
       "table_number": "B.2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng B.2 - Giá trị giới hạn $F_{u}$ của tải trọng ngang do va chạm của cần trục với gối chặn cuối đường ray",
-      "csv_file": "tables/csv/bang_b_2.csv",
-      "json_file": "tables/json/bang_b_2.json"
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Cần trục",
+        "Giá trị giới hạn $F_{u}$, kN"
+      ],
+      "csv_path": "tables/csv/bang_b_2.csv",
+      "json_path": "tables/json/bang_b_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 23,
+      "pdf_page_end": 43,
+      "referenced_by_clauses": [
+        "bang-bang-b-2",
+        "formula-b_3"
+      ]
     },
     {
       "table_id": "bang_f_1",
+      "file_stem": "bang_f_1",
       "table_number": "F.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.1 - Hệ số $c_{x}$ cho các vùng trên tường phẳng, hàng rào và kết cấu tương tự (xem Hình F.1)",
-      "csv_file": "tables/csv/bang_f_1.csv",
-      "json_file": "tables/json/bang_f_1.json"
-    },
-    {
-      "table_id": "bang_f_2",
-      "table_number": "F.2",
-      "title": "Bảng F.2 - Hệ số $c_{e}$ cho mái bằng",
-      "csv_file": "tables/csv/bang_f_2.csv",
-      "json_file": "tables/json/bang_f_2.json"
-    },
-    {
-      "table_id": "bang_f_3a",
-      "table_number": "F.3a",
-      "title": "Bảng F.3a - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 0° và θ = 180°",
-      "csv_file": "tables/csv/bang_f_3a.csv",
-      "json_file": "tables/json/bang_f_3a.json"
-    },
-    {
-      "table_id": "bang_f_3b",
-      "table_number": "F.3b",
-      "title": "Bảng F.3b - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 90°",
-      "csv_file": "tables/csv/bang_f_3b.csv",
-      "json_file": "tables/json/bang_f_3b.json"
-    },
-    {
-      "table_id": "bang_f_4",
-      "table_number": "F.4",
-      "title": "Bảng F.4 - Hệ số $c_{e}$ cho tường thẳng đứng của nhà có mặt bằng chữ nhật",
-      "csv_file": "tables/csv/bang_f_4.csv",
-      "json_file": "tables/json/bang_f_4.json"
-    },
-    {
-      "table_id": "bang_f_5a",
-      "table_number": "F.5a",
-      "title": "Bảng F.5a - Hệ số $c_{e}$ khi góc hướng gió θ = 0°",
-      "csv_file": "tables/csv/bang_f_5a.csv",
-      "json_file": "tables/json/bang_f_5a.json"
-    },
-    {
-      "table_id": "bang_f_5b",
-      "table_number": "F.5b",
-      "title": "Bảng F.5b - Hệ số $c_{e}$ khi góc hướng gió θ = 90°",
-      "csv_file": "tables/csv/bang_f_5b.csv",
-      "json_file": "tables/json/bang_f_5b.json"
-    },
-    {
-      "table_id": "bang_f_6",
-      "table_number": "F.6",
-      "title": "Bảng F.6 - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc bốn phía",
-      "csv_file": "tables/csv/bang_f_6.csv",
-      "json_file": "tables/json/bang_f_6.json"
-    },
-    {
-      "table_id": "bang_f_7",
-      "table_number": "F.7",
-      "title": "Bảng F.7 - Hệ số khí động áp lực ngoài $c_{e}$ cho mái nón",
-      "csv_file": "tables/csv/bang_f_7.csv",
-      "json_file": "tables/json/bang_f_7.json"
-    },
-    {
-      "table_id": "bang_f_8",
-      "table_number": "F.8",
-      "title": "Bảng F.8 - Hệ số $c_{e}$ cho tường và mái của nhà có góc lõm",
-      "csv_file": "tables/csv/bang_f_8.csv",
-      "json_file": "tables/json/bang_f_8.json"
-    },
-    {
-      "table_id": "bang_f_9",
-      "table_number": "F.9",
-      "title": "Bảng F.9 - Hệ số $c_{e}$ cho mái che",
-      "csv_file": "tables/csv/bang_f_9.csv",
-      "json_file": "tables/json/bang_f_9.json"
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 7,
+      "headers": [
+        "Hệ số đặc",
+        "Tường",
+        "Vùng",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_1.csv",
+      "json_path": "tables/json/bang_f_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-1",
+        "muc-f-1-1-1"
+      ]
     },
     {
       "table_id": "bang_f_10",
+      "file_stem": "bang_f_10",
       "table_number": "F.10",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.10 - Các giá trị $\\beta_{min}$, $\\beta_{b}$, $c_{min}$ và $c_{b}$",
-      "csv_file": "tables/csv/bang_f_10.csv",
-      "json_file": "tables/json/bang_f_10.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 5,
+      "headers": [
+        "Re",
+        "$\\beta_{min}$, °",
+        "$c_{min}$",
+        "$\\beta_{b}$, °",
+        "$c_{b}$"
+      ],
+      "csv_path": "tables/csv/bang_f_10.csv",
+      "json_path": "tables/json/bang_f_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 43,
+      "pdf_page_end": 43,
+      "referenced_by_clauses": [
+        "bang-bang-f-10",
+        "formula-f_3"
+      ]
     },
     {
       "table_id": "bang_f_11",
+      "file_stem": "bang_f_11",
       "table_number": "F.11",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.11 - Các hệ số $c_{e2}$ và $c_{i}$",
-      "csv_file": "tables/csv/bang_f_11.csv",
-      "json_file": "tables/json/bang_f_11.json"
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 7,
+      "headers": [
+        "h/d",
+        "1/6",
+        "1/4",
+        "1/2",
+        "1",
+        "2",
+        "≥ 5"
+      ],
+      "csv_path": "tables/csv/bang_f_11.csv",
+      "json_path": "tables/json/bang_f_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 43,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": [
+        "bang-bang-f-11",
+        "muc-f-15-2"
+      ]
     },
     {
       "table_id": "bang_f_12",
+      "file_stem": "bang_f_12",
       "table_number": "F.12",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.12 - Hệ số $c_{x∞}$ cho tiết diện n góc và các cấu kiện kết cấu (dạng định hình)",
-      "csv_file": "tables/csv/bang_f_12.csv",
-      "json_file": "tables/json/bang_f_12.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "Sơ đồ tiết diện và hướng gió",
+        "θ (°)",
+        "n (số cạnh)",
+        "cx∞ khi Re > 4.10^5"
+      ],
+      "csv_path": "tables/csv/bang_f_12.csv",
+      "json_path": "tables/json/bang_f_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-12",
+        "formula-f_6"
+      ]
     },
     {
       "table_id": "bang_f_13",
+      "file_stem": "bang_f_13",
       "table_number": "F.13",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.13 - Hệ số η",
-      "csv_file": "tables/csv/bang_f_13.csv",
-      "json_file": "tables/json/bang_f_13.json"
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 6,
+      "headers": [
+        "φ",
+        "b/h",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_13.csv",
+      "json_path": "tables/json/bang_f_13.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 46,
+      "pdf_page_end": 48,
+      "referenced_by_clauses": [
+        "bang-bang-f-13",
+        "muc-f-17-3"
+      ]
     },
     {
       "table_id": "bang_f_14",
+      "file_stem": "bang_f_14",
       "table_number": "F.14",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.14 - Hệ số $k_{1}$",
-      "csv_file": "tables/csv/bang_f_14.csv",
-      "json_file": "tables/json/bang_f_14.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "Dạng đường bao tiết diện ngang và hướng gió",
+        "Giá trị $k_1$"
+      ],
+      "csv_path": "tables/csv/bang_f_14.csv",
+      "json_path": "tables/json/bang_f_14.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-14",
+        "formula-f_8"
+      ]
     },
     {
       "table_id": "bang_f_15",
+      "file_stem": "bang_f_15",
       "table_number": "F.15",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.15 - Độ mảnh hiệu dụng $\\lambda_{e}$",
-      "csv_file": "tables/csv/bang_f_15.csv",
-      "json_file": "tables/json/bang_f_15.json"
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 2,
+      "headers": [
+        "Sơ đồ cấu tạo và vị trí của công trình trong không gian",
+        "Độ mảnh hiệu dụng $\\lambda_e$"
+      ],
+      "csv_path": "tables/csv/bang_f_15.csv",
+      "json_path": "tables/json/bang_f_15.json",
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong Bảng F.15: L, b tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió."
+      ],
+      "pdf_page_start": 48,
+      "pdf_page_end": 48,
+      "referenced_by_clauses": [
+        "bang-bang-f-15",
+        "hinh-f_26"
+      ]
     },
     {
       "table_id": "bang_f_16",
+      "file_stem": "bang_f_16",
       "table_number": "F.16",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng F.16 - Độ nhám Δ của bề mặt kết cấu",
-      "csv_file": "tables/csv/bang_f_16.csv",
-      "json_file": "tables/json/bang_f_16.json"
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 2,
+      "headers": [
+        "Loại bề mặt",
+        "Độ nhám \\Delta"
+      ],
+      "csv_path": "tables/csv/bang_f_16.csv",
+      "json_path": "tables/json/bang_f_16.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 48,
+      "pdf_page_end": 48,
+      "referenced_by_clauses": [
+        "bang-bang-f-15",
+        "bang-bang-f-16"
+      ]
+    },
+    {
+      "table_id": "bang_f_2",
+      "file_stem": "bang_f_2",
+      "table_number": "F.2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.2 - Hệ số $c_{e}$ cho mái bằng",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 6,
+      "headers": [
+        "Loại mái",
+        "Vùng",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_2.csv",
+      "json_path": "tables/json/bang_f_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-2",
+        "muc-f-2-4",
+        "muc-f-8-4"
+      ]
+    },
+    {
+      "table_id": "bang_f_3a",
+      "file_stem": "bang_f_3a",
+      "table_number": "F.3a",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.3a - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 0° và θ = 180°",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 7,
+      "headers": [
+        "Góc dốc α, °",
+        "Góc hướng gió θ = 0°",
+        "Góc hướng gió θ = 180°",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_3a.csv",
+      "json_path": "tables/json/bang_f_3a.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 30,
+      "pdf_page_end": 31,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_f_3b",
+      "file_stem": "bang_f_3b",
+      "table_number": "F.3b",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.3b - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 90°",
+      "title_source": "caption",
+      "rows_count": 7,
+      "columns_count": 6,
+      "headers": [
+        "Góc dốc α, °",
+        "Vùng",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_3b.csv",
+      "json_path": "tables/json/bang_f_3b.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 31,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_f_4",
+      "file_stem": "bang_f_4",
+      "table_number": "F.4",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.4 - Hệ số $c_{e}$ cho tường thẳng đứng của nhà có mặt bằng chữ nhật",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 6,
+      "headers": [
+        "h/d",
+        "Vùng",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_4.csv",
+      "json_path": "tables/json/bang_f_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-4",
+        "bang-bang-f-8",
+        "muc-f-10-3",
+        "muc-f-4-1-1",
+        "muc-f-6-2",
+        "muc-f-9-4"
+      ]
+    },
+    {
+      "table_id": "bang_f_5a",
+      "file_stem": "bang_f_5a",
+      "table_number": "F.5a",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.5a - Hệ số $c_{e}$ khi góc hướng gió θ = 0°",
+      "title_source": "caption",
+      "rows_count": 16,
+      "columns_count": 6,
+      "headers": [
+        "Góc dốc α, °",
+        "Vùng",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_5a.csv",
+      "json_path": "tables/json/bang_f_5a.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_f_5b",
+      "file_stem": "bang_f_5b",
+      "table_number": "F.5b",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.5b - Hệ số $c_{e}$ khi góc hướng gió θ = 90°",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "Góc dốc α, °",
+        "Vùng",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_5b.csv",
+      "json_path": "tables/json/bang_f_5b.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_f_6",
+      "file_stem": "bang_f_6",
+      "table_number": "F.6",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.6 - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc bốn phía",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 10,
+      "headers": [
+        "Góc dốc<br>$\\alpha_{0}$, °, cho θ = 0°,<br>$\\alpha_{90}$, °, cho θ = 90°",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90°",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_6.csv",
+      "json_path": "tables/json/bang_f_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 35,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": [
+        "bang-bang-f-6",
+        "muc-f-5-3"
+      ]
+    },
+    {
+      "table_id": "bang_f_7",
+      "file_stem": "bang_f_7",
+      "table_number": "F.7",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.7 - Hệ số khí động áp lực ngoài $c_{e}$ cho mái nón",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 5,
+      "headers": [
+        "Vùng",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_7.csv",
+      "json_path": "tables/json/bang_f_7.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 37,
+      "pdf_page_end": 50,
+      "referenced_by_clauses": [
+        "bang-bang-f-7",
+        "muc-f-7-2"
+      ]
+    },
+    {
+      "table_id": "bang_f_8",
+      "file_stem": "bang_f_8",
+      "table_number": "F.8",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.8 - Hệ số $c_{e}$ cho tường và mái của nhà có góc lõm",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 5,
+      "headers": [
+        "Tường — Vùng K",
+        "Tường — Vùng L",
+        "Tường — Vùng M",
+        "Các mặt đứng còn lại",
+        "Mái"
+      ],
+      "csv_path": "tables/csv/bang_f_8.csv",
+      "json_path": "tables/json/bang_f_8.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-8",
+        "muc-f-11-1"
+      ]
+    },
+    {
+      "table_id": "bang_f_9",
+      "file_stem": "bang_f_9",
+      "table_number": "F.9",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng F.9 - Hệ số $c_{e}$ cho mái che",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 6,
+      "headers": [
+        "Loại sơ đồ",
+        "α,°",
+        "Giá trị $c_{e}$",
+        "",
+        "",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_f_9.csv",
+      "json_path": "tables/json/bang_f_9.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-f-9",
+        "hinh-f_14"
+      ]
     },
     {
       "table_id": "bang_g_1",
+      "file_stem": "bang_g_1",
       "table_number": "G.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng G.1 - Độ võng đứng giới hạn $f_{u}$ và tải trọng tương ứng để xác định độ võng đứng f",
-      "csv_file": "tables/csv/bang_g_1.csv",
-      "json_file": "tables/json/bang_g_1.json"
+      "title_source": "caption",
+      "rows_count": 17,
+      "columns_count": 4,
+      "headers": [
+        "Cấu kiện kết cấu",
+        "Yêu cầu",
+        "Giá trị $f_{u}$",
+        "Tải trọng để xác định độ võng đứng f"
+      ],
+      "csv_path": "tables/csv/bang_g_1.csv",
+      "json_path": "tables/json/bang_g_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 50,
+      "pdf_page_end": 52,
+      "referenced_by_clauses": [
+        "bang-bang-g-1",
+        "muc-g-1-7",
+        "muc-g-1-8",
+        "muc-g-2-2-1",
+        "muc-g-2-5-4"
+      ]
     },
     {
       "table_id": "bang_g_2",
+      "file_stem": "bang_g_2",
       "table_number": "G.2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng G.2 - Các hệ số p, $p_{1}$, n, b",
-      "csv_file": "tables/csv/bang_g_2.csv",
-      "json_file": "tables/json/bang_g_2.json"
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 5,
+      "headers": [
+        "Các khu vực (theo Bảng 4)",
+        "p (kN/m2)",
+        "p1 (kN/m2)",
+        "n (Hz)",
+        "b"
+      ],
+      "csv_path": "tables/csv/bang_g_2.csv",
+      "json_path": "tables/json/bang_g_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 52,
+      "pdf_page_end": 52,
+      "referenced_by_clauses": [
+        "bang-bang-g-2",
+        "formula-g_1"
+      ]
     },
     {
       "table_id": "bang_g_3",
+      "file_stem": "bang_g_3",
       "table_number": "G.3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng G.3 - Độ võng ngang giới hạn $f_{\\mu}$ của cột nhà có cầu trục, trụ cầu cạn, dầm đỡ cầu trục và kết cấu hãm",
-      "csv_file": "tables/csv/bang_g_3.csv",
-      "json_file": "tables/json/bang_g_3.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục)",
+        "Cột nhà và trụ cầu cạn trong nhà",
+        "Trụ cầu cạn ngoài trời",
+        "Dầm đỡ cầu trục và kết cấu hãm, nhà và cầu cạn (cả trong nhà và ngoài trời)"
+      ],
+      "csv_path": "tables/csv/bang_g_3.csv",
+      "json_path": "tables/json/bang_g_3.json",
+      "footnotes_count": 2,
+      "footnotes": [
+        "Ký hiệu: h là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng); L là nhịp tính toán của cấu kiện (dầm).",
+        "CHÚ THÍCH: Nhóm chế độ làm việc của cầu trục lấy theo Bảng B.1, Phụ lục B."
+      ],
+      "pdf_page_start": 52,
+      "pdf_page_end": 53,
+      "referenced_by_clauses": [
+        "bang-bang-g-3",
+        "muc-g-2-3",
+        "muc-g-2-5-4"
+      ]
     },
     {
       "table_id": "bang_g_4",
+      "file_stem": "bang_g_4",
       "table_number": "G.4",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng G.4 - Độ võng đứng giới hạn $f_{u}$ và tải trọng tương ứng để xác định độ võng đứng f",
-      "csv_file": "tables/csv/bang_g_4.csv",
-      "json_file": "tables/json/bang_g_4.json"
+      "title_source": "caption",
+      "rows_count": 17,
+      "columns_count": 4,
+      "headers": [
+        "Cấu kiện kết cấu",
+        "Yêu cầu",
+        "Giá trị $f_{u}$",
+        "Tải trọng để xác định độ võng đứng f"
+      ],
+      "csv_path": "tables/csv/bang_g_4.csv",
+      "json_path": "tables/json/bang_g_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 53,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "bang-bang-g-4",
+        "muc-g-2-5-1-1",
+        "muc-g-2-5-4"
+      ]
     },
     {
       "table_id": "bang_g_5",
+      "file_stem": "bang_g_5",
       "table_number": "G.5",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng G.5 - Chuyển vị ngang giới hạn $f_{u}$ theo yêu cầu cấu tạo",
-      "csv_file": "tables/csv/bang_g_5.csv",
-      "json_file": "tables/json/bang_g_5.json"
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "Nhà, tường và tường ngăn",
+        "Liên kết giữa tường, tường ngăn với khung nhà",
+        "Giá trị $f_u$"
+      ],
+      "csv_path": "tables/csv/bang_g_5.csv",
+      "json_path": "tables/json/bang_g_5.json",
+      "footnotes_count": 4,
+      "footnotes": [
+        "Ký hiệu: h là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái; hs là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới cùng — bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn tầng; đối với các tầng còn lại — bằng khoảng cách giữa các trục của các xà liền kề.",
+        "CHÚ THÍCH 1: Đối với tầng trên cùng của nhà nhiều tầng được thiết kế có sử dụng các cấu kiện của mái nhà một tầng thì các chuyển vị ngang giới hạn được lấy như đối với nhà một tầng. Khi đó chiều cao tầng trên cùng hs được tính từ trục của dầm đỡ sàn tầng đến mặt dưới của kết cấu vì kèo.",
+        "CHÚ THÍCH 2: Các liên kết sau được xếp vào loại mềm: liên kết giữa tường hoặc tường ngăn với khung mà không ngăn cản dịch chuyển của khung (không truyền vào tường và tường ngăn nội lực có thể gây hư hỏng các cấu kiện cấu tạo); các liên kết được xếp vào loại cứng: liên kết ngăn cản các dịch chuyển tương hỗ của khung, tường hoặc tường ngăn.",
+        "CHÚ THÍCH 3: Đối với nhà một tầng có tường treo (cũng như khi không có tấm mái cứng) và đối với khung độc lập nhiều tầng đỡ thiết bị trong nhà công nghiệp, chuyển vị ngang giới hạn cho phép tăng lên 30 % (nhưng lấy không lớn hơn hs/150), trong phạm vi mỗi tầng."
+      ],
+      "pdf_page_start": 54,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "bang-bang-g-5",
+        "muc-g-2-5-3-1",
+        "muc-g-2-5-3-2",
+        "muc-g-2-5-4"
+      ]
     },
     {
       "table_id": "bang_h_1",
+      "file_stem": "bang_h_1",
       "table_number": "H.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng H.1 - Giá trị tối thiểu của hệ số tầm quan trọng $\\gamma_{n}$",
-      "csv_file": "tables/csv/bang_h_1.csv",
-      "json_file": "tables/json/bang_h_1.json"
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 3,
+      "headers": [
+        "Cấp hậu quả của công trình",
+        "Mức độ quan trọng của công trình",
+        "Giá trị $\\gamma_{n}$"
+      ],
+      "csv_path": "tables/csv/bang_h_1.csv",
+      "json_path": "tables/json/bang_h_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 56,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "bang-bang-h-1",
+        "muc-h-3"
+      ]
     }
   ]
 }

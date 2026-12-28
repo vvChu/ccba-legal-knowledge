@@ -1,105 +1,80 @@
 {
   "table_id": "bang_04",
-  "title": "Bảng 04",
-  "rows_count": 12,
-  "columns_count": 6,
+  "table_number": "04",
+  "title": "Bảng 4. ĐỊNH MỨC CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH",
+  "title_source": "caption",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 6,
+  "columns_count": 9,
   "headers": [
-    "TTTTTT",
-    "Nội dung chi phíNội dung chi phíNội dung chi phí",
-    "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế",
-    "Thuế GTGTThuếThuế  GTGTGTGT",
-    "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế",
-    "Ký hiệuKýKý  hiệuhiệu"
+    "STT",
+    "Loại công trình",
+    "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10",
+    "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20",
+    "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50",
+    "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100",
+    "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200",
+    "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500",
+    "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000"
   ],
   "records": [
     {
-      "TTTTTT": "[1][1][1]",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "[2][2][2]",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "[3][3][3]",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "[4][4][4]",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "[5][5][5]",
-      "Ký hiệuKýKý  hiệuhiệu": "[6][6][6]"
+      "STT": "1",
+      "Loại công trình": "Công trình dân dụng",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10": "3,446",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20": "2,923",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50": "2,610",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100": "2,017",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200": "1,886",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500": "1,514",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000": "1,239"
     },
     {
-      "TTTTTT": "111",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí thực hiện bảo dưỡng (bao gồm chi phí nhà tạm)Chi phí thực hiện bảo dưỡngChi phí thực hiện bảo dưỡng  (bao gồm chi phí nhà tạm)(bao gồm chi phí nhà tạm)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": "GTHBDGGTHBDTHBD"
+      "STT": "2",
+      "Loại công trình": "Công trình công nghiệp",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10": "3,557",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20": "3,018",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50": "2,694",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100": "2,082",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200": "1,947",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500": "1,564",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000": "1,279"
     },
     {
-      "TTTTTT": "222",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí khác (nếu có)Chi phí khác (nếu có)Chi phí khác (nếu có)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": "GKBDGGKBDKBD"
+      "STT": "3",
+      "Loại công trình": "Công trình giao thông",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10": "3,024",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20": "2,566",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50": "2,292",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100": "1,771",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200": "1,655",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500": "1,329",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000": "1,088"
     },
     {
-      "TTTTTT": "2.12.12.1",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí lập dự toánChi phí lập dự toánChi phí lập dự toán",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "4",
+      "Loại công trình": "Công trình nông nghiệp và môi trường",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10": "3,263",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20": "2,769",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50": "2,473",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100": "1,910",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200": "1,786",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500": "1,434",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000": "1,174"
     },
     {
-      "TTTTTT": "2.22.22.2",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí thẩm tra dự toánChi phí thẩm tra dự toánChi phí thẩm tra dự toán",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
-    },
-    {
-      "TTTTTT": "2.32.32.3",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí tư vấn giám sátChi phí tư vấn giám sátChi phí tư vấn giám sát",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
-    },
-    {
-      "TTTTTT": "2.42.42.4",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Lập hồ sơ mời thầu, hồ sơ yêu cầuLập hồ sơ mời thầu, hồ sơLập hồ sơ mời thầu, hồ sơ  yêu cầuyêu cầu",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
-    },
-    {
-      "TTTTTT": "2.52.52.5",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí thẩm định kết quả lựa chọn nhà thầuChi phí thẩm định kết quả lựa chọn nhà thầuChi phí thẩm định kết quả lựa chọn nhà thầu",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
-    },
-    {
-      "TTTTTT": "………",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "………",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
-    },
-    {
-      "TTTTTT": "333",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí dự phòng (nếu có)Chi phí dự phòng (nếu có)Chi phí dự phòng (nếu có)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
-    },
-    {
-      "TTTTTT": "",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "TỔNG CỘNG (1+2+3)TỔNG CỘNG (1+2+3)TỔNG CỘNG (1+2+3)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": "GBDGGBDBD"
+      "STT": "5",
+      "Loại công trình": "Công trình hạ tầng kỹ thuật",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10": "2,901",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20": "2,461",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50": "2,198",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100": "1,593",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200": "1,560",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500": "1,275",
+      "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000": "1,071"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Ghi chú: Chi phí quản lý của chủ sở hữu, chủ sử dụng công trình xác định theo định mức ban hành tại bảng 4 kèm theo Thông tư này tối thiểu không nhỏ hơn 2.000.000 đồng."
+  ]
 }

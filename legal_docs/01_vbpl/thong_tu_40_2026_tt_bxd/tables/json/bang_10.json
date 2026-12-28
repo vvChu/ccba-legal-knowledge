@@ -1,112 +1,95 @@
 {
   "table_id": "bang_10",
-  "title": "Bảng 10",
-  "rows_count": 13,
-  "columns_count": 6,
+  "table_number": "10",
+  "title": "Bảng 10 (PHỤ LỤC III)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 12,
+  "columns_count": 5,
   "headers": [
-    "TTTTTT",
-    "Nội dung chi phíNội dung chi phíNội dung chi phí",
-    "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế",
-    "Thuế GTGTThuếThuế  GTGTGTGT",
-    "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế",
-    "Ký hiệuKýKý  hiệuhiệu"
+    "STT",
+    "NỘI DUNG CHI PHÍ",
+    "CÁCH TÍNH",
+    "GIÁ TRỊ",
+    "KÝ HIỆU"
   ],
   "records": [
     {
-      "TTTTTT": "[1][1][1]",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "[2][2][2]",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "[3][3][3]",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "[4][4][4]",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "[5][5][5]",
-      "Ký hiệuKýKý  hiệuhiệu": "[6][6][6]"
+      "STT": "[1]",
+      "NỘI DUNG CHI PHÍ": "[2]",
+      "CÁCH TÍNH": "[3]",
+      "GIÁ TRỊ": "[4]",
+      "KÝ HIỆU": "[5]"
     },
     {
-      "TTTTTT": "111",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí thực hiện sửa chữa (bao gồm chi phí nhà tạm)Chi phí thực hiện sửa chữaChi phí thực hiện sửa chữa  (bao gồm chi phí nhà tạm)(bao gồm chi phí nhà tạm)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": "GTHSCGGTHSCTHSC"
+      "STT": "I",
+      "NỘI DUNG CHI PHÍ": "CHI PHÍ TRỰC TIẾP",
+      "CÁCH TÍNH": "VL + NC + M",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "T"
     },
     {
-      "TTTTTT": "222",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí khác (nếu có)Chi phí khác (nếu có)Chi phí khác (nếu có)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": "GKSCGGKSCKSC"
+      "STT": "1",
+      "NỘI DUNG CHI PHÍ": "Chi phí vật liệu",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "VL"
     },
     {
-      "TTTTTT": "2.12.12.1",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí lập dự toánChi phí lập dự toánChi phí lập dự toán",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "2",
+      "NỘI DUNG CHI PHÍ": "Chi phí nhân công",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "NC"
     },
     {
-      "TTTTTT": "2.22.22.2",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí thẩm tra dự toánChi phí thẩm tra dự toánChi phí thẩm tra dự toán",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "3",
+      "NỘI DUNG CHI PHÍ": "Chi phí máy và thiết bị thi công",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "M"
     },
     {
-      "TTTTTT": "2.32.32.3",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí tư vấn giám sátChi phí tư vấn giám sátChi phí tư vấn giám sát",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "II",
+      "NỘI DUNG CHI PHÍ": "CHI PHÍ GIÁN TIẾP",
+      "CÁCH TÍNH": "NC x Tỷ lệ",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GT"
     },
     {
-      "TTTTTT": "2.42.42.4",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Lập hồ sơ mời thầu, hồ sơ yêu cầuLập hồ sơ mời thầu, hồ sơ yêuLập hồ sơ mời thầu, hồ sơ yêu  cầucầu",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "III",
+      "NỘI DUNG CHI PHÍ": "THU NHẬP CHỊU THUẾ TÍNH TRƯỚC",
+      "CÁCH TÍNH": "(T + GT) x Tỷ lệ",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "TL"
     },
     {
-      "TTTTTT": "2.52.52.5",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí thẩm định kết quả lựa chọn nhà thầuChi phí thẩm định kết quả lựa chọn nhà thầuChi phí thẩm định kết quả lựa chọn nhà thầu",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "Chi phí thực hiện sửa chữa trước thuế",
+      "CÁCH TÍNH": "(T + GT + TL)",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GTHSCTT"
     },
     {
-      "TTTTTT": "2.62.62.6",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí đảm bảo an toàn giao thôngChi phí đảm bảo an toàn giao thôngChi phí đảm bảo an toàn giao thông",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "IV",
+      "NỘI DUNG CHI PHÍ": "THUẾ GIÁ TRỊ GIA TĂNG",
+      "CÁCH TÍNH": "GTHSCTT x TGTGT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GTGT"
     },
     {
-      "TTTTTT": "………",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "………",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "Chi phí thực hiện sửa chữa sau thuế",
+      "CÁCH TÍNH": "GTHSCTT + GTGT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GTHSC"
     },
     {
-      "TTTTTT": "333",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "Chi phí dự phòng (nếu có)Chi phí dự phòng (nếu có)Chi phí dự phòng (nếu có)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": ""
-    },
-    {
-      "TTTTTT": "",
-      "Nội dung chi phíNội dung chi phíNội dung chi phí": "TỔNG CỘNG (1+2+3)TỔNG CỘNG (1+2+3)TỔNG CỘNG (1+2+3)",
-      "Giá trị trước thuếGiá trị trước thuếGiá trị trước thuế": "",
-      "Thuế GTGTThuếThuế  GTGTGTGT": "",
-      "Giá trị sau thuếGiá trị sau thuếGiá trị sau thuế": "",
-      "Ký hiệuKýKý  hiệuhiệu": "GSCGGSCSC"
+      "STT": "V",
+      "NỘI DUNG CHI PHÍ": "Chi phí nhà tạm",
+      "CÁCH TÍNH": "GTHSC x Tỷ lệ",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "LT"
     }
   ],
   "footnotes": []

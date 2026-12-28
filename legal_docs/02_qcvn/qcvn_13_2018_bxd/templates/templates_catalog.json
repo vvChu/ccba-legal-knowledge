@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_13_2018_bxd",
+  "total_templates": 1,
+  "templates": [
+    {
+      "template_id": "bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy",
+      "code": "bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy",
+      "title": "Biểu mẫu Hành chính — QCVN 13:2018/BXD Quy chuẩn kỹ thuật quốc gia QCVN 13:2018/BXD về Gara ô tô là văn bản quy chuẩn kỹ thuật chuyên ngành xây dựng thuần túy, ",
+      "appendix_id": null,
+      "rel_path": "templates/bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy.md",
+      "sha256": "24f33b30516880245e5b85a366f588122be5448e40d1b963d6710d5aaee8ddd5",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

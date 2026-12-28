@@ -1,7 +1,8 @@
 id: nghi_dinh_15_2021_nd_cp
 document_number: 15/2021/NĐ-CP
 type: Nghị định
-title: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng
+title: Nghị định 15/2021/NĐ-CP quy định chi tiết một số nội dung về quản lý dự án
+  đầu tư xây dựng
 status: expired
 effective_date: '2021-03-03'
 expiration_date: '2024-12-30'
@@ -25,10 +26,10 @@ legal_basis:
 replaces:
 - 59/2015/NĐ-CP
 - 42/2017/NĐ-CP
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-11-24T01:36:14.783856+00:00'
+extracted_at: '2026-12-28T05:44:22.513380+00:00'
 issued_by: Chính phủ
 issued_date: '2021-03-03'
 published_date: ''
@@ -37,6 +38,7 @@ source_assets:
     sha256: 37b51716194dc45788f1b234f1cb53006204e47247bed11022524ed41102721f
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_15_2021_nd_cp/nghi_dinh_15_2021_nd_cp.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 2c9e3a1af5061d3e09e53d7946df3eb8be7ac503974e343e8e0b44deefdc3a98
     vault_path: CCBA_Legal_Vault/01_vbpl/nghi_dinh_15_2021_nd_cp/nghi_dinh_15_2021_nd_cp.docx
@@ -52,3 +54,5 @@ relations:
   - 42/2017/NĐ-CP
   amended_by:
   - 35/2023/NĐ-CP
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

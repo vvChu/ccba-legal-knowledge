@@ -1,14 +1,13 @@
 ---
-title: "PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ"
-document: "37/2026/TT-BXD"
-appendix: "Phụ lục VI"
-type: "form_template"
-usage: "Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ
+document: 37/2026/TT-BXD
+appendix: Phụ lục VI
+type: form_template
+usage: Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# PHỤ LỤC VI - PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ
+# Phụ lục VI — PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ
 *(Kèm theo 37/2026/TT-BXD)*
-
 ---
 
 __PHỤ LỤC VI__

@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và
   nhà công cộng
@@ -23,6 +23,7 @@ pdf_anchor:
   path: ./sources/qcvn_12_2014_bxd.pdf
   sha256: 2e5901ad41314759851c6e6e910cd5e151cb5193e0b4556311a4afccb076363e
   cong_bao_number: 20/2014/TT-BXD
+  pdf_origin: born_digital_vector_pdf
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

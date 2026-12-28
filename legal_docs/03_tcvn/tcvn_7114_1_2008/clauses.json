@@ -3,396 +3,839 @@
     "clause_id": "muc-1",
     "anchor": "muc-1",
     "title": "1  PHẠM VI ÁP DỤNG",
+    "breadcrumb": "TCVN 7114-1:2008 > 1  PHẠM VI ÁP DỤNG",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 73,
-    "line_end": 78
+    "line_start": 75,
+    "line_end": 80,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-2",
     "anchor": "muc-2",
     "title": "2  TÀI LIỆU VIỆN DẪN",
+    "breadcrumb": "TCVN 7114-1:2008 > 2  TÀI LIỆU VIỆN DẪN",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 81,
-    "line_end": 118
+    "line_start": 83,
+    "line_end": 120,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 4879",
+        "TCVN 7437"
+      ]
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3",
     "anchor": "muc-3",
     "title": "3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
+    "breadcrumb": "TCVN 7114-1:2008 > 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 121,
-    "line_end": 124
+    "line_start": 123,
+    "line_end": 126,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-1",
     "anchor": "muc-3-1",
     "title": "3.1  Công việc thị giác (visual task)",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.1  Công việc thị giác (visual task)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 127,
-    "line_end": 130
+    "line_start": 129,
+    "line_end": 132,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-2",
     "anchor": "muc-3-2",
     "title": "3.2  Vùng làm việc (task area)",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.1  Công việc thị giác (visual task) > 3.2  Vùng làm việc (task area)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 133,
-    "line_end": 136
+    "line_start": 135,
+    "line_end": 138,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-3",
     "anchor": "muc-3-3",
     "title": "3.3  Vùng tiếp giáp (immidiate surrounding)",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.2  Vùng làm việc (task area) > 3.3  Vùng tiếp giáp (immidiate surrounding)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 139,
-    "line_end": 142
+    "line_start": 141,
+    "line_end": 144,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-4",
     "anchor": "muc-3-4",
     "title": "3.4  Độ rọi duy trì ($E_{m}$) (maintained illuminace)",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.3  Vùng tiếp giáp (immidiate surrounding) > 3.4  Độ rọi duy trì ($E_{m}$) (maintained illuminace)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 145,
-    "line_end": 148
+    "line_start": 147,
+    "line_end": 150,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-5",
     "anchor": "muc-3-5",
     "title": "3.5  Hệ số chói lóa đồng nhất (UGR) (unified glare rating (UGL))",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.4  Độ rọi duy trì ($E_{m}$) (maintained illuminace) > 3.5  Hệ số chói lóa đồng nhất (UGR) (unified glare rating (UGL))",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 151,
-    "line_end": 154
+    "line_start": 153,
+    "line_end": 156,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-6",
     "anchor": "muc-3-6",
     "title": "3.6  Giới hạn hệ số chói lóa đồng nhất ($UGR_{L}$) (limiting unified glare rating ($UGR_{L}$))",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.5  Hệ số chói lóa đồng nhất (UGR) (unified glare rating (UGL)) > 3.6  Giới hạn hệ số chói lóa đồng nhất ($UGR_{L}$) (limiting unified glare rating ($UGR_{L}$))",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 157,
-    "line_end": 160
+    "line_start": 159,
+    "line_end": 162,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-7",
     "anchor": "muc-3-7",
     "title": "3.7  Góc che chắn (shielding angle)",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.6  Giới hạn hệ số chói lóa đồng nhất ($UGR_{L}$) (limiting unified glare rating ($UGR_{L > 3.7  Góc che chắn (shielding angle)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 163,
-    "line_end": 166
+    "line_start": 165,
+    "line_end": 168,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-3-8",
     "anchor": "muc-3-8",
     "title": "3.8  Mặt bằng làm việc (working plane)",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.7  Góc che chắn (shielding angle) > 3.8  Mặt bằng làm việc (working plane)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 169,
-    "line_end": 172
+    "line_start": 171,
+    "line_end": 174,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4",
     "anchor": "muc-4",
     "title": "4  TIÊU CHÍ THIẾT KẾ CHIẾU SÁNG",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.8  Mặt bằng làm việc (working plane) > 4  TIÊU CHÍ THIẾT KẾ CHIẾU SÁNG",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 175,
-    "line_end": 176
+    "line_start": 177,
+    "line_end": 178,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-1",
     "anchor": "muc-4-1",
     "title": "4.1  Môi trường ánh sáng",
+    "breadcrumb": "TCVN 7114-1:2008 > 3.8  Mặt bằng làm việc (working plane) > 4.1  Môi trường ánh sáng",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 179,
-    "line_end": 218
+    "line_start": 181,
+    "line_end": 220,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-2",
     "anchor": "muc-4-2",
     "title": "4.2  Phân bố độ chói",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.1  Môi trường ánh sáng > 4.2  Phân bố độ chói",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 221,
-    "line_end": 252
+    "line_start": 223,
+    "line_end": 254,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-3",
     "anchor": "muc-4-3",
     "title": "4.3  Độ rọi",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.2  Phân bố độ chói > 4.3  Độ rọi",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 255,
-    "line_end": 260
+    "line_start": 257,
+    "line_end": 262,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-3-1",
     "anchor": "muc-4-3-1",
     "title": "4.3.1  Độ rọi khuyên dùng tại khu vực làm việc",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.3  Độ rọi > 4.3.1  Độ rọi khuyên dùng tại khu vực làm việc",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 263,
-    "line_end": 296
+    "line_start": 265,
+    "line_end": 298,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-3-2",
     "anchor": "muc-4-3-2",
     "title": "4.3.2  Thang độ rọi",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.3  Độ rọi > 4.3.2  Thang độ rọi",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 299,
-    "line_end": 304
+    "line_start": 301,
+    "line_end": 306,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-3-3",
     "anchor": "muc-4-3-3",
     "title": "4.3.3  Độ rọi xung quanh vùng làm việc",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.3  Độ rọi > 4.3.3  Độ rọi xung quanh vùng làm việc",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 307,
-    "line_end": 320
+    "line_start": 309,
+    "line_end": 322,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-3-4",
     "anchor": "muc-4-3-4",
     "title": "4.3.4  Độ đồng đều",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.3  Độ rọi > 4.3.4  Độ đồng đều",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 323,
-    "line_end": 326
+    "line_start": 325,
+    "line_end": 328,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-4",
     "anchor": "muc-4-4",
     "title": "4.4  Sự chói lóa",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.3  Độ rọi > 4.4  Sự chói lóa",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 329,
-    "line_end": 338
+    "line_start": 331,
+    "line_end": 340,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-4-1",
     "anchor": "muc-4-4-1",
     "title": "4.4.1  Bảo vệ chống sự chói lóa",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.4  Sự chói lóa > 4.4.1  Bảo vệ chống sự chói lóa",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 341,
-    "line_end": 352
+    "line_start": 343,
+    "line_end": 354,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-4-2",
     "anchor": "muc-4-4-2",
     "title": "4.4.2  Sự chói lóa mất tiện nghi",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.4  Sự chói lóa > 4.4.2  Sự chói lóa mất tiện nghi",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 355,
-    "line_end": 382
+    "line_start": 357,
+    "line_end": 384,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-4-3",
     "anchor": "muc-4-4-3",
     "title": "4.4.3  Phản xạ màn mờ và chói lóa phản xạ",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.4  Sự chói lóa > 4.4.3  Phản xạ màn mờ và chói lóa phản xạ",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 385,
-    "line_end": 398
+    "line_start": 387,
+    "line_end": 400,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-5",
     "anchor": "muc-4-5",
     "title": "4.5  Hướng chiếu sáng",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.4  Sự chói lóa > 4.5  Hướng chiếu sáng",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 401,
-    "line_end": 404
+    "line_start": 403,
+    "line_end": 406,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-5-1",
     "anchor": "muc-4-5-1",
     "title": "4.5.1  Hiệu ứng nổi",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.5  Hướng chiếu sáng > 4.5.1  Hiệu ứng nổi",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 407,
-    "line_end": 412
+    "line_start": 409,
+    "line_end": 414,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-5-2",
     "anchor": "muc-4-5-2",
     "title": "4.5.2  Chiếu sáng có hướng tại vị trí làm việc",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.5  Hướng chiếu sáng > 4.5.2  Chiếu sáng có hướng tại vị trí làm việc",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 415,
-    "line_end": 418
+    "line_start": 417,
+    "line_end": 420,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-6",
     "anchor": "muc-4-6",
     "title": "4.6  Màu sắc",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.5  Hướng chiếu sáng > 4.6  Màu sắc",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 421,
-    "line_end": 430
+    "line_start": 423,
+    "line_end": 432,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-6-1",
     "anchor": "muc-4-6-1",
     "title": "4.6.1  Màu ánh sáng",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.6  Màu sắc > 4.6.1  Màu ánh sáng",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 433,
-    "line_end": 446
+    "line_start": 435,
+    "line_end": 448,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-6-2",
     "anchor": "muc-4-6-2",
     "title": "4.6.2  Sự thể hiện màu",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.6  Màu sắc > 4.6.2  Sự thể hiện màu",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 449,
-    "line_end": 460
+    "line_start": 451,
+    "line_end": 462,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-7",
     "anchor": "muc-4-7",
     "title": "4.7  ánh sáng ban ngày",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.6  Màu sắc > 4.7  ánh sáng ban ngày",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 463,
-    "line_end": 474
+    "line_start": 465,
+    "line_end": 476,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-8",
     "anchor": "muc-4-8",
     "title": "4.8  Sự duy trì độ rọi",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.7  ánh sáng ban ngày > 4.8  Sự duy trì độ rọi",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 477,
-    "line_end": 482
+    "line_start": 479,
+    "line_end": 484,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-9",
     "anchor": "muc-4-9",
     "title": "4.9  Hiệu quả năng lượng",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.8  Sự duy trì độ rọi > 4.9  Hiệu quả năng lượng",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 485,
-    "line_end": 490
+    "line_start": 487,
+    "line_end": 492,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-10",
     "anchor": "muc-4-10",
     "title": "4.10  Chiếu sáng vị trí làm việc có thiết bị hiển thị đầu cuối (VDT)",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.9  Hiệu quả năng lượng > 4.10  Chiếu sáng vị trí làm việc có thiết bị hiển thị đầu cuối (VDT)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 493,
-    "line_end": 513
+    "line_start": 495,
+    "line_end": 515,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-11",
     "anchor": "muc-4-11",
     "title": "4.11  Hiện tượng ánh sáng nhấp nháy và hiệu ứng hoạt nghiệm",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.10  Chiếu sáng vị trí làm việc có thiết bị hiển thị đầu cuối (VDT) > 4.11  Hiện tượng ánh sáng nhấp nháy và hiệu ứng hoạt nghiệm",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 516,
-    "line_end": 521
+    "line_start": 518,
+    "line_end": 523,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-4-12",
     "anchor": "muc-4-12",
     "title": "4.12  Chiếu sáng sự cố",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.11  Hiện tượng ánh sáng nhấp nháy và hiệu ứng hoạt nghiệm > 4.12  Chiếu sáng sự cố",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CQXD",
-    "line_start": 524,
-    "line_end": 527
+    "line_start": 526,
+    "line_end": 529,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-5",
     "anchor": "muc-5",
     "title": "5  CÁC YÊU CẦU CHIẾU SÁNG",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.12  Chiếu sáng sự cố > 5  CÁC YÊU CẦU CHIẾU SÁNG",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 530,
-    "line_end": 857
+    "line_start": 532,
+    "line_end": 859,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6",
     "anchor": "muc-6",
     "title": "6  PHƯƠNG PHÁP KIỂM TRA",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.12  Chiếu sáng sự cố > 6  PHƯƠNG PHÁP KIỂM TRA",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 860,
-    "line_end": 861
+    "line_start": 862,
+    "line_end": 863,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6-1",
     "anchor": "muc-6-1",
     "title": "6.1  Độ rọi",
+    "breadcrumb": "TCVN 7114-1:2008 > 4.12  Chiếu sáng sự cố > 6.1  Độ rọi",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 864,
-    "line_end": 871
+    "line_start": 866,
+    "line_end": 873,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6-2",
     "anchor": "muc-6-2",
     "title": "6.2  Hệ số chói lóa đồng nhất",
+    "breadcrumb": "TCVN 7114-1:2008 > 6.1  Độ rọi > 6.2  Hệ số chói lóa đồng nhất",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 874,
-    "line_end": 879
+    "line_start": 876,
+    "line_end": 881,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6-3",
     "anchor": "muc-6-3",
     "title": "6.3  Chỉ số thể hiện màu ($R_{a}$)",
+    "breadcrumb": "TCVN 7114-1:2008 > 6.2  Hệ số chói lóa đồng nhất > 6.3  Chỉ số thể hiện màu ($R_{a}$)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 882,
-    "line_end": 885
+    "line_start": 884,
+    "line_end": 887,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6-4",
     "anchor": "muc-6-4",
     "title": "6.4  Nhiệt độ màu ($T_{cp}$)",
+    "breadcrumb": "TCVN 7114-1:2008 > 6.3  Chỉ số thể hiện màu ($R_{a}$) > 6.4  Nhiệt độ màu ($T_{cp}$)",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 888,
-    "line_end": 891
+    "line_start": 890,
+    "line_end": 893,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6-5",
     "anchor": "muc-6-5",
     "title": "6.5  Độ duy trì",
+    "breadcrumb": "TCVN 7114-1:2008 > 6.4  Nhiệt độ màu ($T_{cp}$) > 6.5  Độ duy trì",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 894,
-    "line_end": 901
+    "line_start": 896,
+    "line_end": 903,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6-6",
     "anchor": "muc-6-6",
     "title": "6.6  Độ chói của đèn",
+    "breadcrumb": "TCVN 7114-1:2008 > 6.5  Độ duy trì > 6.6  Độ chói của đèn",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 904,
-    "line_end": 907
+    "line_start": 906,
+    "line_end": 909,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   },
   {
     "clause_id": "muc-6-7",
     "anchor": "muc-6-7",
     "title": "6.7  Sai số phép đo",
+    "breadcrumb": "TCVN 7114-1:2008 > 6.6  Độ chói của đèn > 6.7  Sai số phép đo",
     "source_file": "tcvn_7114_1_2008.md",
     "jurisdiction": "CONG_AN",
-    "line_start": 910,
-    "line_end": 913
+    "line_start": 912,
+    "line_end": 915,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
   }
 ]

@@ -1,15 +1,35 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_iso_19650_1_2021",
   "total_tables": 1,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Quan điểm quản lý thông tin",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Quan điểm quản lý thông tin",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 3,
+      "headers": [
+        "Quan điểm",
+        "Mục đích",
+        "Ví dụ về các sản phẩm chuyển giao"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 7,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-4-3",
+        "muc-7-2"
+      ]
     }
   ]
 }

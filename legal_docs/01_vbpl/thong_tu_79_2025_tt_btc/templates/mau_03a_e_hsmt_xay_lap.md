@@ -1,14 +1,14 @@
 ---
-title: "Mẫu E-HSMT Gói thầu Xây lắp qua mạng một giai đoạn một túi hồ sơ (Mẫu 3A)"
-document: "79/2025/TT-BTC"
-appendix: "mau_03a_e_hsmt_xay_lap"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu"
+title: Mẫu số 03A - Mẫu E-HSMT Gói thầu Xây lắp qua mạng một giai đoạn một túi hồ
+  sơ (Mẫu 3A)
+document: 79/2025/TT-BTC
+appendix: mau_03a_e_hsmt_xay_lap
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu
 ---
 
-# Mẫu E-HSMT Gói thầu Xây lắp qua mạng một giai đoạn một túi hồ sơ (Mẫu 3A)
+# Mẫu số 03A — Mẫu E-HSMT Gói thầu Xây lắp qua mạng một giai đoạn một túi hồ sơ (Mẫu 3A)
 *(Ban hành kèm theo Thông tư số 79/2025/TT-BTC ngày 04/08/2025 của Bộ Tài chính)*
-
 ---
 
 MẪU SỐ 3A

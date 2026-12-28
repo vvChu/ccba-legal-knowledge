@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_85_2020_nd_cp",
+  "total_templates": 6,
+  "templates": [
+    {
+      "template_id": "mau_01_don_de_nghi_cong_nhan_to_chuc_sat_hach",
+      "code": "Mẫu số 01",
+      "title": "ĐƠN ĐỀ NGHỊ Công nhận tổ chức xã hội - nghề nghiệp, cơ sở nghiên cứu, cơ sở đào tạo đủ điều kiện thực hiện sát hạch cấp chứng chỉ hành nghề kiến trúc",
+      "appendix_id": null,
+      "rel_path": "templates/mau_01_don_de_nghi_cong_nhan_to_chuc_sat_hach.md",
+      "sha256": "bfe74c9d59931c8f93a52ded0e252e699b1332640a7d48baeef1be10db062721",
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_02_don_de_nghi_cap_gia_han_cchn",
+      "code": "Mẫu số 02",
+      "title": "ĐƠN ĐỀ NGHỊ CẤP / GIA HẠN CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "appendix_id": null,
+      "rel_path": "templates/mau_02_don_de_nghi_cap_gia_han_cchn.md",
+      "sha256": "4d8e5f01873a8874ece3014b6b204d1a9ec4769ed351c48c24a28c88b26d9d48",
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_03_don_de_nghi_cap_lai_cchn",
+      "code": "Mẫu số 03",
+      "title": "ĐƠN ĐỀ NGHỊ CẤP LẠI CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "appendix_id": null,
+      "rel_path": "templates/mau_03_don_de_nghi_cap_lai_cchn.md",
+      "sha256": "969aa989ff87a8f9acbc206770e21870d2a4d5f11700247248ff5095fc7a86fb",
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_04_don_cong_nhan_chuyen_doi_cchn",
+      "code": "Mẫu số 04",
+      "title": "ĐƠN ĐỀ NGHỊ CÔNG NHẬN, CHUYỂN ĐỔI CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "appendix_id": null,
+      "rel_path": "templates/mau_04_don_cong_nhan_chuyen_doi_cchn.md",
+      "sha256": "a3018b18e87811eee977ea80f36ad4b9d9f2ac65e37a68e417d34c215250b816",
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_05_to_khai_dang_ky_sat_hach",
+      "code": "Mẫu số 05",
+      "title": "TỜ KHAI ĐĂNG KÝ SÁT HẠCH CẤP CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "appendix_id": null,
+      "rel_path": "templates/mau_05_to_khai_dang_ky_sat_hach.md",
+      "sha256": "9d583b5d6290347d3040b5ecbf8da10975d978e8512812a5353fd65ac009cfa3",
+      "pdf_page_start": 38,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "template_id": "mau_phu_luc_05_chung_chi_phat_trien_nghe_nghiep",
+      "code": "Mẫu số PHU",
+      "title": "CHỨNG CHỈ (HOẶC GIẤY CHỨNG NHẬN) THAM GIA HOẠT ĐỘNG PHÁT TRIỂN NGHỀ NGHIỆP LIÊN TỤC LĨNH VỰC KIẾN TRÚC",
+      "appendix_id": null,
+      "rel_path": "templates/mau_phu_luc_05_chung_chi_phat_trien_nghe_nghiep.md",
+      "sha256": "d1e078bff857a1855c1328750818386ba87f5bd758710a82e7c5813bce42a163",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

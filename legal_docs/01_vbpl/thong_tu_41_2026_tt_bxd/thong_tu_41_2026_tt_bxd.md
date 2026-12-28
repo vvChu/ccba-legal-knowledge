@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 41/2026/TT-BXD về quản lý chất lượng sản phẩm, hàng hóa vật liệu xây
   dựng
@@ -25,6 +25,7 @@ pdf_anchor:
   path: ./sources/thong_tu_41_2026_tt_bxd.pdf
   sha256: 5fd3c24a5062d11526ba966c6a7e8933f389bb5df7cb26a26cbac34a6a85ff30
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_signed_pdf
 relations:
 - target_id: nghi_dinh_209_2026_nd_cp
   relation_type: guided_by
@@ -391,7 +392,7 @@ __ __
 > [!TIP]
 > Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG](./templates/phu_luc_i_danh_mục_sản_phẩm_hàng_hóa_vật_liệu_xây_.md)**
-- 📄 **[Phụ lục II: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO](./templates/phu_luc_ii_danh_mục_sản_phẩm_hàng_hóa_vật_liệu_xây_.md)**
-- 📄 **[Phụ lục III: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH](./templates/phu_luc_iii_danh_mục_sản_phẩm_hàng_hóa_vật_liệu_xây_.md)**
-- 📄 **[Phụ lục IV: BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG](./templates/phu_luc_iv_báo_cáo_tình_hình_kiểm_tra_chất_lượng_sả.md)**
+- 📄 **[Phụ lục I: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG](./templates/phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung.md)**
+- 📄 **[Phụ lục II: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO](./templates/phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md)**
+- 📄 **[Phụ lục III: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH](./templates/phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md)**
+- 📄 **[Phụ lục IV: BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG](./templates/phu_luc_iv_bao_cao_tinh_hinh_kiem_tra_chat_luong_san.md)**

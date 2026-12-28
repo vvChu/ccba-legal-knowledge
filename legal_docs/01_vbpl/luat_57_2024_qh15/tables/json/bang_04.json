@@ -1,11 +1,14 @@
 {
   "table_id": "bang_04",
-  "title": "Bảng 04",
+  "table_number": "04",
+  "title": "Bảng 04 (Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "505050",
-    "Hoạt động phát điện, truyền tải điện, phân phối điện, bán buôn điện, bán lẻ điệnHoạt động phát điện, truyền tải điện, phân phối điện, bán buôn điện, bán lẻ điệnHoạt động phát điện, truyền tải điện, phân phối điện, bán buôn điện, bán lẻ điện"
+    "50",
+    "Hoạt động phát điện, truyền tải điện, phân phối điện, bán buôn điện, bán lẻ điện"
   ],
   "records": [],
   "footnotes": []

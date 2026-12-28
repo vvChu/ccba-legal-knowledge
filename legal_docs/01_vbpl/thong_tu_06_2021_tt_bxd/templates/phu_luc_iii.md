@@ -1,9 +1,8 @@
-# Phụ lục III: VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH
+# Biểu mẫu: VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH
 
 > [!NOTE]
 > **Văn bản ban hành:** thong_tu_06_2021_tt_bxd
 > **Phụ lục:** Phụ lục số III
-
 ---
 
 __PHỤ LỤC III__

@@ -1,9 +1,8 @@
-# Phụ lục II: *(Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)*
+# Biểu mẫu: GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
 
 > [!NOTE]
 > **Văn bản ban hành:** 35/2023/NĐ-CP
 > **Phụ lục:** Phụ lục số II
-
 ---
 
 __PHỤ LỤC II__

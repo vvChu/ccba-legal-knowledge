@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: technical_standard_qcvn
 title: QCVN 06:2022/BXD — Quy chuẩn kỹ thuật quốc gia về An toàn cháy cho nhà và công
   trình (Sửa đổi 1:2023 / TT 09/2023/TT-BXD)
@@ -21,8 +21,9 @@ effective_date: '2023-01-16'
 status: current
 pdf_anchor:
   path: ./sources/qcvn_06_2022_bxd.pdf
-  sha256: e7b0f82433420e163e6d9d1e842f316a29ee50e473f075459bd52bc637aff7d5
+  sha256: 16739a493072fd11246bb00f3a3747529ba9389ccde3742df1363984a0f2f0b8
   cong_bao_number: 235+236/2023 (SĐ1) / 1141+1142/2022
+  pdf_origin: docx_vector_rendered
 relations:
 - target_id: '{''id'': ''SD1-2023-QCVN-06'', ''title'': ''Sửa đổi 1:2023 QCVN 06:2022/BXD
     (Thông tư 09/2023/TT-BXD)'', ''source_url'': ''https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-09-2023-TT-BXD-sua-doi-1-2023-QCVN-06-2022-BXD-an-toan-chay-cho-nha-cong-trinh-583536.aspx'',

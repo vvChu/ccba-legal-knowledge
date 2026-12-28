@@ -1,20 +1,23 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (Điều kiện, hồ sơ, trình tự, thủ tục cấp Giấy chứng nhận đăng ký đầu tư thực hiện theo quy định Chính phủ.”.)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 3,
   "columns_count": 2,
   "headers": [
-    "STTSTTSTT",
-    "NGÀNH, NGHỀNGÀNH, NGHỀNGÀNH, NGHỀ"
+    "STT",
+    "NGÀNH, NGHỀ"
   ],
   "records": [
     {
-      "STTSTTSTT": "233233233",
-      "NGÀNH, NGHỀNGÀNH, NGHỀNGÀNH, NGHỀ": "Hoạt động cung cấp dịch vụ liên quan đến tài sản mã hóaHoạt động cung cấp dịch vụ liên quan đến tài sản mã hóaHoạt động cung cấp dịch vụ liên quan đến tài sản mã hóa"
+      "STT": "233",
+      "NGÀNH, NGHỀ": "Hoạt động cung cấp dịch vụ liên quan đến tài sản mã hóa"
     },
     {
-      "STTSTTSTT": "234234234",
-      "NGÀNH, NGHỀNGÀNH, NGHỀNGÀNH, NGHỀ": "Dịch vụ xử lý dữ liệu cá nhânDịch vụ xử lý dữ liệu cá nhânDịch vụ xử lý dữ liệu cá nhân"
+      "STT": "234",
+      "NGÀNH, NGHỀ": "Dịch vụ xử lý dữ liệu cá nhân"
     }
   ],
   "footnotes": []

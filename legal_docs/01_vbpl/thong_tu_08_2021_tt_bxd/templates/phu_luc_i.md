@@ -1,9 +1,8 @@
-# Phụ lục I: ĐỊNH MỨC CHI PHÍ LẬP QUY CHẾ QUẢN LÝ KIẾN TRÚC
+# Biểu mẫu: ĐỊNH MỨC CHI PHÍ LẬP QUY CHẾ QUẢN LÝ KIẾN TRÚC (Kèm theo Thông tư số: 08/2021/TT-BXD ngày 02 tháng 8 năm 2021 của Bộ Xây dựng)
 
 > [!NOTE]
 > **Văn bản ban hành:** thong_tu_08_2021_tt_bxd
 > **Phụ lục:** Phụ lục số I
-
 ---
 
 __PHỤ LỤC I__

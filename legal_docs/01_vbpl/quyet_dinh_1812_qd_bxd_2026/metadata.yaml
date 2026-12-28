@@ -34,10 +34,10 @@ legal_basis:
     14 tháng 01 năm 2026 của Chính phủ về đột phá phát triển khoa học, công nghệ,
     đổi mới sáng tạo và chuyển đổi số quốc gia
 replaces: []
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-27T22:05:28.643371+00:00'
+extracted_at: '2026-12-28T05:44:47.693553+00:00'
 issued_by: Bộ Xây dựng
 issued_date: '2026-10-21'
 source_assets:
@@ -45,7 +45,10 @@ source_assets:
     sha256: db769ac3c9f7795152aa7f8989b71974e9e2e18ef5afe0a87b8737a77627942e
     vault_path: CCBA_Legal_Vault/01_vbpl/quyet_dinh_1812_qd_bxd_2026/quyet_dinh_1812_qd_bxd_2026.pdf
     status: verified
+    origin: born_digital_signed_pdf
   docx:
     sha256: d6e7c7d3fdd25a187fe66eeddfaf843741dc8054e575b0a0718652ed1f6a2e19
     vault_path: CCBA_Legal_Vault/01_vbpl/quyet_dinh_1812_qd_bxd_2026/quyet_dinh_1812_qd_bxd_2026.docx
     status: verified
+okf_version: '2.5'
+pdf_origin: born_digital_signed_pdf

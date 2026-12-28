@@ -1,7 +1,8 @@
 id: thong_tu_05_2024_tt_bkhdt
 document_number: 05/2024/TT-BKHĐT
 type: Thông tư
-title: Thông tư số 05/2024/TT-BKHĐT quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia
+title: Thông tư số 05/2024/TT-BKHĐT quy định về quản lý và sử dụng các chi phí trong
+  lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia
 status: active
 issued_by: Bộ Kế hoạch và Đầu tư
 signer: Nguyễn Chí Dũng
@@ -23,11 +24,14 @@ source_assets:
     sha256: 32f072b20f42cde91e574d90f326938fd219096da261fe282346da3e21f9c7e8
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_05_2024_tt_bkhdt/thong_tu_05_2024_tt_bkhdt.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 06b0727a6d6725c3334066a7345d6cff96ffe6a5b185048bf1bbdc8ca15ddf2c
     vault_path: CCBA_Legal_Vault/01_vbpl/thong_tu_05_2024_tt_bkhdt/thong_tu_05_2024_tt_bkhdt.docx
     status: verified
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-03T11:06:54.000000+00:00'
+extracted_at: '2026-12-28T05:45:45.649265+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

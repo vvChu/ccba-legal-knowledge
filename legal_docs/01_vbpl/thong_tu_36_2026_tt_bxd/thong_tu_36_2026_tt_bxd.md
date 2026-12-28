@@ -1,5 +1,5 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
 title: Thông tư 36/2026/TT-BXD hướng dẫn xác định và quản lý chi phí đầu tư xây dựng
 description: Tài liệu Thông tư quy định chính quy trong hệ thống tri thức xây dựng
@@ -25,6 +25,7 @@ pdf_anchor:
   path: ./sources/thong_tu_36_2026_tt_bxd.pdf
   sha256: 6ef24aa5112ab267fbad9c66f5b17fbc7c8b7c9015ae370f71864d327febd20c
   cong_bao_number: Đang cập nhật
+  pdf_origin: born_digital_vector_pdf
 relations:
 - target_id: nghi_dinh_206_2026_nd_cp
   relation_type: guided_by

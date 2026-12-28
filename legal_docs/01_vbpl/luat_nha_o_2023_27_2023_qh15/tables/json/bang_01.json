@@ -1,11 +1,14 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (Điều 198. Quy định chuyển tiếp)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
     "",
-    "CHỦ TỊCH QUỐC HỘI     Vương Đình HuệCHỦ TỊCH QUỐC HỘICHỦ TỊCH QUỐC HỘI     Vương Đình HuệVương Đình Huệ"
+    "CHỦ TỊCH QUỐC HỘI\nVương Đình Huệ"
   ],
   "records": [],
   "footnotes": []

@@ -1,112 +1,313 @@
-[
-  {
-    "table_id": "bang_01",
-    "file_stem": "bang_01",
-    "title": "Bang 01",
-    "columns_count": 8,
-    "rows_count": 8,
-    "footnotes_count": 9,
-    "json_path": "tables/json/bang_01.json",
-    "csv_path": "tables/csv/bang_01.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_02",
-    "file_stem": "bang_02",
-    "title": "Bang 02",
-    "columns_count": 8,
-    "rows_count": 10,
-    "footnotes_count": 5,
-    "json_path": "tables/json/bang_02.json",
-    "csv_path": "tables/csv/bang_02.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_03",
-    "file_stem": "bang_03",
-    "title": "Bang 03",
-    "columns_count": 10,
-    "rows_count": 15,
-    "footnotes_count": 4,
-    "json_path": "tables/json/bang_03.json",
-    "csv_path": "tables/csv/bang_03.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_04",
-    "file_stem": "bang_04",
-    "title": "Bang 04",
-    "columns_count": 2,
-    "rows_count": 0,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_04.json",
-    "csv_path": "tables/csv/bang_04.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_05",
-    "file_stem": "bang_05",
-    "title": "Bang 05",
-    "columns_count": 2,
-    "rows_count": 0,
-    "footnotes_count": 6,
-    "json_path": "tables/json/bang_05.json",
-    "csv_path": "tables/csv/bang_05.csv",
-    "has_normative_conditions": true
-  },
-  {
-    "table_id": "bang_06",
-    "file_stem": "bang_06",
-    "title": "Bang 06",
-    "columns_count": 5,
-    "rows_count": 10,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_06.json",
-    "csv_path": "tables/csv/bang_06.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_07",
-    "file_stem": "bang_07",
-    "title": "Bang 07",
-    "columns_count": 5,
-    "rows_count": 0,
-    "footnotes_count": 1,
-    "json_path": "tables/json/bang_07.json",
-    "csv_path": "tables/csv/bang_07.csv",
-    "has_normative_conditions": true
-  },
-  {
-    "table_id": "bang_08",
-    "file_stem": "bang_08",
-    "title": "Bang 08",
-    "columns_count": 11,
-    "rows_count": 0,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_08.json",
-    "csv_path": "tables/csv/bang_08.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_09",
-    "file_stem": "bang_09",
-    "title": "Bang 09",
-    "columns_count": 2,
-    "rows_count": 0,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_09.json",
-    "csv_path": "tables/csv/bang_09.csv",
-    "has_normative_conditions": false
-  },
-  {
-    "table_id": "bang_10",
-    "file_stem": "bang_10",
-    "title": "Bang 10",
-    "columns_count": 2,
-    "rows_count": 0,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_10.json",
-    "csv_path": "tables/csv/bang_10.csv",
-    "has_normative_conditions": false
-  }
-]
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_7336_2021",
+  "total_tables": 10,
+  "tables": [
+    {
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 01",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 8,
+      "headers": [
+        "Nhóm nguy cơ phát sinh cháy",
+        "Cường độ phun tối thiểu (l/s.m2) — Bằng nước",
+        "Cường độ phun tối thiểu (l/s.m2) — Bằng dung dịch chất tạo bọt",
+        "Lưu lượng tối thiểu(1) (l/s) — Bằng nước",
+        "Lưu lượng tối thiểu(1) (l/s) — Bằng dung dịch chất tạo bọt",
+        "Diện tích tính toán tối thiểu(1) (m2)",
+        "Thời gian phun tối thiểu (min)",
+        "Khoảng cách tối đa giữa các đầu phun (1) (m)"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 9,
+      "footnotes": [
+        "CHÚ THÍCH 1: (1) Áp dụng với với hệ thống chữa cháy tự động Sprinkler, hệ thống chữa cháy tự động Sprinkler-Drencher; (2) Thời gian phun của hệ thống chữa cháy tự động bằng bọt bội số nở thấp và trung bình để chữa cháy theo diện tích: 25 min - đối với các phòng thuộc nguy cơ cháy nhóm 7; 15 min - đối với các phòng thuộc hạng nguy hiểm cháy nổ A, B và C1; 10 min - đối với các phòng thuộc hạng nguy hiểm cháy nổ C2 và C3.",
+        "CHÚ THÍCH 2: Nhóm nguy cơ phát sinh cháy được quy định trong Phụ lục A.",
+        "CHÚ THÍCH 3: Đối với hệ thống chữa cháy sử dụng nước pha thêm chất phụ gia (bảo đảm theo thông số kỹ thuật, yêu cầu của nhà sản xuất) để tăng khả năng thẩm thấu trên nguyên lý pha chất tạo bọt, cường độ phun và lưu lượng cho phép giảm 1,5 lần so với nước.",
+        "CHÚ THÍCH 4: Đối với hệ thống Sprinkler, các giá trị cường độ phun và lưu lượng nước hoặc dung dịch chất tạo bọt, được áp dụng cho các phòng cao dưới 10 m, cũng như cho các gian phòng có ô lấy sáng với tổng diện tích ô lấy sáng trên mái không quá 10% diện tích. Chiều cao của các gian phòng có ô lấy sáng khi diện tích ô lấy sáng hơn 10% được lấy đến phần mái che. Các thông số quy định của việc lắp đặt cho các phòng có chiều cao từ 10 đến 20 m được thực hiện theo các bảng 2, 3",
+        "CHÚ THÍCH 5: Nếu khu vực được bảo vệ thực tế (Stt) nhỏ hơn diện tích tính toán tối thiểu (S) được quy định trong Bảng 1, thì lưu lượng thực tế có thể giảm theo hệ số K = Stt / S",
+        "CHÚ THÍCH 6: Để tính toán lưu lượng của hệ thống Drencher, cần xác định số lượng đầu phun trong khu vực chữa cháy của hệ thống và tính toán theo Phụ lục B (đối với cường độ phun theo Bảng 1, 2, 3, tương ứng với nhóm nguy cơ phát sinh cháy trong Phụ lục A).",
+        "CHÚ THÍCH 7: Bảng này thể hiện cường độ phun của dung dịch chất tạo bọt thông thường.",
+        "CHÚ THÍCH 8: Đối với hệ thống chữa cháy Drencher, cho phép bố trí khoảng cách giữa các đầu phun lớn hơn trong Bảng 1, khi đó các đầu phun phải bảo đảm các giá trị cường độ phun của toàn bộ khu vực được bảo vệ và không mâu thuẫn với các tài liệu kỹ thuật cho loại đầu phun này.",
+        "CHÚ THÍCH 9: Khoảng cách giữa các đầu phun dưới trần, mái dốc được xác định theo phương ngang."
+      ],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-1",
+        "muc-5-1-10",
+        "muc-5-1-12",
+        "muc-5-1-3",
+        "muc-5-2-22",
+        "muc-b-1-5",
+        "muc-b-1-9",
+        "muc-b-3-1",
+        "muc-b-3-15",
+        "muc-b-3-2"
+      ]
+    },
+    {
+      "table_id": "bang_02",
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 02",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 8,
+      "headers": [
+        "Chỉ tiêu",
+        "Chiều cao sắp xếp vật liệu, hàng hóa (m)",
+        "Nhóm 5 — Bằng nước",
+        "Nhóm 5 — Bằng dung dịch chất tạo bọt",
+        "Nhóm 6 — Bằng nước",
+        "Nhóm 6 — Bằng dung dịch chất tạo bọt",
+        "Nhóm 7 — Bằng nước",
+        "Nhóm 7 — Bằng dung dịch chất tạo bọt"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 5,
+      "footnotes": [
+        "CHÚ THÍCH 1: Nhóm nguy cơ phát sinh cháy được quy định tại Phụ lục A.",
+        "CHÚ THÍCH 2: Trong nhóm nguy cơ phát sinh cháy nhóm 6, khi chữa cháy cao su, vật liệu bằng cao su và nhựa cần sử dụng nước pha thêm chất phụ gia để tăng khả năng thẩm thấu hoặc bọt có bội số nở thấp.",
+        "CHÚ THÍCH 3: Đối với nhà kho có chiều cao sắp xếp vật liệu, hàng hóa đến 5,5 m và chiều cao phòng hơn 10 m, lưu lượng và cường độ phun nước và dung dịch chất tạo bọt trong nhóm nguy cơ phát sinh cháy nhóm 5, 6, 7 phải tăng 10% cho mỗi 2 m chiều cao tăng thêm của phòng.",
+        "CHÚ THÍCH 4: Bảng thể hiện cường độ phun của dung dịch chất tạo bọt thông thường.",
+        "CHÚ THÍCH 5: Cho phép thiết kế hệ thống chữa cháy tự động với chiều cao sắp xếp vật liệu, hàng hóa hơn 5,5 m sau khi tiến hành các thử nghiệm xác nhận các thông số thiết kế chính, áp dụng với các điều kiện kỹ thuật đặc biệt cho từng đối tượng cụ thể hoặc nhóm đối tượng tương tự được chấp thuận bởi cơ quan có thẩm quyền."
+      ],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-1",
+        "bang-2"
+      ]
+    },
+    {
+      "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 03",
+      "title_source": "caption",
+      "rows_count": 15,
+      "columns_count": 10,
+      "headers": [
+        "Chỉ tiêu",
+        "Chiều cao khu vực bảo vệ (m)",
+        "Nhóm 1 — Bằng nước",
+        "Nhóm 2 — Bằng nước",
+        "Nhóm 2 — Bằng dung dịch chất tạo bọt",
+        "Nhóm 3 — Bằng nước",
+        "Nhóm 3 — Bằng dung dịch chất tạo bọt",
+        "Nhóm 4.1 — Bằng nước",
+        "Nhóm 4.1 — Bằng dung dịch chất tạo bọt",
+        "Nhóm 4.2 — Bằng dung dịch chất tạo bọt"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH 1: Nhóm nguy cơ phát sinh cháy được nêu trong Phụ lục A.",
+        "CHÚ THÍCH 2: Các thông số về lưu lượng và cường độ phun được áp dụng cho đầu phun nước và bọt có cấu tạo thông thường",
+        "CHÚ THÍCH 3: Bảng thể hiện cường độ phun của dung dịch chất tạo bọt thông thường.",
+        "CHÚ THÍCH 4: Trong trường hợp diện tích thực tế (Stt) của khu vực được bảo vệ bởi hệ thống chữa cháy tự động bằng nước, bọt nhỏ hơn diện tích tính toán tối thiểu (S) của hệ thống chữa cháy tự động Sprinkler, Sprinkler-Drecher được quy định trong Bảng 3, thì lưu lượng thực tế có thể giảm theo hệ số K = Stt/ S."
+      ],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-1",
+        "bang-3"
+      ]
+    },
+    {
+      "table_id": "bang_04",
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 04",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 2,
+      "headers": [
+        "Nhiệt độ môi trường tối đa cho phép trong khu vực của các đầu phun, °C",
+        "Nhiệt độ tác động danh định của đầu phun, °C"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-4",
+        "muc-5-2-17"
+      ]
+    },
+    {
+      "table_id": "bang_05",
+      "file_stem": "bang_05",
+      "table_number": "05",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 05",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 2,
+      "headers": [
+        "Nhóm nguy cơ phát sinh cháy",
+        "Danh sách các cơ sở đặc trưng, ngành công nghiệp và quy trình công nghệ"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 6,
+      "footnotes": [
+        "CHÚ THÍCH 1: Nhóm các cơ sở được xác định theo công năng của chúng. Trong trường hợp không thể chọn cơ sở tương tự thì xác định nhóm theo công năng của các gian phòng.",
+        "CHÚ THÍCH 2: Nhóm của các cơ sở được xác định theo tải trọng cháy.",
+        "CHÚ THÍCH 3: Các thông số của hệ thống chữa cháy bằng nước và bọt cho các phòng kho trong các tòa nhà, cơ sở thuộc nhóm nguy cơ phát sinh cháy nhóm 1 được lấy theo các phòng thuộc nhóm nguy cơ phát sinh cháy nhóm 2.",
+        "CHÚ THÍCH 4: Đối với nhóm nguy cơ phát sinh cháy nhóm 2, lưu lượng và cường độ phun nước hoặc dung dịch chất tạo bọt phải được tăng lên so với các giá trị tiêu chuẩn được đưa ra trong Bảng 1 cho nhóm nguy cơ phát sinh cháy nhóm 2, không nhỏ hơn:",
+        "- 1,5 lần khi tải trọng cháy trên 1400 MJ/m2;",
+        "- 2,5 lần khi tải trọng cháy cụ thể trên 2200 MJ/m2."
+      ],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_06",
+      "file_stem": "bang_06",
+      "table_number": "06",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 06",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 5,
+      "headers": [
+        "Đường kính danh định DN",
+        "Đường kính tính toán (mm)",
+        "Sức cản đơn vị A (s2/l6) — Độ nhám lớn nhất",
+        "Sức cản đơn vị A (s2/l6) — Độ nhám vừa",
+        "Sức cản đơn vị A (s2/l6) — Độ nhám nhỏ nhất"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_07",
+      "file_stem": "bang_07",
+      "table_number": "07",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 07",
+      "title_source": "caption",
+      "rows_count": 34,
+      "columns_count": 5,
+      "headers": [
+        "Loại ống",
+        "Đường kính danh định DN",
+        "Đường kính ngoài, mm",
+        "Độ dày, mm",
+        "Đặc tính thủy lực của đường ống KT, x 10-6 l6/s2"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Các ống có thông số được đánh dấu bằng \"*\" được sử dụng trong các mạng đường cấp nước bên ngoài."
+      ],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_08",
+      "file_stem": "bang_08",
+      "table_number": "08",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 08",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 11,
+      "headers": [
+        "Đường kính của ống, DN",
+        "20",
+        "25",
+        "32",
+        "40",
+        "50",
+        "70",
+        "80",
+        "100",
+        "125",
+        "150"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_09",
+      "file_stem": "bang_09",
+      "table_number": "09",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 09",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "",
+        "(D.1)"
+      ],
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_10",
+      "file_stem": "bang_10",
+      "table_number": "10",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bang 10",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "a = a1 a2 a3",
+        "(D.2)"
+      ],
+      "csv_path": "tables/csv/bang_10.csv",
+      "json_path": "tables/json/bang_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

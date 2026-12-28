@@ -1,14 +1,14 @@
 ---
-title: "Mẫu Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01B)"
-document: "79/2025/TT-BTC"
-appendix: "mau_01b_quyet_dinh_duyet_ke_hoach_tong_the"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu"
+title: Mẫu số 01B - Mẫu Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu (Mẫu
+  01B)
+document: 79/2025/TT-BTC
+appendix: mau_01b_quyet_dinh_duyet_ke_hoach_tong_the
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ Đấu Thầu
 ---
 
-# Mẫu Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01B)
+# Mẫu số 01B — Mẫu Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu (Mẫu 01B)
 *(Ban hành kèm theo Thông tư số 79/2025/TT-BTC ngày 04/08/2025 của Bộ Tài chính)*
-
 ---
 
 Mẫu số 01B. Mẫu Quyết định phê duyệt kế hoạch tổng thể lựa chọn nhà thầu

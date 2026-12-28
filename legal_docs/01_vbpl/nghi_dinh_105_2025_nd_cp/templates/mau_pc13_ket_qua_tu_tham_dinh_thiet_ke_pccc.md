@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số PC13 - Văn bản kết quả tự thẩm định thiết kế phòng cháy và chữa cháy của Chủ đầu tư"
-document: "105/2025/NĐ-CP"
-form_number: "Mẫu số PC13"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số PC13 - Văn bản kết quả tự thẩm định thiết kế phòng cháy và chữa cháy
+  của Chủ đầu tư
+document: 105/2025/NĐ-CP
+form_number: Mẫu số PC13
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu Số PC13 - VĂN BẢN KẾT QUẢ TỰ THẨM ĐỊNH THIẾT KẾ PHÒNG CHÁY VÀ CHỮA CHÁY CỦA CHỦ ĐẦU TƯ
+# Mẫu số PC13 — Văn bản kết quả tự thẩm định thiết kế phòng cháy và chữa cháy của Chủ đầu tư
 *(Kèm theo Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ)*
-
 ---
 
 ## 1. THÔNG TIN CƠ BẢN

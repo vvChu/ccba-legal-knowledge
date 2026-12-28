@@ -1,67 +1,146 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_06_2021_nd_cp",
   "total_tables": 6,
   "tables": [
     {
       "table_id": "bang_01",
-      "title": "Bảng 01",
-      "rows": 3,
-      "cols": 3,
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 — TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+      "title_source": "banner_row",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_01.csv",
-      "json": "tables/json/bang_01.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_02",
-      "title": "Bảng 02",
-      "rows": 3,
-      "cols": 4,
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02 — TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+      "title_source": "banner_row",
+      "rows_count": 2,
+      "columns_count": 4,
+      "headers": [
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG",
+        "TÊN NHÀ THẦU THI CÔNG XÂY DỰNG"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_02.csv",
-      "json": "tables/json/bang_02.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 03",
-      "rows": 1,
-      "cols": 2,
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "GIÁM SÁT TRƯỞNG(Ký, ghi rõ họ tên)",
+        "NGƯỜI ĐẠI DIỆNTHEO QUY ĐỊNH PHÁP LUẬT CỦA…..(1)….(Ký, ghi rõ họ tên, chức vụ và đóng dấu)"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_03.csv",
-      "json": "tables/json/bang_03.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 04",
-      "rows": 1,
-      "cols": 2,
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "Kính gửi:",
+        "…………..(2)………… …………..(3)…………"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_04.csv",
-      "json": "tables/json/bang_04.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
+      "table_number": "05",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 05",
-      "rows": 1,
-      "cols": 2,
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "Nơi nhận:- Như trên;- Lưu …;- Hồ sơ gửi kèm (4)",
+        "NGƯỜI ĐẠI DIỆN THEO QUY ĐỊNHPHÁP LUẬT CỦA CHỦ ĐẦU TƯ(Ký, ghi rõ họ tên, chức vụ và đóng dấu pháp nhân)"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_05.csv",
-      "json": "tables/json/bang_05.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
+      "table_number": "06",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng 06",
-      "rows": 12,
-      "cols": 5,
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "STT",
+        "Loại công trình",
+        "Tiêu chí phân cấp",
+        "Quy mô",
+        ""
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "csv": "tables/csv/bang_06.csv",
-      "json": "tables/json/bang_06.json"
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

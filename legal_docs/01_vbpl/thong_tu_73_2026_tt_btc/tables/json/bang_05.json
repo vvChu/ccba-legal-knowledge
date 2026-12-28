@@ -1,106 +1,171 @@
 {
   "table_id": "bang_05",
-  "title": "Bảng 05",
-  "rows_count": 14,
-  "columns_count": 5,
+  "table_number": "05",
+  "title": "Bảng 05 (Điều 5. Hiệu lực thi hành)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 20,
+  "columns_count": 6,
   "headers": [
-    "Số TTSố TTSố TT",
-    "Nội dungNội dungNội dung",
-    "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối",
-    "Số vốn được giaoSố vốn được giaoSố vốn được giao",
-    "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân"
+    "Số TT",
+    "Nội dung chi phí",
+    "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối",
+    "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối",
+    "Giá trị đề nghị quyết toán",
+    "Nguyên nhân tăng, giảm"
   ],
   "records": [
     {
-      "Số TTSố TTSố TT": "",
-      "Nội dungNội dungNội dung": "Tổng cộng (1+2+3+4)Tổng cộng (1+2+3+4)Tổng cộng (1+2+3+4)",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "1",
+      "Nội dung chi phí": "2",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "3",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "4",
+      "Giá trị đề nghị quyết toán": "5",
+      "Nguyên nhân tăng, giảm": "6"
     },
     {
-      "Số TTSố TTSố TT": "111",
-      "Nội dungNội dungNội dung": "Vốn đầu tư côngVốn đầu tư côngVốn đầu tư công",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "",
+      "Nội dung chi phí": "Tổng số\n(I+II+III+IV+V+VI+VII)",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "1.11.11.1",
-      "Nội dungNội dungNội dung": "Vốn ngân sách nhà nướcVốn ngân sách nhà nướcVốn ngân sách nhà nước",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "I",
+      "Nội dung chi phí": "Bồi thường, hỗ trợ, tái định cư",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "",
-      "Nội dungNội dungNội dung": "- Vốn ngân sách trung ương (ghi chi tiết vốn)- Vốn ngân sách trung ương (ghi chi tiết vốn)- Vốn ngân sách trung ương (ghi chi tiết vốn)+ Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...- Vốn ngân sách địa phương (ghi chi tiết vốn)- Vốn ngân sách địa phương (ghi chi tiết vốn)- Vốn ngân sách địa phương (ghi chi tiết vốn)+ Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "1",
+      "Nội dung chi phí": "...",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "1.21.21.2",
-      "Nội dungNội dungNội dung": "Vốn từ nguồn thu hợp pháp khácVốn từ nguồn thu hợp pháp khácVốn từ nguồn thu hợp pháp khác",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "...",
+      "Nội dung chi phí": "",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "222",
-      "Nội dungNội dungNội dung": "Vốn chi thường xuyênVốn chi thường xuyênVốn chi thường xuyên",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "II",
+      "Nội dung chi phí": "Xây dựng",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "",
-      "Nội dungNội dungNội dung": "- Vốn ngân sách trung ương (ghi chi tiết vốn) - Vốn ngân sách trung ương (ghi chi tiết vốn) - Vốn ngân sách trung ương (ghi chi tiết vốn) + Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...- Vốn ngân sách địa phương (ghi chi tiết vốn) - Vốn ngân sách địa phương (ghi chi tiết vốn) - Vốn ngân sách địa phương (ghi chi tiết vốn) + Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...+ Vốn...",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "1",
+      "Nội dung chi phí": "...",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "333",
-      "Nội dungNội dungNội dung": "Vốn ngân sách nhà nước khác không thuộc phạm vi điều chỉnh của pháp luật về đầu tư côngVốn ngân sách nhà nước khác không thuộc phạm vi điều chỉnh của pháp luật về đầu tư côngVốn ngân sách nhà nước khác không thuộc phạm vi điều chỉnh của pháp luật về đầu tư công",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "...",
+      "Nội dung chi phí": "",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "",
-      "Nội dungNội dungNội dung": "- Vốn ...- Vốn ...- Vốn ...",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "III",
+      "Nội dung chi phí": "Thiết bị",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "",
-      "Nội dungNội dungNội dung": "- Vốn ...- Vốn ...- Vốn ...",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "1",
+      "Nội dung chi phí": "...",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "444",
-      "Nội dungNội dungNội dung": "Vốn khác (nếu có)Vốn khác (nếu có)Vốn khác (nếu có)",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "…",
+      "Nội dung chi phí": "",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "",
-      "Nội dungNội dungNội dung": "- Vốn...- Vốn...- Vốn...",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "IV",
+      "Nội dung chi phí": "Quản lý dự án",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     },
     {
-      "Số TTSố TTSố TT": "",
-      "Nội dungNội dungNội dung": "- Vốn- Vốn- Vốn",
-      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuốiTổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
-      "Số vốn được giaoSố vốn được giaoSố vốn được giao": "",
-      "Số vốn đã giải ngânSố vốn đã giải ngânSố vốn đã giải ngân": ""
+      "Số TT": "V",
+      "Nội dung chi phí": "Tư vấn",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
+    },
+    {
+      "Số TT": "1",
+      "Nội dung chi phí": "...",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
+    },
+    {
+      "Số TT": "...",
+      "Nội dung chi phí": "",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
+    },
+    {
+      "Số TT": "VI",
+      "Nội dung chi phí": "Chi phí khác",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
+    },
+    {
+      "Số TT": "1",
+      "Nội dung chi phí": "...",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
+    },
+    {
+      "Số TT": "…",
+      "Nội dung chi phí": "",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
+    },
+    {
+      "Số TT": "VII",
+      "Nội dung chi phí": "Dự phòng",
+      "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Tổng dự toán (dự toán công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối": "",
+      "Giá trị đề nghị quyết toán": "",
+      "Nguyên nhân tăng, giảm": ""
     }
   ],
   "footnotes": []

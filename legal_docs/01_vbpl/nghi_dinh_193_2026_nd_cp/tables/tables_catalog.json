@@ -1,62 +1,111 @@
-[
-  {
-    "table_id": "bang_02",
-    "file_stem": "bang_02",
-    "title": "Bảng 02",
-    "columns_count": 8,
-    "rows_count": 2,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_02.json",
-    "csv_path": "tables/csv/bang_02.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_03",
-    "file_stem": "bang_03",
-    "title": "Bảng 03",
-    "columns_count": 8,
-    "rows_count": 2,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_03.json",
-    "csv_path": "tables/csv/bang_03.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_04",
-    "file_stem": "bang_04",
-    "title": "Bảng 04",
-    "columns_count": 5,
-    "rows_count": 4,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_04.json",
-    "csv_path": "tables/csv/bang_04.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_06",
-    "file_stem": "bang_06",
-    "title": "Bảng 06",
-    "columns_count": 2,
-    "rows_count": 3,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_06.json",
-    "csv_path": "tables/csv/bang_06.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  },
-  {
-    "table_id": "bang_07",
-    "file_stem": "bang_07",
-    "title": "Bảng 07",
-    "columns_count": 8,
-    "rows_count": 14,
-    "footnotes_count": 0,
-    "json_path": "tables/json/bang_07.json",
-    "csv_path": "tables/csv/bang_07.csv",
-    "has_normative_conditions": true,
-    "footnotes": []
-  }
-]
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_193_2026_nd_cp",
+  "total_tables": 4,
+  "tables": [
+    {
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (Điều 20. Chi phí kiểm toán độc lập và chi phí thẩm tra, phê duyệt quyết toán)",
+      "title_source": "section_context",
+      "rows_count": 2,
+      "columns_count": 8,
+      "headers": [
+        "Giá trị cần thuê kiểm toán của dự án, dự án thành phần, tiểu dự án, công trình, hạng mục công trình độc lập (tỷ đồng)",
+        "≤ 5",
+        "10",
+        "50",
+        "100",
+        "500",
+        "1.000",
+        "≥ 10.000"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_02",
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02 (Điều 20. Chi phí kiểm toán độc lập và chi phí thẩm tra, phê duyệt quyết toán)",
+      "title_source": "section_context",
+      "rows_count": 2,
+      "columns_count": 8,
+      "headers": [
+        "Giá trị quyết toán do chủ đầu tư đề nghị phê duyệt của dự án, dự án thành phần, tiểu dự án, công trình, hạng mục công trình độc lập (tỷ đồng)",
+        "≤ 5",
+        "10",
+        "50",
+        "100",
+        "500",
+        "1.000",
+        "≥ 10.000"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 03 (Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án)",
+      "title_source": "section_context",
+      "rows_count": 4,
+      "columns_count": 5,
+      "headers": [
+        "Dự án",
+        "Quan trọng quốc gia",
+        "Nhóm A",
+        "Nhóm B",
+        "Nhóm C"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_04",
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 04 (Điều 31. Hiệu lực thi hành)",
+      "title_source": "section_context",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "STT",
+        "Nội dung"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

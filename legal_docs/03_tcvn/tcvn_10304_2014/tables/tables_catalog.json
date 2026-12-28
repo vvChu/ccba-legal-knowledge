@@ -1,215 +1,757 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_10304_2014",
   "total_tables": 26,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1 - Hệ số giảm cường độ $K_{s}$ trong nền đá,",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1 - Hệ số giảm cường độ $K_{s}$ trong nền đá,",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Mức độ nứt",
+        "Chỉ số chất lượng đá, RQD<br>%",
+        "Hệ số giảm cường độ $K_{s}$"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 11,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "formula-8"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2 - Cường độ sức kháng của đất dưới mũi cọc đóng hoặc ép $q_{b}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2 - Cường độ sức kháng của đất dưới mũi cọc đóng hoặc ép $q_{b}$",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 10,
+      "headers": [
+        "Chiều sâu mũi cọc m",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — chứa sỏi cuội — Đất dính ứng với chỉ số sệt IL — 0,0",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — hạt to — Đất dính ứng với chỉ số sệt IL — 0,1",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt IL — 0,2",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt IL — 0,3",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — hạt vừa — Đất dính ứng với chỉ số sệt IL — 0,3",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt IL — 0,4",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — cát bụi — Đất dính ứng với chỉ số sệt IL — 0,5",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — cát bụi — Đất dính ứng với chỉ số sệt IL — 0,6",
+        "Cường độ sức kháng của đất dưới mũi cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $q_{b}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt IL — 0,6"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 12,
+      "pdf_page_end": 13,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "bang-bang-03",
+        "formula-10",
+        "formula-12",
+        "formula-13",
+        "muc-10-2",
+        "muc-14-5",
+        "muc-7-2-3-3",
+        "muc-9-5"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3 - Cường độ sức kháng trên thân cọc đóng hoặc ép $f_{i}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3 - Cường độ sức kháng trên thân cọc đóng hoặc ép $f_{i}$",
+      "title_source": "caption",
+      "rows_count": 13,
+      "columns_count": 12,
+      "headers": [
+        "Chiều sâu trung bình của lớp đất m",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — cát bụi — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,4",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — cát bụi — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,5",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,5",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,6",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,7",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,8",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,8",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,9",
+        "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 13,
+      "pdf_page_end": 14,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "formula-10",
+        "formula-12",
+        "formula-18",
+        "formula-51",
+        "muc-10-2",
+        "muc-14-5",
+        "muc-7-2-5-2",
+        "muc-9-5"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4 - Các hệ số điều kiện làm việc của đất $_{cq}$ và $_{cf}$ cho cọc đóng hoặc ép",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4 - Các hệ số điều kiện làm việc của đất $_{cq}$ và $_{cf}$ cho cọc đóng hoặc ép",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 3,
+      "headers": [
+        "Phương pháp hạ cọc đặc và cọc ống không moi đất ra ngoài bằng phương pháp đóng hoặc ép và các loại đất.",
+        "Hệ số điều kiện làm việc của đất khi tính toán sức kháng của đất — dưới mũi cọc $_{cq}$",
+        "Hệ số điều kiện làm việc của đất khi tính toán sức kháng của đất — trên thân cọc $_{cf}$"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 14,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "formula-10",
+        "muc-10-2",
+        "muc-7-2-3-3"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5 - Hệ số điều kiện làm việc của cọc trong đất $_{cf}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5 - Hệ số điều kiện làm việc của cọc trong đất $_{cf}$",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 5,
+      "headers": [
+        "Cọc và phương pháp thi công cọc",
+        "Hệ số điều kiện làm việc $_{cf}$ trong đất — cát",
+        "Hệ số điều kiện làm việc $_{cf}$ trong đất — cát pha",
+        "Hệ số điều kiện làm việc $_{cf}$ trong đất — sét pha",
+        "Hệ số điều kiện làm việc $_{cf}$ trong đất — sét"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 16,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "formula-12",
+        "muc-10-2"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6 - Các hệ số 1, 2 , 3 và 4 trong công thức (13) & (14)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6 - Các hệ số 1, 2 , 3 và 4 trong công thức (13) & (14)",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 10,
+      "headers": [
+        "Hệ số",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 23",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 25",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 27",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 29",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 31",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 33",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 35",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 37",
+        "Góc ma sát trong tính toán $_{I}$ của đất dưới mũi cọc độ — 39"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "formula-13"
+      ]
     },
     {
       "table_id": "bang_07",
+      "file_stem": "bang_07",
       "table_number": "7",
-      "title": "Bảng 7 - Cường độ sức kháng $q_{b}$, của đất dính dưới mũi cọc nhồi",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_07.csv",
-      "json_file": "tables/json/bang_07.json"
+      "title": "Bảng 7 - Cường độ sức kháng $q_{b}$, của đất dính dưới mũi cọc nhồi",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 8,
+      "headers": [
+        "Chiều sâu hạ cọc h, m",
+        "Cường độ sức kháng $q_{b}$ của đất dính, trừ đất lún sụt, dưới mũi cọc đóng hoặc ép nhồi và cọc khoan nhồi có hoặc không mở rộng mũi, cọc ống hạ bằng phương pháp moi đất và đổ bê tông lõi theo chỉ số sệt $I_{l}$ kPa — 0,0",
+        "Cường độ sức kháng $q_{b}$ của đất dính, trừ đất lún sụt, dưới mũi cọc đóng hoặc ép nhồi và cọc khoan nhồi có hoặc không mở rộng mũi, cọc ống hạ bằng phương pháp moi đất và đổ bê tông lõi theo chỉ số sệt $I_{l}$ kPa — 0,1",
+        "Cường độ sức kháng $q_{b}$ của đất dính, trừ đất lún sụt, dưới mũi cọc đóng hoặc ép nhồi và cọc khoan nhồi có hoặc không mở rộng mũi, cọc ống hạ bằng phương pháp moi đất và đổ bê tông lõi theo chỉ số sệt $I_{l}$ kPa — 0,2",
+        "Cường độ sức kháng $q_{b}$ của đất dính, trừ đất lún sụt, dưới mũi cọc đóng hoặc ép nhồi và cọc khoan nhồi có hoặc không mở rộng mũi, cọc ống hạ bằng phương pháp moi đất và đổ bê tông lõi theo chỉ số sệt $I_{l}$ kPa — 0,3",
+        "Cường độ sức kháng $q_{b}$ của đất dính, trừ đất lún sụt, dưới mũi cọc đóng hoặc ép nhồi và cọc khoan nhồi có hoặc không mở rộng mũi, cọc ống hạ bằng phương pháp moi đất và đổ bê tông lõi theo chỉ số sệt $I_{l}$ kPa — 0,4",
+        "Cường độ sức kháng $q_{b}$ của đất dính, trừ đất lún sụt, dưới mũi cọc đóng hoặc ép nhồi và cọc khoan nhồi có hoặc không mở rộng mũi, cọc ống hạ bằng phương pháp moi đất và đổ bê tông lõi theo chỉ số sệt $I_{l}$ kPa — 0,5",
+        "Cường độ sức kháng $q_{b}$ của đất dính, trừ đất lún sụt, dưới mũi cọc đóng hoặc ép nhồi và cọc khoan nhồi có hoặc không mở rộng mũi, cọc ống hạ bằng phương pháp moi đất và đổ bê tông lõi theo chỉ số sệt $I_{l}$ kPa — 0,6"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-07",
+        "formula-13",
+        "muc-10-2",
+        "muc-9-5"
+      ]
     },
     {
       "table_id": "bang_08",
+      "file_stem": "bang_08",
       "table_number": "8",
-      "title": "Bảng 8 - Hệ số điều kiện làm việc $_{c}$ của đất nền đối với cọc xoắn vít",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_08.csv",
-      "json_file": "tables/json/bang_08.json"
+      "title": "Bảng 8 - Hệ số điều kiện làm việc $_{c}$ của đất nền đối với cọc xoắn vít",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Loại đất",
+        "Hệ số điều kiện làm việc $_{c}$ khi tải trọng — nén",
+        "Hệ số điều kiện làm việc $_{c}$ khi tải trọng — kéo",
+        "Hệ số điều kiện làm việc $_{c}$ khi tải trọng — đổi dấu"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 18,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "muc-7-2-4-1"
+      ]
     },
     {
       "table_id": "bang_09",
+      "file_stem": "bang_09",
       "table_number": "9",
-      "title": "Bảng 9 - Các hệ số không thứ nguyên $_{1}$, $_{2}$ trong công thức (17)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_09.csv",
-      "json_file": "tables/json/bang_09.json"
+      "title": "Bảng 9 - Các hệ số không thứ nguyên $_{1}$, $_{2}$ trong công thức (17)",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 6,
+      "headers": [
+        "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ",
+        "Hệ số — $_{1}$",
+        "Hệ số — $_{2}$",
+        "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ",
+        "Hệ số — $_{1}$",
+        "Hệ số — $_{2}$"
+      ],
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 19,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "bang-bang-09",
+        "formula-17"
+      ]
     },
     {
       "table_id": "bang_10",
+      "file_stem": "bang_10",
       "table_number": "10",
-      "title": "Bảng 10 - Hệ số h của vật liệu làm cọc",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_10.csv",
-      "json_file": "tables/json/bang_10.json"
+      "title": "Bảng 10 - Hệ số h của vật liệu làm cọc",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Trường hợp tính toán",
+        "Hệ số<br>kN/$m^{2}$"
+      ],
+      "csv_path": "tables/csv/bang_10.csv",
+      "json_path": "tables/json/bang_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "bang-bang-10",
+        "formula-23"
+      ]
     },
     {
       "table_id": "bang_11",
+      "file_stem": "bang_11",
       "table_number": "11",
-      "title": "Bảng 11 - Hệ số M trong công thức (20)",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_11.csv",
-      "json_file": "tables/json/bang_11.json"
+      "title": "Bảng 11 - Hệ số M trong công thức (20)",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Đất dưới mũi cọc",
+        "Hệ số M"
+      ],
+      "csv_path": "tables/csv/bang_11.csv",
+      "json_path": "tables/json/bang_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "bang-bang-11",
+        "formula-23"
+      ]
     },
     {
       "table_id": "bang_12",
+      "file_stem": "bang_12",
       "table_number": "12",
-      "title": "Bảng 12 - Năng lượng xung kích tính toán của một nhát búa đóng $E_{d}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_12.csv",
-      "json_file": "tables/json/bang_12.json"
+      "title": "Bảng 12 - Năng lượng xung kích tính toán của một nhát búa đóng $E_{d}$",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Búa",
+        "Năng lượng toán của một nhát búa $E_{d}$<br>kJ"
+      ],
+      "csv_path": "tables/csv/bang_12.csv",
+      "json_path": "tables/json/bang_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "bang-bang-12",
+        "formula-23",
+        "formula-24"
+      ]
     },
     {
       "table_id": "bang_13",
+      "file_stem": "bang_13",
       "table_number": "13",
-      "title": "Bảng 13 - Năng lượng tính toán tương đương một nhát búa của máy rung",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_13.csv",
-      "json_file": "tables/json/bang_13.json"
+      "title": "Bảng 13 - Năng lượng tính toán tương đương một nhát búa của máy rung",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 2,
+      "headers": [
+        "Lực xung kích của máy rung<br>kN",
+        "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ"
+      ],
+      "csv_path": "tables/csv/bang_13.csv",
+      "json_path": "tables/json/bang_13.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 22,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "bang-bang-13",
+        "formula-23"
+      ]
     },
     {
       "table_id": "bang_14",
+      "file_stem": "bang_14",
       "table_number": "14",
-      "title": "Bảng 14 - Các hệ số chuyển đổi $_{1}$, $_{2}$ và $_{i}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_14.csv",
-      "json_file": "tables/json/bang_14.json"
+      "title": "Bảng 14 - Các hệ số chuyển đổi $_{1}$, $_{2}$ và $_{i}$",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 9,
+      "headers": [
+        "Trị trung bình sức kháng của đất ở mũi xuyên $q_{C}$ kPa",
+        "$_{1}$ - hệ số chuyển đổi từ $q_{C}$ sang $q_{b}$ — Cọc đóng",
+        "$_{1}$ - hệ số chuyển đổi từ $q_{C}$ sang $q_{b}$ — Cọc vít — chịu nén",
+        "$_{1}$ - hệ số chuyển đổi từ $q_{C}$ sang $q_{b}$ — Cọc vít — chịu kéo",
+        "$f_{s}$, $f_{si}$ kPa",
+        "$_{2}$ - hệ số chuyển đổi từ $f_{s}$ sang f dùng cho xuyên loại I — đất cát",
+        "$_{2}$ - hệ số chuyển đổi từ $f_{s}$ sang f dùng cho xuyên loại I — đất dính",
+        "$_{i}$ - hệ số chuyển đổi từ $f_{si}$ sang f dùng cho xuyên loại II — đất cát",
+        "$_{i}$ - hệ số chuyển đổi từ $f_{si}$ sang f dùng cho xuyên loại II — đất dính"
+      ],
+      "csv_path": "tables/csv/bang_14.csv",
+      "json_path": "tables/json/bang_14.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 24,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "bang-bang-14",
+        "formula-25",
+        "formula-28",
+        "muc-7-3-6"
+      ]
     },
     {
       "table_id": "bang_15",
+      "file_stem": "bang_15",
       "table_number": "15",
-      "title": "Bảng 15 - Cường độ sức kháng $q_{b}$ và $f_{i}$, của đất đối với cọc khoan nhồi theo $q_{C}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_15.csv",
-      "json_file": "tables/json/bang_15.json"
+      "title": "Bảng 15 - Cường độ sức kháng $q_{b}$ và $f_{i}$, của đất đối với cọc khoan nhồi theo $q_{C}$",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 5,
+      "headers": [
+        "Cường độ sức kháng của đất ở mũi xuyên $q_{C}$ kPa",
+        "Cường độ sức kháng của đất dưới mũi cọc $q_{b}$ kPa — đất cát",
+        "Cường độ sức kháng của đất dưới mũi cọc $q_{b}$ kPa — đất dính",
+        "Cường độ sức kháng trung bình của đất trên thân cọc $f_{i}$ kPa — đất cát",
+        "Cường độ sức kháng trung bình của đất trên thân cọc $f_{i}$ kPa — đất dính"
+      ],
+      "csv_path": "tables/csv/bang_15.csv",
+      "json_path": "tables/json/bang_15.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 24,
+      "pdf_page_end": 30,
+      "referenced_by_clauses": [
+        "bang-bang-15",
+        "formula-29"
+      ]
     },
     {
       "table_id": "bang_16",
+      "file_stem": "bang_16",
       "table_number": "16",
-      "title": "Bảng 16 - Vận tốc dao động cho phép $V_{a}$ trong đất",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_16.csv",
-      "json_file": "tables/json/bang_16.json"
+      "title": "Bảng 16 - Vận tốc dao động cho phép $V_{a}$ trong đất",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 4,
+      "headers": [
+        "Kết cấu nhà và công trình",
+        "Vận tốc dao động cho phép $V_{a}$ trong đất cm/s — Cát — chặt — Đất dính với chỉ số sệt — $I_{L}$ < 0.5",
+        "Vận tốc dao động cho phép $V_{a}$ trong đất cm/s — Cát — chặt vừa — Đất dính với chỉ số sệt — 0,5 ≤ $I_{L}$ ≤ 0,75",
+        "Vận tốc dao động cho phép $V_{a}$ trong đất cm/s — Cát — rời xốp — Đất dính với chỉ số sệt — $I_{L}$ > 0,75"
+      ],
+      "csv_path": "tables/csv/bang_16.csv",
+      "json_path": "tables/json/bang_16.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 30,
+      "pdf_page_end": 40,
+      "referenced_by_clauses": [
+        "bang-bang-16",
+        "muc-7-6-6"
+      ]
     },
     {
       "table_id": "bang_17",
+      "file_stem": "bang_17",
       "table_number": "17",
-      "title": "Bảng 17 - Hệ số  trong công thức (50)",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_17.csv",
-      "json_file": "tables/json/bang_17.json"
+      "title": "Bảng 17 - Hệ số  trong công thức (50)",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 7,
+      "headers": [
+        "Chiều sâu hạ cọc m",
+        "Hệ số ứng với trị số $m^{-1}$ — 0,2",
+        "Hệ số ứng với trị số $m^{-1}$ — 0,3",
+        "Hệ số ứng với trị số $m^{-1}$ — 0,4",
+        "Hệ số ứng với trị số $m^{-1}$ — 0,5",
+        "Hệ số ứng với trị số $m^{-1}$ — 0,6",
+        "Hệ số $m^{2}$/kN"
+      ],
+      "csv_path": "tables/csv/bang_17.csv",
+      "json_path": "tables/json/bang_17.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-17",
+        "formula-50"
+      ]
     },
     {
       "table_id": "bang_18",
+      "file_stem": "bang_18",
       "table_number": "18",
-      "title": "Bảng 18 - Các hệ số điều kiện làm $_{eq1}$ và $_{eq2}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_18.csv",
-      "json_file": "tables/json/bang_18.json"
+      "title": "Bảng 18 - Các hệ số điều kiện làm $_{eq1}$ và $_{eq2}$",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 12,
+      "headers": [
+        "Cấp động đất tính toán của nhà và công trình",
+        "Hệ số điều kiện làm việc $_{eq1}$ để hiệu chỉnh trị số $q_{b}$ ứng với đất — cát chặt — ẩm ít và bị ẩm",
+        "Hệ số điều kiện làm việc $_{eq1}$ để hiệu chỉnh trị số $q_{b}$ ứng với đất — cát chặt — bão hòa nước",
+        "Hệ số điều kiện làm việc $_{eq1}$ để hiệu chỉnh trị số $q_{b}$ ứng với đất — cát chặt vừa — ẩm ít và ẩm",
+        "Hệ số điều kiện làm việc $_{eq1}$ để hiệu chỉnh trị số $q_{b}$ ứng với đất — cát chặt vừa — bão hòa nước",
+        "Hệ số điều kiện làm việc $_{eq1}$ để hiệu chỉnh trị số $q_{b}$ ứng với đất — đất dính ứng với chỉ số sệt — $I_{L}$<0",
+        "Hệ số điều kiện làm việc $_{eq1}$ để hiệu chỉnh trị số $q_{b}$ ứng với đất — đất dính ứng với chỉ số sệt — 0 ≤ $I_{L}$ ≤ 0,5",
+        "Hệ số điều kiện làm việc $_{eq2}$ để hiệu chỉnh trị số $f_{i}$ ứng với đất — cát chặt và chặt vừa — ẩm ít và ẩm",
+        "Hệ số điều kiện làm việc $_{eq2}$ để hiệu chỉnh trị số $f_{i}$ ứng với đất — cát chặt và chặt vừa — bão hòa nước",
+        "Hệ số điều kiện làm việc $_{eq2}$ để hiệu chỉnh trị số $f_{i}$ ứng với đất — đất dính ứng với chỉ số sệt — $I_{L}$< 0",
+        "Hệ số điều kiện làm việc $_{eq2}$ để hiệu chỉnh trị số $f_{i}$ ứng với đất — đất dính ứng với chỉ số sệt — 0 ≤ $I_{L}$ < 0,75",
+        "Hệ số điều kiện làm việc $_{eq2}$ để hiệu chỉnh trị số $f_{i}$ ứng với đất — đất dính ứng với chỉ số sệt — 0,75 ≤ $I_{L}$ < 1,0"
+      ],
+      "csv_path": "tables/csv/bang_18.csv",
+      "json_path": "tables/json/bang_18.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 40,
+      "pdf_page_end": 42,
+      "referenced_by_clauses": [
+        "bang-bang-18",
+        "muc-12-3"
+      ]
     },
     {
       "table_id": "bang_19",
+      "file_stem": "bang_19",
       "table_number": "19",
-      "title": "Bảng 19 - Hệ số bổ sung điều kiện làm việc $_{c}$",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_19.csv",
-      "json_file": "tables/json/bang_19.json"
+      "title": "Bảng 19 - Hệ số bổ sung điều kiện làm việc $_{c}$",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 5,
+      "headers": [
+        "Loại móng, các đặc trưng của đất và tải trọng",
+        "Hệ số bổ sung điều kiện làm việc $_{c}$ ứng với chiều dài cọc — L ≥ 25",
+        "Hệ số bổ sung điều kiện làm việc $_{c}$ ứng với chiều dài cọc — L < 25d và tỷ số — $\\frac{H}{N}$< 0,1",
+        "Hệ số bổ sung điều kiện làm việc $_{c}$ ứng với chiều dài cọc — L < 25d và tỷ số — $\\frac{H}{N}$= 0,4",
+        "Hệ số bổ sung điều kiện làm việc $_{c}$ ứng với chiều dài cọc — L < 25d và tỷ số — $\\frac{H}{N}$= 0,6"
+      ],
+      "csv_path": "tables/csv/bang_19.csv",
+      "json_path": "tables/json/bang_19.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 42,
+      "pdf_page_end": 48,
+      "referenced_by_clauses": [
+        "bang-bang-19",
+        "muc-14-6"
+      ]
     },
     {
       "table_id": "bang_a",
+      "file_stem": "bang_a",
       "table_number": "A",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng A - Hệ số tỷ lệ k theo công thức (A.1)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_a.csv",
-      "json_file": "tables/json/bang_a.json"
-    },
-    {
-      "table_id": "bang_phu_luc_c",
-      "table_number": "PLC",
-      "title": "Bảng Phụ lục C",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_c.csv",
-      "json_file": "tables/json/bang_phu_luc_c.json"
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 2,
+      "headers": [
+        "Đất bao quanh cọc và các đặc trưng của đất",
+        "Hệ số tỷ lệ k<br>kN/$m^{4}$"
+      ],
+      "csv_path": "tables/csv/bang_a.csv",
+      "json_path": "tables/json/bang_a.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_d_1",
+      "file_stem": "bang_d_1",
       "table_number": "D.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
       "title": "Bảng D.1 - Khối lượng khảo sát cho các loại nhà và công trình (tham khảo)",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_d_1.csv",
-      "json_file": "tables/json/bang_d_1.json"
-    },
-    {
-      "table_id": "bang_phu_luc_e",
-      "table_number": "PLE",
-      "title": "Bảng Phụ lục E",
-      "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_phu_luc_e.csv",
-      "json_file": "tables/json/bang_phu_luc_e.json"
-    },
-    {
-      "table_id": "bang_g_1",
-      "table_number": "G.1",
-      "title": "Bảng G.1 - Giá trị các hệ số k, $Z_{L}$ và N’$_{q}$ cho cọc trong đất cát",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_g_1.csv",
-      "json_file": "tables/json/bang_g_1.json"
-    },
-    {
-      "table_id": "bang_phu_luc_g",
-      "table_number": "PLG",
-      "title": "Bảng Phụ lục G",
-      "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_phu_luc_g.csv",
-      "json_file": "tables/json/bang_phu_luc_g.json"
+      "title_source": "caption",
+      "rows_count": 17,
+      "columns_count": 4,
+      "headers": [
+        "Loại khảo sát",
+        "Mức độ phức tạp của điều kiện nền đất — Loại 1",
+        "Mức độ phức tạp của điều kiện nền đất — Loại 2",
+        "Mức độ phức tạp của điều kiện nền đất — Loại 3"
+      ],
+      "csv_path": "tables/csv/bang_d_1.csv",
+      "json_path": "tables/json/bang_d_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 48,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "bang-bang-d-1",
+        "muc-d-3"
+      ]
     },
     {
       "table_id": "bang_g2",
+      "file_stem": "bang_g2",
       "table_number": "G2",
-      "title": "Bảng G2 - Hệ số Kc và",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_g2.csv",
-      "json_file": "tables/json/bang_g2.json"
+      "title": "Bảng G2 - Hệ số Kc và",
+      "title_source": "caption",
+      "rows_count": 8,
+      "columns_count": 12,
+      "headers": [
+        "Loại đất",
+        "Sức kháng ở mũi xuyên qC kPa",
+        "Hệ số Kc — Cọc nhồi",
+        "Hệ số Kc — Cọc đóng",
+        "Hệ số — Cọc nhồi — Thành bê tông",
+        "Hệ số — Cọc nhồi — Thành ống thép",
+        "Hệ số — Cọc đóng — Thành bê tông",
+        "Hệ số — Cọc đóng — Thành ống thép",
+        "Cường độ sức kháng lớn nhất trên thân cọc $f_{max}$ kPa — Cọc nhồi — Thành bê tông",
+        "Cường độ sức kháng lớn nhất trên thân cọc $f_{max}$ kPa — Cọc nhồi — Thành ống thép",
+        "Cường độ sức kháng lớn nhất trên thân cọc $f_{max}$ kPa — Cọc đóng — Thành bê tông",
+        "Cường độ sức kháng lớn nhất trên thân cọc $f_{max}$ kPa — Cọc đóng — Thành ống thép"
+      ],
+      "csv_path": "tables/csv/bang_g2.csv",
+      "json_path": "tables/json/bang_g2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 54,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_g_1",
+      "file_stem": "bang_g_1",
+      "table_number": "G.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng G.1 - Giá trị các hệ số k, $Z_{L}$ và N’$_{q}$ cho cọc trong đất cát",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 7,
+      "headers": [
+        "Trạng thái đất",
+        "Độ chặt tương đối D",
+        "$Z_{L}$ /d",
+        "k — Cọc đóng",
+        "k — Cọc khoan nhồi và Barrette",
+        "N’$_{q}$ — Cọc đóng",
+        "N’$_{q}$ — Cọc khoan nhồi và Barrette"
+      ],
+      "csv_path": "tables/csv/bang_g_1.csv",
+      "json_path": "tables/json/bang_g_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 52,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "bang-bang-g-1",
+        "formula-g_4"
+      ]
+    },
+    {
+      "table_id": "bang_phu_luc_c",
+      "file_stem": "bang_phu_luc_c",
+      "table_number": "PLC",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục C",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "Mô hình móng khối quy ước cho trường hợp nền đồng nhất",
+        "Mô hình móng khối quy ước cho trường hợp nền không đồng nhất"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_c.csv",
+      "json_path": "tables/json/bang_phu_luc_c.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_phu_luc_e",
+      "file_stem": "bang_phu_luc_e",
+      "table_number": "PLE",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng Phụ lục E",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 4,
+      "headers": [
+        "Công trình",
+        "Biến dạng giới hạn của nền móng — Độ lún lệch tương đối s/L",
+        "Biến dạng giới hạn của nền móng — Độ nghiêng $i_{u}$",
+        "Biến dạng giới hạn của nền móng — Độ lún tuyệt đối $s_{gh}$ hoặc độ lún trung bình $s_{gh}$ cm"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_e.csv",
+      "json_path": "tables/json/bang_phu_luc_e.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_phu_luc_g",
+      "file_stem": "bang_phu_luc_g",
+      "table_number": "PLG",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng Phụ lục G",
+      "title_source": "caption",
+      "rows_count": 0,
+      "columns_count": 2,
+      "headers": [
+        "Sức kháng cắt/ áp lực hiệu quả thẳng đứng: $c_{u}$/’$_{v}$",
+        "Chiều sâu cọc/ đường kính cọc: L/d"
+      ],
+      "csv_path": "tables/csv/bang_phu_luc_g.csv",
+      "json_path": "tables/json/bang_phu_luc_g.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
     }
   ]
 }

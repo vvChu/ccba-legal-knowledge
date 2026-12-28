@@ -17,7 +17,7 @@ source_assets:
     sha256: 10bb5db9417584cf889d15dafd3efda19150af96159b20ba98d74b6f6387f2e1
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_kien_truc_2019_40_2019_qh14/luat_kien_truc_2019_40_2019_qh14.pdf
     status: verified
-    origin: official_gazette_vector
+    origin: born_digital_signed_pdf
   docx:
     sha256: d0f245071868fa34f63b7e461dc94f536d4a25bef5db03ce1d37ca303e7219f1
     vault_path: CCBA_Legal_Vault/01_vbpl/luat_kien_truc_2019_40_2019_qh14/luat_kien_truc_2019_40_2019_qh14.docx
@@ -25,10 +25,11 @@ source_assets:
 source_url: https://thuvienphapluat.vn/van-ban/Xay-dung-Do-thi/Luat-Kien-truc-2019-so-40-2019-QH14-388277.aspx
 relations:
   guided_by:
-    - id: nghi_dinh_85_2020_nd_cp
-      document_number: 85/2020/NĐ-CP
-      title: Nghị định quy định chi tiết một số điều của Luật Kiến trúc
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
-extracted_at: '2026-09-26T21:34:00+07:00'
-pdf_origin: official_gazette_vector
+  - id: nghi_dinh_85_2020_nd_cp
+    document_number: 85/2020/NĐ-CP
+    title: Nghị định quy định chi tiết một số điều của Luật Kiến trúc
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
+extracted_at: '2026-12-28T05:44:10.791159+00:00'
+pdf_origin: born_digital_signed_pdf
+okf_version: '2.5'

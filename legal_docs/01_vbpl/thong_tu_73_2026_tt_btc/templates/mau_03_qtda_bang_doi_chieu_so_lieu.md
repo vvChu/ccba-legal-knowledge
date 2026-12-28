@@ -1,16 +1,16 @@
 ---
-title: "Mẫu số 03/QTDA — Bảng đối chiếu số liệu"
-document_number: "73/2026/TT-BTC"
-form_number: "Mẫu số 03/QTDA"
-type: "form_template"
+title: Mẫu số 03/QTDA - Mẫu số 03/QTDA — Bảng đối chiếu số liệu
+document_number: 73/2026/TT-BTC
+form_number: Mẫu số 03/QTDA
+type: form_template
+document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 03/QTDA
+# Mẫu số 03/QTDA — Mẫu số 03/QTDA — Bảng đối chiếu số liệu
 ## BẢNG ĐỐI CHIẾU SỐ LIỆU
 
 > [!NOTE]
 > Ban hành kèm theo Thông tư số 73/2026/TT-BTC ngày 25 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính.
-
 ---
 
 

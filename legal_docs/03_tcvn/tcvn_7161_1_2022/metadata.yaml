@@ -1,7 +1,8 @@
 id: tcvn_7161_1_2022
-document_number: "TCVN 7161-1:2022"
+document_number: TCVN 7161-1:2022
 type: Tiêu chuẩn quốc gia
-title: "TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung"
+title: 'TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất
+  vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung'
 status: active
 issued_by: Bộ Khoa học và Công nghệ
 signer: Tổng cục Tiêu chuẩn Đo lường Chất lượng
@@ -19,6 +20,7 @@ source_assets:
     sha256: 5dd92375b2c203bd59bbbd202426380d40cabdb550cf39d46dc14315d93f9712
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7161_1_2022/tcvn_7161_1_2022.pdf
     status: verified
+    origin: gazette_scan_pdf
   docx:
     sha256: 66b2abd251bbd5735b664df642a2ee1be50b8991eb38ce37295849195b30dd1f
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_7161_1_2022/tcvn_7161_1_2022.docx
@@ -26,7 +28,9 @@ source_assets:
 source_url: https://thuvienphapluat.vn/TCVN/Tai-nguyen-Moi-truong/TCVN-7161-1-2022-ISO-14520-1-2015-He-thong-chua-chay-bang-khi-Phan-1-919849.aspx
 replaces:
 - TCVN 7161-1:2009
-okf_spec: v2.4 Universal
-converter_version: 0.4.0
+okf_spec: v2.5 Universal
+converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-10-11T05:24:51.615347+00:00'
+extracted_at: '2026-12-28T05:47:23.073129+00:00'
+okf_version: '2.5'
+pdf_origin: gazette_scan_pdf

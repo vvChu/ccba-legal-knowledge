@@ -1,0 +1,47 @@
+{
+  "table_id": "bang_23",
+  "table_number": "23",
+  "title": "Bảng 23 (Điều 2: Phân bổ giá trị quyết toán chi phí quản lý dự án năm.... cho các dự án được giao quản lý; cụ thể như sau:)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 5,
+  "columns_count": 5,
+  "headers": [
+    "TT",
+    "Tên dự án được giao quản lý",
+    "Tỷ lệ phân bổ (%)",
+    "Giá trị phân bổ (đồng)",
+    "Ghi chú"
+  ],
+  "records": [
+    {
+      "TT": "",
+      "Tên dự án được giao quản lý": "Tổng cộng",
+      "Tỷ lệ phân bổ (%)": "100",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    },
+    {
+      "TT": "1",
+      "Tên dự án được giao quản lý": "Dự án A",
+      "Tỷ lệ phân bổ (%)": "",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    },
+    {
+      "TT": "2",
+      "Tên dự án được giao quản lý": "Dự án B",
+      "Tỷ lệ phân bổ (%)": "",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    },
+    {
+      "TT": "3",
+      "Tên dự án được giao quản lý": "....",
+      "Tỷ lệ phân bổ (%)": "",
+      "Giá trị phân bổ (đồng)": "",
+      "Ghi chú": ""
+    }
+  ],
+  "footnotes": []
+}

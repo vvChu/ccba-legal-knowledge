@@ -1,183 +1,595 @@
 {
-  "schema_version": "2.4",
-  "okf_spec": "v2.4 Universal",
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_3981_1985",
   "total_tables": 22,
   "tables": [
     {
       "table_id": "bang_01",
+      "file_stem": "bang_01",
       "table_number": "1",
-      "title": "Bảng 1",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_01.csv",
-      "json_file": "tables/json/bang_01.json"
+      "title": "Bảng 1",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Loại trường đại học",
+        "Số lượng học sinh"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-01",
+        "muc-1-1"
+      ]
     },
     {
       "table_id": "bang_02",
+      "file_stem": "bang_02",
       "table_number": "2",
-      "title": "Bảng 2",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_02.csv",
-      "json_file": "tables/json/bang_02.json"
+      "title": "Bảng 2",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Loại trường đại học",
+        "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Dưới 2000",
+        "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Từ 2000 đến 4000",
+        "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Từ 4000 đến 6000"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-02",
+        "muc-2-6"
+      ]
     },
     {
       "table_id": "bang_03",
+      "file_stem": "bang_03",
       "table_number": "3",
-      "title": "Bảng 3",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_03.csv",
-      "json_file": "tables/json/bang_03.json"
+      "title": "Bảng 3",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Loại phòng",
+        "Độ ồn, tính theo phòng — Tính toán",
+        "Độ ồn, tính theo phòng — Cho phép"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-03",
+        "muc-3-7"
+      ]
     },
     {
       "table_id": "bang_04",
+      "file_stem": "bang_04",
       "table_number": "4",
-      "title": "Bảng 4",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_04.csv",
-      "json_file": "tables/json/bang_04.json"
+      "title": "Bảng 4",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 2,
+      "headers": [
+        "Tên giảng đường, lớp học",
+        "Diện tích cho 1 chỗ (không được lớn hơn), $m^{2}$"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-04",
+        "muc-3-14"
+      ]
     },
     {
       "table_id": "bang_05",
+      "file_stem": "bang_05",
       "table_number": "5",
-      "title": "Bảng 5",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_05.csv",
-      "json_file": "tables/json/bang_05.json"
+      "title": "Bảng 5",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Tên phòng",
+        "Diện tích $m^{2}$"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-05",
+        "muc-3-15"
+      ]
     },
     {
       "table_id": "bang_06",
+      "file_stem": "bang_06",
       "table_number": "6",
-      "title": "Bảng 6",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_06.csv",
-      "json_file": "tables/json/bang_06.json"
+      "title": "Bảng 6",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Số chỗ cho hàng ghế có lối thoát — Một phía",
+        "Số chỗ cho hàng ghế có lối thoát — Hai phía",
+        "Khoảng cách nhỏ nhất giữa các lưng tựa của ghế (cm) — Mặt ghế lập",
+        "Khoảng cách nhỏ nhất giữa các lưng tựa của ghế (cm) — Mặt ghế cố định"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-06",
+        "muc-3-19"
+      ]
     },
     {
       "table_id": "bang_07",
+      "file_stem": "bang_07",
       "table_number": "7",
-      "title": "Bảng 7",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_07.csv",
-      "json_file": "tables/json/bang_07.json"
+      "title": "Bảng 7",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Kí hiệu",
+        "Khoảng cách giữa các thiết bị",
+        "Kích thước nhìn"
+      ],
+      "csv_path": "tables/csv/bang_07.csv",
+      "json_path": "tables/json/bang_07.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-07"
+      ]
     },
     {
       "table_id": "bang_08",
+      "file_stem": "bang_08",
       "table_number": "8",
-      "title": "Bảng 8",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_08.csv",
-      "json_file": "tables/json/bang_08.json"
+      "title": "Bảng 8",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Đơn vị tính",
+        "Diện tích ($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-08",
+        "muc-3-25"
+      ]
     },
     {
       "table_id": "bang_09",
+      "file_stem": "bang_09",
       "table_number": "9",
-      "title": "Bảng 9",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_09.csv",
-      "json_file": "tables/json/bang_09.json"
+      "title": "Bảng 9",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Đơn vị tính",
+        "Diện tích ($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-09",
+        "muc-3-26"
+      ]
     },
     {
       "table_id": "bang_10",
+      "file_stem": "bang_10",
       "table_number": "10",
-      "title": "Bảng 10",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_10.csv",
-      "json_file": "tables/json/bang_10.json"
+      "title": "Bảng 10",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Số lượng học sinh",
+        "Số chỗ trong phòng diễn giảng"
+      ],
+      "csv_path": "tables/csv/bang_10.csv",
+      "json_path": "tables/json/bang_10.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-10",
+        "muc-3-36"
+      ]
     },
     {
       "table_id": "bang_11",
+      "file_stem": "bang_11",
       "table_number": "11",
-      "title": "Bảng 11",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_11.csv",
-      "json_file": "tables/json/bang_11.json"
+      "title": "Bảng 11",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 4,
+      "headers": [
+        "Tên phòng",
+        "Chỉ số tính toán",
+        "Đơn vị",
+        "Diện tích $m^{2}$"
+      ],
+      "csv_path": "tables/csv/bang_11.csv",
+      "json_path": "tables/json/bang_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-11",
+        "muc-3-38"
+      ]
     },
     {
       "table_id": "bang_12",
+      "file_stem": "bang_12",
       "table_number": "12",
-      "title": "Bảng 12",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_12.csv",
-      "json_file": "tables/json/bang_12.json"
+      "title": "Bảng 12",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 6,
+      "headers": [
+        "Phòng",
+        "Số lượng học sinh — 1000",
+        "Số lượng học sinh — 2000",
+        "Số lượng học sinh — 3000",
+        "Số lượng học sinh — 4000",
+        "Số lượng học sinh — 5000"
+      ],
+      "csv_path": "tables/csv/bang_12.csv",
+      "json_path": "tables/json/bang_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-12",
+        "muc-3-40"
+      ]
     },
     {
       "table_id": "bang_13",
+      "file_stem": "bang_13",
       "table_number": "13",
-      "title": "Bảng 13",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_13.csv",
-      "json_file": "tables/json/bang_13.json"
+      "title": "Bảng 13",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Đơn vị tính",
+        "Diện tích $m^{2}$"
+      ],
+      "csv_path": "tables/csv/bang_13.csv",
+      "json_path": "tables/json/bang_13.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-13",
+        "muc-3-41"
+      ]
     },
     {
       "table_id": "bang_14",
+      "file_stem": "bang_14",
       "table_number": "14",
-      "title": "Bảng 14",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_14.csv",
-      "json_file": "tables/json/bang_14.json"
+      "title": "Bảng 14",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Loại phòng",
+        "Số chỗ trong hội trường của các loại trường khác nhau — Văn hóa",
+        "Số chỗ trong hội trường của các loại trường khác nhau — Sân khấu",
+        "Số chỗ trong hội trường của các loại trường khác nhau — Nhạc viện"
+      ],
+      "csv_path": "tables/csv/bang_14.csv",
+      "json_path": "tables/json/bang_14.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-14",
+        "muc-3-42"
+      ]
     },
     {
       "table_id": "bang_15",
+      "file_stem": "bang_15",
       "table_number": "15",
-      "title": "Bảng 15",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_15.csv",
-      "json_file": "tables/json/bang_15.json"
+      "title": "Bảng 15",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Đơn vị tính",
+        "Diện tích $m^{2}$ hoặc số lượng thiết bị"
+      ],
+      "csv_path": "tables/csv/bang_15.csv",
+      "json_path": "tables/json/bang_15.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-15",
+        "muc-3-48"
+      ]
     },
     {
       "table_id": "bang_16",
+      "file_stem": "bang_16",
       "table_number": "16",
-      "title": "Bảng 16",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_16.csv",
-      "json_file": "tables/json/bang_16.json"
+      "title": "Bảng 16",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 10,
+      "headers": [
+        "Các công trình thể thao có mái",
+        "Kích thước, m — Dài",
+        "Kích thước, m — Rộng",
+        "Kích thước, m — Cao",
+        "Số lượng công trình tính theo số học sinh (1000 học sinh) — 1",
+        "Số lượng công trình tính theo số học sinh (1000 học sinh) — 2",
+        "Số lượng công trình tính theo số học sinh (1000 học sinh) — 3",
+        "Số lượng công trình tính theo số học sinh (1000 học sinh) — 4",
+        "Số lượng công trình tính theo số học sinh (1000 học sinh) — 5",
+        "Số lượng công trình tính theo số học sinh (1000 học sinh) — 6"
+      ],
+      "csv_path": "tables/csv/bang_16.csv",
+      "json_path": "tables/json/bang_16.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-16",
+        "muc-3-54"
+      ]
     },
     {
       "table_id": "bang_18",
+      "file_stem": "bang_18",
       "table_number": "18",
-      "title": "Bảng 18",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_18.csv",
-      "json_file": "tables/json/bang_18.json"
+      "title": "Bảng 18",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Loại học sinh",
+        "Diện tích ở cho mỗi học sinh ($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_18.csv",
+      "json_path": "tables/json/bang_18.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-18",
+        "muc-3-61"
+      ]
     },
     {
       "table_id": "bang_19",
+      "file_stem": "bang_19",
       "table_number": "19",
-      "title": "Bảng 19",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_19.csv",
-      "json_file": "tables/json/bang_19.json"
+      "title": "Bảng 19",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 7,
+      "headers": [
+        "Thành phần và số người",
+        "Số lượng thiết kế (chỗ) — Tắm",
+        "Số lượng thiết kế (chỗ) — Rửa",
+        "Số lượng thiết kế (chỗ) — Giặt",
+        "Số lượng thiết kế (chỗ) — Xí",
+        "Số lượng thiết kế (chỗ) — Tiểu",
+        "Số lượng thiết kế (chỗ) — Vệ sinh phụ nữ"
+      ],
+      "csv_path": "tables/csv/bang_19.csv",
+      "json_path": "tables/json/bang_19.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-19",
+        "muc-3-63"
+      ]
     },
     {
       "table_id": "bang_20",
+      "file_stem": "bang_20",
       "table_number": "20",
-      "title": "Bảng 20",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_20.csv",
-      "json_file": "tables/json/bang_20.json"
+      "title": "Bảng 20",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 6,
+      "headers": [
+        "Tên quầy phục vụ",
+        "Diện tích phòng theo số lượng học sinh(m2) — 1000",
+        "Diện tích phòng theo số lượng học sinh(m2) — 2000",
+        "Diện tích phòng theo số lượng học sinh(m2) — 3000",
+        "Diện tích phòng theo số lượng học sinh(m2) — 4000",
+        "Diện tích phòng theo số lượng học sinh(m2) — 5000"
+      ],
+      "csv_path": "tables/csv/bang_20.csv",
+      "json_path": "tables/json/bang_20.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-20",
+        "muc-3-69"
+      ]
     },
     {
       "table_id": "bang_21",
+      "file_stem": "bang_21",
       "table_number": "21",
-      "title": "Bảng 21",
+      "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "csv_file": "tables/csv/bang_21.csv",
-      "json_file": "tables/json/bang_21.json"
+      "title": "Bảng 21",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Tên phòng",
+        "Đơn vị tính",
+        "Diện tích ($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_21.csv",
+      "json_path": "tables/json/bang_21.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-21",
+        "muc-3-71"
+      ]
     },
     {
       "table_id": "bang_22",
+      "file_stem": "bang_22",
       "table_number": "22",
-      "title": "Bảng 22",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_22.csv",
-      "json_file": "tables/json/bang_22.json"
+      "title": "Bảng 22",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Quy mô trường với số lượng học sinh",
+        "Số chỗ",
+        "Diện tích ($m^{2}$)"
+      ],
+      "csv_path": "tables/csv/bang_22.csv",
+      "json_path": "tables/json/bang_22.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-22",
+        "muc-3-72"
+      ]
     },
     {
       "table_id": "bang_23",
+      "file_stem": "bang_23",
       "table_number": "23",
-      "title": "Bảng 23",
+      "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "csv_file": "tables/csv/bang_23.csv",
-      "json_file": "tables/json/bang_23.json"
+      "title": "Bảng 23",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "Bậc chịu lửa",
+        "Số chỗ trong hội trường",
+        "Giới hạn tầng cho phép bố trí"
+      ],
+      "csv_path": "tables/csv/bang_23.csv",
+      "json_path": "tables/json/bang_23.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "bang-bang-23",
+        "muc-4-12"
+      ]
     }
   ]
 }

@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Thông tư số 05/2024/TT-BKHĐT quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia
-description: Thông tư số 05/2024/TT-BKHĐT quy định về quản lý và sử dụng các chi phí trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia
+title: Thông tư số 05/2024/TT-BKHĐT quy định về quản lý và sử dụng các chi phí trong
+  lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia
+description: Thông tư số 05/2024/TT-BKHĐT quy định về quản lý và sử dụng các chi phí
+  trong lựa chọn nhà thầu, nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia
 tags:
 - vbpl
 - thông_tư
@@ -21,6 +23,7 @@ pdf_anchor:
   path: ./sources/thong_tu_05_2024_tt_bkhdt.pdf
   sha256: 32f072b20f42cde91e574d90f326938fd219096da261fe282346da3e21f9c7e8
   cong_bao_number: Đang cập nhật
+  pdf_origin: gazette_scan_pdf
 ---
 
 # __Chương I.__
@@ -219,12 +222,12 @@ __ĐIỀU KHOẢN THI HÀNH__
 ### A. Kế hoạch thu
 *(Đơn vị tính: đồng)*
 
-*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_02.csv`)*
+*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_01.csv`)*
 
 ### B. Kế hoạch chi
 *(Đơn vị tính: đồng)*
 
-*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_03.csv`)*
+*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_02.csv`)*
 
 ---
 
@@ -236,9 +239,9 @@ __ĐIỀU KHOẢN THI HÀNH__
 ### A. Quyết toán thu
 *(Đơn vị tính: đồng)*
 
-*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_04.csv`)*
+*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_03.csv`)*
 
 ### B. Quyết toán chi
 *(Đơn vị tính: đồng)*
 
-*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_05.csv`)*
+*(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_04.csv`)*

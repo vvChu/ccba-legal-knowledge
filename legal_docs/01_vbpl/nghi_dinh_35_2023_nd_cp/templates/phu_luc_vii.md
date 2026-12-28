@@ -1,9 +1,8 @@
-# Phụ lục VII: *(Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)*
+# Biểu mẫu: (Kèm theo Nghị định số 35/2023/NĐ-CP ngày 20 tháng 6 năm 2023 của Chính phủ)
 
 > [!NOTE]
 > **Văn bản ban hành:** 35/2023/NĐ-CP
 > **Phụ lục:** Phụ lục số VII
-
 ---
 
 __PHỤ LỤC VII__

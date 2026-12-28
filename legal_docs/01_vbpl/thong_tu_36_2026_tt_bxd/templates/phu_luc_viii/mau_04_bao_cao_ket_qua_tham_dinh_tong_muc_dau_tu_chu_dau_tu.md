@@ -1,15 +1,15 @@
 ---
-title: "Mẫu số 04 - Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án do Chủ đầu tư thẩm định"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 04"
-type: "form_template"
-usage: "Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ"
+title: Mẫu số 04 - Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án
+  do Chủ đầu tư thẩm định
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 04
+type: form_template
+usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# MẪU SỐ 04 - BÁO CÁO KẾT QUẢ THẨM ĐỊNH TỔNG MỨC ĐẦU TƯ XÂY DỰNG ĐỐI VỚI DỰ ÁN DO CHỦ ĐẦU TƯ THẨM ĐỊNH
+# Mẫu số 04 — Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án do Chủ đầu tư thẩm định
 *(Kèm theo Phụ lục VIII Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
-
 ---
 
 

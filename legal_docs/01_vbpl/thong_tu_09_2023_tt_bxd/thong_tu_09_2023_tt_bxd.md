@@ -1,8 +1,10 @@
 ---
-okf_version: '2.4'
+okf_version: '2.5'
 type: legal_normative_body
-title: Thông tư 09/2023/TT-BXD ban hành Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình
-description: Thông tư ban hành Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình.
+title: Thông tư 09/2023/TT-BXD ban hành Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn
+  kỹ thuật quốc gia về an toàn cháy cho nhà và công trình
+description: Thông tư ban hành Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật
+  quốc gia về an toàn cháy cho nhà và công trình.
 tags:
 - thong_tu
 - vbpl
@@ -22,6 +24,7 @@ pdf_anchor:
   path: ./sources/thong_tu_09_2023_tt_bxd.pdf
   sha256: 61228c151c373924bdad12965fe3f04768c85cd74fef36c9ae80432eb6954a4a
   cong_bao_number: 235+236/2023
+  pdf_origin: born_digital_vector_pdf
 relations:
 - target_id: QCVN-06-2022-BXD
   relation_type: amends
