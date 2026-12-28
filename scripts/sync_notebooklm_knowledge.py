@@ -265,13 +265,57 @@ def print_manifest(sources: list[dict[str, Any]], ultra_full: bool = True) -> No
 
 
 async def execute_sync(
-    notebook_id: str, sources: list[dict[str, Any]], dry_run: bool = False, ultra_full: bool = True
+    notebook_id: str,
+    sources: list[dict[str, Any]],
+    dry_run: bool = False,
+    ultra_full: bool = True,
+    prune_orphans: bool = False,
+    apply_prune: bool = False,
 ) -> int:
-    """Thực thi đồng bộ danh sách nguồn lên NotebookLM."""
+    """Thực thi đồng bộ danh sách nguồn OKF v2.5 lên NotebookLM kèm kiểm toán Orphan Pruning (HITL)."""
     print_manifest(sources, ultra_full=ultra_full)
+    if apply_prune and not prune_orphans:
+        print(
+            "❌ [ERROR]: --apply-prune bắt buộc phải đi kèm cờ --prune-orphans sau khi rà soát HITL.",
+            file=sys.stderr,
+        )
+        return 1
+    if apply_prune and not ultra_full:
+        print(
+            "❌ [ERROR]: Nghiêm cấm dùng --apply-prune cùng --normative-only (tránh xóa nhầm bảng biểu, biểu mẫu và phụ lục).",
+            file=sys.stderr,
+        )
+        return 1
+
+    canonical_names = {s["rel_path"].name for s in sources}
+    canonical_titles = {str(s.get("title", "")) for s in sources}
+    non_ascii_tpls = [
+        str(s["rel_path"])
+        for s in sources
+        if s.get("type") == "Atomic Form Template"
+        and not re.fullmatch(r"^[a-z0-9_]+\.md$", s["rel_path"].name)
+    ]
+    ascii_tpl_ok = not non_ascii_tpls
+    print(
+        f"  • Kiểm định tên biểu mẫu ASCII OKF v2.5: {'100% ĐẠT' if ascii_tpl_ok else 'PHÁT HIỆN VI PHẠM'}"
+    )
+    if non_ascii_tpls:
+        print(
+            f"❌ [ERROR]: Phát hiện biểu mẫu chưa chuẩn hóa tên ASCII (^[a-z0-9_]+\\.md$): {non_ascii_tpls}",
+            file=sys.stderr,
+        )
+        return 1
 
     if dry_run:
-        print("✅ [DRY-RUN]: Đã kiểm tra đối soát 100% tệp tin. Toàn bộ nguồn khớp hạn ngạch Ultra an toàn. Không gọi API.")
+        if prune_orphans:
+            print(
+                "🔍 [ORPHAN-PRUNE DRY-RUN (HITL)]: Khi kết nối phiên Google NotebookLM thực, mọi nguồn cũ không nằm trong "
+                f"{len(canonical_names):,} tệp chuẩn OKF v2.5 (ví dụ các biểu mẫu tên tiếng Việt có dấu cũ hoặc bảng bang_s/bang_T lỗi) "
+                "sẽ được liệt kê để duyệt thu hồi trước khi dùng --apply-prune."
+            )
+        print(
+            "✅ [DRY-RUN]: Đã kiểm tra đối soát 100% tệp tin. Toàn bộ nguồn khớp hạn ngạch Ultra an toàn. Không gọi API."
+        )
         return 0
 
     try:
@@ -298,6 +342,29 @@ async def execute_sync(
             existing_sources = await real_client.list_sources(notebook_id)
             existing_names = {getattr(s, "title", "") for s in existing_sources}
             print(f"Phát hiện {len(existing_sources)} nguồn đã tồn tại trên NotebookLM Cloud.")
+
+            if prune_orphans:
+                orphan_objs = [
+                    s
+                    for s in existing_sources
+                    if getattr(s, "title", "") not in canonical_names
+                    and getattr(s, "title", "") not in canonical_titles
+                ]
+                print(
+                    f"🧹 Phát hiện {len(orphan_objs)} nguồn mồ côi (legacy non-ASCII / bảng cũ) trên NotebookLM."
+                )
+                for o_idx, o_src in enumerate(orphan_objs, 1):
+                    print(f"   [{o_idx:02d}] ORPHAN: {getattr(o_src, 'title', '')}")
+                if apply_prune and orphan_objs:
+                    deleted_cnt = 0
+                    for o_src in orphan_objs:
+                        sid = getattr(o_src, "id", None)
+                        if sid and hasattr(real_client, "delete_source"):
+                            await real_client.delete_source(notebook_id, sid)
+                            deleted_cnt += 1
+                    print(f"✅ Đã thu hồi {deleted_cnt} nguồn mồ côi sau xác nhận HITL.")
+                elif orphan_objs:
+                    print("ℹ️ Chế độ an toàn HITL: Truyền thêm --apply-prune để thực thi xóa nguồn mồ côi.")
 
             uploaded_count = 0
             skipped_count = 0
@@ -359,13 +426,28 @@ def main() -> None:
         action="store_true",
         help="Chỉ nạp thân văn bản chính (ADR 0012 whitelist 50 sources)",
     )
+    parser.add_argument(
+        "--prune-orphans",
+        action="store_true",
+        help="Kiểm toán các nguồn mồ côi (tên biểu mẫu cũ có dấu / bảng lỗi cũ) cần thu hồi trên NotebookLM",
+    )
+    parser.add_argument(
+        "--apply-prune",
+        action="store_true",
+        help="Thực thi xóa nguồn mồ côi trên NotebookLM (chỉ dùng sau khi đã duyệt danh sách --prune-orphans)",
+    )
     args = parser.parse_args()
 
     ultra_full = not args.normative_only
     sources = get_canonical_manifest(ROOT_DIR, ultra_full=ultra_full)
     code = asyncio.run(
         execute_sync(
-            args.notebook_id, sources, dry_run=args.dry_run, ultra_full=ultra_full
+            args.notebook_id,
+            sources,
+            dry_run=args.dry_run,
+            ultra_full=ultra_full,
+            prune_orphans=args.prune_orphans,
+            apply_prune=args.apply_prune,
         )
     )
     sys.exit(code)

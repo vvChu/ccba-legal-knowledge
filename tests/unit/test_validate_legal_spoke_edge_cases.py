@@ -544,3 +544,147 @@ def test_gate_3_and_9_scope_target_bundle_relative_to_legal_docs(tmp_path: Path)
     assert validator.errors == []
 
 
+def test_okf_v25_subgates_13_5_8_4_and_5_5(tmp_path: Path) -> None:
+    """ADR 0046: Verify Sub-Gate 13.5 triplication, Sub-Gate 8.4 ASCII templates, and Sub-Gate 5.5 pdf_origin/SHA-256."""
+    mod = _load_validator_module()
+
+    # 1. Sub-Gate 13.5: catches CT_Tc.itertext() triplication, ignores valid Vietnamese words & Roman numerals
+    assert mod.LegalSpokeValidator._detect_cell_triplication("STTSTTSTT") == "STTSTTSTT"
+    assert (
+        mod.LegalSpokeValidator._detect_cell_triplication("An GiangAn GiangAn Giang")
+        == "An GiangAn GiangAn Giang"
+    )
+    assert (
+        mod.LegalSpokeValidator._detect_cell_triplication(
+            "Khoản mục chi phíKhoảnKhoản mụcmục chi phíchi phí"
+        )
+        is not None
+    )
+    assert mod.LegalSpokeValidator._detect_cell_triplication("III") is None
+    assert (
+        mod.LegalSpokeValidator._detect_cell_triplication(
+            "Nhà máy sản xuất cấu kiện bê tông thông thường"
+        )
+        is None
+    )
+    assert (
+        mod.LegalSpokeValidator._detect_cell_triplication(
+            "áp dụng hướng song song so với cạnh dầm"
+        )
+        is None
+    )
+
+    # 2. Sub-Gate 8.4 + Sub-Gate 5.5 + Sub-Gate 13.5 on an OKF v2.5 bundle
+    bundle_dir = tmp_path / "legal_docs" / "01_vbpl" / "doc_v25"
+    (bundle_dir / "sources").mkdir(parents=True)
+    (bundle_dir / "templates").mkdir(parents=True)
+    (bundle_dir / "tables" / "csv").mkdir(parents=True)
+
+    sha_a = "a" * 64
+    sha_b = "b" * 64
+    (bundle_dir / "metadata.yaml").write_text(
+        f"id: doc_v25\nokf_spec: 'v2.5 Universal'\npdf_origin: 'invalid_tier'\npdf_sha256: '{sha_a}'\n",
+        encoding="utf-8",
+    )
+    (bundle_dir / "doc_v25.md").write_text(
+        f"---\nokf_version: '2.5'\npdf_anchor:\n  sha256: '{sha_b}'\n---\n\n### Điều 1. Quy định\n",
+        encoding="utf-8",
+    )
+    (bundle_dir / "templates" / "mau_01_nhà_thầu.md").write_text(
+        "# Mẫu 01\n", encoding="utf-8"
+    )
+    (bundle_dir / "tables" / "tables_catalog.json").write_text(
+        json.dumps([{"id": "bang_01", "csv_file": "tables/csv/bang_01.csv"}]),
+        encoding="utf-8",
+    )
+    (bundle_dir / "tables" / "csv" / "bang_01.csv").write_text(
+        "STTSTTSTT,Tên\n1,Hạng mục A\n", encoding="utf-8"
+    )
+
+    v = mod.LegalSpokeValidator(tmp_path, no_cache=True)
+    v._check_single_bundle_structure(bundle_dir, "01_vbpl")
+    v._check_bundle_templates_and_tables(bundle_dir)
+    v.validate_table_knowledge_and_matrix_regularity()
+
+    assert any("PDF Origin Error" in e for e in v.errors)
+    assert any("PDF SHA-256 Split-Brain Error" in e for e in v.errors)
+    assert any("Template Filename Error" in e for e in v.errors)
+    assert any("Template Catalog Error" in e for e in v.errors)
+    assert any("Legacy list-schema 'tables_catalog.json' prohibited" in e for e in v.errors)
+    assert any("Table Cell Triplication Error" in e for e in v.errors)
+
+    # 3. Registry vs Frontmatter Split-Brain (even when metadata.yaml lacks pdf_sha256),
+    #    gazette_scan_pdf non-null text_parity_rate, index.md > 120 lines, and duplicate template rel_path
+    bundle2 = tmp_path / "legal_docs" / "01_vbpl" / "doc_split"
+    (bundle2 / "sources").mkdir(parents=True)
+    (bundle2 / "templates").mkdir(parents=True)
+    (tmp_path / "legal_registry.yaml").write_text(
+        f"version: 0.3.0\nspoke_name: ccba-legal-knowledge\nregistry_summary:\n  total_documents: 1\n"
+        f"laws:\n  - id: doc_split\n    bundle_path: legal_docs/01_vbpl/doc_split/\n    pdf_sha256: '{sha_a}'\n",
+        encoding="utf-8",
+    )
+    (bundle2 / "metadata.yaml").write_text(
+        "id: doc_split\nokf_spec: 'v2.5 Universal'\npdf_origin: 'gazette_scan_pdf'\ntext_parity_rate: 100.0\n",
+        encoding="utf-8",
+    )
+    (bundle2 / "doc_split.md").write_text(
+        f"---\nokf_version: '2.5'\npdf_anchor:\n  sha256: '{sha_b}'\n---\n\n### Điều 1. A\n",
+        encoding="utf-8",
+    )
+    (bundle2 / "index.md").write_text(
+        "\n".join(["# Index"] + [f"- Dòng {i}" for i in range(125)]),
+        encoding="utf-8",
+    )
+    (bundle2 / "templates" / "mau_01.md").write_text("# Mẫu 01\n", encoding="utf-8")
+    (bundle2 / "templates" / "mau_02.md").write_text("# Mẫu 02\n", encoding="utf-8")
+    (bundle2 / "templates" / "templates_catalog.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "templates": [
+                    {"template_id": "m1", "rel_path": "templates/mau_01.md"},
+                    {"template_id": "m1_dup", "rel_path": "templates/mau_01.md"},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    v2 = mod.LegalSpokeValidator(tmp_path, target_bundle="doc_split", no_cache=True)
+    v2.validate_okf_bundles()
+    v2.validate_template_and_table_integrity()
+    assert any("PDF Origin Parity Error" in e for e in v2.errors)
+    assert any("OKF Index Ceiling Error" in e for e in v2.errors)
+    assert any("PDF SHA-256 Split-Brain Error" in e for e in v2.errors)
+    assert any("Duplicate rel_path entries" in e for e in v2.errors)
+    assert any("Uncataloged template .md files" in e for e in v2.errors)
+
+    # 4. Empty registry pdf_sha256 alongside a single 64-hex bundle surface (and missing index SHA line / pdf_anchor)
+    bundle3 = tmp_path / "legal_docs" / "01_vbpl" / "doc_empty_reg_sha"
+    (bundle3 / "sources").mkdir(parents=True)
+    (tmp_path / "legal_registry.yaml").write_text(
+        "version: 0.3.0\nspoke_name: ccba-legal-knowledge\nregistry_summary:\n  total_documents: 1\n"
+        "laws:\n  - id: doc_empty_reg_sha\n    bundle_path: legal_docs/01_vbpl/doc_empty_reg_sha/\n    pdf_sha256: ''\n    pdf_status: verified\n",
+        encoding="utf-8",
+    )
+    (bundle3 / "metadata.yaml").write_text(
+        f"id: doc_empty_reg_sha\nokf_spec: 'v2.5 Universal'\npdf_origin: 'born_digital_vector_pdf'\npdf_sha256: '{sha_a}'\n",
+        encoding="utf-8",
+    )
+    (bundle3 / "doc_empty_reg_sha.md").write_text(
+        "---\nokf_version: '2.5'\n---\n\n### Điều 1. A\n",
+        encoding="utf-8",
+    )
+    (bundle3 / "index.md").write_text("# Bản đồ không có dòng SHA\n", encoding="utf-8")
+
+    v3 = mod.LegalSpokeValidator(tmp_path, target_bundle="doc_empty_reg_sha", no_cache=True)
+    v3.validate_okf_bundles()
+    v3.validate_pdf_metadata_and_ast_enrichment()
+    split_errs = [e for e in v3.errors if "PDF SHA-256 Split-Brain Error" in e]
+    assert len(split_errs) >= 2
+    assert any("legal_registry.yaml" in e and "<missing_pdf_anchor>" in e and "<missing_sha_line>" in e for e in split_errs)
+
+
+
+
+
