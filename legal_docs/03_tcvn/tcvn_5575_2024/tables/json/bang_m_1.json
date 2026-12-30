@@ -2037,20 +2037,9 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "16",
       "Gia công nhiệt": "-",
       "col_8": "-"
-    },
-    {
-      "_row_id": 185,
-      "Tiêu chuẩn": "**Các ký hiệu trong cột (7):\nA - annealed; AR - as rolled; CtR - control rolled; HR - hot rolled; N - normalized; QHT - quench-hardened and tempered; SR - stress relieved; T - tempered; TMCP - thermo-mechanical control processed.**",
-      "Ký hiệu": "",
-      "Chiều dày tiết diện, mm — nhỏ nhất": "",
-      "Giới hạn chảy, MPa — nhỏ nhất": "",
-      "Giới hạn bền kéo, MPa — nhỏ nhất": "",
-      "Độ giãn dài tương đối, % — nhỏ nhất": "",
-      "Gia công nhiệt": "",
-      "col_8": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem trong các tiêu chuẩn sản phẩm tương ứng."
-  }
+  "footnotes": [
+    "Các ký hiệu trong cột (7):\nA - annealed; AR - as rolled; CtR - control rolled; HR - hot rolled; N - normalized; QHT - quench-hardened and tempered; SR - stress relieved; T - tempered; TMCP - thermo-mechanical control processed."
+  ]
 }

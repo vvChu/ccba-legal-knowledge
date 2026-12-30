@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -51,6 +53,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -62,7 +65,7 @@
     "title": "5  ĐẢO BƠM",
     "breadcrumb": "QCVN 01:2020/BCT > 5  ĐẢO BƠM",
     "source_file": "qcvn_01_2020_bct.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 100,
     "line_end": 103,
     "pdf_page_start": null,
@@ -70,6 +73,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -81,7 +85,7 @@
     "title": "6  ĐƯỜNG ỐNG CÔNG NGHỆ",
     "breadcrumb": "QCVN 01:2020/BCT > 6  ĐƯỜNG ỐNG CÔNG NGHỆ",
     "source_file": "qcvn_01_2020_bct.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 106,
     "line_end": 111,
     "pdf_page_start": null,
@@ -89,6 +93,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -108,6 +113,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -127,6 +133,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -146,6 +153,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -167,6 +175,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN 01:2019/BXD",
@@ -201,6 +210,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 6223:2017"
@@ -224,6 +234,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN 06:2020/BXD"
@@ -248,6 +259,7 @@
         "bang_04"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4090:1985"
@@ -271,6 +283,7 @@
         "bang_04"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN 06:2020/BXD"
@@ -294,6 +307,7 @@
         "bang_05"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -315,6 +329,7 @@
         "bang_06"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -326,7 +341,7 @@
     "title": "PHỤ LỤC I — MINH HỌA VÀ PHÂN CẤP VÙNG NGUY HIỂM CHÁY NỔ TẠI CỬA HÀNG XĂNG DẦU",
     "breadcrumb": "QCVN 01:2020/BCT > Phụ lục (phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t) > PHỤ LỤC I — MINH HỌA VÀ PHÂN CẤP VÙNG NGUY HIỂM CHÁY NỔ TẠI CỬA HÀNG XĂNG DẦU",
     "source_file": "annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 2,
     "line_end": 3,
     "pdf_page_start": null,
@@ -334,6 +349,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -345,7 +363,7 @@
     "title": "1  VÙNG NGUY HIỂM (HAZARDOUS ZONE)",
     "breadcrumb": "QCVN 01:2020/BCT > PHỤ LỤC I — MINH HỌA VÀ PHÂN CẤP VÙNG NGUY HIỂM CHÁY NỔ TẠI CỬA HÀNG XĂNG DẦU > 1  VÙNG NGUY HIỂM (HAZARDOUS ZONE)",
     "source_file": "annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 6,
     "line_end": 18,
     "pdf_page_start": null,
@@ -353,6 +371,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -364,7 +383,7 @@
     "title": "2  VÙNG KHÔNG NGUY HIỂM (NON-HAZARDOUS ZONE)",
     "breadcrumb": "QCVN 01:2020/BCT > PHỤ LỤC I — MINH HỌA VÀ PHÂN CẤP VÙNG NGUY HIỂM CHÁY NỔ TẠI CỬA HÀNG XĂNG DẦU > 2  VÙNG KHÔNG NGUY HIỂM (NON-HAZARDOUS ZONE)",
     "source_file": "annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 21,
     "line_end": 24,
     "pdf_page_start": null,
@@ -372,6 +391,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -383,14 +403,15 @@
     "title": "3  VÙNG NGUY HIỂM TẠI MỘT SỐ VỊ TRÍ TRONG CỬA HÀNG XĂNG DẦU",
     "breadcrumb": "QCVN 01:2020/BCT > PHỤ LỤC I — MINH HỌA VÀ PHÂN CẤP VÙNG NGUY HIỂM CHÁY NỔ TẠI CỬA HÀNG XĂNG DẦU > 3  VÙNG NGUY HIỂM TẠI MỘT SỐ VỊ TRÍ TRONG CỬA HÀNG XĂNG DẦU",
     "source_file": "annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 27,
-    "line_end": 57,
+    "line_end": 93,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -402,7 +423,7 @@
     "title": "PHỤ LỤC II — SƠ ĐỒ NGUYÊN LÝ CÔNG NGHỆ MỘT HỆ THỐNG THU HỒI HƠI ĐIỂN HÌNH",
     "breadcrumb": "QCVN 01:2020/BCT > Phụ lục (phu_luc_ii_so_do_nguyen_ly_cong_nghe_mot_he_thong_thu_ho) > PHỤ LỤC II — SƠ ĐỒ NGUYÊN LÝ CÔNG NGHỆ MỘT HỆ THỐNG THU HỒI HƠI ĐIỂN HÌNH",
     "source_file": "annexes/phu_luc_ii_so_do_nguyen_ly_cong_nghe_mot_he_thong_thu_ho.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 2,
     "line_end": 10,
     "pdf_page_start": null,
@@ -410,6 +431,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_ii_so_do_nguyen_ly_cong_nghe_mot_he_thong_thu_ho"
+      ],
       "internal_refs": [],
       "external_refs": []
     },

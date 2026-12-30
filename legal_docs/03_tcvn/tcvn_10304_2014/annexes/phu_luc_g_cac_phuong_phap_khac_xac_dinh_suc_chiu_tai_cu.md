@@ -81,7 +81,7 @@ trong đó:
 &nbsp;&nbsp;&nbsp;&nbsp;\- là hệ số phụ thuộc vào đặc điểm lớp đất nằm trên lớp dính, loại cọc và phương pháp hạ cọc, cố kết của đất trong quá trình thi công và phương pháp xác định $c_{u}$. Khi không đầy đủ những thông tin này có thể tra  trên biểu đồ Hình G.1 (theo Phụ lục A của tiêu chuẩn AS 2159 -1978).
 
 
-<!-- DIAGRAM: word/media/image59.png -->
+
 
 Sức kháng cắt không thoát nước $C_{u}$, kPa
 
@@ -223,13 +223,6 @@ d là đường kính tiết diện cọc tròn, hoặc cạnh tiết diện c�
 1) Đối với các loại đất cát, nếu trị số $N_{P}$ > 50 thì chỉ lấy $N_{P}$ = 50; nếu trị số $N_{S,i}$ lớn hơn 50 thì lấy $N_{S,i}$ = 50.
 
 2) Đối với nền đá và nền ít bị nén như sỏi cuội ở trạng thái chặt, khi trị số $N_{P}$ > 100 có thể lấy $q_{b}$ = 20 Mpa cho trường hợp cọc đóng. Riêng đối với cọc khoan nhồi và barrette thì sức kháng mũi phụ thuộc chủ yếu vào chất lượng thi công cọc, nếu có biện pháp tin cậy làm sạch mũi cọc và bơm vữa xi măng gia cường đất dưới mũi cọc thì có thể lấy giá trị $q_{b}$ như trường hợp cọc đóng.
-
-
-$$\begin{aligned}
-\text{a) Hệ số } \alpha_p: \quad & (1,0 \text{ , } 0,35) \text{ và } (0,5 \text{ , } 0,8) \\
-\text{b) Hệ số } f_L: \quad & (1,0 \text{ , } 50) \text{ và } (0,7 \text{ , } 120)
-\end{aligned}$$
-<!-- formula_id: "F_TCVN_10304_2014_RID134" -->
 
 
 <a id="bang-bang-phu-luc-g"></a>

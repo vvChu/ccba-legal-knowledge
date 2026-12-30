@@ -1,6 +1,9 @@
 {
   "table_id": "bang_02",
-  "title": "Bảng 02",
+  "table_number": "02",
+  "title": "Bảng 02 (Phụ lục này bao gồm:)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 6,
   "columns_count": 2,
   "headers": [

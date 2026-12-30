@@ -30,28 +30,64 @@ Vùng không tồn tại hoặc không có khả năng xuất hiện các chất
 (kích thước đọc bản vẽ là đơn vị mm)
 
 
-<!-- DIAGRAM: word/media/image2.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image2.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image3.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image3.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image4.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image4.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image5.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image5.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image6.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image6.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image7.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image7.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image8.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image8.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image9.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image9.png)
+
+</p>
 
 
-<!-- DIAGRAM: word/media/image10.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image10.png)
+
+</p>

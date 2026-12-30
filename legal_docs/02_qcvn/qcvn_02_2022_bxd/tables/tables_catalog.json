@@ -13,7 +13,7 @@
       "title": "Bang 01",
       "title_source": "caption",
       "rows_count": 126,
-      "columns_count": 4,
+      "columns_count": 3,
       "headers": [
         "Tỉnh, Thành phố",
         "Thành phố, Thị xã, Quận, Huyện",
@@ -61,7 +61,7 @@
       "title": "Bang 03",
       "title_source": "caption",
       "rows_count": 1,
-      "columns_count": 9,
+      "columns_count": 8,
       "headers": [
         "T, năm",
         "5",
@@ -89,7 +89,7 @@
       "title": "Bang 04",
       "title_source": "caption",
       "rows_count": 1,
-      "columns_count": 10,
+      "columns_count": 9,
       "headers": [
         "T, năm",
         "1",
@@ -141,7 +141,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bang 06",
       "title_source": "caption",
-      "rows_count": 433,
+      "rows_count": 432,
       "columns_count": 6,
       "headers": [
         "Địa danh",
@@ -168,7 +168,7 @@
       "title": "Bang 07",
       "title_source": "caption",
       "rows_count": 3,
-      "columns_count": 7,
+      "columns_count": 1,
       "headers": [
         "I. Kiểu công trình (Nhà xây dựng thiếu biện pháp kháng chấn) Kiểu A: Nhà xây tường bằng đá có độ cứng kém, kiến trúc nông thôn; nhà xây tường bằng đất phiến, bằng đất sét. Kiểu B: Nhà gạch thông thường, nhà kiểu khối lớn và bằng vật liệu đúc sẵn, nhà kiến trúc nửa gỗ, nhà xây bằng đá đẽo cứng. Kiểu C: Nhà bằng bê tông cốt sắt, nhà bằng gỗ tốt."
       ],
@@ -189,7 +189,7 @@
       "title": "Bang 08",
       "title_source": "caption",
       "rows_count": 6,
-      "columns_count": 4,
+      "columns_count": 3,
       "headers": [
         "Cường độ chấn động bề mặt (hay cấp động đất), I",
         "Đỉnh gia tốc nền tham chiếu, agR",
@@ -647,7 +647,7 @@
       "title": "Bang 22",
       "title_source": "caption",
       "rows_count": 1320,
-      "columns_count": 23,
+      "columns_count": 22,
       "headers": [
         "Nhiệt độ, ºC",
         "> 20; ≤ 24",
@@ -1556,7 +1556,7 @@
       "title": "Bang 49",
       "title_source": "caption",
       "rows_count": 589,
-      "columns_count": 5,
+      "columns_count": 4,
       "headers": [
         "Tỉnh, thành phố trực thuộc Trung ương",
         "TP/Huyện/Thị xã (hoặc tương đương)",

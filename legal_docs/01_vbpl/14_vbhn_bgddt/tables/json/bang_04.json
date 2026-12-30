@@ -1,6 +1,9 @@
 {
   "table_id": "bang_04",
-  "title": "Bảng 04",
+  "table_number": "04",
+  "title": "Bảng 04 (PHỤ LỤC IV)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 40,
   "columns_count": 6,
   "headers": [
@@ -120,8 +123,8 @@
       "STT": "2.1[66]",
       "Các hạng mục công trình": "Thư viện",
       "Tiêu chuẩn tối thiểu": "0,60m2/học sinh",
-      "Tiêu chuẩn mức độ 1": "- 0,60m2/học sinh; - phòng đọc học sinh 2,40m2/chỗ; - phòng đọc giáo viên 2,40m2/chỗ; - kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin; - khu mượn trả và quản lý 6m2/người làm công tác thư viện",
-      "Tiêu chuẩn mức độ 2": "- 0,60m2/học sinh; - phòng đọc học sinh 2,40m2/chỗ; - phòng đọc giáo viên 2,40m2/chỗ; - kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin; - khu mượn trả và quản lý 6m2/người làm công tác thư viện",
+      "Tiêu chuẩn mức độ 1": "- 0,60m2/học sinh;\n- phòng đọc học sinh 2,40m2/chỗ;\n- phòng đọc giáo viên 2,40m2/chỗ;\n- kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin;\n- khu mượn trả và quản lý 6m2/người làm công tác thư viện",
+      "Tiêu chuẩn mức độ 2": "- 0,60m2/học sinh;\n- phòng đọc học sinh 2,40m2/chỗ;\n- phòng đọc giáo viên 2,40m2/chỗ;\n- kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin;\n- khu mượn trả và quản lý 6m2/người làm công tác thư viện",
       "Chú thích": "Tổng diện tích không nhỏ hơn 60m2/thư viện. Quy mô được tính từ 30% đến 50% tổng số học sinh toàn trường"
     },
     {
@@ -202,7 +205,7 @@
       "Tiêu chuẩn tối thiểu": "0,90m2/xe đạp; 2,50m2/xe máy",
       "Tiêu chuẩn mức độ 1": "0,90m2/xe đạp; 2,50m2/xe máy",
       "Tiêu chuẩn mức độ 2": "0,90m2/xe đạp; 2,50m2/xe máy",
-      "Chú thích": "Số lượng xe được tính từ 50% đến 70%  tổng số học sinh toàn trường"
+      "Chú thích": "Số lượng xe được tính từ 50% đến 70% tổng số học sinh toàn trường"
     },
     {
       "STT": "3.6",

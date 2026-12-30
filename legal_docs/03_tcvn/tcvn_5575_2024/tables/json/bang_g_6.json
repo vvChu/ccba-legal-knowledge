@@ -4,12 +4,29 @@
   "table_title": "Bảng G.6 - Hệ số chiều dài tính toán μ của cột tiết diện không đổi chịu tải trọng không đều",
   "archetype": "FLAT_MATRIX",
   "headers": [
-    "Sơ đồ tính của cột — Hệ số μ",
-    "$N_{\\max}$ — 1,12",
-    "$N_{\\max}$ — 0,725",
-    "$L, \\ N_{\\text{max}}$ — 0,60",
-    "$N_{\\max}$ — 0,56"
+    "Cột 1",
+    "Cột 2",
+    "Cột 3",
+    "Cột 4",
+    "Cột 5"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "_row_id": 1,
+      "Cột 1": "Sơ đồ tính của cột",
+      "Cột 2": "[Sơ đồ: figures/images/tbl_g_6_970f78a704.png]",
+      "Cột 3": "[Sơ đồ: figures/images/tbl_g_6_4da1b766b3.png]",
+      "Cột 4": "[Sơ đồ: figures/images/tbl_g_6_aa230dc726.png]",
+      "Cột 5": "[Sơ đồ: figures/images/tbl_g_6_2566c317ee.png]"
+    },
+    {
+      "_row_id": 2,
+      "Cột 1": "Hệ số μ",
+      "Cột 2": "1,12",
+      "Cột 3": "0,725",
+      "Cột 4": "0,60",
+      "Cột 5": "0,56"
+    }
+  ],
   "footnotes": []
 }

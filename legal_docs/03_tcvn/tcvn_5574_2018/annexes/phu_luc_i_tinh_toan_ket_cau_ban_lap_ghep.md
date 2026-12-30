@@ -82,7 +82,7 @@ trong đó:
 
 
 <a id="formula-i_5"></a>
-$$\frac{Q_j}{Q_{j,0}} + \frac{N_j}{N_{j,0}} \le 1 \tag{I.5}$$
+$$\frac{Q_j}{Q_{j,0}} + \frac{N_j}{N_{j,0}} \le 1 \qquad (I.5)$$
 <!-- formula_id: "F_TCVN_5574_2018_FORMULA_I_5" -->
 
 trong đó:

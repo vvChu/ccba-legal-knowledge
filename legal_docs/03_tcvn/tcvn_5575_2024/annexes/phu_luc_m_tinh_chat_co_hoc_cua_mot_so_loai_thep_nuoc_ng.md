@@ -192,7 +192,10 @@
 | AS/NZS 3678:2016 | 450 | ≥ 12; ≤ 20 | 450 | 520 | 16 | - | - |
 | AS/NZS 3678:2016 | 450 | > 20; ≤ 32 | 420 | 520 | 16 | - | - |
 | AS/NZS 3678:2016 | 450 | > 32; ≤ 50 | 400 | 520 | 16 | - | - |
-| **Các ký hiệu trong cột (7):<br>A - annealed; AR - as rolled; CtR - control rolled; HR - hot rolled; N - normalized; QHT - quench-hardened and tempered; SR - stress relieved; T - tempered; TMCP - thermo-mechanical control processed.** |  |  |  |  |  |  |  |
+
+Các ký hiệu trong cột (7):
+
+A - annealed; AR - as rolled; CtR - control rolled; HR - hot rolled; N - normalized; QHT - quench-hardened and tempered; SR - stress relieved; T - tempered; TMCP - thermo-mechanical control processed.
 
 > **CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem trong các tiêu chuẩn sản phẩm tương ứng.
 
@@ -261,7 +264,10 @@
 | GB/T 1591-2008 | Q420E | > 16; ≤ 35 | 400 | 520÷680 | 19 | HR, CtR, N, NT hoặc QT |
 | GB/T 1591-2008 | Q420E | > 35; ≤ 50 | 380 | 520÷680 | 19 | HR, CtR, N, NT hoặc QT |
 | GB/T 16270-1996 | Q420C, Q420D, Q420E | ≤ 50 | 420 | 520÷670 | 18 T | CtR, N, QT hoặc NT |
-| **Các ký hiệu trong cột (7):<br>CtR - control rolled; HR - hot rolled; N - normalized; NN - double normalized; NT - normalized and tempered; QT - quenched and tempered.** |  |  |  |  |  |  |
+
+Các ký hiệu trong cột (7):
+
+CtR - control rolled; HR - hot rolled; N - normalized; NN - double normalized; NT - normalized and tempered; QT - quenched and tempered.
 
 > **CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem trong các tiêu chuẩn sản phẩm tương ứng.
 
@@ -315,19 +321,9 @@
 | C550 | ≥ 8; ≤ 50 | 540 | 640÷800 | 17 |
 | C590 | ≥ 8; ≤ 50 | 590 | 685÷845 | 15 |
 
-> CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.
+> **CHÚ THÍCH 1:** Dấu “-” biểu thị “không quy định và không kiểm soát”.
 >
-> CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.
->
-> CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.
->
-> CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.
->
-> CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Dấu “-” biểu thị “không quy định và không kiểm soát”.
+> **CHÚ THÍCH 2:** Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.
 
 
 <a id="bang-bang-m-4"></a>

@@ -1,11 +1,14 @@
 {
   "table_id": "bang_03",
-  "title": "Bảng 03",
+  "table_number": "03",
+  "title": "Bảng 03 (Phụ lục này bao gồm:)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "Tư vấn lập hồ sơ mời quan tâm (nếu có) [ghi tên, ký tên, đóng dấu (nếu có)]",
-    "Bên mời quan tâm [ghi tên, ký tên, đóng dấu (nếu có)]"
+    "Tư vấn lập hồ sơ mời quan tâm (nếu có)\n[ghi tên, ký tên, đóng dấu (nếu có)]",
+    "Bên mời quan tâm\n[ghi tên, ký tên, đóng dấu (nếu có)]"
   ],
   "records": [],
   "footnotes": []

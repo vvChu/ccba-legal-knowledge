@@ -114,13 +114,9 @@
       "Yêu cầu": "Cấu tạo",
       "Giá trị $f_{u}$": "L/200",
       "Tải trọng để xác định độ võng đứng f": "Tải trọng làm giảm khe hở giữa cấu kiện chịu lực và phần chèn các cửa sổ, cửa đi dưới cấu kiện chịu lực đó."
-    },
-    {
-      "_row_id": 17,
-      "Cấu kiện kết cấu": "Các ký hiệu trong Bảng G.4:<br>L là nhịp tính toán của cấu kiện kết cấu.<br>a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.",
-      "Yêu cầu": "",
-      "Giá trị $f_{u}$": "",
-      "Tải trọng để xác định độ võng đứng f": ""
     }
+  ],
+  "footnotes": [
+    "Các ký hiệu trong Bảng G.4:\nL là nhịp tính toán của cấu kiện kết cấu.\na là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
   ]
 }

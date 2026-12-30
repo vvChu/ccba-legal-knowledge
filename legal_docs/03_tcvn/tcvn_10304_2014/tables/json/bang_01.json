@@ -11,9 +11,33 @@
   "rows": [
     {
       "_row_id": 1,
-      "Mức độ nứt": "Nứt rất ít\nNứt ít\nNứt trung bình\nNứt mạnh\nNứt rất mạnh",
-      "Chỉ số chất lượng đá, RQD%": "Từ 90 đến 100\nTừ 75 đến 90\nTừ 50 đến 75\nTừ 25 đến 50\nTừ 0 đến 25",
-      "Hệ số giảm cường độ $K_{s}$": "1,00\nTừ 0,60 đến 1,00\nTừ 0,32 đến 0,60\nTừ 0,15 đến 0,32\nTừ 0,05 đến 0,15"
+      "Mức độ nứt": "Nứt rất ít",
+      "Chỉ số chất lượng đá, RQD%": "Từ 90 đến 100",
+      "Hệ số giảm cường độ $K_{s}$": "1,00"
+    },
+    {
+      "_row_id": 2,
+      "Mức độ nứt": "Nứt ít",
+      "Chỉ số chất lượng đá, RQD%": "Từ 75 đến 90",
+      "Hệ số giảm cường độ $K_{s}$": "Từ 0,60 đến 1,00"
+    },
+    {
+      "_row_id": 3,
+      "Mức độ nứt": "Nứt trung bình",
+      "Chỉ số chất lượng đá, RQD%": "Từ 50 đến 75",
+      "Hệ số giảm cường độ $K_{s}$": "Từ 0,32 đến 0,60"
+    },
+    {
+      "_row_id": 4,
+      "Mức độ nứt": "Nứt mạnh",
+      "Chỉ số chất lượng đá, RQD%": "Từ 25 đến 50",
+      "Hệ số giảm cường độ $K_{s}$": "Từ 0,15 đến 0,32"
+    },
+    {
+      "_row_id": 5,
+      "Mức độ nứt": "Nứt rất mạnh",
+      "Chỉ số chất lượng đá, RQD%": "Từ 0 đến 25",
+      "Hệ số giảm cường độ $K_{s}$": "Từ 0,05 đến 0,15"
     }
   ],
   "footnotes": {

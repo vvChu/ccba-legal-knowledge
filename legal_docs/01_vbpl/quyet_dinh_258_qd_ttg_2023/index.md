@@ -17,10 +17,10 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Phê duyệt Lộ trình áp dụng Mô hình thông tin công trình (BIM) trong hoạt động xây dựng với những ](./quyet_dinh_258_qd_ttg_2023.md#dieu-1) `[L30–L31]` *(tr. 1)*
+- [Điều 1. Phê duyệt Lộ trình áp dụng Mô hình thông tin công trình (BIM) trong hoạt động xây dựng với những…](./quyet_dinh_258_qd_ttg_2023.md#dieu-1) `[L30–L31]` *(tr. 1)*
 - [Điều 2. Tổ chức thực hiện](./quyet_dinh_258_qd_ttg_2023.md#dieu-2) `[L71–L72]` *(tr. 3)*
 - [Điều 3. Quyết định này có hiệu lực thi hành từ ngày ký ban hành.](./quyet_dinh_258_qd_ttg_2023.md#dieu-3) `[L97–L98]` *(tr. 3)*
-- [Điều 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban n](./quyet_dinh_258_qd_ttg_2023.md#dieu-4) `[L101–L102]` *(tr. 4)*
+- [Điều 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban n…](./quyet_dinh_258_qd_ttg_2023.md#dieu-4) `[L101–L102]` *(tr. 4)*
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

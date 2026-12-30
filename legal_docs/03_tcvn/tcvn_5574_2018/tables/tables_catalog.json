@@ -174,7 +174,8 @@
         "formula-a_2",
         "muc-6-1-2-1",
         "muc-6-1-2-2"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng megapascan"
     },
     {
       "table_id": "bang_07",
@@ -223,7 +224,8 @@
         "muc-11-3-4",
         "muc-6-1-2-2",
         "muc-9-2-3-2"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng megapascan"
     },
     {
       "table_id": "bang_08",
@@ -255,7 +257,8 @@
       "referenced_by_clauses": [
         "bang-bang-08",
         "muc-6-1-2-2"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng megapascan"
     },
     {
       "table_id": "bang_09",
@@ -334,7 +337,8 @@
       "referenced_by_clauses": [
         "bang-bang-10",
         "muc-6-1-3-3"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng megapascan"
     },
     {
       "table_id": "bang_11",
@@ -430,7 +434,8 @@
         "bang-bang-13",
         "muc-11-3-5",
         "muc-6-2-2-2"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng megapascan"
     },
     {
       "table_id": "bang_14",
@@ -456,7 +461,8 @@
       "referenced_by_clauses": [
         "bang-bang-14",
         "muc-6-2-2-3"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng megapascan"
     },
     {
       "table_id": "bang_15",
@@ -539,7 +545,8 @@
       "referenced_by_clauses": [
         "bang-bang-17",
         "formula-155"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng milimét"
     },
     {
       "table_id": "bang_18",
@@ -592,7 +599,8 @@
         "bang-bang-19",
         "muc-10-3-1-2",
         "muc-10-3-6-4"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng milimét"
     },
     {
       "table_id": "bang_c_1",
@@ -816,7 +824,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng M.1 - Độ võng giới hạn theo phương đứng $f_{u}$ và tải trọng tương ứng để xác định độ võng theo phương đứng",
       "title_source": "caption",
-      "rows_count": 28,
+      "rows_count": 27,
       "columns_count": 4,
       "headers": [
         "Cấu kiện kết cấu",
@@ -826,8 +834,10 @@
       ],
       "csv_path": "tables/csv/bang_m_1.csv",
       "json_path": "tables/json/bang_m_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong bảng: L là nhịp tính toán của cấu kiện. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
+      ],
       "pdf_page_start": 123,
       "pdf_page_end": 125,
       "referenced_by_clauses": [
@@ -845,7 +855,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng M.2 - Các hệ số p, $p_{1}$, n, b",
       "title_source": "caption",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 5,
       "headers": [
         "Loại phòng<br>(theo Bảng 3 của TCVN 2737:1995)",
@@ -856,8 +866,10 @@
       ],
       "csv_path": "tables/csv/bang_m_2.csv",
       "json_path": "tables/json/bang_m_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong bảng: Q là trọng lượng của một người lấy bằng 0,8 kN. α là hệ số, lấy bằng 1,0 đối với cấu kiện tính theo sơ đồ dầm và bằng 0,6 đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê theo ba hoặc bốn cạnh). a là bước dầm, xà, chiều rộng của bản sàn, tính bằng mét (m). L là nhịp tính toán của cấu kiện, tính bằng mét (m)."
+      ],
       "pdf_page_start": 125,
       "pdf_page_end": 125,
       "referenced_by_clauses": [
@@ -873,7 +885,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng M.3 - Độ võng giới hạn theo phương ngang $f_{u}$ của cột nhà có cầu trục, trụ cầu cạn, dầm cầu trục và kết cấu hãm",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 4,
       "headers": [
         "Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục)",
@@ -883,8 +895,10 @@
       ],
       "csv_path": "tables/csv/bang_m_3.csv",
       "json_path": "tables/json/bang_m_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong bảng: h là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng); L là nhịp tính toán của cấu kiện (dầm)."
+      ],
       "pdf_page_start": 125,
       "pdf_page_end": 126,
       "referenced_by_clauses": [
@@ -900,7 +914,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng M.4 - Chuyển vị giới hạn theo phương ngang $f_{u}$ theo yêu cầu cấu tạo",
       "title_source": "caption",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 4,
       "headers": [
         "Nhà, tường và tường ngăn",
@@ -910,8 +924,10 @@
       ],
       "csv_path": "tables/csv/bang_m_4.csv",
       "json_path": "tables/json/bang_m_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong bảng: h là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái. $h_{s}$ là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới - bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn mái; đối với các tầng còn lại - bằng khoảng cách giữa các trục của các xà liền kề."
+      ],
       "pdf_page_start": 126,
       "pdf_page_end": 127,
       "referenced_by_clauses": [

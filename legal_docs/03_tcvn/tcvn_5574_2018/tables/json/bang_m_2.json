@@ -26,14 +26,9 @@
       "$p_{1}$kPa": "0,2",
       "nHz": "2,0",
       "b": "50"
-    },
-    {
-      "_row_id": 4,
-      "Loại phòng(theo Bảng 3 của TCVN 2737:1995)": "Các ký hiệu trong bảng:Q  là trọng lượng của một người lấy bằng 0,8 kN.α  là hệ số, lấy bằng 1,0 đối với cấu kiện tính theo sơ đồ dầm và bằng 0,6 đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê theo ba hoặc bốn cạnh).a  là bước dầm, xà, chiều rộng của bản sàn, tính bằng mét (m).L  là nhịp tính toán của cấu kiện, tính bằng mét (m).",
-      "pkPa": "",
-      "$p_{1}$kPa": "",
-      "nHz": "",
-      "b": ""
     }
+  ],
+  "footnotes": [
+    "Các ký hiệu trong bảng:\nQ  là trọng lượng của một người lấy bằng 0,8 kN.\nα  là hệ số, lấy bằng 1,0 đối với cấu kiện tính theo sơ đồ dầm và bằng 0,6 đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê theo ba hoặc bốn cạnh).\na  là bước dầm, xà, chiều rộng của bản sàn, tính bằng mét (m).\nL  là nhịp tính toán của cấu kiện, tính bằng mét (m)."
   ]
 }

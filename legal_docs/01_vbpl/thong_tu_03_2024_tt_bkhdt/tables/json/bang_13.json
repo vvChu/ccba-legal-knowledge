@@ -1,11 +1,14 @@
 {
   "table_id": "bang_13",
-  "title": "Bảng 13",
+  "table_number": "13",
+  "title": "Bảng 13 (Phụ lục III)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "Tư vấn lập hồ sơ mời thầu (nếu có) [ghi tên, ký tên, đóng dấu (nếu có)]",
-    "Bên mời thầu [ghi tên, ký tên, đóng dấu]"
+    "Tên dự án:",
+    "______________________________"
   ],
   "records": [],
   "footnotes": []

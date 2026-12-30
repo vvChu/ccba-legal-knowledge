@@ -56,7 +56,11 @@ THỨ TRƯỞNG
 Lê Quang Hùng
 
 
-<!-- DIAGRAM: word/media/image1.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](figures/images/diagram_image1.png)
+
+</p>
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -98,9 +102,9 @@ Quy chuẩn này áp dụng đối với các hoạt động xây dựng sau:
 
 Các loại công việc thi công xây dựng liên quan đến đào, đắp đất đá, xây dựng mới, cải tạo, sửa chữa, nâng cấp, mở rộng, bảo trì công trình xây dựng, tháo dỡ, phá dỡ đối với:
 
-a) \- Nhà, kết cấu dạng nhà;
+a) Nhà, kết cấu dạng nhà;
 
-b) \- Công trình hoặc kết cấu khác, bao gồm: Cầu, đường, hầm; cột, trụ, tháp; bể chứa, silô; tường chắn, đê, đập, kè; kết cấu dạng đường ống và các dạng kết cấu khác được sử dụng cho mục đích dân dụng, sản xuất công nghiệp, cung cấp các tiện ích hạ tầng kỹ thuật, phục vụ giao thông vận tải, phục vụ sản xuất nông nghiệp và phát triển nông thôn, sử dụng để bảo vệ trước các tác động cực đoan của thiên nhiên, làm các kết cấu tạm phục vụ thi công và các mục đích khác.
+b) Công trình hoặc kết cấu khác, bao gồm: Cầu, đường, hầm; cột, trụ, tháp; bể chứa, silô; tường chắn, đê, đập, kè; kết cấu dạng đường ống và các dạng kết cấu khác được sử dụng cho mục đích dân dụng, sản xuất công nghiệp, cung cấp các tiện ích hạ tầng kỹ thuật, phục vụ giao thông vận tải, phục vụ sản xuất nông nghiệp và phát triển nông thôn, sử dụng để bảo vệ trước các tác động cực đoan của thiên nhiên, làm các kết cấu tạm phục vụ thi công và các mục đích khác.
 
 Sản xuất, chế tạo, lắp đặt và tháo dỡ các cấu kiện, kết cấu tiền chế ở công trường.
 
@@ -322,9 +326,9 @@ Công việc xây dựng đảm bảo chất lượng, công trình đảm bảo
 
 Công việc xây dựng (công việc thi công xây dựng), công trình thỏa mãn các yêu cầu sau:
 
-a) \- Tuân thủ các quy định của hồ sơ thiết kế, quy chuẩn kỹ thuật quốc gia, tiêu chuẩn áp dụng có liên quan đến đối tượng được xây dựng;
+a) Tuân thủ các quy định của hồ sơ thiết kế, quy chuẩn kỹ thuật quốc gia, tiêu chuẩn áp dụng có liên quan đến đối tượng được xây dựng;
 
-b) \- Tuân thủ các quy định về quản lý chất lượng công trình xây dựng theo quy định của pháp luật về xây dựng.
+b) Tuân thủ các quy định về quản lý chất lượng công trình xây dựng theo quy định của pháp luật về xây dựng.
 
 Cơ quan có thẩm quyền
 
@@ -434,11 +438,11 @@ Vật tư, vật liệu, cấu kiện, sản phẩm đảm bảo chất lượng
 
 Các loại vật tư, vật liệu, cấu kiện, sản phẩm dùng trong thi công xây dựng công trình thỏa mãn các yêu cầu sau:
 
-a) \- Phù hợp với các quy định của pháp luật về chất lượng sản phẩm, hàng hóa và pháp luật chuyên ngành khác có liên quan;
+a) Phù hợp với các quy định của pháp luật về chất lượng sản phẩm, hàng hóa và pháp luật chuyên ngành khác có liên quan;
 
-b) \- Vật liệu, cấu kiện, sản phẩm có chất lượng phù hợp với QCVN 16:2019/BXD, QCVN 04:2009/BKHCN và Sửa đổi 1:2016 QCVN 04:2009/BKHCN, tuân thủ quy định của hồ sơ thiết kế, phù hợp với quy chuẩn kỹ thuật quốc gia, tiêu chuẩn có liên quan đến vật liệu, cấu kiện, sản phẩm được phép áp dụng tại Việt Nam;
+b) Vật liệu, cấu kiện, sản phẩm có chất lượng phù hợp với QCVN 16:2019/BXD, QCVN 04:2009/BKHCN và Sửa đổi 1:2016 QCVN 04:2009/BKHCN, tuân thủ quy định của hồ sơ thiết kế, phù hợp với quy chuẩn kỹ thuật quốc gia, tiêu chuẩn có liên quan đến vật liệu, cấu kiện, sản phẩm được phép áp dụng tại Việt Nam;
 
-c) \- Tuân thủ các quy định của pháp luật về xây dựng và pháp luật chuyên ngành khác có liên quan về kiểm soát chất lượng trước khi đưa vào sử dụng tại công trường.
+c) Tuân thủ các quy định của pháp luật về xây dựng và pháp luật chuyên ngành khác có liên quan về kiểm soát chất lượng trước khi đưa vào sử dụng tại công trường.
 
 Vùng nguy hiểm
 
@@ -482,17 +486,17 @@ Quy định chung
 
 Người sử dụng lao động có trách nhiệm lập và thực hiện biện pháp ĐBAT và các biện pháp cần thiết khác để:
 
-a) \- Bảo vệ cho người làm việc trên công trường và người ở khu vực lân cận trước các nguy cơ gây suy giảm sức khỏe, thương tật, tử vong phát sinh từ công trường;
+a) Bảo vệ cho người làm việc trên công trường và người ở khu vực lân cận trước các nguy cơ gây suy giảm sức khỏe, thương tật, tử vong phát sinh từ công trường;
 
-b) \- Đảm bảo vệ sinh, môi trường trong và ngoài công trường xây dựng.
+b) Đảm bảo vệ sinh, môi trường trong và ngoài công trường xây dựng.
 
 Trước khi và trong quá trình triển khai các hoạt động xây dựng trên công trường, người sử dụng lao động phải căn cứ vào điều kiện thực tế, đặc điểm của công trường, công trình và đặc điểm của các loại công việc thi công khác nhau để nhận diện các yếu tố nguy hiểm, yếu tố có hại (xem 2.18), xác định các vùng nguy hiểm, vùng nguy hại trên công trường và khu vực lân cận công trường. Vùng nguy hiểm, vùng nguy hại phải được thiết lập, kiểm soát để ĐBAT bằng các biện pháp sau:
 
-a) \- Có rào chắn hoặc biện pháp che chắn chắc chắn để ngăn ngừa xâm nhập;
+a) Có rào chắn hoặc biện pháp che chắn chắc chắn để ngăn ngừa xâm nhập;
 
-b) \- Có các phương tiện cảnh báo, chỉ dẫn cụ thể;
+b) Có các phương tiện cảnh báo, chỉ dẫn cụ thể;
 
-c) \- Có người làm nhiệm vụ bảo vệ, cảnh báo và kiểm soát ra, vào.
+c) Có người làm nhiệm vụ bảo vệ, cảnh báo và kiểm soát ra, vào.
 
 **CHÚ THÍCH 1:** Quy định về vùng nguy hiểm nêu tại 2.1.1.3 và 2.1.1.4.
 
@@ -502,37 +506,37 @@ c) \- Có người làm nhiệm vụ bảo vệ, cảnh báo và kiểm soát ra
 
 Vùng nguy hiểm trên công trường và khu vực lân cận công trường là các khu vực có các yếu tố nguy hiểm, bao gồm nhưng không giới hạn bởi các loại hình sau:
 
-a) \- Khu vực có đường dây dẫn điện trần, đường dây truyền tải điện; khu vực đặt các trạm điện, thiết bị cấp điện (trạm biến áp, máy phát điện); khu vực đang thi công, lắp đặt điện hoặc đang sử dụng các thiết bị điện; khu vực thi công có sử dụng chất nổ;
+a) Khu vực có đường dây dẫn điện trần, đường dây truyền tải điện; khu vực đặt các trạm điện, thiết bị cấp điện (trạm biến áp, máy phát điện); khu vực đang thi công, lắp đặt điện hoặc đang sử dụng các thiết bị điện; khu vực thi công có sử dụng chất nổ;
 
-b) \- Khu vực có nguy cơ cháy, nổ do các hoạt động hàn, cắt và tạo nhiệt khác;
+b) Khu vực có nguy cơ cháy, nổ do các hoạt động hàn, cắt và tạo nhiệt khác;
 
-c) \- Khu vực đặt các kho chứa chất nổ, chất dễ cháy, nổ và hóa chất nguy hiểm khác;
+c) Khu vực đặt các kho chứa chất nổ, chất dễ cháy, nổ và hóa chất nguy hiểm khác;
 
-d) \- Khu vực lưu trữ vật tư, vật liệu, cấu kiện, sản phẩm, thiết bị mà chúng có nguy cơ bị trượt, đổ; khu vực có các lỗ mở hoặc hố trên mặt đất (có hoặc không có nước); khu vực có nguy cơ lún sụt, lở đất đá nhưng chưa được xử lý để ĐBAT; khu vực có các vật, cây có thể đổ vào; khu vực ở dưới hoặc ở trên đồi, núi, mái đất đá dốc, mặt dốc có nguy cơ sạt, trượt, lở đất đá;
+d) Khu vực lưu trữ vật tư, vật liệu, cấu kiện, sản phẩm, thiết bị mà chúng có nguy cơ bị trượt, đổ; khu vực có các lỗ mở hoặc hố trên mặt đất (có hoặc không có nước); khu vực có nguy cơ lún sụt, lở đất đá nhưng chưa được xử lý để ĐBAT; khu vực có các vật, cây có thể đổ vào; khu vực ở dưới hoặc ở trên đồi, núi, mái đất đá dốc, mặt dốc có nguy cơ sạt, trượt, lở đất đá;
 
-đ) \- Các lỗ mở, khoảng hở trên công trình có nguy cơ rơi, ngã;
+đ) Các lỗ mở, khoảng hở trên công trình có nguy cơ rơi, ngã;
 
-e) \- Khu vực có xe, máy, tàu, thuyền, phao, bè, thiết bị nổi khác, thiết bị thi công khác (sau đây viết gọn là máy, thiết bị thi công) đang làm việc;
+e) Khu vực có xe, máy, tàu, thuyền, phao, bè, thiết bị nổi khác, thiết bị thi công khác (sau đây viết gọn là máy, thiết bị thi công) đang làm việc;
 
-g) \- Khu vực có công trình hiện hữu mà công trình này có nguy cơ sụp đổ nhưng chưa được gia cường hoặc chống đỡ;
+g) Khu vực có công trình hiện hữu mà công trình này có nguy cơ sụp đổ nhưng chưa được gia cường hoặc chống đỡ;
 
-h) \- Khu vực có nguy cơ do các vật rơi hoặc đổ xuống;
+h) Khu vực có nguy cơ do các vật rơi hoặc đổ xuống;
 
-i) \- Khu vực gần ao, hồ, suối, sông, biển;
+i) Khu vực gần ao, hồ, suối, sông, biển;
 
-k) \- Khu vực thi công trên mặt nước hoặc dưới nước (kể cả các đầm lầy);
+k) Khu vực thi công trên mặt nước hoặc dưới nước (kể cả các đầm lầy);
 
-l) \- Khu vực thử nghiệm các thiết bị, đường ống có áp suất;
+l) Khu vực thử nghiệm các thiết bị, đường ống có áp suất;
 
-m) \- Không gian hạn chế mà ở đó có thể xảy ra thương tích nghiêm trọng cho người ở trong và (hoặc) gần không gian đó;
+m) Không gian hạn chế mà ở đó có thể xảy ra thương tích nghiêm trọng cho người ở trong và (hoặc) gần không gian đó;
 
-n) \- Khu vực chưa được thực hiện rà phá bom mìn, vật nổ.
+n) Khu vực chưa được thực hiện rà phá bom mìn, vật nổ.
 
 Giới hạn các vùng nguy hiểm trên công trường và khu vực lân cận được xác định như sau:
 
-a) \- Giới hạn vùng nguy hiểm từ điểm a đến g, điểm i, k và m của 2.1.1.3 được xác định theo quy định cụ thể tại các mục có liên quan đến công việc thi công hoặc sử dụng máy, thiết bị thi công của quy chuẩn này;
+a) Giới hạn vùng nguy hiểm từ điểm a đến g, điểm i, k và m của 2.1.1.3 được xác định theo quy định cụ thể tại các mục có liên quan đến công việc thi công hoặc sử dụng máy, thiết bị thi công của quy chuẩn này;
 
-b) \- Giới hạn vùng nguy hiểm tại điểm h của 2.1.1.3 xác định theo hình chiếu bằng và lấy bằng giá trị lớn nhất trong các giá trị được xác định riêng cho từng loại công việc thi công xây dựng quy định trong các mục có liên quan của quy chuẩn này và giá trị quy định trong Bảng 1;
+b) Giới hạn vùng nguy hiểm tại điểm h của 2.1.1.3 xác định theo hình chiếu bằng và lấy bằng giá trị lớn nhất trong các giá trị được xác định riêng cho từng loại công việc thi công xây dựng quy định trong các mục có liên quan của quy chuẩn này và giá trị quy định trong Bảng 1;
 
 
 <a id="bang-bang-01"></a>
@@ -547,7 +551,7 @@ b) \- Giới hạn vùng nguy hiểm tại điểm h của 2.1.1.3 xác định 
 | 200 ÷ < 300 | 20 | 25 |
 | 300 ÷ < 450 | 25 | 30 |
 
-c) \- Giới hạn vùng nguy hiểm tại điểm l của 2.1.1.3 xác định theo chỉ dẫn về công việc thử nghiệm của nhà sản xuất. Riêng đối với các đường ống có áp suất, giới hạn vùng nguy hiểm lấy bằng giá trị lớn nhất trong các giá trị xác định theo chỉ dẫn của nhà sản xuất và giá trị quy định trong Bảng 2;
+c) Giới hạn vùng nguy hiểm tại điểm l của 2.1.1.3 xác định theo chỉ dẫn về công việc thử nghiệm của nhà sản xuất. Riêng đối với các đường ống có áp suất, giới hạn vùng nguy hiểm lấy bằng giá trị lớn nhất trong các giá trị xác định theo chỉ dẫn của nhà sản xuất và giá trị quy định trong Bảng 2;
 
 
 <a id="bang-bang-02"></a>
@@ -563,17 +567,17 @@ c) \- Giới hạn vùng nguy hiểm tại điểm l của 2.1.1.3 xác định 
 | 3. Ống gang với áp suất thử 600 kPa | ≤ 500 | 15 |
 | 3. Ống gang với áp suất thử 600 kPa | > 500 | 25 |
 
-d) \- Giới hạn vùng nguy hiểm nêu tại điểm n của 2.1.1.3 được xác định căn cứ vào hướng dẫn của tổ chức rà phá bom mìn, vật nổ trên cơ sở các quy định của Bộ Quốc phòng và QCVN 01:.
+d) Giới hạn vùng nguy hiểm nêu tại điểm n của 2.1.1.3 được xác định căn cứ vào hướng dẫn của tổ chức rà phá bom mìn, vật nổ trên cơ sở các quy định của Bộ Quốc phòng và QCVN 01:.
 
 Việc sử dụng vật tư, vật liệu, cấu kiện, sản phẩm, các loại máy, thiết bị thi công trên công trường và các PTBVCN phải tuân thủ các quy định của pháp luật liên quan (bao gồm pháp luật về: Chất lượng sản phẩm hàng hóa; xây dựng; ATVSLĐ; y tế; bảo vệ môi trường; PCCC; giao thông; hóa chất; quản lý, sử dụng vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ) và các quy định sau:
 
-a) \- Sử dụng các vật tư, vật liệu, cấu kiện, sản phẩm đảm bảo chất lượng và các quy định trong quy chuẩn này;
+a) Sử dụng các vật tư, vật liệu, cấu kiện, sản phẩm đảm bảo chất lượng và các quy định trong quy chuẩn này;
 
-b) \- Các loại máy, thiết bị thi công phải có đầy đủ các tài liệu kèm theo tại thời điểm mua bán (hoặc thuê), bao gồm: Chỉ dẫn của nhà sản xuất về lắp đặt, thử nghiệm, sử dụng hoặc vận hành và bảo trì; chứng nhận nguồn gốc xuất xứ; chứng nhận chất lượng; các chứng nhận hoặc kết quả thử nghiệm từ nhà sản xuất hoặc chứng nhận hợp chuẩn (nếu có); chứng nhận hợp quy theo QCVN (nếu có quy chuẩn); kiểm định định kỳ theo quy định (nếu có);
+b) Các loại máy, thiết bị thi công phải có đầy đủ các tài liệu kèm theo tại thời điểm mua bán (hoặc thuê), bao gồm: Chỉ dẫn của nhà sản xuất về lắp đặt, thử nghiệm, sử dụng hoặc vận hành và bảo trì; chứng nhận nguồn gốc xuất xứ; chứng nhận chất lượng; các chứng nhận hoặc kết quả thử nghiệm từ nhà sản xuất hoặc chứng nhận hợp chuẩn (nếu có); chứng nhận hợp quy theo QCVN (nếu có quy chuẩn); kiểm định định kỳ theo quy định (nếu có);
 
-c) \- Đối với vật tư, máy, thiết bị có yêu cầu nghiêm ngặt về ATVSLĐ phải được kiểm định an toàn theo quy định của pháp luật về ATVSLĐ;
+c) Đối với vật tư, máy, thiết bị có yêu cầu nghiêm ngặt về ATVSLĐ phải được kiểm định an toàn theo quy định của pháp luật về ATVSLĐ;
 
-d) \- Máy, thiết bị thi công phải thỏa mãn các quy định sau:
+d) Máy, thiết bị thi công phải thỏa mãn các quy định sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Được thiết kế hợp lý, xét đến nguyên tắc ec-gô-nô-my (trong đó đặc biệt lưu ý đến chỗ ngồi của người vận hành);
 
@@ -597,35 +601,35 @@ Tổ chức, cá nhân có liên quan đến các hoạt động xây dựng tr�
 
 Người sử dụng lao động phải lập chương trình, kế hoạch, biện pháp và thực hiện thường xuyên công việc đảm bảo vệ sinh, môi trường trên công trường và khu vực lân cận bên ngoài công trường, trong đó bao gồm các nội dung sau:
 
-a) \- Bố trí kho, bãi phù hợp cho vật tư, vật liệu, cấu kiện, sản phẩm và các loại máy, thiết bị thi công;
+a) Bố trí kho, bãi phù hợp cho vật tư, vật liệu, cấu kiện, sản phẩm và các loại máy, thiết bị thi công;
 
-b) \- Thực hiện thường xuyên công việc dọn dẹp chất thải, phế liệu trên công trường;
+b) Thực hiện thường xuyên công việc dọn dẹp chất thải, phế liệu trên công trường;
 
-c) \- Chỗ để vật liệu rời chưa sử dụng phải được bố trí hợp lý để không làm ảnh hưởng đến công việc thi công, giao thông trong công trường và khu vực lân cận ngoài công trường;
+c) Chỗ để vật liệu rời chưa sử dụng phải được bố trí hợp lý để không làm ảnh hưởng đến công việc thi công, giao thông trong công trường và khu vực lân cận ngoài công trường;
 
-d) \- Khi nơi làm việc và đường tiếp cận nơi làm việc bị trơn trượt do dầu máy hoặc nguyên nhân khác thì phải được làm sạch hoặc rải vật liệu chống trơn trượt phù hợp như cát, mùn cưa hoặc vật liệu phù hợp khác;
+d) Khi nơi làm việc và đường tiếp cận nơi làm việc bị trơn trượt do dầu máy hoặc nguyên nhân khác thì phải được làm sạch hoặc rải vật liệu chống trơn trượt phù hợp như cát, mùn cưa hoặc vật liệu phù hợp khác;
 
-đ) \- Thực hiện thu gom nước thải, chất thải rắn trên công trường và xử lý nước thải, vận chuyển chất thải rắn ra khỏi công trường theo quy định của pháp luật về bảo vệ môi trường;
+đ) Thực hiện thu gom nước thải, chất thải rắn trên công trường và xử lý nước thải, vận chuyển chất thải rắn ra khỏi công trường theo quy định của pháp luật về bảo vệ môi trường;
 
-e) \- Thực hiện che chắn hoặc các biện pháp hiệu quả khác để hạn chế: Phát tán khí thải, tiếng ồn, độ rung và các tác động khác để không bị vượt quá các giới hạn cho phép theo quy định của pháp luật về bảo vệ môi trường.
+e) Thực hiện che chắn hoặc các biện pháp hiệu quả khác để hạn chế: Phát tán khí thải, tiếng ồn, độ rung và các tác động khác để không bị vượt quá các giới hạn cho phép theo quy định của pháp luật về bảo vệ môi trường.
 
 **CHÚ THÍCH:** Giới hạn cho phép về chất lượng không khí, tiếng ồn, độ rung quy định tại QCVN 05:2013/BTNMT, QCVN 06:2009/BTNMT, QCVN 26:2010/BTNMT và QCVN 27:2010/BTNMT.
 
 Tại công trường, người sử dụng lao động phải ban hành các quy định để ĐBAT cho người lao động, bao gồm nhưng không giới hạn các quy định sau:
 
-a) \- Quy định về đảm bảo vệ sinh, môi trường;
+a) Quy định về đảm bảo vệ sinh, môi trường;
 
-b) \- Quy định các trường hợp phải dừng công việc khi xuất hiện thiên tai hoặc thời tiết nguy hiểm (xem yêu cầu chi tiết tại 2.1.11);
+b) Quy định các trường hợp phải dừng công việc khi xuất hiện thiên tai hoặc thời tiết nguy hiểm (xem yêu cầu chi tiết tại 2.1.11);
 
-c) \- Quy định về sử dụng, lưu trữ, bảo trì các PTBVCN (xem yêu cầu chi tiết tại 2.19);
+c) Quy định về sử dụng, lưu trữ, bảo trì các PTBVCN (xem yêu cầu chi tiết tại 2.19);
 
-d) \- Quy định về thời gian và điều kiện sức khỏe để làm việc đối với người lao động khi thực hiện các công việc đặc thù như: Làm việc ban đêm; vận hành máy, thiết bị thi công; làm việc trên cao, trên mái dốc, dưới tầng ngầm hoặc trong hầm, trong môi trường độc hại, khí nén, tiếng ồn lớn, trong không gian hạn chế khác; sử dụng chất nổ; làm việc trên mặt nước (hoặc gần nước), dưới nước và làm việc trong khu vực có yếu tố có hại khác theo các quy định của pháp luật về ATVSLĐ và y tế;
+d) Quy định về thời gian và điều kiện sức khỏe để làm việc đối với người lao động khi thực hiện các công việc đặc thù như: Làm việc ban đêm; vận hành máy, thiết bị thi công; làm việc trên cao, trên mái dốc, dưới tầng ngầm hoặc trong hầm, trong môi trường độc hại, khí nén, tiếng ồn lớn, trong không gian hạn chế khác; sử dụng chất nổ; làm việc trên mặt nước (hoặc gần nước), dưới nước và làm việc trong khu vực có yếu tố có hại khác theo các quy định của pháp luật về ATVSLĐ và y tế;
 
-đ) \- Quy định về sử dụng, vận hành đối với máy, thiết bị thi công;
+đ) Quy định về sử dụng, vận hành đối với máy, thiết bị thi công;
 
-e) \- Quy định về sử dụng hoặc thao tác đối với máy, thiết bị cầm tay;
+e) Quy định về sử dụng hoặc thao tác đối với máy, thiết bị cầm tay;
 
-g) \- Quy định về sử dụng, thao tác (xử lý) đối với các loại vật tư, vật liệu, cấu kiện, sản phẩm, chất, hóa chất trên công trường.
+g) Quy định về sử dụng, thao tác (xử lý) đối với các loại vật tư, vật liệu, cấu kiện, sản phẩm, chất, hóa chất trên công trường.
 
 Người lao động trên công trường phải tuân thủ các quy định do người sử dụng lao động ban hành nêu tại 2.1.3.3.
 
@@ -641,9 +645,9 @@ Phải lắp đặt lan can an toàn và tấm chặn chân ngăn ngừa ngườ
 
 Trong trường hợp không thể lắp đặt lan can an toàn, phải thực hiện một trong các biện pháp sau:
 
-a) \- Lắp đặt và duy trì lưới hoặc sàn đỡ an toàn;
+a) Lắp đặt và duy trì lưới hoặc sàn đỡ an toàn;
 
-b) \- Người lao động phải sử dụng dây an toàn và dây cứu sinh.
+b) Người lao động phải sử dụng dây an toàn và dây cứu sinh.
 
 **CHÚ THÍCH:** Các trường hợp bắt buộc sử dụng dây an toàn và dây cứu sinh xem quy định chi tiết tại các mục khác có liên quan trong quy chuẩn này.
 
@@ -651,13 +655,13 @@ Ngăn ngừa sụp đổ công trình
 
 Trước khi tiếp tục xây dựng công trình sau thời gian ngừng thi công hoặc thực hiện các công việc bảo trì, sửa chữa, nâng cấp, mở rộng, tháo dỡ hoặc phá dỡ công trình hiện hữu, phải thực hiện rà soát và có các biện pháp ĐBAT để ngăn ngừa sụp đổ một phần hoặc toàn bộ công trình, bao gồm:
 
-a) \- Khảo sát, đánh giá an toàn kết cấu (đánh giá KNCL) của bộ phận công trình, công trình. Nếu kết quả đánh giá an toàn kết cấu cho thấy có nguy cơ sụp đổ thì phải thực hiện công việc chống đỡ tạm theo quy định tại 2.3;
+a) Khảo sát, đánh giá an toàn kết cấu (đánh giá KNCL) của bộ phận công trình, công trình. Nếu kết quả đánh giá an toàn kết cấu cho thấy có nguy cơ sụp đổ thì phải thực hiện công việc chống đỡ tạm theo quy định tại 2.3;
 
 **CHÚ THÍCH 1:** Đối với công trình được tiếp tục thi công sau khoảng thời gian ngừng thi công, chủ đầu tư, người giám sát xây dựng của chủ đầu tư (hoặc tổng thầu EPC), nhà thầu thiết kế và người sử dụng lao động chịu trách nhiệm đánh giá an toàn kết cấu đối với các cấu kiện, bộ phận kết cấu, phần công trình đã hoàn thành của công trình. Căn cứ đánh giá dựa trên quan sát hiện trạng kết cấu, các tài liệu và hồ sơ quản lý chất lượng thi công và nghiệm thu, hồ sơ thiết kế, các chỉ dẫn kỹ thuật và yêu cầu của thiết kế và các kết quả thí nghiệm, thử nghiệm khác của phần công trình đã thi công.
 
 **CHÚ THÍCH 2:** Đối với các công trình hiện hữu, công việc đánh giá an toàn kết cấu thực hiện theo quy định của pháp luật về xây dựng (nếu có) và các quy định có liên quan trong quy chuẩn này.
 
-b) \- Xác định vùng nguy hiểm và thực hiện các biện pháp phòng ngừa, ĐBAT theo quy định tại 2.1.1.2 đến 2.1.1.4.
+b) Xác định vùng nguy hiểm và thực hiện các biện pháp phòng ngừa, ĐBAT theo quy định tại 2.1.1.2 đến 2.1.1.4.
 
 Ngăn ngừa xâm nhập trái phép
 
@@ -675,11 +679,11 @@ Tổ chức, cá nhân tham gia hoạt động xây dựng trên công trường
 
 Người sử dụng lao động và người lao động phải thực hiện các biện pháp cần thiết để:
 
-a) \- Ngăn ngừa nguy cơ xảy ra cháy;
+a) Ngăn ngừa nguy cơ xảy ra cháy;
 
-b) \- Kiểm soát nhanh chóng và hiệu quả đám cháy;
+b) Kiểm soát nhanh chóng và hiệu quả đám cháy;
 
-c) \- Đảm bảo thoát nạn nhanh chóng và an toàn.
+c) Đảm bảo thoát nạn nhanh chóng và an toàn.
 
 Các vật tư, vật liệu, cấu kiện, chất, hóa chất dễ cháy phải được lưu trữ riêng biệt trong các kho chứa phù hợp và có biện pháp ngăn chặn người xâm nhập trái phép.
 
@@ -687,31 +691,31 @@ Không được hút thuốc trong công trường ngoại trừ các khu vực 
 
 Trong không gian hạn chế hoặc những khu vực mà khí, hơi, bụi dễ cháy có thể gây nguy hiểm:
 
-a) \- Chỉ được phép sử dụng các trang thiết bị điện (kể cả các dây dẫn điện, nguồn cấp điện khác) và đèn xách tay ĐBAT cháy;
+a) Chỉ được phép sử dụng các trang thiết bị điện (kể cả các dây dẫn điện, nguồn cấp điện khác) và đèn xách tay ĐBAT cháy;
 
-b) \- Không cho phép sử dụng lửa trần, thiết bị tạo nhiệt hoặc các nguồn gây cháy khác;
+b) Không cho phép sử dụng lửa trần, thiết bị tạo nhiệt hoặc các nguồn gây cháy khác;
 
-c) \- Phải có biển báo “Cấm hút thuốc”;
+c) Phải có biển báo “Cấm hút thuốc”;
 
-d) \- Phải thường xuyên và kịp thời dọn dẹp các chất, phế thải dễ cháy như gỗ, bìa, mùn cưa, giẻ, chất thải lẫn dầu mỡ ra khỏi khu vực này;
+d) Phải thường xuyên và kịp thời dọn dẹp các chất, phế thải dễ cháy như gỗ, bìa, mùn cưa, giẻ, chất thải lẫn dầu mỡ ra khỏi khu vực này;
 
-đ) \- Phải bố trí hệ thống thông gió phù hợp.
+đ) Phải bố trí hệ thống thông gió phù hợp.
 
 Tại nơi làm việc:
 
-a) \- Các vật liệu, chất cháy, dễ cháy phải được để trong các hộp, thùng kín làm bằng kim loại hoặc vật liệu chống cháy khác;
+a) Các vật liệu, chất cháy, dễ cháy phải được để trong các hộp, thùng kín làm bằng kim loại hoặc vật liệu chống cháy khác;
 
-b) \- Phải thường xuyên dọn dẹp phế thải (chất cháy, dễ cháy) và chuyển đi.
+b) Phải thường xuyên dọn dẹp phế thải (chất cháy, dễ cháy) và chuyển đi.
 
 Phải thường xuyên kiểm tra các khu vực có nguy cơ cháy, nổ cao ở công trường như: Khu vực gần các thiết bị tạo ra nhiệt, dây dẫn điện và hệ thống điện; nơi lưu trữ vật liệu, chất cháy, dễ cháy; nơi có các hoạt động hàn, cắt và tạo nhiệt khác.
 
 Công việc hàn, cắt bằng nhiệt và các hoạt động tạo nhiệt khác chỉ được thực hiện khi:
 
-a) \- Các thiết bị hàn, cắt đã được kiểm tra, thử nghiệm, kiểm định an toàn theo quy định;
+a) Các thiết bị hàn, cắt đã được kiểm tra, thử nghiệm, kiểm định an toàn theo quy định;
 
-b) \- Các biện pháp phòng ngừa phù hợp cần thiết đã được thực hiện để giảm thiểu nguy cơ cháy;
+b) Các biện pháp phòng ngừa phù hợp cần thiết đã được thực hiện để giảm thiểu nguy cơ cháy;
 
-c) \- Có sự giám sát của người được đào tạo và có chứng chỉ hành nghề về PCCC.
+c) Có sự giám sát của người được đào tạo và có chứng chỉ hành nghề về PCCC.
 
 **CHÚ THÍCH:** ĐBAT trong sử dụng thiết bị tạo nhiệt phải tuân thủ quy định của QCVN 03:2011/BLĐTBXH, QCVN 17:2013/BLĐTBXH và các QCVN khác có liên quan.
 
@@ -721,17 +725,17 @@ Phải bố trí đầy đủ các phương tiện, thiết bị cảnh báo ch�
 
 Biển báo hướng dẫn cho phương tiện, thiết bị cảnh báo cháy, phục vụ chữa cháy phải được bố trí ở nơi dễ thấy và ghi rõ:
 
-a) \- Vị trí nút (hoặc công tắc) của thiết bị cảnh báo cháy hoặc vị trí gần nhất của phương tiện báo cháy;
+a) Vị trí nút (hoặc công tắc) của thiết bị cảnh báo cháy hoặc vị trí gần nhất của phương tiện báo cháy;
 
-b) \- Số điện thoại và (hoặc) các phương tiện liên lạc khác, địa chỉ cụ thể của bộ phận cứu nạn, cứu hộ tại công trường, đơn vị Cảnh sát PCCC và Cứu nạn, cứu hộ ở nơi gần nhất.
+b) Số điện thoại và (hoặc) các phương tiện liên lạc khác, địa chỉ cụ thể của bộ phận cứu nạn, cứu hộ tại công trường, đơn vị Cảnh sát PCCC và Cứu nạn, cứu hộ ở nơi gần nhất.
 
 Lối thoát nạn phải được kiểm tra thường xuyên và duy trì thông thoáng trong mọi thời điểm, đặc biệt là đối với các khu vực trên cao và các khu vực bị hạn chế tiếp cận như trong tầng ngầm, công trình ngầm, đường hầm, không gian hạn chế; phải lắp đặt các biển chỉ dẫn hướng thoát nạn khi xảy ra cháy tại các vị trí phù hợp, dễ thấy.
 
 Người sử dụng lao động phải:
 
-a) \- Tổ chức, huấn luyện cho người lao động sử dụng thiết bị chữa cháy, kỹ năng thoát nạn cho người lao động (bao gồm quy trình, các việc cần phải thực hiện trong trường hợp có cháy, các biện pháp hoặc kỹ năng thoát nạn);
+a) Tổ chức, huấn luyện cho người lao động sử dụng thiết bị chữa cháy, kỹ năng thoát nạn cho người lao động (bao gồm quy trình, các việc cần phải thực hiện trong trường hợp có cháy, các biện pháp hoặc kỹ năng thoát nạn);
 
-b) \- Bố trí tối thiểu 02 (hai) người đã được huấn luyện kỹ năng PCCC theo quy định để phục vụ cho công việc chữa cháy khi cần thiết tại nơi làm việc ở công trường.
+b) Bố trí tối thiểu 02 (hai) người đã được huấn luyện kỹ năng PCCC theo quy định để phục vụ cho công việc chữa cháy khi cần thiết tại nơi làm việc ở công trường.
 
 Trong các ca làm việc, số lượng người lao động bao gồm tên, cách thức hoặc phương tiện liên lạc phải được người sử dụng lao động và các đơn vị quản lý, sử dụng nhân lực có liên quan ghi chép chi tiết để quản lý và phục vụ cho việc ĐBAT cháy.
 
@@ -761,27 +765,27 @@ Thiên tai và các điều kiện thời tiết nguy hiểm
 
 Trong mùa mưa bão, giông lốc, người sử dụng lao động có trách nhiệm thường xuyên kiểm tra và thực hiện các biện pháp cần thiết sau:
 
-a) \- Thu gom và lưu trữ ở nơi đảm bảo đối với các vật dễ bay khi có gió mạnh như thanh gỗ, ván gỗ, hộp hoặc thùng kim loại, cánh cửa và các vật dễ bay khác để không gây nguy hiểm cho người ở trong và ở khu vực lân cận công trường;
+a) Thu gom và lưu trữ ở nơi đảm bảo đối với các vật dễ bay khi có gió mạnh như thanh gỗ, ván gỗ, hộp hoặc thùng kim loại, cánh cửa và các vật dễ bay khác để không gây nguy hiểm cho người ở trong và ở khu vực lân cận công trường;
 
-b) \- Che chắn hoặc có biện pháp bảo vệ đối với các KCCĐT, giàn giáo (đặc biệt là khi chúng được lắp đặt ngoài trời), máy, thiết bị thi công, đường dây dẫn điện, thiết bị điện, hệ thống điện, hệ thống chống sét, kho chứa các chất, hóa chất độc hại, nguy hiểm có thể phát tán ra môi trường;
+b) Che chắn hoặc có biện pháp bảo vệ đối với các KCCĐT, giàn giáo (đặc biệt là khi chúng được lắp đặt ngoài trời), máy, thiết bị thi công, đường dây dẫn điện, thiết bị điện, hệ thống điện, hệ thống chống sét, kho chứa các chất, hóa chất độc hại, nguy hiểm có thể phát tán ra môi trường;
 
-c) \- Biện pháp bảo vệ (nếu cần thiết) đối với đường đi, rào chắn, kết cấu móng đỡ máy, thiết bị và các đối tượng khác trên công trường có thể bị ảnh hưởng của lũ, lụt;
+c) Biện pháp bảo vệ (nếu cần thiết) đối với đường đi, rào chắn, kết cấu móng đỡ máy, thiết bị và các đối tượng khác trên công trường có thể bị ảnh hưởng của lũ, lụt;
 
-d) \- Các biện pháp cần thiết khác để ĐBAT cho người ở công trường trước các tác động của bão, giông lốc, mưa do bão, mưa đá, lũ, lụt.
+d) Các biện pháp cần thiết khác để ĐBAT cho người ở công trường trước các tác động của bão, giông lốc, mưa do bão, mưa đá, lũ, lụt.
 
 Ngoại trừ những người được đào tạo chuyên nghiệp cho mục đích cứu nạn, cấm người lao động làm việc ở những vị trí, khu vực trực tiếp chịu tác động của thiên tai hoặc thời tiết có thể gây nguy hiểm cho người lao động trong các trường hợp sau:
 
-a) \- Khi có áp thấp nhiệt đới, bão hoặc gió mạnh ứng với cấp gió từ cấp 5 trở lên (theo cấp gió Bô-pho quy định tại QCVN 02:2009/BXD);
+a) Khi có áp thấp nhiệt đới, bão hoặc gió mạnh ứng với cấp gió từ cấp 5 trở lên (theo cấp gió Bô-pho quy định tại QCVN 02:2009/BXD);
 
-b) \- Khi có giông lốc, mưa đá, sấm sét;
+b) Khi có giông lốc, mưa đá, sấm sét;
 
-c) \- Khi nhiệt độ không khí cao hơn 35 °C hoặc thấp hơn 0 °C mà không có các PTBVCN chuyên dụng để ĐBAT;
+c) Khi nhiệt độ không khí cao hơn 35 °C hoặc thấp hơn 0 °C mà không có các PTBVCN chuyên dụng để ĐBAT;
 
-d) \- Khi có ngập lụt trên công trường hoặc trong các công trình ngầm, đường hầm;
+d) Khi có ngập lụt trên công trường hoặc trong các công trình ngầm, đường hầm;
 
-đ) \- Khi có mưa lớn với lượng mưa từ 51 mm/24 giờ hoặc 26 mm/12 giờ trở lên;
+đ) Khi có mưa lớn với lượng mưa từ 51 mm/24 giờ hoặc 26 mm/12 giờ trở lên;
 
-e) \- Khi làm việc dưới nước, ở gần hoặc trên mặt nước mà có sóng lớn (độ cao sóng từ 2,0 m trở lên), dòng chảy xiết.
+e) Khi làm việc dưới nước, ở gần hoặc trên mặt nước mà có sóng lớn (độ cao sóng từ 2,0 m trở lên), dòng chảy xiết.
 
 **CHÚ THÍCH:** Các vị trí, khu vực làm việc trực tiếp chịu tác động của thiên tai hoặc thời tiết bao gồm nhưng không giới hạn bởi các trường hợp sau: Ở ngoài trời, mặt ngoài công trình; trong các khoang hở của công trình; trong các công trình ngầm, đường hầm; ở gần hoặc trên mặt nước, dưới nước.
 
@@ -793,15 +797,15 @@ Công trình ngừng thi công
 
 Trước khi ngừng thi công phải thực hiện quy định tại 2.1.11.1 và các quy định sau:
 
-a) \- Thực hiện ngắt tất cả các nguồn cấp không cần thiết như điện, gas, nước, khí nén, nhiên liệu khác để cấp cho: Các dây dẫn điện, thiết bị điện, hệ thống điện; máy, thiết bị thi công trong công trình, trên công trường;
+a) Thực hiện ngắt tất cả các nguồn cấp không cần thiết như điện, gas, nước, khí nén, nhiên liệu khác để cấp cho: Các dây dẫn điện, thiết bị điện, hệ thống điện; máy, thiết bị thi công trong công trình, trên công trường;
 
 **CHÚ THÍCH 1:** Phải thực hiện quy trình ngừng sử dụng đối máy, thiết bị thi công theo đúng chỉ dẫn của nhà sản xuất và các quy định có liên quan nêu trong quy chuẩn này.
 
 **CHÚ THÍCH 2:** Đối với cần trục tháp, nếu thời gian ngừng thi công lớn hơn thời gian kiểm định an toàn định kỳ hoặc 12 tháng, phải tháo dỡ cần trục tháp hoặc hạ thấp xuống bằng chiều cao tự đứng và phải đảm bảo toàn bộ cần trục tháp nằm trong rào chắn công trường.
 
-b) \- Thực hiện chống đỡ, che chắn các khu vực đã thi công có nguy cơ bị sụp đổ, hư hỏng khi có tác động của thiên tai hoặc điều kiện thời tiết nguy hiểm, cực đoan;
+b) Thực hiện chống đỡ, che chắn các khu vực đã thi công có nguy cơ bị sụp đổ, hư hỏng khi có tác động của thiên tai hoặc điều kiện thời tiết nguy hiểm, cực đoan;
 
-c) \- Thực hiện các công việc bảo vệ chống xâm nhập theo quy định tại 2.1.7.
+c) Thực hiện các công việc bảo vệ chống xâm nhập theo quy định tại 2.1.7.
 
 Trước khi thi công lại, nhà thầu có trách nhiệm thực hiện kiểm tra, đánh giá các nguy cơ gây mất an toàn trên công trường (như lún, sạt lở đất, sụt mặt đất, hố đào, sự cố đường dây dẫn điện, thiết bị điện, hệ thống điện và các yếu tố nguy hiểm khác), tình trạng của giàn giáo, KCCĐT, an toàn kết cấu theo quy định tại điểm a của 2.1.6.1, tình trạng các vật treo (hoặc neo) trên công trình và các hạng mục công việc khác nêu tại 2.1.11.1.
 
@@ -823,11 +827,11 @@ Thang, các bộ phận của giàn giáo và giàn giáo phải được thiế
 
 Giàn giáo và các bộ phận của giàn giáo phải:
 
-a) \- Được thiết kế để ngăn ngừa các yếu tố nguy hiểm đối với người lao động trong quá trình lắp đặt và tháo dỡ; các bộ phận như lan can an toàn, sàn công tác, thanh neo, thanh chống, thanh ngang, thang, bản dốc và các phương tiện hoặc thiết bị bảo vệ khác có thể dễ dàng lắp đặt, tổ hợp với nhau; các yêu cầu và điều kiện để ngăn ngừa giàn giáo bị sụp đổ hoặc bị xê dịch, dịch chuyển đột ngột phải được quy định rõ;
+a) Được thiết kế để ngăn ngừa các yếu tố nguy hiểm đối với người lao động trong quá trình lắp đặt và tháo dỡ; các bộ phận như lan can an toàn, sàn công tác, thanh neo, thanh chống, thanh ngang, thang, bản dốc và các phương tiện hoặc thiết bị bảo vệ khác có thể dễ dàng lắp đặt, tổ hợp với nhau; các yêu cầu và điều kiện để ngăn ngừa giàn giáo bị sụp đổ hoặc bị xê dịch, dịch chuyển đột ngột phải được quy định rõ;
 
-b) \- Được chế tạo từ vật liệu, sản phẩm đảm bảo chất lượng và phù hợp với mục đích sử dụng; có đầy đủ các kích cỡ cần thiết và đảm bảo KNCL theo yêu cầu sử dụng;
+b) Được chế tạo từ vật liệu, sản phẩm đảm bảo chất lượng và phù hợp với mục đích sử dụng; có đầy đủ các kích cỡ cần thiết và đảm bảo KNCL theo yêu cầu sử dụng;
 
-c) \- Được bảo trì theo quy định.
+c) Được bảo trì theo quy định.
 
 Đối với giàn giáo, thang và các bộ phận của chúng làm bằng các vật liệu, cấu kiện, sản phẩm phi kim loại (như gỗ, tre) và phi tiêu chuẩn, người sử dụng lao động có trách nhiệm lập hồ sơ thiết kế (trong đó tối thiểu phải bao gồm sơ đồ lắp dựng, cấu tạo các bộ phận, chi tiết chính), có biện pháp và trình tự lắp dựng; sau khi lắp dựng giàn giáo loại này vào vị trí thì phải kiểm tra độ chắc chắn, ổn định của giàn giáo và các chi tiết liên kết; phải thử nghiệm khả năng chịu tải theo yêu cầu sử dụng với hệ số vượt tải của tải trọng thử nghiệm không nhỏ hơn 4 (bốn). Việc thử nghiệm phải được người có thẩm quyền giám sát và xác nhận.
 
@@ -853,11 +857,11 @@ Vật liệu chế tạo giàn giáo phải được cất giữ riêng và bả
 
 Các thanh, ống giáo, ống nối và các phụ kiện của giàn giáo ống kim loại phải:
 
-a) \- Sử dụng loại vật liệu đảm bảo chất lượng, phù hợp với tiêu chuẩn áp dụng;
+a) Sử dụng loại vật liệu đảm bảo chất lượng, phù hợp với tiêu chuẩn áp dụng;
 
-b) \- Không bị hư hỏng, biến dạng;
+b) Không bị hư hỏng, biến dạng;
 
-c) \- Được chống ăn mòn bằng các chất phù hợp.
+c) Được chống ăn mòn bằng các chất phù hợp.
 
 Các ống nối phải được chế tạo từ thép tôi nhiệt hoặc vật liệu tương đương và phải được lắp đặt để không gây ra biến dạng cho ống giáo, thanh giáo.
 
@@ -869,15 +873,15 @@ Thiết kế, chế tạo, lắp dựng
 
 Giàn giáo phải được thiết kế để chịu tải trọng và tác động sau:
 
-a) \- Trọng lượng bản thân của giàn giáo và các bộ phận của chúng;
+a) Trọng lượng bản thân của giàn giáo và các bộ phận của chúng;
 
-b) \- Tải trọng theo phương đứng dự tính lớn nhất lên giàn giáo với hệ số an toàn của tải trọng mà giàn giáo phải nâng, đỡ tối thiểu bằng 4 (bốn) hoặc theo quy định của cơ quan có thẩm quyền. Riêng đối với dây, cáp treo của giàn giáo treo phải được thiết kế với tải trọng lớn nhất lên dây với hệ số an toàn tối thiểu bằng 6 (sáu) hoặc theo quy định của cơ quan có thẩm quyền;
+b) Tải trọng theo phương đứng dự tính lớn nhất lên giàn giáo với hệ số an toàn của tải trọng mà giàn giáo phải nâng, đỡ tối thiểu bằng 4 (bốn) hoặc theo quy định của cơ quan có thẩm quyền. Riêng đối với dây, cáp treo của giàn giáo treo phải được thiết kế với tải trọng lớn nhất lên dây với hệ số an toàn tối thiểu bằng 6 (sáu) hoặc theo quy định của cơ quan có thẩm quyền;
 
 **CHÚ THÍCH:** Tải trọng theo phương đứng lên giàn giáo được xác định từ trọng lượng của người, vật tư, vật liệu, sản phẩm, thiết bị, dụng cụ và những vật khác mà giàn giáo phải nâng, đỡ.
 
-c) \- Tác động do gió (theo các thông số quy định trong QCVN 02:2009/BXD) và các tác động khác (nếu cần thiết);
+c) Tác động do gió (theo các thông số quy định trong QCVN 02:2009/BXD) và các tác động khác (nếu cần thiết);
 
-d) \- Các tác động do ảnh hưởng của lún lệch, độ nghiêng (nếu có).
+d) Các tác động do ảnh hưởng của lún lệch, độ nghiêng (nếu có).
 
 Giàn giáo phải được giằng, liên kết, neo giữ đầy đủ, chắc chắn.
 
@@ -905,9 +909,9 @@ Không được quăng, ném, thả các vật hoặc bộ phận của giàn gi
 
 Không được lắp dựng giàn giáo kim loại trong phạm vi nhỏ hơn hoặc bằng 5,0 m tính từ mặt ngoài hoặc điểm gần nhất từ giàn giáo đến đường dây, thiết bị truyền tải điện trên cao và theo các quy định về an toàn điện (theo cấp điện áp) nêu tại QCVN 01:2020/BCT; ngoại trừ các trường hợp sau đây:
 
-a) \- Khoảng cách an toàn khác đã được người có thẩm quyền quyết định;
+a) Khoảng cách an toàn khác đã được người có thẩm quyền quyết định;
 
-b) \- Đường dây và thiết bị truyền tải điện được báo cáo và xác nhận bằng văn bản của cơ quan (hoặc tổ chức) quản lý truyền tải điện là không có điện và không sử dụng (hoặc đóng điện) trong thời gian lắp dựng, sử dụng, tháo dỡ giàn giáo và được người có thẩm quyền quyết định.
+b) Đường dây và thiết bị truyền tải điện được báo cáo và xác nhận bằng văn bản của cơ quan (hoặc tổ chức) quản lý truyền tải điện là không có điện và không sử dụng (hoặc đóng điện) trong thời gian lắp dựng, sử dụng, tháo dỡ giàn giáo và được người có thẩm quyền quyết định.
 
 **CHÚ THÍCH:** Người có thẩm quyền bao gồm đại diện của chủ đầu tư hoặc giám đốc ban quản lý dự án của chủ đầu tư, giám sát trưởng về thi công xây dựng của chủ đầu tư (hoặc tổng thầu EPC) và chỉ huy trưởng công trường (của nhà thầu).
 
@@ -919,9 +923,9 @@ Kiểm tra, giám sát và bảo trì
 
 Giàn giáo phải được kiểm tra và ghi lại kết quả kiểm tra bằng văn bản (có thể có hình ảnh) bởi người có thẩm quyền tại các thời điểm sau đây:
 
-a) \- Trước khi giàn giáo được đưa vào sử dụng;
+a) Trước khi giàn giáo được đưa vào sử dụng;
 
-b) \- Định kỳ trong quá trình sử dụng như sau:
+b) Định kỳ trong quá trình sử dụng như sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Tối thiểu 07 ngày đối với giàn giáo kim loại;
 
@@ -929,7 +933,7 @@ b) \- Định kỳ trong quá trình sử dụng như sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Tối thiểu 12 giờ đối với các loại giàn giáo phi kim loại.
 
-c) \- Sau khi giàn giáo bị thay đổi, hư hỏng trong quá trình sử dụng hoặc sau khi xảy ra động đất, bão, lốc, mưa lớn nhiều ngày hoặc bất kỳ việc gì có khả năng ảnh hưởng đến độ bền và ổn định của giàn giáo (như do các vật nâng, máy, thiết bị thi công va chạm vào hoặc tác động va chạm khác).
+c) Sau khi giàn giáo bị thay đổi, hư hỏng trong quá trình sử dụng hoặc sau khi xảy ra động đất, bão, lốc, mưa lớn nhiều ngày hoặc bất kỳ việc gì có khả năng ảnh hưởng đến độ bền và ổn định của giàn giáo (như do các vật nâng, máy, thiết bị thi công va chạm vào hoặc tác động va chạm khác).
 
 **CHÚ THÍCH:** Người có thẩm quyền là người quản lý thi công hoặc người quản lý ATVSLĐ của nhà thầu và phải được đào tạo về công việc ĐBAT lao động, sử dụng giàn giáo.
 
@@ -947,13 +951,13 @@ Sử dụng thiết bị nâng trên giàn giáo
 
 Trường hợp phải đỡ thiết bị nâng thì giàn giáo phải đáp ứng thêm các yêu cầu sau:
 
-a) \- Giàn giáo phải được người có thẩm quyền kiểm tra, bổ sung các biện pháp gia cường và các biện pháp an toàn khác (nếu cần thiết); trong đó lưu ý phải có biện pháp ngăn ngừa chuyển dịch của các thanh ngang đỡ sàn đặt thiết bị nâng;
+a) Giàn giáo phải được người có thẩm quyền kiểm tra, bổ sung các biện pháp gia cường và các biện pháp an toàn khác (nếu cần thiết); trong đó lưu ý phải có biện pháp ngăn ngừa chuyển dịch của các thanh ngang đỡ sàn đặt thiết bị nâng;
 
 **CHÚ THÍCH:** Người có thẩm quyền là người thiết kế giàn giáo hoặc người được đào tạo về kết cấu công trình, có kinh nghiệm về thiết kế, thẩm tra thiết kế giàn giáo. Việc kiểm tra phải phối hợp với người quản lý thiết bị nâng.
 
-b) \- Giàn giáo phải được liên kết với phần hoặc bộ phận chắc chắn của công trình tại vị trí gần nhất với nơi lắp thiết bị nâng;
+b) Giàn giáo phải được liên kết với phần hoặc bộ phận chắc chắn của công trình tại vị trí gần nhất với nơi lắp thiết bị nâng;
 
-c) \- Tuân thủ các yêu cầu về sử dụng thiết bị nâng theo quy định tại 2.4.
+c) Tuân thủ các yêu cầu về sử dụng thiết bị nâng theo quy định tại 2.4.
 
 Giàn giáo định hình
 
@@ -983,19 +987,19 @@ Giàn giáo treo
 
 Ngoài các yêu cầu an toàn chung đối với giàn giáo, đặc biệt là các vấn đề liên quan đến KNCL, ổn định, chống nghiêng, chống rơi, giàn giáo treo phải tuân thủ các quy định bổ sung dưới đây:
 
-a) \- Các kích thước (đặc biệt là chiều dài) của sàn công tác giàn giáo treo phải được thiết kế và lắp dựng để đảm bảo ổn định của toàn bộ hệ giáo;
+a) Các kích thước (đặc biệt là chiều dài) của sàn công tác giàn giáo treo phải được thiết kế và lắp dựng để đảm bảo ổn định của toàn bộ hệ giáo;
 
-b) \- Số lượng các điểm treo phải được lựa chọn phù hợp với kích thước và hình dạng của sàn công tác;
+b) Số lượng các điểm treo phải được lựa chọn phù hợp với kích thước và hình dạng của sàn công tác;
 
-c) \- Người lao động phải được trang bị dây cứu sinh được neo giữ chắc chắn và độc lập với điểm neo để treo giàn giáo;
+c) Người lao động phải được trang bị dây cứu sinh được neo giữ chắc chắn và độc lập với điểm neo để treo giàn giáo;
 
 GHI CHÚ: Dây cứu sinh phải được thử nghiệm với hệ số an toàn như đối với dây, cáp treo của giáo treo quy định tại 2.2.3.1.
 
-d) \- Các bộ phận neo của giàn giáo treo phải được thiết kế, lắp đặt và kiểm tra kỹ để đảm bảo KNCL;
+d) Các bộ phận neo của giàn giáo treo phải được thiết kế, lắp đặt và kiểm tra kỹ để đảm bảo KNCL;
 
-đ) \- Các bộ phận như dây, tời, ròng rọc của giàn giáo treo phải được thiết kế, lắp dựng, sử dụng và bảo trì tuân thủ các quy định cho thiết bị nâng tại 2.4;
+đ) Các bộ phận như dây, tời, ròng rọc của giàn giáo treo phải được thiết kế, lắp dựng, sử dụng và bảo trì tuân thủ các quy định cho thiết bị nâng tại 2.4;
 
-e) \- Trước khi sử dụng, hệ giáo treo phải được kiểm tra, thử tải, kiểm định an toàn và chấp thuận bởi người có thẩm quyền theo quy định.
+e) Trước khi sử dụng, hệ giáo treo phải được kiểm tra, thử tải, kiểm định an toàn và chấp thuận bởi người có thẩm quyền theo quy định.
 
 **CHÚ THÍCH 1:** Công việc thử tải, kiểm định quy định tại 2.2.8.2.
 
@@ -1003,13 +1007,13 @@ e) \- Trước khi sử dụng, hệ giáo treo phải được kiểm tra, th�
 
 Công việc thử tải, kiểm định đối với giàn giáo treo thực hiện theo quy định sau:
 
-a) \- Các sàn treo cơ khí sử dụng động cơ (sàn treo Gondola) phải được kiểm định, thử tải bởi các tổ chức kiểm định có đủ điều kiện năng lực theo quy định của cơ quan có thẩm quyền;
+a) Các sàn treo cơ khí sử dụng động cơ (sàn treo Gondola) phải được kiểm định, thử tải bởi các tổ chức kiểm định có đủ điều kiện năng lực theo quy định của cơ quan có thẩm quyền;
 
-b) \- Các loại sàn treo khác được thử tải theo quy định của thiết kế với hệ số an toàn đối với tải trọng nâng thiết kế (bao gồm người, vật tư, thiết bị đặt, để trên sàn treo) tối thiểu bằng 04 (bốn);
+b) Các loại sàn treo khác được thử tải theo quy định của thiết kế với hệ số an toàn đối với tải trọng nâng thiết kế (bao gồm người, vật tư, thiết bị đặt, để trên sàn treo) tối thiểu bằng 04 (bốn);
 
-c) \- Các liên kết để treo, neo, móc vào công trình hoặc giàn giáo (ví dụ: sử dụng nôi treo để treo vào giàn giáo khác): Thử tải theo quy định của thiết kế với hệ số an toàn của tải trọng tối thiểu bằng 04 (bốn) lần tải trọng mà nó phải đỡ (bao gồm tải trọng của dây cáp, sàn treo và thiết bị, phụ kiện của nó, tải trọng dự kiến sẽ sử dụng trên sàn treo);
+c) Các liên kết để treo, neo, móc vào công trình hoặc giàn giáo (ví dụ: sử dụng nôi treo để treo vào giàn giáo khác): Thử tải theo quy định của thiết kế với hệ số an toàn của tải trọng tối thiểu bằng 04 (bốn) lần tải trọng mà nó phải đỡ (bao gồm tải trọng của dây cáp, sàn treo và thiết bị, phụ kiện của nó, tải trọng dự kiến sẽ sử dụng trên sàn treo);
 
-d) \- Các bộ phận neo của giàn giáo treo phải được thử tải với tải trọng thử xác định tương ứng với tải trọng nâng thiết kế quy định tại điểm b mục này với hệ số an toàn tối thiểu bằng 04 (bốn).
+d) Các bộ phận neo của giàn giáo treo phải được thử tải với tải trọng thử xác định tương ứng với tải trọng nâng thiết kế quy định tại điểm b mục này với hệ số an toàn tối thiểu bằng 04 (bốn).
 
 Kết cấu chống đỡ tạm
 
@@ -1021,19 +1025,19 @@ Quy định chung
 
 KCCĐT phải:
 
-a) \- Được chế tạo từ các loại vật liệu, sản phẩm đảm bảo chất lượng theo quy định tại 2.1.1.5;
+a) Được chế tạo từ các loại vật liệu, sản phẩm đảm bảo chất lượng theo quy định tại 2.1.1.5;
 
-b) \- Được lắp dựng đúng thiết kế, đảm bảo KNCL, ổn định và phù hợp với mục đích sử dụng;
+b) Được lắp dựng đúng thiết kế, đảm bảo KNCL, ổn định và phù hợp với mục đích sử dụng;
 
-c) \- Được liên kết và giằng chống chắc chắn để giữ đúng vị trí và hình dạng.
+c) Được liên kết và giằng chống chắc chắn để giữ đúng vị trí và hình dạng.
 
 Trường hợp KCCĐT có 2 tầng hoặc 2 lớp trở lên:
 
-a) \- Các tầng, lớp của KCCĐT phải được liên kết và giằng chống chắc chắn, ổn định;
+a) Các tầng, lớp của KCCĐT phải được liên kết và giằng chống chắc chắn, ổn định;
 
-b) \- Phải bố trí đường tiếp cận an toàn (giàn giáo, thang leo hoặc các phương tiện khác) để phục vụ cho mục đích kiểm tra KCCĐT. Vị trí được phép tiếp cận KCCĐT phải được đánh dấu bằng dấu hiệu rõ ràng, dễ quan sát và được ĐBAT chống ngã;
+b) Phải bố trí đường tiếp cận an toàn (giàn giáo, thang leo hoặc các phương tiện khác) để phục vụ cho mục đích kiểm tra KCCĐT. Vị trí được phép tiếp cận KCCĐT phải được đánh dấu bằng dấu hiệu rõ ràng, dễ quan sát và được ĐBAT chống ngã;
 
-c) \- Phải có biện pháp để đảm bảo KCCĐT và các bộ phận của chúng không bị mất ổn định hoặc sụp đổ khi bị va chạm, tác động bất ngờ trong quá trình lắp dựng, sử dụng và tháo dỡ.
+c) Phải có biện pháp để đảm bảo KCCĐT và các bộ phận của chúng không bị mất ổn định hoặc sụp đổ khi bị va chạm, tác động bất ngờ trong quá trình lắp dựng, sử dụng và tháo dỡ.
 
 Đối với KCCĐT và các bộ phận của chúng làm bằng các vật liệu, sản phẩm phi kim loại hoặc phi tiêu chuẩn, người sử dụng lao động có trách nhiệm lập hồ sơ thiết kế (trong đó tối thiểu phải bao gồm sơ đồ lắp dựng, cấu tạo các bộ phận, chi tiết chính), có biện pháp và trình tự lắp dựng; sau khi lắp dựng KCCĐT loại này vào vị trí thì phải kiểm tra độ chắc chắn, ổn định của KCCĐT và các chi tiết liên kết; phải thử nghiệm KNCL theo yêu cầu sử dụng với tải trọng thử nghiệm theo quy định của thiết kế trước khi sử dụng.
 
@@ -1081,53 +1085,53 @@ Công việc khảo sát phục vụ thiết kế KCCĐT phải đảm bảo đ�
 
 KCCĐT phải được thiết kế để:
 
-a) \- Đảm bảo KNCL (không bị hư hỏng, phá hoại hoặc sụp đổ) với tất cả các loại tải trọng, tác động dự tính lớn nhất trong suốt thời gian sử dụng theo các quy chuẩn kỹ thuật, tiêu chuẩn áp dụng cho thiết kế và yêu cầu chống đỡ thực tế;
+a) Đảm bảo KNCL (không bị hư hỏng, phá hoại hoặc sụp đổ) với tất cả các loại tải trọng, tác động dự tính lớn nhất trong suốt thời gian sử dụng theo các quy chuẩn kỹ thuật, tiêu chuẩn áp dụng cho thiết kế và yêu cầu chống đỡ thực tế;
 
 **CHÚ THÍCH:** Số liệu đầu vào để xác định tải trọng, tác động do gió, động đất, nhiệt độ, độ ẩm, tác động khác được lấy theo quy định của QCVN 02:2009/BXD.
 
-b) \- Đảm bảo ổn định cục bộ, ổn định tổng thể, chống trượt và chống lật;
+b) Đảm bảo ổn định cục bộ, ổn định tổng thể, chống trượt và chống lật;
 
-c) \- Đảm bảo kiểm soát được biến dạng, chuyển dịch (do lún, nghiêng, vồng, võng, xoay, xoắn) theo yêu cầu thiết kế kết cấu của công trình chính (công trình được chống đỡ) và các tiêu chuẩn áp dụng cho thi công, nghiệm thu đối với kết cấu của công trình chính.
+c) Đảm bảo kiểm soát được biến dạng, chuyển dịch (do lún, nghiêng, vồng, võng, xoay, xoắn) theo yêu cầu thiết kế kết cấu của công trình chính (công trình được chống đỡ) và các tiêu chuẩn áp dụng cho thi công, nghiệm thu đối với kết cấu của công trình chính.
 
 **CHÚ THÍCH:** Đối với KCCĐT dùng để đỡ các máy, thiết bị thi công thì các yêu cầu về biến dạng, chuyển dịch lấy theo chỉ dẫn của nhà sản xuất hoặc tiêu chuẩn áp dụng có liên quan.
 
 Hồ sơ thiết kế KCCĐT phải bao gồm các nội dung:
 
-a) \- Các quy định về sử dụng vật liệu, sản phẩm chế tạo sẵn (nếu có);
+a) Các quy định về sử dụng vật liệu, sản phẩm chế tạo sẵn (nếu có);
 
-b) \- Bản vẽ thi công nền, móng đỡ; các chi tiết đỡ, chi tiết neo hoặc liên kết vào công trình chính;
+b) Bản vẽ thi công nền, móng đỡ; các chi tiết đỡ, chi tiết neo hoặc liên kết vào công trình chính;
 
-c) \- Bản vẽ và yêu cầu chế tạo;
+c) Bản vẽ và yêu cầu chế tạo;
 
-d) \- Bản vẽ thi công, lắp dựng, tháo dỡ;
+d) Bản vẽ thi công, lắp dựng, tháo dỡ;
 
-đ) \- Thuyết minh tính toán thiết kế (tải trọng, tác động, thiết kế cấu kiện, thiết kế liên kết và các nội dung liên quan đến KNCL và đảm bảo ổn định của KCCĐT);
+đ) Thuyết minh tính toán thiết kế (tải trọng, tác động, thiết kế cấu kiện, thiết kế liên kết và các nội dung liên quan đến KNCL và đảm bảo ổn định của KCCĐT);
 
-e) \- Chỉ dẫn kỹ thuật cho tất cả các công việc thực hiện trong các giai đoạn: Sản xuất, chế tạo; thi công lắp dựng; kiểm tra, thí nghiệm, thử tải (nếu quy định tại 2.3.5); nghiệm thu trước khi sử dụng; quan trắc, sử dụng (kiểm tra định kỳ để kiểm soát, đảm bảo chống đỡ an toàn và xử lý các tình huống sự cố), bảo trì, tháo dỡ, lưu kho;
+e) Chỉ dẫn kỹ thuật cho tất cả các công việc thực hiện trong các giai đoạn: Sản xuất, chế tạo; thi công lắp dựng; kiểm tra, thí nghiệm, thử tải (nếu quy định tại 2.3.5); nghiệm thu trước khi sử dụng; quan trắc, sử dụng (kiểm tra định kỳ để kiểm soát, đảm bảo chống đỡ an toàn và xử lý các tình huống sự cố), bảo trì, tháo dỡ, lưu kho;
 
-g) \- Các tài liệu khác (nếu có).
+g) Các tài liệu khác (nếu có).
 
 Đối với các loại KCCĐT sau đây, nhà thầu có thể tự thực hiện thiết kế nếu có kinh nghiệm thực hiện các công việc tương tự hoặc lựa chọn tổ chức, cá nhân thiết kế kết cấu phù hợp:
 
-a) \- Cao từ 9 m trở lên;
+a) Cao từ 9 m trở lên;
 
-b) \- Kết cấu chống đỡ có từ 3 tầng hoặc 3 lớp trở lên;
+b) Kết cấu chống đỡ có từ 3 tầng hoặc 3 lớp trở lên;
 
-c) \- Kết cấu đỡ dạng dầm hoặc dàn công xôn có chiều dài từ 3 m trở lên;
+c) Kết cấu đỡ dạng dầm hoặc dàn công xôn có chiều dài từ 3 m trở lên;
 
-d) \- Sử dụng để chống đỡ sàn bê tông có chiều dày từ 300 mm trở lên hoặc dầm bê tông có diện tích mặt cắt ngang từ 0,5 $m^{2}$ trở lên hoặc các sàn có tải trọng tương đương;
+d) Sử dụng để chống đỡ sàn bê tông có chiều dày từ 300 mm trở lên hoặc dầm bê tông có diện tích mặt cắt ngang từ 0,5 $m^{2}$ trở lên hoặc các sàn có tải trọng tương đương;
 
-đ) \- Sử dụng để đỡ các giàn giáo nêu tại 2.2.1.4;
+đ) Sử dụng để đỡ các giàn giáo nêu tại 2.2.1.4;
 
-e) \- Sử dụng để chống đỡ hố đào (đất đá) có độ sâu từ 2,0 m trở lên;
+e) Sử dụng để chống đỡ hố đào (đất đá) có độ sâu từ 2,0 m trở lên;
 
-g) \- Sử dụng để chống đỡ khi thi công công trình ngầm, đường hầm;
+g) Sử dụng để chống đỡ khi thi công công trình ngầm, đường hầm;
 
-h) \- Sử dụng để chống đỡ, neo giữ phục vụ: Đào, đắp đất đá; thi công xây dựng mới; cải tạo, sửa chữa, nâng cấp, mở rộng, bảo trì; phá hủy, phá dỡ đối với các công trình có cấp công trình từ Cấp III trở lên;
+h) Sử dụng để chống đỡ, neo giữ phục vụ: Đào, đắp đất đá; thi công xây dựng mới; cải tạo, sửa chữa, nâng cấp, mở rộng, bảo trì; phá hủy, phá dỡ đối với các công trình có cấp công trình từ Cấp III trở lên;
 
 **CHÚ THÍCH:** Cấp công trình được xác định trên cơ sở loại kết cấu theo Thông tư do Bộ Xây dựng ban hành quy định về phân cấp công trình xây dựng và hướng dẫn áp dụng trong quản lý hoạt động đầu tư xây dựng.
 
-i) \- Sử dụng để đỡ, chống đỡ, neo giữ các máy, thiết bị thi công thuộc loại có yêu cầu nghiêm ngặt về ATVSLĐ quy định tại điểm c của 2.1.1.5.
+i) Sử dụng để đỡ, chống đỡ, neo giữ các máy, thiết bị thi công thuộc loại có yêu cầu nghiêm ngặt về ATVSLĐ quy định tại điểm c của 2.1.1.5.
 
 **CHÚ THÍCH:** Để giảm thiểu nguy cơ sự cố (công trình, máy, thiết bị thi công), đối với các loại KCCĐT nêu trên, chủ đầu tư xem xét, quyết định việc kiểm tra thiết kế KCCĐT bởi tổ chức hoặc cá nhân độc lập trước khi chấp thuận biện pháp thi công.
 
@@ -1141,21 +1145,21 @@ Thử nghiệm, kiểm định an toàn
 
 Trong các trường hợp sau đây, KCCĐT và cấu kiện, bộ phận của chúng phải được thực hiện thử nghiệm (khả năng chịu tải, biến dạng, chuyển dịch, ổn định) để đánh giá về khả năng đáp ứng các yêu cầu của thiết kế trước khi sử dụng:
 
-a) \- Yêu cầu về công việc thử nghiệm quy định trong hồ sơ thiết kế;
+a) Yêu cầu về công việc thử nghiệm quy định trong hồ sơ thiết kế;
 
-b) \- Thiết kế có sử dụng vật liệu phi kim loại, phi tiêu chuẩn quy định tại 2.3.1.4;
+b) Thiết kế có sử dụng vật liệu phi kim loại, phi tiêu chuẩn quy định tại 2.3.1.4;
 
-c) \- Thiết kế có sử dụng thép, kim loại có độ dày nhỏ hơn 4 mm;
+c) Thiết kế có sử dụng thép, kim loại có độ dày nhỏ hơn 4 mm;
 
-d) \- Sử dụng để treo, đỡ (dạng công xôn) các tải trọng;
+d) Sử dụng để treo, đỡ (dạng công xôn) các tải trọng;
 
-đ) \- Sử dụng để neo giữ (ví dụ: neo đất, thanh neo) chịu tải từ 50 kN trở lên;
+đ) Sử dụng để neo giữ (ví dụ: neo đất, thanh neo) chịu tải từ 50 kN trở lên;
 
-e) \- Cột chống, thanh chống độc lập chịu tải từ 100 kN trở lên hoặc có độ mảnh lớn (gần với độ mảnh cho phép lớn nhất quy định trong tiêu chuẩn áp dụng để thiết kế chúng);
+e) Cột chống, thanh chống độc lập chịu tải từ 100 kN trở lên hoặc có độ mảnh lớn (gần với độ mảnh cho phép lớn nhất quy định trong tiêu chuẩn áp dụng để thiết kế chúng);
 
-g) \- Giàn đỡ, dầm đỡ có nhịp từ 15 m trở lên; giàn hoặc dầm dạng công xôn có chiều dài từ 4,5 m trở lên;
+g) Giàn đỡ, dầm đỡ có nhịp từ 15 m trở lên; giàn hoặc dầm dạng công xôn có chiều dài từ 4,5 m trở lên;
 
-h) \- Các KCCĐT là các hệ thống hoặc thiết bị cơ khí chuyên dụng được dùng để chống đỡ, treo hoặc neo giữ khác (không bao gồm các máy, thiết bị thi công nêu tại các mục khác của quy chuẩn này) theo quy định hoặc yêu cầu của cơ quan thẩm quyền.
+h) Các KCCĐT là các hệ thống hoặc thiết bị cơ khí chuyên dụng được dùng để chống đỡ, treo hoặc neo giữ khác (không bao gồm các máy, thiết bị thi công nêu tại các mục khác của quy chuẩn này) theo quy định hoặc yêu cầu của cơ quan thẩm quyền.
 
 Các KCCĐT và (hoặc) cấu kiện, bộ phận của chúng thuộc danh mục các máy, thiết bị, vật tư có yêu cầu nghiêm ngặt về ATVSLĐ quy định tại điểm c của 2.1.1.5 phải thực hiện kiểm định an toàn theo quy định của cơ quan có thẩm quyền.
 
@@ -1169,11 +1173,11 @@ Kiểm tra, giám sát, sử dụng và bảo trì
 
 KCCĐT phải được kiểm tra và ghi lại kết quả kiểm tra bằng văn bản (có thể có hình ảnh) bởi người có thẩm quyền tại các thời điểm sau đây:
 
-a) \- Trước khi chúng được đưa vào sử dụng;
+a) Trước khi chúng được đưa vào sử dụng;
 
 **CHÚ THÍCH:** Các loại KCCĐT có yêu cầu phải thử nghiệm, kiểm định an toàn quy định tại 2.3.5.
 
-b) \- Trong quá trình sử dụng theo các thời điểm quy định trong hồ sơ thiết kế hoặc tiêu chuẩn áp dụng nhưng không lớn hơn các “khoảng thời gian định kỳ tối thiểu” áp dụng cho các loại KCCĐT như sau:
+b) Trong quá trình sử dụng theo các thời điểm quy định trong hồ sơ thiết kế hoặc tiêu chuẩn áp dụng nhưng không lớn hơn các “khoảng thời gian định kỳ tối thiểu” áp dụng cho các loại KCCĐT như sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- 6 giờ đối với các loại KCCĐT bằng gỗ và các vật liệu phi kim loại khác, KCCĐT có sử dụng các thiết bị cơ khí hỗ trợ (ví dụ: kích thủy lực), KCCĐT đặt trên nền đất hoặc kết cấu không đảm bảo tin cậy, KCCĐT sử dụng để chống đỡ hoặc để thi công đào đất cho các công trình ngầm, đường hầm;
 
@@ -1181,17 +1185,17 @@ b) \- Trong quá trình sử dụng theo các thời điểm quy định trong h
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- 48 giờ đối với các trường hợp khác.
 
-c) \- Bị thay đổi, hư hỏng trong quá trình sử dụng hoặc do bị các tác động của thiên tai.
+c) Bị thay đổi, hư hỏng trong quá trình sử dụng hoặc do bị các tác động của thiên tai.
 
 **CHÚ THÍCH:** Người có thẩm quyền là một trong các nhân sự sau đây của nhà thầu: Người quản lý thi công phần kết cấu và quản lý ATVSLĐ, được đào tạo về công việc ĐBAT đối với KCCĐT.
 
 Trước khi sử dụng KCCĐT phải được kiểm tra theo quy định tại 2.3.6.1. Kết quả kiểm tra phải được lập bằng văn bản để đảm bảo rằng:
 
-a) \- KCCĐT đã được thi công, lắp dựng, nghiệm thu và thử nghiệm (theo 2.3.5.1) hoặc kiểm định an toàn (theo 2.3.5.2) theo đúng yêu cầu của hồ sơ thiết kế KCCĐT, các quy định về quản lý chất lượng thi công xây dựng công trình theo quy định của pháp luật về xây dựng và các quy định về kiểm định an toàn của cơ quan có thẩm quyền;
+a) KCCĐT đã được thi công, lắp dựng, nghiệm thu và thử nghiệm (theo 2.3.5.1) hoặc kiểm định an toàn (theo 2.3.5.2) theo đúng yêu cầu của hồ sơ thiết kế KCCĐT, các quy định về quản lý chất lượng thi công xây dựng công trình theo quy định của pháp luật về xây dựng và các quy định về kiểm định an toàn của cơ quan có thẩm quyền;
 
-b) \- KCCĐT sẽ được sử dụng đúng theo mục đích chống đỡ và đối tượng được chống đỡ theo thiết kế;
+b) KCCĐT sẽ được sử dụng đúng theo mục đích chống đỡ và đối tượng được chống đỡ theo thiết kế;
 
-c) \- Đã có đầy đủ các biện pháp ĐBAT, phòng ngừa tai nạn, xử lý sự cố.
+c) Đã có đầy đủ các biện pháp ĐBAT, phòng ngừa tai nạn, xử lý sự cố.
 
 Không được phép điều chỉnh, thay đổi về thiết kế và quy trình thi công lắp dựng, tháo dỡ của KCCĐT so với hồ sơ thiết kế mà không có sự kiểm tra, giám sát, chấp thuận của người có thẩm quyền (xem 2.3.6.1) và tổ chức hoặc cá nhân đã thiết kế chúng.
 
@@ -1201,9 +1205,9 @@ Việc chất tải lên KCCĐT phải được thực hiện theo yêu cầu c�
 
 Trong quá trình sử dụng KCCĐT:
 
-a) \- Phải thường xuyên quan trắc, kiểm tra, giám sát để đảm bảo KCCĐT không bị quá tải, các chuyển dịch, biến dạng và các thông số kiểm soát an toàn thỏa mãn các yêu cầu của thiết kế hoặc không bị sử dụng sai mục đích;
+a) Phải thường xuyên quan trắc, kiểm tra, giám sát để đảm bảo KCCĐT không bị quá tải, các chuyển dịch, biến dạng và các thông số kiểm soát an toàn thỏa mãn các yêu cầu của thiết kế hoặc không bị sử dụng sai mục đích;
 
-b) \- KCCĐT phải được duy trì trong điều kiện tốt, phù hợp với các quy định nêu trong chỉ dẫn kỹ thuật của thiết kế; các bộ phận, cấu kiện, thiết bị cơ khí (nếu có trong KCCĐT) phải được đảm bảo là không có bộ phận nào bị thay thế trong quá trình sử dụng mà chưa được chấp thuận của tổ chức hoặc cá nhân đã thiết kế chúng và chỉ huy trưởng công trường.
+b) KCCĐT phải được duy trì trong điều kiện tốt, phù hợp với các quy định nêu trong chỉ dẫn kỹ thuật của thiết kế; các bộ phận, cấu kiện, thiết bị cơ khí (nếu có trong KCCĐT) phải được đảm bảo là không có bộ phận nào bị thay thế trong quá trình sử dụng mà chưa được chấp thuận của tổ chức hoặc cá nhân đã thiết kế chúng và chỉ huy trưởng công trường.
 
 Không sử dụng KCCĐT làm nơi lưu trữ vật liệu hoặc để, đặt các máy, thiết bị thi công, ngoại trừ trường hợp chúng được sử dụng ngay và kết cấu ĐBAT (theo quy định của hồ sơ thiết kế hoặc được tổ chức, cá nhân đã thiết kế chúng chấp thuận) và được chỉ huy trưởng công trường chấp thuận.
 
@@ -1227,19 +1231,19 @@ Thiết bị nâng và phụ kiện nâng phải tuân thủ các quy định t�
 
 Người sử dụng lao động phải tổ chức lập và thực hiện theo kế hoạch để đảm bảo các thiết bị nâng, phụ kiện nâng được lựa chọn, lắp đặt, kiểm tra, thử nghiệm (thử tải), kiểm định, bảo dưỡng, vận hành, tháo dỡ theo các yêu cầu sau:
 
-a) \- Phòng ngừa bất kỳ tai nạn nào có thể xảy ra;
+a) Phòng ngừa bất kỳ tai nạn nào có thể xảy ra;
 
-b) \- Phù hợp với các yêu cầu về quản lý, sử dụng đối với máy, thiết bị, vật tư theo quy định của pháp luật về ATVSLĐ, QCVN 7:2012/BLĐTBXH, các QCVN khác có liên quan và chỉ dẫn của nhà sản xuất.
+b) Phù hợp với các yêu cầu về quản lý, sử dụng đối với máy, thiết bị, vật tư theo quy định của pháp luật về ATVSLĐ, QCVN 7:2012/BLĐTBXH, các QCVN khác có liên quan và chỉ dẫn của nhà sản xuất.
 
 Thiết bị nâng, phụ kiện nâng phải được thiết kế, chế tạo từ vật liệu đảm bảo chất lượng, có đủ độ bền và đáp ứng mục đích sử dụng của chúng.
 
 Hồ sơ kỹ thuật của thiết bị nâng (kể cả bộ phận của nó), phụ kiện nâng phải quy định rõ các thông số sau:
 
-a) \- Tải trọng làm việc an toàn lớn nhất;
+a) Tải trọng làm việc an toàn lớn nhất;
 
-b) \- Tải trọng làm việc an toàn lớn nhất tương ứng với các bán kính nâng (tầm với) khác nhau đối với thiết bị nâng có bán kính nâng thay đổi được;
+b) Tải trọng làm việc an toàn lớn nhất tương ứng với các bán kính nâng (tầm với) khác nhau đối với thiết bị nâng có bán kính nâng thay đổi được;
 
-c) \- Điều kiện sử dụng thiết bị tương ứng với tải trọng làm việc an toàn lớn nhất nêu tại điểm a, điểm b của mục này.
+c) Điều kiện sử dụng thiết bị tương ứng với tải trọng làm việc an toàn lớn nhất nêu tại điểm a, điểm b của mục này.
 
 Các thiết bị nâng, phụ kiện nâng chỉ quy định về thông số tại điểm a của 2.4.1.4, phải được đánh dấu (hoặc ghi, dán thông tin) rõ ràng tại vị trí dễ quan sát về giá trị của tải trọng làm việc an toàn lớn nhất.
 
@@ -1251,17 +1255,17 @@ Lắp đặt thiết bị nâng
 
 Thiết bị nâng cố định được lắp đặt phải đáp ứng các yêu cầu sau:
 
-a) \- Không bị dịch chuyển vị trí do tác động của vật nâng, do rung động hoặc các ảnh hưởng khác;
+a) Không bị dịch chuyển vị trí do tác động của vật nâng, do rung động hoặc các ảnh hưởng khác;
 
-b) \- Người vận hành không bị ở trong tình trạng (hoặc vị trí) nguy hiểm do vật nâng, cáp hoặc tang cuốn cáp;
+b) Người vận hành không bị ở trong tình trạng (hoặc vị trí) nguy hiểm do vật nâng, cáp hoặc tang cuốn cáp;
 
-c) \- Người vận hành có thể quan sát được toàn bộ khu vực hoạt động của thiết bị nâng và khu vực lân cận hoặc có thể liên lạc được với các vị trí nhận hoặc dỡ tải bằng điện thoại, bằng tín hiệu hoặc bằng các phương pháp liên lạc phù hợp khác.
+c) Người vận hành có thể quan sát được toàn bộ khu vực hoạt động của thiết bị nâng và khu vực lân cận hoặc có thể liên lạc được với các vị trí nhận hoặc dỡ tải bằng điện thoại, bằng tín hiệu hoặc bằng các phương pháp liên lạc phù hợp khác.
 
 Khoảng cách thông thủy tối thiểu giữa phần chuyển động của thiết bị nâng hoặc vật nâng được quy định như sau:
 
-a) \- Đối với các vật cố định ở không gian xung quanh (như tường, cột): 70 cm;
+a) Đối với các vật cố định ở không gian xung quanh (như tường, cột): 70 cm;
 
-b) \- Đối với đường dây dẫn điện: Theo quy định của QCVN 01:2020/BCT.
+b) Đối với đường dây dẫn điện: Theo quy định của QCVN 01:2020/BCT.
 
 Phải kiểm tra, tính toán KNCL và ổn định của thiết bị nâng với tải trọng gió tại khu vực lắp đặt thiết bị.
 
@@ -1273,29 +1277,29 @@ Kiểm tra, thử nghiệm và kiểm định an toàn
 
 Thiết bị nâng, phụ kiện nâng phải được kiểm tra, thử nghiệm hoặc kiểm định an toàn (đối tượng phải kiểm định xem 2.4.1.9.3) vào các thời điểm sau:
 
-a) \- Trước khi đưa vào sử dụng lần đầu;
+a) Trước khi đưa vào sử dụng lần đầu;
 
-b) \- Sau khi lắp đặt trên công trường;
+b) Sau khi lắp đặt trên công trường;
 
-c) \- Định kỳ trong quá trình sử dụng (nếu có quy định của cơ quan có thẩm quyền hoặc của nhà sản xuất);
+c) Định kỳ trong quá trình sử dụng (nếu có quy định của cơ quan có thẩm quyền hoặc của nhà sản xuất);
 
-d) \- Sau khi sửa chữa;
+d) Sau khi sửa chữa;
 
-đ) \- Thay đổi về cấu trúc hoặc vị trí của thiết bị.
+đ) Thay đổi về cấu trúc hoặc vị trí của thiết bị.
 
 Đối với các thiết bị nâng, phụ kiện nâng không thuộc loại có yêu cầu nghiêm ngặt về ATVSLĐ nêu tại điểm c của 2.1.1.5, công việc kiểm tra, thử nghiệm an toàn phải thực hiện theo các quy định sau:
 
-a) \- Tải trọng thử và các yêu cầu khác theo chỉ dẫn của nhà sản xuất hoặc quy định của cơ quan có thẩm quyền (nếu có);
+a) Tải trọng thử và các yêu cầu khác theo chỉ dẫn của nhà sản xuất hoặc quy định của cơ quan có thẩm quyền (nếu có);
 
-b) \- Do người được giao nhiệm vụ vận hành hoặc cá nhân có đủ điều kiện hoạt động kiểm định an toàn theo quy định thực hiện dưới sự chứng kiến và giám sát bởi người quản lý máy, thiết bị thi công (hoặc quản lý an toàn) của nhà thầu và người giám sát xây dựng của chủ đầu tư (hoặc tổng thầu EPC).
+b) Do người được giao nhiệm vụ vận hành hoặc cá nhân có đủ điều kiện hoạt động kiểm định an toàn theo quy định thực hiện dưới sự chứng kiến và giám sát bởi người quản lý máy, thiết bị thi công (hoặc quản lý an toàn) của nhà thầu và người giám sát xây dựng của chủ đầu tư (hoặc tổng thầu EPC).
 
 Đối với các loại thiết bị nâng và phụ kiện nâng thuộc loại có yêu cầu nghiêm ngặt về ATVSLĐ nêu tại điểm c của 2.1.1.5, công việc kiểm định an toàn phải:
 
-a) \- Tuân thủ đúng nội dung quy định trong quy trình kiểm định do cơ quan có thẩm quyền ban hành;
+a) Tuân thủ đúng nội dung quy định trong quy trình kiểm định do cơ quan có thẩm quyền ban hành;
 
-b) \- Được thực hiện bởi tổ chức có đủ điều kiện hoạt động kiểm định kỹ thuật an toàn lao động theo quy định của pháp luật;
+b) Được thực hiện bởi tổ chức có đủ điều kiện hoạt động kiểm định kỹ thuật an toàn lao động theo quy định của pháp luật;
 
-c) \- Được thực hiện dưới sự chứng kiến, giám sát bởi người quản lý máy, thiết bị thi công (hoặc quản lý an toàn) của nhà thầu và người giám sát xây dựng của chủ đầu tư (hoặc tổng thầu EPC).
+c) Được thực hiện dưới sự chứng kiến, giám sát bởi người quản lý máy, thiết bị thi công (hoặc quản lý an toàn) của nhà thầu và người giám sát xây dựng của chủ đầu tư (hoặc tổng thầu EPC).
 
 Kết quả kiểm tra, thử nghiệm hoặc kiểm định thiết bị nâng, phụ kiện nâng phải được lập thành biên bản theo mẫu quy định do cơ quan có thẩm quyền ban hành. Các tài liệu này phải được lập, lưu trữ như một phần hồ sơ của công trình và phải xuất trình khi có yêu cầu của các cơ quan có thẩm quyền, chủ đầu tư, người vận hành hoặc đại diện của họ.
 
@@ -1303,25 +1307,25 @@ Hệ thống (thiết bị) điều khiển và buồng điều khiển
 
 Hệ thống (thiết bị) điều khiển của thiết bị nâng phải:
 
-a) \- Được thiết kế và chế tạo phù hợp với nguyên tắc ec-gô-nô-my;
+a) Được thiết kế và chế tạo phù hợp với nguyên tắc ec-gô-nô-my;
 
-b) \- Bố trí thuận tiện cho người sử dụng, vận hành chỗ ngồi đủ rộng để điều khiển và không bị giới hạn tầm nhìn;
+b) Bố trí thuận tiện cho người sử dụng, vận hành chỗ ngồi đủ rộng để điều khiển và không bị giới hạn tầm nhìn;
 
-c) \- Được trang bị (tại những nơi, vị trí cần thiết) các thiết bị khóa hành trình hoặc khóa dịch chuyển phù hợp để ngăn ngừa các dịch chuyển hoặc thay đổi vị trí ngoài dự kiến;
+c) Được trang bị (tại những nơi, vị trí cần thiết) các thiết bị khóa hành trình hoặc khóa dịch chuyển phù hợp để ngăn ngừa các dịch chuyển hoặc thay đổi vị trí ngoài dự kiến;
 
-d) \- Đặt ở những vị trí không bị nguy hiểm do đường di chuyển của vật nâng;
+d) Đặt ở những vị trí không bị nguy hiểm do đường di chuyển của vật nâng;
 
-đ) \- Có đủ các tài liệu hướng dẫn, trang bị các bảng chỉ dẫn cụ thể, rõ ràng về mục đích và phương pháp vận hành.
+đ) Có đủ các tài liệu hướng dẫn, trang bị các bảng chỉ dẫn cụ thể, rõ ràng về mục đích và phương pháp vận hành.
 
 Các thiết bị nâng phải được lắp đặt thiết bị hạn chế tốc độ và thiết bị chống rơi khi mất nguồn năng lượng vận hành (ví dụ: mất điện).
 
 Người vận hành các thiết bị nâng ngoài trời phải được cung cấp, trang bị:
 
-a) \- Buồng điều khiển (ca bin) an toàn, chịu được các tác động bất lợi của thời tiết và được thiết kế, chế tạo phù hợp với nguyên tắc ec-gô-nô-my;
+a) Buồng điều khiển (ca bin) an toàn, chịu được các tác động bất lợi của thời tiết và được thiết kế, chế tạo phù hợp với nguyên tắc ec-gô-nô-my;
 
-b) \- Tầm nhìn rõ, không bị giới hạn về khu vực hoạt động nâng, hạ;
+b) Tầm nhìn rõ, không bị giới hạn về khu vực hoạt động nâng, hạ;
 
-c) \- Đường tiếp cận an toàn để vào và ra khỏi ca bin.
+c) Đường tiếp cận an toàn để vào và ra khỏi ca bin.
 
 Vận hành
 
@@ -1359,11 +1363,11 @@ Chiều cao của rào chắn (trừ lối ra vào) phải đủ để ngăn ng�
 
 Cửa ra vào vận thăng phải đáp ứng các yêu cầu sau:
 
-a) \- Phải có dạng lưới hoặc tấm có lỗ để có thể nhìn xuyên qua;
+a) Phải có dạng lưới hoặc tấm có lỗ để có thể nhìn xuyên qua;
 
-b) \- Cao tối thiểu 2,0 m, ngoại trừ những chỗ không thể thực hiện được;
+b) Cao tối thiểu 2,0 m, ngoại trừ những chỗ không thể thực hiện được;
 
-c) \- Khi đóng phải đảm bảo ngăn cản được việc tiếp cận vào bàn nâng của vận thăng và bất kỳ phần chuyển động nào của vận thăng.
+c) Khi đóng phải đảm bảo ngăn cản được việc tiếp cận vào bàn nâng của vận thăng và bất kỳ phần chuyển động nào của vận thăng.
 
 Thanh dẫn hướng cho bàn nâng của vận thăng phải đủ khả năng chịu uốn và không bị oằn khi thanh hãm an toàn bị kẹt.
 
@@ -1401,7 +1405,7 @@ Tại các điểm dừng (điểm chất và dỡ, hạ tải) của vận thă
 
 Các bảng thông tin dưới đây phải được treo ở những vị trí dễ nhìn với chữ, ký hiệu dễ đọc:
 
-a) \- Trên các loại vận thăng:
+a) Trên các loại vận thăng:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trên cabin hoặc bàn nâng: Đơn vị tải trọng bằng kg hoặc đơn vị tải trọng phù hợp khác và tổng tải trọng được phép để, đặt trên sàn (tải trọng làm việc an toàn lớn nhất);
 
@@ -1409,9 +1413,9 @@ a) \- Trên các loại vận thăng:
 
 &nbsp;&nbsp;\- Trên động cơ vận thăng: Đơn vị tải trọng nâng bằng kg hoặc đơn vị tải trọng phù hợp khác và tải trọng được phép nâng, hạ (tải trọng làm việc an toàn lớn nhất).
 
-b) \- Trên vận thăng chỉ dùng để vận chuyển người: Số người lớn nhất và tổng tải trọng được mang tại một thời điểm (tải trọng làm việc an toàn lớn nhất);
+b) Trên vận thăng chỉ dùng để vận chuyển người: Số người lớn nhất và tổng tải trọng được mang tại một thời điểm (tải trọng làm việc an toàn lớn nhất);
 
-c) \- Trên vận thăng chỉ dùng để chở hàng: Những nơi tiếp cận vận thăng và bàn nâng (sàn công tác) phải ghi rõ “Cấm sử dụng để vận chuyển người”.
+c) Trên vận thăng chỉ dùng để chở hàng: Những nơi tiếp cận vận thăng và bàn nâng (sàn công tác) phải ghi rõ “Cấm sử dụng để vận chuyển người”.
 
 Vận thăng sử dụng để vận chuyển người phải có lồng thăng được cấu tạo và lắp đặt để bảo vệ người chống vật rơi và ngã ra ngoài lồng.
 
@@ -1433,9 +1437,9 @@ Cần trục Derrick sử dụng điện phải được nối đất an toàn t
 
 Đối với cần trục Derrick đặt trên các bánh xe:
 
-a) \- Phải sử dụng các thanh cứng để duy trì khoảng cách chính xác giữa các bánh xe;
+a) Phải sử dụng các thanh cứng để duy trì khoảng cách chính xác giữa các bánh xe;
 
-b) \- Phải có hệ thanh chống (giằng giữ) để chống rơi khi bánh xe bị vỡ hoặc khi cần trục bị trật (trượt) khỏi vị trí.
+b) Phải có hệ thanh chống (giằng giữ) để chống rơi khi bánh xe bị vỡ hoặc khi cần trục bị trật (trượt) khỏi vị trí.
 
 Không được phép thay đổi chiều dài cần nâng của cần trục Derrick nếu không được nhà sản xuất hoặc nhà cung cấp chấp thuận bằng văn bản.
 
@@ -1461,11 +1465,11 @@ Cột, hệ cột, tháp treo pa lăng
 
 Cột, hệ cột, tháp treo pa lăng (sau đây viết gọn là cột nâng) phải:
 
-a) \- Thẳng;
+a) Thẳng;
 
-b) \- Được thiết kế, chế tạo từ thép hoặc thanh gỗ không có khuyết tật; đảm bảo chịu được tải sẽ nâng;
+b) Được thiết kế, chế tạo từ thép hoặc thanh gỗ không có khuyết tật; đảm bảo chịu được tải sẽ nâng;
 
-c) \- Được lắp dựng thẳng đứng hoặc hơi nghiêng về phía vật nâng và phải được neo, giữ chắc chắn.
+c) Được lắp dựng thẳng đứng hoặc hơi nghiêng về phía vật nâng và phải được neo, giữ chắc chắn.
 
 Nếu cột nâng là cột ghép từ nhiều đoạn thì các đoạn ghép và liên kết nối phải được làm bằng vật liệu đảm bảo tin cậy, đủ KNCL.
 
@@ -1495,9 +1499,9 @@ Cần trục tháp phải được bố trí ở những khu vực thoáng, đ�
 
 Trường hợp nhiều cần trục tháp có nguy cơ va chạm lẫn nhau khi cùng hoạt động thì trước khi vận hành các cần trục phải:
 
-a) \- Thiết lập phương thức liên lạc trực tiếp giữa các cần trục tháp;
+a) Thiết lập phương thức liên lạc trực tiếp giữa các cần trục tháp;
 
-b) \- Có hệ thống cảnh báo trong ca bin của từng cần trục để những người vận hành có thể thông báo cho nhau về các yếu tố nguy hiểm có thể xảy ra.
+b) Có hệ thống cảnh báo trong ca bin của từng cần trục để những người vận hành có thể thông báo cho nhau về các yếu tố nguy hiểm có thể xảy ra.
 
 Biện pháp, trình tự lắp đặt và tháo dỡ cần trục tháp phải được thực hiện theo chỉ dẫn của nhà sản xuất. Cần trục tháp phải được kiểm định an toàn theo quy định trước khi đưa vào sử dụng.
 
@@ -1527,19 +1531,19 @@ Quy định chung
 
 Khi sử dụng máy, thiết bị thi công để vận chuyển, đào đất đá, vật liệu và làm đường, biện pháp ĐBAT phải bao gồm cả các nội dung sau:
 
-a) \- ĐBAT điện khi máy, thiết bị thi công di chuyển, hoạt động trong phạm vi nguy hiểm gần đường dây dẫn điện;
+a) ĐBAT điện khi máy, thiết bị thi công di chuyển, hoạt động trong phạm vi nguy hiểm gần đường dây dẫn điện;
 
 **CHÚ THÍCH:** Việc ĐBAT điện phải thực hiện theo quy định của QCVN 01:2020/BCT và các quy định kỹ thuật khác có liên quan.
 
-b) \- Các biện pháp để máy, thiết bị thi công không bị đổ, lật tại các khu vực có hố đào, chênh lệch độ cao hoặc có nước.
+b) Các biện pháp để máy, thiết bị thi công không bị đổ, lật tại các khu vực có hố đào, chênh lệch độ cao hoặc có nước.
 
 Người sử dụng, vận hành máy, thiết bị thi công chỉ được sử dụng, vận hành đúng loại máy, thiết bị thi công đã được đào tạo, huấn luyện và phải tuân thủ các quy định của pháp luật về giao thông, quy trình làm việc do người sử dụng lao động quy định.
 
 Đối với công trường xây dựng có sử dụng các máy, thiết bị thi công:
 
-a) \- Phải có đường ra vào nơi làm việc đảm bảo tiếp cận an toàn và thuận lợi;
+a) Phải có đường ra vào nơi làm việc đảm bảo tiếp cận an toàn và thuận lợi;
 
-b) \- Giao thông trong công trường phải được điều phối và kiểm soát để ĐBAT khi máy, thiết bị thi công di chuyển và vận hành theo quy định tại 2.1.2.
+b) Giao thông trong công trường phải được điều phối và kiểm soát để ĐBAT khi máy, thiết bị thi công di chuyển và vận hành theo quy định tại 2.1.2.
 
 Phải có biển báo hoặc bố trí kiểm soát phù hợp để ĐBAT khi máy, thiết bị thi công di chuyển, vận hành. Phải có các biện pháp ĐBAT riêng cho trường hợp máy, thiết bị thi công đi lùi.
 
@@ -1555,23 +1559,23 @@ Máy, thiết bị thi công không được phép di chuyển trên cầu, cầ
 
 Trên máy, thiết bị thi công phải có bảng thông số chỉ rõ:
 
-a) \- Trọng lượng toàn bộ (khi toàn tải);
+a) Trọng lượng toàn bộ (khi toàn tải);
 
-b) \- Tải trọng trục lớn nhất (tải trọng xuống các bánh xe hoặc điểm đặt xuống nền) và (hoặc) áp lực lớn nhất lên nền đất đối với các máy đào, máy ủi, máy xúc, xe tải chuyên dụng lớn và các máy, thiết bị thi công tương tự khác;
+b) Tải trọng trục lớn nhất (tải trọng xuống các bánh xe hoặc điểm đặt xuống nền) và (hoặc) áp lực lớn nhất lên nền đất đối với các máy đào, máy ủi, máy xúc, xe tải chuyên dụng lớn và các máy, thiết bị thi công tương tự khác;
 
-c) \- Trọng lượng bản thân (khi không có tải).
+c) Trọng lượng bản thân (khi không có tải).
 
 Máy, thiết bị thi công phải được trang bị các bộ phận, thiết bị sau: Thiết bị báo hiệu âm thanh vận hành bằng điện, đèn pha (đèn rọi) cho chuyển động tiến và lùi, phanh điện (hoặc phanh khí nén, thủy lực) và phanh tay, đèn hậu (đèn đuôi), bộ phận giảm thanh (ống tiêu âm của động cơ) và thiết bị báo hiệu chuyển hướng như đèn, còi.
 
 Máy, thiết bị thi công phải có ca bin để người vận hành, điều khiển được bảo vệ an toàn trước các tác động của thời tiết hoặc tai nạn do bị các vật va đập vào hoặc va chạm với máy, thiết bị thi công đang di chuyển khác. Ca bin phải:
 
-a) \- Được thiết kế và chế tạo theo các nguyên tắc ec-gô-nô-my và có khả năng chịu được các điều kiện thời tiết khắc nghiệt;
+a) Được thiết kế và chế tạo theo các nguyên tắc ec-gô-nô-my và có khả năng chịu được các điều kiện thời tiết khắc nghiệt;
 
-b) \- Được bao bọc kín hoàn toàn để chống bụi;
+b) Được bao bọc kín hoàn toàn để chống bụi;
 
-c) \- Đảm bảo cho người vận hành có tầm nhìn rõ ràng và không hạn chế trong khu vực hoạt động;
+c) Đảm bảo cho người vận hành có tầm nhìn rõ ràng và không hạn chế trong khu vực hoạt động;
 
-d) \- Được trang bị thiết bị chỉ báo hướng di chuyển và gương chiếu hậu ở cả hai bên.
+d) Được trang bị thiết bị chỉ báo hướng di chuyển và gương chiếu hậu ở cả hai bên.
 
 Khoảng cách giữa ca bin của các máy đào đất đá với bề mặt đào phải được duy trì ít nhất 1,0 m.
 
@@ -1631,17 +1635,17 @@ Máy xúc, đào được thiết kế để nâng tải với cấu trúc để
 
 Máy xúc, đào được trang bị (hoặc lắp thêm) thiết bị để sử dụng như cẩu tự hành phải:
 
-a) \- Được kiểm tra, thử nghiệm hoặc kiểm định theo quy định về thiết bị nâng nêu tại 2.4 trước khi được phép sử dụng;
+a) Được kiểm tra, thử nghiệm hoặc kiểm định theo quy định về thiết bị nâng nêu tại 2.4 trước khi được phép sử dụng;
 
-b) \- Có thiết bị tự động (hoặc bảng hiển thị) báo về tải trọng nâng làm việc an toàn;
+b) Có thiết bị tự động (hoặc bảng hiển thị) báo về tải trọng nâng làm việc an toàn;
 
-c) \- Các thiết bị lắp thêm (nếu có) phải tương thích với các thiết bị hiện có trên máy và đảm bảo làm việc an toàn.
+c) Các thiết bị lắp thêm (nếu có) phải tương thích với các thiết bị hiện có trên máy và đảm bảo làm việc an toàn.
 
 Máy xúc, đào sử dụng động cơ đốt trong phải:
 
-a) \- Nối đất hoặc bảo vệ chống tĩnh điện;
+a) Nối đất hoặc bảo vệ chống tĩnh điện;
 
-b) \- Được trang bị bình chữa cháy.
+b) Được trang bị bình chữa cháy.
 
 Máy xúc, đào sử dụng động cơ điện
 
@@ -1659,9 +1663,9 @@ Phải ngăn ngừa gầu xúc hoặc gầu ngoạm của máy xúc, đào bị 
 
 Trước khi rời khỏi máy xúc, đào, người sử dụng, vận hành phải:
 
-a) \- Nhả ly hợp chính;
+a) Nhả ly hợp chính;
 
-b) \- Hạ gầu xúc hoặc gầu ngoạm xuống đất.
+b) Hạ gầu xúc hoặc gầu ngoạm xuống đất.
 
 Gầu của máy xúc, đào phải được chống đỡ ngăn dịch chuyển khi chúng đang được sửa chữa hoặc thay răng gầu.
 
@@ -1677,11 +1681,11 @@ Máy ủi
 
 Trước khi rời khỏi máy ủi, người vận hành phải:
 
-a) \- Cài phanh;
+a) Cài phanh;
 
-b) \- Hạ thấp bàn ủi, bàn (lưỡi) cào;
+b) Hạ thấp bàn ủi, bàn (lưỡi) cào;
 
-c) \- Cài số về không.
+c) Cài số về không.
 
 Khi không hoạt động, máy ủi phải đỗ trên bề mặt, mặt đất bằng phẳng.
 
@@ -1709,9 +1713,9 @@ Máy phun phải có tấm chắn chống cháy với một lỗ mở để quan
 
 Để tránh nguy cơ cháy do tạo bọt:
 
-a) \- Thùng (nồi) nấu bitum phải có thiết bị để ngăn bọt tiếp xúc với khoang (buồng) đốt; hoặc
+a) Thùng (nồi) nấu bitum phải có thiết bị để ngăn bọt tiếp xúc với khoang (buồng) đốt; hoặc
 
-b) \- Chỉ sử dụng các sản phẩm không tạo bọt.
+b) Chỉ sử dụng các sản phẩm không tạo bọt.
 
 Khi các trạm trộn nhựa đường, bê tông nhựa đang hoạt động trên (hoặc sát) các đường giao thông, phải thiết lập hệ thống kiểm soát và điều phối an toàn giao thông và người lao động bắt buộc phải mặc áo phản quang.
 
@@ -1725,9 +1729,9 @@ Không sử dụng lửa trần cho mục đích làm nóng phụ gia làm loãn
 
 Nếu lửa ở đầu đốt bị tắt:
 
-a) \- Phải cắt ngay nguồn cấp nhiên liệu (để đốt);
+a) Phải cắt ngay nguồn cấp nhiên liệu (để đốt);
 
-b) \- Các ống đốt phải được thông cẩn thận bằng quạt để phòng ngừa hiện tượng cháy ngược.
+b) Các ống đốt phải được thông cẩn thận bằng quạt để phòng ngừa hiện tượng cháy ngược.
 
 Không được mở lỗ kiểm tra trong thùng nấu, nếu áp suất trong thùng cao hơn áp suất không khí bên ngoài.
 
@@ -1743,15 +1747,15 @@ Khi di chuyển xuống dốc, xe lu phải được cài số.
 
 Khi xe lu không được sử dụng:
 
-a) \- Phải cài phanh;
+a) Phải cài phanh;
 
-b) \- Động cơ phải được cài số thấp nhất nếu xe lu hướng mặt lên trên dốc;
+b) Động cơ phải được cài số thấp nhất nếu xe lu hướng mặt lên trên dốc;
 
-c) \- Động cơ phải được cài số lùi nếu xe lu hướng mặt xuống dốc;
+c) Động cơ phải được cài số lùi nếu xe lu hướng mặt xuống dốc;
 
-d) \- Tắt máy (tắt tất cả công tắc điện, điều khiển);
+d) Tắt máy (tắt tất cả công tắc điện, điều khiển);
 
-đ) \- Các bánh xe phải được chèn chặt.
+đ) Các bánh xe phải được chèn chặt.
 
 Thiết bị, dụng cụ cầm tay và các hệ thống máy, thiết bị phục vụ thi công khác
 
@@ -1763,13 +1767,13 @@ Thiết bị, dụng cụ cầm tay và các hệ thống máy, thiết bị ph�
 <a id="muc-2-6-1-1"></a>
 ### 2.6.1.1  Thiết bị, dụng cụ cầm tay và các hệ thống máy, thiết bị khác được vận hành (điều khiển) bằng tay hoặc các nguồn năng lượng khác phải tuân thủ các quy định tại 2.1.1.5 và các quy định sau:
 
-a) \- Được sử dụng, bảo trì đúng với chỉ dẫn của nhà sản xuất để ĐBAT cho người sử dụng. Khi muốn sử dụng các thiết bị, dụng cụ, máy khác với mục đích thiết kế ban đầu của chúng thì phải được người có thẩm quyền đánh giá và kết luận rằng việc sử dụng đó là ĐBAT;
+a) Được sử dụng, bảo trì đúng với chỉ dẫn của nhà sản xuất để ĐBAT cho người sử dụng. Khi muốn sử dụng các thiết bị, dụng cụ, máy khác với mục đích thiết kế ban đầu của chúng thì phải được người có thẩm quyền đánh giá và kết luận rằng việc sử dụng đó là ĐBAT;
 
 **CHÚ THÍCH:** Người có thẩm quyền là người quản lý máy, thiết bị thi công, người quản lý an toàn của nhà thầu và (hoặc) đại diện của nhà sản xuất.
 
-b) \- Chỉ được sử dụng, vận hành bởi người lao động được đào tạo về đúng loại thiết bị, dụng cụ mà người sử dụng giao việc cho họ;
+b) Chỉ được sử dụng, vận hành bởi người lao động được đào tạo về đúng loại thiết bị, dụng cụ mà người sử dụng giao việc cho họ;
 
-c) \- Được trang bị các bộ phận bảo vệ, che chắn hoặc các biện pháp bảo vệ khác theo yêu cầu của các QCVN có liên quan đối với từng loại thiết bị, dụng cụ.
+c) Được trang bị các bộ phận bảo vệ, che chắn hoặc các biện pháp bảo vệ khác theo yêu cầu của các QCVN có liên quan đối với từng loại thiết bị, dụng cụ.
 
 
 <a id="muc-2-6-1-2"></a>
@@ -1849,17 +1853,17 @@ c) \- Được trang bị các bộ phận bảo vệ, che chắn hoặc các bi
 <a id="muc-2-6-3-1"></a>
 ### 2.6.3.1  Nút bấm (cò) khởi động trên các thiết bị, dụng cụ khí nén cầm tay phải:
 
-a) \- Được đặt ở vị trí phù hợp để tránh nguy cơ máy bị khởi động ngẫu nhiên do va chạm;
+a) Được đặt ở vị trí phù hợp để tránh nguy cơ máy bị khởi động ngẫu nhiên do va chạm;
 
-b) \- Được bố trí sao cho van khí tự động đóng ngay khi người vận hành nhả tay cò.
+b) Được bố trí sao cho van khí tự động đóng ngay khi người vận hành nhả tay cò.
 
 
 <a id="muc-2-6-3-2"></a>
 ### 2.6.3.2  Ống cấp khí nén (kể cả khớp nối ống) tới thiết bị, dụng cụ khí nén cầm tay phải:
 
-a) \- Được thiết kế, sử dụng đúng với áp suất thiết kế và mục đích sử dụng;
+a) Được thiết kế, sử dụng đúng với áp suất thiết kế và mục đích sử dụng;
 
-b) \- Được xiết chặt ở đầu ống ra và có vòng đai an toàn (nếu cần thiết).
+b) Được xiết chặt ở đầu ống ra và có vòng đai an toàn (nếu cần thiết).
 
 
 <a id="muc-2-6-3-3"></a>
@@ -1881,13 +1885,13 @@ b) \- Được xiết chặt ở đầu ống ra và có vòng đai an toàn (n�
 <a id="muc-2-6-4-2"></a>
 ### 2.6.4.2  Súng bắn đinh (súng) phải có:
 
-a) \- Tấm hoặc vỏ bảo vệ mà không thể tháo bỏ khi súng đang hoạt động;
+a) Tấm hoặc vỏ bảo vệ mà không thể tháo bỏ khi súng đang hoạt động;
 
-b) \- Cơ cấu ngăn súng bắn bất ngờ khi bị rơi hoặc khi đang được nạp đinh, vít;
+b) Cơ cấu ngăn súng bắn bất ngờ khi bị rơi hoặc khi đang được nạp đinh, vít;
 
-c) \- Cơ cấu ngăn súng bắn nếu súng không đặt vuông góc với bề mặt thi công;
+c) Cơ cấu ngăn súng bắn nếu súng không đặt vuông góc với bề mặt thi công;
 
-d) \- Cơ cấu ngăn súng bắn nếu họng súng không được ép (đủ lực) lên bề mặt thi công.
+d) Cơ cấu ngăn súng bắn nếu họng súng không được ép (đủ lực) lên bề mặt thi công.
 
 
 <a id="muc-2-6-4-3"></a>
@@ -1901,9 +1905,9 @@ d) \- Cơ cấu ngăn súng bắn nếu họng súng không được ép (đủ 
 <a id="muc-2-6-4-5"></a>
 ### 2.6.4.5  Trước khi sử dụng súng, phải kiểm tra để đảm bảo là:
 
-a) \- Các bộ phận ĐBAT trong tình trạng tốt;
+a) Các bộ phận ĐBAT trong tình trạng tốt;
 
-b) \- Súng sạch sẽ; trong tình trạng hoạt động tốt, đặc biệt là các bộ phận chuyển động làm việc dễ dàng, nòng (ống) bắn không bị tắc.
+b) Súng sạch sẽ; trong tình trạng hoạt động tốt, đặc biệt là các bộ phận chuyển động làm việc dễ dàng, nòng (ống) bắn không bị tắc.
 
 
 <a id="muc-2-6-4-6"></a>
@@ -1919,21 +1923,21 @@ b) \- Súng sạch sẽ; trong tình trạng hoạt động tốt, đặc biệt
 <a id="muc-2-6-4-8"></a>
 ### 2.6.4.8  Không được lưu kho và sử dụng súng ở các khu vực sau:
 
-a) \- Có môi trường hoặc các tác nhân có thể làm cho súng phát nổ;
+a) Có môi trường hoặc các tác nhân có thể làm cho súng phát nổ;
 
-b) \- Có khí dễ cháy nổ.
+b) Có khí dễ cháy nổ.
 
 
 <a id="muc-2-6-4-9"></a>
 ### 2.6.4.9  Khi không sử dụng, súng phải được để trong thùng, hộp chứa phù hợp. Thùng, hộp chứa phải:
 
-a) \- Được làm từ vật liệu phù hợp để bảo vệ và ĐBAT;
+a) Được làm từ vật liệu phù hợp để bảo vệ và ĐBAT;
 
-b) \- Được đánh dấu và ghi rõ danh mục của các vật bên trong;
+b) Được đánh dấu và ghi rõ danh mục của các vật bên trong;
 
-c) \- Được khóa khi không sử dụng;
+c) Được khóa khi không sử dụng;
 
-d) \- Không được chứa các vật khác ngoài súng và các hộp đinh, vít.
+d) Không được chứa các vật khác ngoài súng và các hộp đinh, vít.
 
 
 <a id="muc-2-6-4-10"></a>
@@ -2015,11 +2019,11 @@ d) \- Không được chứa các vật khác ngoài súng và các hộp đinh,
 <a id="muc-2-6-7-1"></a>
 ### 2.6.7.1  Động cơ phải:
 
-a) \- Được chế tạo và lắp đặt để có thể khởi động an toàn và không thể hoạt động vượt quá tốc độ an toàn lớn nhất;
+a) Được chế tạo và lắp đặt để có thể khởi động an toàn và không thể hoạt động vượt quá tốc độ an toàn lớn nhất;
 
-b) \- Có bộ phận điều khiển để khống chế tốc độ khi cần thiết;
+b) Có bộ phận điều khiển để khống chế tốc độ khi cần thiết;
 
-c) \- Có các thiết bị dừng, đặt ở vị trí an toàn, để dừng động cơ trong trường hợp khẩn cấp.
+c) Có các thiết bị dừng, đặt ở vị trí an toàn, để dừng động cơ trong trường hợp khẩn cấp.
 
 
 <a id="muc-2-6-7-2"></a>
@@ -2029,13 +2033,13 @@ c) \- Có các thiết bị dừng, đặt ở vị trí an toàn, để dừng 
 <a id="muc-2-6-7-3"></a>
 ### 2.6.7.3  Khi động cơ đốt trong đang được cấp nhiên liệu:
 
-a) \- Phải tắt hệ thống khởi động động cơ;
+a) Phải tắt hệ thống khởi động động cơ;
 
-b) \- Phải tránh làm đổ hoặc rơi vãi nhiên liệu ra ngoài bình chứa;
+b) Phải tránh làm đổ hoặc rơi vãi nhiên liệu ra ngoài bình chứa;
 
-c) \- Không được phép hút thuốc hoặc có lửa trần ở khu vực lân cận;
+c) Không được phép hút thuốc hoặc có lửa trần ở khu vực lân cận;
 
-d) \- Phải có bình chữa cháy phù hợp, ở trạng thái hoạt động tốt.
+d) Phải có bình chữa cháy phù hợp, ở trạng thái hoạt động tốt.
 
 
 <a id="muc-2-6-7-4"></a>
@@ -2049,9 +2053,9 @@ d) \- Phải có bình chữa cháy phù hợp, ở trạng thái hoạt động
 <a id="muc-2-6-8-1"></a>
 ### 2.6.8.1  Silô phải:
 
-a) \- Được lắp đặt lên trên nền, móng đảm bảo theo quy định về KCCĐT nêu tại 2.3;
+a) Được lắp đặt lên trên nền, móng đảm bảo theo quy định về KCCĐT nêu tại 2.3;
 
-b) \- Đủ khả năng chịu được các loại tải trọng; các bộ phận chịu lực của silô như thành, sàn hoặc đáy và các bộ phận chịu lực khác không bị biến dạng (hoặc nứt) quá mức cho phép theo quy định của tiêu chuẩn áp dụng cho thiết kế silô và (hoặc) các quy định riêng về tính năng của silô (do người thiết kế hoặc người sử dụng silô quy định).
+b) Đủ khả năng chịu được các loại tải trọng; các bộ phận chịu lực của silô như thành, sàn hoặc đáy và các bộ phận chịu lực khác không bị biến dạng (hoặc nứt) quá mức cho phép theo quy định của tiêu chuẩn áp dụng cho thiết kế silô và (hoặc) các quy định riêng về tính năng của silô (do người thiết kế hoặc người sử dụng silô quy định).
 
 
 <a id="muc-2-6-8-2"></a>
@@ -2065,9 +2069,9 @@ b) \- Đủ khả năng chịu được các loại tải trọng; các bộ ph�
 <a id="muc-2-6-8-4"></a>
 ### 2.6.8.4  Phải có các thông báo được hiển thị rõ ràng sau đây trên silô:
 
-a) \- Quy định và yêu cầu chi tiết về công việc nhập liệu vào silô;
+a) Quy định và yêu cầu chi tiết về công việc nhập liệu vào silô;
 
-b) \- Với silô chứa vật liệu tinh, phải có cảnh báo nguy hiểm về việc người có thể bị chìm trong silô.
+b) Với silô chứa vật liệu tinh, phải có cảnh báo nguy hiểm về việc người có thể bị chìm trong silô.
 
 
 <a id="muc-2-6-8-5"></a>
@@ -2081,11 +2085,11 @@ b) \- Với silô chứa vật liệu tinh, phải có cảnh báo nguy hiểm v
 <a id="muc-2-6-8-7"></a>
 ### 2.6.8.7  Đối với silô mà bên trong có thể có nguy cơ hình thành hỗn hợp nổ của khí hoặc bụi thì phải tuân thủ các yêu cầu sau:
 
-a) \- Các thiết bị điện (kể cả đèn xách tay) phải là loại chống cháy, nổ;
+a) Các thiết bị điện (kể cả đèn xách tay) phải là loại chống cháy, nổ;
 
-b) \- Chỉ được sử dụng các thiết bị, dụng cụ không phát ra tia lửa;
+b) Chỉ được sử dụng các thiết bị, dụng cụ không phát ra tia lửa;
 
-c) \- Phải có lỗ thông hơi bố trí trên thành của silô.
+c) Phải có lỗ thông hơi bố trí trên thành của silô.
 
 
 <a id="muc-2-6-8-8"></a>
@@ -2095,13 +2099,13 @@ c) \- Phải có lỗ thông hơi bố trí trên thành của silô.
 <a id="muc-2-6-8-9"></a>
 ### 2.6.8.9  Không cho phép người vào trong silô, ngoại trừ các trường hợp sau:
 
-a) \- Lỗ xả vật liệu đã đóng, cửa nhập liệu của silô đã đóng và công việc nhập liệu đã ngừng;
+a) Lỗ xả vật liệu đã đóng, cửa nhập liệu của silô đã đóng và công việc nhập liệu đã ngừng;
 
-b) \- Người vào silô là người lao động được giao nhiệm vụ để thực hiện công việc;
+b) Người vào silô là người lao động được giao nhiệm vụ để thực hiện công việc;
 
-c) \- Người vào silô đã đeo dây an toàn và có dây cứu sinh được gắn chắc chắn vào một vật cố định đủ KNCL để ĐBAT;
+c) Người vào silô đã đeo dây an toàn và có dây cứu sinh được gắn chắc chắn vào một vật cố định đủ KNCL để ĐBAT;
 
-d) \- Có một người được giao nhiệm vụ đi cùng để giám sát liên tục và có các thiết bị cứu nạn phù hợp.
+d) Có một người được giao nhiệm vụ đi cùng để giám sát liên tục và có các thiết bị cứu nạn phù hợp.
 
 
 <a id="muc-2-6-9"></a>
@@ -2143,11 +2147,11 @@ d) \- Có một người được giao nhiệm vụ đi cùng để giám sát l
 <a id="muc-2-6-9-9"></a>
 ### 2.6.9.9  Tháp trộn bê tông, cột đỡ phễu đổ hoặc băng tải chuyển bê tông phải:
 
-a) \- Được lắp dựng bởi người có thẩm quyền;
+a) Được lắp dựng bởi người có thẩm quyền;
 
 **CHÚ THÍCH:** Người có thẩm quyền là nhân viên kỹ thuật của nhà sản xuất (cung cấp) bê tông hoặc người lắp dựng máy, thiết bị thi công bê tông của nhà thầu.
 
-b) \- Được người quản lý máy, thiết bị thi công của nhà thầu, nhà sản xuất (cung cấp) bê tông kiểm tra hàng ngày và trước mỗi ca làm việc, xác nhận ĐBAT cho vận hành.
+b) Được người quản lý máy, thiết bị thi công của nhà thầu, nhà sản xuất (cung cấp) bê tông kiểm tra hàng ngày và trước mỗi ca làm việc, xác nhận ĐBAT cho vận hành.
 
 
 <a id="muc-2-6-9-10"></a>
@@ -2171,11 +2175,11 @@ b) \- Được người quản lý máy, thiết bị thi công của nhà thầ
 <a id="muc-2-6-9-14"></a>
 ### 2.6.9.14  Ống bơm bê tông phải:
 
-a) \- Được neo, giữ chắc chắn ở hai đầu và tại các điểm uốn;
+a) Được neo, giữ chắc chắn ở hai đầu và tại các điểm uốn;
 
-b) \- Được trang bị van xả khí tại vị trí gần đầu ống;
+b) Được trang bị van xả khí tại vị trí gần đầu ống;
 
-c) \- Có vòng đai siết bằng bu lông hoặc tương đương gắn vào vòi bơm.
+c) Có vòng đai siết bằng bu lông hoặc tương đương gắn vào vòi bơm.
 
 
 <a id="muc-2-6-10"></a>
@@ -2193,11 +2197,11 @@ c) \- Có vòng đai siết bằng bu lông hoặc tương đương gắn vào v
 <a id="muc-2-6-10-3"></a>
 ### 2.6.10.3  Máy nén khí phải được:
 
-a) \- Trang bị các thiết bị tự động để ngăn việc bị vượt áp suất xả an toàn lớn nhất;
+a) Trang bị các thiết bị tự động để ngăn việc bị vượt áp suất xả an toàn lớn nhất;
 
-b) \- Trang bị van xả nhanh;
+b) Trang bị van xả nhanh;
 
-c) \- Sắp xếp, bố trí ở các vị trí hợp lý để ngăn ngừa ô nhiễm tại nơi có người làm việc và trong các không gian hạn chế.
+c) Sắp xếp, bố trí ở các vị trí hợp lý để ngăn ngừa ô nhiễm tại nơi có người làm việc và trong các không gian hạn chế.
 
 
 <a id="muc-2-6-10-4"></a>
@@ -2215,9 +2219,9 @@ c) \- Sắp xếp, bố trí ở các vị trí hợp lý để ngăn ngừa ô 
 <a id="muc-2-6-10-7"></a>
 ### 2.6.10.7  Ống xả khí của các máy tạo ra nhiệt độ cao khi vận hành phải được trang bị:
 
-a) \- Van xả an toàn theo mức nhiệt độ khống chế (a fusible plug);
+a) Van xả an toàn theo mức nhiệt độ khống chế (a fusible plug);
 
-b) \- Vỏ cách nhiệt để bảo vệ người khỏi bị bỏng và phòng ngừa hỏa hoạn.
+b) Vỏ cách nhiệt để bảo vệ người khỏi bị bỏng và phòng ngừa hỏa hoạn.
 
 
 <a id="muc-2-6-10-8"></a>
@@ -2227,9 +2231,9 @@ b) \- Vỏ cách nhiệt để bảo vệ người khỏi bị bỏng và phòng
 <a id="muc-2-6-10-9"></a>
 ### 2.6.10.9  Các van ngắt được lắp trong đường ống xả khí phải tuân thủ các yêu cầu sau:
 
-a) \- Ở vị trí dễ dàng tiếp cận để kiểm tra và làm sạch;
+a) Ở vị trí dễ dàng tiếp cận để kiểm tra và làm sạch;
 
-b) \- Tối thiểu phải có một van an toàn ở giữa máy nén khí và van ngắt.
+b) Tối thiểu phải có một van an toàn ở giữa máy nén khí và van ngắt.
 
 
 <a id="muc-2-6-10-10"></a>
@@ -2239,11 +2243,11 @@ b) \- Tối thiểu phải có một van an toàn ở giữa máy nén khí và 
 <a id="muc-2-6-10-11"></a>
 ### 2.6.10.11  Thiết bị (hoặc bộ phận) nhận khí phải:
 
-a) \- Được trang bị van an toàn, đồng hồ đo áp suất và vòi xả;
+a) Được trang bị van an toàn, đồng hồ đo áp suất và vòi xả;
 
-b) \- Có các lỗ mở phù hợp để kiểm tra và làm sạch;
+b) Có các lỗ mở phù hợp để kiểm tra và làm sạch;
 
-c) \- Được kiểm tra, bảo dưỡng, thử nghiệm theo các khoảng thời gian phù hợp và chỉ dẫn của nhà sản xuất.
+c) Được kiểm tra, bảo dưỡng, thử nghiệm theo các khoảng thời gian phù hợp và chỉ dẫn của nhà sản xuất.
 
 
 <a id="muc-2-6-10-12"></a>
@@ -2373,9 +2377,9 @@ c) \- Được kiểm tra, bảo dưỡng, thử nghiệm theo các khoảng th�
 <a id="muc-2-7-1-1"></a>
 ### 2.7.1.1  Để ngăn ngừa nguy hiểm, người sử dụng lao động phải có kế hoạch và thực hiện các biện pháp ĐBAT chống rơi, ngã; biện pháp sơ cứu, cấp cứu trong các trường hợp sau:
 
-a) \- Làm việc trên cao: Tại nơi làm việc bên trong, ngoài hoặc trên công trình hoặc những nơi làm việc khác ở công trường mà vị trí đứng làm việc (tính từ đáy bàn chân người đứng) có độ cao từ 2,0 m trở lên so với bề mặt bên dưới như mặt đất, mặt sàn, mặt kết cấu, đáy hố và các bề mặt khác;
+a) Làm việc trên cao: Tại nơi làm việc bên trong, ngoài hoặc trên công trình hoặc những nơi làm việc khác ở công trường mà vị trí đứng làm việc (tính từ đáy bàn chân người đứng) có độ cao từ 2,0 m trở lên so với bề mặt bên dưới như mặt đất, mặt sàn, mặt kết cấu, đáy hố và các bề mặt khác;
 
-b) \- Làm việc trên các mái nhà, mái dốc (mái có độ dốc lớn hơn 10 độ).
+b) Làm việc trên các mái nhà, mái dốc (mái có độ dốc lớn hơn 10 độ).
 
 
 <a id="muc-2-7-1-2"></a>
@@ -2481,19 +2485,19 @@ b) \- Làm việc trên các mái nhà, mái dốc (mái có độ dốc lớn h
 <a id="muc-2-7-3-5"></a>
 ### 2.7.3.5  Sàn đỡ an toàn phải được lắp đặt ở bên trên:
 
-a) \- Lối vào công trình cao;
+a) Lối vào công trình cao;
 
-b) \- Lối đi, nơi làm việc của người lao động để ngăn ngừa nguy hiểm do vật rơi.
+b) Lối đi, nơi làm việc của người lao động để ngăn ngừa nguy hiểm do vật rơi.
 
 
 <a id="muc-2-7-3-6"></a>
 ### 2.7.3.6  Để leo lên hoặc xuống công trình cao, phải lắp đặt các phương tiện sau:
 
-a) \- Cầu thang bộ hoặc thang leo sắt;
+a) Cầu thang bộ hoặc thang leo sắt;
 
-b) \- Các bậc thang leo sắt được neo chặt vào vách hoặc tường của công trình;
+b) Các bậc thang leo sắt được neo chặt vào vách hoặc tường của công trình;
 
-c) \- Các phương tiện phù hợp khác.
+c) Các phương tiện phù hợp khác.
 
 
 <a id="muc-2-7-3-7"></a>
@@ -2507,19 +2511,19 @@ c) \- Các phương tiện phù hợp khác.
 <a id="muc-2-7-3-9"></a>
 ### 2.7.3.9  Người lao động thực hiện các công việc xây dựng, bảo trì hoặc sửa chữa trên các công trình cao không được phép:
 
-a) \- Làm việc ngoài trời mà không đeo dây an toàn với dây cứu sinh gắn vào bậc thang (neo sẵn vào công trình cao) hoặc các vòng neo, điểm neo chắc chắn trên công trình cao;
+a) Làm việc ngoài trời mà không đeo dây an toàn với dây cứu sinh gắn vào bậc thang (neo sẵn vào công trình cao) hoặc các vòng neo, điểm neo chắc chắn trên công trình cao;
 
-b) \- Đặt (để) các dụng cụ nằm giữa dây an toàn và cơ thể hoặc để trong các túi quần áo bảo hộ không có mục đích để chứa dụng cụ;
+b) Đặt (để) các dụng cụ nằm giữa dây an toàn và cơ thể hoặc để trong các túi quần áo bảo hộ không có mục đích để chứa dụng cụ;
 
-c) \- Dùng tay lôi, kéo hoặc mang các vật liệu hoặc thiết bị nặng khi lên, xuống hoặc rời khỏi nơi làm việc trên công trình cao;
+c) Dùng tay lôi, kéo hoặc mang các vật liệu hoặc thiết bị nặng khi lên, xuống hoặc rời khỏi nơi làm việc trên công trình cao;
 
-d) \- Siết, neo chặt ròng rọc hoặc giàn giáo vào các vòng neo tăng cường (vòng gắn trên thân công trình cao) mà không kiểm tra, thử nghiệm trước khả năng chịu tải, sự chắc chắn của các vòng neo này;
+d) Siết, neo chặt ròng rọc hoặc giàn giáo vào các vòng neo tăng cường (vòng gắn trên thân công trình cao) mà không kiểm tra, thử nghiệm trước khả năng chịu tải, sự chắc chắn của các vòng neo này;
 
-đ) \- Làm việc một mình;
+đ) Làm việc một mình;
 
-e) \- Leo lên công trình cao nhưng không có các phương tiện để ĐBAT quy định tại 2.7.3.6;
+e) Leo lên công trình cao nhưng không có các phương tiện để ĐBAT quy định tại 2.7.3.6;
 
-g) \- Làm việc trên công trình cao đang hoạt động (ví dụ: ống khói đang hoạt động), trừ trường hợp có các biện pháp ĐBAT để tránh nguy hiểm.
+g) Làm việc trên công trình cao đang hoạt động (ví dụ: ống khói đang hoạt động), trừ trường hợp có các biện pháp ĐBAT để tránh nguy hiểm.
 
 
 <a id="muc-2-8"></a>
@@ -2533,23 +2537,23 @@ g) \- Làm việc trên công trình cao đang hoạt động (ví dụ: ống k
 <a id="muc-2-8-1-1"></a>
 ### 2.8.1.1  Trước khi thi công đào, đắp đất đá và thực hiện các công việc liên quan đến đất đá, giếng chìm, đường hầm và công trình ngầm khác (sau đây viết gọn là đào, đắp đất đá và thi công công trình ngầm), phải thực hiện các biện pháp sau đây để ngăn ngừa các yếu tố nguy hiểm:
 
-a) \- Chống đỡ tạm hoặc các biện pháp phù hợp khác để ngăn đất đá hoặc vật liệu khác bị sạt, lở, trượt, rơi;
+a) Chống đỡ tạm hoặc các biện pháp phù hợp khác để ngăn đất đá hoặc vật liệu khác bị sạt, lở, trượt, rơi;
 
 **CHÚ THÍCH:** Quy định về KCCĐT xem 2.3.
 
-b) \- Các biện pháp ngăn ngừa người bị rơi, ngã; nguy hiểm do bùn, đất đá hoặc nước xâm nhập vào hố đào, giếng chìm và các khu vực đang thi công trong công trình ngầm, đường hầm;
+b) Các biện pháp ngăn ngừa người bị rơi, ngã; nguy hiểm do bùn, đất đá hoặc nước xâm nhập vào hố đào, giếng chìm và các khu vực đang thi công trong công trình ngầm, đường hầm;
 
 **CHÚ THÍCH:** Quy định về đảm bảo chống rơi, ngã xem 2.1.5, 2.2, 2.7 và các mục khác có liên quan của quy chuẩn này.
 
-c) \- Thông gió đầy đủ, đúng kỹ thuật tại các khu vực có người làm việc để duy trì chất lượng không khí và khống chế hàm lượng khói, khí, hơi, bụi hoặc các chất độc hại khác ở mức độ không nguy hiểm hoặc không gây tổn hại đến sức khỏe của người lao động;
+c) Thông gió đầy đủ, đúng kỹ thuật tại các khu vực có người làm việc để duy trì chất lượng không khí và khống chế hàm lượng khói, khí, hơi, bụi hoặc các chất độc hại khác ở mức độ không nguy hiểm hoặc không gây tổn hại đến sức khỏe của người lao động;
 
 **CHÚ THÍCH:** Các yêu cầu về chất lượng không khí, đảm bảo môi trường, thông gió thực hiện theo quy định của QCVN 05:2013/BTNMT, QCVN 06:2009/BTNMT, QCVN 02:2019/BYT, QCVN 26:2016/BYT, QCVN 34:2018/BLĐTBXH và các quy định của quy chuẩn này.
 
-d) \- Biện pháp thoát nạn, cứu nạn cho người lao động trong các tình huống có cháy, nổ, ngập nước hoặc bị vùi lấp do sụp đổ đất đá hoặc kết cấu;
+d) Biện pháp thoát nạn, cứu nạn cho người lao động trong các tình huống có cháy, nổ, ngập nước hoặc bị vùi lấp do sụp đổ đất đá hoặc kết cấu;
 
 **CHÚ THÍCH:** Các yêu cầu về ĐBAT cháy, nổ và cứu nạn thực hiện theo quy định của QCVN 01:2011/BCT, QCVN 04:2017/BCT, QCVN 03:2019/BCT, QCVN 07:2020/BCT và các quy định của quy chuẩn này.
 
-đ) \- Thực hiện khảo sát kỹ để kiểm tra sự có mặt của các túi nước, túi khí, dòng chảy ngầm để có biện pháp phòng ngừa phù hợp.
+đ) Thực hiện khảo sát kỹ để kiểm tra sự có mặt của các túi nước, túi khí, dòng chảy ngầm để có biện pháp phòng ngừa phù hợp.
 
 
 <a id="muc-2-8-1-2"></a>
@@ -2569,9 +2573,9 @@ d) \- Biện pháp thoát nạn, cứu nạn cho người lao động trong các
 <a id="muc-2-8-1-5"></a>
 ### 2.8.1.5  Người sử dụng lao động có trách nhiệm:
 
-a) \- Cung cấp đầy đủ các PTBVCN và các phương tiện cần thiết khác; kiểm tra, đảm bảo người lao động đủ sức khỏe (thể chất và tinh thần) trước và trong mỗi ca làm việc và có biện pháp xử lý kịp thời khi cần thiết;
+a) Cung cấp đầy đủ các PTBVCN và các phương tiện cần thiết khác; kiểm tra, đảm bảo người lao động đủ sức khỏe (thể chất và tinh thần) trước và trong mỗi ca làm việc và có biện pháp xử lý kịp thời khi cần thiết;
 
-b) \- Hướng dẫn cụ thể và đảm bảo là người lao động hiểu rõ công việc được giao trước khi làm việc; giám sát việc thực hiện của người lao động theo đúng hướng dẫn.
+b) Hướng dẫn cụ thể và đảm bảo là người lao động hiểu rõ công việc được giao trước khi làm việc; giám sát việc thực hiện của người lao động theo đúng hướng dẫn.
 
 
 <a id="muc-2-8-1-6"></a>
@@ -2601,47 +2605,47 @@ b) \- Hướng dẫn cụ thể và đảm bảo là người lao động hiểu
 <a id="muc-2-8-2-1"></a>
 ### 2.8.2.1  Trước khi thực hiện đào, đắp đất đá ở công trường:
 
-a) \- Các công việc phải thực hiện để đào đất đá phải được lập kế hoạch và có biện pháp thi công, biện pháp xử lý các sự cố (ví dụ: sụp đổ hố đào, kết cấu liền kề hố đào, sụt lở khối đất đắp, điện giật, hỏa hoạn và các sự cố khác) và biện pháp cứu nạn cụ thể;
+a) Các công việc phải thực hiện để đào đất đá phải được lập kế hoạch và có biện pháp thi công, biện pháp xử lý các sự cố (ví dụ: sụp đổ hố đào, kết cấu liền kề hố đào, sụt lở khối đất đắp, điện giật, hỏa hoạn và các sự cố khác) và biện pháp cứu nạn cụ thể;
 
 **CHÚ THÍCH:** Biện pháp thi công, xử lý các sự cố, cứu nạn do nhà thầu lập và phải được kiểm tra, chấp thuận theo các quy định của pháp luật về xây dựng và pháp luật chuyên ngành khác có liên quan.
 
-b) \- Sự ổn định của nền đất đá phải được đánh giá và xác nhận bởi người có thẩm quyền;
+b) Sự ổn định của nền đất đá phải được đánh giá và xác nhận bởi người có thẩm quyền;
 
 **CHÚ THÍCH 1:** Sự ổn định của nền đất đá được đánh giá theo các tiêu chí quy định trong chỉ dẫn kỹ thuật của thiết kế và (hoặc) các tiêu chuẩn áp dụng cho dự án.
 
 **CHÚ THÍCH 2:** Người có thẩm quyền bao gồm người quản lý thi công của nhà thầu và người giám sát xây dựng của chủ đầu tư (hoặc tổng thầu EPC) và người thiết kế hoặc nhà thầu thiết kế (trong trường hợp điều kiện địa chất hoặc tình trạng thực tế khác với quy định, giả thiết ban đầu của thiết kế).
 
-c) \- Người có thẩm quyền (xem điểm b của 2.8.2.1) phải kiểm tra để đảm bảo công việc đào, đắp đất không làm ảnh hưởng đến các công trình, các hệ thống hạ tầng kỹ thuật, đường giao thông ở trong khu vực thi công và khu vực lân cận;
+c) Người có thẩm quyền (xem điểm b của 2.8.2.1) phải kiểm tra để đảm bảo công việc đào, đắp đất không làm ảnh hưởng đến các công trình, các hệ thống hạ tầng kỹ thuật, đường giao thông ở trong khu vực thi công và khu vực lân cận;
 
-d) \- Chủ đầu tư và người sử dụng lao động phải xác định được vị trí cụ thể của các hệ thống hạ tầng kỹ thuật có thể gây nguy hiểm khi thi công như cống ngầm, ống dẫn khí đốt, ống dẫn nước, đường dây dẫn điện và các hệ thống ngầm khác;
+d) Chủ đầu tư và người sử dụng lao động phải xác định được vị trí cụ thể của các hệ thống hạ tầng kỹ thuật có thể gây nguy hiểm khi thi công như cống ngầm, ống dẫn khí đốt, ống dẫn nước, đường dây dẫn điện và các hệ thống ngầm khác;
 
-đ) \- Trong trường hợp cần thiết để ngăn ngừa nguy hiểm khi thi công, phải ngắt hoặc ngừng kết nối các hệ thống khí đốt, nước, điện hoặc các tiện ích khác có liên quan;
+đ) Trong trường hợp cần thiết để ngăn ngừa nguy hiểm khi thi công, phải ngắt hoặc ngừng kết nối các hệ thống khí đốt, nước, điện hoặc các tiện ích khác có liên quan;
 
-e) \- Trong trường hợp các đường ống ngầm, đường dây dẫn điện và những hệ thống ngầm khác không thể di dời hoặc không thể ngắt kết nối, chúng phải được rào ngăn cách hoặc treo lên cao và có đánh dấu cảnh báo đầy đủ hoặc có biện pháp bao bọc bảo vệ để ĐBAT;
+e) Trong trường hợp các đường ống ngầm, đường dây dẫn điện và những hệ thống ngầm khác không thể di dời hoặc không thể ngắt kết nối, chúng phải được rào ngăn cách hoặc treo lên cao và có đánh dấu cảnh báo đầy đủ hoặc có biện pháp bao bọc bảo vệ để ĐBAT;
 
-g) \- Vị trí của các cầu tạm, đường tạm và các đống đất đá, phế thải phải được xác định cụ thể;
+g) Vị trí của các cầu tạm, đường tạm và các đống đất đá, phế thải phải được xác định cụ thể;
 
-h) \- Cây cối, tảng đá, các vật cản khác trên mặt bằng đào, đắp đất đá nếu có thể gây nguy hiểm cho người trong quá trình thi công thì phải được dọn sạch;
+h) Cây cối, tảng đá, các vật cản khác trên mặt bằng đào, đắp đất đá nếu có thể gây nguy hiểm cho người trong quá trình thi công thì phải được dọn sạch;
 
-i) \- Người sử dụng lao động phải kiểm tra và xác nhận khu vực thi công không bị nhiễm các chất khí, hóa chất độc hại hoặc các vật liệu phế thải ở mức độ có thể gây ra các tác động có hại đến sức khỏe (xem 2.18);
+i) Người sử dụng lao động phải kiểm tra và xác nhận khu vực thi công không bị nhiễm các chất khí, hóa chất độc hại hoặc các vật liệu phế thải ở mức độ có thể gây ra các tác động có hại đến sức khỏe (xem 2.18);
 
-k) \- Việc đào đất đá bên trong các hầm ngầm, đường hầm hoặc công trình ngầm khác phải tuân thủ các quy định tại 2.8.3.
+k) Việc đào đất đá bên trong các hầm ngầm, đường hầm hoặc công trình ngầm khác phải tuân thủ các quy định tại 2.8.3.
 
 
 <a id="muc-2-8-2-2"></a>
 ### 2.8.2.2  Các bề mặt của hố đào phải được kiểm tra kỹ trong các trường hợp sau:
 
-a) \- Hàng ngày, trước mỗi ca làm việc và sau khi ngừng công việc nhiều hơn 24 giờ;
+a) Hàng ngày, trước mỗi ca làm việc và sau khi ngừng công việc nhiều hơn 24 giờ;
 
-b) \- Sau hoạt động nổ mìn;
+b) Sau hoạt động nổ mìn;
 
-c) \- Sau khi đất đá bị sạt, sụt lở bất ngờ;
+c) Sau khi đất đá bị sạt, sụt lở bất ngờ;
 
-d) \- Sau khi KCCĐT bị hư hỏng hoặc biến dạng quá mức cho phép;
+d) Sau khi KCCĐT bị hư hỏng hoặc biến dạng quá mức cho phép;
 
-đ) \- Sau khi có mưa lớn hoặc ngập, lụt; sương giá hoặc tuyết;
+đ) Sau khi có mưa lớn hoặc ngập, lụt; sương giá hoặc tuyết;
 
-e) \- Khi đào gặp phải các tảng đá lớn.
+e) Khi đào gặp phải các tảng đá lớn.
 
 
 <a id="muc-2-8-2-3"></a>
@@ -2707,9 +2711,9 @@ e) \- Khi đào gặp phải các tảng đá lớn.
 <a id="muc-2-8-3-1-5"></a>
 ### 2.8.3.1.5  Người lao động đang làm việc trong công trình ngầm phải rời khỏi nơi làm việc nếu:
 
-a) \- Hệ thống thông gió bị hỏng;
+a) Hệ thống thông gió bị hỏng;
 
-b) \- Có các nguy cơ đe dọa mất an toàn khác.
+b) Có các nguy cơ đe dọa mất an toàn khác.
 
 **CHÚ THÍCH:** Người sử dụng lao động phải hướng dẫn cụ thể để người lao động nhận diện và hiểu được các nguy cơ đe dọa đến an toàn của họ trong khi thi công công trình ngầm.
 
@@ -2777,9 +2781,9 @@ b) \- Có các nguy cơ đe dọa mất an toàn khác.
 <a id="muc-2-8-3-2-10"></a>
 ### 2.8.3.2.10  Các máy cẩu nâng, hạ bằng tời phải được trang bị:
 
-a) \- Phanh có thể tự động ngừng và giữ vật nâng khi mất điện điều khiển máy cẩu;
+a) Phanh có thể tự động ngừng và giữ vật nâng khi mất điện điều khiển máy cẩu;
 
-b) \- Hệ thống báo độ sâu chính xác.
+b) Hệ thống báo độ sâu chính xác.
 
 
 <a id="muc-2-8-3-2-11"></a>
@@ -2803,21 +2807,21 @@ b) \- Hệ thống báo độ sâu chính xác.
 <a id="muc-2-8-3-2-15"></a>
 ### 2.8.3.2.15  Thùng để vận chuyển người trong giếng phải tuân thủ các quy định sau:
 
-a) \- Không có các vật thể hoặc chi tiết cấu tạo nhô ra ở mặt ngoài thùng có thể làm thùng bị mắc kẹt;
+a) Không có các vật thể hoặc chi tiết cấu tạo nhô ra ở mặt ngoài thùng có thể làm thùng bị mắc kẹt;
 
-b) \- Có chiều sâu không nhỏ hơn 1,1 m;
+b) Có chiều sâu không nhỏ hơn 1,1 m;
 
-c) \- Được trang bị đủ các thiết bị hoặc cơ cấu để ngăn thùng bị nghiêng, xoay, quay bất ngờ;
+c) Được trang bị đủ các thiết bị hoặc cơ cấu để ngăn thùng bị nghiêng, xoay, quay bất ngờ;
 
-d) \- Không tự mở.
+d) Không tự mở.
 
 
 <a id="muc-2-8-3-2-16"></a>
 ### 2.8.3.2.16  Các thông tin sau đây phải được dán hoặc có bảng hiển thị ở những chỗ dễ thấy tại nơi đặt máy cẩu:
 
-a) \- Tốc độ tối đa để vận chuyển người trong giếng;
+a) Tốc độ tối đa để vận chuyển người trong giếng;
 
-b) \- Tổng số người hoặc tải trọng tối đa để ĐBAT cho mỗi lần vận chuyển.
+b) Tổng số người hoặc tải trọng tối đa để ĐBAT cho mỗi lần vận chuyển.
 
 
 <a id="muc-2-8-3-2-17"></a>
@@ -2839,11 +2843,11 @@ b) \- Tổng số người hoặc tải trọng tối đa để ĐBAT cho mỗi 
 <a id="muc-2-8-3-3-2"></a>
 ### 2.8.3.3.2  Không khí trong các khu vực thi công ngầm phải được lưu thông để đảm bảo các quy định của TCVN 6780-3:2009, trong đó đặc biệt là:
 
-a) \- Tránh để nhiệt độ bị tăng quá cao;
+a) Tránh để nhiệt độ bị tăng quá cao;
 
-b) \- Giảm nồng độ bụi, khói, khí, hơi có hại nhằm đảm bảo giữ không khí ở mức độ an toàn;
+b) Giảm nồng độ bụi, khói, khí, hơi có hại nhằm đảm bảo giữ không khí ở mức độ an toàn;
 
-c) \- Hàm lượng oxy trong không khí không bị giảm xuống dưới 20%.
+c) Hàm lượng oxy trong không khí không bị giảm xuống dưới 20%.
 
 
 <a id="muc-2-8-3-3-3"></a>
@@ -2853,11 +2857,11 @@ c) \- Hàm lượng oxy trong không khí không bị giảm xuống dưới 20%
 <a id="muc-2-8-3-3-4"></a>
 ### 2.8.3.3.4  Trong đường hầm, tại khu vực sau khi hoàn thành việc nổ mìn:
 
-a) \- Phải thông gió cơ học để đảm bảo cấp đủ không khí tới bề mặt;
+a) Phải thông gió cơ học để đảm bảo cấp đủ không khí tới bề mặt;
 
-b) \- Phải thông gió ngay sau khi nổ mìn để loại bỏ khí và bụi độc hại; có thể sử dụng biện pháp bổ sung để chống bụi như phun nước hoặc tưới ẩm;
+b) Phải thông gió ngay sau khi nổ mìn để loại bỏ khí và bụi độc hại; có thể sử dụng biện pháp bổ sung để chống bụi như phun nước hoặc tưới ẩm;
 
-c) \- Trong trường hợp cần thiết phải lắp đặt bổ sung thiết bị thông gió để đảm bảo hiệu quả loại bỏ khí và bụi độc hại.
+c) Trong trường hợp cần thiết phải lắp đặt bổ sung thiết bị thông gió để đảm bảo hiệu quả loại bỏ khí và bụi độc hại.
 
 
 <a id="muc-2-8-3-3-5"></a>
@@ -2897,13 +2901,13 @@ c) \- Trong trường hợp cần thiết phải lắp đặt bổ sung thiết 
 <a id="muc-2-8-3-4-7"></a>
 ### 2.8.3.4.7  Khi hàn hoặc cắt bằng nhiệt (lửa) trong thi công ngầm phải đảm bảo các biện pháp sau:
 
-a) \- Kết cấu, KCCĐT bằng gỗ hoặc vật liệu dễ cháy khác phải được phủ lớp bảo vệ chống cháy;
+a) Kết cấu, KCCĐT bằng gỗ hoặc vật liệu dễ cháy khác phải được phủ lớp bảo vệ chống cháy;
 
-b) \- Phải có bình chữa cháy phù hợp, ở trạng thái hoạt động tốt;
+b) Phải có bình chữa cháy phù hợp, ở trạng thái hoạt động tốt;
 
-c) \- Phải theo dõi, quan sát liên tục để phát hiện kịp thời dấu hiệu xuất hiện cháy;
+c) Phải theo dõi, quan sát liên tục để phát hiện kịp thời dấu hiệu xuất hiện cháy;
 
-d) \- Phải loại bỏ khói, bụi hàn bằng cách hút khí thải.
+d) Phải loại bỏ khói, bụi hàn bằng cách hút khí thải.
 
 
 <a id="muc-2-8-3-5"></a>
@@ -2917,9 +2921,9 @@ d) \- Phải loại bỏ khói, bụi hàn bằng cách hút khí thải.
 <a id="muc-2-8-3-5-2"></a>
 ### 2.8.3.5.2  Thiết bị đóng ngắt chính của nguồn điện cấp cho tất cả công việc thi công ngầm:
 
-a) \- Phải được lắp đặt trên mặt đất;
+a) Phải được lắp đặt trên mặt đất;
 
-b) \- Chỉ được tiếp cận và vận hành bởi người được giao nhiệm vụ đóng, ngắt điện của nhà thầu và có sự tham gia của người có thẩm quyền quy định tại 2.8.1.3.
+b) Chỉ được tiếp cận và vận hành bởi người được giao nhiệm vụ đóng, ngắt điện của nhà thầu và có sự tham gia của người có thẩm quyền quy định tại 2.8.1.3.
 
 
 <a id="muc-2-8-3-5-3"></a>
@@ -3113,11 +3117,11 @@ b) \- Chỉ được tiếp cận và vận hành bởi người được giao n
 <a id="muc-2-9-1-2"></a>
 ### 2.9.1.2  Cốp-phơ-đem và cai-sờn phải:
 
-a) \- Được thi công, chế tạo, lắp đặt đúng thiết kế, sử dụng vật liệu đảm bảo chất lượng, phù hợp và có đủ độ bền (theo yêu cầu sử dụng);
+a) Được thi công, chế tạo, lắp đặt đúng thiết kế, sử dụng vật liệu đảm bảo chất lượng, phù hợp và có đủ độ bền (theo yêu cầu sử dụng);
 
-b) \- Được lắp đặt đầy đủ các thiết bị và thực hiện các biện pháp phòng ngừa cần thiết để đảm bảo người lao động được an toàn kể cả trong trường hợp bị nước hoặc vật liệu khác tràn vào;
+b) Được lắp đặt đầy đủ các thiết bị và thực hiện các biện pháp phòng ngừa cần thiết để đảm bảo người lao động được an toàn kể cả trong trường hợp bị nước hoặc vật liệu khác tràn vào;
 
-c) \- Bố trí đường tiếp cận nơi làm việc phải ĐBAT cho người lao động.
+c) Bố trí đường tiếp cận nơi làm việc phải ĐBAT cho người lao động.
 
 
 <a id="muc-2-9-1-3"></a>
@@ -3247,23 +3251,23 @@ Làm việc trong cốp-phơ-đem và cai-sờn
 <a id="muc-2-9-2-7-1"></a>
 ### 2.9.2.7.1  Mỗi thiết bị điều áp phải có các kích thước bên trong phù hợp cho người sử dụng, được trang bị đầy đủ:
 
-a) \- Các áp kế để người vận hành thiết bị biết giá trị áp suất trong thiết bị điều áp và trong mỗi khoang làm việc; áp kế để người bên trong biết về áp suất trong thiết bị điều áp;
+a) Các áp kế để người vận hành thiết bị biết giá trị áp suất trong thiết bị điều áp và trong mỗi khoang làm việc; áp kế để người bên trong biết về áp suất trong thiết bị điều áp;
 
-b) \- Các đồng hồ để người vận hành thiết bị và người bên trong thiết bị điều áp biết chính xác về thời gian;
+b) Các đồng hồ để người vận hành thiết bị và người bên trong thiết bị điều áp biết chính xác về thời gian;
 
-c) \- Phương tiện hoặc thiết bị để giao tiếp hiệu quả bằng lời nói giữa người vận hành thiết bị với người ở trong các thiết bị điều áp;
+c) Phương tiện hoặc thiết bị để giao tiếp hiệu quả bằng lời nói giữa người vận hành thiết bị với người ở trong các thiết bị điều áp;
 
-d) \- Phương tiện hoặc thiết bị để người bên trong thiết bị điều áp chuyển hình ảnh hoặc các tín hiệu (không bằng lời nói) tới người vận hành thiết bị;
+d) Phương tiện hoặc thiết bị để người bên trong thiết bị điều áp chuyển hình ảnh hoặc các tín hiệu (không bằng lời nói) tới người vận hành thiết bị;
 
-đ) \- Thiết bị để người vận hành ở bên ngoài thiết bị điều áp có thể thực hiện chính xác việc giảm hoặc ngừng cung cấp khí nén vào trong thiết bị điều áp.
+đ) Thiết bị để người vận hành ở bên ngoài thiết bị điều áp có thể thực hiện chính xác việc giảm hoặc ngừng cung cấp khí nén vào trong thiết bị điều áp.
 
 
 <a id="muc-2-9-2-7-2"></a>
 ### 2.9.2.7.2  Người ở trong thiết bị điều áp không được phép tự giảm áp suất không khí, trừ trường hợp:
 
-a) \- Được người vận hành thiết bị chấp thuận và hướng dẫn;
+a) Được người vận hành thiết bị chấp thuận và hướng dẫn;
 
-b) \- Trong tình huống khẩn cấp, sử dụng các thiết bị đặc biệt bên trong thiết bị điều áp (thông thường, các thiết bị đặc biệt này phải được niêm phong hoặc bị khóa).
+b) Trong tình huống khẩn cấp, sử dụng các thiết bị đặc biệt bên trong thiết bị điều áp (thông thường, các thiết bị đặc biệt này phải được niêm phong hoặc bị khóa).
 
 
 <a id="muc-2-9-2-7-3"></a>
@@ -3273,9 +3277,9 @@ b) \- Trong tình huống khẩn cấp, sử dụng các thiết bị đặc bi�
 <a id="muc-2-9-2-7-4"></a>
 ### 2.9.2.7.4  Các thiết bị điều áp phải có người chịu trách nhiệm quản lý, vận hành khi có người ở bên trong thiết bị hoặc trong bất kỳ khoang làm việc nào (mà có thể tiếp cận trực tiếp hoặc gián tiếp với thiết bị điều áp). Người vận hành thiết bị phải:
 
-a) \- Kiểm soát việc tăng và giảm áp suất trong thiết bị;
+a) Kiểm soát việc tăng và giảm áp suất trong thiết bị;
 
-b) \- Nếu áp suất vượt quá 1,0 bar, ghi vào sổ (hoặc thiết bị lưu trữ) thông tin về: Thời điểm mỗi người vào và rời khỏi thiết bị, áp lực tại thời điểm vào, ra và thời gian thực hiện giảm áp của từng người.
+b) Nếu áp suất vượt quá 1,0 bar, ghi vào sổ (hoặc thiết bị lưu trữ) thông tin về: Thời điểm mỗi người vào và rời khỏi thiết bị, áp lực tại thời điểm vào, ra và thời gian thực hiện giảm áp của từng người.
 
 
 <a id="muc-2-9-2-8"></a>
@@ -3359,9 +3363,9 @@ Trong đường hầm, phải bố trí đường ống cấp nước đến kho
 
 Khi thực hiện nổ mìn trong đường hầm ở môi trường khí nén, phải tuân thủ các quy định tại 2.17 và các quy định sau:
 
-a) \- Chỉ những người được giao nhiệm vụ thực hiện việc nổ mìn mới được phép ở trong khoang làm việc trong khi đang nạp thuốc nổ vào các lỗ khoan;
+a) Chỉ những người được giao nhiệm vụ thực hiện việc nổ mìn mới được phép ở trong khoang làm việc trong khi đang nạp thuốc nổ vào các lỗ khoan;
 
-b) \- Sau khi hoàn thành việc nổ mìn, không được phép vào khoang làm việc trước khi khói, bụi đã hết.
+b) Sau khi hoàn thành việc nổ mìn, không được phép vào khoang làm việc trước khi khói, bụi đã hết.
 
 
 <a id="muc-2-10"></a>
@@ -3407,11 +3411,11 @@ b) \- Sau khi hoàn thành việc nổ mìn, không được phép vào khoang l
 <a id="muc-2-10-1-5"></a>
 ### 2.10.1.5  Tại nơi làm việc, người sử dụng lao động phải:
 
-a) \- Hướng dẫn đầy đủ cho người lao động (theo nhiệm vụ được giao) về các phương pháp, biện pháp, trình tự thực hiện công việc;
+a) Hướng dẫn đầy đủ cho người lao động (theo nhiệm vụ được giao) về các phương pháp, biện pháp, trình tự thực hiện công việc;
 
-b) \- Bố trí đủ nhân lực và có các quy định cụ thể về phối hợp khi thực hiện công việc;
+b) Bố trí đủ nhân lực và có các quy định cụ thể về phối hợp khi thực hiện công việc;
 
-c) \- Cung cấp các phương tiện, thiết bị cần thiết cho việc vận chuyển, lưu trữ, nâng, hạ và lắp dựng (hoặc tháo dỡ) cấu kiện, kết cấu.
+c) Cung cấp các phương tiện, thiết bị cần thiết cho việc vận chuyển, lưu trữ, nâng, hạ và lắp dựng (hoặc tháo dỡ) cấu kiện, kết cấu.
 
 
 <a id="muc-2-10-1-6"></a>
@@ -3421,25 +3425,25 @@ c) \- Cung cấp các phương tiện, thiết bị cần thiết cho việc v�
 <a id="muc-2-10-1-7"></a>
 ### 2.10.1.7  Việc lắp dựng, tháo dỡ các cấu kiện phi kết cấu phải tuân thủ các quy định sau:
 
-a) \- Nếu các cấu kiện phi kết cấu có trọng lượng hoặc kích thước lớn và cần sử dụng các thiết bị nâng thì phải thực hiện theo các quy định tại 2.10.1, 2.10.2 và 2.10.3;
+a) Nếu các cấu kiện phi kết cấu có trọng lượng hoặc kích thước lớn và cần sử dụng các thiết bị nâng thì phải thực hiện theo các quy định tại 2.10.1, 2.10.2 và 2.10.3;
 
-b) \- Nếu các cấu kiện phi kết cấu có trọng lượng hoặc kích thước nhỏ, không phải sử dụng các thiết bị nâng thì phải thực hiện theo các quy định tại 2.10.1, quy định về sử dụng giàn giáo và thang tại 2.2, quy định về làm việc trên cao tại 2.7 và các quy định khác có liên quan đến ĐBAT quy định trong quy chuẩn này.
+b) Nếu các cấu kiện phi kết cấu có trọng lượng hoặc kích thước nhỏ, không phải sử dụng các thiết bị nâng thì phải thực hiện theo các quy định tại 2.10.1, quy định về sử dụng giàn giáo và thang tại 2.2, quy định về làm việc trên cao tại 2.7 và các quy định khác có liên quan đến ĐBAT quy định trong quy chuẩn này.
 
 Lắp dựng, tháo dỡ kết cấu thép, kết cấu tiền chế
 
 An toàn của người lao động thực hiện công việc lắp dựng, tháo dỡ các cấu kiện, kết cấu phải được đảm bảo bằng các biện pháp và phương tiện (hoặc thiết bị) phù hợp và tuân thủ các quy định liên quan đến:
 
-a) \- Thang, đường vượt trên cao hoặc sàn công tác cố định;
+a) Thang, đường vượt trên cao hoặc sàn công tác cố định;
 
-b) \- Sàn công tác, thùng, giá treo hoặc các thiết bị khác được treo vào thiết bị nâng;
+b) Sàn công tác, thùng, giá treo hoặc các thiết bị khác được treo vào thiết bị nâng;
 
-c) \- Các PTBVCN, dây an toàn, dây cứu sinh, lưới an toàn hoặc sàn tạm (xem 2.10.3);
+c) Các PTBVCN, dây an toàn, dây cứu sinh, lưới an toàn hoặc sàn tạm (xem 2.10.3);
 
-d) \- Các hệ thống sàn công tác di động vận hành bằng điện;
+d) Các hệ thống sàn công tác di động vận hành bằng điện;
 
-đ) \- Các quy định về sử dụng điện, máy, thiết bị thi công (máy cắt, máy hàn, thiết bị nâng và các máy, thiết bị thi công khác);
+đ) Các quy định về sử dụng điện, máy, thiết bị thi công (máy cắt, máy hàn, thiết bị nâng và các máy, thiết bị thi công khác);
 
-e) \- Công việc PCCC, cứu nạn và các công việc khác có liên quan.
+e) Công việc PCCC, cứu nạn và các công việc khác có liên quan.
 
 Các cấu kiện, kết cấu phải được thiết kế, chế tạo để ĐBAT khi vận chuyển và lắp dựng tuân thủ đúng quy định của tiêu chuẩn thiết kế, thi công được áp dụng; mỗi cấu kiện, kết cấu phải có đầy đủ thông tin về trọng lượng bản thân.
 
@@ -3447,47 +3451,47 @@ Các cấu kiện, kết cấu phải được thiết kế, chế tạo để �
 
 Ngoài việc đảm bảo sự ổn định của các cấu kiện kết cấu, kết cấu (hoặc bộ phận của nó) khi lắp dựng, để ngăn ngừa các yếu tố nguy hiểm, công việc thiết kế cần xét đến và có chỉ dẫn cụ thể một số nội dung sau:
 
-a) \- Các điều kiện, phương pháp vận chuyển, lưu trữ, chống đỡ tạm trong quá trình lắp dựng hoặc tháo dỡ;
+a) Các điều kiện, phương pháp vận chuyển, lưu trữ, chống đỡ tạm trong quá trình lắp dựng hoặc tháo dỡ;
 
-b) \- Khả năng lắp đặt các phương tiện ĐBAT như lan can, sàn công tác;
+b) Khả năng lắp đặt các phương tiện ĐBAT như lan can, sàn công tác;
 
-c) \- Sự thuận tiện trong việc treo, gá, lắp các cấu kiện đang lắp dựng với các cấu kiện, kết cấu đã được lắp dựng hoặc đã được thi công.
+c) Sự thuận tiện trong việc treo, gá, lắp các cấu kiện đang lắp dựng với các cấu kiện, kết cấu đã được lắp dựng hoặc đã được thi công.
 
 Các chi tiết hoặc bộ phận được đặt sẵn bên trong hoặc chế tạo cùng với các cấu kiện, kết cấu để sử dụng cho việc nâng, hạ, vận chuyển phải được thiết kế, chế tạo với hình dạng, kích thước và đặt ở vị trí phù hợp để đáp ứng các quy định sau:
 
-a) \- Đảm bảo chịu được các ứng suất, tải trọng, tác động lên chúng;
+a) Đảm bảo chịu được các ứng suất, tải trọng, tác động lên chúng;
 
-b) \- Không làm phát sinh các ứng suất tại các khu vực có thể gây hư hỏng hoặc bất lợi lên cấu kiện, kết cấu; có thể dễ dàng tháo ra khỏi thiết bị nâng;
+b) Không làm phát sinh các ứng suất tại các khu vực có thể gây hư hỏng hoặc bất lợi lên cấu kiện, kết cấu; có thể dễ dàng tháo ra khỏi thiết bị nâng;
 
 **CHÚ THÍCH:** Các chi tiết hoặc bộ phận đặt sẵn để nâng, hạ trong các cấu kiện có bề mặt, dạng phẳng (ví dụ: tấm sàn, tấm tường, bản thang) nên được cấu tạo để không nhô ra khỏi bề mặt cấu kiện.
 
-c) \- Cấu kiện, kết cấu khi nâng lên không bị mất cân bằng hoặc bị vặn xoắn.
+c) Cấu kiện, kết cấu khi nâng lên không bị mất cân bằng hoặc bị vặn xoắn.
 
 Chỉ được phép di chuyển hoặc lắp dựng cấu kiện, kết cấu bê tông tiền chế khi bê tông đã đạt cường độ theo chỉ dẫn kỹ thuật của thiết kế. Trước khi lắp đặt, phải kiểm tra cấu kiện, kết cấu tiền chế nhằm phát hiện các hư hỏng (nếu có).
 
 Kho, bãi chứa cấu kiện, kết cấu phải đáp ứng được các yêu cầu sau:
 
-a) \- Không xuất hiện nguy cơ các cấu kiện, kết cấu bị rơi, đổ, lật;
+a) Không xuất hiện nguy cơ các cấu kiện, kết cấu bị rơi, đổ, lật;
 
-b) \- Các cấu kiện, kết cấu không bị hư hỏng do ảnh hưởng của điều kiện lưu trữ và môi trường xung quanh;
+b) Các cấu kiện, kết cấu không bị hư hỏng do ảnh hưởng của điều kiện lưu trữ và môi trường xung quanh;
 
-c) \- Giá đỡ các cấu kiện, kết cấu phải được đặt trên nền vững chắc và phải được thiết kế để các cấu kiện, kết cấu không bị dịch chuyển ngẫu nhiên.
+c) Giá đỡ các cấu kiện, kết cấu phải được đặt trên nền vững chắc và phải được thiết kế để các cấu kiện, kết cấu không bị dịch chuyển ngẫu nhiên.
 
 Có biện pháp để tránh cong vênh, mất ổn định cho các cấu kiện, kết cấu khi lưu trữ, vận chuyển, lắp dựng.
 
 Các thiết bị nâng phải tuân thủ các quy định tại 2.4 và:
 
-a) \- Phù hợp với đặc điểm của các cấu kiện, kết cấu cần nâng, hạ;
+a) Phù hợp với đặc điểm của các cấu kiện, kết cấu cần nâng, hạ;
 
-b) \- Được chỉ huy trưởng công trường (hoặc người quản lý thi công lắp dựng) chấp thuận và (hoặc) đã được thử nghiệm theo quy định của nhà sản xuất và cơ quan có thẩm quyền (nếu có quy định).
+b) Được chỉ huy trưởng công trường (hoặc người quản lý thi công lắp dựng) chấp thuận và (hoặc) đã được thử nghiệm theo quy định của nhà sản xuất và cơ quan có thẩm quyền (nếu có quy định).
 
 Các móc nâng phải là loại móc tự đóng hoặc loại móc an toàn, được dán nhãn với thông tin tải trọng tối đa cho phép.
 
 Các loại kẹp, phụ kiện nâng khác phải đáp ứng các yêu cầu sau:
 
-a) \- Có hình dạng và kích thước phù hợp để đảm bảo độ bám chắc chắn và không gây hư hỏng cấu kiện, kết cấu;
+a) Có hình dạng và kích thước phù hợp để đảm bảo độ bám chắc chắn và không gây hư hỏng cấu kiện, kết cấu;
 
-b) \- Được dán nhãn với thông tin tải trọng tối đa cho phép trong điều kiện bất lợi nhất.
+b) Được dán nhãn với thông tin tải trọng tối đa cho phép trong điều kiện bất lợi nhất.
 
 Phải sử dụng thiết bị và biện pháp nâng phù hợp để các cấu kiện, kết cấu không bị quay hoặc xoay ngoài ý muốn.
 
@@ -3551,23 +3555,23 @@ Ván khuôn
 
 Các công việc khảo sát, thiết kế; thi công lắp dựng; thử nghiệm, kiểm định an toàn; kiểm tra, giám sát; quan trắc, sử dụng và bảo trì; tháo dỡ phải thực hiện theo các quy định từ 2.3.1 đến 2.3.7 và các quy định sau đây:
 
-a) \- Ván khuôn phải được thiết kế và lắp dựng sao cho sàn công tác, hệ giằng chống giữ ổn định, thang, bản dốc và các phương tiện tiếp cận khác có thể dễ dàng lắp đặt, liên kết với ván khuôn;
+a) Ván khuôn phải được thiết kế và lắp dựng sao cho sàn công tác, hệ giằng chống giữ ổn định, thang, bản dốc và các phương tiện tiếp cận khác có thể dễ dàng lắp đặt, liên kết với ván khuôn;
 
-b) \- Ván khuôn đứng hoặc nghiêng phải được kiểm tra, lắp dựng và tháo dỡ dưới sự giám sát của người có kinh nghiệm;
+b) Ván khuôn đứng hoặc nghiêng phải được kiểm tra, lắp dựng và tháo dỡ dưới sự giám sát của người có kinh nghiệm;
 
-c) \- Các bản vẽ lắp đặt ván khuôn với các thông tin chi tiết về khoảng cách của các dầm đỡ, cây chống phải được cung cấp cho người lắp dựng;
+c) Các bản vẽ lắp đặt ván khuôn với các thông tin chi tiết về khoảng cách của các dầm đỡ, cây chống phải được cung cấp cho người lắp dựng;
 
-d) \- Ván khuôn và các cây chống bằng gỗ, tre phải có kích thước phù hợp, đủ KNCL, chịu được nhiệt độ và tốc độ đổ bê tông;
+d) Ván khuôn và các cây chống bằng gỗ, tre phải có kích thước phù hợp, đủ KNCL, chịu được nhiệt độ và tốc độ đổ bê tông;
 
-đ) \- Các hệ chống, cây chống điều chỉnh được phải được khóa vị trí sau khi điều chỉnh;
+đ) Các hệ chống, cây chống điều chỉnh được phải được khóa vị trí sau khi điều chỉnh;
 
-e) \- Chỉ được phép tháo dỡ KCCĐT sau khi bê tông đã đạt cường độ theo quy định của chỉ dẫn kỹ thuật và (hoặc) tiêu chuẩn áp dụng;
+e) Chỉ được phép tháo dỡ KCCĐT sau khi bê tông đã đạt cường độ theo quy định của chỉ dẫn kỹ thuật và (hoặc) tiêu chuẩn áp dụng;
 
-g) \- Để tránh nguy hiểm do bị rơi khi tháo dỡ, ván khuôn đứng phải được tháo dỡ toàn bộ; các phần chưa tháo dỡ phải được chống đỡ hoặc neo giữ chắc chắn;
+g) Để tránh nguy hiểm do bị rơi khi tháo dỡ, ván khuôn đứng phải được tháo dỡ toàn bộ; các phần chưa tháo dỡ phải được chống đỡ hoặc neo giữ chắc chắn;
 
-h) \- Thiết bị nâng cơ khí, thủy lực hoặc khí nén sử dụng cho ván khuôn phải được trang bị cơ cấu giữ hoặc hãm tự động để ngăn ngừa nguy hiểm trong trường hợp thiết bị nâng gặp sự cố;
+h) Thiết bị nâng cơ khí, thủy lực hoặc khí nén sử dụng cho ván khuôn phải được trang bị cơ cấu giữ hoặc hãm tự động để ngăn ngừa nguy hiểm trong trường hợp thiết bị nâng gặp sự cố;
 
-i) \- Thiết bị nâng chân không chỉ được sử dụng cho các bề mặt nhẵn, sạch và phải có chức năng tự động ngắt để đề phòng trường hợp mất điện hoặc thiết bị gặp sự cố.
+i) Thiết bị nâng chân không chỉ được sử dụng cho các bề mặt nhẵn, sạch và phải có chức năng tự động ngắt để đề phòng trường hợp mất điện hoặc thiết bị gặp sự cố.
 
 Đối với các hệ ván khuôn chuyên dụng (ván khuôn trượt, ván khuôn leo): Công việc khảo sát, thiết kế, thi công lắp dựng, thử nghiệm, kiểm định an toàn (nếu thuộc loại phải kiểm định nêu tại điểm c của 2.1.1.5), sử dụng, tháo dỡ và các công việc khác có liên quan phải thực hiện theo các quy định từ 2.3.1 đến 2.3.7.
 
@@ -3575,11 +3579,11 @@ Thi công bê tông
 
 Việc thi công kết cấu bê tông đổ tại chỗ, đặc biệt là các kết cấu bê tông nhịp lớn và nhiều tầng phải tuân thủ theo đúng trình tự quy định trong biện pháp thi công. Biện pháp thi công phải được lập dựa trên tài liệu thiết kế, chỉ dẫn kỹ thuật thi công và nghiệm thu và các tiêu chuẩn áp dụng cho dự án, trong đó phải có đầy đủ các thông tin quan trọng sau:
 
-a) \- Các thông số kỹ thuật của cáp thép, thép cốt bê tông, bê tông và các vật liệu khác được sử dụng, bao gồm cả các biện pháp kỹ thuật để lắp đặt và xử lý;
+a) Các thông số kỹ thuật của cáp thép, thép cốt bê tông, bê tông và các vật liệu khác được sử dụng, bao gồm cả các biện pháp kỹ thuật để lắp đặt và xử lý;
 
-b) \- Vị trí và bố trí thép, cốt thép trong kết cấu;
+b) Vị trí và bố trí thép, cốt thép trong kết cấu;
 
-c) \- Kết quả tính toán KNCL của kết cấu trong trường hợp phải điều chỉnh cấu tạo, bố trí thép, cốt thép trong kết cấu để phù hợp với thực tế thi công. Đối với cáp ứng lực trước, phải có bảng tính lực kéo và độ dãn dài cụ thể.
+c) Kết quả tính toán KNCL của kết cấu trong trường hợp phải điều chỉnh cấu tạo, bố trí thép, cốt thép trong kết cấu để phù hợp với thực tế thi công. Đối với cáp ứng lực trước, phải có bảng tính lực kéo và độ dãn dài cụ thể.
 
 Phải ghi chép và giữ lại các thông tin liên quan đến quá trình đổ bê tông, bao gồm cả các yếu tố có thể ảnh hưởng đến quá trình phát triển cường độ của bê tông.
 
@@ -3641,9 +3645,9 @@ Thi công cọc
 <a id="muc-2-12-1-8"></a>
 ### 2.12.1.8  Đối với máy hạ cọc:
 
-a) \- Khi giá búa (hệ thanh dẫn hướng) bắt buộc phải để nghiêng thì chúng phải được lắp đặt đối trọng phù hợp và có thiết bị (cơ cấu) giữ độ nghiêng và bảo đảm chống trượt;
+a) Khi giá búa (hệ thanh dẫn hướng) bắt buộc phải để nghiêng thì chúng phải được lắp đặt đối trọng phù hợp và có thiết bị (cơ cấu) giữ độ nghiêng và bảo đảm chống trượt;
 
-b) \- Khi sử dụng búa hơi, các ống hơi và búa hơi phải được treo (liên kết) an toàn để ngăn ngừa chúng bị văng ra khi các liên kết bị hỏng.
+b) Khi sử dụng búa hơi, các ống hơi và búa hơi phải được treo (liên kết) an toàn để ngăn ngừa chúng bị văng ra khi các liên kết bị hỏng.
 
 
 <a id="muc-2-12-1-9"></a>
@@ -3807,21 +3811,21 @@ b) \- Khi sử dụng búa hơi, các ống hơi và búa hơi phải được t
 <a id="muc-2-13-1-1"></a>
 ### 2.13.1.1  Tại các khu vực ở gần hoặc trên mặt nước có người lao động làm việc, người sử dụng lao động phải thực hiện các biện pháp để:
 
-a) \- Ngăn ngừa người lao động rơi, ngã xuống nước;
+a) Ngăn ngừa người lao động rơi, ngã xuống nước;
 
-b) \- Cứu nạn cho người lao động khi bị đuối nước;
+b) Cứu nạn cho người lao động khi bị đuối nước;
 
-c) \- Vận chuyển an toàn.
+c) Vận chuyển an toàn.
 
 
 <a id="muc-2-13-1-2"></a>
 ### 2.13.1.2  Biện pháp ĐBAT khi thực hiện các công việc trên mặt nước và các công việc có liên quan phải bao gồm cả các nội dung sau:
 
-a) \- Rào chắn, lưới an toàn và dây an toàn;
+a) Rào chắn, lưới an toàn và dây an toàn;
 
-b) \- Phao cứu sinh, áo phao và các thiết bị nổi;
+b) Phao cứu sinh, áo phao và các thiết bị nổi;
 
-c) \- Biện pháp bảo vệ để tránh các yếu tố nguy hiểm từ động vật bò sát và các động vật khác.
+c) Biện pháp bảo vệ để tránh các yếu tố nguy hiểm từ động vật bò sát và các động vật khác.
 
 
 <a id="muc-2-13-1-3"></a>
@@ -3833,27 +3837,27 @@ c) \- Biện pháp bảo vệ để tránh các yếu tố nguy hiểm từ đ�
 <a id="muc-2-13-1-4"></a>
 ### 2.13.1.4  Các đường vượt trên cao, cầu, cầu phao, cầu cho người đi bộ, lối đi lại hoặc một số nơi làm việc phải thỏa mãn các quy định sau:
 
-a) \- Đảm bảo KNCL, ổn định và phù hợp với yêu cầu sử dụng;
+a) Đảm bảo KNCL, ổn định và phù hợp với yêu cầu sử dụng;
 
-b) \- Chiều rộng phải đảm bảo đủ để người lao động di chuyển an toàn và không được nhỏ hơn 50 cm;
+b) Chiều rộng phải đảm bảo đủ để người lao động di chuyển an toàn và không được nhỏ hơn 50 cm;
 
-c) \- Bề mặt phẳng, không có các vật nhô lên cao như đinh ốc, bu lông để tránh vấp ngã;
+c) Bề mặt phẳng, không có các vật nhô lên cao như đinh ốc, bu lông để tránh vấp ngã;
 
-d) \- Phải được chiếu sáng đủ nếu ánh sáng tự nhiên không đảm bảo yêu cầu làm việc;
+d) Phải được chiếu sáng đủ nếu ánh sáng tự nhiên không đảm bảo yêu cầu làm việc;
 
-đ) \- Bố trí đủ phao cứu sinh, dây an toàn và các phương tiện cứu sinh khác đặt tại những vị trí dễ thấy, dễ tiếp cận và không làm ảnh hưởng đến công việc;
+đ) Bố trí đủ phao cứu sinh, dây an toàn và các phương tiện cứu sinh khác đặt tại những vị trí dễ thấy, dễ tiếp cận và không làm ảnh hưởng đến công việc;
 
-e) \- Phải có các tấm chặn chân, lan can an toàn, dây hoặc các phương tiện tương tự để ngăn ngừa nguy cơ ngã do trượt chân;
+e) Phải có các tấm chặn chân, lan can an toàn, dây hoặc các phương tiện tương tự để ngăn ngừa nguy cơ ngã do trượt chân;
 
-g) \- Không để các thiết bị, dụng cụ và các vật cản khác trên bề mặt;
+g) Không để các thiết bị, dụng cụ và các vật cản khác trên bề mặt;
 
-h) \- Khi cần thiết, để ngăn ngừa nguy hiểm, các bề mặt trơn trượt, gồ ghề phải được lót, đặt ván trên bề mặt, đảm bảo chắc chắn và không bị xê dịch hoặc có các biện pháp phù hợp khác như rắc cát hoặc các vật liệu tương tự;
+h) Khi cần thiết, để ngăn ngừa nguy hiểm, các bề mặt trơn trượt, gồ ghề phải được lót, đặt ván trên bề mặt, đảm bảo chắc chắn và không bị xê dịch hoặc có các biện pháp phù hợp khác như rắc cát hoặc các vật liệu tương tự;
 
-i) \- Đảm bảo không bị hư hỏng do nước dâng, gió mạnh; phải đặc biệt chú ý đến các tấm ván sàn của đường vượt trên cao và sàn công tác được sử dụng ở khu vực có thủy triều;
+i) Đảm bảo không bị hư hỏng do nước dâng, gió mạnh; phải đặc biệt chú ý đến các tấm ván sàn của đường vượt trên cao và sàn công tác được sử dụng ở khu vực có thủy triều;
 
-k) \- Phải bố trí thang leo hoặc thang bộ để người lao động tiếp cận các vị trí trên cao. Thang phải đảm bảo vững chắc, đủ KNCL, đủ dài, được neo giữ chắc chắn. Các thang thẳng đứng lắp cố định trên các máy, thiết bị thi công trên mặt nước phải có vòng đai (lồng bảo vệ) an toàn để chống ngã;
+k) Phải bố trí thang leo hoặc thang bộ để người lao động tiếp cận các vị trí trên cao. Thang phải đảm bảo vững chắc, đủ KNCL, đủ dài, được neo giữ chắc chắn. Các thang thẳng đứng lắp cố định trên các máy, thiết bị thi công trên mặt nước phải có vòng đai (lồng bảo vệ) an toàn để chống ngã;
 
-l) \- Đường vượt trên cao, cầu đi bộ và các cấu kiện sử dụng làm đường đi khác phải nổi được trong trường hợp thi công ở những nơi có nguy cơ nước dâng nhanh, dòng chảy mạnh.
+l) Đường vượt trên cao, cầu đi bộ và các cấu kiện sử dụng làm đường đi khác phải nổi được trong trường hợp thi công ở những nơi có nguy cơ nước dâng nhanh, dòng chảy mạnh.
 
 
 <a id="muc-2-13-1-5"></a>
@@ -3869,11 +3873,11 @@ l) \- Đường vượt trên cao, cầu đi bộ và các cấu kiện sử d�
 <a id="muc-2-13-1-7"></a>
 ### 2.13.1.7  Bè hoặc thiết bị nổi tương tự phải:
 
-a) \- Đủ khả năng chịu tải trọng tối đa (theo yêu cầu sử dụng);
+a) Đủ khả năng chịu tải trọng tối đa (theo yêu cầu sử dụng);
 
-b) \- Được neo giữ đảm bảo theo yêu cầu công việc và không bị trôi dạt ngoài ý muốn;
+b) Được neo giữ đảm bảo theo yêu cầu công việc và không bị trôi dạt ngoài ý muốn;
 
-c) \- Có phương tiện tiếp cận ĐBAT.
+c) Có phương tiện tiếp cận ĐBAT.
 
 
 <a id="muc-2-13-1-8"></a>
@@ -3921,13 +3925,13 @@ c) \- Có phương tiện tiếp cận ĐBAT.
 <a id="muc-2-13-2-2"></a>
 ### 2.13.2.2  Khi sử dụng tàu, thuyền để vận chuyển người:
 
-a) \- Chỉ những người được giao nhiệm vụ, có kinh nghiệm và được phép điều khiển tàu, thuyền để vận chuyển người theo quy định của pháp luật mới được phép lái tàu, thuyền;
+a) Chỉ những người được giao nhiệm vụ, có kinh nghiệm và được phép điều khiển tàu, thuyền để vận chuyển người theo quy định của pháp luật mới được phép lái tàu, thuyền;
 
-b) \- Không được phép vận chuyển số lượng người lớn hơn tổng số người hoặc tải trọng cho phép của tàu, thuyền; số lượng người hoặc tải trọng cho phép phải được ghi rõ và gắn ở vị trị dễ thấy trên tàu, thuyền;
+b) Không được phép vận chuyển số lượng người lớn hơn tổng số người hoặc tải trọng cho phép của tàu, thuyền; số lượng người hoặc tải trọng cho phép phải được ghi rõ và gắn ở vị trị dễ thấy trên tàu, thuyền;
 
-c) \- Phải có đủ phao và phương tiện cứu sinh phù hợp khác trên tàu, thuyền và chúng phải được sắp xếp và bảo quản theo quy định;
+c) Phải có đủ phao và phương tiện cứu sinh phù hợp khác trên tàu, thuyền và chúng phải được sắp xếp và bảo quản theo quy định;
 
-d) \- Người sử dụng lao động phải bố trí người giám sát liên tục việc vận chuyển người.
+d) Người sử dụng lao động phải bố trí người giám sát liên tục việc vận chuyển người.
 
 
 <a id="muc-2-13-2-3"></a>
@@ -3969,11 +3973,11 @@ d) \- Người sử dụng lao động phải bố trí người giám sát liê
 <a id="muc-2-14-1-1"></a>
 ### 2.14.1.1  Người lao động làm việc dưới nước (sau đây viết gọn là Thợ lặn) phải đáp ứng các quy định sau:
 
-a) \- Là nam giới, bơi lặn giỏi, trong độ tuổi từ 20 (hai mươi) đến 55 (năm mươi lăm);
+a) Là nam giới, bơi lặn giỏi, trong độ tuổi từ 20 (hai mươi) đến 55 (năm mươi lăm);
 
-b) \- Đã có kinh nghiệm lặn và thực hiện công việc dưới nước tương tự công việc được giao; hoặc họ đang được thợ lặn có kinh nghiệm đào tạo, giám sát;
+b) Đã có kinh nghiệm lặn và thực hiện công việc dưới nước tương tự công việc được giao; hoặc họ đang được thợ lặn có kinh nghiệm đào tạo, giám sát;
 
-c) \- Chỉ được làm việc dưới sự giám sát và điều phối của người có thẩm quyền.
+c) Chỉ được làm việc dưới sự giám sát và điều phối của người có thẩm quyền.
 
 **CHÚ THÍCH 1:** Người có thẩm quyền là người quản lý thi công, quản lý an toàn của nhà thầu hoặc người giám sát xây dựng của chủ đầu tư (hoặc tổng thầu EPC).
 
@@ -3983,39 +3987,39 @@ c) \- Chỉ được làm việc dưới sự giám sát và điều phối củ
 <a id="muc-2-14-1-2"></a>
 ### 2.14.1.2  Người sử dụng lao động phải thực hiện các biện pháp để:
 
-a) \- Ngăn ngừa thợ lặn bị đuối nước, đối mặt với các yếu tố nguy hiểm như áp lực nước lên cơ thể, dòng chảy mạnh, nhiệt độ thấp, ô nhiễm nước, sinh vật sống dưới nước, tầm nhìn hạn chế, va chạm với các vật dưới nước và các yếu tố nguy hiểm dưới nước khác;
+a) Ngăn ngừa thợ lặn bị đuối nước, đối mặt với các yếu tố nguy hiểm như áp lực nước lên cơ thể, dòng chảy mạnh, nhiệt độ thấp, ô nhiễm nước, sinh vật sống dưới nước, tầm nhìn hạn chế, va chạm với các vật dưới nước và các yếu tố nguy hiểm dưới nước khác;
 
-b) \- Thực hiện cứu nạn cho thợ lặn trong các tình huống đe dọa đến sức khỏe và an toàn sinh mạng của họ;
+b) Thực hiện cứu nạn cho thợ lặn trong các tình huống đe dọa đến sức khỏe và an toàn sinh mạng của họ;
 
-c) \- Vận chuyển an toàn.
+c) Vận chuyển an toàn.
 
 
 <a id="muc-2-14-1-3"></a>
 ### 2.14.1.3  Biện pháp ĐBAT khi thực hiện các công việc dưới nước và trên mặt nước có liên quan phải bao gồm cả các quy định cụ thể về sử dụng các trang thiết bị sau đây:
 
-a) \- Trang thiết bị phục vụ công việc lặn;
+a) Trang thiết bị phục vụ công việc lặn;
 
-b) \- Trang thiết bị an toàn có liên quan đến các công việc trên mặt nước (xem 2.13);
+b) Trang thiết bị an toàn có liên quan đến các công việc trên mặt nước (xem 2.13);
 
-c) \- Trang thiết bị cứu sinh như phao cứu sinh, áo phao và các phương tiện hỗ trợ nổi phục vụ cứu sinh khác;
+c) Trang thiết bị cứu sinh như phao cứu sinh, áo phao và các phương tiện hỗ trợ nổi phục vụ cứu sinh khác;
 
-d) \- Phương tiện bảo vệ để tránh các yếu tố nguy hiểm từ động vật bò sát và các động vật khác;
+d) Phương tiện bảo vệ để tránh các yếu tố nguy hiểm từ động vật bò sát và các động vật khác;
 
-đ) \- Các trang thiết bị khác (ví dụ: thiết bị điều áp, khoang, buồng điều áp) để ĐBAT cho người làm việc dưới nước khi lặn sâu (độ sâu lớn hơn 10 m) hoặc thực hiện các công việc nguy hiểm dưới nước khác.
+đ) Các trang thiết bị khác (ví dụ: thiết bị điều áp, khoang, buồng điều áp) để ĐBAT cho người làm việc dưới nước khi lặn sâu (độ sâu lớn hơn 10 m) hoặc thực hiện các công việc nguy hiểm dưới nước khác.
 
 
 <a id="muc-2-14-1-4"></a>
 ### 2.14.1.4  Chỉ cho phép bắt đầu công việc lặn sau khi đội thợ lặn đã chuẩn bị sẵn sàng để làm việc. Một đội thợ lặn bao gồm các nhân sự sau:
 
-a) \- Hai thợ lặn để cùng làm việc dưới nước;
+a) Hai thợ lặn để cùng làm việc dưới nước;
 
-b) \- Tối thiểu một người trợ giúp;
+b) Tối thiểu một người trợ giúp;
 
-c) \- Tối thiểu một người làm nhiệm vụ vận hành máy bơm;
+c) Tối thiểu một người làm nhiệm vụ vận hành máy bơm;
 
-d) \- Một thợ lặn thứ ba (có riêng bộ thiết bị lặn đầy đủ) để sẵn sàng làm việc trong trường hợp cần người thay thế hoặc trường hợp khẩn cấp như cứu nạn;
+d) Một thợ lặn thứ ba (có riêng bộ thiết bị lặn đầy đủ) để sẵn sàng làm việc trong trường hợp cần người thay thế hoặc trường hợp khẩn cấp như cứu nạn;
 
-đ) \- Người có thẩm quyền (xem 2.14.1.1) để điều phối và giám sát.
+đ) Người có thẩm quyền (xem 2.14.1.1) để điều phối và giám sát.
 
 
 <a id="muc-2-14-1-5"></a>
@@ -4059,11 +4063,11 @@ d) \- Một thợ lặn thứ ba (có riêng bộ thiết bị lặn đầy đ�
 <a id="muc-2-14-2-6"></a>
 ### 2.14.2.6  Tại các vị trí phù hợp dễ thấy tại nơi làm việc (trên thiết bị nổi, khu vực điều hành trên đất liền, nơi có người làm việc có liên quan), phải có bảng thông báo về:
 
-a) \- Tên, địa chỉ, số điện thoại và (hoặc) phương tiện liên lạc hiệu quả khác của người làm công tác y tế ở gần nhất, có kinh nghiệm sơ cứu, chăm sóc y tế liên quan đến công việc lặn;
+a) Tên, địa chỉ, số điện thoại và (hoặc) phương tiện liên lạc hiệu quả khác của người làm công tác y tế ở gần nhất, có kinh nghiệm sơ cứu, chăm sóc y tế liên quan đến công việc lặn;
 
-b) \- Tên, địa chỉ, số điện thoại và (hoặc) phương tiện liên lạc hiệu quả khác của thợ lặn hiện có ở gần nhất;
+b) Tên, địa chỉ, số điện thoại và (hoặc) phương tiện liên lạc hiệu quả khác của thợ lặn hiện có ở gần nhất;
 
-c) \- Địa chỉ (vị trí) của thiết bị điều áp (hoặc khoang, buồng điều áp) gần nhất và tên, số điện thoại và (hoặc) phương tiện liên lạc hiệu quả khác của người quản lý thiết bị điều áp.
+c) Địa chỉ (vị trí) của thiết bị điều áp (hoặc khoang, buồng điều áp) gần nhất và tên, số điện thoại và (hoặc) phương tiện liên lạc hiệu quả khác của người quản lý thiết bị điều áp.
 
 
 <a id="muc-2-14-2-7"></a>
@@ -4077,9 +4081,9 @@ c) \- Địa chỉ (vị trí) của thiết bị điều áp (hoặc khoang, bu
 <a id="muc-2-14-3-1"></a>
 ### 2.14.3.1  Người sử dụng lao động có trách nhiệm quy định cụ thể thời gian làm việc dưới nước và thời gian nghỉ ngơi của thợ lặn phù hợp với:
 
-a) \- Tình trạng sức khỏe (thể chất và tinh thần) của từng thợ lặn, độ sâu và áp lực dưới nước, năng lực của trang thiết bị phục vụ làm việc dưới nước;
+a) Tình trạng sức khỏe (thể chất và tinh thần) của từng thợ lặn, độ sâu và áp lực dưới nước, năng lực của trang thiết bị phục vụ làm việc dưới nước;
 
-b) \- Quy định của pháp luật đối với nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm do các cơ quan có thẩm quyền (Bộ Lao động - Thương binh và Xã hội, Bộ Y tế) ban hành.
+b) Quy định của pháp luật đối với nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm do các cơ quan có thẩm quyền (Bộ Lao động - Thương binh và Xã hội, Bộ Y tế) ban hành.
 
 
 <a id="muc-2-14-4"></a>
@@ -4099,9 +4103,9 @@ b) \- Quy định của pháp luật đối với nghề, công việc đặc bi
 <a id="muc-2-14-4-3"></a>
 ### 2.14.4.3  Trang phục lặn:
 
-a) \- Thợ lặn phải được trang bị quần áo lặn chuyên dụng;
+a) Thợ lặn phải được trang bị quần áo lặn chuyên dụng;
 
-b) \- Khi lặn trong môi trường nước lạnh, thợ lặn phải được trang bị quần áo lót bằng vật liệu giữ nhiệt, mũ lặn và găng tay.
+b) Khi lặn trong môi trường nước lạnh, thợ lặn phải được trang bị quần áo lót bằng vật liệu giữ nhiệt, mũ lặn và găng tay.
 
 
 <a id="muc-2-14-4-4"></a>
@@ -4111,15 +4115,15 @@ b) \- Khi lặn trong môi trường nước lạnh, thợ lặn phải được
 <a id="muc-2-14-4-5"></a>
 ### 2.14.4.5  Thiết bị cung cấp không khí phải tuân thủ các quy định sau:
 
-a) \- Nếu cung cấp không khí bằng đường ống thì phải có máy bơm không khí, máy nén khí hoặc xi lanh;
+a) Nếu cung cấp không khí bằng đường ống thì phải có máy bơm không khí, máy nén khí hoặc xi lanh;
 
-b) \- Nếu sử dụng máy nén khí thì phải đảm bảo cung cấp đủ lượng không khí dự trữ cần thiết để thợ lặn có thể ngoi lên mặt nước trong trường hợp máy nén khí bị hỏng;
+b) Nếu sử dụng máy nén khí thì phải đảm bảo cung cấp đủ lượng không khí dự trữ cần thiết để thợ lặn có thể ngoi lên mặt nước trong trường hợp máy nén khí bị hỏng;
 
-c) \- Không khí cung cấp cho thợ lặn để thở phải đảm bảo chất lượng theo quy định cho hoạt động hô hấp của người, ở áp suất phù hợp với thiết bị lặn và điều kiện làm việc dưới nước;
+c) Không khí cung cấp cho thợ lặn để thở phải đảm bảo chất lượng theo quy định cho hoạt động hô hấp của người, ở áp suất phù hợp với thiết bị lặn và điều kiện làm việc dưới nước;
 
-d) \- Khi thợ lặn vẫn đang còn mặc bộ đồ lặn hoặc đội mũ lặn thì vẫn phải duy trì hoạt động máy bơm không khí;
+d) Khi thợ lặn vẫn đang còn mặc bộ đồ lặn hoặc đội mũ lặn thì vẫn phải duy trì hoạt động máy bơm không khí;
 
-đ) \- Đường ống cấp khí giữa máy nén khí và thợ lặn phải làm bằng cao su được gia cường (bằng lưới hoặc dây quấn hoặc biện pháp tương đương khác), có khả năng chịu được áp suất cao nhất (theo yêu cầu sử dụng) mà không bị biến dạng, có đủ độ bền kéo để không bị đứt khi sử dụng;
+đ) Đường ống cấp khí giữa máy nén khí và thợ lặn phải làm bằng cao su được gia cường (bằng lưới hoặc dây quấn hoặc biện pháp tương đương khác), có khả năng chịu được áp suất cao nhất (theo yêu cầu sử dụng) mà không bị biến dạng, có đủ độ bền kéo để không bị đứt khi sử dụng;
 
 **CHÚ THÍCH 1:** Khả năng chịu áp suất và độ bền kéo đứt của đường ống cấp khí phải được kiểm tra bằng thứ nghiệm.
 
@@ -4127,13 +4131,13 @@ d) \- Khi thợ lặn vẫn đang còn mặc bộ đồ lặn hoặc đội mũ 
 
 **CHÚ THÍCH 3:** Đường ống cấp khí phải đồng bộ với thiết bị (máy) nhận khí, bộ lọc dầu và nước, van an toàn, van ngắt, van giảm tốc và đồng hồ đo áp suất.
 
-e) \- Công suất của thiết bị (máy) nhận khí phải đảm bảo cung cấp đủ không khí cho thợ lặn kể cả trường hợp máy nén khí bị hỏng cho đến khi nguồn cung cấp thường xuyên được khôi phục (bằng bơm tay, máy nén dự phòng hoặc các phương tiện hiệu quả khác);
+e) Công suất của thiết bị (máy) nhận khí phải đảm bảo cung cấp đủ không khí cho thợ lặn kể cả trường hợp máy nén khí bị hỏng cho đến khi nguồn cung cấp thường xuyên được khôi phục (bằng bơm tay, máy nén dự phòng hoặc các phương tiện hiệu quả khác);
 
-g) \- Phải có van một chiều giữa thiết bị (máy) nhận khí và máy nén khí;
+g) Phải có van một chiều giữa thiết bị (máy) nhận khí và máy nén khí;
 
-h) \- Máy bơm không khí chạy bằng điện phải là loại có thể nhanh chóng chuyển sang vận hành bằng tay hoặc phải luôn có sẵn máy bơm tay dự phòng đảm bảo yêu cầu đủ công suất và tạo đủ áp suất;
+h) Máy bơm không khí chạy bằng điện phải là loại có thể nhanh chóng chuyển sang vận hành bằng tay hoặc phải luôn có sẵn máy bơm tay dự phòng đảm bảo yêu cầu đủ công suất và tạo đủ áp suất;
 
-i) \- Khi thợ lặn sử dụng thiết bị khí nén cho công việc thì khí cấp cho thiết bị này phải được lấy từ một nguồn riêng từ thiết bị nhận khí khác và nguồn này phải tách biệt với nguồn không khí cấp cho thợ lặn để thở.
+i) Khi thợ lặn sử dụng thiết bị khí nén cho công việc thì khí cấp cho thiết bị này phải được lấy từ một nguồn riêng từ thiết bị nhận khí khác và nguồn này phải tách biệt với nguồn không khí cấp cho thợ lặn để thở.
 
 
 <a id="muc-2-14-4-6"></a>
@@ -4143,31 +4147,31 @@ i) \- Khi thợ lặn sử dụng thiết bị khí nén cho công việc thì k
 <a id="muc-2-14-4-7"></a>
 ### 2.14.4.7  Truyền (báo) tín hiệu và giao tiếp:
 
-a) \- Hoạt động lặn phải được điều phối bằng hệ thống tín hiệu phù hợp và được tất cả những người có liên quan hiểu rõ;
+a) Hoạt động lặn phải được điều phối bằng hệ thống tín hiệu phù hợp và được tất cả những người có liên quan hiểu rõ;
 
-b) \- Người trợ giúp phải đảm bảo dây tín hiệu và đường cấp (dẫn) khí trong tình trạng hoạt động tốt, ĐBAT cho sử dụng (xem 2.14.4.11);
+b) Người trợ giúp phải đảm bảo dây tín hiệu và đường cấp (dẫn) khí trong tình trạng hoạt động tốt, ĐBAT cho sử dụng (xem 2.14.4.11);
 
-c) \- Trong trường hợp xuống nước từ thiết bị nổi, thợ lặn phải truyền tín hiệu về vị trí của thiết bị nổi này cho những người chịu trách nhiệm quản lý, giám sát trên đất liền để biết và sử dụng trong các trường hợp khẩn cấp;
+c) Trong trường hợp xuống nước từ thiết bị nổi, thợ lặn phải truyền tín hiệu về vị trí của thiết bị nổi này cho những người chịu trách nhiệm quản lý, giám sát trên đất liền để biết và sử dụng trong các trường hợp khẩn cấp;
 
-d) \- Khi thợ lặn thực hiện các hoạt động nguy hiểm dưới nước như nổ mìn hoặc làm việc trong điều kiện dòng chảy xiết thì phải sử dụng điện thoại (hoặc bộ đàm) để liên lạc giữa thợ lặn với người ở trên mặt nước;
+d) Khi thợ lặn thực hiện các hoạt động nguy hiểm dưới nước như nổ mìn hoặc làm việc trong điều kiện dòng chảy xiết thì phải sử dụng điện thoại (hoặc bộ đàm) để liên lạc giữa thợ lặn với người ở trên mặt nước;
 
-đ) \- Điện thoại (hoặc bộ đàm) của thợ lặn phải là loại có thể sử dụng mà không phải cầm bằng tay.
+đ) Điện thoại (hoặc bộ đàm) của thợ lặn phải là loại có thể sử dụng mà không phải cầm bằng tay.
 
 
 <a id="muc-2-14-4-8"></a>
 ### 2.14.4.8  Chiếu sáng:
 
-a) \- Phải cung cấp ánh sáng điện cho thợ lặn khi làm việc vào ban đêm hoặc những khu vực không đủ sáng dưới nước;
+a) Phải cung cấp ánh sáng điện cho thợ lặn khi làm việc vào ban đêm hoặc những khu vực không đủ sáng dưới nước;
 
-b) \- Đèn điện loại cầm tay hoặc gắn trên mũ lặn hoặc bóng đèn cho thợ lặn phải là đèn pin hoặc là bóng đèn đảm bảo cách điện và điện áp không quá 24 V.
+b) Đèn điện loại cầm tay hoặc gắn trên mũ lặn hoặc bóng đèn cho thợ lặn phải là đèn pin hoặc là bóng đèn đảm bảo cách điện và điện áp không quá 24 V.
 
 
 <a id="muc-2-14-4-9"></a>
 ### 2.14.4.9  Thiết bị nổi:
 
-a) \- Phải có sẵn tàu (thuyền) cứu nạn và các trang thiết bị phục vụ cứu nạn khác;
+a) Phải có sẵn tàu (thuyền) cứu nạn và các trang thiết bị phục vụ cứu nạn khác;
 
-b) \- Thiết bị nổi sử dụng cho hoạt động lặn phải có đủ không gian để làm việc và lưu trữ vật liệu, thiết bị phục vụ thi công, đảm bảo ổn định trên mặt nước và được neo giữ an toàn kể cả trường hợp có gió và dòng chảy.
+b) Thiết bị nổi sử dụng cho hoạt động lặn phải có đủ không gian để làm việc và lưu trữ vật liệu, thiết bị phục vụ thi công, đảm bảo ổn định trên mặt nước và được neo giữ an toàn kể cả trường hợp có gió và dòng chảy.
 
 
 <a id="muc-2-14-4-10"></a>
@@ -4177,11 +4181,11 @@ b) \- Thiết bị nổi sử dụng cho hoạt động lặn phải có đủ k
 <a id="muc-2-14-4-11"></a>
 ### 2.14.4.11  Kiểm tra, thử nghiệm và bảo trì trang thiết bị lặn:
 
-a) \- Các trang thiết bị lặn trước khi đưa vào sử dụng lần đầu phải được kiểm tra, thử nghiệm và xác nhận ĐBAT để sử dụng;
+a) Các trang thiết bị lặn trước khi đưa vào sử dụng lần đầu phải được kiểm tra, thử nghiệm và xác nhận ĐBAT để sử dụng;
 
-b) \- Trước mỗi ca làm việc, trang thiết bị lặn phải được kiểm tra đầy đủ về điều kiện ĐBAT cho sử dụng và phải được người có thẩm quyền (xem 2.14.1.1) chấp thuận;
+b) Trước mỗi ca làm việc, trang thiết bị lặn phải được kiểm tra đầy đủ về điều kiện ĐBAT cho sử dụng và phải được người có thẩm quyền (xem 2.14.1.1) chấp thuận;
 
-c) \- Chỉ được phép sử dụng trang thiết bị lặn và máy, thiết bị hỗ trợ lặn (xem quy định dưới đây) nếu trong vòng 24 giờ trước khi sử dụng, chúng đã được người quản lý trang thiết bị lặn kiểm tra, thử nghiệm và xác nhận ĐBAT đối với:
+c) Chỉ được phép sử dụng trang thiết bị lặn và máy, thiết bị hỗ trợ lặn (xem quy định dưới đây) nếu trong vòng 24 giờ trước khi sử dụng, chúng đã được người quản lý trang thiết bị lặn kiểm tra, thử nghiệm và xác nhận ĐBAT đối với:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Máy bơm, máy nén khí (hoặc xi lanh), đường ống cấp khí về: Rò rỉ, khả năng chịu áp suất cao hơn áp suất làm việc, khả năng cung cấp không khí cho thợ lặn trong khoảng thời gian mà máy bơm hoặc máy nén khí không hoạt động;
 
@@ -4189,13 +4193,13 @@ c) \- Chỉ được phép sử dụng trang thiết bị lặn và máy, thiế
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Các trang thiết bị lặn độc lập, đồng bộ.
 
-d) \- Khi không sử dụng, các trang thiết bị lặn phải được cất giữ trong phòng hoặc tủ chứa phù hợp và không được phép sử dụng chúng cho bất kỳ mục đích nào khác;
+d) Khi không sử dụng, các trang thiết bị lặn phải được cất giữ trong phòng hoặc tủ chứa phù hợp và không được phép sử dụng chúng cho bất kỳ mục đích nào khác;
 
-đ) \- Các trang thiết bị lặn phải được rửa bằng nước sạch (không được sử dụng nước mặn để làm sạch), để ráo nước và làm khô trước khi cất vào phòng hoặc tủ chứa;
+đ) Các trang thiết bị lặn phải được rửa bằng nước sạch (không được sử dụng nước mặn để làm sạch), để ráo nước và làm khô trước khi cất vào phòng hoặc tủ chứa;
 
-e) \- Trang phục lặn và ống cấp khí phải được cất giữ ở nơi khô ráo, không có dầu, mỡ hoặc hắc ín;
+e) Trang phục lặn và ống cấp khí phải được cất giữ ở nơi khô ráo, không có dầu, mỡ hoặc hắc ín;
 
-g) \- Định kỳ không ít hơn 01 lần/03 tháng, các trang thiết bị lặn phải được kiểm tra toàn diện, kỹ lưỡng để bảo trì hoặc thay thế các phụ kiện, bộ phận (hoặc cả thiết bị khi cần thiết) theo chỉ dẫn của nhà sản xuất và (hoặc) tiêu chuẩn áp dụng.
+g) Định kỳ không ít hơn 01 lần/03 tháng, các trang thiết bị lặn phải được kiểm tra toàn diện, kỹ lưỡng để bảo trì hoặc thay thế các phụ kiện, bộ phận (hoặc cả thiết bị khi cần thiết) theo chỉ dẫn của nhà sản xuất và (hoặc) tiêu chuẩn áp dụng.
 
 
 <a id="muc-2-14-5"></a>
@@ -4213,23 +4217,23 @@ g) \- Định kỳ không ít hơn 01 lần/03 tháng, các trang thiết bị l
 <a id="muc-2-14-5-3"></a>
 ### 2.14.5.3  Khi thợ lặn xuống nước:
 
-a) \- Thợ lặn phải sử dụng phương tiện ra, vào nước hoặc thiết bị khác được cung cấp cho mục đích lặn; không nhảy xuống nước;
+a) Thợ lặn phải sử dụng phương tiện ra, vào nước hoặc thiết bị khác được cung cấp cho mục đích lặn; không nhảy xuống nước;
 
-b) \- Người trợ giúp phải kiểm tra và đảm bảo bộ đồ lặn của thợ lặn không bị ngấm nước, đồng thời phải giúp thợ lặn xuống nước từ từ;
+b) Người trợ giúp phải kiểm tra và đảm bảo bộ đồ lặn của thợ lặn không bị ngấm nước, đồng thời phải giúp thợ lặn xuống nước từ từ;
 
-c) \- Người trợ giúp phải kiểm tra, giám sát để thợ lặn không lặn xuống quá nhanh; phải đưa thợ lặn lên mặt nước nếu thợ lặn không thực hiện được việc nhận (truyền) tín hiệu.
+c) Người trợ giúp phải kiểm tra, giám sát để thợ lặn không lặn xuống quá nhanh; phải đưa thợ lặn lên mặt nước nếu thợ lặn không thực hiện được việc nhận (truyền) tín hiệu.
 
 
 <a id="muc-2-14-5-4"></a>
 ### 2.14.5.4  Khi thợ lặn ở dưới nước, người trợ giúp phải giám sát thợ lặn liên tục và phải:
 
-a) \- Theo dõi các đường cấp khí và các dây cứu sinh;
+a) Theo dõi các đường cấp khí và các dây cứu sinh;
 
-b) \- Trao đổi tín hiệu với thợ lặn theo những khoảng thời gian phù hợp;
+b) Trao đổi tín hiệu với thợ lặn theo những khoảng thời gian phù hợp;
 
-c) \- Đảm bảo thợ lặn không bị nguy hiểm do hoạt động của tàu, thuyền hoặc các yếu tố nguy hiểm khác trong vùng lân cận nơi thợ lặn làm việc và phải đưa thợ lặn lên mặt nước nếu thợ lặn gặp các yếu tố nguy hiểm;
+c) Đảm bảo thợ lặn không bị nguy hiểm do hoạt động của tàu, thuyền hoặc các yếu tố nguy hiểm khác trong vùng lân cận nơi thợ lặn làm việc và phải đưa thợ lặn lên mặt nước nếu thợ lặn gặp các yếu tố nguy hiểm;
 
-d) \- Trao đổi, thông báo thường xuyên với người có thẩm quyền (xem 2.14.1.1).
+d) Trao đổi, thông báo thường xuyên với người có thẩm quyền (xem 2.14.1.1).
 
 
 <a id="muc-2-14-5-5"></a>
@@ -4259,17 +4263,17 @@ d) \- Trao đổi, thông báo thường xuyên với người có thẩm quyề
 <a id="muc-2-14-5-10"></a>
 ### 2.14.5.10  Trong các hoạt động cứu nạn, cứu hộ, trục vớt dưới nước, không được nâng, kéo các vật dưới nước trước khi thợ lặn đã thông báo bằng tín hiệu đầy đủ các nội dung sau:
 
-a) \- Vật phải trục vớt đã được neo buộc chắc chắn;
+a) Vật phải trục vớt đã được neo buộc chắc chắn;
 
-b) \- Thợ lặn đã di chuyển đến vị trí an toàn cho bản thân và đã đảm bảo các điều kiện an toàn để kéo vật lên mặt nước.
+b) Thợ lặn đã di chuyển đến vị trí an toàn cho bản thân và đã đảm bảo các điều kiện an toàn để kéo vật lên mặt nước.
 
 
 <a id="muc-2-14-5-11"></a>
 ### 2.14.5.11  Thợ lặn phải được đưa lên mặt nước trong các trường hợp sau:
 
-a) \- Tín hiệu truyền (báo) của thợ lặn không rõ;
+a) Tín hiệu truyền (báo) của thợ lặn không rõ;
 
-b) \- Đường cấp khí để thở cho thợ lặn không đảm bảo hoặc gặp trục trặc (ví dụ như bị vướng, mắc vào các vật nặng hoặc cồng kềnh dưới nước).
+b) Đường cấp khí để thở cho thợ lặn không đảm bảo hoặc gặp trục trặc (ví dụ như bị vướng, mắc vào các vật nặng hoặc cồng kềnh dưới nước).
 
 
 <a id="muc-2-14-5-12"></a>
@@ -4279,9 +4283,9 @@ b) \- Đường cấp khí để thở cho thợ lặn không đảm bảo hoặ
 <a id="muc-2-14-5-13"></a>
 ### 2.14.5.13  Nếu thợ lặn ngoi lên mặt nước quá nhanh:
 
-a) \- Đường dây tín hiệu và đường ống cấp khí phải được kéo lên nhanh chóng theo cùng với thợ lặn;
+a) Đường dây tín hiệu và đường ống cấp khí phải được kéo lên nhanh chóng theo cùng với thợ lặn;
 
-b) \- Ngay khi lên mặt nước, thợ lặn phải lặn xuống và sau một khoảng thời gian phù hợp mới được ngoi lên mặt nước (để giảm ảnh hưởng của áp suất).
+b) Ngay khi lên mặt nước, thợ lặn phải lặn xuống và sau một khoảng thời gian phù hợp mới được ngoi lên mặt nước (để giảm ảnh hưởng của áp suất).
 
 
 <a id="muc-2-14-5-14"></a>
@@ -4323,11 +4327,11 @@ b) \- Ngay khi lên mặt nước, thợ lặn phải lặn xuống và sau mộ
 <a id="muc-2-14-6-8"></a>
 ### 2.14.6.8  Người sử dụng lao động phải thực hiện các biện pháp phòng ngừa để đảm bảo thợ lặn không gặp nguy hiểm do các nguy cơ sau:
 
-a) \- Thiết bị nổ mìn bị mắc kẹt hoặc hư hỏng;
+a) Thiết bị nổ mìn bị mắc kẹt hoặc hư hỏng;
 
-b) \- Dây dẫn điện hoặc cầu chì bị lôi, kéo; bị gấp khúc do bị gập, uốn, xoắn;
+b) Dây dẫn điện hoặc cầu chì bị lôi, kéo; bị gấp khúc do bị gập, uốn, xoắn;
 
-c) \- Đường ống cấp khí hoặc dây cứu sinh của thợ lặn bị vướng, mắc vào dây kích nổ, cầu chì, khối nổ.
+c) Đường ống cấp khí hoặc dây cứu sinh của thợ lặn bị vướng, mắc vào dây kích nổ, cầu chì, khối nổ.
 
 
 <a id="muc-2-14-6-9"></a>
@@ -4349,13 +4353,13 @@ c) \- Đường ống cấp khí hoặc dây cứu sinh của thợ lặn bị v
 <a id="muc-2-14-6-13"></a>
 ### 2.14.6.13  Cấm kích nổ trước khi đã kiểm tra và đảm bảo:
 
-a) \- Thợ lặn đã lên khỏi mặt nước và ra khỏi vùng nguy hiểm;
+a) Thợ lặn đã lên khỏi mặt nước và ra khỏi vùng nguy hiểm;
 
-b) \- Các khối nổ không bị thợ lặn vô tình làm xê dịch vị trí so với quy định;
+b) Các khối nổ không bị thợ lặn vô tình làm xê dịch vị trí so với quy định;
 
-c) \- Tất cả người, thiết bị nổi đã di chuyển ra khỏi vùng nguy hiểm;
+c) Tất cả người, thiết bị nổi đã di chuyển ra khỏi vùng nguy hiểm;
 
-d) \- Đã thực hiện đầy đủ các biện pháp phòng ngừa, cứu nạn.
+d) Đã thực hiện đầy đủ các biện pháp phòng ngừa, cứu nạn.
 
 
 <a id="muc-2-14-7"></a>
@@ -4417,19 +4421,19 @@ d) \- Đã thực hiện đầy đủ các biện pháp phòng ngừa, cứu n�
 <a id="muc-2-15-1-2"></a>
 ### 2.15.1.2  Phải chuẩn bị các nội dung sau để phục vụ cho việc phá dỡ công trình:
 
-a) \- Khảo sát và thu thập tất cả thông tin về giải pháp kết cấu, chi tiết liên kết (cấu tạo) kết cấu, bản vẽ hoàn công và (hoặc) bản vẽ triển khai chi tiết thi công công trình;
+a) Khảo sát và thu thập tất cả thông tin về giải pháp kết cấu, chi tiết liên kết (cấu tạo) kết cấu, bản vẽ hoàn công và (hoặc) bản vẽ triển khai chi tiết thi công công trình;
 
 **CHÚ THÍCH:** Trường hợp không có bản vẽ thiết kế, hoàn công của công trình hiện hữu, người quyết định phá dỡ hoặc nhà thầu phá dỡ có trách nhiệm tổ chức (và thực hiện nếu đủ điều kiện năng lực) lập đề cương, khảo sát và lập hồ sơ hiện trạng kết cấu công trình, bao gồm cả các thông tin về việc điều chỉnh, thay đổi công năng sử dụng, kết cấu nếu có (kể cả trong quá trình cải tạo, sửa chữa, nâng cấp).
 
-b) \- Khảo sát và thu thập các thông tin về các chất, hóa chất nguy hiểm có mặt trong công trình; về các hệ thống kỹ thuật đang có để nhận diện các yếu tố nguy hiểm, yếu tố có hại;
+b) Khảo sát và thu thập các thông tin về các chất, hóa chất nguy hiểm có mặt trong công trình; về các hệ thống kỹ thuật đang có để nhận diện các yếu tố nguy hiểm, yếu tố có hại;
 
-c) \- Nhận diện, đánh giá các nguy cơ sụp đổ kết cấu, bộ phận kết cấu công trình trong quá trình phá dỡ;
+c) Nhận diện, đánh giá các nguy cơ sụp đổ kết cấu, bộ phận kết cấu công trình trong quá trình phá dỡ;
 
 **CHÚ THÍCH:** Khi khảo sát kết cấu phải đặc biệt lưu ý đến điều kiện địa chất (nền đất) nơi đặt công trình, tình trạng kết cấu mái (hệ dàn, dầm, sàn mái), loại hình kết cấu được sử dụng cho hệ kết cấu chịu lực chính của công trình (như cột, tường, dầm và kết cấu chịu lực chính khác).
 
-d) \- Khảo sát và xác định vị trí của các cơ sở y tế, viễn thông, sản xuất công nghiệp và các cơ sở khác có sử dụng các thiết bị nhạy cảm với dao động, bụi và tiếng ồn;
+d) Khảo sát và xác định vị trí của các cơ sở y tế, viễn thông, sản xuất công nghiệp và các cơ sở khác có sử dụng các thiết bị nhạy cảm với dao động, bụi và tiếng ồn;
 
-đ) \- Thiết kế phá dỡ (phải bao gồm thông tin chi tiết về trình tự và biện pháp phá dỡ), kế hoạch và biện pháp ĐBAT.
+đ) Thiết kế phá dỡ (phải bao gồm thông tin chi tiết về trình tự và biện pháp phá dỡ), kế hoạch và biện pháp ĐBAT.
 
 **CHÚ THÍCH 1:** Biện pháp ĐBAT khi phá dỡ phải xét đến các yếu tố có liên quan bao gồm nhưng không giới hạn các nội dung sau: Phương pháp, trình tự thực hiện; sử dụng các loại máy, thiết bị, dụng cụ; biện pháp che chắn; KCCĐT; giàn giáo và phương tiện tiếp cận khác; biện pháp đảm bảo vệ sinh, môi trường và các nội dung khác liên quan đến ĐBAT cho người. Các yếu tố nguy hiểm phải được nhận diện và có biện pháp xử lý cụ thể.
 
@@ -4439,9 +4443,9 @@ d) \- Khảo sát và xác định vị trí của các cơ sở y tế, viễn 
 <a id="muc-2-15-1-3"></a>
 ### 2.15.1.3  Trước khi bắt đầu phá dỡ phải thực hiện các nội dung sau:
 
-a) \- Kiểm tra để xác nhận không còn người không có nhiệm vụ ở trong công trường;
+a) Kiểm tra để xác nhận không còn người không có nhiệm vụ ở trong công trường;
 
-b) \- Ngắt tất cả các nguồn và thiết bị cấp điện, khí đốt, nước, hơi nước, các loại khí và nguồn cấp khác cho công trình bị phá dỡ. Trong trường hợp bắt buộc phải sử dụng một số nguồn cấp (ví dụ: sử dụng điện, nước), nguồn cấp phải được bao che kín ĐBAT và có người làm nhiệm vụ bảo vệ, giám sát từ bên ngoài công trình bị phá dỡ.
+b) Ngắt tất cả các nguồn và thiết bị cấp điện, khí đốt, nước, hơi nước, các loại khí và nguồn cấp khác cho công trình bị phá dỡ. Trong trường hợp bắt buộc phải sử dụng một số nguồn cấp (ví dụ: sử dụng điện, nước), nguồn cấp phải được bao che kín ĐBAT và có người làm nhiệm vụ bảo vệ, giám sát từ bên ngoài công trình bị phá dỡ.
 
 
 <a id="muc-2-15-1-4"></a>
@@ -4467,11 +4471,11 @@ b) \- Ngắt tất cả các nguồn và thiết bị cấp điện, khí đốt
 <a id="muc-2-15-1-8"></a>
 ### 2.15.1.8  Trường hợp công trình bị phá dỡ có chứa các vật liệu, chất dễ cháy và (hoặc) khi phá dỡ có sử dụng thì trước và trong quá trình phá dỡ phải thực hiện các biện pháp ĐBAT sau:
 
-a) \- PCCC theo quy định tại 2.1.8;
+a) PCCC theo quy định tại 2.1.8;
 
-b) \- Cách ly công trình bị phá dỡ với các công trình hiện hữu lân cận bằng vật liệu chống cháy;
+b) Cách ly công trình bị phá dỡ với các công trình hiện hữu lân cận bằng vật liệu chống cháy;
 
-c) \- Dọn sạch và vận chuyển đi nơi khác các vật liệu, chất dễ cháy trong công trình.
+c) Dọn sạch và vận chuyển đi nơi khác các vật liệu, chất dễ cháy trong công trình.
 
 
 <a id="muc-2-15-1-9"></a>
@@ -4493,25 +4497,25 @@ c) \- Dọn sạch và vận chuyển đi nơi khác các vật liệu, chất d
 <a id="muc-2-15-1-13"></a>
 ### 2.15.1.13  Không được phép phá dỡ các tường ngầm hoặc kết cấu móng nếu chúng được sử dụng để làm kết cấu chắn đất đá hoặc chống đỡ cho công trình hoặc kết cấu liền kề. Phải thực hiện các công việc sau đây trước khi phá dỡ:
 
-a) \- Gia cố, giằng chống, neo giữ chắc chắn các công trình hoặc kết cấu liền kề; và (hoặc)
+a) Gia cố, giằng chống, neo giữ chắc chắn các công trình hoặc kết cấu liền kề; và (hoặc)
 
-b) \- Chuyển đi hoặc có biện pháp chống đỡ, neo giữ chắc chắn đối với phần đất đá mà tường ngầm hoặc kết cấu móng phải chắn, đỡ.
+b) Chuyển đi hoặc có biện pháp chống đỡ, neo giữ chắc chắn đối với phần đất đá mà tường ngầm hoặc kết cấu móng phải chắn, đỡ.
 
 
 <a id="muc-2-15-1-14"></a>
 ### 2.15.1.14  Kỹ thuật sụp đổ chủ động chỉ được sử dụng để phá dỡ công trình khi thỏa mãn các điều kiện sau:
 
-a) \- Khu vực xung quanh công trình bị phá dỡ tương đối bằng phẳng và đủ rộng cho tất cả các công việc liên quan đến phá dỡ;
+a) Khu vực xung quanh công trình bị phá dỡ tương đối bằng phẳng và đủ rộng cho tất cả các công việc liên quan đến phá dỡ;
 
-b) \- Các thiết bị và người có thể di chuyển đến vị trí an toàn.
+b) Các thiết bị và người có thể di chuyển đến vị trí an toàn.
 
 
 <a id="muc-2-15-1-15"></a>
 ### 2.15.1.15  Trước khi phá dỡ công trình bằng biện pháp kỹ thuật sụp đổ chủ động, trường hợp công trình bị phá dỡ đang không phải chịu tải trọng bằng tải trọng thiết kế, để việc phá dỡ hiệu quả hơn, có thể thực hiện một số công việc theo trình tự sau:
 
-a) \- Trước tiên, giảm bớt trọng lượng công trình cần phá dỡ bằng cách loại bỏ bớt một số vật thừa, cấu kiện phi kết cấu;
+a) Trước tiên, giảm bớt trọng lượng công trình cần phá dỡ bằng cách loại bỏ bớt một số vật thừa, cấu kiện phi kết cấu;
 
-b) \- Sau đó, làm giảm yếu trước kết cấu (giảm KNCL) công trình bằng cách phá dỡ bớt hoặc gây giảm yếu một số kết cấu chịu lực. Việc này phải được tính toán, kiểm tra kỹ để đảm bảo công trình vẫn đủ KNCL và ổn định trước các tác động của gió, va chạm hoặc các tác động khác.
+b) Sau đó, làm giảm yếu trước kết cấu (giảm KNCL) công trình bằng cách phá dỡ bớt hoặc gây giảm yếu một số kết cấu chịu lực. Việc này phải được tính toán, kiểm tra kỹ để đảm bảo công trình vẫn đủ KNCL và ổn định trước các tác động của gió, va chạm hoặc các tác động khác.
 
 **CHÚ THÍCH:** Các loại cấu kiện phi kết cấu xem CHÚ THÍCH 4 tại 2.10.1.1.
 
@@ -4533,11 +4537,11 @@ b) \- Sau đó, làm giảm yếu trước kết cấu (giảm KNCL) công trìn
 <a id="muc-2-15-1-19"></a>
 ### 2.15.1.19  Khi sử dụng quả nặng để phá dỡ:
 
-a) \- Vùng nguy hiểm quanh công trình phải có chiều rộng tối thiểu tính từ điểm tiếp xúc của quả nặng với công trình bằng 1,5 lần chiều cao của công trình được phá dỡ;
+a) Vùng nguy hiểm quanh công trình phải có chiều rộng tối thiểu tính từ điểm tiếp xúc của quả nặng với công trình bằng 1,5 lần chiều cao của công trình được phá dỡ;
 
 **CHÚ THÍCH:** Xem thêm các quy định về vùng nguy hiểm tại 2.1.1.4.
 
-b) \- Các quả nặng phải được kiểm soát để không thể va đập vào các kết cấu hoặc công trình khác ở khu vực lân cận công trình bị phá dỡ.
+b) Các quả nặng phải được kiểm soát để không thể va đập vào các kết cấu hoặc công trình khác ở khu vực lân cận công trình bị phá dỡ.
 
 
 <a id="muc-2-15-1-20"></a>
@@ -4633,27 +4637,27 @@ b) \- Các quả nặng phải được kiểm soát để không thể va đậ
 <a id="muc-2-16-1-2"></a>
 ### 2.16.1.2  Các công việc khảo sát, thiết kế, thi công, lắp đặt, thử nghiệm, kiểm định, nghiệm thu, quản lý, sử dụng, vận hành, sửa chữa, bảo trì và tháo dỡ (nếu có) đối với hệ thống điện phải:
 
-a) \- Được thực hiện bởi các tổ chức, cá nhân đủ điều kiện năng lực theo quy định của pháp luật (nếu có quy định);
+a) Được thực hiện bởi các tổ chức, cá nhân đủ điều kiện năng lực theo quy định của pháp luật (nếu có quy định);
 
-b) \- Tuân thủ quy định của các QCVN về an toàn và kỹ thuật điện, bao gồm: QCVN 01:2020/BCT, QCVN QTĐ 5:2009/BCT, QCVN QTĐ 6:2009/BCT, QCVN QTĐ 7:2009/BCT, QCVN QTĐ 8:2010/BCT, Quy phạm Trang bị điện ngày 11/7/2006 và các quy định khác liên quan đến thiết bị điện, PTBVCN, PCCC nêu tại quy chuẩn này.
+b) Tuân thủ quy định của các QCVN về an toàn và kỹ thuật điện, bao gồm: QCVN 01:2020/BCT, QCVN QTĐ 5:2009/BCT, QCVN QTĐ 6:2009/BCT, QCVN QTĐ 7:2009/BCT, QCVN QTĐ 8:2010/BCT, Quy phạm Trang bị điện ngày 11/7/2006 và các quy định khác liên quan đến thiết bị điện, PTBVCN, PCCC nêu tại quy chuẩn này.
 
 
 <a id="muc-2-16-1-3"></a>
 ### 2.16.1.3  Trước khi bắt đầu và trong quá trình thi công, lắp đặt hệ thống điện, người sử dụng lao động có trách nhiệm kiểm tra và thực hiện đầy đủ các quy định ĐBAT có liên quan đến các công việc thi công nêu tại 2.1 và các mục khác của quy chuẩn này, đặc biệt, phải có đầy đủ các nội dung sau:
 
-a) \- Biện pháp thi công, lắp đặt và ĐBAT điện theo quy định của các QCVN về an toàn điện (xem 2.16.1.2);
+a) Biện pháp thi công, lắp đặt và ĐBAT điện theo quy định của các QCVN về an toàn điện (xem 2.16.1.2);
 
-b) \- PTBVCN chuyên dụng để ĐBAT trước các nguy cơ bị điện giật tại công trường;
+b) PTBVCN chuyên dụng để ĐBAT trước các nguy cơ bị điện giật tại công trường;
 
-c) \- Phương án cứu nạn cho các trường hợp tai nạn hoặc sự cố có liên quan đến điện.
+c) Phương án cứu nạn cho các trường hợp tai nạn hoặc sự cố có liên quan đến điện.
 
 
 <a id="muc-2-16-1-4"></a>
 ### 2.16.1.4  Thiết bị điện, hệ thống điện phải có kích thước và đặc điểm phù hợp với các yêu cầu kỹ thuật và điều kiện làm việc của chúng; và phải:
 
-a) \- Đủ độ bền cơ học để áp ứng điều kiện làm việc trong quá trình thi công, lắp đặt và vận hành;
+a) Đủ độ bền cơ học để áp ứng điều kiện làm việc trong quá trình thi công, lắp đặt và vận hành;
 
-b) \- Không bị hư hỏng (hoặc phải có biện pháp bảo vệ tránh hư hỏng) do nước, bụi, các tác động của nhiệt độ hoặc hóa chất.
+b) Không bị hư hỏng (hoặc phải có biện pháp bảo vệ tránh hư hỏng) do nước, bụi, các tác động của nhiệt độ hoặc hóa chất.
 
 
 <a id="muc-2-16-1-5"></a>
@@ -4703,11 +4707,11 @@ b) \- Không bị hư hỏng (hoặc phải có biện pháp bảo vệ tránh h
 <a id="muc-2-16-1-15"></a>
 ### 2.16.1.15  Trên công trường, công trình, các thông báo, cảnh báo sau đây phải được bố trí ở những nơi phù hợp, dễ thấy:
 
-a) \- Cấm người không có thẩm quyền (hoặc nhiệm vụ) vào phòng thiết bị điện hoặc thao tác, can thiệp vào các thiết bị điện;
+a) Cấm người không có thẩm quyền (hoặc nhiệm vụ) vào phòng thiết bị điện hoặc thao tác, can thiệp vào các thiết bị điện;
 
-b) \- Hướng dẫn cụ thể về trình tự phải thực hiện trong các trường hợp: Hỏa hoạn, sơ cứu, cấp cứu, hồi sức cho những người bị điện giật;
+b) Hướng dẫn cụ thể về trình tự phải thực hiện trong các trường hợp: Hỏa hoạn, sơ cứu, cấp cứu, hồi sức cho những người bị điện giật;
 
-c) \- Tên và cách thức liên lạc (địa chỉ, điện thoại hoặc cách thức liên lạc hiệu quả khác) của ít nhất 02 (hai) người được giao nhiệm vụ quản lý an toàn điện để thông báo, liên lạc khi xảy ra tai nạn do điện, sự cố nguy hiểm như cháy, nổ thiết bị hoặc sự cố khác.
+c) Tên và cách thức liên lạc (địa chỉ, điện thoại hoặc cách thức liên lạc hiệu quả khác) của ít nhất 02 (hai) người được giao nhiệm vụ quản lý an toàn điện để thông báo, liên lạc khi xảy ra tai nạn do điện, sự cố nguy hiểm như cháy, nổ thiết bị hoặc sự cố khác.
 
 
 <a id="muc-2-16-1-16"></a>
@@ -4739,13 +4743,13 @@ c) \- Tên và cách thức liên lạc (địa chỉ, điện thoại hoặc c�
 <a id="muc-2-16-2-4"></a>
 ### 2.16.2.4  Trước khi thực hiện bất kỳ công việc nào liên quan đến dây dẫn điện, thiết bị điện mà chúng không bắt buộc phải luôn duy trì ở tình trạng có điện, phải tuân thủ các quy định sau:
 
-a) \- Người quản lý an toàn điện phải ngắt điện, kiểm tra để chắc chắn là trong dây dẫn, thiết bị không còn điện sau khi đã ngắt điện;
+a) Người quản lý an toàn điện phải ngắt điện, kiểm tra để chắc chắn là trong dây dẫn, thiết bị không còn điện sau khi đã ngắt điện;
 
-b) \- Phải thực hiện các biện pháp phòng ngừa (biển cảnh báo, rào chắn tạm, có người giám sát) để ngăn chặn việc đóng điện hoặc thiết bị khởi động ngoài chủ định;
+b) Phải thực hiện các biện pháp phòng ngừa (biển cảnh báo, rào chắn tạm, có người giám sát) để ngăn chặn việc đóng điện hoặc thiết bị khởi động ngoài chủ định;
 
-c) \- Các dây dẫn điện, thiết bị điện phải được nối đất, có biển cảnh báo ”Đã nối đất” và xử lý đoản mạch;
+c) Các dây dẫn điện, thiết bị điện phải được nối đất, có biển cảnh báo ”Đã nối đất” và xử lý đoản mạch;
 
-d) \- Các bộ phận mang điện hoặc thiết bị điện đang hoạt động ở khu vực lân cận phải được bảo vệ phù hợp (bằng biển cảnh báo, rào chắn tạm, có người giám sát) để tránh tiếp xúc ngẫu nhiên.
+d) Các bộ phận mang điện hoặc thiết bị điện đang hoạt động ở khu vực lân cận phải được bảo vệ phù hợp (bằng biển cảnh báo, rào chắn tạm, có người giám sát) để tránh tiếp xúc ngẫu nhiên.
 
 
 <a id="muc-2-16-2-5"></a>
@@ -4815,9 +4819,9 @@ d) \- Các bộ phận mang điện hoặc thiết bị điện đang hoạt đ�
 <a id="muc-2-17-1-6"></a>
 ### 2.17.1.6  Để giảm thiểu các nguy cơ gây mất an toàn, trừ trường hợp bất khả kháng, phải thực hiện việc thi công nổ mìn:
 
-a) \- Trong giờ nghỉ hoặc ngoài giờ làm việc;
+a) Trong giờ nghỉ hoặc ngoài giờ làm việc;
 
-b) \- Trên mặt đất vào ban ngày.
+b) Trên mặt đất vào ban ngày.
 
 
 <a id="muc-2-17-1-7"></a>
@@ -4827,11 +4831,11 @@ b) \- Trên mặt đất vào ban ngày.
 <a id="muc-2-17-1-8"></a>
 ### 2.17.1.8  Nếu việc thi công nổ mìn có thể gây nguy hiểm cho người của các tổ chức khác hoặc người ở khu vực lân cận:
 
-a) \- Thời gian chuẩn bị và thời điểm thực hiện việc nổ mìn phải được thông báo bằng văn bản đến các tổ chức, cá nhân có liên quan để biết;
+a) Thời gian chuẩn bị và thời điểm thực hiện việc nổ mìn phải được thông báo bằng văn bản đến các tổ chức, cá nhân có liên quan để biết;
 
-b) \- Chỉ được phép kích nổ sau khi đã phát đi tín hiệu cảnh báo phù hợp theo quy định;
+b) Chỉ được phép kích nổ sau khi đã phát đi tín hiệu cảnh báo phù hợp theo quy định;
 
-c) \- Phải thực hiện các biện pháp ngăn chặn xâm nhập vùng nguy hiểm và bố trí người canh gác, giám sát.
+c) Phải thực hiện các biện pháp ngăn chặn xâm nhập vùng nguy hiểm và bố trí người canh gác, giám sát.
 
 
 <a id="muc-2-17-1-9"></a>
@@ -4855,15 +4859,15 @@ c) \- Phải thực hiện các biện pháp ngăn chặn xâm nhập vùng nguy
 <a id="muc-2-17-1-13"></a>
 ### 2.17.1.13  Để ngăn chặn người xâm nhập vào vùng nguy hiểm trong quá trình thực hiện vụ nổ, phải thực hiện đầy đủ các quy định sau:
 
-a) \- Có rào chắn chống xâm nhập;
+a) Có rào chắn chống xâm nhập;
 
-b) \- Bố trí ở nơi dễ thấy các biển báo “Chú ý quan sát - Khu vực thi công nổ mìn”;
+b) Bố trí ở nơi dễ thấy các biển báo “Chú ý quan sát - Khu vực thi công nổ mìn”;
 
-c) \- Bố trí các cờ cảnh báo;
+c) Bố trí các cờ cảnh báo;
 
-d) \- Bố trí ở nơi dễ thấy các thông báo về việc thi công nổ mìn;
+d) Bố trí ở nơi dễ thấy các thông báo về việc thi công nổ mìn;
 
-đ) \- Bố trí đủ người giám sát, bảo vệ liên tục 24/24 giờ.
+đ) Bố trí đủ người giám sát, bảo vệ liên tục 24/24 giờ.
 
 
 <a id="muc-2-17-1-14"></a>
@@ -4893,15 +4897,15 @@ d) \- Bố trí ở nơi dễ thấy các thông báo về việc thi công nổ
 <a id="muc-2-17-2-4"></a>
 ### 2.17.2.4  Phương tiện giao thông sử dụng để vận chuyển chất nổ phải:
 
-a) \- Trong tình trạng hoạt động tốt và chỉ được phép vận hành theo lệnh;
+a) Trong tình trạng hoạt động tốt và chỉ được phép vận hành theo lệnh;
 
-b) \- Có sàn gỗ vững chắn hoặc sàn kim loại không phát ánh sáng;
+b) Có sàn gỗ vững chắn hoặc sàn kim loại không phát ánh sáng;
 
-c) \- Có cấu tạo phù hợp để ngăn ngừa chất nổ bị rơi ra ngoài;
+c) Có cấu tạo phù hợp để ngăn ngừa chất nổ bị rơi ra ngoài;
 
-d) \- Có tối thiểu 02 (hai) bình chữa cháy phù hợp;
+d) Có tối thiểu 02 (hai) bình chữa cháy phù hợp;
 
-đ) \- Được đánh dấu rõ ràng bằng một lá cờ có màu đỏ hoặc màu phù hợp với quy định; có chữ hoặc cách thức phù hợp khác để nhận biết chúng đang được sử dụng vận chuyển chất nổ.
+đ) Được đánh dấu rõ ràng bằng một lá cờ có màu đỏ hoặc màu phù hợp với quy định; có chữ hoặc cách thức phù hợp khác để nhận biết chúng đang được sử dụng vận chuyển chất nổ.
 
 
 <a id="muc-2-17-2-5"></a>
@@ -4919,33 +4923,33 @@ d) \- Có tối thiểu 02 (hai) bình chữa cháy phù hợp;
 <a id="muc-2-17-2-8"></a>
 ### 2.17.2.8  Kho chứa chất nổ để sử dụng lâu dài phải tuân thủ quy định của QCVN 01:2019/BCT và các quy định sau:
 
-a) \- Đặt ở vị trí đảm bảo khoảng cách an toàn cho các công trình, khu vực đang được sử dụng (có người ở, làm việc hoặc có người, phương tiện giao thông qua lại);
+a) Đặt ở vị trí đảm bảo khoảng cách an toàn cho các công trình, khu vực đang được sử dụng (có người ở, làm việc hoặc có người, phương tiện giao thông qua lại);
 
-b) \- Có kết cấu và cấu tạo vững chắc, có khả năng chống đạn và chống cháy;
+b) Có kết cấu và cấu tạo vững chắc, có khả năng chống đạn và chống cháy;
 
-c) \- Đảm bảo sạch sẽ, khô ráo, thoáng mát và chống được các tác động của sương, băng giá;
+c) Đảm bảo sạch sẽ, khô ráo, thoáng mát và chống được các tác động của sương, băng giá;
 
-d) \- Có khóa chắc chắn và có người bảo vệ liên lục 24/24 giờ.
+d) Có khóa chắc chắn và có người bảo vệ liên lục 24/24 giờ.
 
 
 <a id="muc-2-17-2-9"></a>
 ### 2.17.2.9  Trong kho chứa chất nổ:
 
-a) \- Chỉ được sử dụng các thiết bị chiếu sáng điện, có khả năng chống cháy, nổ;
+a) Chỉ được sử dụng các thiết bị chiếu sáng điện, có khả năng chống cháy, nổ;
 
-b) \- Không được lưu trữ chất dễ cháy hoặc hoặc sử dụng các vật kim loại phát sáng được.
+b) Không được lưu trữ chất dễ cháy hoặc hoặc sử dụng các vật kim loại phát sáng được.
 
 
 <a id="muc-2-17-2-10"></a>
 ### 2.17.2.10  Trong kho chứa chất nổ hoặc trong vùng nguy hiểm tại công trường (khu vực đã có chất nổ được chuyển đến), cấm thực hiện các hành vi sau:
 
-a) \- Hút thuốc lá;
+a) Hút thuốc lá;
 
-b) \- Sử dụng diêm, lửa trần, bóng đèn chiếu sáng không có khả năng chống cháy, nổ;
+b) Sử dụng diêm, lửa trần, bóng đèn chiếu sáng không có khả năng chống cháy, nổ;
 
-c) \- Sử dụng vũ khí;
+c) Sử dụng vũ khí;
 
-d) \- Để tích tụ các vật dễ cháy và bay được như cỏ, lá cây, mảnh gỗ nhỏ.
+d) Để tích tụ các vật dễ cháy và bay được như cỏ, lá cây, mảnh gỗ nhỏ.
 
 
 <a id="muc-2-17-2-11"></a>
@@ -5019,19 +5023,19 @@ d) \- Để tích tụ các vật dễ cháy và bay được như cỏ, lá câ
 <a id="muc-2-18-1-3"></a>
 ### 2.18.1.3  Các biện pháp ĐBAT phải tập trung vào việc loại bỏ hoặc làm giảm nguy cơ từ nguồn phát sinh các chất, hóa chất nguy hiểm và đặc biệt lưu ý đến các nội dung sau:
 
-a) \- Phải xem xét ưu tiên lựa chọn sử dụng các chất, hóa chất, vật liệu, sản phẩm xây dựng an toàn trong thiết kế xây dựng. Trong quá trình thi công, phải ưu tiên lựa chọn các máy, thiết bị thi công, các biện pháp thi công khó gây tổn thương hoặc nguy hiểm đến tính mạng của người lao động;
+a) Phải xem xét ưu tiên lựa chọn sử dụng các chất, hóa chất, vật liệu, sản phẩm xây dựng an toàn trong thiết kế xây dựng. Trong quá trình thi công, phải ưu tiên lựa chọn các máy, thiết bị thi công, các biện pháp thi công khó gây tổn thương hoặc nguy hiểm đến tính mạng của người lao động;
 
-b) \- Ngăn chặn, hạn chế sự tiếp xúc trực tiếp hoặc giảm thiểu tác động của các yếu tố có hại bằng việc sử dụng các biện pháp kỹ thuật, biện pháp tổ chức và quản trị;
+b) Ngăn chặn, hạn chế sự tiếp xúc trực tiếp hoặc giảm thiểu tác động của các yếu tố có hại bằng việc sử dụng các biện pháp kỹ thuật, biện pháp tổ chức và quản trị;
 
-c) \- Có biện pháp giảm tiếng ồn, rung động do các máy, thiết bị thi công hoặc công việc thi công gây ra;
+c) Có biện pháp giảm tiếng ồn, rung động do các máy, thiết bị thi công hoặc công việc thi công gây ra;
 
-d) \- Kiểm soát việc xả thải, phát tán các chất, hóa chất nguy hiểm vào môi trường;
+d) Kiểm soát việc xả thải, phát tán các chất, hóa chất nguy hiểm vào môi trường;
 
-đ) \- Đào tạo, huấn luyện về cách thao tác đúng (kể cả tư thế đứng), phương pháp thực hiện đúng hoặc quy trình phải tuân thủ để người lao động tránh được các chấn thương, tai nạn ngoài ý muốn, bệnh nghề nghiệp khi họ phải: Nâng, bốc, mang, vác các vật nặng hoặc sử dụng các thiết bị cầm tay; làm việc ở các vị trí cố định; thực hiện các thao tác, công việc có tính chất lặp đi lặp lại;
+đ) Đào tạo, huấn luyện về cách thao tác đúng (kể cả tư thế đứng), phương pháp thực hiện đúng hoặc quy trình phải tuân thủ để người lao động tránh được các chấn thương, tai nạn ngoài ý muốn, bệnh nghề nghiệp khi họ phải: Nâng, bốc, mang, vác các vật nặng hoặc sử dụng các thiết bị cầm tay; làm việc ở các vị trí cố định; thực hiện các thao tác, công việc có tính chất lặp đi lặp lại;
 
-e) \- Có biện pháp bảo vệ phù hợp để ứng phó với các điều kiện khí hậu có khả năng gây nguy hiểm cho người lao động;
+e) Có biện pháp bảo vệ phù hợp để ứng phó với các điều kiện khí hậu có khả năng gây nguy hiểm cho người lao động;
 
-g) \- Ngoài ra, khi các nội dung nêu từ điểm a đến e tại mục này không phù hợp hoặc không thể thực hiện được đầy đủ, người sử dụng lao động phải thực hiện các nội dung sau:
+g) Ngoài ra, khi các nội dung nêu từ điểm a đến e tại mục này không phù hợp hoặc không thể thực hiện được đầy đủ, người sử dụng lao động phải thực hiện các nội dung sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đào tạo, huấn luyện cho người lao động về tất cả những kiến thức, kỹ năng để loại bỏ hoặc giảm thiểu các yếu tố có hại;
 
@@ -5057,17 +5061,17 @@ g) \- Ngoài ra, khi các nội dung nêu từ điểm a đến e tại mục n�
 <a id="muc-2-18-2-3"></a>
 ### 2.18.2.3  Người sử dụng lao động phải:
 
-a) \- Lập kế hoạch và thực hiện quan trắc, kiểm soát môi trường lao động theo quy định của pháp luật về ATVSLĐ;
+a) Lập kế hoạch và thực hiện quan trắc, kiểm soát môi trường lao động theo quy định của pháp luật về ATVSLĐ;
 
-b) \- Trước khi thi công, phổ biến cho người lao động biết và hiểu về tất cả các yếu tố có hại, yếu tố nguy hiểm trên công trường; đào tạo, huấn luyện để người lao động có thể chủ động tránh được các nguy cơ ảnh hưởng đến an toàn và sức khỏe của họ xuất phát từ các loại công việc khác nhau trên công trường (kể cả công việc mà họ không thực hiện nhưng có thể bị ảnh hưởng).
+b) Trước khi thi công, phổ biến cho người lao động biết và hiểu về tất cả các yếu tố có hại, yếu tố nguy hiểm trên công trường; đào tạo, huấn luyện để người lao động có thể chủ động tránh được các nguy cơ ảnh hưởng đến an toàn và sức khỏe của họ xuất phát từ các loại công việc khác nhau trên công trường (kể cả công việc mà họ không thực hiện nhưng có thể bị ảnh hưởng).
 
 
 <a id="muc-2-18-2-4"></a>
 ### 2.18.2.4  Người sử dụng lao động phải thực hiện việc đào tạo, huấn luyện về ATVSLĐ cho người lao động theo quy định của pháp luật về ATVSLĐ; đặc biệt lưu ý các trường hợp sau:
 
-a) \- Khi có thay đổi liên quan đến người lao động về: Công việc (hoặc nhiệm vụ); máy, thiết bị thi công; công nghệ thi công; quy trình và biện pháp thi công; vật tư, vật liệu, sản phẩm và các chất sẽ sử dụng; thiết bị bảo vệ, PTBVCN và các thay đổi khác (nếu có);
+a) Khi có thay đổi liên quan đến người lao động về: Công việc (hoặc nhiệm vụ); máy, thiết bị thi công; công nghệ thi công; quy trình và biện pháp thi công; vật tư, vật liệu, sản phẩm và các chất sẽ sử dụng; thiết bị bảo vệ, PTBVCN và các thay đổi khác (nếu có);
 
-b) \- Người lao động không làm việc từ 06 (sáu) tháng trở lên ở công trường.
+b) Người lao động không làm việc từ 06 (sáu) tháng trở lên ở công trường.
 
 Sơ cứu
 
@@ -5083,15 +5087,15 @@ Thiết bị cứu nạn và hồi sức phải phù hợp với yêu cầu. Cá
 
 Bộ (hộp) dụng cụ sơ cứu phải:
 
-a) \- Được trang bị tại nơi làm việc kể các vị trí tách biệt như đường đi phục vụ bảo trì (nếu phù hợp), trên các phương tiện vận chuyển, máy, thiết bị thi công khác;
+a) Được trang bị tại nơi làm việc kể các vị trí tách biệt như đường đi phục vụ bảo trì (nếu phù hợp), trên các phương tiện vận chuyển, máy, thiết bị thi công khác;
 
-b) \- Được bảo vệ chống ô nhiễm do bụi, hơi ẩm, dầu mỡ, hóa chất và những yếu tố khác có thể làm hư hỏng chúng;
+b) Được bảo vệ chống ô nhiễm do bụi, hơi ẩm, dầu mỡ, hóa chất và những yếu tố khác có thể làm hư hỏng chúng;
 
-c) \- Không được chứa bất cứ thứ gì khác ngoài vật tư, dụng cụ sử dụng cho sơ cứu;
+c) Không được chứa bất cứ thứ gì khác ngoài vật tư, dụng cụ sử dụng cho sơ cứu;
 
-d) \- Bên trong, có sẵn các hướng dẫn đơn giản, rõ ràng và những việc phải tuân thủ;
+d) Bên trong, có sẵn các hướng dẫn đơn giản, rõ ràng và những việc phải tuân thủ;
 
-đ) \- Được người quản lý bộ phận y tế hoặc người làm nhiệm vụ sơ cứu thường xuyên kiểm tra và bảo quản đúng cách.
+đ) Được người quản lý bộ phận y tế hoặc người làm nhiệm vụ sơ cứu thường xuyên kiểm tra và bảo quản đúng cách.
 
 Yêu cầu về cơ sở vật chất và nhân lực của bộ phận y tế công trường phải căn cứ vào số lượng người lao động làm việc trong một ca bất kỳ theo quy định của pháp luật về y tế và phải căn cứ vào các loại tai nạn có thể có trên công trường để chuẩn bị vật tư, trang thiết bị y tế phù hợp. Bộ phận y tế phải do người có trình độ, đủ điều kiện theo quy định quản lý và chịu trách nhiệm.
 
@@ -5153,9 +5157,9 @@ Chất, hóa chất nguy hiểm
 <a id="muc-2-18-4-9"></a>
 ### 2.18.4.9  Khi sử dụng các chất, hóa chất nguy hiểm, người lao động phải:
 
-a) \- Tránh để da tiếp xúc với các chất, hóa chất nguy hiểm, đặc biệt với các loại có thể xâm nhập qua da (ví dụ: một số chất bảo quản gỗ) hoặc có thể gây viêm da (ví dụ: xi măng ướt);
+a) Tránh để da tiếp xúc với các chất, hóa chất nguy hiểm, đặc biệt với các loại có thể xâm nhập qua da (ví dụ: một số chất bảo quản gỗ) hoặc có thể gây viêm da (ví dụ: xi măng ướt);
 
-b) \- Phải vệ sinh cá nhân, làm sạch quần áo, dụng cụ ngay sau khi thực hiện công việc có liên quan đến chất, hóa chất nguy hiểm.
+b) Phải vệ sinh cá nhân, làm sạch quần áo, dụng cụ ngay sau khi thực hiện công việc có liên quan đến chất, hóa chất nguy hiểm.
 
 **CHÚ THÍCH:** Dị ứng hoặc viêm da do một số chất nhất định có thể giảm thiểu bằng cách sử dụng các chất phụ gia khác (các chất phụ gia này có thể đưa vào từ giai đoạn sản xuất; ví dụ: thêm sắt sunfat vào xi măng và các sản phẩm xi măng có chứa crom hóa trị sáu).
 
@@ -5201,11 +5205,11 @@ Không khí nguy hiểm, độc hại
 <a id="muc-2-18-5-6"></a>
 ### 2.18.5.6  Khi người lao động đang ở trong không gian hạn chế hoặc khu vực có không khí nguy hiểm, độc hại, người sử dụng lao động phải đảm bảo:
 
-a) \- Có đủ các phương tiện và thiết bị dự phòng trong tình trạng sử dụng tốt, bao gồm các thiết bị thở, thiết bị hồi sức và cấp oxy để sử dụng cho mục đích cứu nạn;
+a) Có đủ các phương tiện và thiết bị dự phòng trong tình trạng sử dụng tốt, bao gồm các thiết bị thở, thiết bị hồi sức và cấp oxy để sử dụng cho mục đích cứu nạn;
 
-b) \- Có người làm nhiệm vụ cứu nạn trực bên trong khu vực làm việc hoặc ở gần các lỗ mở, cửa mở (nơi dẫn đến khu vực có không khí ĐBAT);
+b) Có người làm nhiệm vụ cứu nạn trực bên trong khu vực làm việc hoặc ở gần các lỗ mở, cửa mở (nơi dẫn đến khu vực có không khí ĐBAT);
 
-c) \- Có đủ các phương tiện, phương pháp liên lạc hiệu quả giữa người lao động với những người làm nhiệm vụ cứu nạn.
+c) Có đủ các phương tiện, phương pháp liên lạc hiệu quả giữa người lao động với những người làm nhiệm vụ cứu nạn.
 
 Nguy cơ phóng xạ, bức xạ
 
@@ -5241,17 +5245,17 @@ Làm việc trong môi trường nóng, lạnh, ẩm
 <a id="muc-2-18-7-1"></a>
 ### 2.18.7.1  Người lao động phải làm việc trong môi trường nóng, lạnh hoặc ẩm ướt kéo dài có thể bị suy giảm sức khỏe. Trong trường hợp này, người sử dụng lao động có trách nhiệm thực hiện đầy đủ các biện pháp phòng ngừa để đảm bảo sức khỏe cho người lao động trong khi làm việc theo quy định của pháp luật về ATVSLĐ và đặc biệt chú ý đến các nội dung sau:
 
-a) \- Bố trí, sắp xếp hợp lý về khối lượng và thời gian làm việc phù hợp với tình trạng sức khỏe của người lao động; đặc biệt chú ý đến người phải làm việc trong ca bin, trong không gian hạn chế, dưới nước hoặc ngoài trời;
+a) Bố trí, sắp xếp hợp lý về khối lượng và thời gian làm việc phù hợp với tình trạng sức khỏe của người lao động; đặc biệt chú ý đến người phải làm việc trong ca bin, trong không gian hạn chế, dưới nước hoặc ngoài trời;
 
-b) \- Hướng dẫn để người lao động tự nhận biết được các biểu hiện sớm của rối loạn, mệt mỏi;
+b) Hướng dẫn để người lao động tự nhận biết được các biểu hiện sớm của rối loạn, mệt mỏi;
 
-c) \- Cung cấp đầy đủ PTBVCN cho người lao động;
+c) Cung cấp đầy đủ PTBVCN cho người lao động;
 
-d) \- Theo dõi sức khỏe, giám sát y tế thường xuyên khi người lao động làm việc;
+d) Theo dõi sức khỏe, giám sát y tế thường xuyên khi người lao động làm việc;
 
-đ) \- Đảm bảo đầy đủ nhân lực, trang thiết bị, phương tiện sơ cứu, cấp cứu; tổ chức huấn luyện sơ cứu, cấp cứu;
+đ) Đảm bảo đầy đủ nhân lực, trang thiết bị, phương tiện sơ cứu, cấp cứu; tổ chức huấn luyện sơ cứu, cấp cứu;
 
-e) \- Theo dõi sức khỏe và diễn biến bệnh nghề nghiệp của người lao động.
+e) Theo dõi sức khỏe và diễn biến bệnh nghề nghiệp của người lao động.
 
 
 <a id="muc-2-18-7-2"></a>
@@ -5263,35 +5267,35 @@ Tiếng ồn và rung động
 <a id="muc-2-18-8-1"></a>
 ### 2.18.8.1  Để giảm các tác động có hại cho người lao động do tiếng ồn, rung động từ các máy, thiết bị thi công, người sử dụng lao động có trách nhiệm thực hiện các biện pháp sau:
 
-a) \- Ưu tiên sử dụng các loại máy, thiết bị thi công, quy trình và biện pháp thi công ít (giảm thiểu) tiếng ồn, rung động theo quy định tại 2.18.8.2;
+a) Ưu tiên sử dụng các loại máy, thiết bị thi công, quy trình và biện pháp thi công ít (giảm thiểu) tiếng ồn, rung động theo quy định tại 2.18.8.2;
 
-b) \- Bố trí công việc hợp lý để người lao động giảm được việc tiếp xúc nhiều hoặc thời gian tiếp xúc trực tiếp với các máy, thiết bị và các hoạt động có tiếng ồn, rung động theo quy định tại 2.18.8.3;
+b) Bố trí công việc hợp lý để người lao động giảm được việc tiếp xúc nhiều hoặc thời gian tiếp xúc trực tiếp với các máy, thiết bị và các hoạt động có tiếng ồn, rung động theo quy định tại 2.18.8.3;
 
-c) \- Cung cấp cho người lao động các PTBVCN (loại có thể sử dụng cùng với mũ bảo hộ) để bảo vệ thính lực khi tiếng ồn vượt quá giới hạn cho phép theo quy định tại QCVN 24:2016/BYT và các quy định khác của pháp luật về ATVSLĐ;
+c) Cung cấp cho người lao động các PTBVCN (loại có thể sử dụng cùng với mũ bảo hộ) để bảo vệ thính lực khi tiếng ồn vượt quá giới hạn cho phép theo quy định tại QCVN 24:2016/BYT và các quy định khác của pháp luật về ATVSLĐ;
 
-d) \- Cung cấp găng tay bảo hộ phù hợp cho người lao động khi độ rung vượt quá giới hạn cho phép quy định tại QCVN 27:2016/BYT.
+d) Cung cấp găng tay bảo hộ phù hợp cho người lao động khi độ rung vượt quá giới hạn cho phép quy định tại QCVN 27:2016/BYT.
 
 
 <a id="muc-2-18-8-2"></a>
 ### 2.18.8.2  Các loại máy, thiết bị thi công, giải pháp kỹ thuật, công nghệ phù hợp, hiện đại cần được xem xét, ưu tiên lựa chọn để giảm thiểu ảnh hưởng của tiếng ồn, rung động như sau:
 
-a) \- Sử dụng búa (máy, thiết bị) khoan, phá thủy lực, điện khí nén thay thế cho búa (máy, thiết bị) khoan, phá khí nén;
+a) Sử dụng búa (máy, thiết bị) khoan, phá thủy lực, điện khí nén thay thế cho búa (máy, thiết bị) khoan, phá khí nén;
 
-b) \- Sử dụng các máy đầm, rung; búa (máy, thiết bị) khoan có điều khiển từ xa;
+b) Sử dụng các máy đầm, rung; búa (máy, thiết bị) khoan có điều khiển từ xa;
 
-c) \- Sử dụng vỏ cách âm và thiết kế cải tiến cho hệ thống xả khí nén, máy cắt, cánh quạt, máy cưa và ống xả của động cơ đốt trong cũng như động cơ của các máy đó;
+c) Sử dụng vỏ cách âm và thiết kế cải tiến cho hệ thống xả khí nén, máy cắt, cánh quạt, máy cưa và ống xả của động cơ đốt trong cũng như động cơ của các máy đó;
 
-d) \- Các biện pháp hỗ trợ hoặc giữ cho các công cụ điều khiển bằng tay tốt hơn để giảm các tác động của rung động hoặc giảm rung động tốt hơn trong việc điều khiển xe, máy (kể cả cho ghế ngồi trên xe, máy).
+d) Các biện pháp hỗ trợ hoặc giữ cho các công cụ điều khiển bằng tay tốt hơn để giảm các tác động của rung động hoặc giảm rung động tốt hơn trong việc điều khiển xe, máy (kể cả cho ghế ngồi trên xe, máy).
 
 
 <a id="muc-2-18-8-3"></a>
 ### 2.18.8.3  Người sử dụng lao động phải ưu tiên cho người lao động giảm thời gian tiếp xúc trực tiếp với tiếng ồn, rung động trong khi vận hành các loại máy, thiết bị sau:
 
-a) \- Búa, máy khoan, phá; máy nén khí;
+a) Búa, máy khoan, phá; máy nén khí;
 
-b) \- Thiết bị cầm tay có tiếng ồn, độ rung lớn (ví dụ: các loại súng bắn đinh, vít);
+b) Thiết bị cầm tay có tiếng ồn, độ rung lớn (ví dụ: các loại súng bắn đinh, vít);
 
-c) \- Các loại máy đầm rung điều khiển bằng tay, đặc biệt là khi làm việc trong điều kiện thời tiết lạnh.
+c) Các loại máy đầm rung điều khiển bằng tay, đặc biệt là khi làm việc trong điều kiện thời tiết lạnh.
 
 Bụi
 
@@ -5299,13 +5303,13 @@ Bụi
 <a id="muc-2-18-9-1"></a>
 ### 2.18.9.1  Để giảm các tác động có hại tới người lao động do bụi từ các máy, thiết bị và trong quá trình thi công, người sử dụng lao động có trách nhiệm thực hiện các biện pháp sau:
 
-a) \- Sử dụng máy, thiết bị thi công và áp dụng quy trình, biện pháp thi công ít phát sinh bụi;
+a) Sử dụng máy, thiết bị thi công và áp dụng quy trình, biện pháp thi công ít phát sinh bụi;
 
-b) \- Sử dụng các thiết bị, biện pháp đảm bảo kiểm soát bụi, đặc biệt là bụi mịn như sử dụng máy, thiết bị lọc bụi hoặc làm ẩm phù hợp và phải ĐBAT điện, hóa chất;
+b) Sử dụng các thiết bị, biện pháp đảm bảo kiểm soát bụi, đặc biệt là bụi mịn như sử dụng máy, thiết bị lọc bụi hoặc làm ẩm phù hợp và phải ĐBAT điện, hóa chất;
 
-c) \- Bố trí công việc để người lao động giảm việc tiếp xúc và thời gian tiếp xúc trực tiếp với các khu vực có bụi;
+c) Bố trí công việc để người lao động giảm việc tiếp xúc và thời gian tiếp xúc trực tiếp với các khu vực có bụi;
 
-d) \- Cung cấp cho người lao động phương tiện bảo vệ đường hô hấp (loại có thể sử dụng cùng với mũ bảo hộ) khi nồng độ bụi tại nơi làm việc vượt quá giới hạn cho phép theo quy định của QCVN 02:2019/BYT; đặc biệt tại những nơi có các loại bụi độc hại như bụi amiăng, bụi silic, bụi bông khoáng, bụi than.
+d) Cung cấp cho người lao động phương tiện bảo vệ đường hô hấp (loại có thể sử dụng cùng với mũ bảo hộ) khi nồng độ bụi tại nơi làm việc vượt quá giới hạn cho phép theo quy định của QCVN 02:2019/BYT; đặc biệt tại những nơi có các loại bụi độc hại như bụi amiăng, bụi silic, bụi bông khoáng, bụi than.
 
 Các tác nhân sinh học
 
@@ -5313,17 +5317,17 @@ Các tác nhân sinh học
 <a id="muc-2-18-10-1"></a>
 ### 2.18.10.1  Trong các khu vực có dịch bệnh hoặc các tác nhân sinh học như sinh vật, vi sinh vật, côn trùng, vi rút có hại có thể gây nguy hiểm hoặc gây bệnh cho người, chủ đầu tư và người sử dụng lao động phải thực hiện các biện pháp phòng ngừa và ĐBAT sinh học có xét đến phương thức lây truyền theo các quy định và hướng dẫn của cơ quan y tế có thẩm quyền; đặc biệt lưu ý các nội dung sau:
 
-a) \- Cung cấp đầy đủ thông tin cho người lao động về dịch bệnh, các tác nhân sinh học nguy hiểm, có hại ở công trường;
+a) Cung cấp đầy đủ thông tin cho người lao động về dịch bệnh, các tác nhân sinh học nguy hiểm, có hại ở công trường;
 
-b) \- Bố trí khu vệ sinh đảm bảo cho người lao động theo quy định của QCVN 01:2011/BYT;
+b) Bố trí khu vệ sinh đảm bảo cho người lao động theo quy định của QCVN 01:2011/BYT;
 
-c) \- Có biện pháp cụ thể chống các sinh vật có hại (ví dụ: chuột và côn trùng) theo các quy định và hướng dẫn của Bộ Y tế;
+c) Có biện pháp cụ thể chống các sinh vật có hại (ví dụ: chuột và côn trùng) theo các quy định và hướng dẫn của Bộ Y tế;
 
-d) \- Vệ sinh, khử trùng bằng hóa chất phù hợp và thực hiện tiêm chủng cho người lao động;
+d) Vệ sinh, khử trùng bằng hóa chất phù hợp và thực hiện tiêm chủng cho người lao động;
 
-đ) \- Chuẩn bị sẵn thuốc giải độc, thuốc phòng ngừa và chữa bệnh phù hợp (đặc biệt là đối với các công trường ở vùng sâu, vùng xa, những nơi ở cách xa các cơ sở y tế);
+đ) Chuẩn bị sẵn thuốc giải độc, thuốc phòng ngừa và chữa bệnh phù hợp (đặc biệt là đối với các công trường ở vùng sâu, vùng xa, những nơi ở cách xa các cơ sở y tế);
 
-e) \- Trang bị đầy đủ PTBVCN phù hợp (như quần, áo, giày, ủng, găng tay, kính bảo vệ, mũ, phương tiện bảo vệ) và có các biện pháp phòng ngừa phù hợp khác.
+e) Trang bị đầy đủ PTBVCN phù hợp (như quần, áo, giày, ủng, găng tay, kính bảo vệ, mũ, phương tiện bảo vệ) và có các biện pháp phòng ngừa phù hợp khác.
 
 Các yếu tố khác
 
@@ -5361,13 +5365,13 @@ Phương tiện bảo vệ cá nhân
 <a id="muc-2-19-1-3"></a>
 ### 2.19.1.3  Người sử dụng lao động phải:
 
-a) \- Cung cấp cho người lao động các chỉ dẫn phù hợp (ví dụ: dạng tờ rơi) và hướng dẫn để người lao động sử dụng, bảo quản các PTBVCN đúng cách;
+a) Cung cấp cho người lao động các chỉ dẫn phù hợp (ví dụ: dạng tờ rơi) và hướng dẫn để người lao động sử dụng, bảo quản các PTBVCN đúng cách;
 
-b) \- Kiểm tra, giám sát người lao động sử dụng các PTBVCN đúng cách;
+b) Kiểm tra, giám sát người lao động sử dụng các PTBVCN đúng cách;
 
-c) \- Bố trí nơi cất giữ, bảo quản các PTBVCN theo đúng chỉ dẫn của nhà sản xuất;
+c) Bố trí nơi cất giữ, bảo quản các PTBVCN theo đúng chỉ dẫn của nhà sản xuất;
 
-d) \- Bố trí người quản lý có hiểu biết đúng, đầy đủ về bản chất của các yếu tố có hại, yếu tố nguy hiểm, loại phạm vi và khả năng của từng loại PTBVCN. Người quản lý PTBVCN chịu trách nhiệm về:
+d) Bố trí người quản lý có hiểu biết đúng, đầy đủ về bản chất của các yếu tố có hại, yếu tố nguy hiểm, loại phạm vi và khả năng của từng loại PTBVCN. Người quản lý PTBVCN chịu trách nhiệm về:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Chọn lựa, bàn giao cho người lao động các PTBVCN phù hợp với yêu cầu ĐBAT và sức khỏe theo công việc mà họ phải thực hiện (kể cả khi họ phải tiếp xúc với các điều kiện bất lợi);
 
@@ -5391,33 +5395,33 @@ d) \- Bố trí người quản lý có hiểu biết đúng, đầy đủ về 
 <a id="muc-2-19-2-1"></a>
 ### 2.19.2.1  Căn cứ vào đặc điểm công việc, điều kiện và môi trường làm việc trên công trường, công trình nêu tại 2.19.1.1, người lao động phải sử dụng các PTBVCN, trong đó cần chú ý các nội dung sau:
 
-a) \- Mũ bảo hiểm hoặc mũ cứng để bảo vệ đầu do vật rơi, bay vào hoặc va chạm với các vật thể xung quanh;
+a) Mũ bảo hiểm hoặc mũ cứng để bảo vệ đầu do vật rơi, bay vào hoặc va chạm với các vật thể xung quanh;
 
-b) \- Kính bảo vệ trong suốt hoặc có màu, màn che, tấm chắn mặt hoặc phương tiện phù hợp khác khi có khả năng bị tổn thương mắt hoặc mặt do: Bụi, các vật nhỏ hoặc chất, hóa chất nguy hiểm bắn vào; nhiệt độ cao, ánh sáng hoặc bức xạ khác. Một số công việc thường có nguy cơ gây tổn thương mắt hoặc mặt như hàn (cắt) bằng ngọn lửa; cắt gạch, đá, sắt; đục, khoan, phá đất đá; bắn đinh; trộn bê tông, vữa; tháo dỡ ván khuôn; phá dỡ kết cấu;
+b) Kính bảo vệ trong suốt hoặc có màu, màn che, tấm chắn mặt hoặc phương tiện phù hợp khác khi có khả năng bị tổn thương mắt hoặc mặt do: Bụi, các vật nhỏ hoặc chất, hóa chất nguy hiểm bắn vào; nhiệt độ cao, ánh sáng hoặc bức xạ khác. Một số công việc thường có nguy cơ gây tổn thương mắt hoặc mặt như hàn (cắt) bằng ngọn lửa; cắt gạch, đá, sắt; đục, khoan, phá đất đá; bắn đinh; trộn bê tông, vữa; tháo dỡ ván khuôn; phá dỡ kết cấu;
 
-c) \- Các loại găng tay, quần áo bảo hộ phù hợp, kem bảo vệ da để bảo vệ tay hoặc toàn bộ cơ thể khi tiếp xúc, thao tác hoặc xử lý với: Vật, chất có nhiệt độ cao, bức xạ nhiệt; chất, hóa chất nguy hiểm;
+c) Các loại găng tay, quần áo bảo hộ phù hợp, kem bảo vệ da để bảo vệ tay hoặc toàn bộ cơ thể khi tiếp xúc, thao tác hoặc xử lý với: Vật, chất có nhiệt độ cao, bức xạ nhiệt; chất, hóa chất nguy hiểm;
 
-d) \- Giày, ủng phù hợp để bảo vệ chân khỏi nguy cơ chấn thương do: Vật, dụng cụ sắc nhọn; vật rơi, đổ; vật, chất có nhiệt độ cao; chất, hóa chất nguy hiểm; di chuyển trên các bề mặt nguy hiểm, trơn trượt;
+d) Giày, ủng phù hợp để bảo vệ chân khỏi nguy cơ chấn thương do: Vật, dụng cụ sắc nhọn; vật rơi, đổ; vật, chất có nhiệt độ cao; chất, hóa chất nguy hiểm; di chuyển trên các bề mặt nguy hiểm, trơn trượt;
 
-đ) \- Phương tiện để bảo vệ đường hô hấp khi biện pháp thông gió hoặc các biện pháp khác không đủ để ĐBAT cho hoạt động hô hấp. Phương tiện bảo vệ đường hô hấp phải phù hợp với đặc điểm của môi trường làm việc như: Có các loại bụi, khói, khí thải; chất, hóa chất nguy hiểm loại dễ bay hơi hoặc hơi xăng, dầu trong không khí;
+đ) Phương tiện để bảo vệ đường hô hấp khi biện pháp thông gió hoặc các biện pháp khác không đủ để ĐBAT cho hoạt động hô hấp. Phương tiện bảo vệ đường hô hấp phải phù hợp với đặc điểm của môi trường làm việc như: Có các loại bụi, khói, khí thải; chất, hóa chất nguy hiểm loại dễ bay hơi hoặc hơi xăng, dầu trong không khí;
 
-e) \- Đường cấp khí hoặc thiết bị thở cá nhân phù hợp, đảm bảo yêu cầu (chất lượng không khí, thời gian cấp) khi làm việc ở những nơi thiếu oxy;
+e) Đường cấp khí hoặc thiết bị thở cá nhân phù hợp, đảm bảo yêu cầu (chất lượng không khí, thời gian cấp) khi làm việc ở những nơi thiếu oxy;
 
-g) \- Mặt nạ, bộ quần áo liền quần, mũ bảo vệ có trùm đầu, găng tay, giày, ủng, tạp dề chuyên dụng để tránh nguy cơ bị nhiễm phóng xạ ở những khu vực có nguồn phóng xạ;
+g) Mặt nạ, bộ quần áo liền quần, mũ bảo vệ có trùm đầu, găng tay, giày, ủng, tạp dề chuyên dụng để tránh nguy cơ bị nhiễm phóng xạ ở những khu vực có nguồn phóng xạ;
 
-h) \- Phương tiện bảo vệ thính lực tại các khu vực có tiếng ồn cao;
+h) Phương tiện bảo vệ thính lực tại các khu vực có tiếng ồn cao;
 
-i) \- Quần áo không thấm nước, mũ bảo vệ có trùm đầu khi làm việc trong điều kiện thời tiết bất lợi (ví dụ: khi làm việc dưới mưa);
+i) Quần áo không thấm nước, mũ bảo vệ có trùm đầu khi làm việc trong điều kiện thời tiết bất lợi (ví dụ: khi làm việc dưới mưa);
 
-k) \- Dây an toàn, dây cứu sinh độc lập (trong trường hợp không thể bố trí được sàn công tác, giàn giáo);
+k) Dây an toàn, dây cứu sinh độc lập (trong trường hợp không thể bố trí được sàn công tác, giàn giáo);
 
 **CHÚ THÍCH:** Hệ thống chống rơi, ngã cá nhân quy định tại QCVN 23:2014/BLĐTBXH.
 
-l) \- Áo phao và dụng cụ cứu sinh ở nơi có nguy cơ rơi, ngã xuống nước;
+l) Áo phao và dụng cụ cứu sinh ở nơi có nguy cơ rơi, ngã xuống nước;
 
-m) \- Quần áo, dụng cụ, thiết bị dễ phân biệt (khi làm việc ở những nơi thường xuyên đối diện với nguy hiểm từ các máy, thiết bị thi công đang di chuyển) hoặc có thêm phản quang (trong trường hợp làm việc ở những nơi thiếu sáng);
+m) Quần áo, dụng cụ, thiết bị dễ phân biệt (khi làm việc ở những nơi thường xuyên đối diện với nguy hiểm từ các máy, thiết bị thi công đang di chuyển) hoặc có thêm phản quang (trong trường hợp làm việc ở những nơi thiếu sáng);
 
-n) \- Các trang thiết bị chuyên dụng như quần áo lặn, mặt nạ, bình thở, đường cấp khí, dây cứu sinh để làm việc dưới nước.
+n) Các trang thiết bị chuyên dụng như quần áo lặn, mặt nạ, bình thở, đường cấp khí, dây cứu sinh để làm việc dưới nước.
 
 Điều kiện sinh hoạt cho người lao động tại công trường
 
@@ -5441,11 +5445,11 @@ n) \- Các trang thiết bị chuyên dụng như quần áo lặn, mặt nạ, 
 <a id="muc-2-20-1-3"></a>
 ### 2.20.1.3  Tại vị trí hợp lý trong công trường, người sử dụng lao động phải bố trí các tiện ích và đảm bảo giữ sạch sẽ các tiện ích sau đây (tùy thuộc vào số lượng người lao động và thời gian làm việc):
 
-a) \- Khu vệ sinh riêng biệt cho nam, nữ;
+a) Khu vệ sinh riêng biệt cho nam, nữ;
 
-b) \- Khu (phòng) thay đồ có có tủ quần áo và máy sấy quần áo (nếu có thể);
+b) Khu (phòng) thay đồ có có tủ quần áo và máy sấy quần áo (nếu có thể);
 
-c) \- Chỗ nghỉ tạm trong thời gian phải ngừng công việc do điều kiện thời tiết bất lợi.
+c) Chỗ nghỉ tạm trong thời gian phải ngừng công việc do điều kiện thời tiết bất lợi.
 
 
 <a id="muc-2-20-2"></a>
@@ -5459,15 +5463,15 @@ c) \- Chỗ nghỉ tạm trong thời gian phải ngừng công việc do điề
 <a id="muc-2-20-2-2"></a>
 ### 2.20.2.2  Người sử dụng lao động phải cung cấp các phương tiện chứa nước ăn, uống phù hợp, phân công người chịu trách nhiệm quản lý và phải đảm bảo các yêu cầu sau:
 
-a) \- Cung cấp đủ lượng nước uống tối thiểu là 1,5 lít/người/ca làm việc theo quy định;
+a) Cung cấp đủ lượng nước uống tối thiểu là 1,5 lít/người/ca làm việc theo quy định;
 
-b) \- Nước uống chỉ được phép chứa trong các bình, thùng kín và có vòi cấp;
+b) Nước uống chỉ được phép chứa trong các bình, thùng kín và có vòi cấp;
 
-c) \- Việc vận chuyển nước ăn, uống ở công trường phải đảm bảo vệ sinh theo quy định;
+c) Việc vận chuyển nước ăn, uống ở công trường phải đảm bảo vệ sinh theo quy định;
 
-d) \- Các phương tiện chứa, vận chuyển nước ăn, uống ở công trường phải được làm sạch và khử trùng định kỳ căn cứ vào điều kiện sử dụng, môi trường và theo chỉ dẫn của nhà sản xuất;
+d) Các phương tiện chứa, vận chuyển nước ăn, uống ở công trường phải được làm sạch và khử trùng định kỳ căn cứ vào điều kiện sử dụng, môi trường và theo chỉ dẫn của nhà sản xuất;
 
-đ) \- Phải có cách thức thông tin, thông báo phù hợp để người lao động không nhầm lẫn giữa nước ăn, uống và nước không dùng để ăn, uống.
+đ) Phải có cách thức thông tin, thông báo phù hợp để người lao động không nhầm lẫn giữa nước ăn, uống và nước không dùng để ăn, uống.
 
 
 <a id="muc-2-20-2-3"></a>
@@ -5549,9 +5553,9 @@ d) \- Các phương tiện chứa, vận chuyển nước ăn, uống ở công 
 <a id="muc-2-20-8-1"></a>
 ### 2.20.8.1  Người sử dụng lao động phải bố trí chỗ ở tạm cho người lao động trong các trường hợp sau:
 
-a) \- Công trường ở nơi không có sẵn chỗ ở;
+a) Công trường ở nơi không có sẵn chỗ ở;
 
-b) \- Người lao động ở cách xa công trường hoặc ở nơi không có sẵn phương tiện giao thông, đi lại.
+b) Người lao động ở cách xa công trường hoặc ở nơi không có sẵn phương tiện giao thông, đi lại.
 
 
 <a id="muc-2-20-8-2"></a>

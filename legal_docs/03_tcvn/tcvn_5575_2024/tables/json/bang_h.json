@@ -11,75 +11,153 @@
   "rows": [
     {
       "_row_id": 1,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "10\n$\\le 1:5$",
-      "Đặc điểm của cấu kiện": "Đường hàn đối đầu không gia công; các cấu kiện được hàn có chiều rộng khác nhau hoặc chiều dày khác nhau",
-      "Nhóm cấu kiện": "5"
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "1 [Sơ đồ: figures/images/tbl_h_1_1fdd8ad83a.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản có mép cán hoặc gia công cơ khí",
+      "Nhóm cấu kiện": "1"
     },
     {
       "_row_id": 2,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "11\n$\\text{a) } \\vert  a \\quad \\le 1:4 \\quad \\vert  a \\qquad \\text{b) } \\vert  a \\quad \\vert  a \\quad \\le 1:1$",
-      "Đặc điểm của cấu kiện": "Thép cơ bản tại chỗ chuyển tiếp tới vị trí đường hàn đối đầu được gia công cơ khí loại bỏ phần đường hàn dày lên:\na) Khi nối các cấu kiện có chiều dày và chiều rộng như nhau\nb) Khi nối các cấu kiện có chiều dày và chiều rộng khác nhau",
-      "Nhóm cấu kiện": "2\n3"
-    },
-    {
-      "_row_id": 3,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "12",
-      "Đặc điểm của cấu kiện": "Liên kết hàn đối đầu:\na) Cấu kiện tấm có dùng bản lót ở dưới (lực vuông góc với đường hàn)\nb) Các thép ống có dùng đoạn ống lót ở trong\nc) Các thép cán định hình",
-      "Nhóm cấu kiện": "4\n4\n4"
-    },
-    {
-      "_row_id": 4,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "13\n$\\text{Hình vẽ kỹ thuật (dầm I và sơ đồ)}$",
-      "Đặc điểm của cấu kiện": "Tiết diện tổ hợp hàn chữ I, chữ T, hoặc các loại tiết diện khác được hàn bằng các đường hàn dọc liên tục khi có tác dụng của lực dọc theo trục đường hàn",
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "1 [Sơ đồ: figures/images/tbl_h_1_1fdd8ad83a.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản có mép cắt bằng máy cắt hơi",
       "Nhóm cấu kiện": "2"
     },
     {
+      "_row_id": 3,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "2 [Sơ đồ: figures/images/tbl_h_1_9d06dad700.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản có mép gia công cơ khí, khi có chiều rộng khác nhau và bán kính cong ở chỗ chuyển tiếp r là:",
+      "Nhóm cấu kiện": ""
+    },
+    {
+      "_row_id": 4,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "2 [Sơ đồ: figures/images/tbl_h_1_9d06dad700.png]",
+      "Đặc điểm của cấu kiện": "r = 200 mm r = 10 mm",
+      "Nhóm cấu kiện": "1 4"
+    },
+    {
       "_row_id": 5,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "14\n$\\text{Không có công thức toán học trong hình ảnh này.}$",
-      "Đặc điểm của cấu kiện": "Thép cơ bản với các chi tiết phụ được liên kết bằng đường hàn dọc khi góc:\nα ≤ 45°\n45° < α ≤ 90°",
-      "Nhóm cấu kiện": "4\n7"
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "3 [Sơ đồ: figures/images/tbl_h_1_5aa6c68672.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản trong liên kết ma sát",
+      "Nhóm cấu kiện": "1"
     },
     {
       "_row_id": 6,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "15\n$\\text{Hình vẽ kỹ thuật (không chứa công thức toán học)}$",
-      "Đặc điểm của cấu kiện": "Vết đứt cánh không gia công cơ khí đường hàn ngang (góc đầu)",
-      "Nhóm cấu kiện": "7"
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "4 a) [Sơ đồ: figures/images/tbl_h_1_45d69a3e65.png] b) [Sơ đồ: figures/images/tbl_h_1_3a9c57f005.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản trong liên kết bu lông (dùng bu lông cấp chính xác A) tại các tiết diện đi qua lỗ bu lông:",
+      "Nhóm cấu kiện": ""
     },
     {
       "_row_id": 7,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "16\n$Hình ảnh bạn cung cấp là một hình vẽ kỹ thuật minh họa mối hàn góc (không chứa công thức toán học). Do đó không có biểu thức LaTeX nào được trích xuất từ hình ảnh này.$",
-      "Đặc điểm của cấu kiện": "Thép cơ bản có đường hàn ngang; đường hàn hai bên có chỗ chuyển tiếp thoải dần đến thép cơ bản",
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "4 a) [Sơ đồ: figures/images/tbl_h_1_45d69a3e65.png] b) [Sơ đồ: figures/images/tbl_h_1_3a9c57f005.png]",
+      "Đặc điểm của cấu kiện": "a) Khi dùng cặp bản ghép",
       "Nhóm cấu kiện": "4"
     },
     {
       "_row_id": 8,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "17\n$a - a$",
-      "Đặc điểm của cấu kiện": "Thép cơ bản của cánh chịu kéo của dầm và của các thanh giàn gần vách cứng và sườn cứng được hàn bằng các đường hàn góc",
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "4 a) [Sơ đồ: figures/images/tbl_h_1_45d69a3e65.png] b) [Sơ đồ: figures/images/tbl_h_1_3a9c57f005.png]",
+      "Đặc điểm của cấu kiện": "b) Khi dùng bản ghép một bên",
       "Nhóm cấu kiện": "5"
     },
     {
       "_row_id": 9,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "18\n$\\text{Hình ảnh minh họa kết cấu hàn}$",
-      "Đặc điểm của cấu kiện": "Thép cơ bản ở chỗ chuyển tiếp đến đường hàn ngang (góc đầu)",
-      "Nhóm cấu kiện": "6\n5"
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "5 [Sơ đồ: figures/images/tbl_h_1_2a4c3052a5.png]",
+      "Đặc điểm của cấu kiện": "Chỗ chuyển tiếp và lượn cong (phay) khi α ≥ 72 o  ; r ≥ 0,5b",
+      "Nhóm cấu kiện": "2"
     },
     {
       "_row_id": 10,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "19",
-      "Đặc điểm của cấu kiện": "Thép cơ bản trong liên kết dùng đường hàn góc cạnh (tại chỗ chuyển tiếp từ cấu kiện đến đầu mút đường hàn góc cạnh):\na) với hai đường hàn góc cạnh\nb) với đường hàn góc cạnh và góc đầu\nc) khi truyền lực thông qua thép cơ bản\nd) để hàn má neo giữ cáp",
-      "Nhóm cấu kiện": "8\n7\n7\n8"
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "6 [Sơ đồ: figures/images/tbl_h_1_3958245634.png]",
+      "Đặc điểm của cấu kiện": "Bản mã hình chữ nhật được hàn đối đầu hoặc chữ T với cấu kiện kết cấu mà không được gia công cơ khí mép chuyển tiếp từ bản mã đến cấu kiện",
+      "Nhóm cấu kiện": "7"
     },
     {
       "_row_id": 11,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "20\n$\\text{Hình minh họa kết cấu hàn}$",
-      "Đặc điểm của cấu kiện": "Thép cơ bản của các thanh ống xiên chịu kéo khi tỷ số giữa chiều dày và đường kính ngoài của ống làm thanh cánh:\n$t_{m}$ /$d_{m}$ ≥ 1/14\n1 20 ≤ $t_{m}$/$d_{m}$ < 1/14",
-      "Nhóm cấu kiện": "7\n8"
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "7 [Sơ đồ: figures/images/tbl_h_1_174cf95879.png]",
+      "Đặc điểm của cấu kiện": "Bản mã được hàn đối đầu hoặc chữ T với bản bụng và bản cánh của dầm, cũng như với các thanh giàn khi α ≤ 45°",
+      "Nhóm cấu kiện": "4"
     },
     {
       "_row_id": 12,
-      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "21\n$\\text{Hình ảnh minh họa kết cấu ống}$\nα = 45° ÷ 60°",
-      "Đặc điểm của cấu kiện": "Thép cơ bản của thanh xiên ống chịu kéo khi tỷ số giữa các đường kính của thanh xiên và thanh cánh $d_{d}$/$d_{m}$ = 0, 4 ÷ 0, 7 và tỷ số giữa chiều dày và đường kính ngoài của ống làm thanh cánh:\n$t_{m}$/$d_{m}$ ≥ 1/14\n1 20 ≤ $t_{m}$/$d_{m}$ < 1/14\n1 35 ≤ $t_{m}$/$d_{m}$ < 1/20",
-      "Nhóm cấu kiện": "6\n7\n8"
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "8 [Sơ đồ: figures/images/tbl_h_1_791309964a.png]",
+      "Đặc điểm của cấu kiện": "Bản mã hình chữ nhật hoặc hình thang được hàn ghép chồng với cánh dầm bằng đường hàn không gia công cơ khí quanh chu vi ghép chồng",
+      "Nhóm cấu kiện": "7"
+    },
+    {
+      "_row_id": 13,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "9 [Sơ đồ: figures/images/tbl_h_1_0471e3d7f9.png]",
+      "Đặc điểm của cấu kiện": "Đường hàn đối đầu không gia công; lực vuông góc với đường hàn; các cấu kiện được hàn có chiều rộng và chiều dày như nhau",
+      "Nhóm cấu kiện": "4"
+    },
+    {
+      "_row_id": 14,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "10 [Sơ đồ: figures/images/tbl_h_1_62afb60b04.png]",
+      "Đặc điểm của cấu kiện": "Đường hàn đối đầu không gia công; các cấu kiện được hàn có chiều rộng khác nhau hoặc chiều dày khác nhau",
+      "Nhóm cấu kiện": "5"
+    },
+    {
+      "_row_id": 15,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "11 [Sơ đồ: figures/images/tbl_h_1_318c319664.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản tại chỗ chuyển tiếp tới vị trí đường hàn đối đầu được gia công cơ khí loại bỏ phần đường hàn dày lên: a) Khi nối các cấu kiện có chiều dày và chiều rộng như nhau b) Khi nối các cấu kiện có chiều dày và chiều rộng khác nhau",
+      "Nhóm cấu kiện": "2 3"
+    },
+    {
+      "_row_id": 16,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "12 [Sơ đồ: figures/images/tbl_h_1_0d5e1e19eb.png]",
+      "Đặc điểm của cấu kiện": "Liên kết hàn đối đầu: a) Cấu kiện tấm có dùng bản lót ở dưới (lực vuông góc với đường hàn) b) Các thép ống có dùng đoạn ống lót ở trong c) Các thép cán định hình",
+      "Nhóm cấu kiện": "4 4 4"
+    },
+    {
+      "_row_id": 17,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "13 [Sơ đồ: figures/images/tbl_h_1_fa4e3e279f.png]",
+      "Đặc điểm của cấu kiện": "Tiết diện tổ hợp hàn chữ I, chữ T, hoặc các loại tiết diện khác được hàn bằng các đường hàn dọc liên tục khi có tác dụng của lực dọc theo trục đường hàn",
+      "Nhóm cấu kiện": "2"
+    },
+    {
+      "_row_id": 18,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "14 [Sơ đồ: figures/images/tbl_h_1_1e99388481.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản với các chi tiết phụ được liên kết bằng đường hàn dọc khi góc: α ≤ 45° 45° < α ≤ 90°",
+      "Nhóm cấu kiện": "4 7"
+    },
+    {
+      "_row_id": 19,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "15 [Sơ đồ: figures/images/tbl_h_1_d83ea6e07c.png]",
+      "Đặc điểm của cấu kiện": "Vết đứt cánh không gia công cơ khí đường hàn ngang (góc đầu)",
+      "Nhóm cấu kiện": "7"
+    },
+    {
+      "_row_id": 20,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "16 [Sơ đồ: figures/images/tbl_h_1_0afba31d99.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản có đường hàn ngang; đường hàn hai bên có chỗ chuyển tiếp thoải dần đến thép cơ bản",
+      "Nhóm cấu kiện": "4"
+    },
+    {
+      "_row_id": 21,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "17 [Sơ đồ: figures/images/tbl_h_1_a3a7e2ad0c.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản của cánh chịu kéo của dầm và của các thanh giàn gần vách cứng và sườn cứng được hàn bằng các đường hàn góc",
+      "Nhóm cấu kiện": "5"
+    },
+    {
+      "_row_id": 22,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "18 [Sơ đồ: figures/images/tbl_h_1_6a225200ab.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản ở chỗ chuyển tiếp đến đường hàn ngang (góc đầu)",
+      "Nhóm cấu kiện": "6 5"
+    },
+    {
+      "_row_id": 23,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "19 [Sơ đồ: figures/images/tbl_h_1_f6ea2f5b90.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản trong liên kết dùng đường hàn góc cạnh (tại chỗ chuyển tiếp từ cấu kiện đến đầu mút đường hàn góc cạnh): a) với hai đường hàn góc cạnh b) với đường hàn góc cạnh và góc đầu c) khi truyền lực thông qua thép cơ bản d) để hàn má neo giữ cáp",
+      "Nhóm cấu kiện": "8 7 7 8"
+    },
+    {
+      "_row_id": 24,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "20 [Sơ đồ: figures/images/tbl_h_1_0216e814a5.png]",
+      "Đặc điểm của cấu kiện": "Thép cơ bản của các thanh ống xiên chịu kéo khi tỷ số giữa chiều dày và đường kính ngoài của ống làm thanh cánh: t m  /d m  ≥ 1/14 1 20 ≤ t m /d m  < 1/14",
+      "Nhóm cấu kiện": "7 8"
+    },
+    {
+      "_row_id": 25,
+      "Sơ đồ cấu kiện và vị trí của tiết diện tính toán": "21 [Sơ đồ: figures/images/tbl_h_1_241e2ddcea.png] α = 45° ÷ 60°",
+      "Đặc điểm của cấu kiện": "Thép cơ bản của thanh xiên ống chịu kéo khi tỷ số giữa các đường kính của thanh xiên và thanh cánh d d /d m  = 0, 4 ÷ 0, 7 và tỷ số giữa chiều dày và đường kính ngoài của ống làm thanh cánh: t m /d m  ≥ 1/14 1 20 ≤ t m /d m   1 35 ≤ t m /d m  < 1/20",
+      "Nhóm cấu kiện": "6 7 8"
     }
   ],
   "footnotes": {

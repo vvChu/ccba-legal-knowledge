@@ -9,18 +9,22 @@
   "rows": [
     {
       "_row_id": 1,
-      "Dạng đường bao tiết diện ngang và hướng gió": "Tháp/giàn tiết diện vuông — Hướng gió vuông góc mặt bên",
-      "Giá trị $k_1$": "1,0"
+      "Dạng đường bao tiết diện ngang và hướng gió": "[Sơ đồ: figures/images/tbl_f_14_a998d29146.png]",
+      "Giá trị k<sub>1</sub>": "1,0"
     },
     {
       "_row_id": 2,
-      "Dạng đường bao tiết diện ngang và hướng gió": "Tháp/giàn tiết diện tam giác đều — Hướng gió bất kỳ",
-      "Giá trị $k_1$": "0,9"
+      "Dạng đường bao tiết diện ngang và hướng gió": "[Sơ đồ: figures/images/tbl_f_14_a15a2d1cf0.png]",
+      "Giá trị k<sub>1</sub>": "0,9"
     },
     {
       "_row_id": 3,
-      "Dạng đường bao tiết diện ngang và hướng gió": "Tháp/giàn tiết diện vuông — Hướng gió theo đường chéo góc",
-      "Giá trị $k_1$": "1,2"
+      "Dạng đường bao tiết diện ngang và hướng gió": "[Sơ đồ: figures/images/tbl_f_14_916995b346.png]",
+      "Giá trị k<sub>1</sub>": "1,2"
     }
+  ],
+  "headers": [
+    "Dạng đường bao tiết diện ngang và hướng gió",
+    "Giá trị k<sub>1</sub>"
   ]
 }

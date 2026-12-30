@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -51,6 +53,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -70,6 +73,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 2737:1995",
@@ -94,6 +98,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -113,6 +118,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -132,6 +138,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -151,6 +158,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -170,6 +178,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -189,6 +198,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -208,6 +218,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -219,7 +230,7 @@
     "title": "5  PHƯƠNG PHÁP ĐÁNH GIÁ",
     "breadcrumb": "TCVN 9381:2012 > 4.5  Lập báo cáo > 5  PHƯƠNG PHÁP ĐÁNH GIÁ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 212,
     "line_end": 213,
     "pdf_page_start": null,
@@ -227,6 +238,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -238,7 +250,7 @@
     "title": "5.1  Nguyên tắc đánh giá tổng hợp",
     "breadcrumb": "TCVN 9381:2012 > 4.5  Lập báo cáo > 5.1  Nguyên tắc đánh giá tổng hợp",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 216,
     "line_end": 225,
     "pdf_page_start": null,
@@ -246,6 +258,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -257,7 +270,7 @@
     "title": "5.2  Đánh giá mức độ nguy hiểm của cấu kiện",
     "breadcrumb": "TCVN 9381:2012 > 5.1  Nguyên tắc đánh giá tổng hợp > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 228,
     "line_end": 229,
     "pdf_page_start": null,
@@ -265,6 +278,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -276,7 +290,7 @@
     "title": "5.2.1  Nguyên tắc chung",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.1  Nguyên tắc chung",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 232,
     "line_end": 233,
     "pdf_page_start": null,
@@ -284,6 +298,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -295,7 +310,7 @@
     "title": "5.2.1.1  Cấu kiện nguy hiểm là những cấu kiện mà khả năng chịu lực, vết nứt và biến dạng không đáp ứng được yêu cầu sử dụng bình thường.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.1.1  Cấu kiện nguy hiểm là những cấu kiện mà khả năng chịu lực, vết nứt và biến dạng không đáp ứ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 236,
     "line_end": 237,
     "pdf_page_start": null,
@@ -303,6 +318,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -314,7 +330,7 @@
     "title": "5.2.1.2  Phân chia cấu kiện theo các quy định sau đây (được xem là 1 cấu kiện):",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.1.2  Phân chia cấu kiện theo các quy định sau đây (được xem là 1 cấu kiện):",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 240,
     "line_end": 259,
     "pdf_page_start": null,
@@ -322,6 +338,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -333,7 +350,7 @@
     "title": "5.2.2  Đáng giá nền móng",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.2  Đáng giá nền móng",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 262,
     "line_end": 263,
     "pdf_page_start": null,
@@ -341,6 +358,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -352,7 +370,7 @@
     "title": "5.2.2.1  Đánh giá mức độ nguy hiểm của nền móng gồm hai phần: nền và móng.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.2.1  Đánh giá mức độ nguy hiểm của nền móng gồm hai phần: nền và móng.",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 266,
     "line_end": 267,
     "pdf_page_start": null,
@@ -360,6 +378,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -371,7 +390,7 @@
     "title": "5.2.2.2  Khi kiểm tra nền móng cần chú trọng xem xét tình trạng vết nứt xiên dạng hình bậc thang, vết nứt ngang và vết nứt thẳng đứng ở vị trí tiếp giáp giữa móng với tường gạch chịu lực, tình trạng vết nứt ngang chỗ nối tiếp móng với chân cột khung, tình trạng chuyển vị nghiêng của nhà, tình trạng trượt, ổn định của nền, biến dạng, rạn nứt của đất nền.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.2.2  Khi kiểm tra nền móng cần chú trọng xem xét tình trạng vết nứt xiên dạng hình bậc thang, vế",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 270,
     "line_end": 271,
     "pdf_page_start": null,
@@ -379,6 +398,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -390,7 +410,7 @@
     "title": "5.2.2.3  Đất nền được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.2.3  Đất nền được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 274,
     "line_end": 281,
     "pdf_page_start": null,
@@ -398,6 +418,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -409,7 +430,7 @@
     "title": "5.2.2.4  Móng được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.2.4  Móng được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 284,
     "line_end": 291,
     "pdf_page_start": null,
@@ -417,6 +438,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -428,7 +450,7 @@
     "title": "5.2.3  Đánh giá cấu kiện kết cấu xây gạch",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.3  Đánh giá cấu kiện kết cấu xây gạch",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 294,
     "line_end": 295,
     "pdf_page_start": null,
@@ -436,6 +458,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -447,7 +470,7 @@
     "title": "5.2.3.1  Đánh giá mức độ nguy hiểm của kết cấu xây gạch bao gồm các nội dung: khả năng chịu lực, cấu tạo và liên kết, vết nứt và biến dạng v.v...",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.3.1  Đánh giá mức độ nguy hiểm của kết cấu xây gạch bao gồm các nội dung: khả năng chịu lực, cấu",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 298,
     "line_end": 299,
     "pdf_page_start": null,
@@ -455,6 +478,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -466,7 +490,7 @@
     "title": "5.2.3.2  Khi tính toán kiểm tra khả năng chịu lực kết cấu xây gạch, cần xác định cường độ của viên xây và vữa để suy ra cường độ thể xây, hoặc trực tiếp xác định cường độ thể xây trên công trình. Giá trị thực đo của mặt cắt xây gạch cần trừ đi phần diện tích hao mòn do các nguyên nhân khác nhau gây nên.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.3.2  Khi tính toán kiểm tra khả năng chịu lực kết cấu xây gạch, cần xác định cường độ của viên x",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 302,
     "line_end": 303,
     "pdf_page_start": null,
@@ -474,6 +498,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -485,7 +510,7 @@
     "title": "5.2.3.3  Khi kiểm tra kết cấu xây gạch nên chú trọng xem xét tình trạng vết nứt xiên và thẳng đứng tại vị trí tiếp nối cấu tạo và chỗ giao tiếp giữa tường dọc và tường ngang, tình trạng biến dạng và vết nứt của tường chịu lực, tình trạng vết nứt và chuyển dịch tại chân vòm.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.3.3  Khi kiểm tra kết cấu xây gạch nên chú trọng xem xét tình trạng vết nứt xiên và thẳng đứng t",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 306,
     "line_end": 307,
     "pdf_page_start": null,
@@ -493,6 +518,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -504,7 +530,7 @@
     "title": "5.2.3.4  Kết cấu xây gạch được đánh giá là nguy hiểm khi có một trong những biểu hiện sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.3.4  Kết cấu xây gạch được đánh giá là nguy hiểm khi có một trong những biểu hiện sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 310,
     "line_end": 327,
     "pdf_page_start": null,
@@ -512,6 +538,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -523,7 +550,7 @@
     "title": "5.2.4  Đánh giá cấu kiện kết cấu gỗ",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.4  Đánh giá cấu kiện kết cấu gỗ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 330,
     "line_end": 331,
     "pdf_page_start": null,
@@ -531,6 +558,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -542,7 +570,7 @@
     "title": "5.2.4.1  Đánh giá mức độ nguy hiểm của cấu kiện kết cấu gỗ bao gồm các nội dung: khả năng chịu lực, cấu tạo và liên kết, vết nứt và biến dạng v.v...",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.4.1  Đánh giá mức độ nguy hiểm của cấu kiện kết cấu gỗ bao gồm các nội dung: khả năng chịu lực, ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 334,
     "line_end": 335,
     "pdf_page_start": null,
@@ -550,6 +578,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -561,7 +590,7 @@
     "title": "5.2.4.2  Khi tính toán khả năng chịu lực của kết cấu gỗ phải kiểm tra tính chất cơ học, khuyết tật, mục mủn, mối mọt của gỗ, tính chất cơ học và mức độ rỉ của các chi tiết bằng thép. Diện tích tiết diện đo được của cấu kiện kết cấu gỗ không bao gồm phần diện tích bị hư hỏng do các nguyên nhân khác nhau gây ra.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.4.2  Khi tính toán khả năng chịu lực của kết cấu gỗ phải kiểm tra tính chất cơ học, khuyết tật, ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 338,
     "line_end": 339,
     "pdf_page_start": null,
@@ -569,6 +598,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -580,7 +610,7 @@
     "title": "5.2.4.3  Khi kiểm tra kết cấu gỗ nên chú trọng xem xét tình trạng mục mủn, mối mọt, khuyết tật của gỗ, sai sót về cấu tạo, mất ổn định của cấu kiện kết cấu, tình trạng vết nứt ở tiết diện chịu cắt tại mối nối đầu vì kèo, tình trạng biến dạng ngoài mặt phẳng của vì kèo và ổn định của hệ thống đỡ mái.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.4.3  Khi kiểm tra kết cấu gỗ nên chú trọng xem xét tình trạng mục mủn, mối mọt, khuyết tật của g",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 342,
     "line_end": 343,
     "pdf_page_start": null,
@@ -588,6 +618,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -599,7 +630,7 @@
     "title": "5.2.4.4  Cấu kiện kết cấu gỗ được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.4.4  Cấu kiện kết cấu gỗ được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 346,
     "line_end": 363,
     "pdf_page_start": null,
@@ -607,6 +638,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -618,7 +650,7 @@
     "title": "5.2.5  Đánh giá cấu kiện kết cấu bê tông cốt thép",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.5  Đánh giá cấu kiện kết cấu bê tông cốt thép",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 366,
     "line_end": 367,
     "pdf_page_start": null,
@@ -626,6 +658,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -637,7 +670,7 @@
     "title": "5.2.5.1  Đánh giá mức độ nguy hiểm của cấu kiện kết cấu bê tông cốt thép bao gồm các nội dung: khả năng chịu lực, cấu tạo và liên kết, vết nứt và biến dạng...",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.5.1  Đánh giá mức độ nguy hiểm của cấu kiện kết cấu bê tông cốt thép bao gồm các nội dung: khả n",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 370,
     "line_end": 371,
     "pdf_page_start": null,
@@ -645,6 +678,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -656,7 +690,7 @@
     "title": "5.2.5.2  Khi tính toán khả năng chịu lực của cấu kiện, kết cấu bê tông cốt thép, phải kiểm tra cường độ bê tông, mức độ carbonát hóa của bê tông, tính chất cơ học, thành phần hóa học, mức độ ăn mòn cốt thép. Diện tích tiết diện đo được của cấu kiện kết cấu bê tông cốt thép không bao gồm phần diện tích bị hư hỏng do các nguyên nhân khác nhau gây ra.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.5.2  Khi tính toán khả năng chịu lực của cấu kiện, kết cấu bê tông cốt thép, phải kiểm tra cường",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 374,
     "line_end": 375,
     "pdf_page_start": null,
@@ -664,6 +698,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -675,7 +710,7 @@
     "title": "5.2.5.3  Khi kiểm tra kết cấu bê tông cốt thép cần chú trọng xem xét các vết nứt và tình trạng ăn mòn cốt thép chịu lực của cột, dầm, sàn; vết nứt ngang ở phần chân và phần đỉnh cột; độ nghiêng của vì kèo và ổn định của hệ thống giằng chống v.v...",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.5.3  Khi kiểm tra kết cấu bê tông cốt thép cần chú trọng xem xét các vết nứt và tình trạng ăn mò",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 378,
     "line_end": 379,
     "pdf_page_start": null,
@@ -683,6 +718,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -694,7 +730,7 @@
     "title": "5.2.5.4  Cấu kiện kết cấu bê tông cốt thép được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.5.4  Cấu kiện kết cấu bê tông cốt thép được đánh giá là nguy hiểm khi có một trong những hiện tư",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 382,
     "line_end": 415,
     "pdf_page_start": null,
@@ -702,6 +738,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -713,7 +750,7 @@
     "title": "5.2.6  Đánh giá cấu kiện kết cấu thép",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.6  Đánh giá cấu kiện kết cấu thép",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 418,
     "line_end": 419,
     "pdf_page_start": null,
@@ -721,6 +758,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -732,7 +770,7 @@
     "title": "5.2.6.1  Giám định mức độ nguy hiểm của cấu kiện kết cấu thép bao gồm các nội dung: khả năng chịu lực, cấu tạo và liên kết, vết nứt và biến dạng v.v...",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.6.1  Giám định mức độ nguy hiểm của cấu kiện kết cấu thép bao gồm các nội dung: khả năng chịu lự",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 422,
     "line_end": 423,
     "pdf_page_start": null,
@@ -740,6 +778,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -751,7 +790,7 @@
     "title": "5.2.6.2  Khi tính toán khả năng chịu lực của cấu kiện kết cấu thép phải kiểm tra tính chất cơ lý, thành phần hóa học, mức độ ăn mòn của vật liệu. Diện tích tiết diện đo được của cấu kiện kết cấu thép không bao gồm phần diện tích bị hư hỏng do các nguyên nhân khác nhau gây ra.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.6.2  Khi tính toán khả năng chịu lực của cấu kiện kết cấu thép phải kiểm tra tính chất cơ lý, th",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 426,
     "line_end": 427,
     "pdf_page_start": null,
@@ -759,6 +798,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -770,7 +810,7 @@
     "title": "5.2.6.3  Khi kiểm tra cấu kiện kết cấu thép cần chú trọng xem xét tình trạng các mối hàn, bu lông, đinh tán ... ở các mắt liên kết; cần chú ý đến dạng liên kết của cột thép với dầm, các thanh giằng, tình trạng hư hỏng của liên kết chân cột với móng, tình trạng võng, xoắn, bản mã của vì kèo bị gãy và tình trạng độ võng, độ nghiêng lệch của vì kèo.",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.6.3  Khi kiểm tra cấu kiện kết cấu thép cần chú trọng xem xét tình trạng các mối hàn, bu lông, đ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 430,
     "line_end": 431,
     "pdf_page_start": null,
@@ -778,6 +818,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -789,7 +830,7 @@
     "title": "5.2.6.4  Cấu kiện kết cấu thép được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.2.6.4  Cấu kiện kết cấu thép được đánh giá là nguy hiểm khi có một trong những hiện tượng sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 434,
     "line_end": 451,
     "pdf_page_start": null,
@@ -797,6 +838,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -808,7 +850,7 @@
     "title": "5.3  Đánh giá mức độ nguy hiểm của nhà",
     "breadcrumb": "TCVN 9381:2012 > 5.2  Đánh giá mức độ nguy hiểm của cấu kiện > 5.3  Đánh giá mức độ nguy hiểm của nhà",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 454,
     "line_end": 455,
     "pdf_page_start": null,
@@ -816,6 +858,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -827,7 +870,7 @@
     "title": "5.3.1  Nguyên tắc đánh giá chung",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.1  Nguyên tắc đánh giá chung",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 458,
     "line_end": 459,
     "pdf_page_start": null,
@@ -835,6 +878,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -846,7 +890,7 @@
     "title": "5.3.1.1  Nhà nguy hiểm là nhà mà kết cấu bị hư hỏng nghiêm trọng, hoặc cấu kiện chịu lực thuộc loại cấu kiện nguy hiểm, bất kỳ lúc nào cũng có thể mất ổn định và khả năng chịu lực, không bảo đảm an toàn sử dụng.",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.1.1  Nhà nguy hiểm là nhà mà kết cấu bị hư hỏng nghiêm trọng, hoặc cấu kiện chịu lực thuộc loại ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 462,
     "line_end": 463,
     "pdf_page_start": null,
@@ -854,6 +898,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -865,7 +910,7 @@
     "title": "5.3.1.2  Đánh giá mức độ nguy hiểm của nhà căn cứ vào đặc điểm cấu tạo và loại kết cấu chịu lực của nó.",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.1.2  Đánh giá mức độ nguy hiểm của nhà căn cứ vào đặc điểm cấu tạo và loại kết cấu chịu lực của ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 466,
     "line_end": 467,
     "pdf_page_start": null,
@@ -873,6 +918,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -884,7 +930,7 @@
     "title": "5.3.2  Phân cấp nguy hiểm của nhà",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.2  Phân cấp nguy hiểm của nhà",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 470,
     "line_end": 471,
     "pdf_page_start": null,
@@ -892,6 +938,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -903,7 +950,7 @@
     "title": "5.3.2.1  Nhà được chia làm 3 bộ phận là: nền móng, kết cấu chịu lực ở bên trên và kết cấu bao che.",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.2.1  Nhà được chia làm 3 bộ phận là: nền móng, kết cấu chịu lực ở bên trên và kết cấu bao che.",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 474,
     "line_end": 475,
     "pdf_page_start": null,
@@ -911,6 +958,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -922,7 +970,7 @@
     "title": "5.3.2.2  Đánh giá mức độ nguy hiểm của các bộ phận của nhà được phân theo các cấp:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.2.2  Đánh giá mức độ nguy hiểm của các bộ phận của nhà được phân theo các cấp:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 478,
     "line_end": 487,
     "pdf_page_start": null,
@@ -930,6 +978,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -941,7 +990,7 @@
     "title": "5.3.2.3  Đánh giá mức độ nguy hiểm của cả nhà được quy định như sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.2.3  Đánh giá mức độ nguy hiểm của cả nhà được quy định như sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 490,
     "line_end": 499,
     "pdf_page_start": null,
@@ -949,6 +998,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -960,7 +1010,7 @@
     "title": "5.3.3  Nguyên tắc đánh giá tổng hợp",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.3  Nguyên tắc đánh giá tổng hợp",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 502,
     "line_end": 503,
     "pdf_page_start": null,
@@ -968,6 +1018,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -979,7 +1030,7 @@
     "title": "5.3.3.1  Đánh giá mức độ nguy hiểm của nhà phải dựa trên cơ sở đánh giá mức độ nguy hiểm của nền móng, cấu kiện, kết cấu toàn bộ nhà, kết hợp với lịch sử của nó, ảnh hưởng môi trường và xu hướng phát triển để phân tích toàn diện và phán đoán tổng hợp.",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.3.1  Đánh giá mức độ nguy hiểm của nhà phải dựa trên cơ sở đánh giá mức độ nguy hiểm của nền món",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 506,
     "line_end": 507,
     "pdf_page_start": null,
@@ -987,6 +1038,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -998,7 +1050,7 @@
     "title": "5.3.3.2  Khi phân tích nguy hiểm của nền móng hoặc cấu kiện, cần xem xét sự nguy hiểm của chúng là độc lập hay tương quan. Khi tính nguy hiểm của cấu kiện chỉ mang tính chất độc lập, thì không tạo thành nguy hiểm cho cả hệ thống; khi nguy hiểm là tương quan (tức là có liêu quan với nhau), thì phải xem xét mức độ nguy hiểm của hệ kết cấu để dự đoán phạm vi của chúng.",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.3.2  Khi phân tích nguy hiểm của nền móng hoặc cấu kiện, cần xem xét sự nguy hiểm của chúng là đ",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 510,
     "line_end": 511,
     "pdf_page_start": null,
@@ -1006,6 +1058,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1017,7 +1070,7 @@
     "title": "5.3.3.3  Khi phân tích toàn diện, dự đoán tổng hợp, phải xem xét các yếu tố sau đây:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.3.3  Khi phân tích toàn diện, dự đoán tổng hợp, phải xem xét các yếu tố sau đây:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 514,
     "line_end": 529,
     "pdf_page_start": null,
@@ -1025,6 +1078,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1036,7 +1090,7 @@
     "title": "5.3.4  Phương pháp đánh giá tổng hợp",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4  Phương pháp đánh giá tổng hợp",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 532,
     "line_end": 533,
     "pdf_page_start": null,
@@ -1044,6 +1098,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1055,7 +1110,7 @@
     "title": "5.3.4.1  Căn cứ vào sự phân cấp đánh giá nói trên để xác định tổng số cấu kiện nguy hiểm.",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.1  Căn cứ vào sự phân cấp đánh giá nói trên để xác định tổng số cấu kiện nguy hiểm.",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 536,
     "line_end": 537,
     "pdf_page_start": null,
@@ -1063,6 +1118,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1074,7 +1130,7 @@
     "title": "5.3.4.2  Tỉ số phần trăm cấu kiện nguy hiểm trong nền móng được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.2  Tỉ số phần trăm cấu kiện nguy hiểm trong nền móng được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 540,
     "line_end": 541,
     "pdf_page_start": null,
@@ -1082,6 +1138,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1090,8 +1147,8 @@
   {
     "clause_id": "formula-1",
     "anchor": "formula-1",
-    "title": "$$\\rho _{fdm} = \\frac{n_{d}}{n}x100\\% \\qquad (1)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\rho _{fdm} = \\frac{n_{d}}{n}x100\\% \\qquad (1)$$",
+    "title": "$$\\rho _{fdm} = \\frac{n_{d}}{n}x100\\% \\qquad (1)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\rho _{fdm} = \\frac{n_{d}}{n}x100\\% \\qquad (1)$$",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 544,
@@ -1101,6 +1158,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1112,7 +1170,7 @@
     "title": "5.3.4.3  Tỉ số phần trăm cấu kiện nguy hiểm trong kết cấu chịu lực được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.3  Tỉ số phần trăm cấu kiện nguy hiểm trong kết cấu chịu lực được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 557,
     "line_end": 558,
     "pdf_page_start": null,
@@ -1120,6 +1178,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1128,8 +1187,8 @@
   {
     "clause_id": "formula-2",
     "anchor": "formula-2",
-    "title": "$$\\rho _{sdm} = \\frac{[2,4n_{dc} + 2,4n_{dw} + 1,9(n_{dmb} + n}{} \\qquad (2)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\rho _{sdm} = \\frac{[2,4n_{dc} + 2,4n_{dw} + 1,9(n_{dmb} + n}{} \\qquad (2)$$",
+    "title": "$$\\rho _{sdm} = \\frac{[2,4n_{dc} + 2,4n_{dw} + 1,9(n_{dmb} + n}{} \\qquad (2)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\rho _{sdm} = \\frac{[2,4n_{dc} + 2,4n_{dw} + 1,9(n_{dmb} + n}{} \\qquad (2)$$",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 561,
@@ -1139,6 +1198,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1150,7 +1210,7 @@
     "title": "5.3.4.4  Tỉ số phần trăm cấu kiện nguy hiểm trong kết cấu bao che được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.4  Tỉ số phần trăm cấu kiện nguy hiểm trong kết cấu bao che được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 594,
     "line_end": 607,
     "pdf_page_start": null,
@@ -1158,6 +1218,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1169,7 +1230,7 @@
     "title": "5.3.4.5  Hàm phụ thuộc của các bộ phận nhà cấp a được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.5  Hàm phụ thuộc của các bộ phận nhà cấp a được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 610,
     "line_end": 611,
     "pdf_page_start": null,
@@ -1177,6 +1238,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1185,8 +1247,8 @@
   {
     "clause_id": "formula-4",
     "anchor": "formula-4",
-    "title": "$$\\mu _{a} = 1( \\rho  = 0\\%) \\qquad (4)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{a} = 1( \\rho  = 0\\%) \\qquad (4)$$",
+    "title": "$$\\mu _{a} = 1( \\rho  = 0\\%) \\qquad (4)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{a} = 1( \\rho  = 0\\%) \\qquad (4)$$",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 614,
@@ -1196,6 +1258,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1207,7 +1270,7 @@
     "title": "5.3.4.6  Hàm phụ thuộc của các bộ phận nhà cấp b được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.6  Hàm phụ thuộc của các bộ phận nhà cấp b được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 625,
     "line_end": 626,
     "pdf_page_start": null,
@@ -1215,6 +1278,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1223,8 +1287,8 @@
   {
     "clause_id": "formula-5",
     "anchor": "formula-5",
-    "title": "$$\\mu _{b} = \\left[1 \\rho  \\le 5\\%(30\\%− \\rho )/25\\%5\\% <  \\rho  < 30\\%0 \\rho  \\ge 30\\%\\{\\right] \\qquad (5)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{b} = \\left[1 \\rho  \\le 5\\%(30\\%− \\rho",
+    "title": "$$\\mu _{b} = \\left[1 \\rho  \\le 5\\%(30\\%− \\rho )/25\\%5\\% <  \\rho  < 30\\%0 \\rho  \\ge 30\\%\\{\\right] \\qquad (5)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{b} = \\left[1 \\rho  \\le 5\\%(30\\%− \\rho )/25\\%5\\% <  \\rho  < 30\\%0 \\rho  \\ge 30\\%\\{\\right] \\qq",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 629,
@@ -1234,6 +1298,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1245,7 +1310,7 @@
     "title": "5.3.4.7  Hàm phụ thuộc của các bộ phận nhà cấp c được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.7  Hàm phụ thuộc của các bộ phận nhà cấp c được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 640,
     "line_end": 641,
     "pdf_page_start": null,
@@ -1253,6 +1318,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1261,8 +1327,8 @@
   {
     "clause_id": "formula-6",
     "anchor": "formula-6",
-    "title": "$$\\mu _{c} = \\left[0 \\rho  \\le 5\\%( \\rho −5\\%)/25\\%5\\% <  \\rho  < 30\\%(100\\%− \\rho )/70\\%30\\% \\le  \\rho  \\le 100\\%\\{\\right] \\qquad (6)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{c} = \\left[0 \\rho  \\le 5\\%( \\rho ",
+    "title": "$$\\mu _{c} = \\left[0 \\rho  \\le 5\\%( \\rho −5\\%)/25\\%5\\% <  \\rho  < 30\\%(100\\%− \\rho )/70\\%30\\% \\le  \\rho  \\le 100\\%\\{\\right] \\qquad (6)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{c} = \\left[0 \\rho  \\le 5\\%( \\rho −5\\%)/25\\%5\\% <  \\rho  < 30\\%(100\\%− \\rho )/70\\%30\\% \\le  \\",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 644,
@@ -1272,6 +1338,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1283,7 +1350,7 @@
     "title": "5.3.4.8  Hàm phụ thuộc của các bộ phận nhà cấp d được tính như sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.8  Hàm phụ thuộc của các bộ phận nhà cấp d được tính như sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 655,
     "line_end": 656,
     "pdf_page_start": null,
@@ -1291,6 +1358,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1299,8 +1367,8 @@
   {
     "clause_id": "formula-7",
     "anchor": "formula-7",
-    "title": "$$\\mu _{d} = \\left[0 \\rho  \\le 30\\%( \\rho −30\\%)/70\\%30\\% <  \\rho  < 100\\%1 \\rho  = 100\\%\\{\\right] \\qquad (7)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{d} = \\left[0 \\rho  \\le 30\\%( \\rho −30",
+    "title": "$$\\mu _{d} = \\left[0 \\rho  \\le 30\\%( \\rho −30\\%)/70\\%30\\% <  \\rho  < 100\\%1 \\rho  = 100\\%\\{\\right] \\qquad (7)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{d} = \\left[0 \\rho  \\le 30\\%( \\rho −30\\%)/70\\%30\\% <  \\rho  < 100\\%1 \\rho  = 100\\%\\{\\right] \\",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 659,
@@ -1310,6 +1378,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1321,7 +1390,7 @@
     "title": "5.3.4.9  Hàm phụ thuộc của nhà cấp A được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.9  Hàm phụ thuộc của nhà cấp A được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 670,
     "line_end": 671,
     "pdf_page_start": null,
@@ -1329,6 +1398,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1337,8 +1407,8 @@
   {
     "clause_id": "formula-8",
     "anchor": "formula-8",
-    "title": "$$\\mu _{A} = max[min(0,3; \\mu _{af}),min(0,6; \\mu _{as}),min(0,1; \\mu _{aes})] \\qquad (8)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{A} = max[min(0,3; \\mu _{af}),min(0,6; \\mu _{as}),min(0,1; \\mu _{aes})] \\qquad (8)$",
+    "title": "$$\\mu _{A} = max[min(0,3; \\mu _{af}),min(0,6; \\mu _{as}),min(0,1; \\mu _{aes})] \\qquad (8)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{A} = max[min(0,3; \\mu _{af}),min(0,6; \\mu _{as}),min(0,1; \\mu _{aes})] \\qquad (8)$$",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 674,
@@ -1348,6 +1418,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1359,7 +1430,7 @@
     "title": "5.3.4.10  Hàm phụ thuộc của nhà cấp B được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.10  Hàm phụ thuộc của nhà cấp B được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 689,
     "line_end": 690,
     "pdf_page_start": null,
@@ -1367,6 +1438,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1375,8 +1447,8 @@
   {
     "clause_id": "formula-9",
     "anchor": "formula-9",
-    "title": "$$\\mu _{B} = max[min(0,3; \\mu _{bf}),min(0,6; \\mu _{bs}),min(0,1; \\mu _{bes})] \\qquad (9)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{B} = max[min(0,3; \\mu _{bf}),min(0,6; \\mu _{bs}),min(0,1; \\mu _{bes})] \\qquad (9)$",
+    "title": "$$\\mu _{B} = max[min(0,3; \\mu _{bf}),min(0,6; \\mu _{bs}),min(0,1; \\mu _{bes})] \\qquad (9)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{B} = max[min(0,3; \\mu _{bf}),min(0,6; \\mu _{bs}),min(0,1; \\mu _{bes})] \\qquad (9)$$",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 693,
@@ -1386,6 +1458,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1397,7 +1470,7 @@
     "title": "5.3.4.11  Hàm phụ thuộc của nhà cấp C được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.11  Hàm phụ thuộc của nhà cấp C được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 708,
     "line_end": 709,
     "pdf_page_start": null,
@@ -1405,6 +1478,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1416,7 +1490,7 @@
     "title": "5.3.4.12  Hàm phụ thuộc của nhà cấp D được tính theo công thức sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.12  Hàm phụ thuộc của nhà cấp D được tính theo công thức sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 727,
     "line_end": 728,
     "pdf_page_start": null,
@@ -1424,6 +1498,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1432,8 +1507,8 @@
   {
     "clause_id": "formula-10",
     "anchor": "formula-10",
-    "title": "$$\\mu _{D} = max[min(0,3; \\mu _{df}),min(0,6; \\mu _{ds}),min(0,1; \\mu _{des})] \\qquad (10)$$",
-    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{D} = max[min(0,3; \\mu _{df}),min(0,6; \\mu _{ds}),min(0,1; \\mu _{des})] \\qquad (10)",
+    "title": "$$\\mu _{D} = max[min(0,3; \\mu _{df}),min(0,6; \\mu _{ds}),min(0,1; \\mu _{des})] \\qquad (10)$$",
+    "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > $$\\mu _{D} = max[min(0,3; \\mu _{df}),min(0,6; \\mu _{ds}),min(0,1; \\mu _{des})] \\qquad (10)$$",
     "source_file": "tcvn_9381_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 731,
@@ -1443,6 +1518,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1454,7 +1530,7 @@
     "title": "5.3.4.13  Tùy thuộc vào các trị số của hàm phụ thuộc,có thể đánh giá như sau:",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.13  Tùy thuộc vào các trị số của hàm phụ thuộc,có thể đánh giá như sau:",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 746,
     "line_end": 759,
     "pdf_page_start": null,
@@ -1462,6 +1538,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1473,7 +1550,7 @@
     "title": "5.3.4.14  Những nhà khác có kết cấu đơn giản có thể đánh giá trực tiếp theo các nguyên tắc trong 5.3.3.",
     "breadcrumb": "TCVN 9381:2012 > 5.3  Đánh giá mức độ nguy hiểm của nhà > 5.3.4.14  Những nhà khác có kết cấu đơn giản có thể đánh giá trực tiếp theo các nguyên tắc trong 5.3",
     "source_file": "tcvn_9381_2012.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 762,
     "line_end": 766,
     "pdf_page_start": null,
@@ -1481,6 +1558,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1500,6 +1578,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1519,6 +1598,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1538,6 +1618,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1557,6 +1638,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1576,6 +1658,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1595,6 +1678,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1614,6 +1698,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1633,6 +1718,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1652,6 +1738,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1671,6 +1758,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1690,6 +1778,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1709,6 +1798,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1728,6 +1818,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1747,6 +1838,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1766,6 +1858,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1785,6 +1878,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1804,6 +1898,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1823,6 +1918,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1842,6 +1938,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1861,6 +1958,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1880,6 +1978,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1899,6 +1998,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1918,6 +2018,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1937,6 +2038,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1958,6 +2060,7 @@
         "bang_b_1"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1977,6 +2080,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1996,6 +2100,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2017,6 +2122,7 @@
         "bang_b_1"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2036,6 +2142,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2055,6 +2162,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2074,6 +2182,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2093,6 +2202,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2112,6 +2222,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2131,6 +2242,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2150,6 +2262,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2162,13 +2275,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.4.1  Trong dầm thường xuất hiện những vết nứt thẳng góc hoặc vết nứt xiên với trục dọc cấu kiện. N",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 109,
-    "line_end": 110,
+    "line_start": 108,
+    "line_end": 109,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2181,13 +2295,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.4.2  Sự hình thành vết nứt trong dầm chủ yếu phụ thuộc vào sơ đồ tính của dầm, tiết diện ngang và ",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 113,
-    "line_end": 114,
+    "line_start": 111,
+    "line_end": 112,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2200,13 +2315,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.4.3  Những vết nứt thẳng góc có bề rộng lớn hơn 0,5 mm thường chứng tỏ dầm bị quá tải hoặc không b",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 117,
-    "line_end": 118,
+    "line_start": 114,
+    "line_end": 115,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2219,13 +2335,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.4.4  Những vết nứt xiên, đặc biệt ở vùng neo cốt thép dọc chịu lực, được cho là nguy hiểm vì chúng",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 121,
-    "line_end": 122,
+    "line_start": 117,
+    "line_end": 118,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2238,13 +2355,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.5  Vết nứt trong dầm ứng lực trước.",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 125,
-    "line_end": 126,
+    "line_start": 120,
+    "line_end": 121,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2257,13 +2375,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.5.1  Các dầm ứng lực trước thường phải tuân theo yêu cầu cao về khả năng chống nứt. Vì vậy, sự xuấ",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 129,
-    "line_end": 130,
+    "line_start": 123,
+    "line_end": 124,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2276,8 +2395,8 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.5.2  Trên hình B.2 thể hiện những vết nứt đặc trưng trong dầm ứng lực trước. Trong Bảng B.2 thể hi",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 133,
-    "line_end": 149,
+    "line_start": 126,
+    "line_end": 127,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -2285,6 +2404,7 @@
         "bang_b_2"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2297,8 +2417,8 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > ![Hình B.3](../figures/images/hinh_b_3.png)",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 152,
-    "line_end": 162,
+    "line_start": 130,
+    "line_end": 140,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -2306,6 +2426,7 @@
         "bang_b_2"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2318,13 +2439,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.6  Vết nứt trong cột bê tông cốt thép",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 165,
-    "line_end": 166,
+    "line_start": 143,
+    "line_end": 144,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2337,13 +2459,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.6.1  Những vết nứt trong cột phụ thuộc chủ yếu vào trạng thái nén lệch tâm và đặc trưng của tải tr",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 169,
-    "line_end": 170,
+    "line_start": 147,
+    "line_end": 148,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2356,13 +2479,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > B.6.2  Chất lượng hàn cốt thép dọc và cốt đai kém hoặc bước cốt đai lớn dẫn đến sự mất ổn định của c",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 173,
-    "line_end": 178,
+    "line_start": 151,
+    "line_end": 156,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2375,8 +2499,8 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > Bảng B.2 - Vết nứt trong dầm bê tông cốt thép",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 181,
-    "line_end": 192,
+    "line_start": 159,
+    "line_end": 170,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -2384,6 +2508,7 @@
         "bang_b_2"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2396,13 +2521,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC B (Tham khảo) — Vết nứt trong kết cấu bê tông cốt thép > ![Hình B.4](../figures/images/hinh_b_4.png)",
     "source_file": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
     "jurisdiction": "CQXD",
-    "line_start": 195,
-    "line_end": 203,
+    "line_start": 173,
+    "line_end": 181,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2422,6 +2548,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_c_vet_nut_trong_ket_cau_xay_gach"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2434,13 +2563,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.1  Những yếu tố gây nên vết nứt",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 7,
+    "line_start": 5,
+    "line_end": 6,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2453,13 +2583,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.1.1  Kết cấu xây gạch (sau đây gọi tắt là thể xây) có khả năng chịu nén lớn hơn nhiều so với khả n",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 10,
-    "line_end": 25,
+    "line_start": 8,
+    "line_end": 23,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2472,13 +2603,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.1.2  Khi phân tích hiện tượng nứt trong thể xây, cần chú ý khi có vết nứt trong gạch chứng tỏ thể ",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 28,
-    "line_end": 29,
+    "line_start": 25,
+    "line_end": 26,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2491,13 +2623,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.2  Vết nứt trong cột gạch chịu nén lệch tâm",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 32,
-    "line_end": 33,
+    "line_start": 28,
+    "line_end": 29,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2510,13 +2643,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.2.1  Đặc trưng hình thành vết nứt trong cột gạch tùy thuộc vào độ lệch tâm của lực tác dụng.",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 36,
-    "line_end": 41,
+    "line_start": 31,
+    "line_end": 36,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2529,13 +2663,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.2.2  Cột gạch chịu nén lệch tâm có những vết nứt dọc và ngang với bề rộng trên 0,5 mm cần phải gia",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 44,
-    "line_end": 45,
+    "line_start": 38,
+    "line_end": 39,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2548,13 +2683,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.3  Vết nứt trong tường gạch",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 48,
-    "line_end": 49,
+    "line_start": 41,
+    "line_end": 42,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2567,32 +2703,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.3.1  Nguyên nhân làm cho tường bị nứt có thể là ngoại lực hoặc nội lực do ảnh hưởng của môi trường",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 52,
-    "line_end": 53,
+    "line_start": 44,
+    "line_end": 45,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-c",
-    "anchor": "bang-bang-phu-luc-c",
-    "title": "Bảng Phụ lục C",
-    "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > Bảng Phụ lục C",
-    "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
-    "jurisdiction": "CQXD",
-    "line_start": 56,
-    "line_end": 60,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2605,13 +2723,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > ![Hình C.1](../figures/images/hinh_c_1.png)",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 63,
-    "line_end": 71,
+    "line_start": 48,
+    "line_end": 56,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2624,13 +2743,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.3.2  Các vết nứt trong tường có hướng và độ sâu khác nhau. Khi tường chịu nén đúng tâm, trong vùng",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 74,
-    "line_end": 75,
+    "line_start": 59,
+    "line_end": 60,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2643,13 +2763,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.3.3  Trong số những tác động gây ra vết nứt, tác động do móng dưới tường bị lún lệch là rất nguy h",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 78,
-    "line_end": 79,
+    "line_start": 62,
+    "line_end": 63,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2662,8 +2783,8 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > C.3.4  Hình C.2 minh họa hư hỏng nguy hiểm của tường. Nguyên nhân có thể gây nên vết nứt cho trong B",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 82,
-    "line_end": 83,
+    "line_start": 65,
+    "line_end": 66,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -2671,25 +2792,7 @@
         "bang_c_1"
       ],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-c-2",
-    "anchor": "bang-bang-phu-luc-c-2",
-    "title": "Bảng Phụ lục C (Phần 2)",
-    "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > Bảng Phụ lục C (Phần 2)",
-    "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
-    "jurisdiction": "CQXD",
-    "line_start": 86,
-    "line_end": 92,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2702,13 +2805,14 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > ![Hình C.2](../figures/images/hinh_c_2.png)",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 95,
-    "line_end": 105,
+    "line_start": 69,
+    "line_end": 79,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2721,8 +2825,8 @@
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC C (Tham khảo) — Vết nứt trong két cấu xây gạch > Bảng C.1 - Nguyên nhân gây nứt trong tường",
     "source_file": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
     "jurisdiction": "CQXD",
-    "line_start": 108,
-    "line_end": 118,
+    "line_start": 82,
+    "line_end": 92,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -2730,6 +2834,7 @@
         "bang_c_1"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2749,6 +2854,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_d_vi_du_tinh_toan"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2768,6 +2876,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2787,6 +2896,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2806,6 +2916,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2825,6 +2936,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2836,7 +2948,7 @@
     "title": "5  PHƯƠNG PHÁP ĐÁNH GIÁ",
     "breadcrumb": "TCVN 9381:2012 > PHỤ LỤC D (Tham khảo) — Ví dụ tính toán > 4.5  Lập báo cáo > 5  PHƯƠNG PHÁP ĐÁNH GIÁ",
     "source_file": "annexes/phu_luc_d_vi_du_tinh_toan.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 106,
     "line_end": 107,
     "pdf_page_start": null,
@@ -2844,6 +2956,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },

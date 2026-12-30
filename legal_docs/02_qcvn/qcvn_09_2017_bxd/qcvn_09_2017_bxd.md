@@ -508,7 +508,7 @@ Trong các phòng làm việc, phòng học, phòng đọc thư viện có chi�
 
 3) Điều khiển chiếu sáng
 
-a) \- Điều khiển chiếu sáng
+a) Điều khiển chiếu sáng
 
 &nbsp;&nbsp;\- Thiết bị tắt chiếu sáng khi không có nhu cầu sử dụng phải được thiết kế và lắp đặt cho các khu vực có diện tích tối đa 2500 $m^{2}$ trên một tầng sàn;
 
@@ -516,7 +516,7 @@ a) \- Điều khiển chiếu sáng
 
 **CHÚ THÍCH:** Quy định này không áp dụng cho các không gian có yêu cầu chiếu sáng 24/24 h; không gian có yêu cầu đảm bảo an ninh, an toàn khi sử dụng.
 
-b) \- Điều khiển chiếu sáng khu vực đỗ xe (gara) trong nhà
+b) Điều khiển chiếu sáng khu vực đỗ xe (gara) trong nhà
 
 &nbsp;&nbsp;\- Tự động tắt chiếu sáng (xem ở trên);
 
@@ -532,13 +532,13 @@ b) \- Điều khiển chiếu sáng khu vực đỗ xe (gara) trong nhà
 
 1) Động cơ điện
 
-a) \- Các động cơ điện 3 pha (50 Hz) được chế tạo ở dạng độc lập hoặc trong thành phần của thiết bị lắp đặt cho công trình xây dựng phải có hiệu suất tối thiểu ở chế độ đầy tải không nhỏ hơn giá trị nêu trong Bảng 2.6.
+a) Các động cơ điện 3 pha (50 Hz) được chế tạo ở dạng độc lập hoặc trong thành phần của thiết bị lắp đặt cho công trình xây dựng phải có hiệu suất tối thiểu ở chế độ đầy tải không nhỏ hơn giá trị nêu trong Bảng 2.6.
 
-b) \- Nhãn sản xuất trên vỏ động cơ điện phải có trị số hiệu suất tối thiểu ở chế độ đầy tải. Hiệu suất của động cơ điện phải được xác định, phù hợp với tiêu chuẩn NEMAMG-1.
+b) Nhãn sản xuất trên vỏ động cơ điện phải có trị số hiệu suất tối thiểu ở chế độ đầy tải. Hiệu suất của động cơ điện phải được xác định, phù hợp với tiêu chuẩn NEMAMG-1.
 
 **CHÚ THÍCH:** Áp dụng tiêu chuẩn TCVN 7540-2:2013 hoặc các tiêu chuẩn tương đương khác được lựa chọn áp dụng.
 
-c) \- Khi lắp đặt, kiểm tra và nghiệm thu động cơ điện cho công trình theo quy định hiện hành, phải tiến hành kiểm tra hiệu suất tối thiểu của động cơ điện được ghi trên vỏ máy do nhà sản xuất công bố.
+c) Khi lắp đặt, kiểm tra và nghiệm thu động cơ điện cho công trình theo quy định hiện hành, phải tiến hành kiểm tra hiệu suất tối thiểu của động cơ điện được ghi trên vỏ máy do nhà sản xuất công bố.
 
 
 <a id="bang-bang-2-6"></a>
@@ -574,7 +574,7 @@ c) \- Khi lắp đặt, kiểm tra và nghiệm thu động cơ điện cho côn
 
 2) Hệ thống đun nước nóng
 
-a) \- Hiệu suất thiết bị đun nước nóng
+a) Hiệu suất thiết bị đun nước nóng
 
 &nbsp;&nbsp;\- Tất cả các thiết bị đun nước nóng, lò hơi cấp nước nóng sử dụng cho công trình phải có hiệu suất tối thiểu như trong Bảng 2.7;
 
@@ -616,11 +616,11 @@ a) \- Hiệu suất thiết bị đun nước nóng
 | Bơm nhiệt với nguồn nhiệt từ nước | ≥ 3,5 |
 | Máy điều hòa không khí có thu hồi nhiệt:<br>Khi chạy để cung cấp nước nóng<br>Khi chạy điều hòa không khí và cung cấp nước nóng | ≥ 3,0<br>≥ 5,5 |
 
-b) \- Trước khi lắp đặt bộ đun nước nóng, phải kiểm tra hiệu suất của thiết bị do nhà sản xuất cung cấp.
+b) Trước khi lắp đặt bộ đun nước nóng, phải kiểm tra hiệu suất của thiết bị do nhà sản xuất cung cấp.
 
-c) \- Cách nhiệt cho đường ống dẫn nước nóng phải được thiết kế, lắp đặt và nghiệm thu theo tiêu chuẩn thiết kế được áp dụng cho công trình.
+c) Cách nhiệt cho đường ống dẫn nước nóng phải được thiết kế, lắp đặt và nghiệm thu theo tiêu chuẩn thiết kế được áp dụng cho công trình.
 
-d) \- Kiểm soát hệ thống đun nước nóng
+d) Kiểm soát hệ thống đun nước nóng
 
 &nbsp;&nbsp;\- Hệ thống điều khiển nhiệt độ được lắp đặt để giới hạn nhiệt độ nước nóng tại thời điểm sử dụng không vượt quá 49 °C;
 
@@ -628,7 +628,7 @@ d) \- Kiểm soát hệ thống đun nước nóng
 
 &nbsp;&nbsp;\- Các bơm tuần hoàn dùng để duy trì nhiệt độ trong các bể chứa nước nóng được điều khiển vận hành phù hợp với chế độ làm việc của thiết bị cấp nước nóng.
 
-e) \- Đối với chung cư có thiết kế và lắp đặt hệ thống cấp nước nóng trung tâm, phải sử dụng năng lượng tái tạo (năng lượng mặt trời, gió, thu hồi nhiệt…) để bổ sung cho nguồn năng lượng cung cấp nước nóng.
+e) Đối với chung cư có thiết kế và lắp đặt hệ thống cấp nước nóng trung tâm, phải sử dụng năng lượng tái tạo (năng lượng mặt trời, gió, thu hồi nhiệt…) để bổ sung cho nguồn năng lượng cung cấp nước nóng.
 
 3. QUY ĐỊNH VỀ QUẢN LÝ
 

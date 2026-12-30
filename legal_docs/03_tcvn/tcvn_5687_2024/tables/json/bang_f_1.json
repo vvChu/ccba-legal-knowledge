@@ -77,14 +77,9 @@
       "_row_id": 14,
       "Loại phòng, công trình": "14. Phòng máy bơm cấp thoát nước",
       "Số lần (bội số) trao đổi không khí,lần/h": "8"
-    },
-    {
-      "_row_id": 15,
-      "Loại phòng, công trình": "**1) Áp dụng đối với chiều cao phòng 2,5 m. Khi chiều cao phòng trên 2,5 m, phải tính theo tỷ lệ tăng của chiều cao.\n2) Sảnh có diện tích dưới 10 $m^{2}$ không yêu cầu phải có thông gió cơ khí.**",
-      "Số lần (bội số) trao đổi không khí,lần/h": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Đối với phòng trong tầng hầm, số lần trao đổi không khí có thể tăng thêm từ 20 % đến 50 %."
-  }
+  "footnotes": [
+    "<sup>1)</sup> Áp dụng đối với chiều cao phòng 2,5 m. Khi chiều cao phòng trên 2,5 m, phải tính theo tỷ lệ tăng của chiều cao.\n<sup>2)</sup> Sảnh có diện tích dưới 10 $m^{2}$ không yêu cầu phải có thông gió cơ khí."
+  ]
 }

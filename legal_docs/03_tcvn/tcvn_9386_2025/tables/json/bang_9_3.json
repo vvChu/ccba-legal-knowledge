@@ -92,16 +92,9 @@
       "≤ 0,10k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 2,0 — 2,5 — 5,0": "5,0",
       "≤ 0,15k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 3,5 — 5,0 — N/A": "N/A",
       "≤ 0,20k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — N/A": "N/A"
-    },
-    {
-      "_row_id": 10,
-      "Gia tốc ở địa điểm xây dựng $a_{g}$.S — Loại công trình — Khối xây không có cốt thép": "**1) N/A nghĩa là \"không chấp nhận\"\n2) không gian mái trên toàn bộ các tầng không được kể đến trong số lượng các tầng.**",
-      "Gia tốc ở địa điểm xây dựng $a_{g}$.S — Số tầng (n) 2) — 1 — 2 — 3": "",
-      "≤ 0,07k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 2,0 — 3,0": "",
-      "≤ 0,10k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 2,0 — 2,5 — 5,0": "",
-      "≤ 0,15k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — 3,5 — 5,0 — N/A": "",
-      "≤ 0,20k.g — Tổng diện tích tiết diện ngang tối thiểu của các tường chịu cắt theo phương ngang ở mỗi phương, bằng tỷ lệ phần trăm tổng diện tích sàn mỗi tầng ($p_{A.min}$), % — N/A": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "<sup>1)</sup> N/A nghĩa là \"không chấp nhận\"\n<sup>2)</sup> không gian mái trên toàn bộ các tầng không được kể đến trong số lượng các tầng."
+  ]
 }

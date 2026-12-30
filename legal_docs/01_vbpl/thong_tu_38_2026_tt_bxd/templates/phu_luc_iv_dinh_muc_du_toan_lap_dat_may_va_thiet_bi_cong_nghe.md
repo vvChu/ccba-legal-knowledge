@@ -52,5 +52,4 @@ Tập định mức dự toán lắp đặt máy và thiết bị công nghệ b
 ## PHẦN 2: CẤU TRÚC HỆ THỐNG ĐỊNH MỨC CHI TIẾT
 
 > [!NOTE]
-> **Chỉ dẫn tra cứu chi tiết:** Bảng số liệu định mức chi tiết cho từng thiết bị công nghệ (MA $
-ightarrow$ MT) được lưu trữ đầy đủ trong tệp PDF Công báo [`thong_tu_38_2026_tt_bxd.pdf`](../thong_tu_38_2026_tt_bxd.pdf).
+> **Chỉ dẫn tra cứu chi tiết:** Bảng số liệu định mức chi tiết cho từng thiết bị công nghệ (MA $\rightarrow$ MT) được lưu trữ đầy đủ trong tệp PDF Công báo [`thong_tu_38_2026_tt_bxd.pdf`](../sources/thong_tu_38_2026_tt_bxd.pdf).

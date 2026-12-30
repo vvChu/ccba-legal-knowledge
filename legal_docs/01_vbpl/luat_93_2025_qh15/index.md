@@ -35,7 +35,7 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 — CHỦ TỊCH QUỐC HỘITrần Thanh Mẫn
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 73. Quy định chuyển tiếp)
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

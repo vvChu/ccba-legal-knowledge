@@ -185,7 +185,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 4.2 - Giá trị của φ để tính toán $\\psi_{Ei}$",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 3,
       "headers": [
         "Loại tác động thay đổi<sup>1)</sup>",
@@ -194,8 +194,10 @@
       ],
       "csv_path": "tables/csv/bang_4_2.csv",
       "json_path": "tables/json/bang_4_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Các loại tác động thay đổi được xác định theo Bảng 3.5."
+      ],
       "pdf_page_start": 29,
       "pdf_page_end": 30,
       "referenced_by_clauses": [
@@ -211,7 +213,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 4.3 - Cấp hậu quả",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 4,
       "headers": [
         "Cấp hậu quả<sup>1)</sup>",
@@ -221,8 +223,10 @@
       ],
       "csv_path": "tables/csv/bang_4_3.csv",
       "json_path": "tables/json/bang_4_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Cấp hậu quả của công trình lấy theo [2]."
+      ],
       "pdf_page_start": 30,
       "pdf_page_end": 47,
       "referenced_by_clauses": [
@@ -620,7 +624,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 9.2 - Các yêu cầu hình học khuyến nghị cho tường",
       "title_source": "caption",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 4,
       "headers": [
         "Loại khối xây",
@@ -630,8 +634,10 @@
       ],
       "csv_path": "tables/csv/bang_9_2.csv",
       "json_path": "tables/json/bang_9_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong bảng: $t_{ef}$ là chiều dày hữu hiệu của tường (xem EN 1996-1-1: 2005); $h_{ef}$ là chiều cao hữu hiệu của tường (xem EN 1996-1-1: 2005); h là chiều cao thông thủy lớn nhất của các lỗ mở liền kề với tường; L là chiều dài tường"
+      ],
       "pdf_page_start": 118,
       "pdf_page_end": 120,
       "referenced_by_clauses": [
@@ -648,7 +654,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 9.3 - Số tầng trên mặt đất cho phép được khuyến nghị và diện tích tối thiểu của tường chịu cắt đối với “nhà xây đơn giản”",
       "title_source": "caption",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 6,
       "headers": [
         "Gia tốc ở địa điểm xây dựng $a_{g}$.S — Loại công trình — Khối xây không có cốt thép",
@@ -660,8 +666,10 @@
       ],
       "csv_path": "tables/csv/bang_9_3.csv",
       "json_path": "tables/json/bang_9_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> N/A nghĩa là \"không chấp nhận\" <sup>2)</sup> không gian mái trên toàn bộ các tầng không được kể đến trong số lượng các tầng."
+      ],
       "pdf_page_start": 120,
       "pdf_page_end": 128,
       "referenced_by_clauses": [

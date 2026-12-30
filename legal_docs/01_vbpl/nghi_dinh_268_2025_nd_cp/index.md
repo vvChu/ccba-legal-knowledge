@@ -14,7 +14,6 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `340` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `340` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -28,10 +27,6 @@
 - `nghi_dinh_268_2025_nd_cp.md` `[L1833–L2076]`: **Chương V**
 - `nghi_dinh_268_2025_nd_cp.md` `[L2077–L2149]`: **Chương VI**
 - `nghi_dinh_268_2025_nd_cp.md` `[L2150–L2182]`: **Chương VII**
-
-## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
-
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 — FILE ĐƯỢC ĐÍNH KÈM THEO VĂN BẢN
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

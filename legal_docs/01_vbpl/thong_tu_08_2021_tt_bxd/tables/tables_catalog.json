@@ -9,10 +9,10 @@
       "file_stem": "bang_01",
       "table_number": "01",
       "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 01",
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng 1 : Định mức chi phí lập quy chế quản lý kiến trúc đô thị",
       "title_source": "caption",
-      "rows_count": 1,
+      "rows_count": 2,
       "columns_count": 12,
       "headers": [
         "Quy mô (ha)",
@@ -30,21 +30,25 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Ghi chú:"
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "phu-luc-i"
+      ]
     },
     {
       "table_id": "bang_02",
       "file_stem": "bang_02",
       "table_number": "02",
       "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 02",
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng 2: Định mức chi phí lập quy chế quản lý kiến trúc điểm dân cư nông thôn",
       "title_source": "caption",
-      "rows_count": 1,
+      "rows_count": 2,
       "columns_count": 6,
       "headers": [
         "Quy mô (ha)",
@@ -56,11 +60,15 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Ghi chú:"
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "phu-luc-i"
+      ]
     },
     {
       "table_id": "bang_03",
@@ -68,9 +76,9 @@
       "table_number": "03",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 03",
+      "title": "Bảng 3: Định mức chi phí lập danh mục công trình kiến trúc có giá trị",
       "title_source": "caption",
-      "rows_count": 1,
+      "rows_count": 2,
       "columns_count": 6,
       "headers": [
         "Số lượng công trình kiến trúc có giá trị",
@@ -86,7 +94,9 @@
       "footnotes": [],
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "phu-luc-i"
+      ]
     },
     {
       "table_id": "bang_04",
@@ -94,9 +104,9 @@
       "table_number": "04",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 04",
-      "title_source": "caption",
-      "rows_count": 7,
+      "title": "Bảng 04 (PHỤ LỤC II)",
+      "title_source": "section_context",
+      "rows_count": 8,
       "columns_count": 5,
       "headers": [
         "TT",

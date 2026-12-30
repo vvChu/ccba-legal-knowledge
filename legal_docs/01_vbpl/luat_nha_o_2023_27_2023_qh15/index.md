@@ -35,7 +35,7 @@
 - `luat_nha_o_2023_27_2023_qh15.md` `[L1457–L1460]`: **Chương V**
 - `luat_nha_o_2023_27_2023_qh15.md` `[L1461–L1634]`: **Mục 1. QUY ĐỊNH CHUNG**
 - `luat_nha_o_2023_27_2023_qh15.md` `[L1635–L1690]`: **Mục 2. QUY HOẠCH, KẾ HOẠCH CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ**
-- `luat_nha_o_2023_27_2023_qh15.md` `[L1691–L1796]`: **Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, XÂY DỰNG L**
+- `luat_nha_o_2023_27_2023_qh15.md` `[L1691–L1796]`: **Mục 3. QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, XÂY DỰNG L…**
 - *(… và 31 đề mục cấu trúc khác trong `luat_nha_o_2023_27_2023_qh15.md`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)

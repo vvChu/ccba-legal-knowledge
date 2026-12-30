@@ -4,16 +4,41 @@
   "table_title": "Bảng 31 - Hệ số chiều dài tính toán µ của cột tiết diện không đổi phụ thuộc vào điều kiện liên kết ở hai đầu cột và loại tải trọng",
   "archetype": "FLAT_MATRIX",
   "headers": [
-    "Sơ đồ liên kết cột và loại tải trọng — Hệ số µ",
-    "$N$ — 1,0",
-    "$N$ — 0,7",
-    "0,5",
-    "2,0",
-    "1,0",
-    "$N$ — 2,0",
-    "$N_{\\max}$ — 0,725",
-    "$N_{\\max}$ — 1,12"
+    "Cột 1",
+    "Cột 2",
+    "Cột 3",
+    "Cột 4",
+    "Cột 5",
+    "Cột 6",
+    "Cột 7",
+    "Cột 8",
+    "Cột 9"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "_row_id": 1,
+      "Cột 1": "Sơ đồ liên kết cột và loại tải trọng",
+      "Cột 2": "[Sơ đồ: figures/images/tbl_31_ee16ff352b.png]",
+      "Cột 3": "[Sơ đồ: figures/images/tbl_31_61b2afcbcc.png]",
+      "Cột 4": "[Sơ đồ: figures/images/tbl_31_3913838d91.png]",
+      "Cột 5": "[Sơ đồ: figures/images/tbl_31_7d065c2459.png]",
+      "Cột 6": "[Sơ đồ: figures/images/tbl_31_d192dc8587.png]",
+      "Cột 7": "[Sơ đồ: figures/images/tbl_31_edd7521572.png]",
+      "Cột 8": "[Sơ đồ: figures/images/tbl_31_e4bfec4819.png]",
+      "Cột 9": "[Sơ đồ: figures/images/tbl_31_0a5e6916c6.png]"
+    },
+    {
+      "_row_id": 2,
+      "Cột 1": "Hệ số µ",
+      "Cột 2": "1,0",
+      "Cột 3": "0,7",
+      "Cột 4": "0,5",
+      "Cột 5": "2,0",
+      "Cột 6": "1,0",
+      "Cột 7": "2,0",
+      "Cột 8": "0,725",
+      "Cột 9": "1,12"
+    }
+  ],
   "footnotes": []
 }

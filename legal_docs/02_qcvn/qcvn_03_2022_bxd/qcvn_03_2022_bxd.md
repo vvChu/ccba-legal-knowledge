@@ -88,11 +88,11 @@ National Technical Regulation on Classifications of Buildings and Structures for
 <a id="muc-1-1-1"></a>
 ### 1.1.1  Quy chuẩn này quy định về việc phân cấp công trình theo các tiêu chí sau:
 
-a) \- Hậu quả do kết cấu công trình bị hư hỏng hoặc phá hủy (sau đây gọi là cấp hậu quả);
+a) Hậu quả do kết cấu công trình bị hư hỏng hoặc phá hủy (sau đây gọi là cấp hậu quả);
 
-b) \- Thời hạn sử dụng theo thiết kế của công trình;
+b) Thời hạn sử dụng theo thiết kế của công trình;
 
-c) \- Phân loại kỹ thuật về cháy đối với công trình (hoặc các phần của công trình, sau đây gọi chung là công trình), bao gồm: bậc chịu lửa, cấp nguy hiểm cháy kết cấu và nhóm nguy hiểm cháy theo công năng.
+c) Phân loại kỹ thuật về cháy đối với công trình (hoặc các phần của công trình, sau đây gọi chung là công trình), bao gồm: bậc chịu lửa, cấp nguy hiểm cháy kết cấu và nhóm nguy hiểm cháy theo công năng.
 
 
 <a id="muc-1-1-2"></a>
@@ -206,7 +206,10 @@ Khoảng thời gian công trình được dự kiến sử dụng, đảm bảo
 | 2 | Không nhỏ hơn 25 năm | Công trình chịu tác động trực tiếp của môi trường xâm thực mạnh <sup>2)</sup> (hóa chất, môi trường biển), trừ công trình tạm. | Công trình chịu tác động trực tiếp của môi trường xâm thực mạnh <sup>2)</sup> (hóa chất, môi trường biển), trừ công trình tạm. |
 | 3 | Không nhỏ hơn 50 năm | Các công trình dân dụng, công nghiệp, hạ tầng kỹ thuật và các công trình dạng nhà khác không thuộc các mức 1, 2 và 4 trong bảng này. | Các công trình dân dụng, công nghiệp, hạ tầng kỹ thuật và các công trình dạng nhà khác không thuộc các mức 1, 2 và 4 trong bảng này. |
 | 4 | Không nhỏ hơn 100 năm | Nhà và công trình độc đáo, có giá trị kiến trúc hoặc mang ý nghĩa biểu tượng quan trọng (Bảo tàng quốc gia, nhà lưu giữ hiện vật quốc gia, sân vận động thi đấu cấp quốc gia hoặc quốc tế, nhà hát quốc gia, công trình điểm nhấn có kiến trúc độc đáo tại các địa phương và các công trình tương tự). | Nhà và công trình độc đáo, có giá trị kiến trúc hoặc mang ý nghĩa biểu tượng quan trọng (Bảo tàng quốc gia, nhà lưu giữ hiện vật quốc gia, sân vận động thi đấu cấp quốc gia hoặc quốc tế, nhà hát quốc gia, công trình điểm nhấn có kiến trúc độc đáo tại các địa phương và các công trình tương tự). |
-| **<sup>1)</sup> Thời hạn sử dụng theo thiết kế của một số bộ phận kết cấu và bộ phận bao che riêng biệt có thể lấy khác thời hạn sử dụng theo thiết kế của công trình.<br><sup>2)</sup> Xác định theo thang phân loại môi trường xâm thực trong tiêu chuẩn có liên quan.** |  |  |  |
+
+<sup>1)</sup> Thời hạn sử dụng theo thiết kế của một số bộ phận kết cấu và bộ phận bao che riêng biệt có thể lấy khác thời hạn sử dụng theo thiết kế của công trình.
+
+<sup>2)</sup> Xác định theo thang phân loại môi trường xâm thực trong tiêu chuẩn có liên quan.
 
 
 <a id="muc-2-2-3"></a>
@@ -232,11 +235,11 @@ Khoảng thời gian công trình được dự kiến sử dụng, đảm bảo
 <a id="muc-2-3-2"></a>
 ### 2.3.2  Phân loại kỹ thuật về cháy đối với công trình được thực hiện theo các tiêu chí sau:
 
-a) \- Bậc chịu lửa;
+a) Bậc chịu lửa;
 
-b) \- Cấp nguy hiểm cháy kết cấu;
+b) Cấp nguy hiểm cháy kết cấu;
 
-c) \- Nhóm nguy hiểm cháy theo công năng.
+c) Nhóm nguy hiểm cháy theo công năng.
 
 
 <a id="muc-2-3-3"></a>

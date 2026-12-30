@@ -2638,11 +2638,9 @@ Số làn xe:  n = $N_{h}$/Z x $P_{tt}$ (làn xe);
 | Đường cấp khu vực | Khác mức | Cùng mức có đèn tín hiệu hoặc khác mức | Cùng mức có đèn tín hiệu hoặc khác mức. | Cùng mức |
 | Đường cấp nội | Khác mức không liên thông | Khác mức | Cùng mức | Cùng mức |
 
-> CHÚ THÍCH 2: Với các đô thị loại II trở xuống và khu đô thị cải tạo, tùy theo điều kiện giao thông và điều kiện xây dựng để chọn loại hình giao nhau phù hợp.
+> **CHÚ THÍCH 1:** Giao nhau khác mức có thể có hoặc không có các nhánh nối liên thông tùy theo cách tổ chức giao thông.
 >
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Giao nhau khác mức có thể có hoặc không có các nhánh nối liên thông tùy theo cách tổ chức giao thông.
+> **CHÚ THÍCH 2:** Với các đô thị loại II trở xuống và khu đô thị cải tạo, tùy theo điều kiện giao thông và điều kiện xây dựng để chọn loại hình giao nhau phù hợp.
 
 
 <a id="muc-2-3-2"></a>
@@ -4552,7 +4550,6 @@ Yêu cầu chiếu sáng đường hầm ban ngày được quy định theo 4 c
 <a id="muc-2-3-3-2"></a>
 ### 2.3.3.2  Vùng tiếp cận hầm nằm phía trước hầm, có chiều dài bằng khoảng cách dừng phụ thuộc tốc độ thiết kế của dòng xe trong Bảng 4.
 
-
 <a id="bang-bang-p07-04"></a>
 ### Bảng 4 - Khoảng cách dừng (SD) theo các tốc độ thiết kế khác nhau
 
@@ -4565,49 +4562,35 @@ Yêu cầu chiếu sáng đường hầm ban ngày được quy định theo 4 c
 | 60 | 70 |
 | 50 | 50 |
 
-> CHÚ THÍCH 2: Trường hợp tốc độ thiết kế dưới 50 km/h, lấy SD = 50 m.
+> **CHÚ THÍCH 1:** Tốc độ thiết kế là tốc độ khi đường hầm sử dụng bình thường. Trong trường hợp bất thường, ví dụ khi ùn tắc giao thông, tốc độ thiết kế không áp dụng.
 >
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Tốc độ thiết kế là tốc độ khi đường hầm sử dụng bình thường. Trong trường hợp bất thường, ví dụ khi ùn tắc giao thông, tốc độ thiết kế không áp dụng.
-
+> **CHÚ THÍCH 2:** Trường hợp tốc độ thiết kế dưới 50 km/h, lấy SD = 50 m.
 
 <a id="muc-2-3-3-3"></a>
 ### 2.3.3.3  Vùng cửa vào hầm là phần đường hầm đầu tiên sau cửa vào hầm, quy định có chiều dài bằng khoảng cách dừng. Chiều dài các vùng khác của hầm quy định phụ thuộc yêu cầu độ chói theo 2.3.4.3 và 2.3.4.4.
-
 
 <a id="muc-2-3-4"></a>
 ### 2.3.4  Yêu cầu độ chói của các vùng đường hầm ban ngày
 
 Yêu cầu chiếu sáng đường hầm quy định theo các giá trị độ chói cho các vùng và trên tường đường hầm (L). Riêng vùng trong hầm quy định thêm độ đồng đều độ chói chung ($U_{o}$) và độ đồng đều độ chói dọc ($U_{d}$) của mặt đường. Các tiêu chí này không cố định mà thay đổi phụ thuộc đặc điểm giao thông của đường hầm và môi trường ánh sáng bên ngoài.
 
-
 <a id="muc-2-3-4-1"></a>
 ### 2.3.4.1  Độ chói vùng tiếp cận hầm ($L_{20}$)
 
 Độ chói vùng tiếp cận hầm phải được đo ở điều kiện tự nhiên trong thời gian có giá trị lớn nhất của năm, trong trường nhìn hình nón góc 20° có đỉnh ở vị trí mắt của người lái xe tại điểm đầu vùng tiếp cận hầm khi nhìn vào trung tâm của cửa vào hầm.
 
-
 <a id="muc-2-3-4-2"></a>
 ### 2.3.4.2  Độ chói vùng cửa vào hầm ($L_{CV}$)
-
 
 <a id="muc-2-3-4-2-1"></a>
 ### 2.3.4.2.1  Độ chói vùng cửa vào hầm phải có tỷ lệ hợp lý so với độ chói vùng tiếp cận hầm nhằm đạt được sự thích ứng thị giác của người lái xe khi mới qua cửa vào hầm, được xác định từ độ chói của vùng tiếp cận hầm theo công thức (1).
 
-$L_{CV}$ = k x $L_{20}$
-
-
 <a id="formula-1"></a>
-$$\dots \qquad (1)$$
-<!-- formula_id: "F_QCVN_07_2023_BXD_FORMULA_1" -->
-
+$$L_{CV} = k x L_{20} \qquad (1)$$
 trong đó: k lấy theo 2.3.4.2.2.
-
 
 <a id="muc-2-3-4-2-2"></a>
 ### 2.3.4.2.2  Giá trị k lấy theo Bảng 5 theo cấp chiếu sáng đường hầm và tốc độ giới hạn của dòng xe trong hầm.
-
 
 <a id="bang-bang-p07-05"></a>
 ### Bảng 5 - Giá trị k theo cấp chiếu sáng đường hầm và tốc độ giới hạn của dòng xe
@@ -4621,28 +4604,13 @@ trong đó: k lấy theo 2.3.4.2.2.
 
 > **CHÚ THÍCH:** Trường hợp tốc độ giới hạn dưới 50 km/h lấy giá trị k như tốc độ (50 ÷ 70) km/h
 
-
 <a id="muc-2-3-4-2-3"></a>
 ### 2.3.4.2.3  Độ chói vùng cửa vào hầm phải được cung cấp vào ban ngày trên suốt chiều dài 0,5 SD kể từ cửa vào hầm như trên Hình 2. Từ một nửa khoảng cách SD trở đi, độ chói sẽ giảm dần tuyến tính xuống tới giá trị ở cuối vùng cửa hầm, bằng 0,4 $L_{CV}$. Sự giảm dần trong nửa cuối của vùng cửa vào hầm cũng có thể theo từng bậc. Tuy nhiên, độ chói không được giảm thấp hơn các giá trị tương ứng với đường cong giảm dần trên Hình 2.
-
 
 <a id="muc-2-3-4-3"></a>
 ### 2.3.4.3  Độ chói vùng chuyển tiếp ($L_{CT}$)
 
 Từ đầu vùng chuyển tiếp ánh sáng sẽ giảm dần tới vùng trong hầm theo quy luật phù hợp với sự thích ứng tối của mắt người. Độ chói mặt đường trung bình tại bất kỳ vị trí nào trong vùng chuyển tiếp, không được nhỏ hơn độ chói trên Hình 2.
-
-**CHÚ THÍCH:** Vùng chuyển tiếp bắt đầu ngay sau vùng cửa vào hầm.
-
-
-<!-- DIAGRAM: word/media/image2.png -->
-
-**CHÚ DẪN**
-
-1) Đoạn 50% chiều dài vùng cửa vào hầm, bằng 0,5 SD
-
-2) Toàn bộ chiều dài vùng cửa vào hầm, bằng SD
-
-3) Chiều dài vùng chuyển tiếp
 
 
 <a id="hinh-2"></a>
@@ -4652,6 +4620,16 @@ Từ đầu vùng chuyển tiếp ánh sáng sẽ giảm dần tới vùng trong
 ![Hình 2](figures/images/hinh_2.png)
 
 </p>
+
+**CHÚ THÍCH:** Vùng chuyển tiếp bắt đầu ngay sau vùng cửa vào hầm.
+
+**CHÚ DẪN**
+
+1) Đoạn 50% chiều dài vùng cửa vào hầm, bằng 0,5 SD
+
+2) Toàn bộ chiều dài vùng cửa vào hầm, bằng SD
+
+3) Chiều dài vùng chuyển tiếp
 
 <p align="center"><strong>Hình 2 — Đường cong giảm độ chói mặt đường vùng cửa vào hầm và vùng chuyển tiếp</strong></p>
 
@@ -5393,11 +5371,9 @@ Công trình cố định hoặc di động, tối thiểu gồm có phòng vệ
 | 6.3. Đất giao thông | ≥ 10 |
 | 6.4. Đất cây xanh, mặt nước | ≥ 15 |
 
-> CHÚ THÍCH 2: Không yêu cầu bố trí dải cây xanh cách ly như quy định tại QCVN 01:2021/BXD giữa các cơ sở xử lý bãi chôn lấp trong khu xử lý chất thải rắn tập trung.
+> **CHÚ THÍCH 1:** Yêu cầu tại Bảng 1 được áp dụng đối với các dự án đầu tư, xây dựng mới. Đối với các dự án cải tạo, nâng cấp hoặc đầu tư xây dựng tại các cơ sở xử lý hiện hữu có thể sử dụng để tham khảo, áp dụng.
 >
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Yêu cầu tại Bảng 1 được áp dụng đối với các dự án đầu tư, xây dựng mới. Đối với các dự án cải tạo, nâng cấp hoặc đầu tư xây dựng tại các cơ sở xử lý hiện hữu có thể sử dụng để tham khảo, áp dụng.
+> **CHÚ THÍCH 2:** Không yêu cầu bố trí dải cây xanh cách ly như quy định tại QCVN 01:2021/BXD giữa các cơ sở xử lý bãi chôn lấp trong khu xử lý chất thải rắn tập trung.
 
 
 <a id="muc-2-3-2"></a>

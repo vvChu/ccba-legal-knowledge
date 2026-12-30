@@ -72,14 +72,9 @@ B.1.5. Sử dụng móng bê tông cốt thép làm bộ phận nối đất
 Khi móng bê tông cốt thép được sử dụng làm bộ phận nối đất thì có thể áp dụng công thức tính gần đúng như sau:
 
 
-$$R = \frac{\rho}{\pi .1,57.V}$$
-<!-- formula_id: "F_TCVN_9385_2012_RID117" -->
-
-
 <a id="formula-b_1"></a>
-$$\dots \qquad (B.1)$$
-<!-- formula_id: "F_TCVN_9385_2012_FORMULA_B_1" -->
-
+$$R = \frac{\rho}{\pi .1,57.V} \qquad (B.1)$$
+<!-- formula_id: "F_TCVN_9385_2012_RID117" -->
 trong đó: R là điện trở nối đất tính bằng ôm ();
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- là điện trở suất của đất tính bằng ôm nhân mét (m);
@@ -144,11 +139,11 @@ B.4.1. Lều trại nhỏ
 
 Đối với lều trại nhỏ tuân thủ theo 23.1.1 có thể sẽ tốn kém. Mặc dù vậy, trong vùng nhiều sét thì nên có biện pháp chống sét. Cụ thể là:
 
-a) \- Để chống sét cho lều trại nhỏ có thể sử dụng một hoặc hai cần kim loại (dạng ống lồng ăng ten) phía bên ngoài lều, bố trí sao cho lều nằm trong phạm vi được bảo vệ như ở 9.2. Chân của các cần kim loại cần được nối với cọc chống nối đất đặt xa lều và cắm vào đất ẩm. Thêm nữa có thể sử dụng một dây kim loại trần đặt trên mặt đất xung quanh lều và nối tới chân của mỗi cần kim loại.
+a) Để chống sét cho lều trại nhỏ có thể sử dụng một hoặc hai cần kim loại (dạng ống lồng ăng ten) phía bên ngoài lều, bố trí sao cho lều nằm trong phạm vi được bảo vệ như ở 9.2. Chân của các cần kim loại cần được nối với cọc chống nối đất đặt xa lều và cắm vào đất ẩm. Thêm nữa có thể sử dụng một dây kim loại trần đặt trên mặt đất xung quanh lều và nối tới chân của mỗi cần kim loại.
 
-b) \- Trong trường hợp lều trong khung kim loại thì khung đó làm việc như là một dây dẫn sét. Khung đó phải được nối xuống đất như hướng dẫn ở phần a) ở hai đầu của lều.
+b) Trong trường hợp lều trong khung kim loại thì khung đó làm việc như là một dây dẫn sét. Khung đó phải được nối xuống đất như hướng dẫn ở phần a) ở hai đầu của lều.
 
-c) \- Khi có giông sét, đối với lều không được chống sét, thì cần phải tìm cách loại bỏ điện áp bước tác dụng lên cơ thể người. Có thể thực hiện điều đó bằng cách nằm lên trên một vật kim loại đặt trực tiếp trên đất. Nếu không có điều kiện như vậy thì có thể ngồi bó gối trên mặt đất và tránh tiếp xúc với lều và với người khác.
+c) Khi có giông sét, đối với lều không được chống sét, thì cần phải tìm cách loại bỏ điện áp bước tác dụng lên cơ thể người. Có thể thực hiện điều đó bằng cách nằm lên trên một vật kim loại đặt trực tiếp trên đất. Nếu không có điều kiện như vậy thì có thể ngồi bó gối trên mặt đất và tránh tiếp xúc với lều và với người khác.
 
 B.4.2. Sân vận động
 

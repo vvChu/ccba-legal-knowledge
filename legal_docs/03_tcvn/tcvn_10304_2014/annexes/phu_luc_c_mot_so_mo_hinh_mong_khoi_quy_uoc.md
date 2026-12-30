@@ -29,10 +29,6 @@ Trong trường hợp cọc nằm trong nền không đồng nhất, khi cọc x
 Ứng suất phụ thêm (gây lún) trong nền xác định một cách gần đúng theo giả thiết phân bố đều trên mỗi mặt phẳng nằm ngang trong phạm vi góc mở bằng 30° từ mép đáy móng khối quy ước.
 
 
-$$\sigma_z = \frac{P}{B_z \cdot L_z}$$
-<!-- formula_id: "F_TCVN_10304_2014_RID116" -->
-
-
 <a id="bang-bang-phu-luc-c"></a>
 ### Bảng Phụ lục C
 

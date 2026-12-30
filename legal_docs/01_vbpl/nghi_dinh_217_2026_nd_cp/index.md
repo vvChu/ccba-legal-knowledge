@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./nghi_dinh_217_2026_nd_cp.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `496` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `496` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `498` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `498` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Kho Biểu Mẫu Nguyên Tử](./templates/) — `23` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `2` phụ lục quy phạm độc lập.
@@ -32,20 +32,20 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 
-- [`bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong`](./tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv): Bang Danh Muc Cong Trinh Anh Huong An Toan Cong Dong
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (PHỤ LỤC IV)
 
 ## 4. Biểu Mẫu Hành Chính (`23` mẫu)
 
-- [Mẫu số 01](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md): TỜ TRÌNH Thẩm định Báo cáo nghiên cứu khả thi (tên dự án/công trình của dự án)
-- [Mẫu số 02](./templates/phu_luc_i/mau_02_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md): BÁO CÁO KẾT QUẢ THẨM TRA THIẾT KẾ XÂY DỰNG (tên công trình) TRONG BÁO CÁO NGHIÊN CỨU KHẢ THI (t
-- [Mẫu số 03](./templates/phu_luc_i/mau_03_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md): V/v thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi (tên dự án/công trình của dự án)
-- [Mẫu số 04](./templates/phu_luc_i/mau_04_v_v_tham_dinh_bao_cao_kinh_te_ky_thuat_ten.md): V/v thẩm định Báo cáo kinh tế - kỹ thuật (tên dự án)
-- [Mẫu số 05](./templates/phu_luc_i/mau_05_v_v_tham_dinh_bao_cao_nghien_cuu_kha_thi.md): V/v thẩm định Báo cáo nghiên cứu khả thi (tên dự án)
-- [Mẫu số 06](./templates/phu_luc_i/mau_06_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md): V/v thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật (tên dự án)
-- [Mẫu số 07](./templates/phu_luc_i/mau_07_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md): V/v thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi (tên dự án/công trình của dự án)
-- [Mẫu số 08](./templates/phu_luc_i/mau_08_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md): V/v thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi (tên dự án/công trình của dự án)
-- [Mẫu số 09](./templates/phu_luc_i/mau_09_quyet_dinh_phe_duyet_du_an_du_an_thanh.md): QUYẾT ĐỊNH Phê duyệt dự án/dự án thành phần/giai đoạn/hạng mục công trình của dự án (tên dự án)
-- [Mẫu số 10](./templates/phu_luc_i/mau_10_quyet_dinh_phe_duyet_du_an_hang_muc_cong.md): QUYẾT ĐỊNH Phê duyệt dự án/hạng mục công trình của dự án (tên dự án)
+- [Phụ lục I](./templates/phu_luc_i/quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban.md): Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN…
+- [Mẫu số 01](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md): Tờ trình thẩm định Báo cáo nghiên cứu khả thi
+- [Mẫu số 03](./templates/phu_luc_i/mau_03_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md): Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng
+- [Mẫu số 04](./templates/phu_luc_i/mau_04_van_ban_de_nghi_tham_dinh_bao_cao_kinh_te.md): Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật
+- [Mẫu số 05](./templates/phu_luc_i/mau_05_van_ban_de_nghi_tham_dinh_bao_cao_nghien.md): Văn bản đề nghị thẩm định Báo cáo nghiên cứu khả thi
+- [Mẫu số 06](./templates/phu_luc_i/mau_06_thong_bao_ket_qua_tham_dinh_bao_cao_kinh.md): Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn vị được người quyết định…
+- [Mẫu số 07](./templates/phu_luc_i/mau_07_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md): Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định…
+- [Mẫu số 08](./templates/phu_luc_i/mau_08_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md): Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định…
+- [Mẫu số 09](./templates/phu_luc_i/mau_09_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md): Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi
+- [Mẫu số 10](./templates/phu_luc_i/mau_10_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md): Quyết định phê duyệt dự án đối với dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật
 - *(Xem đầy đủ `23` biểu mẫu tại [templates_catalog.json](./templates/templates_catalog.json))*
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop

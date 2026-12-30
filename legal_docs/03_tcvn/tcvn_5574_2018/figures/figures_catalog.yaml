@@ -24,6 +24,10 @@ figures:
   anchor: hinh-3
   image_relpath: figures/images/hinh_3.png
   has_image: true
+  source_media:
+  - word/media/image17.png
+  source_rids:
+  - rId24
 - figure_id: FIG_4
   tag: '4'
   title: Sơ đồ nội lực và biểu đồ ứng suất (tại trạng thái giới hạn) trong tiết diện
@@ -33,6 +37,10 @@ figures:
   anchor: hinh-4
   image_relpath: figures/images/hinh_4.png
   has_image: true
+  source_media:
+  - word/media/image18.png
+  source_rids:
+  - rId25
 - figure_id: FIG_5
   tag: '5'
   title: Sơ đồ nội lực và biểu đồ ứng suất trong tiết diện thẳng góc với trục dọc
@@ -41,6 +49,10 @@ figures:
   anchor: hinh-5
   image_relpath: figures/images/hinh_5.png
   has_image: true
+  source_media:
+  - word/media/image29.png
+  source_rids:
+  - rId39
 - figure_id: FIG_6
   tag: '6'
   title: Vị trí biên vùng chịu nén trên tiết diện của cấu kiện bê tông cốt thép chịu
@@ -49,6 +61,10 @@ figures:
   anchor: hinh-6
   image_relpath: figures/images/hinh_6.png
   has_image: true
+  source_media:
+  - word/media/image34.png
+  source_rids:
+  - rId47
 - figure_id: FIG_7
   tag: '7'
   title: Sơ đồ nội lực và biểu đồ ứng suất trong tiết diện thẳng góc với trục dọc
@@ -57,6 +73,12 @@ figures:
   anchor: hinh-7
   image_relpath: figures/images/hinh_7.png
   has_image: true
+  source_media:
+  - word/media/image41.png
+  - word/media/image42.png
+  source_rids:
+  - rId66
+  - rId67
 - figure_id: FIG_8
   tag: '8'
   title: Sơ đồ nội lực và biểu đồ ứng suất trên tiết diện thẳng góc với trục dọc cấu
@@ -65,6 +87,12 @@ figures:
   anchor: hinh-8
   image_relpath: figures/images/hinh_8.png
   has_image: true
+  source_media:
+  - word/media/image54.png
+  - word/media/image55.png
+  source_rids:
+  - rId86
+  - rId87
 - figure_id: FIG_9
   tag: '9'
   title: Sơ đồ tính toán tiết diện thẳng góc của cấu kiện bê tông cốt thép
@@ -72,6 +100,10 @@ figures:
   anchor: hinh-9
   image_relpath: figures/images/hinh_9.png
   has_image: true
+  source_media:
+  - word/media/image56.png
+  source_rids:
+  - rId88
 - figure_id: FIG_10
   tag: '10'
   title: Sơ đồ nội lực khi tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng
@@ -80,6 +112,10 @@ figures:
   anchor: hinh-10
   image_relpath: figures/images/hinh_10.png
   has_image: true
+  source_media:
+  - word/media/image67.png
+  source_rids:
+  - rId99
 - figure_id: FIG_11
   tag: '11'
   title: Sơ đồ nội lực khi tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng
@@ -88,6 +124,10 @@ figures:
   anchor: hinh-11
   image_relpath: figures/images/hinh_11.png
   has_image: true
+  source_media:
+  - word/media/image76.png
+  source_rids:
+  - rId114
 - figure_id: FIG_12
   tag: '12'
   title: Sơ đồ nội lực trong tiết diện không gian khi tính toán chịu mô men xoắn
@@ -95,6 +135,10 @@ figures:
   anchor: hinh-12
   image_relpath: figures/images/hinh_12.png
   has_image: true
+  source_media:
+  - word/media/image78.png
+  source_rids:
+  - rId117
 - figure_id: FIG_13
   tag: '13'
   title: Sơ đồ tính toán cấu kiện chịu nén cục bộ khi có tải trọng cục bộ tác dụng
@@ -102,6 +146,10 @@ figures:
   anchor: hinh-13
   image_relpath: figures/images/hinh_13.png
   has_image: true
+  source_media:
+  - word/media/image92.png
+  source_rids:
+  - rId137
 - figure_id: FIG_14
   tag: '14'
   title: Mô hình quy ước để tính toán chọc thủng
@@ -109,6 +157,10 @@ figures:
   anchor: hinh-14
   image_relpath: figures/images/hinh_14.png
   has_image: true
+  source_media:
+  - word/media/image97.png
+  source_rids:
+  - rId142
 - figure_id: FIG_15
   tag: '15'
   title: Sơ đồ đường bao tính toán của tiết diện ngang khi chọc thủng
@@ -116,6 +168,12 @@ figures:
   anchor: hinh-15
   image_relpath: figures/images/hinh_15.png
   has_image: true
+  source_media:
+  - word/media/image98.png
+  - word/media/image99.png
+  source_rids:
+  - rId143
+  - rId144
 - figure_id: FIG_16
   tag: '16'
   title: Sơ đồ đường bao tính toán khi có lỗ mở trong bản
@@ -123,6 +181,10 @@ figures:
   anchor: hinh-16
   image_relpath: figures/images/hinh_16.png
   has_image: true
+  source_media:
+  - word/media/image100.png
+  source_rids:
+  - rId145
 - figure_id: FIG_17
   tag: '17'
   title: Sơ đồ tính toán chọc thủng của cấu kiện không có cốt thép ngang
@@ -130,6 +192,10 @@ figures:
   anchor: hinh-17
   image_relpath: figures/images/hinh_17.png
   has_image: true
+  source_media:
+  - word/media/image101.png
+  source_rids:
+  - rId146
 - figure_id: FIG_18
   tag: '18'
   title: Sơ đồ tính toán chọc thủng của bản bê tông cốt thép có cốt thép ngang đặt
@@ -138,6 +204,10 @@ figures:
   anchor: hinh-18
   image_relpath: figures/images/hinh_18.png
   has_image: true
+  source_media:
+  - word/media/image103.png
+  source_rids:
+  - rId149
 - figure_id: FIG_19
   tag: '19'
   title: Sơ đồ nội lực tác dụng lên phần tử phẳng được tách ra với chiều rộng đơn
@@ -146,6 +216,10 @@ figures:
   anchor: hinh-19
   image_relpath: figures/images/hinh_19.png
   has_image: true
+  source_media:
+  - word/media/image112.png
+  source_rids:
+  - rId158
 - figure_id: FIG_20
   tag: '20'
   title: Sơ đồ nội lực tác dụng trong các lớp bê tông và cốt thép của phần tử phẳng
@@ -154,6 +228,10 @@ figures:
   anchor: hinh-20
   image_relpath: figures/images/hinh_20.png
   has_image: true
+  source_media:
+  - word/media/image113.png
+  source_rids:
+  - rId159
 - figure_id: FIG_21
   tag: '21'
   title: Sơ đồ nội lực tác dụng lên phần tử phẳng được tách ra của tường có chiều
@@ -162,6 +240,10 @@ figures:
   anchor: hinh-21
   image_relpath: figures/images/hinh_21.png
   has_image: true
+  source_media:
+  - word/media/image116.png
+  source_rids:
+  - rId162
 - figure_id: FIG_22
   tag: '22'
   title: Sơ đồ trạng thái ứng suất - biến dạng của tiết diện cấu kiện khi kiểm tra
@@ -170,6 +252,10 @@ figures:
   anchor: hinh-22
   image_relpath: figures/images/hinh_22.png
   has_image: true
+  source_media:
+  - word/media/image119.png
+  source_rids:
+  - rId165
 - figure_id: FIG_23
   tag: '23'
   title: Sơ đồ trạng thái ứng suất - biến dạng của cấu kiện có vết nứt
@@ -177,6 +263,10 @@ figures:
   anchor: hinh-23
   image_relpath: figures/images/hinh_23.png
   has_image: true
+  source_media:
+  - word/media/image128.png
+  source_rids:
+  - rId176
 - figure_id: FIG_24
   tag: '24'
   title: Tiết diện ngang quy đổi và sơ đồ trạng thái ứng suất - biến dạng của cấu
@@ -185,6 +275,10 @@ figures:
   anchor: hinh-24
   image_relpath: figures/images/hinh_24.png
   has_image: true
+  source_media:
+  - word/media/image158.png
+  source_rids:
+  - rId216
 - figure_id: FIG_25
   tag: '25'
   title: Sơ đồ nội lực và biểu đồ ứng suất trong tiết diện thẳng góc với trục dọc
@@ -193,6 +287,10 @@ figures:
   anchor: hinh-25
   image_relpath: figures/images/hinh_25.png
   has_image: true
+  source_media:
+  - word/media/image207.png
+  source_rids:
+  - rId279
 - figure_id: FIG_26
   tag: '26'
   title: Sơ đồ tính toán tiết diện thẳng góc của cấu kiện bê tông cốt thép ứng suất
@@ -201,6 +299,10 @@ figures:
   anchor: hinh-26
   image_relpath: figures/images/hinh_26.png
   has_image: true
+  source_media:
+  - word/media/image218.png
+  source_rids:
+  - rId291
 - figure_id: FIG_27
   tag: '27'
   title: Tiết diện ngang quy đổi và sơ đồ trạng thái ứng suất - biến dạng khi tính
@@ -209,6 +311,10 @@ figures:
   anchor: hinh-27
   image_relpath: figures/images/hinh_27.png
   has_image: true
+  source_media:
+  - word/media/image226.png
+  source_rids:
+  - rId302
 - figure_id: FIG_28
   tag: '28'
   title: Neo bằng các thanh uốn chữ U
@@ -216,6 +322,10 @@ figures:
   anchor: hinh-28
   image_relpath: figures/images/hinh_28.png
   has_image: true
+  source_media:
+  - word/media/image238.png
+  source_rids:
+  - rId316
 - figure_id: FIG_29
   tag: '29'
   title: Các nút giao dầm với cột
@@ -223,6 +333,10 @@ figures:
   anchor: hinh-29
   image_relpath: figures/images/hinh_29.png
   has_image: true
+  source_media:
+  - word/media/image239.png
+  source_rids:
+  - rId317
 - figure_id: FIG_30
   tag: '30'
   title: Bố trí cốt thép gối tựa trong vùng hai dầm giao nhau
@@ -230,6 +344,10 @@ figures:
   anchor: hinh-30
   image_relpath: figures/images/hinh_30.png
   has_image: true
+  source_media:
+  - word/media/image240.png
+  source_rids:
+  - rId318
 - figure_id: FIG_B_1
   tag: B.1
   title: Các biểu đồ biến dạng (dạng đường cong) của bê tông
@@ -237,6 +355,10 @@ figures:
   anchor: hinh-b_1
   image_relpath: figures/images/hinh_b_1.png
   has_image: true
+  source_media:
+  - word/media/image248.png
+  source_rids:
+  - rId329
 - figure_id: FIG_D_1
   tag: D.1
   title: Sơ đồ nội lực tác dụng lên chi tiết đặt sẵn
@@ -244,6 +366,10 @@ figures:
   anchor: hinh-d_1
   image_relpath: figures/images/hinh_d_1.png
   has_image: true
+  source_media:
+  - word/media/image259.png
+  source_rids:
+  - rId342
 - figure_id: FIG_F_1
   tag: F.1
   title: Sơ đồ tính toán tiết diện vành khuyên của cấu kiện chịu nén
@@ -251,6 +377,10 @@ figures:
   anchor: hinh-f_1
   image_relpath: figures/images/hinh_f_1.png
   has_image: true
+  source_media:
+  - word/media/image275.png
+  source_rids:
+  - rId364
 - figure_id: FIG_G_1
   tag: G.1
   title: Sơ đồ tính toán chốt bê tông truyền lực trượt từ cấu kiện lắp ghép sang bê
@@ -259,6 +389,10 @@ figures:
   anchor: hinh-g_1
   image_relpath: figures/images/hinh_g_1.png
   has_image: true
+  source_media:
+  - word/media/image281.png
+  source_rids:
+  - rId370
 - figure_id: FIG_H_1
   tag: H.1
   title: Sơ đồ tính toán công xôn ngắn chịu tác dụng của lực cắt
@@ -266,6 +400,10 @@ figures:
   anchor: hinh-h_1
   image_relpath: figures/images/hinh_h_1.png
   has_image: true
+  source_media:
+  - word/media/image286.png
+  source_rids:
+  - rId378
 - figure_id: FIG_M_1
   tag: M.1
   title: Sơ đồ xác định các giá trị L (L1, L2, L3) khi có tường ngăn nằm giữa các
@@ -274,6 +412,10 @@ figures:
   anchor: hinh-m_1
   image_relpath: figures/images/hinh_m_1.png
   has_image: true
+  source_media:
+  - word/media/image315.png
+  source_rids:
+  - rId426
 - figure_id: FIG_F_2
   tag: F.2
   title: Sơ đồ tính toán tiết diện tròn của cấu kiện chịu nén lệch tâm
@@ -281,6 +423,10 @@ figures:
   anchor: hinh-f_2
   image_relpath: figures/images/hinh_f_2.png
   has_image: true
+  source_media:
+  - word/media/image279.png
+  source_rids:
+  - rId368
 - figure_id: FIG_H_2
   tag: H.2
   title: Sơ đồ tính toán công xôn ngắn khi dầm lắp ghép chạy dọc chiều dài vươn công
@@ -289,6 +435,10 @@ figures:
   anchor: hinh-h_2
   image_relpath: figures/images/hinh_h_2.png
   has_image: true
+  source_media:
+  - word/media/image287.png
+  source_rids:
+  - rId379
 - figure_id: FIG_M_2
   tag: M.2
   title: Sơ đồ tính độ võng của kết cấu vì kèo khi có đường ray của cần trục treo
@@ -296,6 +446,10 @@ figures:
   anchor: hinh-m_2
   image_relpath: figures/images/hinh_m_2.png
   has_image: true
+  source_media:
+  - word/media/image316.png
+  source_rids:
+  - rId427
 - figure_id: FIG_M_3
   tag: M.3
   title: Sơ đồ độ lệch của mảng tường thuộc phạm vi các tầng, tiếp giáp với vách cứng
@@ -304,3 +458,7 @@ figures:
   anchor: hinh-m_3
   image_relpath: figures/images/hinh_m_3.png
   has_image: true
+  source_media:
+  - word/media/image317.png
+  source_rids:
+  - rId428

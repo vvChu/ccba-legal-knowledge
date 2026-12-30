@@ -20,26 +20,26 @@
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [1  PHẠM VI ÁP DỤNG](./tcvn_14496_2025.md#muc-1) `[L56–L57]`
-- [1.1  Tiêu chuẩn này quy định về việc thiết hệ thống chữa cháy tự động bằng nước cho nhà kho có chiều cao ](./tcvn_14496_2025.md#muc-1-1) `[L60–L61]` *(tr. 1)*
-- [1.2  Tiêu chuẩn này không áp dụng đối với việc thiết kế hệ thống chữa cháy tự động bằng nước cho các nhà ](./tcvn_14496_2025.md#muc-1-2) `[L64–L75]` *(tr. 1)*
+- [1.1  Tiêu chuẩn này quy định về việc thiết hệ thống chữa cháy tự động bằng nước cho nhà kho có chiều cao…](./tcvn_14496_2025.md#muc-1-1) `[L60–L61]` *(tr. 1)*
+- [1.2  Tiêu chuẩn này không áp dụng đối với việc thiết kế hệ thống chữa cháy tự động bằng nước cho các nhà…](./tcvn_14496_2025.md#muc-1-2) `[L64–L75]` *(tr. 1)*
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_14496_2025.md#muc-2) `[L78–L83]` *(tr. 1)*
 - [3  THUẬT NGỮ VÀ ĐỊNH NGHĨA](./tcvn_14496_2025.md#muc-3) `[L86–L189]` *(tr. 1)*
 - [4  QUY ĐỊNH CHUNG](./tcvn_14496_2025.md#muc-4) `[L192–L193]`
-- [4.1  Hệ thống chữa cháy tự động bằng nước cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được sử dụng ](./tcvn_14496_2025.md#muc-4-1) `[L196–L197]` *(tr. 3)*
-- [4.2  Khi thiết kế hệ thống chữa cháy tự động bằng nước cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng,](./tcvn_14496_2025.md#muc-4-2) `[L200–L201]` *(tr. 3)*
-- [4.3  Nếu có sự khác biệt giữa các yêu cầu của tiêu chuẩn này và các tiêu chuẩn hiện hành, thì các yêu cầu](./tcvn_14496_2025.md#muc-4-3) `[L204–L205]` *(tr. 3)*
-- [4.4  Thiết bị kỹ thuật của hệ thống chữa cháy tự động bằng của nước cho nhà kho lưu trữ hàng hóa trên giá](./tcvn_14496_2025.md#muc-4-4) `[L208–L209]` *(tr. 3)*
-- [4.5  Việc thiết kế, lắp đặt hệ thống chữa cháy tự động cho các khu vực tiếp nhận, đóng gói, tập kết và vậ](./tcvn_14496_2025.md#muc-4-5) `[L212–L213]` *(tr. 3)*
-- [4.6  Lưu lượng nước chữa cháy của hệ thống chữa cháy tự động bằng nước cho nhà kho lưu trữ hàng hóa trên ](./tcvn_14496_2025.md#muc-4-6) `[L216–L217]` *(tr. 3)*
-- [4.7  Tổng lưu lượng nước cần thiết để chữa cháy cho khu vực lưu trữ hàng hóa trên giá đỡ cao tầng được tí](./tcvn_14496_2025.md#muc-4-7) `[L220–L223]` *(tr. 3)*
-- [$$\dots \qquad (1)$$](./tcvn_14496_2025.md#formula-1) `[L226–L238]`
-- [4.8  Thời gian cấp nước để chữa cháy cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được lấy theo tiêu](./tcvn_14496_2025.md#muc-4-8) `[L241–L242]` *(tr. 4)*
-- [4.9  Tính toán thủy lực đối với hệ thống chữa cháy tự động bằng nước trong khu vực lưu trữ hàng hóa trên ](./tcvn_14496_2025.md#muc-4-9) `[L245–L246]` *(tr. 4)*
+- [4.1  Hệ thống chữa cháy tự động bằng nước cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được sử dụng…](./tcvn_14496_2025.md#muc-4-1) `[L196–L197]` *(tr. 3)*
+- [4.2  Khi thiết kế hệ thống chữa cháy tự động bằng nước cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng,…](./tcvn_14496_2025.md#muc-4-2) `[L200–L201]` *(tr. 3)*
+- [4.3  Nếu có sự khác biệt giữa các yêu cầu của tiêu chuẩn này và các tiêu chuẩn hiện hành, thì các yêu cầu…](./tcvn_14496_2025.md#muc-4-3) `[L204–L205]` *(tr. 3)*
+- [4.4  Thiết bị kỹ thuật của hệ thống chữa cháy tự động bằng của nước cho nhà kho lưu trữ hàng hóa trên giá…](./tcvn_14496_2025.md#muc-4-4) `[L208–L209]` *(tr. 3)*
+- [4.5  Việc thiết kế, lắp đặt hệ thống chữa cháy tự động cho các khu vực tiếp nhận, đóng gói, tập kết và vậ…](./tcvn_14496_2025.md#muc-4-5) `[L212–L213]` *(tr. 3)*
+- [4.6  Lưu lượng nước chữa cháy của hệ thống chữa cháy tự động bằng nước cho nhà kho lưu trữ hàng hóa trên…](./tcvn_14496_2025.md#muc-4-6) `[L216–L217]` *(tr. 3)*
+- [4.7  Tổng lưu lượng nước cần thiết để chữa cháy cho khu vực lưu trữ hàng hóa trên giá đỡ cao tầng được tí…](./tcvn_14496_2025.md#muc-4-7) `[L220–L221]` *(tr. 3)*
+- [$$Q = Q_{S} + Q_{D} + Q_{TN} \qquad (1)$$](./tcvn_14496_2025.md#formula-1) `[L223–L234]`
+- [4.8  Thời gian cấp nước để chữa cháy cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được lấy theo tiêu…](./tcvn_14496_2025.md#muc-4-8) `[L237–L238]` *(tr. 4)*
+- [4.9  Tính toán thủy lực đối với hệ thống chữa cháy tự động bằng nước trong khu vực lưu trữ hàng hóa trên…](./tcvn_14496_2025.md#muc-4-9) `[L241–L242]` *(tr. 4)*
 - *(… và 72 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`7` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Số tia phun chữa cháy và lưu lượng nước tối thiểu cho chữa cháy trong nhà đối với nhà 
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Số tia phun chữa cháy và lưu lượng nước tối thiểu cho chữa cháy trong nhà đối với nhà…
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 2 - Hệ số thay đổi chiều cao của gian phòng
 - [`bang_03`](./tables/csv/bang_03.csv): Bảng 3 - Cường độ phun
 - [`bang_04`](./tables/csv/bang_04.csv): Bảng 4 - Đặc điểm kỹ thuật của đầu phun lắp đặt bên trong giá đỡ

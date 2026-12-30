@@ -2,7 +2,7 @@
 
 <p align="center">
 
-![Hình A.1](figures/images/hinh_a_1.png)
+![Hình A.1](../images/hinh_a_1.png)
 
 </p>
 

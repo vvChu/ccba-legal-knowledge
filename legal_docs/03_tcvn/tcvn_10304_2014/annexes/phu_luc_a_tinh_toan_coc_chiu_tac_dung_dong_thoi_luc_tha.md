@@ -40,9 +40,9 @@ $_{c}$ là hệ số điều kiện làm việc (đối với cọc độc lập
 <a id="muc-a-3"></a>
 ### A.3  Việc tính toán cọc dưới tác dụng đồng thời của lực thẳng đứng, lực ngang và mô men bao gồm:
 
-a) \- Kiểm tra ổn định của đất theo A.7;
+a) Kiểm tra ổn định của đất theo A.7;
 
-b) \- Tính toán cọc theo biến dạng , gồm cả việc kiểm tra việc đảm bảo điều kiện cho phép giá trị tính toán của chuyển vị ngang đầu cọc $u_{p}$ và góc quay của nó $Ψ_{h}$:
+b) Tính toán cọc theo biến dạng , gồm cả việc kiểm tra việc đảm bảo điều kiện cho phép giá trị tính toán của chuyển vị ngang đầu cọc $u_{p}$ và góc quay của nó $Ψ_{h}$:
 
 
 <a id="formula-a_2"></a>
@@ -62,7 +62,7 @@ Trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trị $u_{u}$ và $Ψ_{u}$ cần được cho trước trong đồ án thiết kế từ điều kiện đảm bảo sử dụng công trình bình thường;
 
-c) \- Kiểm tra tiết diện cọc về cường độ vật liệu theo trạng thái giới hạn thứ nhất và trạng thái giới hạn thứ hai (về cường độ, hình thành và mở rộng vết nứt), chịu tác dụng đồng thời lực đứng, lực ngang và momen uốn.
+c) Kiểm tra tiết diện cọc về cường độ vật liệu theo trạng thái giới hạn thứ nhất và trạng thái giới hạn thứ hai (về cường độ, hình thành và mở rộng vết nứt), chịu tác dụng đồng thời lực đứng, lực ngang và momen uốn.
 
 
 <a id="muc-a-4"></a>
@@ -93,7 +93,7 @@ trong đó:
 
 
 <a id="formula-a_5"></a>
-$$\alpha _{i} =  \gamma _{c} \Pi _{i \ne j}\left[1−\frac{d}{r_{ij}}1,17 + 0,36\frac{x_{i}−x_{j}}{r_{ij}}−0,15\left(\frac{x_{j}−x_{i}}{r_{ij}}\right)^{2}\{\}\right] \qquad (A.5)$$
+$$\alpha _{i} =  \gamma _{c} \Pi _{i \ne j}\left[1−\frac{d}{r_{ij}}1,17 + 0,36\frac{x_{i}−x_{j}}{r_{ij}}−0,15\left(\frac{x_{j}−x_{i}}{r_{ij}}\right)^{2}\{\}\right] \qquad (A.5)$$
 <!-- formula_id: "F_TCVN_10304_2014_FORMULA_A_5" -->
 
 trong đó:
@@ -155,9 +155,9 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $n$ là hệ số bằng 2,5 trừ các trường hợp sau:
 
-a) \- Các công trình đặc biệt quan trọng, khi  l ≤ 2,6 lấy $n$ = 4 và khi  l ≥ 5 lấy $n$ = 2,5; đối với các trị số $\frac{s_{w,\max}}{h_0}$ trung gian $n$ xác định theo nội suy.
+a) Các công trình đặc biệt quan trọng, khi  l ≤ 2,6 lấy $n$ = 4 và khi  l ≥ 5 lấy $n$ = 2,5; đối với các trị số $\frac{s_{w,\max}}{h_0}$ trung gian $n$ xác định theo nội suy.
 
-b) \- Móng gồm một hàng cọc chịu lực nén thẳng đứng, lệch tâm lấy $n$= 4, không phụ thuộc vào chỉ số  l.
+b) Móng gồm một hàng cọc chịu lực nén thẳng đứng, lệch tâm lấy $n$= 4, không phụ thuộc vào chỉ số  l.
 
 **CHÚ THÍCH:** Nếu áp lực ngang tính toán $_{z}$ không thỏa mãn điều kiện (A.7), nhưng vẫn chưa tận dụng hết sức chịu tải của cọc theo vật liệu và chuyển vị của cọc vẫn nhỏ hơn giá trị giới hạn cho phép thì lúc đó, với chiều sâu tính đổi  l > 2,5 phải tính toán lại với giá trị hệ số k nhỏ hơn. Ứng với giá trị K mới phải kiểm tra cường độ của cọc theo vật liệu và chuyển vị của cọc đồng thời phải thỏa mãn điều kiện (A.7).
 

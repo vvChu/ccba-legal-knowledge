@@ -20,14 +20,9 @@ Dòng điện trong hầu hết các tia sét đánh xuống mặt đất là t�
 
 Để tính toán thiết kế hệ thống chống sét, người ta sử dụng giá trị dòng điện sét ($i_{max}$) được cho là có hại nhất sau đây:
 
-$I_{max}$ = 200 kA
-
-
 <a id="formula-a_1"></a>
-$$\dots \qquad (A.1)$$
+$$I_{max} = 200 \text{ kA} \qquad (A.1)$$
 <!-- formula_id: "F_TCVN_9385_2012_FORMULA_A_1" -->
-
-
 <a id="formula-a_2"></a>
 $$\left(\frac{di}{dt}\right) \qquad (A.2)$$
 <!-- formula_id: "F_TCVN_9385_2012_FORMULA_A_2" -->
@@ -67,13 +62,9 @@ Khi một dòng điện có cường độ cao được tiêu tán qua các dây
 | Dây dẫn thẳng đứng từ đất lên độ cao 20 m | 1 000 |
 | Dây dẫn thẳng đứng từ 20 m trở lên | 500 |
 
-> CHÚ THÍCH 2: Cần khảo sát các điều kiện môi trường và khoảng cách thực tế giữa các trụ đỡ có thể khác so với những kích thước nêu trên.
+> **CHÚ THÍCH 1:** Bảng này không áp dụng cho các trụ đỡ là các bộ phận của công trình, các trụ đỡ kiểu đó có thể có các yêu cầu đặc biệt.
 >
-> CHÚ THÍCH 2: Cần khảo sát các điều kiện môi trường và khoảng cách thực tế giữa các trụ đỡ có thể khác so với những kích thước nêu trên.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Bảng này không áp dụng cho các trụ đỡ là các bộ phận của công trình, các trụ đỡ kiểu đó có thể có các yêu cầu đặc biệt.
+> **CHÚ THÍCH 2:** Cần khảo sát các điều kiện môi trường và khoảng cách thực tế giữa các trụ đỡ có thể khác so với những kích thước nêu trên.
 
 Một tác động cơ học khác từ sét là do sự tăng cao đột ngột nhiệt độ không khí đến khoảng 30 000 °C (30 000 K) và sự giãn nở đột ngột không khí xung quanh đường dẫn sét xuống đất. Đây là do, khi độ dẫn điện của kim loại được thay thế bởi độ dẫn của một đường vòng cung, năng lượng sẽ tăng lên 100 lần. Một năng lượng lớn nhất khoảng 100 MW/m có thể được tạo ra trong cú phóng điện xuống mặt đất và sóng xung kích gần cú phóng điện này có thể làm trốc ngói lợp mái nhà.
 

@@ -4,7 +4,7 @@
 > **Văn bản:** TCVN 14176-2:2024 (ISO 12006-2:2015) — Công trình xây dựng - Tổ chức thông tin về công trình xây dựng - Phần 2: Khung phân loại
 > **Cơ quan ban hành:** Bộ Khoa học và Công nghệ (Người ký: Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia).
 > **Hiệu lực:** 2024-05-15 (`status: active`).
-> **Mỏ neo PDF Số hóa Vector gốc (`born_digital_vector_pdf`):** [tcvn_14176_2_2024.pdf](./sources/tcvn_14176_2_2024.pdf) *(SHA-256: `a161bb397542f3a29ea1c9233e0dc0dccbd7030ad9eb1fe8bc7e638e6c45ebf7`)*. 
+> **Mỏ neo PDF Vector Kết xuất Song song (Dual-PDF) (`docx_vector_rendered`):** [tcvn_14176_2_2024.pdf](./sources/tcvn_14176_2_2024.pdf) *(SHA-256: `a161bb397542f3a29ea1c9233e0dc0dccbd7030ad9eb1fe8bc7e638e6c45ebf7`)*. 
 
 ---
 

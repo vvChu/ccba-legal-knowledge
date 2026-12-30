@@ -4,7 +4,7 @@
 > **Văn bản:** TCVN 9386:2025 Thiết kế kết cấu chịu động đất - Phần 1: Quy định chung, tác động động đất và quy định cho nhà
 > **Cơ quan ban hành:** Bộ Khoa học và Công nghệ (Người ký: Tổng cục Tiêu chuẩn Đo lường Chất lượng).
 > **Hiệu lực:** 2025-01-20 (`status: active`).
-> **Mỏ neo PDF Số hóa Vector gốc (`born_digital_vector_pdf`):** [tcvn_9386_2025.pdf](./sources/tcvn_9386_2025.pdf) *(SHA-256: `726a43400d4ccbbffae2d163df58843eec9d06a222f835c4439bb40f36e3c689`)*. 
+> **Mỏ neo PDF Vector Kết xuất Song song (Dual-PDF) (`docx_vector_rendered`):** [tcvn_9386_2025.pdf](./sources/tcvn_9386_2025.pdf) *(SHA-256: `726a43400d4ccbbffae2d163df58843eec9d06a222f835c4439bb40f36e3c689`)*. 
 
 ---
 

@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -31,6 +32,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -49,6 +51,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -69,6 +72,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -89,6 +93,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -107,6 +112,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -125,6 +131,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -143,6 +150,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -163,6 +171,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -181,6 +190,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -201,6 +211,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -221,6 +232,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -233,12 +245,13 @@
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
     "line_start": 220,
-    "line_end": 223,
+    "line_end": 221,
     "pdf_page_start": 3,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -246,17 +259,18 @@
   {
     "clause_id": "formula-1",
     "anchor": "formula-1",
-    "title": "$$\\dots \\qquad (1)$$",
-    "breadcrumb": "TCVN 14496:2025 > 4.7  Tổng lưu lượng nước cần thiết để chữa cháy cho khu vực lưu trữ hàng hóa trên giá đỡ c > $$\\dots \\qquad (1)$$",
+    "title": "$$Q = Q_{S} + Q_{D} + Q_{TN} \\qquad (1)$$",
+    "breadcrumb": "TCVN 14496:2025 > 4.7  Tổng lưu lượng nước cần thiết để chữa cháy cho khu vực lưu trữ hàng hóa trên giá đỡ c > $$Q = Q_{S} + Q_{D} + Q_{TN} \\qquad (1)$$",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 226,
-    "line_end": 238,
+    "line_start": 223,
+    "line_end": 234,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -268,13 +282,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.7  Tổng lưu lượng nước cần thiết để chữa cháy cho khu vực lưu trữ hàng hóa trên giá đỡ c > 4.8  Thời gian cấp nước để chữa cháy cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được lấy theo",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 241,
-    "line_end": 242,
+    "line_start": 237,
+    "line_end": 238,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -286,13 +301,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.8  Thời gian cấp nước để chữa cháy cho nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng đượ > 4.9  Tính toán thủy lực đối với hệ thống chữa cháy tự động bằng nước trong khu vực lưu trữ hàng hóa ",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 245,
-    "line_end": 246,
+    "line_start": 241,
+    "line_end": 242,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -306,13 +322,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.9  Tính toán thủy lực đối với hệ thống chữa cháy tự động bằng nước trong khu vực lưu trữ > 4.10  Thiết kế hệ thống chữa cháy tự động bằng nước cho kho lưu trữ hàng hóa trên giá đỡ cao tầng kế",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 249,
-    "line_end": 250,
+    "line_start": 245,
+    "line_end": 246,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -326,8 +343,8 @@
     "breadcrumb": "TCVN 14496:2025 > 4.10  Thiết kế hệ thống chữa cháy tự động bằng nước cho kho lưu trữ hàng hóa trên giá đỡ c > 4.11  Lượng nước cần thiết của hệ thống họng nước chữa cháy trong nhà đối với nhà kho lưu trữ hàng h",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 253,
-    "line_end": 254,
+    "line_start": 249,
+    "line_end": 250,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
@@ -335,6 +352,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -346,8 +364,8 @@
     "breadcrumb": "TCVN 14496:2025 > 4.11  Lượng nước cần thiết của hệ thống họng nước chữa cháy trong nhà đối với nhà kho lưu  > Bảng 1 - Số tia phun chữa cháy và lưu lượng nước tối thiểu cho chữa cháy trong nhà đối với nhà kho l",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 257,
-    "line_end": 271,
+    "line_start": 253,
+    "line_end": 267,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
@@ -355,6 +373,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -366,13 +385,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.11  Lượng nước cần thiết của hệ thống họng nước chữa cháy trong nhà đối với nhà kho lưu  > 4.12  Đối với màn nước, được phép sử dụng đầu phun ngăn cháy có các đặc tính kỹ thuật khác với đầu p",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 274,
-    "line_end": 275,
+    "line_start": 270,
+    "line_end": 271,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -384,13 +404,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.12  Đối với màn nước, được phép sử dụng đầu phun ngăn cháy có các đặc tính kỹ thuật khác > 4.13  Không giới hạn số lượng đầu phun trên một nhánh của đường ống phân phối.",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 278,
-    "line_end": 279,
+    "line_start": 274,
+    "line_end": 275,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -402,13 +423,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.13  Không giới hạn số lượng đầu phun trên một nhánh của đường ống phân phối. > 4.14  Việc cấp nước cho hệ thống chữa cháy tự động bằng nước đối với kho lưu trữ hàng hóa trên giá đ",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 282,
-    "line_end": 283,
+    "line_start": 278,
+    "line_end": 279,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -420,13 +442,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.14  Việc cấp nước cho hệ thống chữa cháy tự động bằng nước đối với kho lưu trữ hàng hóa  > 4.15  Trạm bơm và thiết bị trong trạm bơm phải được thiết kế phù hợp với TCVN 7336 và tiêu chuẩn, qu",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 286,
-    "line_end": 287,
+    "line_start": 282,
+    "line_end": 283,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -440,13 +463,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.15  Trạm bơm và thiết bị trong trạm bơm phải được thiết kế phù hợp với TCVN 7336 và tiêu > 4.16  Thiết bị cấp nước tự động và phụ trợ phải tuân thủ các yêu cầu của TCVN 7336. Các thiết bị cấp",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 290,
-    "line_end": 291,
+    "line_start": 286,
+    "line_end": 287,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -460,13 +484,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.16  Thiết bị cấp nước tự động và phụ trợ phải tuân thủ các yêu cầu của TCVN 7336. Các th > 4.17  Các bộ điều khiển phải được bố trí riêng biệt đối với các khu vực sau:",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 294,
-    "line_end": 301,
+    "line_start": 290,
+    "line_end": 297,
     "pdf_page_start": 4,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -478,13 +503,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.17  Các bộ điều khiển phải được bố trí riêng biệt đối với các khu vực sau: > 4.18  Vị trí và cách lắp đặt các bộ điều khiển phải tuân thủ các yêu cầu của TCVN 7336.",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 304,
-    "line_end": 305,
+    "line_start": 300,
+    "line_end": 301,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -498,13 +524,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.18  Vị trí và cách lắp đặt các bộ điều khiển phải tuân thủ các yêu cầu của TCVN 7336. > 4.19  Trong trường hợp không bố trí được các khoang đệm ngăn cháy hoặc cửa ngăn cháy có giới hạn chị",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 308,
-    "line_end": 309,
+    "line_start": 304,
+    "line_end": 305,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -516,13 +543,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.19  Trong trường hợp không bố trí được các khoang đệm ngăn cháy hoặc cửa ngăn cháy có gi > 4.20  Đầu phun của màn nước được lắp đặt đảm bảo các vị trí sát mái phía trên lối đi, lối đi phải đư",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 312,
-    "line_end": 313,
+    "line_start": 308,
+    "line_end": 309,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -534,13 +562,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.20  Đầu phun của màn nước được lắp đặt đảm bảo các vị trí sát mái phía trên lối đi, lối  > 4.21  Các giải pháp để kích hoạt màn nước (tất cả màn nước hoặc lựa chọn một số màn nước) được lựa c",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 316,
-    "line_end": 317,
+    "line_start": 312,
+    "line_end": 313,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -552,13 +581,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.21  Các giải pháp để kích hoạt màn nước (tất cả màn nước hoặc lựa chọn một số màn nước)  > 4.22  Các thiết bị kích hoạt màn nước bằng tay được bố trí trên các lối ra thoát nạn và (hoặc) trên ",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 320,
-    "line_end": 321,
+    "line_start": 316,
+    "line_end": 317,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -570,13 +600,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.22  Các thiết bị kích hoạt màn nước bằng tay được bố trí trên các lối ra thoát nạn và (h > 4.23  Để xác định vị trí đám cháy, có thể sử dụng các công tắc dòng chảy lắp đặt theo thứ tự nhất đị",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 324,
-    "line_end": 325,
+    "line_start": 320,
+    "line_end": 321,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -588,13 +619,14 @@
     "breadcrumb": "TCVN 14496:2025 > 4.23  Để xác định vị trí đám cháy, có thể sử dụng các công tắc dòng chảy lắp đặt theo thứ  > 4.24  Việc sử dụng các chất phụ gia chống đông trong hệ thống chữa cháy tự động phải bảo đảm không c",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 328,
-    "line_end": 329,
+    "line_start": 324,
+    "line_end": 325,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -605,14 +637,15 @@
     "title": "5  THIẾT KẾ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG BẰNG NƯỚC MỘT TẦNG ĐẦU PHUN",
     "breadcrumb": "TCVN 14496:2025 > 4.24  Việc sử dụng các chất phụ gia chống đông trong hệ thống chữa cháy tự động phải bảo đ > 5  THIẾT KẾ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG BẰNG NƯỚC MỘT TẦNG ĐẦU PHUN",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 332,
-    "line_end": 333,
+    "jurisdiction": "CQXD",
+    "line_start": 328,
+    "line_end": 329,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -623,14 +656,15 @@
     "title": "5.1  Các yêu cầu của phần này chỉ áp dụng cho việc thiết kế hệ thống chữa cháy tự động bằng nước một tầng đầu phun lắp đặt dưới mái của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng thuộc nhóm nguy cơ cháy nhóm 5 hoặc nhóm 6 theo Phụ lục B TCVN 7336 với chiều cao gian phòng không quá 14 m và chiều cao xếp hàng hóa đến 12,5 m.",
     "breadcrumb": "TCVN 14496:2025 > 4.24  Việc sử dụng các chất phụ gia chống đông trong hệ thống chữa cháy tự động phải bảo đ > 5.1  Các yêu cầu của phần này chỉ áp dụng cho việc thiết kế hệ thống chữa cháy tự động bằng nước một",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 336,
-    "line_end": 337,
+    "jurisdiction": "CQXD",
+    "line_start": 332,
+    "line_end": 333,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -643,14 +677,15 @@
     "title": "5.2  Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa tối thiểu là 0,9 m.",
     "breadcrumb": "TCVN 14496:2025 > 5.1  Các yêu cầu của phần này chỉ áp dụng cho việc thiết kế hệ thống chữa cháy tự động bằn > 5.2  Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa tối thiểu là 0,9 m.",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 340,
-    "line_end": 341,
+    "jurisdiction": "CQXD",
+    "line_start": 336,
+    "line_end": 337,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -661,14 +696,15 @@
     "title": "5.3  Diện tích tính toán để xác định lưu lượng nước chữa cháy tối thiểu là 90 $m^{2}$.",
     "breadcrumb": "TCVN 14496:2025 > 5.2  Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa tối thiểu là 0,9 m. > 5.3  Diện tích tính toán để xác định lưu lượng nước chữa cháy tối thiểu là 90 $m^{2}$.",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 344,
-    "line_end": 345,
+    "jurisdiction": "CQXD",
+    "line_start": 340,
+    "line_end": 341,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -679,14 +715,15 @@
     "title": "5.4  Khoảng cách giữa các đầu phun:",
     "breadcrumb": "TCVN 14496:2025 > 5.3  Diện tích tính toán để xác định lưu lượng nước chữa cháy tối thiểu là 90 $m^{2}$. > 5.4  Khoảng cách giữa các đầu phun:",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 348,
-    "line_end": 355,
+    "jurisdiction": "CQXD",
+    "line_start": 344,
+    "line_end": 351,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -697,14 +734,15 @@
     "title": "5.5  Chỉ số thời gian phản ứng nhiệt của đầu phun theo TCVN 7336 và không lớn hơn 45 (m.s)$^{0,5}$.",
     "breadcrumb": "TCVN 14496:2025 > 5.4  Khoảng cách giữa các đầu phun: > 5.5  Chỉ số thời gian phản ứng nhiệt của đầu phun theo TCVN 7336 và không lớn hơn 45 (m.s)$^{0,5}$.",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 358,
-    "line_end": 359,
+    "jurisdiction": "CQXD",
+    "line_start": 354,
+    "line_end": 355,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -717,14 +755,15 @@
     "title": "5.6  Lưu lượng tối thiểu của đầu phun chủ đạo được tính theo công thức:",
     "breadcrumb": "TCVN 14496:2025 > 5.5  Chỉ số thời gian phản ứng nhiệt của đầu phun theo TCVN 7336 và không lớn hơn 45 (m.s) > 5.6  Lưu lượng tối thiểu của đầu phun chủ đạo được tính theo công thức:",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 362,
-    "line_end": 365,
+    "jurisdiction": "CQXD",
+    "line_start": 358,
+    "line_end": 359,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -732,17 +771,18 @@
   {
     "clause_id": "formula-2",
     "anchor": "formula-2",
-    "title": "$$\\dots \\qquad (2)$$",
-    "breadcrumb": "TCVN 14496:2025 > 5.6  Lưu lượng tối thiểu của đầu phun chủ đạo được tính theo công thức: > $$\\dots \\qquad (2)$$",
+    "title": "$$q_{\\text{cđ}}= [q_{5,5} + 0,19(h - 5,5)][1 + \\psi (H - 10)] \\qquad (2)$$",
+    "breadcrumb": "TCVN 14496:2025 > 5.6  Lưu lượng tối thiểu của đầu phun chủ đạo được tính theo công thức: > $$q_{\\text{cđ}}= [q_{5,5} + 0,19(h - 5,5)][1 + \\psi (H - 10)] \\qquad (2)$$",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 368,
-    "line_end": 386,
+    "line_start": 361,
+    "line_end": 378,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -753,9 +793,9 @@
     "title": "5.7  Hệ số thay đổi chiều cao của gian phòng xác định theo Bảng 2.",
     "breadcrumb": "TCVN 14496:2025 > 5.6  Lưu lượng tối thiểu của đầu phun chủ đạo được tính theo công thức: > 5.7  Hệ số thay đổi chiều cao của gian phòng xác định theo Bảng 2.",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 389,
-    "line_end": 390,
+    "jurisdiction": "CQXD",
+    "line_start": 381,
+    "line_end": 382,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
@@ -763,6 +803,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -774,8 +815,8 @@
     "breadcrumb": "TCVN 14496:2025 > 5.7  Hệ số thay đổi chiều cao của gian phòng xác định theo Bảng 2. > Bảng 2 - Hệ số thay đổi chiều cao của gian phòng",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 393,
-    "line_end": 399,
+    "line_start": 385,
+    "line_end": 391,
     "pdf_page_start": 5,
     "pdf_page_end": 6,
     "adjacency": {
@@ -783,6 +824,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -793,9 +835,9 @@
     "title": "5.8  Hệ số lưu lượng (hệ số K của đầu phun) sử dụng trong hệ thống chữa cháy tự động bằng nước một tầng đầu phun tối thiểu là 1,26 l/(s.$mcn^{0,5}$). Với đầu phun có hệ số K bằng 1,26 l/( s.$mcn^{0,5}$) phải đảm bảo cường độ phun theo Bảng 3, tại độ cao 2,5 m trong diện tích vòng tròn 9,6 $m^{2}$ (đường kính vòng tròn 3,5 m).",
     "breadcrumb": "TCVN 14496:2025 > 5.7  Hệ số thay đổi chiều cao của gian phòng xác định theo Bảng 2. > 5.8  Hệ số lưu lượng (hệ số K của đầu phun) sử dụng trong hệ thống chữa cháy tự động bằng nước một t",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 402,
-    "line_end": 403,
+    "jurisdiction": "CQXD",
+    "line_start": 394,
+    "line_end": 395,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
@@ -803,6 +845,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -814,8 +857,8 @@
     "breadcrumb": "TCVN 14496:2025 > 5.8  Hệ số lưu lượng (hệ số K của đầu phun) sử dụng trong hệ thống chữa cháy tự động bằng  > Bảng 3 - Cường độ phun",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 406,
-    "line_end": 414,
+    "line_start": 398,
+    "line_end": 406,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
@@ -823,6 +866,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -833,14 +877,15 @@
     "title": "5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun, với hệ số $K_{x}$ > 1,26 l/(s.$mcn^{0,5}$) được xác định:",
     "breadcrumb": "TCVN 14496:2025 > 5.8  Hệ số lưu lượng (hệ số K của đầu phun) sử dụng trong hệ thống chữa cháy tự động bằng  > 5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun, với hệ s",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 417,
-    "line_end": 420,
+    "jurisdiction": "CQXD",
+    "line_start": 409,
+    "line_end": 410,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -848,17 +893,18 @@
   {
     "clause_id": "formula-3",
     "anchor": "formula-3",
-    "title": "$$\\dots \\qquad (3)$$",
-    "breadcrumb": "TCVN 14496:2025 > 5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun > $$\\dots \\qquad (3)$$",
+    "title": "$$i_{\\text{cđ}} = 0,27 + 0,22(K_{x} -1,26) \\quad \\text{tại áp suất 0,1 MPa} \\qquad (3)$$",
+    "breadcrumb": "TCVN 14496:2025 > 5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun > $$i_{\\text{cđ}} = 0,27 + 0,22(K_{x} -1,26) \\quad \\text{tại áp suất 0,1 MPa} \\qquad (3)$$",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 423,
-    "line_end": 427,
+    "line_start": 412,
+    "line_end": 414,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -866,17 +912,18 @@
   {
     "clause_id": "formula-4",
     "anchor": "formula-4",
-    "title": "$$\\dots \\qquad (4)$$",
-    "breadcrumb": "TCVN 14496:2025 > 5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun > $$\\dots \\qquad (4)$$",
+    "title": "$$i_{\\text{cđ}} = 0,46 + 0,36(K_{x} -1,26) \\quad \\text{tại áp suất 0,3 MPa} \\qquad (4)$$",
+    "breadcrumb": "TCVN 14496:2025 > 5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun > $$i_{\\text{cđ}} = 0,46 + 0,36(K_{x} -1,26) \\quad \\text{tại áp suất 0,3 MPa} \\qquad (4)$$",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 430,
-    "line_end": 438,
+    "line_start": 415,
+    "line_end": 422,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -887,14 +934,15 @@
     "title": "5.10  Lượng tiêu thụ nước của hệ thống chữa cháy tự động bằng nước một tầng đầu phun được xác định bằng tất cả các đầu phun nằm trong diện tích tối thiểu 90 $m^{2}$ kích hoạt chữa cháy đồng thời.",
     "breadcrumb": "TCVN 14496:2025 > 5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun > 5.10  Lượng tiêu thụ nước của hệ thống chữa cháy tự động bằng nước một tầng đầu phun được xác định b",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 441,
-    "line_end": 442,
+    "jurisdiction": "CQXD",
+    "line_start": 425,
+    "line_end": 426,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -905,14 +953,15 @@
     "title": "5.11  Cho phép áp suất thiết kế trong mạng đường ống của hệ thống chữa cháy tự động bằng nước một tầng đầu phun lớn hơn 1 MPa với điều kiện sử dụng các thiết bị kỹ thuật phù hợp.",
     "breadcrumb": "TCVN 14496:2025 > 5.10  Lượng tiêu thụ nước của hệ thống chữa cháy tự động bằng nước một tầng đầu phun được  > 5.11  Cho phép áp suất thiết kế trong mạng đường ống của hệ thống chữa cháy tự động bằng nước một tầ",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 445,
-    "line_end": 446,
+    "jurisdiction": "CQXD",
+    "line_start": 429,
+    "line_end": 430,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -923,14 +972,15 @@
     "title": "5.12  Giá đỡ của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng không được bố trí các thanh chắn ngang (trừ các thanh ngang là một phần kết cấu chịu lực của giá đỡ) hoặc sử dụng các giá đỡ có bề mặt đỡ ngang dạng đặc.",
     "breadcrumb": "TCVN 14496:2025 > 5.11  Cho phép áp suất thiết kế trong mạng đường ống của hệ thống chữa cháy tự động bằng n > 5.12  Giá đỡ của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng không được bố trí các thanh chắn ngan",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 449,
-    "line_end": 450,
+    "jurisdiction": "CQXD",
+    "line_start": 433,
+    "line_end": 434,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -941,14 +991,15 @@
     "title": "5.13  Việc sử dụng các pallet nhựa hoặc gỗ để đựng hàng hóa phải sử dụng các kết cấu giá đỡ chuyên dụng. Chiều cao lưu trữ hàng hóa trong trường hợp này không được vượt quá 7,5 m.",
     "breadcrumb": "TCVN 14496:2025 > 5.12  Giá đỡ của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng không được bố trí các thanh > 5.13  Việc sử dụng các pallet nhựa hoặc gỗ để đựng hàng hóa phải sử dụng các kết cấu giá đỡ chuyên d",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 453,
-    "line_end": 454,
+    "jurisdiction": "CQXD",
+    "line_start": 437,
+    "line_end": 438,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -959,14 +1010,15 @@
     "title": "6  THIẾT KẾ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG BẰNG NƯỚC NHIỀU TẦNG ĐẦU PHUN",
     "breadcrumb": "TCVN 14496:2025 > 5.13  Việc sử dụng các pallet nhựa hoặc gỗ để đựng hàng hóa phải sử dụng các kết cấu giá đ > 6  THIẾT KẾ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG BẰNG NƯỚC NHIỀU TẦNG ĐẦU PHUN",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 457,
-    "line_end": 458,
+    "jurisdiction": "CQXD",
+    "line_start": 441,
+    "line_end": 442,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -977,14 +1029,15 @@
     "title": "6.1  Các yêu cầu của phần này áp dụng cho thiết kế hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun cho các nhà kho có giá đỡ cao tầng với giá đỡ cố định có chiều cao lưu trữ hàng hóa lên đến 25 m và hệ thống chữa cháy tự động bằng nước gồm mạng đầu phun nằm dưới mái và các tầng đầu phun khác theo chiều cao của giá đỡ.",
     "breadcrumb": "TCVN 14496:2025 > 5.13  Việc sử dụng các pallet nhựa hoặc gỗ để đựng hàng hóa phải sử dụng các kết cấu giá đ > 6.1  Các yêu cầu của phần này áp dụng cho thiết kế hệ thống chữa cháy tự động bằng nước nhiều tầng đ",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 461,
-    "line_end": 462,
+    "jurisdiction": "CQXD",
+    "line_start": 445,
+    "line_end": 446,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -995,14 +1048,15 @@
     "title": "6.2  Trong trường hợp giá đỡ hàng hóa đồng thời là kết cấu chịu lực của công trình, các đầu phun dưới mái phải được bố trí theo các lối đi như Hình 1. Trong trường hợp này, khoảng cách giữa các đầu phun dọc theo các lối đi không được quá 2 m. Nếu giá đỡ không phải là kết cấu chịu lực, thì đầu phun được bố trí không phụ thuộc vào các lối đi.",
     "breadcrumb": "TCVN 14496:2025 > 6.1  Các yêu cầu của phần này áp dụng cho thiết kế hệ thống chữa cháy tự động bằng nước nh > 6.2  Trong trường hợp giá đỡ hàng hóa đồng thời là kết cấu chịu lực của công trình, các đầu phun dướ",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 465,
-    "line_end": 466,
+    "jurisdiction": "CQXD",
+    "line_start": 449,
+    "line_end": 450,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1014,13 +1068,14 @@
     "breadcrumb": "TCVN 14496:2025 > 6.2  Trong trường hợp giá đỡ hàng hóa đồng thời là kết cấu chịu lực của công trình, các đầ > ![Hình 1](figures/images/hinh_1.png)",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 469,
-    "line_end": 479,
+    "line_start": 453,
+    "line_end": 463,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1031,14 +1086,15 @@
     "title": "6.3  Việc bố trí đầu phun dưới mái phải được thực hiện theo TCVN 7336.",
     "breadcrumb": "TCVN 14496:2025 > 6.2  Trong trường hợp giá đỡ hàng hóa đồng thời là kết cấu chịu lực của công trình, các đầ > 6.3  Việc bố trí đầu phun dưới mái phải được thực hiện theo TCVN 7336.",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 482,
-    "line_end": 483,
+    "jurisdiction": "CQXD",
+    "line_start": 466,
+    "line_end": 467,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -1051,14 +1107,15 @@
     "title": "6.4  Các kết cấu khung dạng ống của giá đỡ có thể được sử dụng làm ống để vận chuyển chất chữa cháy khi đảm bảo độ bền, lưu lượng và độ kín.",
     "breadcrumb": "TCVN 14496:2025 > 6.3  Việc bố trí đầu phun dưới mái phải được thực hiện theo TCVN 7336. > 6.4  Các kết cấu khung dạng ống của giá đỡ có thể được sử dụng làm ống để vận chuyển chất chữa cháy ",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 486,
-    "line_end": 487,
+    "jurisdiction": "CQXD",
+    "line_start": 470,
+    "line_end": 471,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1069,14 +1126,15 @@
     "title": "6.5  Trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng có giá đỡ chịu lực cho mái, nên sử dụng đầu phun theo TCVN 7336 có các đặc tính thủy lực tương ứng với Điều 6.8 của tiêu chuẩn này.",
     "breadcrumb": "TCVN 14496:2025 > 6.4  Các kết cấu khung dạng ống của giá đỡ có thể được sử dụng làm ống để vận chuyển chất  > 6.5  Trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng có giá đỡ chịu lực cho mái, nên sử dụng đầu",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 490,
-    "line_end": 491,
+    "jurisdiction": "CQXD",
+    "line_start": 474,
+    "line_end": 475,
     "pdf_page_start": 6,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -1089,14 +1147,15 @@
     "title": "6.6  Đối với hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun được đặt dưới mái, với chiều cao xếp hàng lên đến 16 m, cường độ phun tối thiểu phải là 0,12 l/(s.$m^{2}$) và chiều cao xếp hàng trên 16 m, cường độ phun tối thiểu phải là 0,18 l/(s.$m^{2}$). Diện tích tính toán, không phụ thuộc vào cách bố trí đầu phun, tối thiểu phải là 90 $m^{2}$.",
     "breadcrumb": "TCVN 14496:2025 > 6.5  Trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng có giá đỡ chịu lực cho mái, nên s > 6.6  Đối với hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun được đặt dưới mái, với chiều c",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 494,
-    "line_end": 495,
+    "jurisdiction": "CQXD",
+    "line_start": 478,
+    "line_end": 479,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1107,14 +1166,15 @@
     "title": "6.7  Trong không gian giá đỡ, các đầu phun được lắp đặt dưới các tấm chắn. Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa lưu trữ không nhỏ hơn 0,05 m. Khoảng cách phần tử nhạy cảm về nhiệt của đầu phun và tấm chắn nằm trong khoảng từ 0,08 m đến 0,3 m.",
     "breadcrumb": "TCVN 14496:2025 > 6.6  Đối với hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun được đặt dưới mái, v > 6.7  Trong không gian giá đỡ, các đầu phun được lắp đặt dưới các tấm chắn. Khoảng cách giữa tán của ",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 498,
-    "line_end": 499,
+    "jurisdiction": "CQXD",
+    "line_start": 482,
+    "line_end": 483,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1125,9 +1185,9 @@
     "title": "6.8  Trong không gian giá đỡ phải sử dụng đầu phun đảm bảo các yêu cầu theo Bảng 4 hoặc các đầu phun khác có thông số kỹ thuật tương đương.",
     "breadcrumb": "TCVN 14496:2025 > 6.7  Trong không gian giá đỡ, các đầu phun được lắp đặt dưới các tấm chắn. Khoảng cách giữ > 6.8  Trong không gian giá đỡ phải sử dụng đầu phun đảm bảo các yêu cầu theo Bảng 4 hoặc các đầu phun",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 502,
-    "line_end": 503,
+    "jurisdiction": "CQXD",
+    "line_start": 486,
+    "line_end": 487,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
@@ -1135,6 +1195,7 @@
         "bang_04"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1146,8 +1207,8 @@
     "breadcrumb": "TCVN 14496:2025 > 6.8  Trong không gian giá đỡ phải sử dụng đầu phun đảm bảo các yêu cầu theo Bảng 4 hoặc cá > Bảng 4 - Đặc điểm kỹ thuật của đầu phun lắp đặt bên trong giá đỡ",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 506,
-    "line_end": 515,
+    "line_start": 490,
+    "line_end": 499,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
@@ -1155,6 +1216,7 @@
         "bang_04"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1165,14 +1227,15 @@
     "title": "6.9  Các phương án lắp đặt đầu phun trong không gian giá đỡ được thể hiện trong Hình 2 và Hình 3.",
     "breadcrumb": "TCVN 14496:2025 > 6.8  Trong không gian giá đỡ phải sử dụng đầu phun đảm bảo các yêu cầu theo Bảng 4 hoặc cá > 6.9  Các phương án lắp đặt đầu phun trong không gian giá đỡ được thể hiện trong Hình 2 và Hình 3.",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 518,
-    "line_end": 522,
+    "jurisdiction": "CQXD",
+    "line_start": 502,
+    "line_end": 503,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1184,13 +1247,14 @@
     "breadcrumb": "TCVN 14496:2025 > 6.9  Các phương án lắp đặt đầu phun trong không gian giá đỡ được thể hiện trong Hình 2 và  > ![Hình 2](figures/images/hinh_2.png)",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 525,
-    "line_end": 535,
+    "line_start": 507,
+    "line_end": 517,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1202,13 +1266,14 @@
     "breadcrumb": "TCVN 14496:2025 > 6.9  Các phương án lắp đặt đầu phun trong không gian giá đỡ được thể hiện trong Hình 2 và  > ![Hình 3](figures/images/hinh_3.png)",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 538,
-    "line_end": 548,
+    "line_start": 520,
+    "line_end": 530,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1219,14 +1284,15 @@
     "title": "6.10  Lưu lượng nước tiêu thụ cho các đầu phun lắp đặt trong không gian kệ hàng được xác định bởi công thức:",
     "breadcrumb": "TCVN 14496:2025 > 6.9  Các phương án lắp đặt đầu phun trong không gian giá đỡ được thể hiện trong Hình 2 và  > 6.10  Lưu lượng nước tiêu thụ cho các đầu phun lắp đặt trong không gian kệ hàng được xác định bởi cô",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 551,
-    "line_end": 556,
+    "jurisdiction": "CQXD",
+    "line_start": 533,
+    "line_end": 534,
     "pdf_page_start": 7,
     "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1234,17 +1300,18 @@
   {
     "clause_id": "formula-5",
     "anchor": "formula-5",
-    "title": "$$\\dots \\qquad (5)$$",
-    "breadcrumb": "TCVN 14496:2025 > 6.10  Lưu lượng nước tiêu thụ cho các đầu phun lắp đặt trong không gian kệ hàng được xác đ > $$\\dots \\qquad (5)$$",
+    "title": "$$Q_r = A \\cdot B \\sum_{i}^{n} i \\qquad (5)$$",
+    "breadcrumb": "TCVN 14496:2025 > 6.10  Lưu lượng nước tiêu thụ cho các đầu phun lắp đặt trong không gian kệ hàng được xác đ > $$Q_r = A \\cdot B \\sum_{i}^{n} i \\qquad (5)$$",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 559,
-    "line_end": 573,
+    "line_start": 537,
+    "line_end": 550,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1255,9 +1322,9 @@
     "title": "6.11  Chiều dài tính toán được xác định theo Bảng 5 phụ thuộc vào loại pallet sử dụng để làm khay đựng hàng.",
     "breadcrumb": "TCVN 14496:2025 > 6.10  Lưu lượng nước tiêu thụ cho các đầu phun lắp đặt trong không gian kệ hàng được xác đ > 6.11  Chiều dài tính toán được xác định theo Bảng 5 phụ thuộc vào loại pallet sử dụng để làm khay đự",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 576,
-    "line_end": 577,
+    "jurisdiction": "CQXD",
+    "line_start": 553,
+    "line_end": 554,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
@@ -1265,6 +1332,7 @@
         "bang_05"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1276,8 +1344,8 @@
     "breadcrumb": "TCVN 14496:2025 > 6.11  Chiều dài tính toán được xác định theo Bảng 5 phụ thuộc vào loại pallet sử dụng để l > Bảng 5 - Chiều dài tính toán A, m",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 580,
-    "line_end": 587,
+    "line_start": 557,
+    "line_end": 564,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
@@ -1285,6 +1353,7 @@
         "bang_05"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1295,9 +1364,9 @@
     "title": "6.12  Cường độ phun yêu cầu trong không gian kệ hàng được xác định theo Bảng 6.",
     "breadcrumb": "TCVN 14496:2025 > 6.11  Chiều dài tính toán được xác định theo Bảng 5 phụ thuộc vào loại pallet sử dụng để l > 6.12  Cường độ phun yêu cầu trong không gian kệ hàng được xác định theo Bảng 6.",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 590,
-    "line_end": 591,
+    "jurisdiction": "CQXD",
+    "line_start": 567,
+    "line_end": 568,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
@@ -1305,6 +1374,7 @@
         "bang_06"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1316,8 +1386,8 @@
     "breadcrumb": "TCVN 14496:2025 > 6.12  Cường độ phun yêu cầu trong không gian kệ hàng được xác định theo Bảng 6. > Bảng 6 - Cường độ phun yêu cầu trong không gian kệ hàng",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 594,
-    "line_end": 601,
+    "line_start": 571,
+    "line_end": 578,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
@@ -1325,6 +1395,7 @@
         "bang_06"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1335,14 +1406,15 @@
     "title": "6.13  Tổng lưu lượng nước chữa cháy trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được xác định theo công thức:",
     "breadcrumb": "TCVN 14496:2025 > 6.12  Cường độ phun yêu cầu trong không gian kệ hàng được xác định theo Bảng 6. > 6.13  Tổng lưu lượng nước chữa cháy trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được xác địn",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 604,
-    "line_end": 607,
+    "jurisdiction": "CQXD",
+    "line_start": 581,
+    "line_end": 582,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1350,17 +1422,18 @@
   {
     "clause_id": "formula-6",
     "anchor": "formula-6",
-    "title": "$$\\dots \\qquad (6)$$",
-    "breadcrumb": "TCVN 14496:2025 > 6.13  Tổng lưu lượng nước chữa cháy trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng đư > $$\\dots \\qquad (6)$$",
+    "title": "$$Q = Q_{r} + Q_{m} \\qquad (6)$$",
+    "breadcrumb": "TCVN 14496:2025 > 6.13  Tổng lưu lượng nước chữa cháy trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng đư > $$Q = Q_{r} + Q_{m} \\qquad (6)$$",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 610,
-    "line_end": 620,
+    "line_start": 584,
+    "line_end": 593,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1371,14 +1444,15 @@
     "title": "6.14  Cho phép sử dụng các đầu phun lắp đặt ở dưới mái để bảo vệ hàng hóa lưu trữ trên kệ hàng ở tầng trên cùng (trừ các giá đỡ chịu lực) phía trên các tấm chắn cao tới 1 m (trừ các sản phẩm cao su). Đồng thời, cường độ phun tối thiểu phải là 0,16 l/(s.$m^{2}$) và khoảng cách từ đỉnh hàng hóa lưu trữ đến mái không vượt quá 10 m.",
     "breadcrumb": "TCVN 14496:2025 > 6.13  Tổng lưu lượng nước chữa cháy trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng đư > 6.14  Cho phép sử dụng các đầu phun lắp đặt ở dưới mái để bảo vệ hàng hóa lưu trữ trên kệ hàng ở tần",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 623,
-    "line_end": 624,
+    "jurisdiction": "CQXD",
+    "line_start": 596,
+    "line_end": 597,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1389,14 +1463,15 @@
     "title": "6.15  Kệ hàng được bố trí các tấm chắn ngang dạng đặc (không có lỗ), nên được bố trí theo các bước cao độ không quá 4,5 m.",
     "breadcrumb": "TCVN 14496:2025 > 6.14  Cho phép sử dụng các đầu phun lắp đặt ở dưới mái để bảo vệ hàng hóa lưu trữ trên kệ  > 6.15  Kệ hàng được bố trí các tấm chắn ngang dạng đặc (không có lỗ), nên được bố trí theo các bước c",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 627,
-    "line_end": 628,
+    "jurisdiction": "CQXD",
+    "line_start": 600,
+    "line_end": 601,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1407,14 +1482,15 @@
     "title": "6.16  Tấm chắn phải bao phủ toàn bộ mặt cắt ngang của giá đỡ, bao gồm các khoảng trống giữa các kệ hàng hai hãy, kệ hàng nhiều dãy. Khoảng cách đến tấm chắn đầu tiên được xác định từ sàn.",
     "breadcrumb": "TCVN 14496:2025 > 6.15  Kệ hàng được bố trí các tấm chắn ngang dạng đặc (không có lỗ), nên được bố trí theo  > 6.16  Tấm chắn phải bao phủ toàn bộ mặt cắt ngang của giá đỡ, bao gồm các khoảng trống giữa các kệ h",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 631,
-    "line_end": 632,
+    "jurisdiction": "CQXD",
+    "line_start": 604,
+    "line_end": 605,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1425,9 +1501,9 @@
     "title": "6.17  Tấm chắn phải được làm bằng vật liệu không cháy. Danh mục các vật liệu sử dụng để chế tạo tấm chắn được trình bày trong Bảng 7.",
     "breadcrumb": "TCVN 14496:2025 > 6.16  Tấm chắn phải bao phủ toàn bộ mặt cắt ngang của giá đỡ, bao gồm các khoảng trống giữ > 6.17  Tấm chắn phải được làm bằng vật liệu không cháy. Danh mục các vật liệu sử dụng để chế tạo tấm ",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 635,
-    "line_end": 636,
+    "jurisdiction": "CQXD",
+    "line_start": 608,
+    "line_end": 609,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
@@ -1435,6 +1511,7 @@
         "bang_07"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1446,8 +1523,8 @@
     "breadcrumb": "TCVN 14496:2025 > 6.17  Tấm chắn phải được làm bằng vật liệu không cháy. Danh mục các vật liệu sử dụng để ch > Bảng 7 - Vật liệu được sử dụng để chế tạo tấm chắn",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 639,
-    "line_end": 645,
+    "line_start": 612,
+    "line_end": 618,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
@@ -1455,6 +1532,7 @@
         "bang_07"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1466,13 +1544,14 @@
     "breadcrumb": "TCVN 14496:2025 > 6.17  Tấm chắn phải được làm bằng vật liệu không cháy. Danh mục các vật liệu sử dụng để ch > 7  YÊU CẦU VỀ ĐƯỜNG ỐNG",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 648,
-    "line_end": 653,
+    "line_start": 621,
+    "line_end": 626,
     "pdf_page_start": 8,
     "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -1486,13 +1565,14 @@
     "breadcrumb": "TCVN 14496:2025 > 6.17  Tấm chắn phải được làm bằng vật liệu không cháy. Danh mục các vật liệu sử dụng để ch > 8.1  Thiết bị điều khiển và báo động của hệ thống chữa cháy tự động bằng nước cho kho lưu trữ hàng h",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 656,
-    "line_end": 657,
+    "line_start": 629,
+    "line_end": 630,
     "pdf_page_start": 8,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -1506,13 +1586,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.1  Thiết bị điều khiển và báo động của hệ thống chữa cháy tự động bằng nước cho kho lưu  > 8.2  Hệ thống điều khiển của hệ thống chữa cháy tự động bằng nước cho kho lưu trữ hàng hóa trên giá ",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 660,
-    "line_end": 681,
+    "line_start": 633,
+    "line_end": 654,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1524,13 +1605,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.2  Hệ thống điều khiển của hệ thống chữa cháy tự động bằng nước cho kho lưu trữ hàng hóa > 8.3  Hệ thống điều khiển các van của hệ thống chữa cháy tự động bằng nước cho kho lưu trữ hàng hóa t",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 684,
-    "line_end": 693,
+    "line_start": 657,
+    "line_end": 666,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1542,13 +1624,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.3  Hệ thống điều khiển các van của hệ thống chữa cháy tự động bằng nước cho kho lưu trữ  > 8.4  Khi thiết bị kích hoạt bằng tay (hoặc thiết bị khác) bao gồm cả màn nước được kích hoạt, các tí",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 696,
-    "line_end": 703,
+    "line_start": 669,
+    "line_end": 676,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1560,13 +1643,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.4  Khi thiết bị kích hoạt bằng tay (hoặc thiết bị khác) bao gồm cả màn nước được kích ho > 8.5  Việc kiểm soát hoạt động các bơm phải đảm bảo:",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 706,
-    "line_end": 711,
+    "line_start": 679,
+    "line_end": 684,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1578,13 +1662,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.5  Việc kiểm soát hoạt động các bơm phải đảm bảo: > 8.6  Mạch điều khiển máy bơm chữa cháy của hệ thống chữa cháy tự động bằng nước cho kho lưu trữ hàng",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 714,
-    "line_end": 729,
+    "line_start": 687,
+    "line_end": 702,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1596,13 +1681,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.6  Mạch điều khiển máy bơm chữa cháy của hệ thống chữa cháy tự động bằng nước cho kho lư > 8.7  Hệ thống hút xả khói và cấp không khí chống khói phải được hệ thống chữa cháy tự động bằng nước",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 732,
-    "line_end": 733,
+    "line_start": 705,
+    "line_end": 706,
     "pdf_page_start": 9,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1614,13 +1700,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.7  Hệ thống hút xả khói và cấp không khí chống khói phải được hệ thống chữa cháy tự động > 8.8  Các yêu cầu về an toàn điện phải tuân thủ TCVN 7336.",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 736,
-    "line_end": 737,
+    "line_start": 709,
+    "line_end": 710,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7336"
@@ -1634,13 +1721,14 @@
     "breadcrumb": "TCVN 14496:2025 > 8.8  Các yêu cầu về an toàn điện phải tuân thủ TCVN 7336. > 8.9  Thiết bị kỹ thuật của hệ thống chữa cháy tự động bằng nước với cấp điện áp trên 24 V, phải có n",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD",
-    "line_start": 740,
-    "line_end": 744,
+    "line_start": 713,
+    "line_end": 717,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1659,6 +1747,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1670,13 +1759,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > A.1  Kệ hàng một dãy (xem 3.11)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 16,
+    "line_start": 5,
+    "line_end": 6,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1688,13 +1778,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.1](../figures/images/hinh_a_1.png)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 19,
-    "line_end": 27,
+    "line_start": 9,
+    "line_end": 23,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1706,13 +1797,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > A.2  Kệ hàng hai dãy (xem 3.12)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 30,
-    "line_end": 40,
+    "line_start": 26,
+    "line_end": 27,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1724,13 +1816,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.2](../figures/images/hinh_a_2.png)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 43,
-    "line_end": 51,
+    "line_start": 30,
+    "line_end": 44,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1742,13 +1835,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > A.3  Kệ hàng nhiều dãy (xem 3.13)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 54,
-    "line_end": 64,
+    "line_start": 47,
+    "line_end": 48,
     "pdf_page_start": 10,
     "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1760,13 +1854,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.3](../figures/images/hinh_a_3.png)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 67,
-    "line_end": 75,
+    "line_start": 51,
+    "line_end": 65,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1778,13 +1873,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > A.4  Khe khói dọc (xem 3.14)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 78,
-    "line_end": 86,
+    "line_start": 68,
+    "line_end": 69,
     "pdf_page_start": 11,
     "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1796,13 +1892,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.4](../figures/images/hinh_a_4.png)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 89,
-    "line_end": 97,
+    "line_start": 72,
+    "line_end": 84,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1814,13 +1911,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > A.5  Khe khói ngang (xem 3.14)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 100,
-    "line_end": 108,
+    "line_start": 87,
+    "line_end": 88,
     "pdf_page_start": 11,
     "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1832,13 +1930,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.5](../figures/images/hinh_a_5.png)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 111,
-    "line_end": 119,
+    "line_start": 91,
+    "line_end": 103,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1850,13 +1949,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > A.6  Pallet dạng phẳng (xem 3.15)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 122,
-    "line_end": 135,
+    "line_start": 106,
+    "line_end": 107,
     "pdf_page_start": 12,
     "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1868,13 +1968,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.6](../figures/images/hinh_a_6.png)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 138,
-    "line_end": 146,
+    "line_start": 110,
+    "line_end": 118,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1886,13 +1987,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > A.7  Pallet dạng hộp (xem 3.15)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 149,
-    "line_end": 161,
+    "line_start": 121,
+    "line_end": 122,
     "pdf_page_start": 12,
     "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     }
@@ -1904,13 +2006,14 @@
     "breadcrumb": "TCVN 14496:2025 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.7](../figures/images/hinh_a_7.png)",
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
-    "line_start": 164,
-    "line_end": 200,
+    "line_start": 125,
+    "line_end": 165,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN 06",

@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -51,6 +53,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -70,6 +73,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -89,6 +93,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -108,6 +113,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -127,6 +133,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -146,6 +153,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -165,6 +173,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -184,6 +193,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_24_2024_nd_cp"
@@ -205,6 +215,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_24_2024_nd_cp"
@@ -226,6 +237,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_24_2024_nd_cp"
@@ -247,6 +259,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_24_2024_nd_cp"
@@ -268,6 +281,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -287,6 +301,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [
         "dieu-4-khoan-4"
       ],
@@ -308,6 +323,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [
         "dieu-4-khoan-3"
       ],
@@ -329,6 +345,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -348,6 +365,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -367,6 +385,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -386,6 +405,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -405,6 +425,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -424,6 +445,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -443,6 +465,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -462,6 +485,10 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_i_ke_hoach_thu_va_ke_hoach_chi_cac_noi_dung",
+        "phu_luc_ii_quyet_toan_thu_va_ke_hoach_chi_cac_noi"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -481,6 +508,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -500,6 +528,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [
         "dieu-7-khoan-3"
       ],
@@ -521,6 +550,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [
         "dieu-7-khoan-3"
       ],
@@ -542,6 +572,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [
         "dieu-5-khoan-1",
         "dieu-7"
@@ -564,6 +595,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -583,6 +615,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [
         "dieu-6"
       ],
@@ -604,6 +637,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -623,6 +657,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -642,6 +677,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "06/2021/TT-BKHĐT"
@@ -663,6 +699,51 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-i",
+    "anchor": "phu-luc-i",
+    "title": "Phụ lục I — KẾ HOẠCH THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC GIA",
+    "breadcrumb": "05/2024/TT-BKHĐT > Phụ lục (phu_luc_i_ke_hoach_thu_va_ke_hoach_chi_cac_noi_dung) > Phụ lục I — KẾ HOẠCH THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC GIA",
+    "source_file": "annexes/phu_luc_i_ke_hoach_thu_va_ke_hoach_chi_cac_noi_dung.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 49,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_i_ke_hoach_thu_va_ke_hoach_chi_cac_noi_dung"
+      ],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-ii",
+    "anchor": "phu-luc-ii",
+    "title": "Phụ lục II — QUYẾT TOÁN THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC GIA",
+    "breadcrumb": "05/2024/TT-BKHĐT > Phụ lục (phu_luc_ii_quyet_toan_thu_va_ke_hoach_chi_cac_noi) > Phụ lục II — QUYẾT TOÁN THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC G",
+    "source_file": "annexes/phu_luc_ii_quyet_toan_thu_va_ke_hoach_chi_cac_noi.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 49,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_ii_quyet_toan_thu_va_ke_hoach_chi_cac_noi"
+      ],
       "internal_refs": [],
       "external_refs": []
     },

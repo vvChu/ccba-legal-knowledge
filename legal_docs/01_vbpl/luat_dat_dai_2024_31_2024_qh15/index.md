@@ -27,7 +27,7 @@
 - `luat_dat_dai_2024_31_2024_qh15.md` `[L769–L916]`: **Mục 1. QUY ĐỊNH CHUNG**
 - `luat_dat_dai_2024_31_2024_qh15.md` `[L917–L1033]`: **Mục 2. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC TRONG NƯỚC, TỔ CHỨC TÔN GIÁO, TỔ CHỨC TÔN GIÁO TRỰC THUỘC SỬ DỤNG ĐẤT**
 - `luat_dat_dai_2024_31_2024_qh15.md` `[L1034–L1114]`: **Mục 3. QUYỀN VÀ NGHĨA VỤ CỦA CÁ NHÂN, CỘNG ĐỒNG DÂN CƯ SỬ DỤNG ĐẤT**
-- `luat_dat_dai_2024_31_2024_qh15.md` `[L1115–L1243]`: **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGO**
+- `luat_dat_dai_2024_31_2024_qh15.md` `[L1115–L1243]`: **Mục 4. QUYỀN VÀ NGHĨA VỤ CỦA TỔ CHỨC NƯỚC NGOÀI CÓ CHỨC NĂNG NGOẠI GIAO, NGƯỜI GỐC VIỆT NAM ĐỊNH CƯ Ở NƯỚC NGO…**
 - `luat_dat_dai_2024_31_2024_qh15.md` `[L1244–L1356]`: **Mục 5. ĐIỀU KIỆN THỰC HIỆN CÁC QUYỀN CỦA NGƯỜI SỬ DỤNG ĐẤT**
 - `luat_dat_dai_2024_31_2024_qh15.md` `[L1357–L1360]`: **Chương IV**
 - `luat_dat_dai_2024_31_2024_qh15.md` `[L1361–L1403]`: **Mục 1. ĐỊA GIỚI ĐƠN VỊ HÀNH CHÍNH, BẢN ĐỒ ĐỊA CHÍNH**
@@ -40,5 +40,5 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`2` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 243. Sửa đổi, bổ sung một số điều của Luật Quy hoạch số 21/2017/QH14 đã được sửa 
-- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (Điều 260. Quy định chuyển tiếp một số trường hợp khác khi Luật này có hiệu lực thi hàn
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 243. Sửa đổi, bổ sung một số điều của Luật Quy hoạch số 21/2017/QH14 đã được sửa…
+- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (Điều 260. Quy định chuyển tiếp một số trường hợp khác khi Luật này có hiệu lực thi hàn…

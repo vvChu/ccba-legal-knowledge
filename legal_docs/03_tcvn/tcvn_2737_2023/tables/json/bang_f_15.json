@@ -9,26 +9,19 @@
   "rows": [
     {
       "_row_id": 1,
-      "Sơ đồ cấu tạo và vị trí của công trình trong không gian": "Công trình tự do 2 đầu (hoặc hở 2 đầu dòng khí)",
-      "Độ mảnh hiệu dụng $\\lambda_e$": "\\lambda_e = \\lambda / 2"
-    },
-    {
-      "_row_id": 2,
-      "Sơ đồ cấu tạo và vị trí của công trình trong không gian": "Công trình có một đầu tự do, một đầu tựa sát mặt đất hoặc mặt phẳng ngăn",
-      "Độ mảnh hiệu dụng $\\lambda_e$": "\\lambda_e = \\lambda"
-    },
-    {
-      "_row_id": 3,
-      "Sơ đồ cấu tạo và vị trí của công trình trong không gian": "Công trình có hai đầu tựa sát mặt đất hoặc hai mặt phẳng ngăn",
-      "Độ mảnh hiệu dụng $\\lambda_e$": "\\lambda_e = 2\\lambda"
-    },
-    {
-      "_row_id": 4,
-      "Sơ đồ cấu tạo và vị trí của công trình trong không gian": "Công trình dài vô hạn hoặc liên tục",
-      "Độ mảnh hiệu dụng $\\lambda_e$": "\\lambda_e = \\infty"
+      "λ<sub>e</sub>= λ/2": "Công trình tự do 2 đầu (hoặc hở 2 đầu dòng khí)",
+      "λ<sub>e</sub>= λ": "[Sơ đồ: figures/images/tbl_f_15_9960a7fd4e.png]",
+      "λ<sub>e</sub>= 2λ": "",
+      "λ<sub>e</sub>= ∞": ""
     }
   ],
   "footnotes": [
     "Các ký hiệu trong Bảng F.15: L, b tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió."
+  ],
+  "headers": [
+    "λ<sub>e</sub>= λ/2",
+    "λ<sub>e</sub>= λ",
+    "λ<sub>e</sub>= 2λ",
+    "λ<sub>e</sub>= ∞"
   ]
 }

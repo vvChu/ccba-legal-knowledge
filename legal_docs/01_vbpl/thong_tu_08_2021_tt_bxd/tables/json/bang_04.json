@@ -1,6 +1,9 @@
 {
   "table_id": "bang_04",
-  "title": "Bảng 04",
+  "table_number": "04",
+  "title": "Bảng 04 (PHỤ LỤC II)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 8,
   "columns_count": 5,
   "headers": [

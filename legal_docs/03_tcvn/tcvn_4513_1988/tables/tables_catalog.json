@@ -143,7 +143,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 6",
       "title_source": "caption",
-      "rows_count": 2,
+      "rows_count": 12,
       "columns_count": 5,
       "headers": [
         "Kiểu đồng hồ đo nước",
@@ -324,7 +324,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 12",
       "title_source": "caption",
-      "rows_count": 1,
+      "rows_count": 7,
       "columns_count": 10,
       "headers": [
         "Loại dụng cụ vệ sinh",
@@ -590,7 +590,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng Phụ lục 3 (Phần 2)",
       "title_source": "caption",
-      "rows_count": 1,
+      "rows_count": 11,
       "columns_count": 7,
       "headers": [
         "1",

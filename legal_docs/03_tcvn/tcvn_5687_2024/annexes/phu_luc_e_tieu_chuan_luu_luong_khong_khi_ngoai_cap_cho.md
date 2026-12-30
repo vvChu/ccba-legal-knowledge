@@ -73,4 +73,5 @@
 | **11. Nhà ở** |  |  |  |  |
 | Phòng ngủ | 8 ÷ 10 | 35 | - |  |
 | Phòng khách | 8 ÷ 10 | 30 | - |  |
-| **<sup>1)</sup> Diện tích này là diện tích thực tế dành cho vị trí chiếm chỗ của người trong phòng.** |  |  |  |  |
+
+<sup>1)</sup> Diện tích này là diện tích thực tế dành cho vị trí chiếm chỗ của người trong phòng.

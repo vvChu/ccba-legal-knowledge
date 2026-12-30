@@ -1,0 +1,4 @@
+# Verified Ground-Truth Formula Overrides for TCVN 9385:2012 (OKF v2.5)
+rId85:
+  formula_id: "F_TCVN_9385_2012_RID85"
+  latex: 'R_e = \frac{w + t}{3,5} = \frac{0,025 + 0,003}{3,5} = 0,008'

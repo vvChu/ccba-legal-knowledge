@@ -37,4 +37,8 @@ THƯ MỤC TÀI LIỆU THAM KHẢO
 [10] QCVN 06:2010/BXD, Quy chuẩn kỹ thuật quốc gia - An toàn cháy cho nhà và công trình.
 
 
-<!-- DIAGRAM: word/media/image36.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image36.png)
+
+</p>

@@ -28,11 +28,11 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`9` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Quy định đối với khoảng cách phòng cháy chữa cháy đối với khu đất lưu giữ ô-tô vận chu
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Quy định đối với khoảng cách phòng cháy chữa cháy đối với khu đất lưu giữ ô-tô vận chu…
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 2 - Quy định về bố trí khoang đệm ngăn cháy trong gara ô-tô dạng kín
 - [`bang_03`](./tables/csv/bang_03.csv): Bảng 3 - Khoảng cách đến lối thoát hiểm
 - [`bang_04`](./tables/csv/bang_04.csv): Bảng 4 - Diện tích khoang cháy và số tầng lớn nhất cho phép của gara ô-tô ngầm chứa xe con
-- [`bang_05`](./tables/csv/bang_05.csv): Bảng 5 - Diện tích khoang cháy và số tầng lớn nhất cho phép của gara ô-tô dạng kín trên mặt đất
+- [`bang_05`](./tables/csv/bang_05.csv): Bảng 5 - Diện tích khoang cháy và số tầng lớn nhất cho phép của gara ô-tô dạng kín trên mặt đất…
 - [`bang_06`](./tables/csv/bang_06.csv): Bảng 6 - Diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy
 - [`bang_07`](./tables/csv/bang_07.csv): Bảng 7 - Lưu lượng nước cho chữa cháy ngoài nhà đối với gara ô-tô trên mặt đất dạng kín hoặc hở
 - [`bang_08`](./tables/csv/bang_08.csv): Bảng 8 - Loại và các đặc trưng của hệ thống báo cháy
@@ -40,4 +40,4 @@
 
 ## 4. Biểu Mẫu Hành Chính (`1` mẫu)
 
-- [bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy.md): Biểu mẫu Hành chính — QCVN 13:2018/BXD Quy chuẩn kỹ thuật quốc gia QCVN 13:2018/BXD về Gara ô t
+- [bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy.md): Biểu mẫu Hành chính — QCVN 13:2018/BXD Quy chuẩn kỹ thuật quốc gia QCVN 13:2018/BXD về Gara ô t…

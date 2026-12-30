@@ -13,11 +13,51 @@
   "rows": [
     {
       "_row_id": 1,
-      "Đường kính ống (mm)": "50\n75\n100\n125\n150\n200",
-      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống",
-      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,02\n0,015\n0,008\n0,006\n0,005\n0,005",
-      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống",
-      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,02\n0,02\n0,012\n0,01\n0,007\n0,005"
+      "Đường kính ống (mm)": "50",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,02",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,02"
+    },
+    {
+      "_row_id": 2,
+      "Đường kính ống (mm)": "75",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,015",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,02"
+    },
+    {
+      "_row_id": 3,
+      "Đường kính ống (mm)": "100",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,008",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,012"
+    },
+    {
+      "_row_id": 4,
+      "Đường kính ống (mm)": "125",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,006",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,01"
+    },
+    {
+      "_row_id": 5,
+      "Đường kính ống (mm)": "150",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,005",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,007"
+    },
+    {
+      "_row_id": 6,
+      "Đường kính ống (mm)": "200",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,005",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,005"
     }
   ],
   "footnotes": {

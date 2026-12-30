@@ -200,7 +200,7 @@ QCVN 10:2014/BXD, Quy chuẩn kỹ thuật quốc gia về xây dựng công tr�
 <a id="muc-2-1-8"></a>
 ### 2.1.8  Khoảng cách phòng cháy chống cháy tính từ các khu đất hở (kể cả khi có mái che) để giữ ô-tô đến các nhà và công trình của các xí nghiệp (dịch vụ bảo dưỡng và sửa chữa ô-tô, công nghiệp, nông nghiệp, v.v...) được lấy như sau:
 
-a) \- Tới các nhà và công trình sản xuất:
+a) Tới các nhà và công trình sản xuất:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Có bậc chịu lửa bậc I, II, và III thuộc cấp nguy hiểm cháy kết cấu của nhà S0:
 
@@ -216,7 +216,7 @@ a) \- Tới các nhà và công trình sản xuất:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Có bậc chịu lửa và cấp nguy hiểm cháy khác (QCVN 06:2010/BXD) - không nhỏ hơn 15 m.
 
-b) \- Tới các nhà hành chính và dịch vụ của các xí nghiệp:
+b) Tới các nhà hành chính và dịch vụ của các xí nghiệp:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Có bậc chịu lửa bậc I, II và III thuộc cấp nguy hiểm cháy kết cấu của nhà S0 - không nhỏ hơn 9 m;
 
@@ -441,11 +441,11 @@ Lớp phủ sàn phải được làm từ nhóm vật liệu có tính lan truy
 <a id="muc-2-2-1-28"></a>
 ### 2.2.1.28  Các đường dốc trong gara ô-tô phải thỏa mãn các yêu cầu sau:
 
-a) \- Độ dốc dọc của các đường dốc thẳng, có mái che theo trục của dải xe chạy phải không lớn hơn 18%, độ dốc dọc của các đường dốc cong - không lớn hơn 13%, độ dốc dọc của các đường dốc hở (không có mái che) - không lớn hơn 10%.
+a) Độ dốc dọc của các đường dốc thẳng, có mái che theo trục của dải xe chạy phải không lớn hơn 18%, độ dốc dọc của các đường dốc cong - không lớn hơn 13%, độ dốc dọc của các đường dốc hở (không có mái che) - không lớn hơn 10%.
 
-b) \- Độ dốc ngang của các đường dốc phải không lớn hơn 6%;
+b) Độ dốc ngang của các đường dốc phải không lớn hơn 6%;
 
-c) \- Trong các đường dốc có người đi bộ phải có vỉa hè rộng không nhỏ hơn 0,8 m.
+c) Trong các đường dốc có người đi bộ phải có vỉa hè rộng không nhỏ hơn 0,8 m.
 
 
 <a id="muc-2-2-1-29"></a>
@@ -467,19 +467,19 @@ Nếu đảm bảo được điều kiện thông gió cho các tầng lưu gi�
 <a id="muc-2-2-1-32"></a>
 ### 2.2.1.32  Các gian phòng lưu giữ ô-tô chạy bằng khí hóa lỏng hoặc khí nén tự nhiên không được phép bố trí:
 
-a) \- Trong các tầng hầm và nửa hầm của gara ô-tô;
+a) Trong các tầng hầm và nửa hầm của gara ô-tô;
 
-b) \- Trong các gara ô-tô dạng kín ra trên mặt đất đặt trong các nhà có chức năng khác;
+b) Trong các gara ô-tô dạng kín ra trên mặt đất đặt trong các nhà có chức năng khác;
 
-c) \- Trong các gara ô-tô dạng kín trên mặt đất có các đường dốc không cách ly;
+c) Trong các gara ô-tô dạng kín trên mặt đất có các đường dốc không cách ly;
 
-d) \- Khi lưu giữ xe trong các ngăn không có lối trực tiếp từ từng ngăn ra ngoài trời.
+d) Khi lưu giữ xe trong các ngăn không có lối trực tiếp từ từng ngăn ra ngoài trời.
 
 
 <a id="muc-2-2-2"></a>
 ### 2.2.2  Gara ô-tô ngầm chứa xe con
 
-a) \- Bậc chịu lửa yêu cầu, số tầng và diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy được lấy theo Bảng 4.
+a) Bậc chịu lửa yêu cầu, số tầng và diện tích cho phép lớn nhất của một tầng trong phạm vi một khoang cháy được lấy theo Bảng 4.
 
 
 <a id="bang-bang-04"></a>
@@ -490,15 +490,15 @@ a) \- Bậc chịu lửa yêu cầu, số tầng và diện tích cho phép lớ
 | I | S0 | 5 | 3.000 |
 | II | S0 | 3 | 3.000 |
 
-b) \- Các gian phòng làm việc của nhân viên trực ban và nhân viên phục vụ, cấp nước và chữa cháy bằng bơm, các trạm biến thế (chỉ với biến thế khô), kho hành lý của khách, phòng cho người khuyết tật được phép bố trí không dưới tầng thứ nhất (tầng trên cùng) của tầng hầm công trình. Không qui định việc bố trí các phòng kỹ thuật khác trên các tầng.
+b) Các gian phòng làm việc của nhân viên trực ban và nhân viên phục vụ, cấp nước và chữa cháy bằng bơm, các trạm biến thế (chỉ với biến thế khô), kho hành lý của khách, phòng cho người khuyết tật được phép bố trí không dưới tầng thứ nhất (tầng trên cùng) của tầng hầm công trình. Không qui định việc bố trí các phòng kỹ thuật khác trên các tầng.
 
 Các phòng nêu trên phải được ngăn cách với các phòng lưu giữ ô-tô bằng các vách ngăn cháy loại
 
-c) \- Trong các gara ô-tô ngầm không cho phép phân chia các chỗ đỗ xe thành các khoang riêng biệt bằng các vách ngăn.
+c) Trong các gara ô-tô ngầm không cho phép phân chia các chỗ đỗ xe thành các khoang riêng biệt bằng các vách ngăn.
 
-d) \- Trong các gara ô-tô ngầm có hai tầng hầm trở lên, các lối ra từ các tầng hầm vào các buồng thang bộ và các lối ra từ các giếng thang máy phải bố trí đi qua các khoang đệm ngăn cháy có áp suất không khí dương khi có cháy ở từng tầng.
+d) Trong các gara ô-tô ngầm có hai tầng hầm trở lên, các lối ra từ các tầng hầm vào các buồng thang bộ và các lối ra từ các giếng thang máy phải bố trí đi qua các khoang đệm ngăn cháy có áp suất không khí dương khi có cháy ở từng tầng.
 
-e) \- Các lối ra vào của các gara ô-tô ngầm phải cách các nhà như sau:
+e) Các lối ra vào của các gara ô-tô ngầm phải cách các nhà như sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đến các lối vào các nhà ở: 100 m
 
@@ -510,7 +510,7 @@ e) \- Các lối ra vào của các gara ô-tô ngầm phải cách các nhà nh
 
 **CHÚ THÍCH:** Khoảng cách từ lối vào đến các công trình có thể xem xét nhỏ hơn giá trị trên khi áp dụng các giải pháp kỹ thuật phù hợp đảm bảo các điều kiện môi trường và an toàn liên quan.
 
-f) \- Trên các sàn tầng của gara ô-tô ngầm phải có các thiết bị thoát nước chữa cháy. Các đường ống dẫn nước thoát nêu trên phải riêng biệt cho từng tầng hầm. Nước thoát được phép dẫn vào mạng thoát nước mưa hoặc hồ chứa mà không cần làm sạch cục bộ.
+f) Trên các sàn tầng của gara ô-tô ngầm phải có các thiết bị thoát nước chữa cháy. Các đường ống dẫn nước thoát nêu trên phải riêng biệt cho từng tầng hầm. Nước thoát được phép dẫn vào mạng thoát nước mưa hoặc hồ chứa mà không cần làm sạch cục bộ.
 
 
 <a id="muc-2-2-3"></a>
@@ -731,9 +731,9 @@ Các đường ống dẫn khí chuyển tiếp, nằm ngoài phạm vi của t�
 <a id="muc-2-3-3-4"></a>
 ### 2.3.3.4  Phải lắp đặt hệ thống thông gió chống khói để đẩy sản phẩm cháy ra khỏi tầng bị cháy:
 
-a) \- Từ các gian phòng lưu giữ xe;
+a) Từ các gian phòng lưu giữ xe;
 
-b) \- Từ các đường dốc cách ly.
+b) Từ các đường dốc cách ly.
 
 
 <a id="muc-2-3-3-5"></a>
@@ -757,11 +757,11 @@ Việc thoát khói từ các đường dốc trong các gara ô-tô trên mặt
 <a id="muc-2-3-3-6"></a>
 ### 2.3.3.6  Các buồng thang bộ và các giếng thang máy của các gara ô-tô phải được tạo áp suất không khí dương khi có cháy hoặc có khoang đệm ngăn cháy loại 1 có áp suất không khí dương khi có cháy trên tất cả các tầng:
 
-a) \- Ở gara ô-tô có hai tầng hầm trở lên;
+a) Ở gara ô-tô có hai tầng hầm trở lên;
 
-b) \- Khi các cầu thang bộ và thang máy được nối với các phần ngầm và phần trên mặt đất của gara ô-tô;
+b) Khi các cầu thang bộ và thang máy được nối với các phần ngầm và phần trên mặt đất của gara ô-tô;
 
-c) \- Khi các cầu thang bộ và thang máy nối gara ô-tô với các tầng trên mặt đất của nhà có chức năng khác.
+c) Khi các cầu thang bộ và thang máy nối gara ô-tô với các tầng trên mặt đất của nhà có chức năng khác.
 
 
 <a id="muc-2-3-3-7"></a>
@@ -855,27 +855,27 @@ Các chỉ dẫn hướng chuyển động được đặt ở độ cao 2 m và
 <a id="muc-2-3-5-2"></a>
 ### 2.3.5.2  Trong các gara ô-tô dạng kín phải bố trí hệ thống chữa cháy tự động trong các gian phòng chứa ô-tô. Cụ thể như sau:
 
-a) \- Gara ô-tô ngầm không phụ thuộc số tầng;
+a) Gara ô-tô ngầm không phụ thuộc số tầng;
 
-b) \- Gara ô-tô trên mặt đất có 2 tầng trở lên;
+b) Gara ô-tô trên mặt đất có 2 tầng trở lên;
 
-c) \- Gara ô-tô trên mặt đất 1 tầng có bậc chịu lửa bậc I, II và III với diện tích 7000 $m^{2}$ trở lên, bậc chịu lửa bậc IV, cấp S0 có diện tích 3600 $m^{2}$ trở lên, bậc chịu lửa bậc IV, cấp S1 - 2000 $m^{2}$ trở lên, bậc chịu lửa bậc IV làm từ vật liệu không thuộc hai cấp S2, S3 - 1000 $m^{2}$ trở lên; khi lưu giữ ô-tô trong các ngăn chứa riêng (theo 2.2.1.4) trong các nhà này - với số lượng ngăn lớn hơn 5;
+c) Gara ô-tô trên mặt đất 1 tầng có bậc chịu lửa bậc I, II và III với diện tích 7000 $m^{2}$ trở lên, bậc chịu lửa bậc IV, cấp S0 có diện tích 3600 $m^{2}$ trở lên, bậc chịu lửa bậc IV, cấp S1 - 2000 $m^{2}$ trở lên, bậc chịu lửa bậc IV làm từ vật liệu không thuộc hai cấp S2, S3 - 1000 $m^{2}$ trở lên; khi lưu giữ ô-tô trong các ngăn chứa riêng (theo 2.2.1.4) trong các nhà này - với số lượng ngăn lớn hơn 5;
 
-d) \- gara ô-tô trong nhà có chức năng khác;
+d) gara ô-tô trong nhà có chức năng khác;
 
-e) \- trong các gian phòng lưu giữ ô-tô được dùng để vận chuyển nhiên liệu và chất bôi trơn;
+e) trong các gian phòng lưu giữ ô-tô được dùng để vận chuyển nhiên liệu và chất bôi trơn;
 
-f) \- gara ô-tô nằm dưới các cầu;
+f) gara ô-tô nằm dưới các cầu;
 
-g) \- gara ô-tô cơ khí. Cho phép không bố trí chữa cháy tự động trong các gara ô-tô ngầm một tầng có sức chứa tới 25 chỗ được xây dựng trên khu đất trống.
+g) gara ô-tô cơ khí. Cho phép không bố trí chữa cháy tự động trong các gara ô-tô ngầm một tầng có sức chứa tới 25 chỗ được xây dựng trên khu đất trống.
 
 
 <a id="muc-2-3-5-3"></a>
 ### 2.3.5.3  Phát hiện cháy tự động phải được trang bị cho:
 
-a) \- các gara ô-tô trên mặt đất 1 tầng dạng kín có diện tích nhỏ hơn diện tích nêu trong mục 2.3.5.2 c, hoặc khi có số lượng ngăn không quá 5;
+a) các gara ô-tô trên mặt đất 1 tầng dạng kín có diện tích nhỏ hơn diện tích nêu trong mục 2.3.5.2 c, hoặc khi có số lượng ngăn không quá 5;
 
-b) \- Các gian phòng nêu trong 2.2.1.3, trừ các khu vệ sinh và các buồng thông gió.
+b) Các gian phòng nêu trong 2.2.1.3, trừ các khu vệ sinh và các buồng thông gió.
 
 Trong các gian phòng có nhân viên trực ban ngày đêm cho phép không trang bị phát hiện cháy tự động.
 

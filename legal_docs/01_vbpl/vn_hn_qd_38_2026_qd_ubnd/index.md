@@ -19,5 +19,5 @@
 
 - `vn_hn_qd_38_2026_qd_ubnd.md` `[L44–L79]`: **Chương I: NHỮNG QUY ĐỊNH CHUNG**
 - `vn_hn_qd_38_2026_qd_ubnd.md` `[L80–L198]`: **Chương II: PHÂN CẤP, PHÂN CÔNG TRONG HOẠT ĐỘNG QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN, KIẾN TRÚC**
-- `vn_hn_qd_38_2026_qd_ubnd.md` `[L199–L298]`: **Chương III: TRÌNH TỰ, THỦ TỤC ĐIỀU CHỈNH CỤC BỘ ĐỐI VỚI QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN ĐÃ ĐƯỢC ỦY BAN NHÂN DÂN **
+- `vn_hn_qd_38_2026_qd_ubnd.md` `[L199–L298]`: **Chương III: TRÌNH TỰ, THỦ TỤC ĐIỀU CHỈNH CỤC BỘ ĐỐI VỚI QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN ĐÃ ĐƯỢC ỦY BAN NHÂN DÂN…**
 - `vn_hn_qd_38_2026_qd_ubnd.md` `[L299–L338]`: **Chương IV: TỔ CHỨC THỰC HIỆN**

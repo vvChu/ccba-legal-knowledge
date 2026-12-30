@@ -23,18 +23,18 @@
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_9411_2012.md#muc-2) `[L64–L93]`
 - [3  THUẬT NGỮ VÀ ĐỊNH NGHĨA](./tcvn_9411_2012.md#muc-3) `[L96–L123]`
 - [4  QUY ĐỊNH CHUNG](./tcvn_9411_2012.md#muc-4) `[L126–L169]`
-- [5  YÊU CẦU VỀ QUY HOẠCH](./tcvn_9411_2012.md#muc-5) `[L172–L203]`
-- [![Hình 1](figures/images/hinh_1.png)](./tcvn_9411_2012.md#hinh-1) `[L206–L221]`
-- [Bảng 1 - Kích thước vạt góc tính từ điểm giao nhau với các lộ giới](./tcvn_9411_2012.md#bang-bang-01) `[L224–L250]`
-- [![Hình 2](figures/images/hinh_2.png)](./tcvn_9411_2012.md#hinh-2) `[L253–L353]`
-- [6  YÊU CẦU VỀ KIẾN TRÚC](./tcvn_9411_2012.md#muc-6) `[L356–L441]`
-- [![Hình 3](figures/images/hinh_3.png)](./tcvn_9411_2012.md#hinh-3) `[L444–L470]`
-- [![Hình 4](figures/images/hinh_4.png)](./tcvn_9411_2012.md#hinh-4) `[L473–L499]`
-- [![Hình 5](figures/images/hinh_5.png)](./tcvn_9411_2012.md#hinh-5) `[L502–L528]`
-- [Bảng 2 - Độ vươn tối đa của ban công](./tcvn_9411_2012.md#bang-bang-02) `[L531–L560]`
-- [![Hình 6](figures/images/hinh_6.png)](./tcvn_9411_2012.md#hinh-6) `[L563–L591]`
-- [![Hình 7](figures/images/hinh_7.png)](./tcvn_9411_2012.md#hinh-7) `[L594–L632]`
-- [7  YÊU CẦU VỀ HỆ THỐNG KỸ THUẬT VÀ VỆ SINH MÔI TRƯỜNG](./tcvn_9411_2012.md#muc-7) `[L635–L718]`
+- [5  YÊU CẦU VỀ QUY HOẠCH](./tcvn_9411_2012.md#muc-5) `[L172–L197]`
+- [![Hình 1](figures/images/hinh_1.png)](./tcvn_9411_2012.md#hinh-1) `[L202–L217]`
+- [Bảng 1 - Kích thước vạt góc tính từ điểm giao nhau với các lộ giới](./tcvn_9411_2012.md#bang-bang-01) `[L220–L232]`
+- [![Hình 2](figures/images/hinh_2.png)](./tcvn_9411_2012.md#hinh-2) `[L235–L335]`
+- [6  YÊU CẦU VỀ KIẾN TRÚC](./tcvn_9411_2012.md#muc-6) `[L337–L414]`
+- [![Hình 3](figures/images/hinh_3.png)](./tcvn_9411_2012.md#hinh-3) `[L417–L439]`
+- [![Hình 4](figures/images/hinh_4.png)](./tcvn_9411_2012.md#hinh-4) `[L442–L464]`
+- [![Hình 5](figures/images/hinh_5.png)](./tcvn_9411_2012.md#hinh-5) `[L467–L499]`
+- [Bảng 2 - Độ vươn tối đa của ban công](./tcvn_9411_2012.md#bang-bang-02) `[L501–L520]`
+- [![Hình 6](figures/images/hinh_6.png)](./tcvn_9411_2012.md#hinh-6) `[L523–L555]`
+- [![Hình 7](figures/images/hinh_7.png)](./tcvn_9411_2012.md#hinh-7) `[L560–L598]`
+- [7  YÊU CẦU VỀ HỆ THỐNG KỸ THUẬT VÀ VỆ SINH MÔI TRƯỜNG](./tcvn_9411_2012.md#muc-7) `[L601–L684]`
 - *(… và 14 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`3` bảng)

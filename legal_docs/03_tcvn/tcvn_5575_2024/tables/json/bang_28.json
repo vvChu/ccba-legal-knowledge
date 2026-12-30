@@ -90,27 +90,9 @@
       "Các thanh chịu nén và các thanh không chịu lực — i": "$i_{min}$",
       "Các thanh chịu kéo — $L_{ef}$": "-",
       "Các thanh chịu kéo — i": "-"
-    },
-    {
-      "_row_id": 11,
-      "Các thanh của kết cấu không gian rỗng": "**Các ký hiệu trong Bảng 28 (Hình 17):\n$L_{dc}$ là chiều dài quy ước của thanh xiên, lấy theo Bảng 29;\nµ$_{d}$ là hệ số chiều dài tính toán của thanh xiên, lấy theo Bảng 30.**",
-      "Các thanh chịu nén và các thanh không chịu lực — $L_{ef}$": "",
-      "Các thanh chịu nén và các thanh không chịu lực — i": "",
-      "Các thanh chịu kéo — $L_{ef}$": "",
-      "Các thanh chịu kéo — i": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "CHÚ THÍCH 2: Giá trị $L_{ef}$ của các thanh ngang theo Hình 17c là dành cho các thanh thép góc cạnh đều.",
-    "fn_2": "CHÚ THÍCH 3: Trong ngoặc đơn là các giá trị $L_{ef}$ và i ngoài mặt phẳng (so với mặt kết cấu) cho các thanh xiên.",
-    "fn_3": "CHÚ THÍCH 2: Giá trị $L_{ef}$ của các thanh ngang theo Hình 17c là dành cho các thanh thép góc cạnh đều.",
-    "fn_4": "CHÚ THÍCH 3: Trong ngoặc đơn là các giá trị $L_{ef}$ và i ngoài mặt phẳng (so với mặt kết cấu) cho các thanh xiên.",
-    "fn_5": "CHÚ THÍCH 2: Giá trị $L_{ef}$ của các thanh ngang theo Hình 17c là dành cho các thanh thép góc cạnh đều.",
-    "fn_6": "CHÚ THÍCH 3: Trong ngoặc đơn là các giá trị $L_{ef}$ và i ngoài mặt phẳng (so với mặt kết cấu) cho các thanh xiên.",
-    "fn_7": "CHÚ THÍCH 2: Giá trị $L_{ef}$ của các thanh ngang theo Hình 17c là dành cho các thanh thép góc cạnh đều.",
-    "fn_8": "CHÚ THÍCH 3: Trong ngoặc đơn là các giá trị $L_{ef}$ và i ngoài mặt phẳng (so với mặt kết cấu) cho các thanh xiên.",
-    "fn_9": "CHÚ THÍCH 2: Giá trị $L_{ef}$ của các thanh ngang theo Hình 17c là dành cho các thanh thép góc cạnh đều.",
-    "fn_10": "CHÚ THÍCH 3: Trong ngoặc đơn là các giá trị $L_{ef}$ và i ngoài mặt phẳng (so với mặt kết cấu) cho các thanh xiên.",
-    "fn_11": "**CHÚ THÍCH:** Các thanh xiên theo Hình 17a, e phải được liên kết với nhau tại các giao điểm của chúng."
-  }
+  "footnotes": [
+    "Các ký hiệu trong Bảng 28 (Hình 17):\n$L_{dc}$ là chiều dài quy ước của thanh xiên, lấy theo Bảng 29;\nµ$_{d}$ là hệ số chiều dài tính toán của thanh xiên, lấy theo Bảng 30."
+  ]
 }

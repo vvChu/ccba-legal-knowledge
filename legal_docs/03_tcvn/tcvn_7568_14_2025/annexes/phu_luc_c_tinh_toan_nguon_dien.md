@@ -10,19 +10,19 @@
 <a id="muc-c-1-1"></a>
 ### C.1.1  Yêu cầu về dung lượng của ắc quy nên được xác định như sau.
 
-a) \- Xác định dòng điện ở tải trọng tĩnh, IQ. Khi tải trọng có thể thay đổi, phải sử dụng dòng
+a) Xác định dòng điện ở tải trọng tĩnh, IQ. Khi tải trọng có thể thay đổi, phải sử dụng dòng
 
 điện trung bình trong trường hợp xảy ra sự cố trong bất cứ khoảng thời gian 24 h.
 
-b) \- Xác định dòng điện ở phụ tải toàn tải, IA.
+b) Xác định dòng điện ở phụ tải toàn tải, IA.
 
-c) \- Xác định hệ số giảm dung lượng Fe của ắc quy khi được phóng điện ở IA, có tính đến điện
+c) Xác định hệ số giảm dung lượng Fe của ắc quy khi được phóng điện ở IA, có tính đến điện
 
 áp làm việc nhỏ nhất của hệ thống báo cháy.
 
 **CHÚ THÍCH:** Hệ số giảm dung lượng điển hình là 2.
 
-d) \- Dung lượng của ắc quy có mức phóng điện 20 h, C20 ở 15 °C đến 30 °C phải được xác
+d) Dung lượng của ắc quy có mức phóng điện 20 h, C20 ở 15 °C đến 30 °C phải được xác
 
 định theo công thức (C.1).
 

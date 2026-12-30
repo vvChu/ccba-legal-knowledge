@@ -87,7 +87,6 @@ Hợp lực của các tải trọng hướng vuông góc với mặt phẳng b�
 
 **F.2.4**  Hệ số khí động áp lực $c_e$ cho từng vùng lấy theo Bảng F.2.
 
-**CHÚ THÍCH: Hệ số khí động áp lực $c_e$ cho tường chắn mái được xác định theo F.1.1.**
 
 <a id="hinh-f_3"></a>
 
@@ -96,6 +95,8 @@ Hợp lực của các tải trọng hướng vuông góc với mặt phẳng b�
 ![Hình F.3](../figures/images/hinh_f_3.png)
 
 </p>
+
+**CHÚ THÍCH: Hệ số khí động áp lực $c_e$ cho tường chắn mái được xác định theo F.1.1.**
 
 <p align="center"><em>a) Có tường chắn mái &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b) Có cạnh bo tròn hoặc cạnh vát góc</em></p>
 
@@ -663,9 +664,7 @@ Khi zg < d/2, hệ số $c_x$ cần được tăng lên 1,6 lần.
 **F.14.4**  Số Reynold $Re$ được xác định theo công thức:
 
 <a id="formula-f_1"></a>
-$$
-Re = \frac{V(z_e)_{3600\text{s}, 50} \cdot d}{\nu} \tag{F.1}
-$$
+$$\text{Re} = \frac{d \cdot V(z_e)_{3\,600\text{s},50}}{\nu} \qquad (F.1)$$
 <!-- formula_id: "F_TCVN2737_SO_REYNOLD_F1" -->
 
 trong đó:
@@ -677,9 +676,7 @@ trong đó:
 &nbsp;&nbsp;&nbsp;&nbsp;\- $V(z_e)_{3600\text{s}, 50}$ là vận tốc gió trung bình trong khoảng thời gian $3\,600\text{ s}$ ứng với chu kỳ lặp 50 năm, tại độ cao tương đương $z_e$, tính theo công thức:
 
 <a id="formula-f_2"></a>
-$$
-V(z_e)_{3600\text{s}, 50} = 0{,}68 \cdot V_{3\text{s}, 50} \cdot \left(\frac{z_e}{10}\right)^{\bar{\alpha}} \tag{F.2}
-$$
+$$V(z_e)_{3\,600\text{s},50} = \bar{b} \left(\frac{z_e}{10}\right)^{\bar{\alpha}} V_{3\text{s},50} \qquad (F.2)$$
 <!-- formula_id: "F_TCVN2737_VAN_TOC_GIO_F2" -->
 
 với:
@@ -699,9 +696,7 @@ với:
 **F.15.1**  Hệ số khí động áp lực ngoài $c_{e1}$ (xem [Hình F.18](#hinh-f_18)) được xác định theo công thức:
 
 <a id="formula-f_3"></a>
-$$
-c_{e1} = k_{\lambda 1} c_\beta \tag{F.3}
-$$
+$$c_{e1} = k_{\lambda 1} c_\beta \qquad (F.3)$$
 <!-- formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F3" -->
 
 trong đó:
@@ -765,9 +760,7 @@ Sự phân bố hệ số $c_\beta$ trên bề mặt trụ tròn khi $\delta = \
 **F.15.3**  Hệ số khí động cản chính diện $c_x$ được xác định theo công thức:
 
 <a id="formula-f_4"></a>
-$$
-c_x = k_\lambda c_{x\infty} \tag{F.4}
-$$
+$$c_x = k_\lambda c_{x\infty} \qquad (F.4)$$
 <!-- formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F4" -->
 
 trong đó:
@@ -795,9 +788,7 @@ trong đó:
 **F.15.5**  Hệ số khí động cản chính diện $c_{x\beta}$ của các cấu kiện nằm nghiêng ([Hình F.21](#hinh-f_21)) được xác định theo công thức:
 
 <a id="formula-f_5"></a>
-$$
-c_{x\beta} = c_x \sin^2 \beta \tag{F.5}
-$$
+$$c_{x\beta} = c_x \sin^2 \beta \qquad (F.5)$$
 <!-- formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F5" -->
 
 trong đó:
@@ -837,9 +828,7 @@ trong đó:
 **F.16.1**  Hệ số khí động cản chính diện $c_x$ của công trình hình lăng trụ được xác định theo công thức:
 
 <a id="formula-f_6"></a>
-$$
-c_x = k_\lambda c_{x\infty} \tag{F.6}
-$$
+$$c_x = k_\lambda c_{x\infty} \qquad (F.6)$$
 <!-- formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F6" -->
 
 trong đó:
@@ -862,12 +851,12 @@ trong đó:
 
 **Bảng F.12 — Hệ số $c_{x\infty}$ cho tiết diện $n$ góc và các cấu kiện kết cấu (dạng định hình)**
 
-| Sơ đồ tiết diện và hướng gió | $\theta$ ($^\circ$) | $n$ (số cạnh) | $c_{x\infty}$ khi $Re > 4 \cdot 10^5$ |
-| :---: | :---: | :---: | :---: |
-| Đa giác đều<br><img src="../figures/images/bang_f_12_so_do.png" width="90" alt="Sơ đồ tiết diện đa giác đều"> | Bất kỳ | 5 | 1,8 |
-| Đa giác đều | Bất kỳ | từ 6 đến 8 | 1,5 |
-| Đa giác đều | Bất kỳ | 10 | 1,2 |
-| Đa giác đều | Bất kỳ | 12 | 1,0 |
+| Sơ đồ tiết diện và hướng gió | θ,° | n (số cạnh) | c<sub>x∞</sub> khi Re > 4.10<sup>5</sup> |
+| :--- | :--- | :--- | :--- |
+| Đa giác đều<br>![Sơ đồ](../figures/images/tbl_f_12_803ecdd0e8.png) | Bất kỳ | 5 | 1,8 |
+| ↳ | Bất kỳ | từ 6 đến 8 | 1,5 |
+| ↳ | Bất kỳ | 10 | 1,2 |
+| ↳ | Bất kỳ | 12 | 1,0 |
 
 <a id="muc-f-16-2"></a>
 
@@ -894,9 +883,7 @@ trong đó:
 Hệ số khí động $c_x$ của kết cấu rỗng phẳng đứng độc lập ([Hình F.23](#hinh-f_23)) được xác định theo công thức:
 
 <a id="formula-f_7"></a>
-$$
-c_x = \frac{\sum c_{xi} A_i}{A_c} \tag{F.7}
-$$
+$$c_x = \frac{\sum c_{xi} A_i}{A_c} \qquad (F.7)$$
 <!-- formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F7" -->
 
 trong đó:
@@ -959,9 +946,7 @@ trong đó:
 Hệ số khí động $c_t$ của tháp rỗng và giàn không gian ([Hình F.25](#hinh-f_25)) được xác định theo công thức:
 
 <a id="formula-f_8"></a>
-$$
-c_t = c_x (1 + \eta) k_1 \tag{F.8}
-$$
+$$c_t = c_x (1 + \eta) k_1 \qquad (F.8)$$
 <!-- formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F8" -->
 
 trong đó:
@@ -986,11 +971,11 @@ trong đó:
 
 **Bảng F.14 — Hệ số $k_1$**
 
-| Dạng đường bao tiết diện ngang và hướng gió | Giá trị $k_1$ |
-| :---: | :---: |
-| Tháp/giàn tiết diện vuông — Hướng gió vuông góc mặt bên<br><img src="../figures/images/bang_f_14_h1.png" width="90" alt="Tiết diện vuông hướng gió vuông góc"> | 1,0 |
-| Tháp/giàn tiết diện tam giác đều — Hướng gió bất kỳ<br><img src="../figures/images/bang_f_14_h2.png" width="90" alt="Tiết diện tam giác đều hướng gió bất kỳ"> | 0,9 |
-| Tháp/giàn tiết diện vuông — Hướng gió theo đường chéo góc<br><img src="../figures/images/bang_f_14_h3.png" width="90" alt="Tiết diện vuông hướng gió chéo góc"> | 1,2 |
+| Dạng đường bao tiết diện ngang và hướng gió | Giá trị k<sub>1</sub> |
+| :--- | :--- |
+| ![Sơ đồ](../figures/images/tbl_f_14_a998d29146.png) | 1,0 |
+| ![Sơ đồ](../figures/images/tbl_f_14_a15a2d1cf0.png) | 0,9 |
+| ![Sơ đồ](../figures/images/tbl_f_14_916995b346.png) | 1,2 |
 
 <a id="muc-f-17-5"></a>
 
@@ -999,9 +984,7 @@ trong đó:
 Hệ số đặc của kết cấu $\varphi$ được xác định theo công thức:
 
 <a id="formula-f_9"></a>
-$$
-\varphi = \frac{\sum A_i}{A_c} \tag{F.9}
-$$
+$$\varphi = \frac{\sum A_i}{A_c} = \frac{A}{A_c} \qquad (F.9)$$
 <!-- formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F9" -->
 
 trong đó:
@@ -1038,9 +1021,9 @@ Giá trị hệ số $k_\lambda$ phụ thuộc vào độ mảnh hiệu dụng $
 
 **Bảng F.15 — Độ mảnh hiệu dụng $\lambda_e$**
 
-| $\lambda_e = \lambda / 2$ | $\lambda_e = \lambda$ | $\lambda_e = 2\lambda$ | $\lambda_e = \infty$ |
-| :---: | :---: | :---: | :---: |
-| <img src="../figures/images/bang_f_15_h1.png" width="130" alt="Công trình tự do 2 đầu"><br>*(Công trình tự do 2 đầu hoặc hở 2 đầu dòng khí)* | <img src="../figures/images/bang_f_15_h2.png" width="130" alt="Một đầu tự do, một đầu tựa sát mặt đất"><br>*(Một đầu tự do, một đầu tựa sát mặt đất hoặc mặt phẳng ngăn)* | <img src="../figures/images/bang_f_15_h3.png" width="130" alt="Hai đầu tựa sát mặt đất"><br>*(Hai đầu tựa sát mặt đất hoặc hai mặt phẳng ngăn)* | <img src="../figures/images/bang_f_15_h4.png" width="130" alt="Công trình dài vô hạn"><br>*(Công trình dài vô hạn hoặc liên tục)* |
+| λ<sub>e</sub>= λ/2 | λ<sub>e</sub>= λ | λ<sub>e</sub>= 2λ | λ<sub>e</sub>= ∞ |
+| :--- | :--- | :--- | :--- |
+| Công trình tự do 2 đầu (hoặc hở 2 đầu dòng khí) | ![Sơ đồ](../figures/images/tbl_f_15_9960a7fd4e.png) |  |  |
 
 **Các ký hiệu trong Bảng F.15:**  
 $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió; $\lambda = L/b$.

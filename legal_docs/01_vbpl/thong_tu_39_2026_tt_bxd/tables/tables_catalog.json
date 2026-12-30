@@ -2,16 +2,16 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_39_2026_tt_bxd",
-  "total_tables": 7,
+  "total_tables": 5,
   "tables": [
     {
-      "table_id": "bang_01",
-      "file_stem": "bang_01",
-      "table_number": "01",
+      "table_id": "bang_pl_i",
+      "file_stem": "bang_pl_i",
+      "table_number": "pl_i",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 01 (PHỤ LỤC I)",
-      "title_source": "section_context",
+      "title": "Phụ lục I — DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN (Ban hành kèm theo Thông tư số 39/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)",
+      "title_source": "caption",
       "rows_count": 122,
       "columns_count": 4,
       "headers": [
@@ -20,17 +20,13 @@
         "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
         "Ghi chú"
       ],
-      "csv_path": "tables/csv/bang_01.csv",
-      "json_path": "tables/json/bang_01.json",
+      "csv_path": "tables/csv/bang_pl_i.csv",
+      "json_path": "tables/json/bang_pl_i.json",
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": [
-        "dieu-3-khoan-4",
-        "dieu-3-khoan-5",
-        "dieu-6-khoan-1"
-      ]
+      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_02",
@@ -54,7 +50,8 @@
       "pdf_page_end": null,
       "referenced_by_clauses": [
         "dieu-3-khoan-4",
-        "dieu-6-khoan-1"
+        "dieu-6-khoan-1",
+        "phu-luc-ii"
       ]
     },
     {
@@ -126,50 +123,6 @@
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_06",
-      "file_stem": "bang_06",
-      "table_number": "06",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 06 (PHỤ LỤC IV)",
-      "title_source": "section_context",
-      "rows_count": 3,
-      "columns_count": 2,
-      "headers": [
-        "Mẫu số 01",
-        "Phiếu đề nghị đăng tải thông tin"
-      ],
-      "csv_path": "tables/csv/bang_06.csv",
-      "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_07",
-      "file_stem": "bang_07",
-      "table_number": "07",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 07 (PHỤ LỤC V)",
-      "title_source": "section_context",
-      "rows_count": 2,
-      "columns_count": 2,
-      "headers": [
-        "Mẫu số 01",
-        "Văn bản điện tử đề nghị cung cấp thông tin"
-      ],
-      "csv_path": "tables/csv/bang_07.csv",
-      "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": null,

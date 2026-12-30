@@ -14,18 +14,98 @@
     {
       "_row_id": 1,
       "Kiểu đồng hồ đo nước": "Cánh quạt",
-      "Cỡ đồng hồ": "15\n20\n25\n32\n40\n50",
-      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "1\n1,6\n2,5\n4\n6,3\n10",
-      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "6\n10\n14\n20\n40\n60",
-      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "0,04\n0,06\n0,08\n0,105\n0,170\n0,220"
+      "Cỡ đồng hồ": "15",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "1",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "6",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "0,04"
     },
     {
       "_row_id": 2,
+      "Kiểu đồng hồ đo nước": "Cánh quạt",
+      "Cỡ đồng hồ": "20",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "1,6",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "10",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "0,06"
+    },
+    {
+      "_row_id": 3,
+      "Kiểu đồng hồ đo nước": "Cánh quạt",
+      "Cỡ đồng hồ": "25",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "2,5",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "14",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "0,08"
+    },
+    {
+      "_row_id": 4,
+      "Kiểu đồng hồ đo nước": "Cánh quạt",
+      "Cỡ đồng hồ": "32",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "4",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "20",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "0,105"
+    },
+    {
+      "_row_id": 5,
+      "Kiểu đồng hồ đo nước": "Cánh quạt",
+      "Cỡ đồng hồ": "40",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "6,3",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "40",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "0,170"
+    },
+    {
+      "_row_id": 6,
+      "Kiểu đồng hồ đo nước": "Cánh quạt",
+      "Cỡ đồng hồ": "50",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "10",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "60",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "0,220"
+    },
+    {
+      "_row_id": 7,
       "Kiểu đồng hồ đo nước": "Tuốc bin",
-      "Cỡ đồng hồ": "50\n80\n100\n150\n200\n250",
-      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "15\n45\n75\n160\n165\n410",
-      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "140\n500\n880\n2000\n3400\n5200",
-      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "3\n6\n8\n10\n18\n50"
+      "Cỡ đồng hồ": "50",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "15",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "140",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "3"
+    },
+    {
+      "_row_id": 8,
+      "Kiểu đồng hồ đo nước": "Tuốc bin",
+      "Cỡ đồng hồ": "80",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "45",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "500",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "6"
+    },
+    {
+      "_row_id": 9,
+      "Kiểu đồng hồ đo nước": "Tuốc bin",
+      "Cỡ đồng hồ": "100",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "75",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "880",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "8"
+    },
+    {
+      "_row_id": 10,
+      "Kiểu đồng hồ đo nước": "Tuốc bin",
+      "Cỡ đồng hồ": "150",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "160",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "2000",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "10"
+    },
+    {
+      "_row_id": 11,
+      "Kiểu đồng hồ đo nước": "Tuốc bin",
+      "Cỡ đồng hồ": "200",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "165",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "3400",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "18"
+    },
+    {
+      "_row_id": 12,
+      "Kiểu đồng hồ đo nước": "Tuốc bin",
+      "Cỡ đồng hồ": "250",
+      "Lưu lượng danh nghĩa ($m^{3}$/ngày)": "410",
+      "Lưu lượng cho phép — Lưu lượng lớn nhất/ngày ($m^{3}$/ngày)": "5200",
+      "Lưu lượng cho phép — Giới hạn dưới ($m^{3}$/h)": "50"
     }
   ],
   "footnotes": []

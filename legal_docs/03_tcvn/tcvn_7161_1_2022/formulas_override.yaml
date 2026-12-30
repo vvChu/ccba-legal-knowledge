@@ -1,0 +1,165 @@
+# Verified Ground-Truth Formula & Media Overrides for TCVN 7161-1:2022 (OKF v2.5)
+"b11bc2b9":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_B_1"
+  sha256: "b11bc2b9784c26409d6287641fa5cdfef14b9e817835ef3745838b1e284b91aa"
+  latex: 'c_E = 100 \left(1 - \frac{c_O}{c_S}\right)'
+"b9cc7a4c":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_B_3"
+  sha256: "b9cc7a4cb54e9e1df4bf492b5295e4b4240eee682044a1df633eed8392fc6ce1"
+  latex: 'c_E = 100 \frac{q_{ext}}{q_{air} - q_{ext}}'
+"e315703a":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_C_1"
+  sha256: "e315703aa161d7e4ade1b44120664c12fed8ad05681040ffe08e2aa20fb04c38"
+  latex: 'Q = \left(\frac{C}{100 - C}\right) \frac{V}{v}'
+"c2e17816":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_C_2"
+  sha256: "c2e17816091a59576d5cce18befe33b0ffd45b9834b4003b2842813d2ecd485f"
+  latex: 'Q = \frac{V}{v} \ln\left(\frac{100}{100 - C}\right)'
+"09ed33fb":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_C_4"
+  sha256: "09ed33fbce98cfe95120fec49c49a7788faa42fd31bb3013ac00a494e121a18a"
+  latex: 'C_E = 100 \frac{x}{1 + x}'
+"6077d726":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_C_5"
+  sha256: "6077d7265986027f97c62327eb2c7176038cb5abe804488e1507824f75386713"
+  latex: 'C_E = 100 \frac{e^x - 1}{e^x}'
+"85af8eea":
+  formula_id: "F_TCVN_7161_1_2022_INLINE_X"
+  sha256: "85af8eea6edf1485c55626e1d26a6e762e07e021374b66c8c1d66b8700b18b96"
+  latex: 'x = \frac{Q}{\rho \cdot V}'
+"4a1c0ae8":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_C_6"
+  sha256: "4a1c0ae8cdd05776c2d3b81ee166913273ee590140b1786ff1e478970eb70cee"
+  latex: 'C_E = 100 \left(1 - \frac{C_0}{C_{start}}\right)'
+"35d220ef":
+  formula_id: "F_TCVN_7161_1_2022_DIAG_17"
+  sha256: "35d220ef4199144ba96cdffbc054cb502955e5d1d9df3d1314c431edccff4231"
+  latex: "DIAGRAM:word/media/image17.png"
+"4fe1d7db":
+  formula_id: "F_TCVN_7161_1_2022_DIAG_19"
+  sha256: "4fe1d7dbc5df65cbf06f91c607ad3949577db662a677b9835172abe7ad850896"
+  latex: "DIAGRAM:word/media/image19.png"
+"f0af4308":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_3"
+  sha256: "f0af4308cc5aec6e54784c0885885dcae295f8cd48739d9021a78cc2d491a69d"
+  latex: 'Q = \left(\frac{C}{100 - C}\right) \frac{V}{v}'
+"4e35b2d7":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_4"
+  sha256: "4e35b2d7698367896f31feaf337d2c3a7bb1c2cbff80f426a6c0b4eca120ae34"
+  latex: 'Q = \frac{V}{v} \ln\left(\frac{100}{100 - C}\right)'
+"165d8de3":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_2"
+  sha256: "165d8de34047b88e2528eaa1090057a2fb7d033764e5db028e8dee60a8841310"
+  latex: 'k_1 = k_o \left(\frac{P_c (T_e + 273)}{P_t (T_c + 273)}\right)^{1/2} \left(\frac{T_o + 273}{T_e + 273}\right) \left(\frac{P_t (20 + 273)}{1,013 (T_o + 273)}\right)^n'
+"00118256":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_3"
+  sha256: "001182562ab13dbf72cf3a2b835e6dd3361010c1f2219bf3edb7e8d0df52089c"
+  latex: 'k_1 = k_o \left(\frac{P_c (T_o + 273)}{P_t (T_c + 273)}\right)^{1/2} \left(\frac{T_e + 273}{T_o + 273}\right) \left(\frac{P_t (20 + 273)}{1,013 (T_e + 273)}\right)^n'
+"7a8bd0ac":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_4"
+  sha256: "7a8bd0ac7572fa7c45ac841f6dcb043348e270b6b8130e6024a04dd8679271f8"
+  latex: '\rho_{mi} = \rho_e \frac{c_i}{100} + \rho_a \frac{100 - c_i}{100}'
+"ddcd1fc7":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_5"
+  sha256: "ddcd1fc7bfbf31c778fd1a5804e47dfe8560667eb41ccf7fe1b5ae9bf45298b4"
+  latex: '\rho_{mi} = \rho_e \frac{c_{\min}}{100} + \rho_a \frac{100 - c_{\min}}{100}'
+"788c7a71":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_6"
+  sha256: "788c7a712c1e6888d734053fb6bc24b33d17c0c8e5d671fe779b600367f83594"
+  latex: 'P_{mi} = g_n H_o |\rho_{mi} - \rho_a|'
+"e5760ffb":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_7"
+  sha256: "e5760ffbb9635f4844d2bbdc8e993d8d6d331f2a04cad2539ac9331cf01e8ab5"
+  latex: 'H_e = H + I_t \left(\frac{c_{\min}}{c_i} - I_p\right)'
+"682a108a":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_8"
+  sha256: "682a108a5951fcae5ecfa772f98d91f4e96418ebb54283cdb9ea7381923a263c"
+  latex: 'H_e = H_o - (H_o - H) \frac{I_p \cdot c_i}{c_{\min}}'
+"8bc37989":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_9"
+  sha256: "8bc37989f9bda6ff075788724c2b59f59b4483435082ebe4bca02a42f6f95600"
+  latex: 'P_{mf} = g_n H_e |\rho_{mi} - \rho_a|'
+"0a16abc2":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_10"
+  sha256: "0a16abc2efd458271bf66d9116806ecd41ef1da1e5279f909effee1be5d3829d"
+  latex: 'P_{mf} = g_n H_e |\rho_{mf} - \rho_a|'
+"91a4b781":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_11"
+  sha256: "91a4b781ce1a161a154b2c7e65802fe8c58ab2379762314a567009f4de291040"
+  latex: 'n = \frac{\ln Q_{lm} - \ln Q_{lm/2}}{\ln 2}'
+"a602e453":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_12"
+  sha256: "a602e453397589696cfa7f6231bd5837c359d117c4b91ec9120c9794c6a5110c"
+  latex: 'k_1 = \exp\left[\frac{(\ln Q_{lm/2})(\ln P_{mi} - \ln Q_{lm})(\ln P_{mi} - \ln 2)}{\ln 2}\right]'
+"1c8d7e5e":
+  formula_id: "F_TCVN_7161_1_2022_INLINE_ELA"
+  sha256: "1c8d7e5e20aa14f181382d972da03aebc35ef4fa15c0afa5007511dcf9273a10"
+  latex: '\frac{\text{ELA} + \text{diện tích lỗ hở rò rỉ}}{\text{ELA}}'
+"efb25974":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_13"
+  sha256: "efb2597490c11e3732643b76220b382fd31b70795073d24afec18d4229f9d8a3"
+  latex: 'k_2 = k_1 \left(\frac{\rho_a}{2}\right)^n'
+"6ce40005":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_14"
+  sha256: "6ce40005a078960946fe696b28ace164ea7c40c2d595eb768c6f1670720e0263"
+  latex: 'k_3 = \frac{2 g_n |\rho_{mi} - \rho_a|}{\rho_{mi} + \rho_a \left(\frac{F}{1 - F}\right)^{1/n}}'
+"b56ac376":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_15"
+  sha256: "b56ac376cd0406c4f6197dde397505003f3479c8a72009a2b4784dd3788f7422"
+  latex: 'k_4 = \frac{2 P_{bh}}{\rho_{mi} + \rho_a \left(\frac{F}{1 - F}\right)^{1/n}}'
+"7c0f60f7":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_16"
+  sha256: "7c0f60f79a8cc299adb385f7d6bd9ff24dafb4bac770055018faa8e8b8b282a5"
+  latex: 't = \frac{V}{H_o} \left(\frac{(k_3 H_o + k_4)^{1-n} - (k_3 H_e + k_4)^{1-n}}{(1 - n) k_2 F k_3}\right)'
+"a469fea8":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_17"
+  sha256: "a469fea8f5214540b0b32151a353a8da35aa766ae6a59335d61dc66e0e4acf9f"
+  latex: 't = \frac{V}{F k_2} \int_{\rho_{mf}}^{\rho_{mi}} \left(\frac{2 g_n H_o (\rho_m - \rho_a)^{(n+1)/2} + 2 P_{bh} (\rho_m - \rho_a)^{1/n}}{\rho_m + \rho_a \left(\frac{F}{1 - F}\right)^{1/n}}\right)^{-n} d\rho_m'
+"8c52611b":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_18"
+  sha256: "8c52611b77110eca0ee34824fdb5b89f03c300a6d4da50712563740066c34506"
+  latex: 't = \frac{V}{(1 - F) k_2} \int_{\rho_{mi}}^{\rho_{mf}} \left(\frac{2 g_n H_o (\rho_a - \rho_m)^{1/n} + 2 P_{bh} (\rho_a - \rho_m)^{1/n}}{\rho_m + \rho_a \left(\frac{1 - F}{F}\right)^{1/n}}\right)^{-n} d\rho_m'
+"352f3788":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_19"
+  sha256: "352f3788643a58b32253b51662ccbf43a4de9f8213f6dbb63255ed7b14711ed5"
+  latex: 't = \frac{100}{c_1} \int_{V_{ei}}^{V_{ef}} \frac{1}{Q} dV_e'
+"b0b3a4e9":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_20"
+  sha256: "b0b3a4e93ee5e68fc5c18e3258cc95fd2cfc258f33bd198f540256db72ececea"
+  latex: 'V_e = \int_0^{H_o} \frac{a c}{100} dh'
+"2848bdb2":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_21"
+  sha256: "2848bdb21a6c8afe2f95042562545dc69cb4afb2ac6dc277e122c98af005c227"
+  latex: 'dV_e = \frac{a c}{100} dh'
+"69f7abcd":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_22"
+  sha256: "69f7abcdf7751c091d4b0c09ba196321b11208dcbd8a58108cf4a93c786d814c"
+  latex: 'P_m = g_n |\rho_e - \rho_a| \int_0^{H_o} \frac{c}{100} dh'
+"1bd61e9b":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_23"
+  sha256: "1bd61e9be7e71f579d03471463b8b7ee3378c5d633ee3f93f6905cb996c174c5"
+  latex: 'Q = (1 - F) k_2 \left(\frac{2 P_m + 2 P_{bh}}{\rho_{mi} + \rho_a \left(\frac{1 - F}{F}\right)^{1/n}}\right)'
+"ecfc4ca7":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_24"
+  sha256: "ecfc4ca7b11b70265746b1dcb04243fecedbe2cc3f0b0d5ea01d30568e1b3995"
+  latex: 't = 100 \left(\frac{V_{ei} - V_{ef}}{c_i Q}\right)'
+"62cae47e":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_25"
+  sha256: "62cae47e600b91b66d117e1aaff8357fee41f469cb3895968d79d0b342dae91d"
+  latex: 'A_e = Q_{ref} \left(\frac{\rho_a}{2 P}\right)^{1/2} = k_1 P_{ref}^{n - 0,5} \left(\frac{\rho_a}{2}\right)^{1/2}'
+"fc5f2c44":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_26"
+  sha256: "fc5f2c441bc80b023f63554459446a9a20377d4c4b1fc3fd0b41b9628c5c0536"
+  latex: 'A_e = 0,776 k_1 P_{ref}^{n - 0,5}'
+"c71021ab":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_27"
+  sha256: "c71021ab2e92beefe28a7ee8d85e78af8690b96178eb00bee0a241790118ba0a"
+  latex: 'ELA = \frac{A_e}{0,61}'
+"84052a2d":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_28"
+  sha256: "84052a2dfb1b4bac8fe0b6c7d90b0d14c149f324f692f57d5ce34bc07307bf4b"
+  latex: 'F = \frac{ELA_2}{ELA}'
+"5a5f1078":
+  formula_id: "F_TCVN_7161_1_2022_FORMULA_E_29"
+  sha256: "5a5f1078da6087e201e6ff8573145bf423ecad0d1a0906f82dd82389a4e62e70"
+  latex: 'F = 0,5 \frac{ELA + ELA_2 - ELA_3}{ELA}'

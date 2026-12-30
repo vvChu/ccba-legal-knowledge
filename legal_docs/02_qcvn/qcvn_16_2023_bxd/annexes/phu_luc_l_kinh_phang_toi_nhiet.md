@@ -23,6 +23,8 @@ QCVN 16:2023/BXD
 <a id="bang-bang-l"></a>
 ### Bảng L - Chiều dày danh nghĩa và sai lệch cho phép
 
+*(Đơn vị tính bằng milimet)*
+
 | Loại kính | Chiều dày danh nghĩa | Sai lệch cho phép | Loại kính | Chiều dày danh nghĩa | Sai lệch cho phép |
 | :--- | :---: | :---: | :--- | :---: | :---: |
 | Kính vân hoa tôi nhiệt * | 3 | ± 0,3 |  |  |  |

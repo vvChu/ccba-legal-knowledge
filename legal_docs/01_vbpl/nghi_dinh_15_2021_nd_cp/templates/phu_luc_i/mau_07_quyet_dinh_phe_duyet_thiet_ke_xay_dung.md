@@ -1,28 +1,34 @@
-# Phụ lục I — Mẫu số 07: QUYẾT ĐỊNH Phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở (CƠ QUAN PHÊ DUYỆT)
-
-> [!NOTE]
-> **Văn bản ban hành:** 15/2021/NĐ-CP
-> **Biểu mẫu:** Mẫu số 07 thuộc Phụ lục I
+---
+title: "Mẫu số 07 - Quyết định phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở"
+document: "15/2021/NĐ-CP"
+appendix: "Phụ lục I"
+form_number: "Mẫu số 07"
+type: form_template
 ---
 
-__Mẫu số 07__
+# Phụ lục I — Mẫu số 07: Quyết định phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở
+*(Kèm theo 15/2021/NĐ-CP)*
 
-__CƠ QUAN PHÊ DUYỆT  
---------__
+---
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc   
----------------__
+**Mẫu số 07**
+
+**CƠ QUAN PHÊ DUYỆT
+--------**
+
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc 
+---------------**
 
 Số:............
 
 *........., ngày... tháng... năm......*
 
-__QUYẾT ĐỊNH__
+**QUYẾT ĐỊNH**
 
-__Phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở__
+**Phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở**
 
-__(CƠ QUAN PHÊ DUYỆT)__
+**(CƠ QUAN PHÊ DUYỆT)**
 
 *Căn cứ Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14, Luật số 35/2018/QH14, Luật số 40/2019/QH14 và Luật số 62/2020/QH14;*
 
@@ -34,11 +40,11 @@ __(CƠ QUAN PHÊ DUYỆT)__
 
 *Theo đề nghị của.... tại Tờ trình số... ngày... tháng... năm... và Thông báo kết quả thẩm định số... ngày... tháng... năm... của...*
 
-__QUYẾT ĐỊNH:__
+**QUYẾT ĐỊNH:**
 
-__Điều 1.__ Phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở (tên công trình) với các nội dung chủ yếu như sau:
+**Điều 1.** Phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở (tên công trình) với các nội dung chủ yếu như sau:
 
-__    __1. Người phê duyệt:
+1. Người phê duyệt:
 
 2. Tên công trình hoặc bộ phận công trình:
 
@@ -64,14 +70,14 @@ __    __1. Người phê duyệt:
 
 13. Các nội dung khác (nếu có).
 
-__Điều 2.__ Tổ chức thực hiện.
+**Điều 2.** Tổ chức thực hiện.
 
-__Điều 3.__ Tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành quyết định.
+**Điều 3.** Tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành quyết định.
 
- __*Nơi nhận:  
-*__- Như Điều 3;  
-- Các cơ quan có liên quan;  
+***Nơi nhận:
+***- Như Điều 3;
+- Các cơ quan có liên quan;
 - Lưu:...
 
-__CƠ QUAN PHÊ DUYỆT  
-__*(Ký, ghi rõ họ tên, chức vụ và đóng dấu)*
+**CƠ QUAN PHÊ DUYỆT
+***(Ký, ghi rõ họ tên, chức vụ và đóng dấu)*

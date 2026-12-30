@@ -44,16 +44,9 @@
       "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — chịu kéo": "$L_{d}$",
       "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — không chịu lực": "$L_{d}$",
       "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — chịu nén": "$L_{d}$"
-    },
-    {
-      "_row_id": 6,
-      "Kết cấu nút giao các thanh xiên của hệ thanh bụng": "**Các ký hiệu trong Bảng 29 (Hình 17):\nn = $I_{m,min}$ $L_{d}$, ($I_{d,min}$ $L_{m}$), trong đó $I_{m,min}$ và $I_{d,min}$ là các mô men quán tính nhỏ nhất của tiết diện thanh cánh và thanh xiên tương ứng.**",
-      "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — chịu kéo": "",
-      "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — không chịu lực": "",
-      "Giá trị $L_{dc}$ của thanh xiên khi thanh giao với thanh đang xét — chịu nén": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Khi n < 1 và n > 3 thì trong các công thức của bảng này lấy n = 1 và n = 3 tương ứng."
-  }
+  "footnotes": [
+    "Các ký hiệu trong Bảng 29 (Hình 17):\nn = $I_{m,min}$ $L_{d}$, ($I_{d,min}$ $L_{m}$), trong đó $I_{m,min}$ và $I_{d,min}$ là các mô men quán tính nhỏ nhất của tiết diện thanh cánh và thanh xiên tương ứng."
+  ]
 }

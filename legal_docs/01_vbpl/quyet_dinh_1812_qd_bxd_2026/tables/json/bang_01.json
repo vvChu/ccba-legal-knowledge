@@ -1,6 +1,9 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xây dựng, Giám đốc Trung tâm Công ng)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
   "rows_count": 176,
   "columns_count": 9,
   "headers": [
@@ -45,8 +48,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4,5",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: 1- Quy hoạch đô thị 2- Quy hoạch nông thôn 3- Quy hoạch khu chức năng 4- Quy hoạch HTKT đối với thành phố trực thuộc TW 5- Quy hoạch không gian ngầm đối với thành phố trực thuộc TW",
-      "Ghi chú": "Danh mục: 1- Quy hoạch đô thị 2- Quy hoạch nông thôn 3- Quy hoạch khu chức năng 4- Quy hoạch HTKT đối với thành phố trực thuộc TW 5- Quy hoạch không gian ngầm đối với thành phố trực thuộc TW"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\n1- Quy hoạch đô thị\n2- Quy hoạch nông thôn\n3- Quy hoạch khu chức năng\n4- Quy hoạch HTKT đối với thành phố trực thuộc TW\n5- Quy hoạch không gian ngầm đối với thành phố trực thuộc TW",
+      "Ghi chú": "Danh mục:\n1- Quy hoạch đô thị\n2- Quy hoạch nông thôn\n3- Quy hoạch khu chức năng\n4- Quy hoạch HTKT đối với thành phố trực thuộc TW\n5- Quy hoạch không gian ngầm đối với thành phố trực thuộc TW"
     },
     {
       "TT — I": "4",
@@ -56,8 +59,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: 1- Quy hoạch chung 2- Quy hoạch phân khu 3- Quy hoạch chi tiết 4- Quy hoạch chi tiết được lập theo quy trình rút gọn (quy hoạch tổng mặt bằng)",
-      "Ghi chú": "Danh mục: 1- Quy hoạch chung 2- Quy hoạch phân khu 3- Quy hoạch chi tiết 4- Quy hoạch chi tiết được lập theo quy trình rút gọn (quy hoạch tổng mặt bằng)"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\n1- Quy hoạch chung\n2- Quy hoạch phân khu\n3- Quy hoạch chi tiết\n4- Quy hoạch chi tiết được lập theo quy trình rút gọn (quy hoạch tổng mặt bằng)",
+      "Ghi chú": "Danh mục:\n1- Quy hoạch chung\n2- Quy hoạch phân khu\n3- Quy hoạch chi tiết\n4- Quy hoạch chi tiết được lập theo quy trình rút gọn (quy hoạch tổng mặt bằng)"
     },
     {
       "TT — I": "5",
@@ -67,8 +70,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "0,1,2",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: 0- Lập lần đầu/lập mới 1- Điều chỉnh tổng thể quy hoạch 2- Điều chỉnh cục bộ quy hoạch",
-      "Ghi chú": "Danh mục: 0- Lập lần đầu/lập mới 1- Điều chỉnh tổng thể quy hoạch 2- Điều chỉnh cục bộ quy hoạch"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\n0- Lập lần đầu/lập mới\n1- Điều chỉnh tổng thể quy hoạch\n2- Điều chỉnh cục bộ quy hoạch",
+      "Ghi chú": "Danh mục:\n0- Lập lần đầu/lập mới\n1- Điều chỉnh tổng thể quy hoạch\n2- Điều chỉnh cục bộ quy hoạch"
     },
     {
       "TT — I": "6",
@@ -107,7 +110,7 @@
       "TT — I": "7",
       "Tên trường kỹ thuật — Lĩnh vực quy hoạch đô thị và nông thôn": "dienTich",
       "Tên nghiệp vụ — Lĩnh vực quy hoạch đô thị và nông thôn": "Quy mô, diện tích lập quy hoạch (theo hecta)",
-      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "Quy mô diện tích quy hoạch (Đơn vị: hecta) Giá trị nhỏ nhất: 1 Giá trị lớn nhất: 1024",
+      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "Quy mô diện tích quy hoạch (Đơn vị: hecta)\nGiá trị nhỏ nhất: 1\nGiá trị lớn nhất: 1024",
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "25.6",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Float - 25",
@@ -294,7 +297,7 @@
       "TT — I": "13",
       "Tên trường kỹ thuật — Lĩnh vực quy hoạch đô thị và nông thôn": "danSo",
       "Tên nghiệp vụ — Lĩnh vực quy hoạch đô thị và nông thôn": "Quy mô dân số dự báo",
-      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "Quy mô dân số dự báo (Đơn vị: người) Giá trị nhỏ nhất: 1 Giá trị lớn nhất: 231-1",
+      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "Quy mô dân số dự báo (Đơn vị: người)\nGiá trị nhỏ nhất: 1\nGiá trị lớn nhất: 231-1",
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "20000",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Int - 10",
@@ -375,8 +378,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "Tenfile_pdf",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Cơ sở dữ liệu số cơ bản 2- Cơ sở dữ liệu số pháp lý 3- Cơ sở dữ liệu địa lý (GIS)",
-      "Ghi chú": "1- Cơ sở dữ liệu số cơ bản 2- Cơ sở dữ liệu số pháp lý 3- Cơ sở dữ liệu địa lý (GIS)"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Cơ sở dữ liệu số cơ bản\n2- Cơ sở dữ liệu số pháp lý\n3- Cơ sở dữ liệu địa lý (GIS)",
+      "Ghi chú": "1- Cơ sở dữ liệu số cơ bản\n2- Cơ sở dữ liệu số pháp lý\n3- Cơ sở dữ liệu địa lý (GIS)"
     },
     {
       "TT — I": "21",
@@ -386,8 +389,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Chủ nhiệm lập quy hoạch; 2- Chủ trì bộ môn thiết kế; 3- Chủ nhiệm khảo sát xây dựng; 4- Chủ nhiệm thiết kế; 5- Chủ trì bộ môn thiết kế (thiết kế xây dựng); 6- Chủ nhiệm thẩm tra thiết kế; 7- Chủ trì thẩm tra các bộ môn thiết kế; 8- Giám sát trưởng của đơn vị giám sát; 9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình",
-      "Ghi chú": "1- Chủ nhiệm lập quy hoạch; 2- Chủ trì bộ môn thiết kế; 3- Chủ nhiệm khảo sát xây dựng; 4- Chủ nhiệm thiết kế; 5- Chủ trì bộ môn thiết kế (thiết kế xây dựng); 6- Chủ nhiệm thẩm tra thiết kế; 7- Chủ trì thẩm tra các bộ môn thiết kế; 8- Giám sát trưởng của đơn vị giám sát; 9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình",
+      "Ghi chú": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
     },
     {
       "TT — I": "II",
@@ -452,8 +455,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "A, B, C",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: A- Nhóm A B- Nhóm B C- Nhóm C",
-      "Ghi chú": "Danh mục: A- Nhóm A B- Nhóm B C- Nhóm C"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\nA- Nhóm A\nB- Nhóm B\nC- Nhóm C",
+      "Ghi chú": "Danh mục:\nA- Nhóm A\nB- Nhóm B\nC- Nhóm C"
     },
     {
       "TT — I": "5",
@@ -463,14 +466,14 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4,5",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: 1- Dân dụng 2- Công nghiệp 3- Hạ tầng giao thông 4- Giao thông 5- Nông nghiệp phát triển nông thôn 6- Hỗn hợp",
-      "Ghi chú": "Danh mục: 1- Dân dụng 2- Công nghiệp 3- Hạ tầng giao thông 4- Giao thông 5- Nông nghiệp phát triển nông thôn 6- Hỗn hợp"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\n1- Dân dụng\n2- Công nghiệp\n3- Hạ tầng giao thông\n4- Giao thông\n5- Nông nghiệp phát triển nông thôn\n6- Hỗn hợp",
+      "Ghi chú": "Danh mục:\n1- Dân dụng\n2- Công nghiệp\n3- Hạ tầng giao thông\n4- Giao thông\n5- Nông nghiệp phát triển nông thôn\n6- Hỗn hợp"
     },
     {
       "TT — I": "6",
       "Tên trường kỹ thuật — Lĩnh vực quy hoạch đô thị và nông thôn": "diaDiem",
       "Tên nghiệp vụ — Lĩnh vực quy hoạch đô thị và nông thôn": "Địa điểm xây dựng",
-      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "- Ghi thông tin về lô/ô đất,... trong trường hợp chỉ thẩm định đối với một hoặc một số công trình của dự án. - Điểm đầu, điểm cuối và tóm tắt hướng tuyến công trình, một số điểm khống chế đối với công trình xây dựng theo tuyến.",
+      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "- Ghi thông tin về lô/ô đất,... trong trường hợp chỉ thẩm định đối với một hoặc một số công trình của dự án.\n- Điểm đầu, điểm cuối và tóm tắt hướng tuyến công trình, một số điểm khống chế đối với công trình xây dựng theo tuyến.",
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "",
@@ -694,8 +697,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "KHAC, HONHOP",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: KHAC- Vốn khác HONHOP- Vốn hỗn hợp PPP- Vốn PPP VONDAUTUCONG- Vốn đầu tư công VONNHANUOC- Vốn nhà nước ngoài đầu tư công",
-      "Ghi chú": "Danh mục: KHAC- Vốn khác HONHOP- Vốn hỗn hợp PPP- Vốn PPP VONDAUTUCONG- Vốn đầu tư công VONNHANUOC- Vốn nhà nước ngoài đầu tư công"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\nKHAC- Vốn khác\nHONHOP- Vốn hỗn hợp\nPPP- Vốn PPP\nVONDAUTUCONG- Vốn đầu tư công\nVONNHANUOC- Vốn nhà nước ngoài đầu tư công",
+      "Ghi chú": "Danh mục:\nKHAC- Vốn khác\nHONHOP- Vốn hỗn hợp\nPPP- Vốn PPP\nVONDAUTUCONG- Vốn đầu tư công\nVONNHANUOC- Vốn nhà nước ngoài đầu tư công"
     },
     {
       "TT — I": "17",
@@ -749,8 +752,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "0,1",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "0: Không công khai 1: Công khai",
-      "Ghi chú": "0: Không công khai 1: Công khai"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "0: Không công khai\n1: Công khai",
+      "Ghi chú": "0: Không công khai\n1: Công khai"
     },
     {
       "TT — I": "20",
@@ -870,8 +873,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4,5",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Công trình dân dụng 2- Công trình công nghiệp 3- Công trình hạ tầng kỹ thuật 4- Công trình giao thông 5- Công trình nông nghiệp phát triển nông thôn\"",
-      "Ghi chú": "1- Công trình dân dụng 2- Công trình công nghiệp 3- Công trình hạ tầng kỹ thuật 4- Công trình giao thông 5- Công trình nông nghiệp phát triển nông thôn\""
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn\"",
+      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn\""
     },
     {
       "TT — I": "5",
@@ -881,8 +884,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "I, II, III, IV",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: I- Cấp I II- Cấp II III- Cấp III IV- Cấp IV DACBIET- Cấp đặc biệt",
-      "Ghi chú": "Danh mục: I- Cấp I II- Cấp II III- Cấp III IV- Cấp IV DACBIET- Cấp đặc biệt"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt",
+      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt"
     },
     {
       "TT — I": "6",
@@ -1167,8 +1170,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4,5",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Công trình dân dụng 2- Công trình công nghiệp 3- Công trình hạ tầng kỹ thuật 4- Công trình giao thông 5- Công trình nông nghiệp phát triển nông thôn",
-      "Ghi chú": "1- Công trình dân dụng 2- Công trình công nghiệp 3- Công trình hạ tầng kỹ thuật 4- Công trình giao thông 5- Công trình nông nghiệp phát triển nông thôn"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn",
+      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn"
     },
     {
       "TT — I": "5",
@@ -1178,8 +1181,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "I, II, III, IV",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: I- Cấp I II- Cấp II III- Cấp III IV- Cấp IV DACBIET - Cấp đặc biệt",
-      "Ghi chú": "Danh mục: I- Cấp I II- Cấp II III- Cấp III IV- Cấp IV DACBIET - Cấp đặc biệt"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET - Cấp đặc biệt",
+      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET - Cấp đặc biệt"
     },
     {
       "TT — I": "6",
@@ -1207,7 +1210,7 @@
       "TT — I": "6.2",
       "Tên trường kỹ thuật — Lĩnh vực quy hoạch đô thị và nông thôn": "maXa",
       "Tên nghiệp vụ — Lĩnh vực quy hoạch đô thị và nông thôn": "Phường/Xã/ Đặc khu",
-      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "Mã xã, phường, đặc khu. Mã xã, phường, đặc khu theo  danh mục quy định tại Quyết định 19/2025/QĐ- TTg",
+      "Định nghĩa nghiệp vụ (Nội hàm và phạm vi áp dụng) — Lĩnh vực quy hoạch đô thị và nông thôn": "Mã xã, phường, đặc khu. Mã xã, phường, đặc khu theo danh mục quy định tại Quyết định 19/2025/QĐ- TTg",
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "30985",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "String - 5",
@@ -1332,8 +1335,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Chủ nhiệm lập quy hoạch; 2- Chủ trì bộ môn thiết kế; 3- Chủ nhiệm khảo sát xây dựng; 4- Chủ nhiệm thiết kế; 5- Chủ trì bộ môn thiết kế (thiết kế xây dựng); 6- Chủ nhiệm thẩm tra thiết kế; 7- Chủ trì thẩm tra các bộ môn thiết kế; 8- Giám sát trưởng của đơn vị giám sát; 9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình",
-      "Ghi chú": "1- Chủ nhiệm lập quy hoạch; 2- Chủ trì bộ môn thiết kế; 3- Chủ nhiệm khảo sát xây dựng; 4- Chủ nhiệm thiết kế; 5- Chủ trì bộ môn thiết kế (thiết kế xây dựng); 6- Chủ nhiệm thẩm tra thiết kế; 7- Chủ trì thẩm tra các bộ môn thiết kế; 8- Giám sát trưởng của đơn vị giám sát; 9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình",
+      "Ghi chú": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
     },
     {
       "TT — I": "11.1",
@@ -1475,8 +1478,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4,5",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Công trình dân dụng 2- Công trình công nghiệp 3- Công trình hạ tầng kỹ thuật 4- Công trình giao thông 5- Công trình nông nghiệp phát triển nông thôn",
-      "Ghi chú": "1- Công trình dân dụng 2- Công trình công nghiệp 3- Công trình hạ tầng kỹ thuật 4- Công trình giao thông 5- Công trình nông nghiệp phát triển nông thôn"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn",
+      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn"
     },
     {
       "TT — I": "5",
@@ -1486,8 +1489,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "I, II, III, IV",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục: I- Cấp I II- Cấp II III- Cấp III IV- Cấp IV DACBIET- Cấp đặc biệt",
-      "Ghi chú": "Danh mục: I- Cấp I II- Cấp II III- Cấp III IV- Cấp IV DACBIET- Cấp đặc biệt"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt",
+      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt"
     },
     {
       "TT — I": "6",
@@ -1684,8 +1687,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Khảo sát xây dựng 2- Lập quy hoạch đô thị và nông thôn 3- Thiết kế xây dựng 4- Giám sát thi công xây dựng",
-      "Ghi chú": "1- Khảo sát xây dựng 2- Lập quy hoạch đô thị và nông thôn 3- Thiết kế xây dựng 4- Giám sát thi công xây dựng"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Khảo sát xây dựng\n2- Lập quy hoạch đô thị và nông thôn\n3- Thiết kế xây dựng\n4- Giám sát thi công xây dựng",
+      "Ghi chú": "1- Khảo sát xây dựng\n2- Lập quy hoạch đô thị và nông thôn\n3- Thiết kế xây dựng\n4- Giám sát thi công xây dựng"
     },
     {
       "TT — I": "2",
@@ -1695,8 +1698,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Hạng I 2- Hạng II 3- Hạng III",
-      "Ghi chú": "1- Hạng I 2- Hạng II 3- Hạng III"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Hạng I\n2- Hạng II\n3- Hạng III",
+      "Ghi chú": "1- Hạng I\n2- Hạng II\n3- Hạng III"
     },
     {
       "TT — I": "3",
@@ -1739,8 +1742,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "0,1,2",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "0- Chờ công bố 1- Đã công bố 2- Thu hồi",
-      "Ghi chú": "0- Chờ công bố 1- Đã công bố 2- Thu hồi"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "0- Chờ công bố\n1- Đã công bố\n2- Thu hồi",
+      "Ghi chú": "0- Chờ công bố\n1- Đã công bố\n2- Thu hồi"
     },
     {
       "TT — I": "7",
@@ -1827,8 +1830,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1, 2, 3",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Quy hoạch đô thị và nông thôn 2- Dự án đầu tư xây dựng 3- Công trình xây dựng",
-      "Ghi chú": "1- Quy hoạch đô thị và nông thôn 2- Dự án đầu tư xây dựng 3- Công trình xây dựng"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng",
+      "Ghi chú": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng"
     },
     {
       "TT — I": "H",
@@ -1926,8 +1929,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Quy hoạch đô thị và nông thôn 2- Dự án đầu tư xây dựng 3- Công trình xây dựng",
-      "Ghi chú": "1- Quy hoạch đô thị và nông thôn 2- Dự án đầu tư xây dựng 3- Công trình xây dựng"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng",
+      "Ghi chú": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng"
     },
     {
       "TT — I": "9",
@@ -1937,8 +1940,8 @@
       "Ngữ cảnh sử dụng — Lĩnh vực quy hoạch đô thị và nông thôn": "1,2,3,4,5,6",
       "Căn cứ pháp lý — Lĩnh vực quy hoạch đô thị và nông thôn": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài) — Lĩnh vực quy hoạch đô thị và nông thôn": "Object",
-      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Khảo sát xây dựng 2- Tư vấn thiết kế 3- Thẩm tra thiết kế 4- Thẩm tra an toàn GT 5- Tư vấn quản lý dự án đầu tư xây dựng 6- Thi công xây dựng công trình 7- Tư vấn giám sát thi công XDCT 8- Kiểm định công trình được cấp GPXD",
-      "Ghi chú": "1- Khảo sát xây dựng 2- Tư vấn thiết kế 3- Thẩm tra thiết kế 4- Thẩm tra an toàn GT 5- Tư vấn quản lý dự án đầu tư xây dựng 6- Thi công xây dựng công trình 7- Tư vấn giám sát thi công XDCT 8- Kiểm định công trình được cấp GPXD"
+      "Ghi chú — Lĩnh vực quy hoạch đô thị và nông thôn": "1- Khảo sát xây dựng\n2- Tư vấn thiết kế\n3- Thẩm tra thiết kế\n4- Thẩm tra an toàn GT\n5- Tư vấn quản lý dự án đầu tư xây dựng\n6- Thi công xây dựng công trình\n7- Tư vấn giám sát thi công XDCT\n8- Kiểm định công trình được cấp GPXD",
+      "Ghi chú": "1- Khảo sát xây dựng\n2- Tư vấn thiết kế\n3- Thẩm tra thiết kế\n4- Thẩm tra an toàn GT\n5- Tư vấn quản lý dự án đầu tư xây dựng\n6- Thi công xây dựng công trình\n7- Tư vấn giám sát thi công XDCT\n8- Kiểm định công trình được cấp GPXD"
     }
   ],
   "footnotes": []

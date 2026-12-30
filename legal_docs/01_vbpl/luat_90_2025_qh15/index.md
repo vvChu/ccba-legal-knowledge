@@ -38,5 +38,5 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`2` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều kiện, hồ sơ, trình tự, thủ tục cấp Giấy chứng nhận đăng ký đầu tư thực hiện theo 
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều kiện, hồ sơ, trình tự, thủ tục cấp Giấy chứng nhận đăng ký đầu tư thực hiện theo…
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (Điều 10. Quy định chuyển tiếp)

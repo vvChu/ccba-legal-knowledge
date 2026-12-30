@@ -1462,3 +1462,22 @@ k) Đối với công trình xây dựng thuộc dự án đầu tư xây dựng
 
 <a id="dieu-17-khoan-2"></a>
 **2.** Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
+
+- 📄 **[Phụ lục I - Mẫu số 01: Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng](./templates/phu_luc_i/mau_01_don_dang_ky_cap_cap_lai_giay_chung_nhan_du.md)**
+- 📄 **[Phụ lục I - Mẫu số 02: Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng](./templates/phu_luc_i/mau_02_don_dang_ky_bo_sung_sua_doi_giay_chung.md)**
+- 📄 **[Phụ lục II: GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG](./templates/phu_luc_ii_giay_chung_nhan_du_dieu_kien_hoat_dong_thi.md)**
+- 📊 **[Phụ lục III: NỘI DUNG ĐÁNH GIÁ PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG](./annexes/phu_luc_iii_noi_dung_danh_gia_phong_thi_nghiem_chuyen.md)**
+- 📊 **[Phụ lục IV: MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ](./annexes/phu_luc_iv_ma_dinh_danh_phong_thi_nghiem_chuyen_nganh.md)**
+- 📄 **[Phụ lục V: THÔNG BÁO](./templates/phu_luc_v_thong_bao.md)**
+- 📄 **[Phụ lục VI - Mẫu số 02: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng](./templates/phu_luc_vi/mau_02_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
+- 📄 **[Phụ lục VI - Mẫu số 02a: Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng](./templates/phu_luc_vi/mau_02a_thong_bao_ket_qua_tham_dinh_bao_cao_kinh.md)**
+- 📄 **[Phụ lục VI - Mẫu số 03: Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng](./templates/phu_luc_vi/mau_03_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md)**
+- 📄 **[Phụ lục VI - Mẫu số 03a: Quyết định phê duyệt dự án đối với dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng](./templates/phu_luc_vi/mau_03a_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md)**
+- 📄 **[Phụ lục VII: 1. Sửa đổi, bổ sung mục 1 phần Điều chỉnh/Gia hạn giấy phép tại trang 2 các Mẫu số 03, 04, 05, 06, 07, 08, 09, 10, 11 và 12 Phụ lục II kèm theo Nghị định số 15/](./templates/phu_luc_vii_1_sua_doi_bo_sung_muc_1_phan_dieu_chinh.md)**

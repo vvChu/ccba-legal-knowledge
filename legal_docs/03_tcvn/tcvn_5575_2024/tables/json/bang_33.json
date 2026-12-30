@@ -42,12 +42,9 @@
       "_row_id": 7,
       "Cấu kiện kết cấu": "7. Các thanh chịu nén và các thanh không chịu lực tiết diện chữ T và chữ thập của kết cấu không gian rỗng chịu tải trọng gió, khi kiểm tra độ mảnh trong mặt phẳng thẳng đứng",
       "Giá trị $\\lambda_{u}$": "150"
-    },
-    {
-      "_row_id": 8,
-      "Cấu kiện kết cấu": "Các ký hiệu trong Bảng 33:\nα = N/($\\varphi Af_{yd}\\gamma_{c}$) là hệ số, lấy không nhỏ hơn 0,5 (trong các trường hợp thích hợp thì thay φ bằng $\\varphi_{e}$ ).",
-      "Giá trị $\\lambda_{u}$": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Các ký hiệu trong Bảng 33:\nα = N/($\\varphi Af_{yd}\\gamma_{c}$) là hệ số, lấy không nhỏ hơn 0,5 (trong các trường hợp thích hợp thì thay φ bằng $\\varphi_{e}$ )."
+  ]
 }

@@ -12,28 +12,26 @@
 
 - [Toàn văn Quy phạm](./thong_tu_41_2026_tt_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `82` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `82` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `86` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `86` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `3` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `4` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `1` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `4` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - `thong_tu_41_2026_tt_bxd.md` `[L116–L232]`: **Chương II.**
 - `thong_tu_41_2026_tt_bxd.md` `[L233–L295]`: **Chương III.**
-- `thong_tu_41_2026_tt_bxd.md` `[L296–L398]`: **Chương IV.**
+- `thong_tu_41_2026_tt_bxd.md` `[L296–L399]`: **Chương IV.**
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`3` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (PHỤ LỤC I)
-- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (PHỤ LỤC II)
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHỤ LỤC III)
+- [`bang_pl_i`](./tables/csv/bang_pl_i.csv): Phụ lục I — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG
+- [`bang_pl_ii`](./tables/csv/bang_pl_ii.csv): Phụ lục II — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO
+- [`bang_pl_iii`](./tables/csv/bang_pl_iii.csv): Phụ lục III — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH
 
-## 4. Biểu Mẫu Hành Chính (`4` mẫu)
+## 4. Biểu Mẫu Hành Chính (`1` mẫu)
 
-- [Phụ lục I](./templates/phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung.md): DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG
-- [Phụ lục II](./templates/phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md): DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO
-- [Phụ lục III](./templates/phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md): DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH
 - [Phụ lục IV](./templates/phu_luc_iv_bao_cao_tinh_hinh_kiem_tra_chat_luong_san.md): BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop

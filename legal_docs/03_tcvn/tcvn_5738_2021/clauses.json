@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -51,6 +53,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -70,6 +73,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -89,6 +93,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -108,6 +113,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -127,6 +133,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -146,6 +153,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -165,6 +173,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -184,6 +193,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -203,6 +213,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -222,6 +233,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -241,6 +253,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -252,7 +265,7 @@
     "title": "5.1  Trung tâm báo cháy phải có chức năng tự động kiểm tra tín hiệu từ các đầu báo cháy, kênh báo cháy và các thiết bị báo cháy khác truyền về để loại trừ các tín hiệu báo cháy giả. Không được dùng các trung tâm không có chức năng báo cháy làm trung tâm báo cháy tự động.",
     "breadcrumb": "TCVN 5738:2021 > 4.6  Khi lựa chọn loại đầu báo cháy cần lưu ý các vấn đề sau: > 5.1  Trung tâm báo cháy phải có chức năng tự động kiểm tra tín hiệu từ các đầu báo cháy, kênh báo ch",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 273,
     "line_end": 274,
     "pdf_page_start": 4,
@@ -260,6 +273,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -271,7 +285,7 @@
     "title": "5.2  Trung tâm báo cháy phải đặt ở những nơi thường xuyên có người trực suốt ngày đêm. Trong trường hợp không có người trực suốt ngày đêm, trung tâm báo cháy phải có chức năng truyền các tín hiệu báo cháy và báo sự cố đến nơi trực cháy hay nơi có người thường trực suốt ngày đêm và phải có biện pháp phòng ngừa người không có nhiệm vụ tiếp xúc với trung tâm báo cháy.",
     "breadcrumb": "TCVN 5738:2021 > 5.1  Trung tâm báo cháy phải có chức năng tự động kiểm tra tín hiệu từ các đầu báo cháy, k > 5.2  Trung tâm báo cháy phải đặt ở những nơi thường xuyên có người trực suốt ngày đêm. Trong trường ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 277,
     "line_end": 280,
     "pdf_page_start": 4,
@@ -279,6 +293,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -290,7 +305,7 @@
     "title": "5.3  Trung tâm báo cháy phải được lắp đặt trên tường, vách ngăn, trên bàn tại những nơi không nguy hiểm về cháy và nổ.",
     "breadcrumb": "TCVN 5738:2021 > 5.2  Trung tâm báo cháy phải đặt ở những nơi thường xuyên có người trực suốt ngày đêm. Tro > 5.3  Trung tâm báo cháy phải được lắp đặt trên tường, vách ngăn, trên bàn tại những nơi không nguy h",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 283,
     "line_end": 284,
     "pdf_page_start": 4,
@@ -298,6 +313,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -309,7 +325,7 @@
     "title": "5.4  Nếu trung tâm báo cháy được lắp trên các cấu kiện xây dựng bằng vật liệu cháy thì những cấu kiện này phải được bảo vệ bằng lá kim loại dầy từ 1 mm trở lên hoặc bằng các vật liệu không cháy khác có độ dầy không dưới 10 mm. Trong trường hợp này tấm bảo vệ phải có kích thước sao cho mỗi cạnh của tấm bảo vệ vượt ra ngoài cạnh của trung tâm tối thiểu 100 mm về mọi phía.",
     "breadcrumb": "TCVN 5738:2021 > 5.3  Trung tâm báo cháy phải được lắp đặt trên tường, vách ngăn, trên bàn tại những nơi kh > 5.4  Nếu trung tâm báo cháy được lắp trên các cấu kiện xây dựng bằng vật liệu cháy thì những cấu kiệ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 287,
     "line_end": 288,
     "pdf_page_start": 4,
@@ -317,6 +333,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -328,7 +345,7 @@
     "title": "5.5  Khoảng cách giữa các trung tâm báo cháy và trần nhà bằng vật liệu cháy được không nhỏ hơn 1,0 m.",
     "breadcrumb": "TCVN 5738:2021 > 5.4  Nếu trung tâm báo cháy được lắp trên các cấu kiện xây dựng bằng vật liệu cháy thì nhữ > 5.5  Khoảng cách giữa các trung tâm báo cháy và trần nhà bằng vật liệu cháy được không nhỏ hơn 1,0 m",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 291,
     "line_end": 292,
     "pdf_page_start": 4,
@@ -336,6 +353,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -347,7 +365,7 @@
     "title": "5.6  Trong trường hợp lắp cạnh nhau, khoảng cách giữa các trung tâm báo cháy không được nhỏ hơn 50 mm.",
     "breadcrumb": "TCVN 5738:2021 > 5.5  Khoảng cách giữa các trung tâm báo cháy và trần nhà bằng vật liệu cháy được không nhỏ > 5.6  Trong trường hợp lắp cạnh nhau, khoảng cách giữa các trung tâm báo cháy không được nhỏ hơn 50 m",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 295,
     "line_end": 296,
     "pdf_page_start": 4,
@@ -355,6 +373,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -366,7 +385,7 @@
     "title": "5.7  Nếu trung tâm báo cháy lắp trên tường, cột nhà hoặc giá máy thì khoảng cách từ phần điều khiển của trung tâm báo cháy đến mặt sàn từ 0,8 đến 1,8 m và phù hợp chiều cao vận hành của con người.",
     "breadcrumb": "TCVN 5738:2021 > 5.6  Trong trường hợp lắp cạnh nhau, khoảng cách giữa các trung tâm báo cháy không được nh > 5.7  Nếu trung tâm báo cháy lắp trên tường, cột nhà hoặc giá máy thì khoảng cách từ phần điều khiển ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 299,
     "line_end": 300,
     "pdf_page_start": 4,
@@ -374,6 +393,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -385,7 +405,7 @@
     "title": "5.8  Nhiệt độ và độ ẩm tại nơi đặt trung tâm báo cháy phải phù hợp với tài liệu kỹ thuật và hướng dẫn sử dụng của trung tâm báo cháy.",
     "breadcrumb": "TCVN 5738:2021 > 5.7  Nếu trung tâm báo cháy lắp trên tường, cột nhà hoặc giá máy thì khoảng cách từ phần đ > 5.8  Nhiệt độ và độ ẩm tại nơi đặt trung tâm báo cháy phải phù hợp với tài liệu kỹ thuật và hướng dẫ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 303,
     "line_end": 304,
     "pdf_page_start": 4,
@@ -393,6 +413,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -404,7 +425,7 @@
     "title": "5.9  Tín hiệu âm thanh, ánh sáng khi báo cháy và báo sự cố phải khác nhau.",
     "breadcrumb": "TCVN 5738:2021 > 5.8  Nhiệt độ và độ ẩm tại nơi đặt trung tâm báo cháy phải phù hợp với tài liệu kỹ thuật v > 5.9  Tín hiệu âm thanh, ánh sáng khi báo cháy và báo sự cố phải khác nhau.",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 307,
     "line_end": 308,
     "pdf_page_start": 4,
@@ -412,6 +433,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -423,7 +445,7 @@
     "title": "5.10  Việc lắp các đầu báo cháy tự động với trung tâm báo cháy phải chú ý đến sự phù hợp của hệ thống (điện áp cấp cho đầu báo cháy, dạng tín hiệu báo cháy, phương pháp phát hiện sự cố, bộ phận kiểm tra đường dây).",
     "breadcrumb": "TCVN 5738:2021 > 5.9  Tín hiệu âm thanh, ánh sáng khi báo cháy và báo sự cố phải khác nhau. > 5.10  Việc lắp các đầu báo cháy tự động với trung tâm báo cháy phải chú ý đến sự phù hợp của hệ thốn",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 311,
     "line_end": 312,
     "pdf_page_start": 4,
@@ -431,6 +453,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -442,7 +465,7 @@
     "title": "5.11  Dung lượng trung tâm báo cháy của hệ thống báo cháy thường phải có số kênh dự trữ ít nhất là 10%.",
     "breadcrumb": "TCVN 5738:2021 > 5.10  Việc lắp các đầu báo cháy tự động với trung tâm báo cháy phải chú ý đến sự phù hợp c > 5.11  Dung lượng trung tâm báo cháy của hệ thống báo cháy thường phải có số kênh dự trữ ít nhất là 1",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 315,
     "line_end": 318,
     "pdf_page_start": 4,
@@ -450,6 +473,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -461,7 +485,7 @@
     "title": "6.1  Các đầu báo cháy tự động phải bảo đảm phát hiện cháy theo chức năng và các đặc tính kỹ thuật quy định tại TCVN 7568-14.",
     "breadcrumb": "TCVN 5738:2021 > 5.11  Dung lượng trung tâm báo cháy của hệ thống báo cháy thường phải có số kênh dự trữ ít > 6.1  Các đầu báo cháy tự động phải bảo đảm phát hiện cháy theo chức năng và các đặc tính kỹ thuật qu",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 321,
     "line_end": 324,
     "pdf_page_start": 5,
@@ -469,6 +493,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7568-14"
@@ -482,7 +507,7 @@
     "title": "6.2  Các đầu báo cháy phải có đèn chỉ thị khi tác động. Trường hợp đầu báo cháy tự động không có đèn chỉ thị khi tác động thì đế đầu báo cháy tự động phải có đèn báo thay thế.",
     "breadcrumb": "TCVN 5738:2021 > 6.1  Các đầu báo cháy tự động phải bảo đảm phát hiện cháy theo chức năng và các đặc tính k > 6.2  Các đầu báo cháy phải có đèn chỉ thị khi tác động. Trường hợp đầu báo cháy tự động không có đèn",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 327,
     "line_end": 330,
     "pdf_page_start": 5,
@@ -490,6 +515,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -501,7 +527,7 @@
     "title": "6.3  Số lượng đầu báo cháy tự động cần phải lắp đặt cho một khu vực bảo vệ phụ thuộc vào yêu cầu phát hiện cháy trên toàn bộ diện tích của khu vực đó và phải bảo đảm yêu cầu kỹ thuật.",
     "breadcrumb": "TCVN 5738:2021 > 6.2  Các đầu báo cháy phải có đèn chỉ thị khi tác động. Trường hợp đầu báo cháy tự động kh > 6.3  Số lượng đầu báo cháy tự động cần phải lắp đặt cho một khu vực bảo vệ phụ thuộc vào yêu cầu phá",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 333,
     "line_end": 338,
     "pdf_page_start": 5,
@@ -509,6 +535,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -520,7 +547,7 @@
     "title": "6.4  Các đầu báo cháy khói và đầu báo cháy nhiệt được lắp dưới trần nhà hoặc mái nhà. Trong trường hợp không lắp được trên trần nhà hoặc mái nhà cho phép lắp trên dầm, xà, cột hoặc treo các đầu báo cháy trên dây dưới trần nhà nhưng bảo đảm các điều kiện sau:",
     "breadcrumb": "TCVN 5738:2021 > 6.3  Số lượng đầu báo cháy tự động cần phải lắp đặt cho một khu vực bảo vệ phụ thuộc vào y > 6.4  Các đầu báo cháy khói và đầu báo cháy nhiệt được lắp dưới trần nhà hoặc mái nhà. Trong trường h",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 341,
     "line_end": 358,
     "pdf_page_start": 5,
@@ -528,6 +555,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -547,6 +575,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -566,6 +595,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -585,6 +615,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -596,7 +627,7 @@
     "title": "6.5  Phải lắp đặt bổ sung đầu báo cháy khỏi, nhiệt kiểu điểm ở bên dưới cấu trúc có chiều cao lớn hơn 0,4 m tính từ trần nhà đến vị trí thấp nhất của phần nhô ra và chiều rộng lớn hơn hoặc bằng 0,75 m.",
     "breadcrumb": "TCVN 5738:2021 > 6.4  Các đầu báo cháy khói và đầu báo cháy nhiệt được lắp dưới trần nhà hoặc mái nhà. Tron > 6.5  Phải lắp đặt bổ sung đầu báo cháy khỏi, nhiệt kiểu điểm ở bên dưới cấu trúc có chiều cao lớn hơ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 396,
     "line_end": 401,
     "pdf_page_start": 6,
@@ -604,6 +635,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -615,7 +647,7 @@
     "title": "6.6  Trường hợp các chất cháy, thiết bị công nghệ, kết cấu của công trình được sắp xếp có điểm cao nhất cách trần nhà nhỏ hơn hoặc bằng 0,6 m thì các đầu báo cháy tự động phải được lắp ngay phía trên đường biên những vị trí đó.",
     "breadcrumb": "TCVN 5738:2021 > 6.5  Phải lắp đặt bổ sung đầu báo cháy khỏi, nhiệt kiểu điểm ở bên dưới cấu trúc có chiều  > 6.6  Trường hợp các chất cháy, thiết bị công nghệ, kết cấu của công trình được sắp xếp có điểm cao n",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 404,
     "line_end": 409,
     "pdf_page_start": 6,
@@ -625,6 +657,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -636,7 +669,7 @@
     "title": "6.7  Đầu báo cháy khói, nhiệt kiểu điểm khi lắp đặt trên trần nhà cho phép được sử dụng để bảo vệ không gian bên dưới trần treo hở, nếu đáp ứng được đồng thời các điều kiện sau:",
     "breadcrumb": "TCVN 5738:2021 > 6.6  Trường hợp các chất cháy, thiết bị công nghệ, kết cấu của công trình được sắp xếp có  > 6.7  Đầu báo cháy khói, nhiệt kiểu điểm khi lắp đặt trên trần nhà cho phép được sử dụng để bảo vệ kh",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 412,
     "line_end": 421,
     "pdf_page_start": 7,
@@ -644,6 +677,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -655,7 +689,7 @@
     "title": "6.8  Số đầu báo cháy tự động loại thụ động lắp trên một kênh của hệ thống báo cháy phụ thuộc vào đặc tính kỹ thuật của trung tâm báo cháy nhưng diện tích bảo vệ của mỗi kênh không lớn hơn 2 000 $m^{2}$ đối với khu vực bảo vệ hở và 500 $m^{2}$ đối với khu vực bảo vệ kín. Các đầu báo cháy tự động phải sử dụng theo yêu cầu kỹ thuật, tiêu chuẩn và tài liệu kỹ thuật của đầu báo cháy tự động do nhà sản xuất công bố và có tính đến điều kiện môi trường nơi cần bảo vệ.",
     "breadcrumb": "TCVN 5738:2021 > 6.7  Đầu báo cháy khói, nhiệt kiểu điểm khi lắp đặt trên trần nhà cho phép được sử dụng để > 6.8  Số đầu báo cháy tự động loại thụ động lắp trên một kênh của hệ thống báo cháy phụ thuộc vào đặc",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 424,
     "line_end": 431,
     "pdf_page_start": 7,
@@ -663,6 +697,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -674,7 +709,7 @@
     "title": "6.9  Trong trường hợp trung tâm báo cháy không có chức năng chỉ thị địa chỉ của từng đầu báo cháy tự động, các đầu báo cháy tự động lắp đặt trên một kênh cho phép kiểm soát đến 20 căn phòng hoặc khu vực trên cùng một tầng nhà có lối ra hành lang chung nhưng ở phía ngoài từng phòng, từng khu vực phải có đèn chỉ thị về sự tác động báo cháy của bất cứ đầu báo cháy nào được lắp đặt trong các phòng, khu vực đó đồng thời phải bảo đảm yêu cầu của Điều 6.8.",
     "breadcrumb": "TCVN 5738:2021 > 6.8  Số đầu báo cháy tự động loại thụ động lắp trên một kênh của hệ thống báo cháy phụ thu > 6.9  Trong trường hợp trung tâm báo cháy không có chức năng chỉ thị địa chỉ của từng đầu báo cháy tự",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 434,
     "line_end": 437,
     "pdf_page_start": 7,
@@ -682,6 +717,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -693,7 +729,7 @@
     "title": "6.10  Khoảng cách từ đầu báo cháy đến mép ngoài của miệng thổi của các hệ thống thông gió hoặc hệ thống điều hòa không khí không được nhỏ hơn 1 m.",
     "breadcrumb": "TCVN 5738:2021 > 6.9  Trong trường hợp trung tâm báo cháy không có chức năng chỉ thị địa chỉ của từng đầu b > 6.10  Khoảng cách từ đầu báo cháy đến mép ngoài của miệng thổi của các hệ thống thông gió hoặc hệ th",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 440,
     "line_end": 445,
     "pdf_page_start": 7,
@@ -701,6 +737,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -712,7 +749,7 @@
     "title": "6.11  Trường hợp trong một khu vực bảo vệ được lắp đặt nhiều loại đầu báo cháy thì khoảng cách giữa các đầu báo cháy phải bảo đảm sao cho mỗi vị trí trong khu vực đó đều được bảo vệ bởi ít nhất một đầu báo cháy.",
     "breadcrumb": "TCVN 5738:2021 > 6.10  Khoảng cách từ đầu báo cháy đến mép ngoài của miệng thổi của các hệ thống thông gió  > 6.11  Trường hợp trong một khu vực bảo vệ được lắp đặt nhiều loại đầu báo cháy thì khoảng cách giữa ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 448,
     "line_end": 459,
     "pdf_page_start": 7,
@@ -724,6 +761,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -735,7 +773,7 @@
     "title": "6.12  Đối với môi trường có nguy hiểm về nổ phải sử dụng các đầu báo cháy có khả năng chống nổ.",
     "breadcrumb": "TCVN 5738:2021 > 6.11  Trường hợp trong một khu vực bảo vệ được lắp đặt nhiều loại đầu báo cháy thì khoảng  > 6.12  Đối với môi trường có nguy hiểm về nổ phải sử dụng các đầu báo cháy có khả năng chống nổ.",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 462,
     "line_end": 467,
     "pdf_page_start": 7,
@@ -743,6 +781,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -754,7 +793,7 @@
     "title": "6.13  Đầu báo cháy khói kiểu điểm",
     "breadcrumb": "TCVN 5738:2021 > 6.12  Đối với môi trường có nguy hiểm về nổ phải sử dụng các đầu báo cháy có khả năng chốn > 6.13  Đầu báo cháy khói kiểu điểm",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 470,
     "line_end": 473,
     "pdf_page_start": 7,
@@ -764,6 +803,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -785,6 +825,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -796,7 +837,7 @@
     "title": "6.14  Đầu báo cháy khói tia chiếu",
     "breadcrumb": "TCVN 5738:2021 > 6.13  Đầu báo cháy khói kiểu điểm > 6.14  Đầu báo cháy khói tia chiếu",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 488,
     "line_end": 489,
     "pdf_page_start": 8,
@@ -804,6 +845,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -815,7 +857,7 @@
     "title": "6.14.1  Các đầu báo cháy khói tia chiếu được sử dụng cho các khu vực bảo vệ có độ cao đến 21 m. Khoảng cách giữa các tia chiếu với tường không lớn hơn 4,5 m và giữa các tia chiếu không lớn hơn 9,0 m. Đối với khu vực mái dốc hoặc mái chữ A, khoảng cách trên được xác định theo phương ngang.",
     "breadcrumb": "TCVN 5738:2021 > 6.14  Đầu báo cháy khói tia chiếu > 6.14.1  Các đầu báo cháy khói tia chiếu được sử dụng cho các khu vực bảo vệ có độ cao đến 21 m. Khoả",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 492,
     "line_end": 493,
     "pdf_page_start": 8,
@@ -823,6 +865,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -834,7 +877,7 @@
     "title": "6.14.2  Khoảng cách từ tia chiếu đến trần phải trong khoảng 0,025 m đến 0,6 m. Cho phép tia chiếu cách trần lớn hơn 0,6 m khi khoảng cách giữa các tia chiếu không lớn hơn 25 % chiều cao lắp đặt của đầu báo cháy khói tia chiếu và khoảng cách giữa tia chiếu với tường không lớn hơn 12,5 % chiều cao lắp đặt đầu báo cháy khói tia chiếu, khi đó khoảng cách của tia chiếu theo phương đứng đến điểm cao nhất của chất cháy không nhỏ hơn 2 m.",
     "breadcrumb": "TCVN 5738:2021 > 6.14  Đầu báo cháy khói tia chiếu > 6.14.2  Khoảng cách từ tia chiếu đến trần phải trong khoảng 0,025 m đến 0,6 m. Cho phép tia chiếu cá",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 496,
     "line_end": 497,
     "pdf_page_start": 8,
@@ -842,6 +885,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -853,7 +897,7 @@
     "title": "6.14.3  Khoảng cách tối thiểu và tối đa giữa bộ phát với bộ thu hoặc bộ thu - phát với gương phản xạ được xác định bởi tài liệu kỹ thuật cho các loại đầu báo cháy cụ thể.",
     "breadcrumb": "TCVN 5738:2021 > 6.14  Đầu báo cháy khói tia chiếu > 6.14.3  Khoảng cách tối thiểu và tối đa giữa bộ phát với bộ thu hoặc bộ thu - phát với gương phản xạ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 500,
     "line_end": 505,
     "pdf_page_start": 8,
@@ -861,6 +905,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -872,7 +917,7 @@
     "title": "6.15  Đầu báo cháy nhiệt kiểu điểm",
     "breadcrumb": "TCVN 5738:2021 > 6.14  Đầu báo cháy khói tia chiếu > 6.15  Đầu báo cháy nhiệt kiểu điểm",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 508,
     "line_end": 509,
     "pdf_page_start": 8,
@@ -880,6 +925,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -891,7 +937,7 @@
     "title": "6.15.1  Diện tích bảo vệ của một đầu báo cháy nhiệt, khoảng cách tối đa giữa các đầu báo cháy nhiệt với nhau và giữa đầu báo cháy nhiệt với tường nhà phải xác định theo Bảng 2 nhưng không lớn hơn các trị số ghi trong điều kiện kỹ thuật và tài liệu kỹ thuật của đầu báo cháy nhiệt.",
     "breadcrumb": "TCVN 5738:2021 > 6.15  Đầu báo cháy nhiệt kiểu điểm > 6.15.1  Diện tích bảo vệ của một đầu báo cháy nhiệt, khoảng cách tối đa giữa các đầu báo cháy nhiệt ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 512,
     "line_end": 513,
     "pdf_page_start": 8,
@@ -901,6 +947,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -922,6 +969,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -933,7 +981,7 @@
     "title": "6.15.2  Đầu báo cháy nhiệt phải được bố trí nhằm loại bỏ ảnh hưởng của các hiệu ứng nhiệt không liên quan đến đám cháy.",
     "breadcrumb": "TCVN 5738:2021 > 6.15  Đầu báo cháy nhiệt kiểu điểm > 6.15.2  Đầu báo cháy nhiệt phải được bố trí nhằm loại bỏ ảnh hưởng của các hiệu ứng nhiệt không liên",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 527,
     "line_end": 528,
     "pdf_page_start": 8,
@@ -941,6 +989,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -952,7 +1001,7 @@
     "title": "6.16  Đầu báo cháy lửa",
     "breadcrumb": "TCVN 5738:2021 > 6.15  Đầu báo cháy nhiệt kiểu điểm > 6.16  Đầu báo cháy lửa",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 531,
     "line_end": 532,
     "pdf_page_start": 8,
@@ -960,6 +1009,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -971,7 +1021,7 @@
     "title": "6.16.1  Các đầu báo cháy lửa trong các phòng hoặc khu vực phải được lắp trên trần nhà, tường nhà và các cấu kiện xây dựng khác hoặc lắp ngay trên thiết bị cần bảo vệ. Trường hợp phát sinh khói trong giai đoạn đầu của đám cháy thì khoảng cách của đầu báo cháy lửa đến trần không nhỏ hơn 0,8 m.",
     "breadcrumb": "TCVN 5738:2021 > 6.16  Đầu báo cháy lửa > 6.16.1  Các đầu báo cháy lửa trong các phòng hoặc khu vực phải được lắp trên trần nhà, tường nhà và ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 535,
     "line_end": 536,
     "pdf_page_start": 8,
@@ -979,6 +1029,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -990,7 +1041,7 @@
     "title": "6.16.2  Không gian của khu vực bảo vệ phải được xác định theo góc nhìn, độ nhạy với phổ phát xạ của ngọn lửa tạo bởi vật liệu cháy, cũng như độ nhạy và yêu cầu kỹ thuật quy định tại TCVN 7568-10. Ngoài ra, các thông số của đầu báo cháy lửa phải lấy theo tài liệu kỹ thuật do nhà sản xuất công bố.",
     "breadcrumb": "TCVN 5738:2021 > 6.16  Đầu báo cháy lửa > 6.16.2  Không gian của khu vực bảo vệ phải được xác định theo góc nhìn, độ nhạy với phổ phát xạ của ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 539,
     "line_end": 542,
     "pdf_page_start": 8,
@@ -998,6 +1049,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7568-10"
@@ -1011,7 +1063,7 @@
     "title": "6.17  Đầu báo cháy khói kiểu hút",
     "breadcrumb": "TCVN 5738:2021 > 6.16  Đầu báo cháy lửa > 6.17  Đầu báo cháy khói kiểu hút",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 545,
     "line_end": 546,
     "pdf_page_start": 8,
@@ -1019,6 +1071,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1030,7 +1083,7 @@
     "title": "6.17.1  Đầu báo cháy khói kiểu hút làm việc phụ thuộc vào độ nhạy của đầu báo và được chia thành ba loại:",
     "breadcrumb": "TCVN 5738:2021 > 6.17  Đầu báo cháy khói kiểu hút > 6.17.1  Đầu báo cháy khói kiểu hút làm việc phụ thuộc vào độ nhạy của đầu báo và được chia thành ba ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 549,
     "line_end": 556,
     "pdf_page_start": 8,
@@ -1038,6 +1091,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1049,7 +1103,7 @@
     "title": "6.17.2  Thời gian lấy mẫu không khí từ lỗ hút xa nhất đến đầu báo cháy, tùy thuộc vào độ nhạy của đầu báo cháy kiểu hút, không được vượt quá:",
     "breadcrumb": "TCVN 5738:2021 > 6.17  Đầu báo cháy khói kiểu hút > 6.17.2  Thời gian lấy mẫu không khí từ lỗ hút xa nhất đến đầu báo cháy, tùy thuộc vào độ nhạy của đầ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 559,
     "line_end": 566,
     "pdf_page_start": 9,
@@ -1057,6 +1111,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1068,7 +1123,7 @@
     "title": "6.17.3  Đầu báo cháy khói kiểu hút phải được lắp đặt theo Bảng 3, tùy thuộc vào loại độ nhạy.",
     "breadcrumb": "TCVN 5738:2021 > 6.17  Đầu báo cháy khói kiểu hút > 6.17.3  Đầu báo cháy khói kiểu hút phải được lắp đặt theo Bảng 3, tùy thuộc vào loại độ nhạy.",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 569,
     "line_end": 570,
     "pdf_page_start": 9,
@@ -1078,6 +1133,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1099,6 +1155,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1110,7 +1167,7 @@
     "title": "6.17.4  Được phép đặt các ống lấy mẫu của đầu báo cháy khói kiểu hút vào các kết cấu của tòa nhà hoặc các thành phần trang trí phòng, tuy nhiên phải bảo đảm khả năng hoạt động của các lỗ hút khí. Đường ống lấy mẫu có thể được đặt phía trên trần treo hoặc phía dưới sàn nâng với các miệng hút được bố trí dọc theo chiều dài của đường ống đi qua trần treo hoặc sàn nâng để lỗ hút khí của đường lấy mẫu phải nằm trong không gian của khu vực bảo vệ. Được phép sử dụng các lỗ trong ống lấy mẫu (bao gồm cả việc sử dụng ống dẫn) để kiểm soát sự xuất hiện của khói cả trong không gian chính và trong không gian phía trên trần treo, dưới sàn nâng. Nếu cần thiết, cho phép sử dụng các ống nhánh có lỗ ở cuối để bảo vệ những nơi khó tiếp cận, cũng như lấy các mẫu không khí từ không gian bên trong của các thiết bị, máy móc...",
     "breadcrumb": "TCVN 5738:2021 > 6.17  Đầu báo cháy khói kiểu hút > 6.17.4  Được phép đặt các ống lấy mẫu của đầu báo cháy khói kiểu hút vào các kết cấu của tòa nhà hoặ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 587,
     "line_end": 592,
     "pdf_page_start": 9,
@@ -1120,6 +1177,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1131,7 +1189,7 @@
     "title": "6.18  Cáp báo cháy nhiệt kiểu dây",
     "breadcrumb": "TCVN 5738:2021 > 6.17  Đầu báo cháy khói kiểu hút > 6.18  Cáp báo cháy nhiệt kiểu dây",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 595,
     "line_end": 596,
     "pdf_page_start": 9,
@@ -1139,6 +1197,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1150,7 +1209,7 @@
     "title": "6.18.1  Cáp báo cháy nhiệt được lắp đặt dưới trần hoặc tiếp xúc trực tiếp với chất cháy.",
     "breadcrumb": "TCVN 5738:2021 > 6.18  Cáp báo cháy nhiệt kiểu dây > 6.18.1  Cáp báo cháy nhiệt được lắp đặt dưới trần hoặc tiếp xúc trực tiếp với chất cháy.",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 599,
     "line_end": 600,
     "pdf_page_start": 9,
@@ -1158,6 +1217,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1169,7 +1229,7 @@
     "title": "6.18.2  Khi lắp đặt cáp báo cháy nhiệt kiểu dây dưới trần phải bảo đảm các yêu cầu kỹ thuật như đối với đầu báo cháy nhiệt kiểm điểm.",
     "breadcrumb": "TCVN 5738:2021 > 6.18  Cáp báo cháy nhiệt kiểu dây > 6.18.2  Khi lắp đặt cáp báo cháy nhiệt kiểu dây dưới trần phải bảo đảm các yêu cầu kỹ thuật như đối ",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 603,
     "line_end": 608,
     "pdf_page_start": 9,
@@ -1177,6 +1237,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1188,7 +1249,7 @@
     "title": "6.19  Thiết bị báo cháy không dây",
     "breadcrumb": "TCVN 5738:2021 > 6.18  Cáp báo cháy nhiệt kiểu dây > 6.19  Thiết bị báo cháy không dây",
     "source_file": "tcvn_5738_2021.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 611,
     "line_end": 618,
     "pdf_page_start": 9,
@@ -1196,6 +1257,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1215,6 +1277,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1234,6 +1297,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1253,6 +1317,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1272,6 +1337,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1291,6 +1357,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1310,6 +1377,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1329,6 +1397,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1348,6 +1417,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1367,6 +1437,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1386,6 +1457,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1405,6 +1477,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1424,6 +1497,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1443,6 +1517,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1462,6 +1537,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1481,6 +1557,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1500,6 +1577,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1519,6 +1597,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1538,6 +1617,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1557,6 +1637,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1576,6 +1657,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1595,6 +1677,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1614,6 +1697,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1633,6 +1717,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1652,6 +1737,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1671,6 +1757,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },

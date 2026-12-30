@@ -20,9 +20,9 @@
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [1  PHẠM VI ÁP DỤNG](./tcvn_7336_2021.md#muc-1) `[L49–L50]`
-- [1.1  Tiêu chuẩn này quy định các yêu cầu đối với việc thiết kế, lắp đặt hệ thống chữa cháy tự động bằng n](./tcvn_7336_2021.md#muc-1-1) `[L53–L54]` *(tr. 1)*
+- [1.1  Tiêu chuẩn này quy định các yêu cầu đối với việc thiết kế, lắp đặt hệ thống chữa cháy tự động bằng n…](./tcvn_7336_2021.md#muc-1-1) `[L53–L54]` *(tr. 1)*
 - [1.2  Tiêu chuẩn này không áp dụng để thiết kế hệ thống chữa cháy tự động bằng nước, bọt cho:](./tcvn_7336_2021.md#muc-1-2) `[L57–L64]` *(tr. 1)*
-- [1.3  Tiêu chuẩn này không áp dụng để thiết kế hệ thống chữa cháy bằng nước, bọt cho đám cháy kim loại, cũ](./tcvn_7336_2021.md#muc-1-3) `[L67–L76]` *(tr. 1)*
+- [1.3  Tiêu chuẩn này không áp dụng để thiết kế hệ thống chữa cháy bằng nước, bọt cho đám cháy kim loại, cũ…](./tcvn_7336_2021.md#muc-1-3) `[L67–L76]` *(tr. 1)*
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_7336_2021.md#muc-2) `[L79–L86]` *(tr. 1)*
 - [3  CÁC THUẬT NGỮ VÀ ĐỊNH NGHĨA](./tcvn_7336_2021.md#muc-3) `[L89–L93]` *(tr. 1)*
 - [3.1  Chữa cháy tự động (Automatic extinguishing)](./tcvn_7336_2021.md#muc-3-1) `[L96–L100]` *(tr. 1)*

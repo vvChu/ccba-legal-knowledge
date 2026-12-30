@@ -1,0 +1,20 @@
+{
+  "table_id": "bang_01",
+  "table_number": "01",
+  "title": "Bảng 01 (Điều 61. Lập hồ sơ mời thầu)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 2,
+  "columns_count": 2,
+  "headers": [
+    "Điểm giáđang xét =",
+    "Gthấp nhất x (thang điểm kỹ thuật)"
+  ],
+  "records": [
+    {
+      "Điểm giáđang xét =": "Điểm giáđang xét =",
+      "Gthấp nhất x (thang điểm kỹ thuật)": "Gđang xét"
+    }
+  ],
+  "footnotes": []
+}

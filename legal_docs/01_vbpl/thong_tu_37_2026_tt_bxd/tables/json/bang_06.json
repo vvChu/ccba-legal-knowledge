@@ -1,0 +1,102 @@
+{
+  "table_id": "bang_06",
+  "table_number": "06",
+  "title": "Bảng 06 (PHỤ LỤC I)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "rows_count": 8,
+  "columns_count": 14,
+  "headers": [
+    "Stt",
+    "Nội dung công việc thực hiện",
+    "Thời gian",
+    "Thời gian",
+    "Thời gian",
+    "Thành phần máy thi công — MTC thứ 1",
+    "Thành phần máy thi công — MTC thứ 1",
+    "Thành phần máy thi công — MTC thứ 2",
+    "Thành phần máy thi công — MTC thứ 2",
+    "Thành phần máy thi công — MTC thứ 3",
+    "Thành phần máy thi công — MTC thứ 3",
+    "Thành phần máy thi công — MTC thứ … (số lượng…)",
+    "Thành phần máy thi công — MTC thứ … (số lượng…)",
+    "Ghi chú"
+  ],
+  "records": [
+    {
+      "Stt": "Stt",
+      "Nội dung công việc thực hiện": "Nội dung công việc thực hiện",
+      "Thời gian": "Thời gian",
+      "Thành phần máy thi công — MTC thứ 1": "(số lượng…)",
+      "Thành phần máy thi công — MTC thứ 2": "(số lượng…)",
+      "Thành phần máy thi công — MTC thứ 3": "(số lượng…)",
+      "Thành phần máy thi công — MTC thứ … (số lượng…)": "MTC thứ … (số lượng…)",
+      "Ghi chú": "Ghi chú"
+    },
+    {
+      "Stt": "Stt",
+      "Nội dung công việc thực hiện": "Nội dung công việc thực hiện",
+      "Thời gian": "(∆ t)",
+      "Thành phần máy thi công — MTC thứ 1": "k.thúc",
+      "Thành phần máy thi công — MTC thứ 2": "k.thúc",
+      "Thành phần máy thi công — MTC thứ 3": "k.thúc",
+      "Thành phần máy thi công — MTC thứ … (số lượng…)": "k.thúc",
+      "Ghi chú": "Ghi chú"
+    },
+    {
+      "Stt": "Stt",
+      "Nội dung công việc thực hiện": "Nội dung công việc thực hiện",
+      "Thời gian": "(h:ph)",
+      "Thành phần máy thi công — MTC thứ 1": "(h:ph)",
+      "Thành phần máy thi công — MTC thứ 2": "(h:ph)",
+      "Thành phần máy thi công — MTC thứ 3": "(h:ph)",
+      "Thành phần máy thi công — MTC thứ … (số lượng…)": "(h:ph)",
+      "Ghi chú": "Ghi chú"
+    },
+    {
+      "Stt": "(1)",
+      "Nội dung công việc thực hiện": "(2)",
+      "Thời gian": "(5)",
+      "Thành phần máy thi công — MTC thứ 1": "(7)",
+      "Thành phần máy thi công — MTC thứ 2": "(9)",
+      "Thành phần máy thi công — MTC thứ 3": "(11)",
+      "Thành phần máy thi công — MTC thứ … (số lượng…)": "(…)",
+      "Ghi chú": "(…)"
+    },
+    {
+      "Stt": "1",
+      "Nội dung công việc thực hiện": "Công đoạn/bước công việc thứ 1",
+      "Thời gian": "",
+      "Thành phần máy thi công — MTC thứ 1": "",
+      "Thành phần máy thi công — MTC thứ 2": "",
+      "Thành phần máy thi công — MTC thứ 3": "",
+      "Thành phần máy thi công — MTC thứ … (số lượng…)": "",
+      "Ghi chú": ""
+    },
+    {
+      "Stt": "2",
+      "Nội dung công việc thực hiện": "Công đoạn/bước công việc thứ 2",
+      "Thời gian": "",
+      "Thành phần máy thi công — MTC thứ 1": "",
+      "Thành phần máy thi công — MTC thứ 2": "",
+      "Thành phần máy thi công — MTC thứ 3": "",
+      "Thành phần máy thi công — MTC thứ … (số lượng…)": "",
+      "Ghi chú": ""
+    },
+    {
+      "Stt": "…",
+      "Nội dung công việc thực hiện": "Công đoạn/bước công việc thứ …",
+      "Thời gian": "",
+      "Thành phần máy thi công — MTC thứ 1": "",
+      "Thành phần máy thi công — MTC thứ 2": "",
+      "Thành phần máy thi công — MTC thứ 3": "",
+      "Thành phần máy thi công — MTC thứ … (số lượng…)": "",
+      "Ghi chú": ""
+    }
+  ],
+  "footnotes": [
+    "Ghi chú:",
+    "- Cột (3), (4) thời gian bắt đầu và kết thúc cho từng công đoạn/bước công việc của công tác xây dựng. Trường hợp xuất hiện thời gian ngừng thi công cần ghi chép đầy đủ thời gian bắt đầu, kết thúc khi ngừng thi công, lý do ngừng thi công được ghi vào cột ghi chú.",
+    "- Đính kèm danh sách máy với đầy đủ các thông tin sau: Tên, chủng loại, xuất xứ máy; thông số kỹ thuật của máy (như: công suất, trọng tải, trọng lượng, dung tích,...) do chủ đầu tư, nhà thầu cung cấp."
+  ]
+}

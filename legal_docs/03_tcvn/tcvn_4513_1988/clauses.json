@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -51,6 +53,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -70,6 +73,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -89,6 +93,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -108,6 +113,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -127,6 +133,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -146,6 +153,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -165,6 +173,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 2622"
@@ -186,6 +195,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -205,6 +215,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -224,6 +235,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -243,6 +255,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -262,6 +275,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -281,6 +295,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -300,6 +315,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -319,6 +335,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -340,6 +357,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [
+        "phu_luc_1_tieu_chuan_dung_nuoc_cho_mot_lan_hay_cua_mot"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -359,6 +379,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -380,6 +401,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -399,6 +421,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -418,6 +441,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -439,6 +463,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -460,6 +485,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -479,6 +505,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -500,6 +527,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -521,6 +549,7 @@
         "bang_03"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -540,6 +569,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -559,6 +589,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -580,6 +611,7 @@
         "bang_04"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -601,6 +633,7 @@
         "bang_04"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -620,6 +653,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -639,6 +673,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -658,6 +693,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -677,6 +713,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -696,6 +733,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -715,6 +753,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -734,6 +773,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -753,6 +793,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -772,6 +813,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -791,6 +833,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -810,6 +853,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -829,6 +873,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -850,6 +895,7 @@
         "bang_05"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -869,6 +915,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -890,6 +937,7 @@
         "bang_05"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -909,6 +957,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -928,6 +977,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -947,6 +997,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -966,6 +1017,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -985,6 +1037,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1004,6 +1057,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1023,6 +1077,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1042,6 +1097,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1061,6 +1117,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1080,6 +1137,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1099,6 +1157,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1118,6 +1177,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1137,6 +1197,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1156,6 +1217,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1175,6 +1237,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1194,6 +1257,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1205,7 +1269,7 @@
     "title": "5  ĐỒNG HỒ ĐO NƯỚC",
     "breadcrumb": "TCVN 4513:1988 > 4.28  Khi thiết kế hệ thống cấp nước bên trong cần có biện pháp chống ồn chống rung cho th > 5  ĐỒNG HỒ ĐO NƯỚC",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 581,
     "line_end": 582,
     "pdf_page_start": null,
@@ -1213,6 +1277,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1224,7 +1289,7 @@
     "title": "5.1  Để đo lưu lượng nước, trên các đường ống dẫn nước vào nhà, vào từng căn hộ, trên các đường ống nhánh của mạng lưới ống cấp nước chung hay trên các đoạn ống cấp nước đến các nơi tiêu thụ khác, cần đặt đồng hồ đo nước.",
     "breadcrumb": "TCVN 4513:1988 > 4.28  Khi thiết kế hệ thống cấp nước bên trong cần có biện pháp chống ồn chống rung cho th > 5.1  Để đo lưu lượng nước, trên các đường ống dẫn nước vào nhà, vào từng căn hộ, trên các đường ống ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 585,
     "line_end": 586,
     "pdf_page_start": 9,
@@ -1232,6 +1297,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1243,7 +1309,7 @@
     "title": "5.2  Việc lựa chọn đồng hồ đo nước (kiểu cánh quạt và kiểu tuốc bin) để lắp đặt trên đư- ờng ống dẫn nước vào nhà cần căn cứ vào lưu lượng ngày lớn nhất chọn theo bảng 6.",
     "breadcrumb": "TCVN 4513:1988 > 5.1  Để đo lưu lượng nước, trên các đường ống dẫn nước vào nhà, vào từng căn hộ, trên các  > 5.2  Việc lựa chọn đồng hồ đo nước (kiểu cánh quạt và kiểu tuốc bin) để lắp đặt trên đư- ờng ống dẫn",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 589,
     "line_end": 594,
     "pdf_page_start": 9,
@@ -1253,6 +1319,7 @@
         "bang_06"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1266,7 +1333,7 @@
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
     "line_start": 597,
-    "line_end": 605,
+    "line_end": 615,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1274,6 +1341,7 @@
         "bang_06"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1285,14 +1353,15 @@
     "title": "5.3  Tổn thất áp lực trong đồng hồ đo nước kiểu cánh quạt và kiểu tuốc bin, xác định theo công thức dưới đây :",
     "breadcrumb": "TCVN 4513:1988 > 5.2  Việc lựa chọn đồng hồ đo nước (kiểu cánh quạt và kiểu tuốc bin) để lắp đặt trên đư- ờ > 5.3  Tổn thất áp lực trong đồng hồ đo nước kiểu cánh quạt và kiểu tuốc bin, xác định theo công thức ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 608,
-    "line_end": 609,
+    "jurisdiction": "CQXD",
+    "line_start": 618,
+    "line_end": 619,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1305,8 +1374,8 @@
     "breadcrumb": "TCVN 4513:1988 > 5.3  Tổn thất áp lực trong đồng hồ đo nước kiểu cánh quạt và kiểu tuốc bin, xác định theo  > $$h = S. q^{2} \\qquad (1)$$",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 612,
-    "line_end": 622,
+    "line_start": 622,
+    "line_end": 632,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1314,6 +1383,7 @@
         "bang_07"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1326,8 +1396,8 @@
     "breadcrumb": "TCVN 4513:1988 > 5.3  Tổn thất áp lực trong đồng hồ đo nước kiểu cánh quạt và kiểu tuốc bin, xác định theo  > Bảng 7",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 625,
-    "line_end": 632,
+    "line_start": 635,
+    "line_end": 642,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1335,6 +1405,7 @@
         "bang_07"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1346,14 +1417,15 @@
     "title": "5.4  Đồng hồ đo nước phải đặt ở mặt ngoài tường bao của nhà, chỗ đường ống dẫn nước vào nhà ở những chỗ dễ kiểm tra và dễ sửa chữa nhất.",
     "breadcrumb": "TCVN 4513:1988 > 5.3  Tổn thất áp lực trong đồng hồ đo nước kiểu cánh quạt và kiểu tuốc bin, xác định theo  > 5.4  Đồng hồ đo nước phải đặt ở mặt ngoài tường bao của nhà, chỗ đường ống dẫn nước vào nhà ở những ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 635,
-    "line_end": 644,
+    "jurisdiction": "CQXD",
+    "line_start": 645,
+    "line_end": 654,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1365,14 +1437,15 @@
     "title": "5.5  Khi chỉ có một đường ống dẫn nước vào nhà nối với hệ thống cấp nước sinh hoạt và chữa cháy bên trong thì phải đặt một đường ống vòng qua phía trước đồng hồ.",
     "breadcrumb": "TCVN 4513:1988 > 5.4  Đồng hồ đo nước phải đặt ở mặt ngoài tường bao của nhà, chỗ đường ống dẫn nước vào nh > 5.5  Khi chỉ có một đường ống dẫn nước vào nhà nối với hệ thống cấp nước sinh hoạt và chữa cháy bên ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 647,
-    "line_end": 652,
+    "jurisdiction": "CQXD",
+    "line_start": 657,
+    "line_end": 662,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1384,14 +1457,15 @@
     "title": "5.6  Đồng hồ kiểu cánh quạt phải đặt nằm ngang ; kiểu tuốc bin có thể đặt xiên, nằm ngang hay đặt đứng khi chiều dòng nước chảy từ dưới lên trên. Mỗi phía của đồng hồ đo nước phải đặt van khóa. Giữa đồng hồ đo nước và van khóa thứ hai (theo chiều nước chảy) đặt vòi xả. Trường hợp đồng hồ đo nước kiểu tuốc bin, đặt sau van khóa cần phải nối 1 đoạn ống thẳng dài bằng 5 lần đường kính ống cấp nước.",
     "breadcrumb": "TCVN 4513:1988 > 5.5  Khi chỉ có một đường ống dẫn nước vào nhà nối với hệ thống cấp nước sinh hoạt và chữa > 5.6  Đồng hồ kiểu cánh quạt phải đặt nằm ngang ; kiểu tuốc bin có thể đặt xiên, nằm ngang hay đặt đứ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 655,
-    "line_end": 658,
+    "jurisdiction": "CQXD",
+    "line_start": 665,
+    "line_end": 668,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1403,14 +1477,15 @@
     "title": "6.1  Tính toán thủy lực mạng lưới cấp nước bên trong theo lưu lượng lớn nhất trong một giây.",
     "breadcrumb": "TCVN 4513:1988 > 5.6  Đồng hồ kiểu cánh quạt phải đặt nằm ngang ; kiểu tuốc bin có thể đặt xiên, nằm ngang  > 6.1  Tính toán thủy lực mạng lưới cấp nước bên trong theo lưu lượng lớn nhất trong một giây.",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 661,
-    "line_end": 662,
+    "jurisdiction": "CQXD",
+    "line_start": 671,
+    "line_end": 672,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1422,14 +1497,15 @@
     "title": "6.2  Mạng lưới cấp nước sinh hoạt và mạng lưới cấp nước sản xuất sử dụng để chữa cháy phải bảo đảm lưu lượng nước chữa cháy khi lưu lượng nước dùng cho sinh hoạt và sản xuất lớn nhất trong một giây.",
     "breadcrumb": "TCVN 4513:1988 > 6.1  Tính toán thủy lực mạng lưới cấp nước bên trong theo lưu lượng lớn nhất trong một giâ > 6.2  Mạng lưới cấp nước sinh hoạt và mạng lưới cấp nước sản xuất sử dụng để chữa cháy phải bảo đảm l",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 665,
-    "line_end": 668,
+    "jurisdiction": "CQXD",
+    "line_start": 675,
+    "line_end": 678,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1441,14 +1517,15 @@
     "title": "6.3  Mạng lưới cấp nước sinh hoạt, mạng lưới cấp nước sản xuất và mạng lưới cấp nước chữa cháy phải tính để đảm bảo áp lực cần thiết của dụng cụ vệ sinh, thiết bị, vòi chữa cháy đặt cao nhất, xa nhất so với ống dẫn nước vào nhà.",
     "breadcrumb": "TCVN 4513:1988 > 6.2  Mạng lưới cấp nước sinh hoạt và mạng lưới cấp nước sản xuất sử dụng để chữa cháy phải > 6.3  Mạng lưới cấp nước sinh hoạt, mạng lưới cấp nước sản xuất và mạng lưới cấp nước chữa cháy phải ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 671,
-    "line_end": 672,
+    "jurisdiction": "CQXD",
+    "line_start": 681,
+    "line_end": 682,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1460,14 +1537,15 @@
     "title": "6.4  Đường kính ống cấp nước bên trong được tính toán với khả năng sử dụng tối đa áp lực có sẵn trên đường ống cấp nước bên ngoài.",
     "breadcrumb": "TCVN 4513:1988 > 6.3  Mạng lưới cấp nước sinh hoạt, mạng lưới cấp nước sản xuất và mạng lưới cấp nước chữa  > 6.4  Đường kính ống cấp nước bên trong được tính toán với khả năng sử dụng tối đa áp lực có sẵn trên",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 675,
-    "line_end": 676,
+    "jurisdiction": "CQXD",
+    "line_start": 685,
+    "line_end": 686,
     "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1479,14 +1557,15 @@
     "title": "6.5  Tốc độ nước chảy trong đường ống thép cấp nước sinh hoạt bên trong nhà không vượt quá các trị số sau:",
     "breadcrumb": "TCVN 4513:1988 > 6.4  Đường kính ống cấp nước bên trong được tính toán với khả năng sử dụng tối đa áp lực c > 6.5  Tốc độ nước chảy trong đường ống thép cấp nước sinh hoạt bên trong nhà không vượt quá các trị s",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 679,
-    "line_end": 688,
+    "jurisdiction": "CQXD",
+    "line_start": 689,
+    "line_end": 698,
     "pdf_page_start": 10,
     "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1498,9 +1577,9 @@
     "title": "6.6  Khi tổng số đương lượng của các dụng cụ vệ sinh từ 20 trở xuống, đường kính ống cấp nước cho phép lấy theo bảng 8.",
     "breadcrumb": "TCVN 4513:1988 > 6.5  Tốc độ nước chảy trong đường ống thép cấp nước sinh hoạt bên trong nhà không vượt quá > 6.6  Khi tổng số đương lượng của các dụng cụ vệ sinh từ 20 trở xuống, đường kính ống cấp nước cho ph",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 691,
-    "line_end": 692,
+    "jurisdiction": "CQXD",
+    "line_start": 701,
+    "line_end": 702,
     "pdf_page_start": 11,
     "pdf_page_end": 11,
     "adjacency": {
@@ -1508,6 +1587,7 @@
         "bang_08"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1520,8 +1600,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.6  Khi tổng số đương lượng của các dụng cụ vệ sinh từ 20 trở xuống, đường kính ống cấp n > Bảng 8",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 695,
-    "line_end": 700,
+    "line_start": 705,
+    "line_end": 710,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1529,6 +1609,7 @@
         "bang_08"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1540,9 +1621,9 @@
     "title": "6.7  Lưu lượng nước tính toán trong một giây cho nhà ở được xác định theo công thức",
     "breadcrumb": "TCVN 4513:1988 > 6.6  Khi tổng số đương lượng của các dụng cụ vệ sinh từ 20 trở xuống, đường kính ống cấp n > 6.7  Lưu lượng nước tính toán trong một giây cho nhà ở được xác định theo công thức",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 703,
-    "line_end": 726,
+    "jurisdiction": "CQXD",
+    "line_start": 713,
+    "line_end": 736,
     "pdf_page_start": 11,
     "pdf_page_end": 11,
     "adjacency": {
@@ -1551,6 +1632,7 @@
         "bang_10"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1563,8 +1645,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.7  Lưu lượng nước tính toán trong một giây cho nhà ở được xác định theo công thức > Bảng 9",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 733,
-    "line_end": 738,
+    "line_start": 743,
+    "line_end": 748,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1572,6 +1654,7 @@
         "bang_09"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1584,8 +1667,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.7  Lưu lượng nước tính toán trong một giây cho nhà ở được xác định theo công thức > Bảng 10",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 741,
-    "line_end": 748,
+    "line_start": 751,
+    "line_end": 758,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1593,6 +1676,7 @@
         "bang_10"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1604,14 +1688,15 @@
     "title": "6.8  Trường hợp nhà công cộng xây dựng trong nhóm nhà ở thì lưu lượng nước tính toán trong một giây cần phải xác định theo điều 6.9 và 6.10 của tiêu chuẩn này.",
     "breadcrumb": "TCVN 4513:1988 > 6.7  Lưu lượng nước tính toán trong một giây cho nhà ở được xác định theo công thức > 6.8  Trường hợp nhà công cộng xây dựng trong nhóm nhà ở thì lưu lượng nước tính toán trong một giây ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 751,
-    "line_end": 752,
+    "jurisdiction": "CQXD",
+    "line_start": 761,
+    "line_end": 762,
     "pdf_page_start": 11,
     "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1623,9 +1708,9 @@
     "title": "6.9  Lưu lượng nước tính toán trong một giây cho các cơ quan hành chính trụ sở, nhà trọ, khách sạn, nhà ở tập thể, kí túc xá, nhà trẻ, trường học, cơ quan giáo dục, bệnh viện đa khoa, nhà tắm công cộng, trại thiếu nhi, xác định theo công thức dưới đây:",
     "breadcrumb": "TCVN 4513:1988 > 6.8  Trường hợp nhà công cộng xây dựng trong nhóm nhà ở thì lưu lượng nước tính toán trong > 6.9  Lưu lượng nước tính toán trong một giây cho các cơ quan hành chính trụ sở, nhà trọ, khách sạn, ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 755,
-    "line_end": 768,
+    "jurisdiction": "CQXD",
+    "line_start": 765,
+    "line_end": 778,
     "pdf_page_start": 11,
     "pdf_page_end": 12,
     "adjacency": {
@@ -1633,6 +1718,7 @@
         "bang_11"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1645,8 +1731,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.9  Lưu lượng nước tính toán trong một giây cho các cơ quan hành chính trụ sở, nhà trọ, k > Bảng 11",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 771,
-    "line_end": 806,
+    "line_start": 781,
+    "line_end": 816,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1654,6 +1740,9 @@
         "bang_11"
       ],
       "templates": [],
+      "annexes": [
+        "phu_luc_3_luu_luong_nuoc_1_s_cho_nhu_cau_an_uong_sinh_h"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1665,9 +1754,9 @@
     "title": "6.10  Lưu lượng nước tính toán trong một giây cho nhu cầu sinh hoạt trong nhà sản xuất và các phòng sinh hoạt của xí nghiệp công nghiệp, phòng, gian khán giả, công trình thể dục thể thao, xí nghiệp ăn uống công cộng, xác định theo công thức:",
     "breadcrumb": "TCVN 4513:1988 > 6.9  Lưu lượng nước tính toán trong một giây cho các cơ quan hành chính trụ sở, nhà trọ, k > 6.10  Lưu lượng nước tính toán trong một giây cho nhu cầu sinh hoạt trong nhà sản xuất và các phòng ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 809,
-    "line_end": 822,
+    "jurisdiction": "CQXD",
+    "line_start": 819,
+    "line_end": 832,
     "pdf_page_start": 12,
     "pdf_page_end": 12,
     "adjacency": {
@@ -1676,6 +1765,7 @@
         "bang_13"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1687,9 +1777,9 @@
     "title": "6.11  Hệ số hoạt động đồng thời của các dụng cụ vệ sinh trong nhà sản xuất và các phòng sinh hoạt của xí nghiệp công nghiệp tùy thuộc vào số lượng dụng cụ vệ sinh lấy theo bảng 12.",
     "breadcrumb": "TCVN 4513:1988 > 6.10  Lưu lượng nước tính toán trong một giây cho nhu cầu sinh hoạt trong nhà sản xuất và  > 6.11  Hệ số hoạt động đồng thời của các dụng cụ vệ sinh trong nhà sản xuất và các phòng sinh hoạt củ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 825,
-    "line_end": 826,
+    "jurisdiction": "CQXD",
+    "line_start": 835,
+    "line_end": 836,
     "pdf_page_start": 12,
     "pdf_page_end": 12,
     "adjacency": {
@@ -1697,6 +1787,7 @@
         "bang_12"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1708,9 +1799,9 @@
     "title": "6.12  Hệ số hoạt động đồng thời của các dụng cụ vệ sinh trong các phòng, gian khán giả, các công trình thể thao, xí nghiệp ăn uống công cộng lấy theo bảng 13.",
     "breadcrumb": "TCVN 4513:1988 > 6.11  Hệ số hoạt động đồng thời của các dụng cụ vệ sinh trong nhà sản xuất và các phòng si > 6.12  Hệ số hoạt động đồng thời của các dụng cụ vệ sinh trong các phòng, gian khán giả, các công trì",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 829,
-    "line_end": 830,
+    "jurisdiction": "CQXD",
+    "line_start": 839,
+    "line_end": 840,
     "pdf_page_start": 12,
     "pdf_page_end": 12,
     "adjacency": {
@@ -1718,6 +1809,7 @@
         "bang_13"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1729,14 +1821,15 @@
     "title": "6.13  Lưu lượng nước tính toán trong l giây cho nhu cầu sản xuất phải xác định theo phần công nghệ của thiết kế có kể tới chế độ tiêu thụ nước.",
     "breadcrumb": "TCVN 4513:1988 > 6.12  Hệ số hoạt động đồng thời của các dụng cụ vệ sinh trong các phòng, gian khán giả, cá > 6.13  Lưu lượng nước tính toán trong l giây cho nhu cầu sản xuất phải xác định theo phần công nghệ c",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 833,
-    "line_end": 836,
+    "jurisdiction": "CQXD",
+    "line_start": 843,
+    "line_end": 846,
     "pdf_page_start": 12,
     "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1749,8 +1842,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.13  Lưu lượng nước tính toán trong l giây cho nhu cầu sản xuất phải xác định theo phần c > Bảng 12",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 839,
-    "line_end": 850,
+    "line_start": 849,
+    "line_end": 866,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1758,6 +1851,7 @@
         "bang_12"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1769,14 +1863,15 @@
     "title": "6.14  Tổn thất áp lực do ma sát bên trong đường ống cấp nước bằng thép hay gang, xác định theo bảng tính thủy lực và công thức dưới đây:",
     "breadcrumb": "TCVN 4513:1988 > 6.13  Lưu lượng nước tính toán trong l giây cho nhu cầu sản xuất phải xác định theo phần c > 6.14  Tổn thất áp lực do ma sát bên trong đường ống cấp nước bằng thép hay gang, xác định theo bảng ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 857,
-    "line_end": 868,
+    "jurisdiction": "CQXD",
+    "line_start": 873,
+    "line_end": 884,
     "pdf_page_start": 13,
     "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1789,8 +1884,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.14  Tổn thất áp lực do ma sát bên trong đường ống cấp nước bằng thép hay gang, xác định  > Bảng 13",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 871,
-    "line_end": 876,
+    "line_start": 887,
+    "line_end": 892,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1798,6 +1893,7 @@
         "bang_13"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1809,9 +1905,9 @@
     "title": "6.15  Sức cản đơn vị A dùng cho ống thép lấy theo bảng 14 với trường hợp khi tốc độ nước trong ống là 1,2m/s, và lớn hơn. Còn khi tốc độ nhỏ hơn 1,2m/s trị số A phải nhân với hệ số K. Hệ số K lấy theo bảng 15.",
     "breadcrumb": "TCVN 4513:1988 > 6.14  Tổn thất áp lực do ma sát bên trong đường ống cấp nước bằng thép hay gang, xác định  > 6.15  Sức cản đơn vị A dùng cho ống thép lấy theo bảng 14 với trường hợp khi tốc độ nước trong ống l",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 879,
-    "line_end": 880,
+    "jurisdiction": "CQXD",
+    "line_start": 895,
+    "line_end": 896,
     "pdf_page_start": 13,
     "pdf_page_end": 14,
     "adjacency": {
@@ -1820,6 +1916,7 @@
         "bang_15"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1832,8 +1929,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.15  Sức cản đơn vị A dùng cho ống thép lấy theo bảng 14 với trường hợp khi tốc độ nước t > Bảng 14",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 883,
-    "line_end": 897,
+    "line_start": 899,
+    "line_end": 913,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1841,6 +1938,7 @@
         "bang_14"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1853,8 +1951,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.15  Sức cản đơn vị A dùng cho ống thép lấy theo bảng 14 với trường hợp khi tốc độ nước t > Bảng 15",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 900,
-    "line_end": 905,
+    "line_start": 916,
+    "line_end": 921,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1862,6 +1960,7 @@
         "bang_15"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1873,14 +1972,15 @@
     "title": "6.16  Khi tính toán mạng lưới cấp nước bên trong cần tính thêm tổn thất áp lực cục bộ lấy bằng phần trăm tổn thất áp lực do ma sát theo chiều dài ống:",
     "breadcrumb": "TCVN 4513:1988 > 6.15  Sức cản đơn vị A dùng cho ống thép lấy theo bảng 14 với trường hợp khi tốc độ nước t > 6.16  Khi tính toán mạng lưới cấp nước bên trong cần tính thêm tổn thất áp lực cục bộ lấy bằng phần ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 908,
-    "line_end": 917,
+    "jurisdiction": "CQXD",
+    "line_start": 924,
+    "line_end": 933,
     "pdf_page_start": 14,
     "pdf_page_end": 14,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1892,14 +1992,15 @@
     "title": "6.17  Trường hợp mạng lưới cấp nước nối với nhiều ống dẫn nước vào, khi tính toán cần tính với điều kiện đóng một trong các ống dẫn nước vào. Trường hợp có hai ống dẫn nước vào, mỗi ống phải tính với 100% lưu lượng nước chữa cháy, khi có trên 2 ống, mỗi ống tính 50% lưu lượng nước chảy qua.",
     "breadcrumb": "TCVN 4513:1988 > 6.16  Khi tính toán mạng lưới cấp nước bên trong cần tính thêm tổn thất áp lực cục bộ lấy  > 6.17  Trường hợp mạng lưới cấp nước nối với nhiều ống dẫn nước vào, khi tính toán cần tính với điều ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 920,
-    "line_end": 923,
+    "jurisdiction": "CQXD",
+    "line_start": 936,
+    "line_end": 939,
     "pdf_page_start": 14,
     "pdf_page_end": 14,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1911,9 +2012,9 @@
     "title": "6.18  áp lực của cột nước chữa cháy phụ thuộc vào đường kính miệng lăng phun nước và bán kính hoạt động của cột nước dày đặc lấy theo bảng 16.",
     "breadcrumb": "TCVN 4513:1988 > 6.17  Trường hợp mạng lưới cấp nước nối với nhiều ống dẫn nước vào, khi tính toán cần tính > 6.18  áp lực của cột nước chữa cháy phụ thuộc vào đường kính miệng lăng phun nước và bán kính hoạt đ",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 926,
-    "line_end": 935,
+    "jurisdiction": "CQXD",
+    "line_start": 942,
+    "line_end": 951,
     "pdf_page_start": 14,
     "pdf_page_end": 14,
     "adjacency": {
@@ -1921,6 +2022,7 @@
         "bang_16"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1932,14 +2034,15 @@
     "title": "6.19  Tổn thất áp lực trong ống vòi rồng bằng vải bạt xác định theo công thức:",
     "breadcrumb": "TCVN 4513:1988 > 6.18  áp lực của cột nước chữa cháy phụ thuộc vào đường kính miệng lăng phun nước và bán k > 6.19  Tổn thất áp lực trong ống vòi rồng bằng vải bạt xác định theo công thức:",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 938,
-    "line_end": 957,
+    "jurisdiction": "CQXD",
+    "line_start": 954,
+    "line_end": 973,
     "pdf_page_start": 14,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1952,8 +2055,8 @@
     "breadcrumb": "TCVN 4513:1988 > 6.19  Tổn thất áp lực trong ống vòi rồng bằng vải bạt xác định theo công thức: > Bảng 16",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 960,
-    "line_end": 971,
+    "line_start": 976,
+    "line_end": 987,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -1961,6 +2064,7 @@
         "bang_16"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1972,14 +2076,15 @@
     "title": "6.20  Tính toán thủy lực cho thiết bị chữa cháy tự động theo chỉ dẫn thiết kế của các thiết bị đó.",
     "breadcrumb": "TCVN 4513:1988 > 6.19  Tổn thất áp lực trong ống vòi rồng bằng vải bạt xác định theo công thức: > 6.20  Tính toán thủy lực cho thiết bị chữa cháy tự động theo chỉ dẫn thiết kế của các thiết bị đó.",
     "source_file": "tcvn_4513_1988.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 974,
-    "line_end": 977,
+    "jurisdiction": "CQXD",
+    "line_start": 990,
+    "line_end": 993,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1992,13 +2097,14 @@
     "breadcrumb": "TCVN 4513:1988 > 6.20  Tính toán thủy lực cho thiết bị chữa cháy tự động theo chỉ dẫn thiết kế của các thiế > 7.1  Trường hợp mạng lưới đường ống cấp nước bên ngoài thường xuyên hay từng thời gian không có đủ á",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 980,
-    "line_end": 983,
+    "line_start": 996,
+    "line_end": 999,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2011,13 +2117,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.1  Trường hợp mạng lưới đường ống cấp nước bên ngoài thường xuyên hay từng thời gian khô > 7.2  Kiểu loại và chế độ làm việc của máy bơm phải được xác định trên cơ sở so sánh kinh tế kĩ thuật",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 986,
-    "line_end": 993,
+    "line_start": 1002,
+    "line_end": 1009,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2030,13 +2137,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.2  Kiểu loại và chế độ làm việc của máy bơm phải được xác định trên cơ sở so sánh kinh t > 7.3  Cho phép đặt riêng máy bơm cấp nước sinh hoạt và nước chữa cháy trong một trạm hay kết hợp với ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 996,
-    "line_end": 999,
+    "line_start": 1012,
+    "line_end": 1015,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2049,13 +2157,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.3  Cho phép đặt riêng máy bơm cấp nước sinh hoạt và nước chữa cháy trong một trạm hay kế > 7.4  Không cho phép đặt máy bơm trực tiếp dưới các căn hộ, các phòng của nhà trẻ, các lớp học của tr",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1002,
-    "line_end": 1003,
+    "line_start": 1018,
+    "line_end": 1019,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2068,13 +2177,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.4  Không cho phép đặt máy bơm trực tiếp dưới các căn hộ, các phòng của nhà trẻ, các lớp  > 7.5  Máy bơm trong nhà sản xuất nên bố trí ngay trong xưởng dùng nước. Trường hợp máy bơm đặt trong ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1006,
-    "line_end": 1007,
+    "line_start": 1022,
+    "line_end": 1023,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2087,13 +2197,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.5  Máy bơm trong nhà sản xuất nên bố trí ngay trong xưởng dùng nước. Trường hợp máy bơm  > 7.6  Máy bơm phục vụ cho l nhóm nhà ở đặt trong trạm riêng, cũng như máy bơm sản xuất cỡ lớn cần thi",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1010,
-    "line_end": 1011,
+    "line_start": 1026,
+    "line_end": 1027,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2106,13 +2217,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.6  Máy bơm phục vụ cho l nhóm nhà ở đặt trong trạm riêng, cũng như máy bơm sản xuất cỡ l > 7.7  Công suất của máy bơm nước sinh hoạt, sản xuất có bể chứa nước cần tính theo lưu lượng giờ lớn ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1014,
-    "line_end": 1015,
+    "line_start": 1030,
+    "line_end": 1031,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2125,13 +2237,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.7  Công suất của máy bơm nước sinh hoạt, sản xuất có bể chứa nước cần tính theo lưu lượn > 7.8  Máy bơm có thể điều khiển bằng tay, điều khiển từ xa hay có thiết bị điều khiển tự động. Khi má",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1018,
-    "line_end": 1019,
+    "line_start": 1034,
+    "line_end": 1035,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2144,13 +2257,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.8  Máy bơm có thể điều khiển bằng tay, điều khiển từ xa hay có thiết bị điều khiển tự độ > 7.9  Cho phép đặt máy bơm chữa cháy mà không cần máy bơm dự phòng trong các trường hợp sau đây :",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1022,
-    "line_end": 1027,
+    "line_start": 1038,
+    "line_end": 1043,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2163,13 +2277,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.9  Cho phép đặt máy bơm chữa cháy mà không cần máy bơm dự phòng trong các trường hợp sau > 7.10  Máy bơm của hệ thống cấp nước chữa cháy trong nhà có phân vùng cấp nước, các công trình đặc bi",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1030,
-    "line_end": 1033,
+    "line_start": 1046,
+    "line_end": 1049,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2182,13 +2297,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.10  Máy bơm của hệ thống cấp nước chữa cháy trong nhà có phân vùng cấp nước, các công tr > 7.11  Máy bơm có két nước khí nén phải thiết kế điều khiển tự động.",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1036,
-    "line_end": 1037,
+    "line_start": 1052,
+    "line_end": 1053,
     "pdf_page_start": 15,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2201,13 +2317,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.11  Máy bơm có két nước khí nén phải thiết kế điều khiển tự động. > 7.12  Phải bảo đảm máy bơm vận hành thuận lợi, theo các yêu cầu sau :",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1040,
-    "line_end": 1047,
+    "line_start": 1056,
+    "line_end": 1063,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2220,13 +2337,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.12  Phải bảo đảm máy bơm vận hành thuận lợi, theo các yêu cầu sau : > 7.13  Trục máy bơm nước cần đặt thấp hơn mực nước thấp nhất của nguồn nước. Trường hợp máy bơm đặt c",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1050,
-    "line_end": 1051,
+    "line_start": 1066,
+    "line_end": 1067,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2239,13 +2357,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.13  Trục máy bơm nước cần đặt thấp hơn mực nước thấp nhất của nguồn nước. Trường hợp máy > 7.14  Khi máy bơm hút nước từ bể chứa có hai máy bơm trở lên thì số lượng ống hút ít nhất là 2. Mỗi ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1054,
-    "line_end": 1057,
+    "line_start": 1070,
+    "line_end": 1073,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2258,13 +2377,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.14  Khi máy bơm hút nước từ bể chứa có hai máy bơm trở lên thì số lượng ống hút ít nhất  > 7.15  Trên đường ống đẩy ở mỗi máy bơm phải có van khóa, van một chiều và đồng hồ áp lực, trên đường",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1060,
-    "line_end": 1061,
+    "line_start": 1076,
+    "line_end": 1077,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2277,13 +2397,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.15  Trên đường ống đẩy ở mỗi máy bơm phải có van khóa, van một chiều và đồng hồ áp lực,  > 7.16  Đối với máy bơm (chữa cháy, sinh hoạt, sản xuất) không cho phép ngừng cấp nước phải bảo đảm cấ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1064,
-    "line_end": 1065,
+    "line_start": 1080,
+    "line_end": 1081,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2296,13 +2417,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.16  Đối với máy bơm (chữa cháy, sinh hoạt, sản xuất) không cho phép ngừng cấp nước phải  > 7.17  Máy bơm và động cơ điện phải nằm trên cùng trục.",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1068,
-    "line_end": 1069,
+    "line_start": 1084,
+    "line_end": 1085,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2315,13 +2437,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.17  Máy bơm và động cơ điện phải nằm trên cùng trục. > 7.18  Máy bơm phải đặt trên bệ móng cao hơn mặt nền nhà tối thiểu là 0,2m.",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1072,
-    "line_end": 1075,
+    "line_start": 1088,
+    "line_end": 1091,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2334,13 +2457,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.18  Máy bơm phải đặt trên bệ móng cao hơn mặt nền nhà tối thiểu là 0,2m. > 7.19  Khoảng cách cho phép nhỏ nhất giữa các thiết bị đặt trong phòng máy bơm, theo quy định sau:",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1078,
-    "line_end": 1089,
+    "line_start": 1094,
+    "line_end": 1105,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2353,13 +2477,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.19  Khoảng cách cho phép nhỏ nhất giữa các thiết bị đặt trong phòng máy bơm, theo quy đị > 7.20  Chiều cao phòng của trạm bơm có thiết bị nâng cần phải bảo đảm khoảng cách thông thủy từ đáy v",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1092,
-    "line_end": 1095,
+    "line_start": 1108,
+    "line_end": 1111,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2372,13 +2497,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.20  Chiều cao phòng của trạm bơm có thiết bị nâng cần phải bảo đảm khoảng cách thông thủ > 7.21  Phải có cấu tạo cách âm cho máy bơm cấp nước sinh họat trong nhà ở và nhà công cộng. Máy bơm c",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1098,
-    "line_end": 1099,
+    "line_start": 1114,
+    "line_end": 1115,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2391,13 +2517,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.21  Phải có cấu tạo cách âm cho máy bơm cấp nước sinh họat trong nhà ở và nhà công cộng. > 7.22  Mạng lưới đường ống cấp nước bên trong tăng áp lực theo phương án máy bơm có két nước khí nén ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1102,
-    "line_end": 1103,
+    "line_start": 1118,
+    "line_end": 1119,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2410,13 +2537,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.22  Mạng lưới đường ống cấp nước bên trong tăng áp lực theo phương án máy bơm có két nướ > 8  KÉT NƯỚC ÁP LỰC VÀ BỂ CHỨA NƯỚC",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1106,
-    "line_end": 1107,
+    "line_start": 1122,
+    "line_end": 1123,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2429,13 +2557,14 @@
     "breadcrumb": "TCVN 4513:1988 > 7.22  Mạng lưới đường ống cấp nước bên trong tăng áp lực theo phương án máy bơm có két nướ > 8.1  Két nước áp lực phải bảo đảm chứa được một khối lượng nước dự trữ để điều chỉnh chế độ nước khô",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1110,
-    "line_end": 1117,
+    "line_start": 1126,
+    "line_end": 1133,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2448,13 +2577,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.1  Két nước áp lực phải bảo đảm chứa được một khối lượng nước dự trữ để điều chỉnh chế đ > 8.2  Dung tích điều hòa của két nước áp lực hoặc két nước khí nén của máy bơm nước sinh hoạt và sản ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1120,
-    "line_end": 1125,
+    "line_start": 1136,
+    "line_end": 1137,
     "pdf_page_start": 16,
     "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2463,17 +2593,18 @@
   {
     "clause_id": "formula-8",
     "anchor": "formula-8",
-    "title": "$$\\dots \\qquad (8)$$",
-    "breadcrumb": "TCVN 4513:1988 > 8.2  Dung tích điều hòa của két nước áp lực hoặc két nước khí nén của máy bơm nước sinh ho > $$\\dots \\qquad (8)$$",
+    "title": "$$W = \\frac{Q_b}{4 \\cdot h} \\qquad (8)$$",
+    "breadcrumb": "TCVN 4513:1988 > 8.2  Dung tích điều hòa của két nước áp lực hoặc két nước khí nén của máy bơm nước sinh ho > $$W = \\frac{Q_b}{4 \\cdot h} \\qquad (8)$$",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1128,
-    "line_end": 1144,
+    "line_start": 1140,
+    "line_end": 1155,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2486,13 +2617,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.2  Dung tích điều hòa của két nước áp lực hoặc két nước khí nén của máy bơm nước sinh ho > 8.3  Két nước áp lực và bể chứa nước có máy bơm tăng áp dùng để chữa cháy phải dự trữ một lượng nước",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1147,
-    "line_end": 1154,
+    "line_start": 1158,
+    "line_end": 1165,
     "pdf_page_start": 17,
     "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2505,13 +2637,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.3  Két nước áp lực và bể chứa nước có máy bơm tăng áp dùng để chữa cháy phải dự trữ một  > 8.4  Dung tích toàn phần của két nước khí nén cần xác định theo công thức :",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1157,
-    "line_end": 1158,
+    "line_start": 1168,
+    "line_end": 1169,
     "pdf_page_start": 17,
     "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2524,13 +2657,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.4  Dung tích toàn phần của két nước khí nén cần xác định theo công thức : > $$V_K = W \\frac{\\beta}{1 - \\alpha} \\qquad (9)$$",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1161,
-    "line_end": 1183,
+    "line_start": 1172,
+    "line_end": 1194,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2543,13 +2677,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.4  Dung tích toàn phần của két nước khí nén cần xác định theo công thức : > 8.5  Chiều cao đặt két nước áp lực hở và áp lực nhỏ nhất trong két nước khí nén phải bảo đảm áp lực ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1186,
-    "line_end": 1187,
+    "line_start": 1197,
+    "line_end": 1198,
     "pdf_page_start": 17,
     "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2562,13 +2697,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.5  Chiều cao đặt két nước áp lực hở và áp lực nhỏ nhất trong két nước khí nén phải bảo đ > 8.6  Két nước áp lực và két nước khí nén chứa nước sinh hoạt làm bằng thép tấm và phải quét sơn cả t",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1190,
-    "line_end": 1193,
+    "line_start": 1201,
+    "line_end": 1204,
     "pdf_page_start": 17,
     "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2581,13 +2717,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.6  Két nước áp lực và két nước khí nén chứa nước sinh hoạt làm bằng thép tấm và phải qué > 8.7  Két nước áp lực phải có đầy đủ thiết bị:",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1196,
-    "line_end": 1217,
+    "line_start": 1207,
+    "line_end": 1228,
     "pdf_page_start": 17,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2600,13 +2737,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.7  Két nước áp lực phải có đầy đủ thiết bị: > 8.8  Trường hợp trong một nhà có nhiều két nước áp lực thì mỗi két phải bố trí đầy đủ những bộ phận ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1220,
-    "line_end": 1221,
+    "line_start": 1231,
+    "line_end": 1232,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2619,13 +2757,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.8  Trường hợp trong một nhà có nhiều két nước áp lực thì mỗi két phải bố trí đầy đủ nhữn > 8.9  Két nước chữa cháy phải đặt thiết bị báo mực nước liên lạc với phòng nhân viên chữa cháy, phòng",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1224,
-    "line_end": 1225,
+    "line_start": 1235,
+    "line_end": 1236,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2638,8 +2777,8 @@
     "breadcrumb": "TCVN 4513:1988 > 8.9  Két nước chữa cháy phải đặt thiết bị báo mực nước liên lạc với phòng nhân viên chữa c > 8.10  Khoảng cách giữa các két nước áp lực và khoảng cách giữa thành két với các kết cấu của nhà khô",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1228,
-    "line_end": 1229,
+    "line_start": 1239,
+    "line_end": 1240,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
@@ -2647,6 +2786,7 @@
         "bang_17"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2659,8 +2799,8 @@
     "breadcrumb": "TCVN 4513:1988 > 8.10  Khoảng cách giữa các két nước áp lực và khoảng cách giữa thành két với các kết cấu c > Bảng 17",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1232,
-    "line_end": 1237,
+    "line_start": 1243,
+    "line_end": 1248,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -2668,6 +2808,7 @@
         "bang_17"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2680,13 +2821,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.10  Khoảng cách giữa các két nước áp lực và khoảng cách giữa thành két với các kết cấu c > 8.11  Dung tích điều hòa của bể chứa nước phục vụ cho máy bơm nước sinh hoạt, tăng áp cho công trình",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1240,
-    "line_end": 1253,
+    "line_start": 1251,
+    "line_end": 1264,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2699,13 +2841,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.11  Dung tích điều hòa của bể chứa nước phục vụ cho máy bơm nước sinh hoạt, tăng áp cho  > 8.12  Dung tích toàn phần của bể chứa nước phục vụ cho máy bơm tăng áp cung cấp nước sinh hoạt cho c",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1256,
-    "line_end": 1257,
+    "line_start": 1267,
+    "line_end": 1268,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2718,13 +2861,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.12  Dung tích toàn phần của bể chứa nước phục vụ cho máy bơm tăng áp cung cấp nước sinh  > $$V_{BC} = W_{BC} + W_{1} \\qquad (12)$$",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1260,
-    "line_end": 1270,
+    "line_start": 1271,
+    "line_end": 1281,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2737,13 +2881,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.12  Dung tích toàn phần của bể chứa nước phục vụ cho máy bơm tăng áp cung cấp nước sinh  > 8.13  Bể chứa có thể xây dựng bằng bê tông cốt thép hay gạch, vật liệu dùng được quy định theo dung ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1273,
-    "line_end": 1274,
+    "line_start": 1284,
+    "line_end": 1285,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2756,13 +2901,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.13  Bể chứa có thể xây dựng bằng bê tông cốt thép hay gạch, vật liệu dùng được quy định  > 8.14  Bể chứa nước có thể thiết kế theo dạng hình tròn, hình chữ nhật... đặt trong nhà hay ngoài nhà",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1277,
-    "line_end": 1280,
+    "line_start": 1288,
+    "line_end": 1291,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2775,13 +2921,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.14  Bể chứa nước có thể thiết kế theo dạng hình tròn, hình chữ nhật... đặt trong nhà hay > 8.15  Két nước khí nén phải có ống dẫn nước vào ống phân phối nước, ống xả van an toàn,áp lực kế, th",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1283,
-    "line_end": 1286,
+    "line_start": 1294,
+    "line_end": 1297,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2794,13 +2941,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.15  Két nước khí nén phải có ống dẫn nước vào ống phân phối nước, ống xả van an toàn,áp  > 9  YÊU CẦN ĐỐI VỚI MẠNG LƯỚI ĐƯỜNG ỐNG CẤP NƯỚC BÊN TRONG, XÂY DỰNG Ở VÙNG ĐẤT YẾU",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1289,
-    "line_end": 1290,
+    "line_start": 1300,
+    "line_end": 1301,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2813,13 +2961,14 @@
     "breadcrumb": "TCVN 4513:1988 > 8.15  Két nước khí nén phải có ống dẫn nước vào ống phân phối nước, ống xả van an toàn,áp  > 9.1  Đường ống cấp nước bên trong nhà phải đặt cao hơn mặt sàn tầng l hoặc tầng hầm, đặt hở và ở vị ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1293,
-    "line_end": 1294,
+    "line_start": 1304,
+    "line_end": 1305,
     "pdf_page_start": 18,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2832,13 +2981,14 @@
     "breadcrumb": "TCVN 4513:1988 > 9.1  Đường ống cấp nước bên trong nhà phải đặt cao hơn mặt sàn tầng l hoặc tầng hầm, đặt h > 9.2  Đường ống dẫn nước vào hệ thống cấp nước bên trong xây dựng ở vùng đất đã xử lí lún, cho phép t",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1297,
-    "line_end": 1298,
+    "line_start": 1308,
+    "line_end": 1309,
     "pdf_page_start": 18,
     "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2851,13 +3001,14 @@
     "breadcrumb": "TCVN 4513:1988 > 9.2  Đường ống dẫn nước vào hệ thống cấp nước bên trong xây dựng ở vùng đất đã xử lí lún,  > 9.3  Không cho phép đặt đường ống dẫn nước vào nhà ở dưới đáy móng mà chỉ được phép đi qua tường món",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1301,
-    "line_end": 1302,
+    "line_start": 1312,
+    "line_end": 1313,
     "pdf_page_start": 19,
     "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2870,13 +3021,14 @@
     "breadcrumb": "TCVN 4513:1988 > 9.3  Không cho phép đặt đường ống dẫn nước vào nhà ở dưới đáy móng mà chỉ được phép đi qua > 9.4  Trước khi đặt đường ống trong tường móng nhà hoặc tường hầm cần phải chừa lỗ ở những vị trí đó.",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1305,
-    "line_end": 1306,
+    "line_start": 1316,
+    "line_end": 1317,
     "pdf_page_start": 19,
     "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2889,13 +3041,14 @@
     "breadcrumb": "TCVN 4513:1988 > 9.4  Trước khi đặt đường ống trong tường móng nhà hoặc tường hầm cần phải chừa lỗ ở những  > 9.5  Không cho phép ngàm cứng đường ống trong tường móng. Sau khi đặt ống, cần chèn chặt lỗ bằng dây",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1309,
-    "line_end": 1310,
+    "line_start": 1320,
+    "line_end": 1321,
     "pdf_page_start": 19,
     "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2908,13 +3061,14 @@
     "breadcrumb": "TCVN 4513:1988 > 9.5  Không cho phép ngàm cứng đường ống trong tường móng. Sau khi đặt ống, cần chèn chặt l > 9.6  Đường ống dẫn nước vào nhà phải dùng ống thép hoặc ống chất dẻo. Cho phép dùng ống gang cấp nướ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1313,
-    "line_end": 1314,
+    "line_start": 1324,
+    "line_end": 1325,
     "pdf_page_start": 19,
     "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2927,13 +3081,14 @@
     "breadcrumb": "TCVN 4513:1988 > 9.6  Đường ống dẫn nước vào nhà phải dùng ống thép hoặc ống chất dẻo. Cho phép dùng ống ga > 9.7  Khi thiết kế mạng lưới đường ống, cấp nước bên trong xây dựng ở vùng động đất; ngoài việc tuân ",
     "source_file": "tcvn_4513_1988.md",
     "jurisdiction": "CQXD",
-    "line_start": 1317,
-    "line_end": 1321,
+    "line_start": 1328,
+    "line_end": 1332,
     "pdf_page_start": 19,
     "pdf_page_end": 23,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2953,6 +3108,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_1_tieu_chuan_dung_nuoc_cho_mot_lan_hay_cua_mot"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2972,6 +3130,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_1_tieu_chuan_dung_nuoc_cho_mot_lan_hay_cua_mot"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2991,6 +3152,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_2_luu_luong_nuoc_1_s_trong_nha_o_phu_thuoc_vao"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3010,6 +3174,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_2_luu_luong_nuoc_1_s_trong_nha_o_phu_thuoc_vao"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3029,6 +3196,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_3_luu_luong_nuoc_1_s_cho_nhu_cau_an_uong_sinh_h"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3048,6 +3218,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_3_luu_luong_nuoc_1_s_cho_nhu_cau_an_uong_sinh_h"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3067,6 +3240,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_3_luu_luong_nuoc_1_s_cho_nhu_cau_an_uong_sinh_h"
+      ],
       "internal_refs": [],
       "external_refs": []
     },

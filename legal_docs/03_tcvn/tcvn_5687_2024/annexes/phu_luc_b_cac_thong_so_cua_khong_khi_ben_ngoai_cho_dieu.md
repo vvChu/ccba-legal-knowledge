@@ -413,6 +413,21 @@
 | 400 | 0,954 | 58,07 (13,87) | 21,7 | 86,5 | 20,1 | 1004,8 |
 | 450 | 0,949 | 58,09 (13,87) | 21,8 | 86,1 | 20,1 | 1004,8 |
 | 500 | 0,943 | 58,10 (13,88) | 21,9 | 85,7 | 20,1 | 1004,8 |
-| **Các ký hiệu trong Bảng B.1:<br>m  là số giờ cho phép không bảo đảm chế độ nhiệt ẩm bên trong nhà;<br>$P_{e}$ là xác suất đảm bảo điều kiện tiện nghi nhiệt trong nhà;<br>I  là Entanpy của không khí;<br>t  là nhiệt độ khô của không khí;<br>$t_{u}$  là nhiệt độ ướt của không khí;<br>φ  là độ ẩm tương đối của không khí;<br>$P_{kq}$  là áp suất khí quyển.** |  |  |  |  |  |  |
+
+Các ký hiệu trong Bảng B.1:
+
+m  là số giờ cho phép không bảo đảm chế độ nhiệt ẩm bên trong nhà;
+
+$P_{e}$ là xác suất đảm bảo điều kiện tiện nghi nhiệt trong nhà;
+
+I  là Entanpy của không khí;
+
+t  là nhiệt độ khô của không khí;
+
+$t_{u}$  là nhiệt độ ướt của không khí;
+
+φ  là độ ẩm tương đối của không khí;
+
+$P_{kq}$  là áp suất khí quyển.
 
 > **CHÚ THÍCH:** Trong Bảng B.1 hiện chỉ có số liệu cho 15 địa phương đại diện cho tất cả 7 vùng khí hậu. Các số liệu cho các địa phương khác sẽ được cập nhật bổ sung. Đối với các địa phương chưa có trong Bảng B.1 tạm thời có thể tham khảo số liệu cho địa phương lân cận; có thể nội suy theo khoảng cách giữa hai địa phương nằm liền kề hai bên hoặc chọn theo vùng khí hậu nêu trong [2].

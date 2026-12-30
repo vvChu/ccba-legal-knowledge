@@ -17,8 +17,8 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính p](./nghi_dinh_225_2025_nd_cp.md#dieu-1) `[L32–L33]`
-- [Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 115/2024/NĐ-CP ngày 16 tháng 9 năm 2024 của Chính p](./nghi_dinh_225_2025_nd_cp.md#dieu-2) `[L265–L266]`
+- [Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính p…](./nghi_dinh_225_2025_nd_cp.md#dieu-1) `[L32–L33]`
+- [Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 115/2024/NĐ-CP ngày 16 tháng 9 năm 2024 của Chính p…](./nghi_dinh_225_2025_nd_cp.md#dieu-2) `[L265–L266]`
 - [Điều 44c. Dự án áp dụng hình thức chỉ định nhà đầu tư](./nghi_dinh_225_2025_nd_cp.md#dieu-44c) `[L481–L482]`
 - [Điều 44d. Quy trình chỉ định nhà đầu tư](./nghi_dinh_225_2025_nd_cp.md#dieu-44d) `[L509–L510]`
 - [Điều 61b. Điều kiện xem xét, giải quyết kiến nghị](./nghi_dinh_225_2025_nd_cp.md#dieu-61b) `[L787–L788]`

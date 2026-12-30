@@ -1,6 +1,9 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (PHỤ LỤC I)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 23,
   "columns_count": 6,
   "headers": [
@@ -112,8 +115,8 @@
       "STT": "1.5[59]",
       "Các hạng mục công trình": "Thư viện",
       "Tiêu chuẩn tối thiểu": "0,60m2/trẻ em",
-      "Tiêu chuẩn mức độ 1": "- 0,60m2/trẻ em; - phòng đọc trẻ em 1,50m2/chỗ; - phòng đọc giáo viên 2,40m2/chỗ; - kho sách kín 2,5m2/ 1000 đơn vị tài nguyên thông tin; kho sách mở 4,5m2/1000  đơn vị tài nguyên thông tin; - khu mượn trả và quản lý 6m2/người làm công tác thư viện",
-      "Tiêu chuẩn mức độ 2": "- 0,60m2/trẻ em; - phòng đọc trẻ em 1,50m2/chỗ; - phòng đọc giáo viên 2,40m2/chỗ; - kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin; kho sách mở 4,5m2/ 1000 đơn vị tài nguyên thông tin; - khu mượn trả và quản lý 6m2/người làm công tác thư viện",
+      "Tiêu chuẩn mức độ 1": "- 0,60m2/trẻ em;\n- phòng đọc trẻ em 1,50m2/chỗ;\n- phòng đọc giáo viên 2,40m2/chỗ;\n- kho sách kín 2,5m2/ 1000 đơn vị tài nguyên thông tin; kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin;\n- khu mượn trả và quản lý 6m2/người làm công tác thư viện",
+      "Tiêu chuẩn mức độ 2": "- 0,60m2/trẻ em;\n- phòng đọc trẻ em 1,50m2/chỗ;\n- phòng đọc giáo viên 2,40m2/chỗ;\n- kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin; kho sách mở 4,5m2/ 1000 đơn vị tài nguyên thông tin;\n- khu mượn trả và quản lý 6m2/người làm công tác thư viện",
       "Chú thích": "Tổng diện tích không nhỏ hơn 48m2/thư viện. Quy mô được tính từ 30% đến 50% tổng số trẻ em toàn trường"
     },
     {

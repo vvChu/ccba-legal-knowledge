@@ -104,15 +104,15 @@ Quy chuẩn này áp dụng đối với cơ quan quản lý nhà nước về m
 <a id="muc-1-3-5"></a>
 ### 1.3.5  Phân loại tiếng ồn
 
-a) \- Tiếng ồn liên tục (continuous noise) là tiếng ồn được phát ra liên tục từ nguồn gây ồn mà không bị ngắt quãng. Tiếng ồn liên tục bao gồm:
+a) Tiếng ồn liên tục (continuous noise) là tiếng ồn được phát ra liên tục từ nguồn gây ồn mà không bị ngắt quãng. Tiếng ồn liên tục bao gồm:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Tiếng ồn ổn định (stationary noise) là tiếng ồn liên tục có mức áp suất âm thay đổi không đáng kể trong thời gian tiếng ồn được phát ra;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Tiếng ồn dao động (fluctuating noise) là tiếng ồn liên tục có mức áp suất âm thay đổi đáng kể nhưng không phải là dạng xung.
 
-b) \- Tiếng ồn xung (impulsive noise) là tiếng ồn phát ra trong khoảng thời gian rất ngắn (dưới 1 giây) từ một nguồn gây ồn xác định và có thể lặp lại trong khoảng thời gian đo;
+b) Tiếng ồn xung (impulsive noise) là tiếng ồn phát ra trong khoảng thời gian rất ngắn (dưới 1 giây) từ một nguồn gây ồn xác định và có thể lặp lại trong khoảng thời gian đo;
 
-c) \- Tiếng ồn ngắt quãng (intermittent noise) là tiếng ồn phát ra liên tục từ một nguồn gây ồn xác định nhưng bị ngắt quãng trong một khoảng thời gian và mỗi lần xuất hiện tiếng ồn kéo dài tối thiểu 1 giây.
+c) Tiếng ồn ngắt quãng (intermittent noise) là tiếng ồn phát ra liên tục từ một nguồn gây ồn xác định nhưng bị ngắt quãng trong một khoảng thời gian và mỗi lần xuất hiện tiếng ồn kéo dài tối thiểu 1 giây.
 
 
 <a id="muc-1-3-6"></a>
@@ -298,7 +298,7 @@ Trong trường hợp tiếng ồn phát sinh vào ban ngày đối với công 
 
 Ghi chú:
 
-i) \- <sup>(*)</sup> Tiếng ồn phát sinh từ loa không áp dụng đối với loa, còi xe chuyên dụng của cơ quan, đơn vị được sử dụng theo quy định pháp luật và từ loa của các chương trình biểu diễn nghệ thuật được cấp phép.
+i) <sup>(*)</sup> Tiếng ồn phát sinh từ loa không áp dụng đối với loa, còi xe chuyên dụng của cơ quan, đơn vị được sử dụng theo quy định pháp luật và từ loa của các chương trình biểu diễn nghệ thuật được cấp phép.
 
 ii) <sup>(**)</sup> Ngoài việc áp dụng điều chỉnh ngưỡng theo quy định tại Bảng 4 thì được điều chỉnh +3dBA vào ban ngày đối với ngưỡng giá trị tối đa quy định đối với công trường xây dựng có các công việc sử dụng máy đóng cọc, máy nhổ cọc, máy đục lỗ, máy xúc.
 

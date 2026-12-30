@@ -132,15 +132,15 @@ Cáp điện (sau đây gọi tắt là cáp)
 
 Tổ hợp gồm:
 
-a) \- Một hoặc nhiều dây dẫn;
+a) Một hoặc nhiều dây dẫn;
 
-b) \- Vỏ bảo vệ riêng cho từng dây dẫn (có thể có hoặc không);
+b) Vỏ bảo vệ riêng cho từng dây dẫn (có thể có hoặc không);
 
-c) \- Vỏ bảo vệ chung (có thể có hoặc không);
+c) Vỏ bảo vệ chung (có thể có hoặc không);
 
-d) \- Áo giáp bảo vệ chung cho cả sợi cáp (có thể có hoặc không);
+d) Áo giáp bảo vệ chung cho cả sợi cáp (có thể có hoặc không);
 
-đ) \- Vỏ bảo vệ ngoài.
+đ) Vỏ bảo vệ ngoài.
 
 1.4.9
 
@@ -202,11 +202,11 @@ Bảo vệ chống điện giật
 
 Các biện pháp bảo đảm an toàn cho người tùy theo cường độ dòng điện và thời gian dòng điện đi qua cơ thể người. Bảo vệ chống điện giật bao gồm các loại sau đây:
 
-a) \- Bảo vệ chính: Bảo vệ chống điện giật khi thiết bị không có hư hỏng cách điện;
+a) Bảo vệ chính: Bảo vệ chống điện giật khi thiết bị không có hư hỏng cách điện;
 
-b) \- Bảo vệ khi có hư hỏng cách điện: Bảo vệ chống điện giật khi thiết bị có hư hỏng cách điện;
+b) Bảo vệ khi có hư hỏng cách điện: Bảo vệ chống điện giật khi thiết bị có hư hỏng cách điện;
 
-c) \- Bảo vệ bổ sung: Bổ sung cho bảo vệ chính và bảo vệ khi có hư hỏng cách điện.
+c) Bảo vệ bổ sung: Bổ sung cho bảo vệ chính và bảo vệ khi có hư hỏng cách điện.
 
 1.4.19
 
@@ -520,7 +520,7 @@ Phương pháp lắp đặt, các điều kiện liên quan đến hệ thống 
 <a id="muc-2-1-5-2"></a>
 ### 2.1.5.2  Tiết diện của dây trung tính
 
-a) \- Dây trung tính phải có tiết diện ít nhất bằng tiết diện của dây pha trong các trường hợp sau đây:
+a) Dây trung tính phải có tiết diện ít nhất bằng tiết diện của dây pha trong các trường hợp sau đây:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trong mạch điện một pha 2 dây;
 
@@ -528,9 +528,9 @@ a) \- Dây trung tính phải có tiết diện ít nhất bằng tiết diện 
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trong mạch điện 3 pha có sóng hài bậc 3 và bội số lẻ của 3 và độ méo do các sóng hài này từ 15 % đến 33 % biên độ của dòng điện tần số cơ bản;
 
-b) \- Trường hợp sóng hài bậc 3 và bội số lẻ của 3 gây ra độ méo lớn hơn 33 %, thì phải chọn tiết diện của dây trung tính lớn hơn tiết diện của dây pha;
+b) Trường hợp sóng hài bậc 3 và bội số lẻ của 3 gây ra độ méo lớn hơn 33 %, thì phải chọn tiết diện của dây trung tính lớn hơn tiết diện của dây pha;
 
-c) \- Đối với các mạch điện ba pha mà tiết diện của dây pha lớn hơn 16 $mm^{2}$, tiết diện của dây trung tính có thể nhỏ hơn tiết diện dây pha nếu đáp ứng đồng thời các điều kiện sau:
+c) Đối với các mạch điện ba pha mà tiết diện của dây pha lớn hơn 16 $mm^{2}$, tiết diện của dây trung tính có thể nhỏ hơn tiết diện dây pha nếu đáp ứng đồng thời các điều kiện sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Phụ tải của mạch điện là cân bằng giữa các pha và sóng hài bậc 3 và bội số lẻ của 3 không vượt quá 15 % biên độ của dòng điện tần số cơ bản. Trong điều kiện này, tiết diện của dây trung tính cũng không được nhỏ hơn 50 % tiết diện của dây pha;
 
@@ -576,23 +576,23 @@ Các mối nối giữa các ruột dẫn với nhau và điểm đấu giữa r
 <a id="muc-2-1-10-1"></a>
 ### 2.1.10.1  Không được bố trí các mạch điện có điện áp thấp và ELV trên cùng một đường dẫn, trừ khi:
 
-a) \- Mọi sợi cáp hoặc dây dẫn trên đường dẫn điện có cách điện ứng với điện áp cao nhất;
+a) Mọi sợi cáp hoặc dây dẫn trên đường dẫn điện có cách điện ứng với điện áp cao nhất;
 
-b) \- Mọi ruột dẫn trong một sợi cáp nhiều ruột có cách điện ứng với điện áp cao nhất có trong sợi cáp;
+b) Mọi ruột dẫn trong một sợi cáp nhiều ruột có cách điện ứng với điện áp cao nhất có trong sợi cáp;
 
-c) \- Sợi cáp có cách điện ứng với điện áp của nó và được đặt trong một ngăn riêng trong ống, hộp luồn dây;
+c) Sợi cáp có cách điện ứng với điện áp của nó và được đặt trong một ngăn riêng trong ống, hộp luồn dây;
 
-d) \- Các sợi cáp đặt trên máng có vách ngăn riêng;
+d) Các sợi cáp đặt trên máng có vách ngăn riêng;
 
-đ) \- Dùng ống, hộp luồn dây riêng.
+đ) Dùng ống, hộp luồn dây riêng.
 
 
 <a id="muc-2-1-10-2"></a>
 ### 2.1.10.2  Khi đường dẫn điện chôn ngầm giao chéo hoặc đi gần đường dẫn truyền thông phải đảm bảo khoảng cách giữa các loại đường dẫn này ít nhất là 100 mm hoặc phải đáp ứng một trong các yêu cầu sau:
 
-a) \- Phân cách giữa các đường dẫn bằng gạch, bê tông chịu lửa hoặc dùng ống chịu lửa;
+a) Phân cách giữa các đường dẫn bằng gạch, bê tông chịu lửa hoặc dùng ống chịu lửa;
 
-b) \- Có biện pháp bảo vệ về cơ giữa các đường dẫn khi giao chéo.
+b) Có biện pháp bảo vệ về cơ giữa các đường dẫn khi giao chéo.
 
 
 <a id="muc-2-1-10-3"></a>
@@ -650,9 +650,9 @@ b) \- Có biện pháp bảo vệ về cơ giữa các đường dẫn khi giao 
 <a id="muc-2-1-12-7"></a>
 ### 2.1.12.7  Khi lắp đặt tủ phân phối điện ngoài phòng dành riêng để lắp đặt tủ điện, phải đáp ứng các yêu cầu sau:
 
-a) \- Lắp đặt ở chỗ khô ráo, thuận tiện và dễ tới để thao tác, sửa chữa;
+a) Lắp đặt ở chỗ khô ráo, thuận tiện và dễ tới để thao tác, sửa chữa;
 
-b) \- Lắp đặt trong hộp, tủ hoặc trong hộc tường có cửa bảo vệ.
+b) Lắp đặt trong hộp, tủ hoặc trong hộc tường có cửa bảo vệ.
 
 
 <a id="muc-2-1-12-8"></a>
@@ -734,9 +734,9 @@ b) \- Lắp đặt trong hộp, tủ hoặc trong hộc tường có cửa bảo
 <a id="muc-2-1-14-6"></a>
 ### 2.1.14.6  Thiết bị chiếu sáng của nhà phải:
 
-a) \- Có độ rọi phù hợp loại công việc, nhóm phòng và công trình theo quy định tại Phụ lục C;
+a) Có độ rọi phù hợp loại công việc, nhóm phòng và công trình theo quy định tại Phụ lục C;
 
-b) \- Áp dụng các biện pháp hạn chế chói lóa phản xạ theo quy định tại Phụ lục D.
+b) Áp dụng các biện pháp hạn chế chói lóa phản xạ theo quy định tại Phụ lục D.
 
 
 <a id="muc-2-1-14-7"></a>
@@ -766,11 +766,11 @@ b) \- Áp dụng các biện pháp hạn chế chói lóa phản xạ theo quy �
 <a id="muc-2-2-1-2"></a>
 ### 2.2.1.2  Hệ thống nối đất phải:
 
-a) \- Tin cậy và phù hợp với các yêu cầu bảo vệ và vận hành lâu dài của thiết bị điện;
+a) Tin cậy và phù hợp với các yêu cầu bảo vệ và vận hành lâu dài của thiết bị điện;
 
-b) \- Có khả năng chịu được dòng điện sự cố mà không gây nguy hiểm cho người hoặc hư hỏng thiết bị;
+b) Có khả năng chịu được dòng điện sự cố mà không gây nguy hiểm cho người hoặc hư hỏng thiết bị;
 
-c) \- Không bị hư hỏng các bộ phận kim loại khác nhau do tác động điện phân;
+c) Không bị hư hỏng các bộ phận kim loại khác nhau do tác động điện phân;
 
 
 <a id="muc-2-2-2"></a>
@@ -800,13 +800,13 @@ c) \- Không bị hư hỏng các bộ phận kim loại khác nhau do tác đ�
 <a id="muc-2-2-3-1"></a>
 ### 2.2.3.1  Trong hệ thống nối đất sử dụng liên kết bảo vệ thì các dây dẫn sau đây phải nối với thanh nối đất chính:
 
-a) \- Dây dẫn nối đất;
+a) Dây dẫn nối đất;
 
-b) \- Dây PE;
+b) Dây PE;
 
-c) \- Dây dẫn liên kết đẳng thế bảo vệ (sau đây gọi là dây dẫn liên kết bảo vệ);
+c) Dây dẫn liên kết đẳng thế bảo vệ (sau đây gọi là dây dẫn liên kết bảo vệ);
 
-d) \- Dây dẫn nối đất chức năng, nếu có.
+d) Dây dẫn nối đất chức năng, nếu có.
 
 
 <a id="muc-2-2-3-2"></a>
@@ -839,17 +839,17 @@ Tiết diện nhỏ nhất cho phép của dây dẫn nối đất không chôn 
 <a id="muc-2-2-5-1"></a>
 ### 2.2.5.1  Dây PE phải đáp ứng các yêu cầu sau đây:
 
-a) \- Dây PE phải được bảo vệ chống các hư hỏng về cơ, hóa và điện hóa, chịu được các lực động điện và tác động nhiệt trong mọi điều kiện làm việc;
+a) Dây PE phải được bảo vệ chống các hư hỏng về cơ, hóa và điện hóa, chịu được các lực động điện và tác động nhiệt trong mọi điều kiện làm việc;
 
-b) \- Trên dây PE không được đặt thiết bị đóng cắt, và không được bố trí các mối nối, trừ các mối nối có thể tách bằng dụng cụ chuyên dùng;
+b) Trên dây PE không được đặt thiết bị đóng cắt, và không được bố trí các mối nối, trừ các mối nối có thể tách bằng dụng cụ chuyên dùng;
 
-c) \- Không được dùng vỏ kim loại của thiết bị làm một phần của dây PE cho các thiết bị khác;
+c) Không được dùng vỏ kim loại của thiết bị làm một phần của dây PE cho các thiết bị khác;
 
-d) \- Các mối nối của dây PE phải được tiếp cận dễ dàng để kiểm tra và thử nghiệm, trừ các mối nối được bọc kín hoặc lấp đầy bằng chất độn;
+d) Các mối nối của dây PE phải được tiếp cận dễ dàng để kiểm tra và thử nghiệm, trừ các mối nối được bọc kín hoặc lấp đầy bằng chất độn;
 
-đ) \- Khi kiểm tra thông mạch của hệ thống nối đất không được mắc nối tiếp các thiết bị chuyên dùng (như bộ tác động cảm biến, cuộn dây) vào dây PE;
+đ) Khi kiểm tra thông mạch của hệ thống nối đất không được mắc nối tiếp các thiết bị chuyên dùng (như bộ tác động cảm biến, cuộn dây) vào dây PE;
 
-e) \- Tiết diện của dây PE không nhỏ hơn các trị số quy định tại Bảng 2.
+e) Tiết diện của dây PE không nhỏ hơn các trị số quy định tại Bảng 2.
 
 
 <a id="bang-bang-02"></a>
@@ -865,13 +865,13 @@ e) \- Tiết diện của dây PE không nhỏ hơn các trị số quy định 
 <a id="muc-2-2-5-2"></a>
 ### 2.2.5.2  Các vật dẫn dùng làm dây PE gồm:
 
-a) \- Dây dẫn trong cáp nhiều ruột;
+a) Dây dẫn trong cáp nhiều ruột;
 
-b) \- Dây dẫn bọc cách điện hoặc để trần, nằm trong cùng một vỏ bảo vệ với dây dẫn tải điện;
+b) Dây dẫn bọc cách điện hoặc để trần, nằm trong cùng một vỏ bảo vệ với dây dẫn tải điện;
 
-c) \- Dây dẫn để trần lắp cố định hoặc dây dẫn có vỏ cách điện;
+c) Dây dẫn để trần lắp cố định hoặc dây dẫn có vỏ cách điện;
 
-d) \- Vỏ cáp hoặc khung tủ điện bằng kim loại, lưới bọc cáp, vỏ thép của cáp, dây thép bện, dây dẫn đồng trục, ống kim loại đáp ứng đồng thời các yêu cầu sau:
+d) Vỏ cáp hoặc khung tủ điện bằng kim loại, lưới bọc cáp, vỏ thép của cáp, dây thép bện, dây dẫn đồng trục, ống kim loại đáp ứng đồng thời các yêu cầu sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Tính liên tục về điện được đảm bảo bằng các kết cấu hoặc đấu nối thích hợp, chống được hư hỏng về cơ cũng như ăn mòn điện hóa;
 
@@ -883,9 +883,9 @@ d) \- Vỏ cáp hoặc khung tủ điện bằng kim loại, lưới bọc cáp,
 <a id="muc-2-2-5-3"></a>
 ### 2.2.5.3  Dây PE không phải là một bộ phận của cáp hoặc không nằm trong vỏ bảo vệ chung với dây pha thì tiết diện không được nhỏ hơn:
 
-a) \- 2,5 $mm^{2}$ cho dây dẫn có bảo vệ cơ;
+a) 2,5 $mm^{2}$ cho dây dẫn có bảo vệ cơ;
 
-b) \- 4 $mm^{2}$ cho dây dẫn không có bảo vệ cơ.
+b) 4 $mm^{2}$ cho dây dẫn không có bảo vệ cơ.
 
 
 <a id="muc-2-2-5-4"></a>
@@ -895,15 +895,15 @@ b) \- 4 $mm^{2}$ cho dây dẫn không có bảo vệ cơ.
 <a id="muc-2-2-5-5"></a>
 ### 2.2.5.5  Không được dùng các bộ phận kim loại dưới đây làm dây PE:
 
-a) \- Ống nước;
+a) Ống nước;
 
-b) \- Ống chứa khí hoặc chất lỏng dễ cháy;
+b) Ống chứa khí hoặc chất lỏng dễ cháy;
 
-c) \- Các bộ phận, kết cấu chịu ứng suất cơ khi làm việc bình thường;
+c) Các bộ phận, kết cấu chịu ứng suất cơ khi làm việc bình thường;
 
-d) \- Ống, bộ phận có thể uốn, xoắn được (trừ khi được thiết kế cho các mục đích đó);
+d) Ống, bộ phận có thể uốn, xoắn được (trừ khi được thiết kế cho các mục đích đó);
 
-đ) \- Giá đỡ dây, dây treo dây dẫn.
+đ) Giá đỡ dây, dây treo dây dẫn.
 
 
 <a id="muc-2-2-5-6"></a>
@@ -921,9 +921,9 @@ d) \- Ống, bộ phận có thể uốn, xoắn được (trừ khi được th
 <a id="muc-2-2-6-1"></a>
 ### 2.2.6.1  Dây dẫn liên kết bảo vệ nối với thanh nối đất chính phải có tiết diện không nhỏ hơn:
 
-a) \- 6 $mm^{2}$ đối với dây đồng;
+a) 6 $mm^{2}$ đối với dây đồng;
 
-b) \- 50 $mm^{2}$ đối với dây thép.
+b) 50 $mm^{2}$ đối với dây thép.
 
 
 <a id="muc-2-2-6-2"></a>
@@ -945,13 +945,13 @@ b) \- 50 $mm^{2}$ đối với dây thép.
 <a id="muc-2-3-1-1"></a>
 ### 2.3.1.1  Phải sử dụng các loại thiết bị sau để cách ly và đóng cắt mạch điện:
 
-a) \- Dao cách ly, cầu dao phụ tải, máy cắt;
+a) Dao cách ly, cầu dao phụ tải, máy cắt;
 
-b) \- Phích cắm và ổ cắm;
+b) Phích cắm và ổ cắm;
 
-c) \- Cầu chảy;
+c) Cầu chảy;
 
-d) \- Các đầu nối chuyên dùng (không cần tháo dây dẫn ra).
+d) Các đầu nối chuyên dùng (không cần tháo dây dẫn ra).
 
 
 <a id="muc-2-3-1-2"></a>
@@ -1045,21 +1045,21 @@ d) \- Các đầu nối chuyên dùng (không cần tháo dây dẫn ra).
 <a id="muc-2-3-6-2"></a>
 ### 2.3.6.2  Các dịch vụ an toàn bao gồm, nhưng không giới hạn bởi các hạng mục sau:
 
-a) \- Chiếu sáng khẩn cấp, thoát hiểm;
+a) Chiếu sáng khẩn cấp, thoát hiểm;
 
-b) \- Bơm chữa cháy;
+b) Bơm chữa cháy;
 
-c) \- Thang máy để cứu hộ khi xảy ra cháy;
+c) Thang máy để cứu hộ khi xảy ra cháy;
 
-d) \- Hệ thống báo động (có cháy, khói, khí CO, đột nhập);
+d) Hệ thống báo động (có cháy, khói, khí CO, đột nhập);
 
-đ) \- Hệ thống sơ tán;
+đ) Hệ thống sơ tán;
 
-e) \- Hệ thống hút khói;
+e) Hệ thống hút khói;
 
-g) \- Hệ thống quạt tăng áp cầu thang thoát hiểm;
+g) Hệ thống quạt tăng áp cầu thang thoát hiểm;
 
-h) \- Thiết bị y tế thiết yếu.
+h) Thiết bị y tế thiết yếu.
 
 
 <a id="muc-2-3-6-3"></a>
@@ -1216,7 +1216,7 @@ trong đó:
 <a id="muc-2-4-2-6"></a>
 ### 2.4.2.6  Bảo vệ bổ sung:
 
-a) \- Phải nối liên kết đẳng thế phụ với vỏ kim loại của thiết bị có thể tiếp cận đồng thời và bộ phận có tính dẫn điện không thuộc hệ thống điện nhà, kể cả lõi tăng cường bằng kim loại của bê tông cốt thép. Hệ thống liên kết đẳng thế phụ phải được nối với dây PE của tất cả thiết bị, kể cả dây PE của ổ cắm.
+a) Phải nối liên kết đẳng thế phụ với vỏ kim loại của thiết bị có thể tiếp cận đồng thời và bộ phận có tính dẫn điện không thuộc hệ thống điện nhà, kể cả lõi tăng cường bằng kim loại của bê tông cốt thép. Hệ thống liên kết đẳng thế phụ phải được nối với dây PE của tất cả thiết bị, kể cả dây PE của ổ cắm.
 
 Điện trở R, tính bằng ôm (Ω), giữa các vỏ kim loại của thiết bị bất kỳ và bộ phận dẫn điện bất kỳ không thuộc hệ thống điện nhà tại những nơi có thể tiếp xúc đồng thời phải đáp ứng điều kiện
 
@@ -1231,31 +1231,31 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- 50 là giá trị điện áp an toàn (tính bằng vôn) được chấp nhận trong điều kiện bình thường.
 
-b) \- Trường hợp sử dụng RCD làm bảo vệ bổ sung thì dòng điện dư tác động danh định không được vượt quá 30 mA.
+b) Trường hợp sử dụng RCD làm bảo vệ bổ sung thì dòng điện dư tác động danh định không được vượt quá 30 mA.
 
 
 <a id="muc-2-4-2-7"></a>
 ### 2.4.2.7  Bảo vệ bằng tách biệt về điện phải đáp ứng các điều kiện sau:
 
-a) \- Mỗi nguồn cách ly với đất chỉ được cấp cho một thiết bị sử dụng điện;
+a) Mỗi nguồn cách ly với đất chỉ được cấp cho một thiết bị sử dụng điện;
 
-b) \- Mạch điện tách biệt phải được cấp từ nguồn điện cách ly với đất và điện áp của mạch điện tách biệt không được vượt quá 500 V;
+b) Mạch điện tách biệt phải được cấp từ nguồn điện cách ly với đất và điện áp của mạch điện tách biệt không được vượt quá 500 V;
 
-c) \- Không được nối các bộ phận mang điện của mạch điện tách biệt ở bất kỳ điểm nào với các mạch khác hoặc với đất hoặc dây PE;
+c) Không được nối các bộ phận mang điện của mạch điện tách biệt ở bất kỳ điểm nào với các mạch khác hoặc với đất hoặc dây PE;
 
-d) \- Cáp và dây mềm của mạch điện phải đảm bảo khả năng kiểm soát được bằng mắt trên suốt chiều dài có nguy cơ bị hư hỏng về cơ;
+d) Cáp và dây mềm của mạch điện phải đảm bảo khả năng kiểm soát được bằng mắt trên suốt chiều dài có nguy cơ bị hư hỏng về cơ;
 
-đ) \- Phải sử dụng hệ thống đường dẫn điện riêng cho các mạch điện tách biệt;
+đ) Phải sử dụng hệ thống đường dẫn điện riêng cho các mạch điện tách biệt;
 
-e) \- Trường hợp sử dụng các dây dẫn của cùng một đường dẫn điện cho mạch điện tách biệt và các mạch điện khác thì phải sử dụng cáp nhiều ruột không bọc bằng kim loại hoặc sử dụng các dây dẫn cách điện nằm trong ống, hệ thống đường ống hoặc hộp cách điện đáp ứng các điều kiện sau:
+e) Trường hợp sử dụng các dây dẫn của cùng một đường dẫn điện cho mạch điện tách biệt và các mạch điện khác thì phải sử dụng cáp nhiều ruột không bọc bằng kim loại hoặc sử dụng các dây dẫn cách điện nằm trong ống, hệ thống đường ống hoặc hộp cách điện đáp ứng các điều kiện sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Cách điện các dây dẫn phải đáp ứng điện áp danh định cao nhất có trong sợi cáp;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Phải đặt bảo vệ quá dòng cho từng mạch điện;
 
-g) \- Vỏ kim loại của thiết bị trong mạch điện tách biệt không được nối với đất hoặc với dây PE cũng như với vỏ kim loại của thiết bị trong mạch khác.
+g) Vỏ kim loại của thiết bị trong mạch điện tách biệt không được nối với đất hoặc với dây PE cũng như với vỏ kim loại của thiết bị trong mạch khác.
 
-h) \- Trường hợp có nhiều hơn một thiết bị sử dụng điện thì ngoài các yêu cầu đã nêu ở các điểm từ b đến g, còn phải đáp ứng các quy định sau:
+h) Trường hợp có nhiều hơn một thiết bị sử dụng điện thì ngoài các yêu cầu đã nêu ở các điểm từ b đến g, còn phải đáp ứng các quy định sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Phải thực hiện các biện pháp phòng ngừa để bảo vệ mạch điện không bị hư hỏng cách điện;
 
@@ -1298,31 +1298,31 @@ Phải thực hiện các biện pháp bảo vệ con người, vật nuôi, cá
 <a id="muc-2-5-2-1"></a>
 ### 2.5.2.1  Thiết bị điện có khả năng tạo ra nhiệt độ bề mặt gây nguy hiểm cháy cho các vật liệu, vật dụng liền kề khi thiết kế, lắp đặt cố định phải tuân thủ một trong các yêu cầu sau đây:
 
-a) \- Đặt ở trên bệ hoặc trong vỏ làm bằng vật liệu chịu được nhiệt độ mà thiết bị điện đó tạo ra, không cháy, có độ dẫn nhiệt thấp và đủ độ bền cơ;
+a) Đặt ở trên bệ hoặc trong vỏ làm bằng vật liệu chịu được nhiệt độ mà thiết bị điện đó tạo ra, không cháy, có độ dẫn nhiệt thấp và đủ độ bền cơ;
 
-b) \- Được cách ly khỏi các vật liệu, vật dụng liền kề hoặc các phần tử khác bằng vật liệu chịu được nhiệt độ mà thiết bị điện đó tạo ra, không cháy, có độ dẫn nhiệt thấp và có chiều dày đủ độ bền cơ;
+b) Được cách ly khỏi các vật liệu, vật dụng liền kề hoặc các phần tử khác bằng vật liệu chịu được nhiệt độ mà thiết bị điện đó tạo ra, không cháy, có độ dẫn nhiệt thấp và có chiều dày đủ độ bền cơ;
 
-c) \- Đảm bảo khoảng cách đủ lớn đến các vật liền kề hoặc các phần tử khác cho phép tỏa nhiệt an toàn. Mọi phương tiện đỡ thiết bị điện có khả năng tạo nhiệt độ bề mặt đều phải có độ dẫn nhiệt thấp.
+c) Đảm bảo khoảng cách đủ lớn đến các vật liền kề hoặc các phần tử khác cho phép tỏa nhiệt an toàn. Mọi phương tiện đỡ thiết bị điện có khả năng tạo nhiệt độ bề mặt đều phải có độ dẫn nhiệt thấp.
 
 
 <a id="muc-2-5-2-2"></a>
 ### 2.5.2.2  Khi thiết kế, lắp đặt hệ thống điện nhà phải:
 
-a) \- Sử dụng loại dây dẫn có tiết diện phù hợp với quy định tại mục 2.1.5 và mức tải dòng điện phù hợp với quy định tại mục 2.1.4.2;
+a) Sử dụng loại dây dẫn có tiết diện phù hợp với quy định tại mục 2.1.5 và mức tải dòng điện phù hợp với quy định tại mục 2.1.4.2;
 
-b) \- Sử dụng RCD có dòng tác động tối đa là 0,5 A;
+b) Sử dụng RCD có dòng tác động tối đa là 0,5 A;
 
-c) \- Đảm bảo tương thích với các điều kiện môi trường, tính chất sử dụng, đặc điểm kiến trúc của nhà và các yêu cầu về kỹ thuật an toàn, phòng chống cháy. Ở những nơi có nguy cơ cháy cao đường dẫn điện và phương pháp lắp đặt phải phù hợp với các yêu cầu quy định tại các mục 2.1.2; 2.1.3.2 và 2.1.4.2.
+c) Đảm bảo tương thích với các điều kiện môi trường, tính chất sử dụng, đặc điểm kiến trúc của nhà và các yêu cầu về kỹ thuật an toàn, phòng chống cháy. Ở những nơi có nguy cơ cháy cao đường dẫn điện và phương pháp lắp đặt phải phù hợp với các yêu cầu quy định tại các mục 2.1.2; 2.1.3.2 và 2.1.4.2.
 
 
 <a id="muc-2-5-2-3"></a>
 ### 2.5.2.3  Thiết bị điện, dây dẫn điện có khả năng tạo hồ quang hoặc tia lửa điện trong vận hành bình thường, khi nối cố định phải đáp ứng một trong các yêu cầu sau:
 
-a) \- Bọc kín toàn bộ trong vật liệu chịu được hồ quang, tia lửa điện, không cháy, có độ dẫn nhiệt thấp và có đủ độ bền cơ;
+a) Bọc kín toàn bộ trong vật liệu chịu được hồ quang, tia lửa điện, không cháy, có độ dẫn nhiệt thấp và có đủ độ bền cơ;
 
-b) \- Cách ly khỏi vật dụng hoặc các phần tử của nhà bằng vật liệu chịu được hồ quang, tia lửa điện, không cháy, có độ dẫn nhiệt thấp và có đủ độ bền cơ;
+b) Cách ly khỏi vật dụng hoặc các phần tử của nhà bằng vật liệu chịu được hồ quang, tia lửa điện, không cháy, có độ dẫn nhiệt thấp và có đủ độ bền cơ;
 
-c) \- Lắp đặt với một khoảng cách đủ đảm bảo dập được hồ quang, tia lửa điện.
+c) Lắp đặt với một khoảng cách đủ đảm bảo dập được hồ quang, tia lửa điện.
 
 
 <a id="muc-2-5-2-4"></a>
@@ -1350,11 +1350,11 @@ c) \- Lắp đặt với một khoảng cách đủ đảm bảo dập được 
 
 Đường dẫn điện không được lắp đặt trên các lối thoát hiểm. Trường hợp bắt buộc phải lắp đặt thì đường dẫn điện phải:
 
-a) \- Có vỏ bọc hoặc vỏ che chắn bảo đảm trong hai giờ không bị cháy và gây cháy;
+a) Có vỏ bọc hoặc vỏ che chắn bảo đảm trong hai giờ không bị cháy và gây cháy;
 
-b) \- Không được nằm trong phạm vi giới hạn thể tích trong tầm với, trừ khi được bảo vệ chống các hư hỏng cơ có thể xảy ra khi thoát hiểm;
+b) Không được nằm trong phạm vi giới hạn thể tích trong tầm với, trừ khi được bảo vệ chống các hư hỏng cơ có thể xảy ra khi thoát hiểm;
 
-c) \- Có chiều dài nhỏ nhất.
+c) Có chiều dài nhỏ nhất.
 
 
 <a id="muc-2-5-3-3"></a>
@@ -1368,25 +1368,25 @@ c) \- Có chiều dài nhỏ nhất.
 <a id="muc-2-5-3-5"></a>
 ### 2.5.3.5  Đối với khu vực có rủi ro cao về cháy:
 
-a) \- Phải hạn chế sử dụng thiết bị điện ở khu vực này. Trường hợp dây dẫn bắt buộc phải đi qua thì phải được bọc bằng vật liệu chống cháy hoặc có biện pháp phòng ngừa để không gây ra cháy hoặc làm lan truyền ngọn lửa. Các mối nối dây dẫn nếu bắt buộc phải có thì phải đặt trong hộp chống cháy;
+a) Phải hạn chế sử dụng thiết bị điện ở khu vực này. Trường hợp dây dẫn bắt buộc phải đi qua thì phải được bọc bằng vật liệu chống cháy hoặc có biện pháp phòng ngừa để không gây ra cháy hoặc làm lan truyền ngọn lửa. Các mối nối dây dẫn nếu bắt buộc phải có thì phải đặt trong hộp chống cháy;
 
-b) \- Phải có biện pháp ngăn ngừa tích tụ bụi trên vỏ của dây dẫn và thiết bị điện;
+b) Phải có biện pháp ngăn ngừa tích tụ bụi trên vỏ của dây dẫn và thiết bị điện;
 
-c) \- Phải sử dụng thiết bị điện có kết cấu hoặc điều kiện lắp đặt sao cho mức sinh nhiệt lúc vận hành bình thường hoặc khi bị sự cố không thể gây cháy;
+c) Phải sử dụng thiết bị điện có kết cấu hoặc điều kiện lắp đặt sao cho mức sinh nhiệt lúc vận hành bình thường hoặc khi bị sự cố không thể gây cháy;
 
-d) \- Không được lắp đặt thiết bị đóng cắt, bảo vệ, điều khiển và cách ly, trừ khi được đặt trong vỏ bọc có cấp bảo vệ ít nhất là IP4X;
+d) Không được lắp đặt thiết bị đóng cắt, bảo vệ, điều khiển và cách ly, trừ khi được đặt trong vỏ bọc có cấp bảo vệ ít nhất là IP4X;
 
-đ) \- Các động cơ được điều khiển tự động hoặc điều khiển từ xa hoặc không có sự giám sát vận hành liên tục phải được bảo vệ chống tăng nhiệt độ quá mức bằng các thiết bị cảm biến nhiệt độ;
+đ) Các động cơ được điều khiển tự động hoặc điều khiển từ xa hoặc không có sự giám sát vận hành liên tục phải được bảo vệ chống tăng nhiệt độ quá mức bằng các thiết bị cảm biến nhiệt độ;
 
-e) \- Đèn điện phải có vỏ bọc với cấp bảo vệ ít nhất là IP4X. Bóng đèn và các phần tử của thiết bị chiếu sáng phải được bảo vệ ở những chỗ dễ hỏng về cơ. Các thiết bị bảo vệ không được cố định trên đui đèn, trừ khi đui đèn được thiết kế cho mục đích này;
+e) Đèn điện phải có vỏ bọc với cấp bảo vệ ít nhất là IP4X. Bóng đèn và các phần tử của thiết bị chiếu sáng phải được bảo vệ ở những chỗ dễ hỏng về cơ. Các thiết bị bảo vệ không được cố định trên đui đèn, trừ khi đui đèn được thiết kế cho mục đích này;
 
-g) \- Mạch điện phải được giám sát liên tục bằng thiết bị theo dõi cách điện và có cảnh báo khi có sự cố cách điện;
+g) Mạch điện phải được giám sát liên tục bằng thiết bị theo dõi cách điện và có cảnh báo khi có sự cố cách điện;
 
-h) \- Phải đảm bảo cho các bộ phận mang điện của mạch điện có ELV nằm trong vỏ bọc có cấp bảo vệ là IP2X hoặc IPXXB và chịu được điện áp thử nghiệm có giá trị hiệu dụng 500 V trong 1 min;
+h) Phải đảm bảo cho các bộ phận mang điện của mạch điện có ELV nằm trong vỏ bọc có cấp bảo vệ là IP2X hoặc IPXXB và chịu được điện áp thử nghiệm có giá trị hiệu dụng 500 V trong 1 min;
 
-i) \- Phải thực hiện các biện pháp bảo đảm cho thiết bị điện không thể gây cháy cho tường, sàn và trần của nhà;
+i) Phải thực hiện các biện pháp bảo đảm cho thiết bị điện không thể gây cháy cho tường, sàn và trần của nhà;
 
-k) \- Phải thực hiện các biện pháp ngăn ngừa để hệ thống điện nhà không thể gây cháy lan đối với các kết cấu có hình dạng, kích thước dễ lan truyền ngọn lửa.
+k) Phải thực hiện các biện pháp ngăn ngừa để hệ thống điện nhà không thể gây cháy lan đối với các kết cấu có hình dạng, kích thước dễ lan truyền ngọn lửa.
 
 
 <a id="muc-2-5-4"></a>
@@ -1396,11 +1396,11 @@ k) \- Phải thực hiện các biện pháp ngăn ngừa để hệ thống đi
 <a id="muc-2-5-4-1"></a>
 ### 2.5.4.1  Nhiệt độ của các bộ phận chạm tới được của thiết bị điện nằm trong tầm với của người không được đạt tới nhiệt độ có thể gây bỏng cho người và được quy định như sau:
 
-a) \- Đối với phương tiện cầm tay để thao tác thì nhiệt độ bề mặt chạm tới được không được quá 55 °C nếu làm từ kim loại, và không được quá 65 °C nếu làm từ vật liệu phi kim loại;
+a) Đối với phương tiện cầm tay để thao tác thì nhiệt độ bề mặt chạm tới được không được quá 55 °C nếu làm từ kim loại, và không được quá 65 °C nếu làm từ vật liệu phi kim loại;
 
-b) \- Đối với các bộ phận của thiết bị không cầm tay và được thiết kế để chạm vào thì nhiệt độ bề mặt chạm tới được không được quá 70 °C nếu làm từ kim loại, và không được quá 80 °C nếu làm từ vật liệu phi kim loại;
+b) Đối với các bộ phận của thiết bị không cầm tay và được thiết kế để chạm vào thì nhiệt độ bề mặt chạm tới được không được quá 70 °C nếu làm từ kim loại, và không được quá 80 °C nếu làm từ vật liệu phi kim loại;
 
-c) \- Đối với các bộ phận của thiết bị không cần thiết phải chạm vào trong lúc vận hành bình thường thì nhiệt độ bề mặt chạm tới được không được quá 80 °C nếu làm từ kim loại và không được quá 90 °C nếu làm từ vật liệu phi kim loại.
+c) Đối với các bộ phận của thiết bị không cần thiết phải chạm vào trong lúc vận hành bình thường thì nhiệt độ bề mặt chạm tới được không được quá 80 °C nếu làm từ kim loại và không được quá 90 °C nếu làm từ vật liệu phi kim loại.
 
 
 <a id="muc-2-5-4-2"></a>
@@ -1414,9 +1414,9 @@ c) \- Đối với các bộ phận của thiết bị không cần thiết ph�
 <a id="muc-2-5-5-1"></a>
 ### 2.5.5.1  Các hệ thống sấy nóng không khí cưỡng bức phải đáp ứng các yêu cầu sau đây:
 
-a) \- Các phần tử gia nhiệt không thuộc bộ tích nhiệt trung tâm không được phép hoạt động nếu chưa có luồng không khí quy định đi qua và phải cắt ra khi luồng không khí không đủ theo quy định;
+a) Các phần tử gia nhiệt không thuộc bộ tích nhiệt trung tâm không được phép hoạt động nếu chưa có luồng không khí quy định đi qua và phải cắt ra khi luồng không khí không đủ theo quy định;
 
-b) \- Có hai thiết bị khống chế nhiệt độ hoạt động độc lập nhau để ngăn ngừa nhiệt độ vượt quá giới hạn cho phép trong các đường ống dẫn không khí nóng.
+b) Có hai thiết bị khống chế nhiệt độ hoạt động độc lập nhau để ngăn ngừa nhiệt độ vượt quá giới hạn cho phép trong các đường ống dẫn không khí nóng.
 
 
 <a id="muc-2-5-5-2"></a>
@@ -1464,7 +1464,7 @@ Thiết bị bảo vệ chống quá dòng điện phải cắt được dòng �
 <a id="muc-2-6-2-3"></a>
 ### 2.6.2.3  Bảo vệ dây trung tính
 
-a) \- Đối với sơ đồ TT và TN-S:
+a) Đối với sơ đồ TT và TN-S:
 
 Trong trường hợp tiết diện của dây trung tính nhỏ hơn tiết diện của dây pha thì phải lắp đặt thiết bị bảo vệ chống quá dòng tương ứng với tiết diện của dây trung tính. Thiết bị bảo vệ này bắt buộc phải cắt điện các dây pha, nhưng không nhất thiết phải cắt điện dây trung tính. Trong trường hợp dòng điện trong dây trung tính vượt quá khả năng mang tải của dây đó thì phải lắp đặt thiết bị bảo vệ quá dòng điện.
 
@@ -1508,9 +1508,9 @@ trong đó:
 <a id="muc-2-6-3-2"></a>
 ### 2.6.3.2  Vị trí lắp đặt thiết bị bảo vệ chống quá tải:
 
-a) \- Thiết bị bảo vệ chống quá tải phải được lắp đặt ở chỗ có sự thay đổi (tiết diện dây dẫn, phương pháp lắp đặt, kết cấu) làm cho khả năng tải dòng điện cho phép của dây dẫn bị giảm đi, trừ các trường hợp quy định tại Điểm b của mục 2.6.3.2 và tại mục 2.6.4.
+a) Thiết bị bảo vệ chống quá tải phải được lắp đặt ở chỗ có sự thay đổi (tiết diện dây dẫn, phương pháp lắp đặt, kết cấu) làm cho khả năng tải dòng điện cho phép của dây dẫn bị giảm đi, trừ các trường hợp quy định tại Điểm b của mục 2.6.3.2 và tại mục 2.6.4.
 
-b) \- Thiết bị bảo vệ chống quá tải có thể được lắp đặt trên phần dây dẫn giữa điểm có sự thay đổi với vị trí lắp đặt thiết bị bảo vệ, nếu trong phần dây dẫn này không có mạch rẽ, không bố trí ổ cắm và đáp ứng một trong hai điều kiện sau đây:
+b) Thiết bị bảo vệ chống quá tải có thể được lắp đặt trên phần dây dẫn giữa điểm có sự thay đổi với vị trí lắp đặt thiết bị bảo vệ, nếu trong phần dây dẫn này không có mạch rẽ, không bố trí ổ cắm và đáp ứng một trong hai điều kiện sau đây:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Phần dây dẫn này được bảo vệ chống ngắn mạch phù hợp với quy định tại mục 2.6.5;
 
@@ -1544,23 +1544,23 @@ b) \- Thiết bị bảo vệ chống quá tải có thể được lắp đặt
 <a id="muc-2-6-5-2"></a>
 ### 2.6.5.2  Vị trí lắp đặt thiết bị bảo vệ chống ngắn mạch
 
-a) \- Thiết bị bảo vệ chống ngắn mạch phải lắp đặt tại vị trí mà tiết diện dây dẫn giảm hoặc có thay đổi nào khác làm thay đổi dòng điện cho phép trong dây dẫn, trừ các trường hợp quy định tại các điểm b, c của mục này và tại mục 2.6.5.3.
+a) Thiết bị bảo vệ chống ngắn mạch phải lắp đặt tại vị trí mà tiết diện dây dẫn giảm hoặc có thay đổi nào khác làm thay đổi dòng điện cho phép trong dây dẫn, trừ các trường hợp quy định tại các điểm b, c của mục này và tại mục 2.6.5.3.
 
-b) \- Trường hợp thiết bị bảo vệ chống ngắn mạch lắp đặt ở vị trí khác với vị trí quy định tại điểm a của mục này thì trong phần dây dẫn (từ vị trí lắp đặt thiết bị bảo vệ đến vị trí có tiết diện giảm hoặc có sự thay đổi khác) phải không có mạch rẽ nhánh và ổ cắm, không dài hơn 3 m, lắp đặt theo cách giảm thiểu nguy cơ bị ngắn mạch và không gần vật dễ cháy;
+b) Trường hợp thiết bị bảo vệ chống ngắn mạch lắp đặt ở vị trí khác với vị trí quy định tại điểm a của mục này thì trong phần dây dẫn (từ vị trí lắp đặt thiết bị bảo vệ đến vị trí có tiết diện giảm hoặc có sự thay đổi khác) phải không có mạch rẽ nhánh và ổ cắm, không dài hơn 3 m, lắp đặt theo cách giảm thiểu nguy cơ bị ngắn mạch và không gần vật dễ cháy;
 
-c) \- Trường hợp lắp đặt thiết bị bảo vệ chống ngắn mạch ở phía trước vị trí dây dẫn có thay đổi (tiết diện hoặc thay đổi khác) thì thiết bị đó phải có các đặc tính tác động đáp ứng yêu cầu bảo vệ chống ngắn mạch đường dẫn điện ở phía tải, giống như trường hợp được lắp đặt ở phía sau.
+c) Trường hợp lắp đặt thiết bị bảo vệ chống ngắn mạch ở phía trước vị trí dây dẫn có thay đổi (tiết diện hoặc thay đổi khác) thì thiết bị đó phải có các đặc tính tác động đáp ứng yêu cầu bảo vệ chống ngắn mạch đường dẫn điện ở phía tải, giống như trường hợp được lắp đặt ở phía sau.
 
 
 <a id="muc-2-6-5-3"></a>
 ### 2.6.5.3  Bảo vệ chống ngắn mạch các dây dẫn song song
 
-a) \- Trường hợp sử dụng một thiết bị bảo vệ chống ngắn mạch cho nhiều dây dẫn đấu song song, thì đặc tính tác động của thiết bị bảo vệ đó phải:
+a) Trường hợp sử dụng một thiết bị bảo vệ chống ngắn mạch cho nhiều dây dẫn đấu song song, thì đặc tính tác động của thiết bị bảo vệ đó phải:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đảm bảo tác động hiệu quả khi có sự cố xảy ra ở điểm nguy hiểm nhất của một trong các dây dẫn song song;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Tính đến sự phân bố dòng điện ngắn mạch giữa các dây dẫn đấu song song và dòng điện có thể đi từ cả hai đầu của dây dẫn song song đến điểm sự cố.
 
-b) \- Nếu tác động của một thiết bị bảo vệ duy nhất không hiệu quả, thì phải sử dụng một hay nhiều biện pháp sau đây:
+b) Nếu tác động của một thiết bị bảo vệ duy nhất không hiệu quả, thì phải sử dụng một hay nhiều biện pháp sau đây:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đường dẫn điện phải lắp đặt để giảm đến mức thấp nhất rủi ro ngắn mạch ở bất kỳ dây dẫn nào và nguy cơ cháy;
 
@@ -1572,15 +1572,15 @@ b) \- Nếu tác động của một thiết bị bảo vệ duy nhất không h
 <a id="muc-2-6-5-4"></a>
 ### 2.6.5.4  Thiết bị bảo vệ chống ngắn mạch phải đáp ứng các đặc tính sau:
 
-a) \- Dòng cắt của mỗi thiết bị bảo vệ chống ngắn mạch không được nhỏ hơn dòng ngắn mạch dự kiến ở chỗ đặt thiết bị bảo vệ chống ngắn mạch, trừ các trường hợp sau đây:
+a) Dòng cắt của mỗi thiết bị bảo vệ chống ngắn mạch không được nhỏ hơn dòng ngắn mạch dự kiến ở chỗ đặt thiết bị bảo vệ chống ngắn mạch, trừ các trường hợp sau đây:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Ở phía nguồn cấp điện đã có một thiết bị bảo vệ khác có đủ khả năng cắt cần thiết; năng lượng cho qua bởi hai thiết bị này không được vượt quá năng lượng mà thiết bị ở phía phụ tải và dây dẫn được bảo vệ có thể chịu đựng được;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đối với thiết bị ở phía phụ tải, ngoài năng lượng cho qua, phải tính đến chi tiết các đặc tính khác theo quy định của nhà chế tạo;
 
-b) \- Đối với cáp và dây dẫn có cách điện thì tất cả dòng điện do ngắn mạch gây ra ở một điểm bất kỳ của mạch điện phải được cắt trước khi cách điện của dây dẫn nóng tới giới hạn nhiệt độ cho phép;
+b) Đối với cáp và dây dẫn có cách điện thì tất cả dòng điện do ngắn mạch gây ra ở một điểm bất kỳ của mạch điện phải được cắt trước khi cách điện của dây dẫn nóng tới giới hạn nhiệt độ cho phép;
 
-c) \- Khi thời gian tác động của thiết bị bảo vệ nhỏ hơn 0,1 s, mức không đối xứng của dòng điện cao và có thiết bị hạn chế dòng điện thì giá trị (kxS)2 phải lớn hơn năng lượng cho qua (I2xt). Giá trị (kxS)2 do nhà chế tạo quy định.
+c) Khi thời gian tác động của thiết bị bảo vệ nhỏ hơn 0,1 s, mức không đối xứng của dòng điện cao và có thiết bị hạn chế dòng điện thì giá trị (kxS)2 phải lớn hơn năng lượng cho qua (I2xt). Giá trị (kxS)2 do nhà chế tạo quy định.
 
 Đối với thời gian ngắn mạch kéo dài đến 5 s, thời gian t để nhiệt độ của các dây dẫn tăng từ nhiệt độ cho phép cao nhất trong chế độ bình thường đến nhiệt độ giới hạn có thể được xác định gần đúng theo công thức
 
@@ -1599,7 +1599,7 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- I là dòng điện ngắn mạch hiệu dụng, tính bằng ampe (A).
 
-d) \- Đối với hệ thống thanh cái dòng điện chịu ngắn mạch danh định không được nhỏ hơn dòng điện ngắn mạch tính toán.
+d) Đối với hệ thống thanh cái dòng điện chịu ngắn mạch danh định không được nhỏ hơn dòng điện ngắn mạch tính toán.
 
 
 <a id="muc-2-6-6"></a>
@@ -1613,9 +1613,9 @@ d) \- Đối với hệ thống thanh cái dòng điện chịu ngắn mạch da
 <a id="muc-2-6-6-2"></a>
 ### 2.6.6.2  Bảo vệ bằng các thiết bị riêng biệt
 
-a) \- Thiết bị bảo vệ chống quá tải phải đáp ứng các quy định nêu tại mục 2.6.3. Thiết bị bảo vệ chống ngắn mạch phải đáp ứng các quy định nêu tại mục 2.6.5.
+a) Thiết bị bảo vệ chống quá tải phải đáp ứng các quy định nêu tại mục 2.6.3. Thiết bị bảo vệ chống ngắn mạch phải đáp ứng các quy định nêu tại mục 2.6.5.
 
-b) \- Phải phối hợp các đặc tính của thiết bị sao cho năng lượng mà thiết bị bảo vệ chống ngắn mạch cho qua không vượt quá năng lượng mà thiết bị chống quá tải chịu được.
+b) Phải phối hợp các đặc tính của thiết bị sao cho năng lượng mà thiết bị bảo vệ chống ngắn mạch cho qua không vượt quá năng lượng mà thiết bị chống quá tải chịu được.
 
 
 <a id="muc-2-6-7"></a>
@@ -1647,11 +1647,11 @@ Các dây dẫn được coi là đã được bảo vệ chống quá tải và
 <a id="muc-2-7-1-4"></a>
 ### 2.7.1.4  Trường hợp U1 và U2 lớn hơn các trị số nêu trong Bảng K.1 của Phụ lục K thì phải thực hiện các biện pháp sau:
 
-a) \- Tách biệt nối đất giữa cao áp và hạ áp tại trạm biến áp phân phối;
+a) Tách biệt nối đất giữa cao áp và hạ áp tại trạm biến áp phân phối;
 
-b) \- Thay đổi sơ đồ nối đất trong hệ thống điện hạ áp;
+b) Thay đổi sơ đồ nối đất trong hệ thống điện hạ áp;
 
-c) \- Giảm điện trở nối đất trạm biến áp.
+c) Giảm điện trở nối đất trạm biến áp.
 
 
 <a id="muc-2-7-2"></a>
@@ -1705,19 +1705,19 @@ c) \- Giảm điện trở nối đất trạm biến áp.
 <a id="muc-2-7-4-1"></a>
 ### 2.7.4.1  Các biện pháp giảm ảnh hưởng điện từ gồm:
 
-a) \- Vỏ bọc kim loại của dây cáp phải được nối liên kết với liên kết đẳng thế chung;
+a) Vỏ bọc kim loại của dây cáp phải được nối liên kết với liên kết đẳng thế chung;
 
-b) \- Tránh khả năng hỗ cảm giữa các mạch điện, mạch tín hiệu và mạch dữ liệu;
+b) Tránh khả năng hỗ cảm giữa các mạch điện, mạch tín hiệu và mạch dữ liệu;
 
-c) \- Cáp điện và cáp tín hiệu phải được đặt tách biệt với nhau về mặt điện từ và nếu thực tế cho phép thì đặt vuông góc với nhau;
+c) Cáp điện và cáp tín hiệu phải được đặt tách biệt với nhau về mặt điện từ và nếu thực tế cho phép thì đặt vuông góc với nhau;
 
-d) \- Sử dụng cáp nhiều ruột đối xứng để nối điện giữa bộ biến tần với động cơ được điều chỉnh tốc độ;
+d) Sử dụng cáp nhiều ruột đối xứng để nối điện giữa bộ biến tần với động cơ được điều chỉnh tốc độ;
 
-đ) \- Cáp điện và cáp tín hiệu phải được đặt cách biệt với dây dẫn xuống đất của LPS (là dây dẫn tạo ra mạch có điện trở thấp để nối bộ phận thu sét với mạng nối đất sao cho dòng điện sét được dẫn xuống đất một cách an toàn) hoặc ngăn cách bằng màn chắn từ (magnetic shield);
+đ) Cáp điện và cáp tín hiệu phải được đặt cách biệt với dây dẫn xuống đất của LPS (là dây dẫn tạo ra mạch có điện trở thấp để nối bộ phận thu sét với mạng nối đất sao cho dòng điện sét được dẫn xuống đất một cách an toàn) hoặc ngăn cách bằng màn chắn từ (magnetic shield);
 
-e) \- Khi chuyển đổi nguồn cấp của hệ thống TN-S phải dùng thiết bị đóng cắt đồng thời ba dây pha và dây trung tính;
+e) Khi chuyển đổi nguồn cấp của hệ thống TN-S phải dùng thiết bị đóng cắt đồng thời ba dây pha và dây trung tính;
 
-g) \- Khi chuyển đổi nguồn một pha, phải dùng thiết bị đóng cắt đồng thời dây pha và dây trung tính.
+g) Khi chuyển đổi nguồn một pha, phải dùng thiết bị đóng cắt đồng thời dây pha và dây trung tính.
 
 
 <a id="muc-2-7-4-2"></a>
@@ -1767,17 +1767,17 @@ g) \- Khi chuyển đổi nguồn một pha, phải dùng thiết bị đóng c�
 <a id="muc-2-8-2-4"></a>
 ### 2.8.2.4  Phải bố trí bộ phận thu sét (là các kim thu sét hoặc lưới thu sét hoặc kết hợp cả hai) đáp ứng các yêu cầu sau đây:
 
-a) \- Đặt tại các vị trí trên công trình không nằm trong vùng bảo vệ được xác định theo các phương pháp quy định tại mục 2.8.2.1;
+a) Đặt tại các vị trí trên công trình không nằm trong vùng bảo vệ được xác định theo các phương pháp quy định tại mục 2.8.2.1;
 
-b) \- Trường hợp mái nhà làm bằng vật liệu dễ cháy thì phải đặt cách mái ít nhất là 0,1 m, đối với mái rạ là 0,15 m.
+b) Trường hợp mái nhà làm bằng vật liệu dễ cháy thì phải đặt cách mái ít nhất là 0,1 m, đối với mái rạ là 0,15 m.
 
 
 <a id="muc-2-8-2-5"></a>
 ### 2.8.2.5  Dây dẫn xuống đất phải đáp ứng các yêu cầu sau đây:
 
-a) \- Số dây dẫn xuống đất không ít hơn 02 dây và bố trí cách đều nhau theo chu vi (phù hợp với hình dạng kiến trúc) của nhà;
+a) Số dây dẫn xuống đất không ít hơn 02 dây và bố trí cách đều nhau theo chu vi (phù hợp với hình dạng kiến trúc) của nhà;
 
-b) \- Khoảng cách lớn nhất giữa các dây dẫn xuống đất thực hiện theo quy định tại Bảng 4;
+b) Khoảng cách lớn nhất giữa các dây dẫn xuống đất thực hiện theo quy định tại Bảng 4;
 
 
 <a id="bang-bang-04"></a>
@@ -1790,19 +1790,19 @@ b) \- Khoảng cách lớn nhất giữa các dây dẫn xuống đất thực h
 > **CHÚ THÍCH:** <sup>(a)</sup> Cấp của LPS được xác định theo mức bảo vệ quy định tại mục 8.2 của TCVN 9888-1:2013.
 
 
-c) \- Dây dẫn xuống đất phải đi theo đường ngắn nhất xuống đất;
+c) Dây dẫn xuống đất phải đi theo đường ngắn nhất xuống đất;
 
-d) \- Dây dẫn xuống đất phải đặt cách các bề mặt dễ cháy của công trình ít nhất là 0,1 m.
+d) Dây dẫn xuống đất phải đặt cách các bề mặt dễ cháy của công trình ít nhất là 0,1 m.
 
 
 <a id="muc-2-8-2-6"></a>
 ### 2.8.2.6  Mạng nối đất chống sét phải đáp ứng các yêu cầu sau đây:
 
-a) \- Điện trở nối đất không lớn hơn 10 Ω;
+a) Điện trở nối đất không lớn hơn 10 Ω;
 
-b) \- Trường hợp mạng nối đất được sử dụng chung cho LPS và các thiết bị khác, điện trở nối đất phải phù hợp với các thiết bị liên quan;
+b) Trường hợp mạng nối đất được sử dụng chung cho LPS và các thiết bị khác, điện trở nối đất phải phù hợp với các thiết bị liên quan;
 
-c) \- Phải có khả năng cách ly được với các dây dẫn xuống đất và phải bố trí một điện cực nối đất tham chiếu để đo và kiểm tra. Điểm kết nối với mạng nối đất phải có khả năng tiếp cận được từ trên mặt đất để thuận tiện cho việc kiểm tra và bảo dưỡng LPS.
+c) Phải có khả năng cách ly được với các dây dẫn xuống đất và phải bố trí một điện cực nối đất tham chiếu để đo và kiểm tra. Điểm kết nối với mạng nối đất phải có khả năng tiếp cận được từ trên mặt đất để thuận tiện cho việc kiểm tra và bảo dưỡng LPS.
 
 
 <a id="muc-2-8-2-7"></a>
@@ -1820,9 +1820,9 @@ c) \- Phải có khả năng cách ly được với các dây dẫn xuống đ�
 <a id="muc-2-8-3-2"></a>
 ### 2.8.3.2  LPS bên trong phải được thực hiện bằng một trong các giải pháp sau:
 
-a) \- Cách ly về điện giữa LPS bên ngoài với các phần tử có khả năng dẫn điện không thuộc hệ thống điện nhà theo quy định tại mục 6.3 của TCVN 9888-3:2013;
+a) Cách ly về điện giữa LPS bên ngoài với các phần tử có khả năng dẫn điện không thuộc hệ thống điện nhà theo quy định tại mục 6.3 của TCVN 9888-3:2013;
 
-b) \- Liên kết đẳng thế chống sét bằng cách nối liên thông LPS với:
+b) Liên kết đẳng thế chống sét bằng cách nối liên thông LPS với:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Các kết cấu kim loại;
 
@@ -1834,9 +1834,9 @@ b) \- Liên kết đẳng thế chống sét bằng cách nối liên thông LPS
 <a id="muc-2-8-3-3"></a>
 ### 2.8.3.3  Các giải pháp chống sét khác
 
-a) \- Sử dụng màn chắn từ để làm suy giảm điện từ trường của xung sét;
+a) Sử dụng màn chắn từ để làm suy giảm điện từ trường của xung sét;
 
-b) \- Sử dụng SPD hoặc khe phóng điện để hạn chế quá điện áp quá độ và quá dòng đột biến.
+b) Sử dụng SPD hoặc khe phóng điện để hạn chế quá điện áp quá độ và quá dòng đột biến.
 
 
 <a id="muc-2-8-4"></a>
@@ -1888,9 +1888,9 @@ Trong quá trình lắp dựng kết cấu, tất cả các mảng thép lớn v
 <a id="muc-2-9-1-2"></a>
 ### 2.9.1.2  Việc đấu nối nguồn điện riêng được quy định cho các trường hợp sau đây:
 
-a) \- Hệ thống điện nhà không nối với lưới điện công cộng;
+a) Hệ thống điện nhà không nối với lưới điện công cộng;
 
-b) \- Nguồn điện riêng làm nguồn điện dự phòng cho nguồn cấp điện bình thường; c) Nguồn điện riêng làm việc song song với nhau hoặc với lưới điện công cộng; d) Kết hợp các trường hợp trên.
+b) Nguồn điện riêng làm nguồn điện dự phòng cho nguồn cấp điện bình thường; c) Nguồn điện riêng làm việc song song với nhau hoặc với lưới điện công cộng; d) Kết hợp các trường hợp trên.
 
 
 <a id="muc-2-9-2"></a>
@@ -1970,9 +1970,9 @@ Hệ thống điện nhà trong những khu vực đặc biệt (là khu vực c
 <a id="muc-2-10-2-6"></a>
 ### 2.10.2.6  Đường dẫn điện cấp cho các thiết bị đặt trong các vùng 0, 1, 2 phải thực hiện như sau:
 
-a) \- Chôn ngầm trong tường ở độ sâu ít nhất là 5 cm;
+a) Chôn ngầm trong tường ở độ sâu ít nhất là 5 cm;
 
-b) \- Đi ngang hoặc thẳng đứng ngoài tường, sau đó xuyên qua tường ở phía sau thiết bị.
+b) Đi ngang hoặc thẳng đứng ngoài tường, sau đó xuyên qua tường ở phía sau thiết bị.
 
 
 <a id="muc-2-10-2-7"></a>
@@ -1990,19 +1990,19 @@ b) \- Đi ngang hoặc thẳng đứng ngoài tường, sau đó xuyên qua tư�
 <a id="muc-2-10-2-10"></a>
 ### 2.10.2.10  Thiết bị sử dụng điện trong vùng 0 phải đáp ứng đồng thời các điều kiện sau:
 
-a) \- Theo hướng dẫn của nhà chế tạo;
+a) Theo hướng dẫn của nhà chế tạo;
 
-b) \- Đấu nối cố định và lâu dài;
+b) Đấu nối cố định và lâu dài;
 
-c) \- Sử dụng ELV từ nguồn SELV.
+c) Sử dụng ELV từ nguồn SELV.
 
 
 <a id="muc-2-10-2-11"></a>
 ### 2.10.2.11  Thiết bị sử dụng điện trong vùng 1 phải đáp ứng đồng thời các điều kiện sau:
 
-a) \- Theo hướng dẫn của nhà chế tạo;
+a) Theo hướng dẫn của nhà chế tạo;
 
-b) \- Đấu nối cố định và lâu dài.
+b) Đấu nối cố định và lâu dài.
 
 
 <a id="muc-2-10-3"></a>
@@ -2050,27 +2050,27 @@ b) \- Đấu nối cố định và lâu dài.
 <a id="muc-2-10-3-8"></a>
 ### 2.10.3.8  Đường dẫn điện
 
-a) \- Trong các vùng 0, 1 và 2, các đường dẫn điện không được có vỏ bọc bằng kim loại có khả năng tiếp xúc vào; các vỏ bọc bằng kim loại không có khả năng tiếp xúc vào phải nối với vòng đẳng thế phụ.
+a) Trong các vùng 0, 1 và 2, các đường dẫn điện không được có vỏ bọc bằng kim loại có khả năng tiếp xúc vào; các vỏ bọc bằng kim loại không có khả năng tiếp xúc vào phải nối với vòng đẳng thế phụ.
 
-b) \- Trong các vùng 0 và 1 không được đặt các đường dẫn điện để cấp điện cho các thiết bị bên ngoài các vùng đó.
+b) Trong các vùng 0 và 1 không được đặt các đường dẫn điện để cấp điện cho các thiết bị bên ngoài các vùng đó.
 
-c) \- Phải chôn ngầm ở độ sâu ít nhất là 5 cm, hoặc bảo vệ bằng một RCD, dòng điện tác động không lớn hơn 30 mA, hoặc dùng nguồn SELV, hoặc dùng mạch điện tách biệt đối với các mạch điện đặt trong vùng 2 hoặc trên tường, trần, sàn giới hạn các vùng để cấp điện cho các thiết bị đặt ngoài các vùng đó.
+c) Phải chôn ngầm ở độ sâu ít nhất là 5 cm, hoặc bảo vệ bằng một RCD, dòng điện tác động không lớn hơn 30 mA, hoặc dùng nguồn SELV, hoặc dùng mạch điện tách biệt đối với các mạch điện đặt trong vùng 2 hoặc trên tường, trần, sàn giới hạn các vùng để cấp điện cho các thiết bị đặt ngoài các vùng đó.
 
-d) \- Phải dùng các loại cáp được nhà chế tạo xác nhận có thể thường xuyên tiếp xúc với nước để lắp đặt cho các đài phun nước.
+d) Phải dùng các loại cáp được nhà chế tạo xác nhận có thể thường xuyên tiếp xúc với nước để lắp đặt cho các đài phun nước.
 
-đ) \- Trong các đài phun nước không có dự kiến cho người đi vào, các cáp hoặc dây dẫn trong các ống phi kim loại để cấp điện cho các thiết bị đặt ở vùng 0 phải đặt trên bờ bể nước, cách bể nước khoảng xa nhất có thể và đi đến thiết bị bằng con đường ngắn nhất; cáp và dây dẫn luồn trong ống phi kim loại đặt trong các vùng 0 và 1 phải được bảo vệ cơ thích hợp.
+đ) Trong các đài phun nước không có dự kiến cho người đi vào, các cáp hoặc dây dẫn trong các ống phi kim loại để cấp điện cho các thiết bị đặt ở vùng 0 phải đặt trên bờ bể nước, cách bể nước khoảng xa nhất có thể và đi đến thiết bị bằng con đường ngắn nhất; cáp và dây dẫn luồn trong ống phi kim loại đặt trong các vùng 0 và 1 phải được bảo vệ cơ thích hợp.
 
-e) \- Không được bố trí các hộp nối trong vùng 0. Trong vùng 1 chỉ được dùng hộp nối cho mạch điện từ nguồn SELV.
+e) Không được bố trí các hộp nối trong vùng 0. Trong vùng 1 chỉ được dùng hộp nối cho mạch điện từ nguồn SELV.
 
 
 <a id="muc-2-10-3-9"></a>
 ### 2.10.3.9  Thiết bị đóng cắt, điều khiển
 
-a) \- Không được lắp đặt thiết bị đóng cắt, điều khiển trong vùng 0;
+a) Không được lắp đặt thiết bị đóng cắt, điều khiển trong vùng 0;
 
-b) \- Trường hợp đặt thiết bị đóng cắt, điều khiển, ổ cắm trong vùng 1 thì phải dùng mạch điện từ nguồn SELV và phải đặt nguồn cấp điện ngoài các vùng 0 và 1; nếu đặt nguồn cấp điện trong vùng 2, mạch cấp điện cho nguồn cấp điện này phải được bảo vệ bằng RCD, dòng điện tác động không lớn hơn 30 mA;
+b) Trường hợp đặt thiết bị đóng cắt, điều khiển, ổ cắm trong vùng 1 thì phải dùng mạch điện từ nguồn SELV và phải đặt nguồn cấp điện ngoài các vùng 0 và 1; nếu đặt nguồn cấp điện trong vùng 2, mạch cấp điện cho nguồn cấp điện này phải được bảo vệ bằng RCD, dòng điện tác động không lớn hơn 30 mA;
 
-c) \- Trường hợp đặt thiết bị đóng cắt, điều khiển, ổ cắm trong vùng 2 thì phải bảo vệ bằng một trong các biện pháp sau:
+c) Trường hợp đặt thiết bị đóng cắt, điều khiển, ổ cắm trong vùng 2 thì phải bảo vệ bằng một trong các biện pháp sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Sử dụng nguồn SELV và phải đặt nguồn cấp điện ngoài các vùng 0 và 1; Nếu đặt nguồn cấp điện ở vùng 2, mạch cấp điện cho nguồn này phải được bảo vệ bằng RCD, dòng điện tác động không lớn hơn 30 mA;
 
@@ -2082,13 +2082,13 @@ c) \- Trường hợp đặt thiết bị đóng cắt, điều khiển, ổ c�
 <a id="muc-2-10-3-10"></a>
 ### 2.10.3.10  Các thiết bị khác của bể bơi
 
-a) \- Các thiết bị sử dụng điện trong các vùng 0 và 1 phải là thiết bị chuyên dùng cho bể bơi và được lắp đặt cố định.
+a) Các thiết bị sử dụng điện trong các vùng 0 và 1 phải là thiết bị chuyên dùng cho bể bơi và được lắp đặt cố định.
 
-b) \- Các thiết bị làm vệ sinh bể bơi đấu nối cố định, sử dụng trong các vùng 0 và 1 phải được cấp điện từ nguồn SELV điện áp không lớn hơn 12 V, với nguồn cấp điện đặt ngoài các vùng 0 và 1; Nếu nguồn cấp điện đặt trong vùng 2, phải thực hiện theo quy định tại Điểm c của
+b) Các thiết bị làm vệ sinh bể bơi đấu nối cố định, sử dụng trong các vùng 0 và 1 phải được cấp điện từ nguồn SELV điện áp không lớn hơn 12 V, với nguồn cấp điện đặt ngoài các vùng 0 và 1; Nếu nguồn cấp điện đặt trong vùng 2, phải thực hiện theo quy định tại Điểm c của
 
 2.10.3.9.
 
-c) \- Bơm cấp nước hoặc thiết bị điện chuyên dùng cho bể bơi đặt ở trong phòng bơm sát cạnh bể bơi và có thể tiếp cận qua một cánh cửa phải được bảo vệ bằng một trong các cách sau đây:
+c) Bơm cấp nước hoặc thiết bị điện chuyên dùng cho bể bơi đặt ở trong phòng bơm sát cạnh bể bơi và có thể tiếp cận qua một cánh cửa phải được bảo vệ bằng một trong các cách sau đây:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Sử dụng nguồn SELV, điện áp không lớn hơn 12 V, nguồn đặt ngoài các vùng 0 và 1, và nếu nguồn đặt ở vùng 2, phải thực hiện theo quy định tại mục 2.10.3.9.
 
@@ -2112,7 +2112,7 @@ c) \- Bơm cấp nước hoặc thiết bị điện chuyên dùng cho bể bơi
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Thiết bị điện phải được bảo vệ bằng RCD, dòng điện tác động không lớn hơn 30 mA;
 
-d) \- Bộ đèn tiếp xúc với nước, chiếu sáng dưới nước của bể bơi phải phù hợp với tiêu chuẩn đặt dưới nước. Bộ đèn đặt trong hốc kín nước ở thành bể được cấp điện và thao tác từ phía sau, phải lắp đặt sao cho không tạo mạch dẫn điện dù vô tình hay hữu ý giữa vỏ của đèn với các bộ phận dẫn điện của hốc đặt đèn.
+d) Bộ đèn tiếp xúc với nước, chiếu sáng dưới nước của bể bơi phải phù hợp với tiêu chuẩn đặt dưới nước. Bộ đèn đặt trong hốc kín nước ở thành bể được cấp điện và thao tác từ phía sau, phải lắp đặt sao cho không tạo mạch dẫn điện dù vô tình hay hữu ý giữa vỏ của đèn với các bộ phận dẫn điện của hốc đặt đèn.
 
 
 <a id="muc-2-10-3-11"></a>
@@ -2122,7 +2122,7 @@ d) \- Bộ đèn tiếp xúc với nước, chiếu sáng dưới nước của 
 <a id="muc-2-10-3-12"></a>
 ### 2.10.3.12  Yêu cầu đặc biệt đối với việc lắp đặt thiết bị điện hạ áp trong vùng 1 của bể bơi
 
-a) \- Các thiết bị cố định chuyên dùng cho bể bơi, được cấp điện bằng điện hạ áp phải đáp ứng đồng thời các điều kiện sau:
+a) Các thiết bị cố định chuyên dùng cho bể bơi, được cấp điện bằng điện hạ áp phải đáp ứng đồng thời các điều kiện sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Có vỏ bọc tương đương với một cách điện bổ sung và có bảo vệ chống va đập;
 
@@ -2130,7 +2130,7 @@ a) \- Các thiết bị cố định chuyên dùng cho bể bơi, được cấp
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Khi mở cửa nơi đặt thiết bị phải tự động cắt mạch của mọi dây dẫn cấp điện cho các thiết bị đặt bên trong; cáp và các phương tiện cắt mạch điện phải có cách điện cấp 2 hoặc tương đương.
 
-b) \- Các đèn chiếu sáng được cấp điện từ nguồn khác với SELV - 12 V lắp đặt trên tường hoặc trần trong vùng 1 của các bể bơi không có vùng 2 phải có mạch điện được bảo vệ bằng cách tự động cắt nguồn điện và có bảo vệ bổ sung bằng RCD, dòng điện tác động không lớn hơn 30 mA và độ cao của bộ phận thấp nhất của đèn phải cách giới hạn dưới của vùng 1 ít nhất là 2 m.
+b) Các đèn chiếu sáng được cấp điện từ nguồn khác với SELV - 12 V lắp đặt trên tường hoặc trần trong vùng 1 của các bể bơi không có vùng 2 phải có mạch điện được bảo vệ bằng cách tự động cắt nguồn điện và có bảo vệ bổ sung bằng RCD, dòng điện tác động không lớn hơn 30 mA và độ cao của bộ phận thấp nhất của đèn phải cách giới hạn dưới của vùng 1 ít nhất là 2 m.
 
 
 <a id="muc-2-10-3-13"></a>
@@ -2138,9 +2138,9 @@ b) \- Các đèn chiếu sáng được cấp điện từ nguồn khác với S
 
 Các phần tử sưởi điện chôn ngầm dưới sàn phải được bảo vệ bằng một trong hai biện pháp sau đây:
 
-a) \- SELV có nguồn cấp điện đặt ngoài các vùng 0 và 1. Nếu đặt trong vùng 2 thì phải thực hiện theo quy định tại mục 2.10.3.10;
+a) SELV có nguồn cấp điện đặt ngoài các vùng 0 và 1. Nếu đặt trong vùng 2 thì phải thực hiện theo quy định tại mục 2.10.3.10;
 
-b) \- Tự động cắt nguồn cấp điện. Phần tử sưởi phải được phủ bởi một lưới hoặc tấm kim loại chôn ngầm và nối với vòng đẳng thế phụ; mạch cấp điện phải có bảo vệ bổ sung bằng RCD, dòng điện tác động không lớn hơn 30 mA.
+b) Tự động cắt nguồn cấp điện. Phần tử sưởi phải được phủ bởi một lưới hoặc tấm kim loại chôn ngầm và nối với vòng đẳng thế phụ; mạch cấp điện phải có bảo vệ bổ sung bằng RCD, dòng điện tác động không lớn hơn 30 mA.
 
 
 <a id="muc-2-10-4"></a>
@@ -2162,17 +2162,17 @@ b) \- Tự động cắt nguồn cấp điện. Phần tử sưởi phải đư�
 <a id="muc-2-10-4-4"></a>
 ### 2.10.4.4  Biện pháp đảm bảo an toàn
 
-a) \- Khi sử dụng nguồn SELV và nguồn PELV để bảo vệ thì việc bảo vệ chống tiếp xúc trực tiếp cho mọi thiết bị điện phải thực hiện bằng một trong hai biện pháp sau đây:
+a) Khi sử dụng nguồn SELV và nguồn PELV để bảo vệ thì việc bảo vệ chống tiếp xúc trực tiếp cho mọi thiết bị điện phải thực hiện bằng một trong hai biện pháp sau đây:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Sử dụng rào chắn hoặc vỏ bọc có cấp bảo vệ thấp nhất là IPXXB hoặc IP2X;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Sử dụng loại có cách điện chịu được điện áp thử nghiệm hiệu dụng 500 V xoay chiều trong 1 min;
 
-b) \- Không được áp dụng biện pháp bảo vệ chống tiếp xúc trực tiếp bằng vật cản, bằng cách đặt ngoài phạm vi giới hạn thể tích trong tầm với;
+b) Không được áp dụng biện pháp bảo vệ chống tiếp xúc trực tiếp bằng vật cản, bằng cách đặt ngoài phạm vi giới hạn thể tích trong tầm với;
 
-c) \- Phải có bảo vệ bổ sung cho tất cả các mạch điện của phòng sinh hơi, trừ phần tử gia nhiệt sinh hơi hoặc máy đun nóng sinh hơi, bằng cách sử dụng một hoặc nhiều RCD, dòng điện tác động không lớn hơn 30 mA;
+c) Phải có bảo vệ bổ sung cho tất cả các mạch điện của phòng sinh hơi, trừ phần tử gia nhiệt sinh hơi hoặc máy đun nóng sinh hơi, bằng cách sử dụng một hoặc nhiều RCD, dòng điện tác động không lớn hơn 30 mA;
 
-d) \- Không được sử dụng các biện pháp bảo vệ chống tiếp xúc gián tiếp bằng sàn, tường không dẫn điện và bằng vòng đẳng thế không nối đất.
+d) Không được sử dụng các biện pháp bảo vệ chống tiếp xúc gián tiếp bằng sàn, tường không dẫn điện và bằng vòng đẳng thế không nối đất.
 
 
 <a id="muc-2-10-4-5"></a>
@@ -2206,11 +2206,11 @@ d) \- Không được sử dụng các biện pháp bảo vệ chống tiếp x�
 <a id="muc-2-10-5-2"></a>
 ### 2.10.5.2  Phải thực hiện các biện pháp để bảo đảm an toàn điện cho ba nhóm của khu vực y tế gồm:
 
-a) \- Nhóm 0 là khu vực y tế không sử dụng bộ phận áp sát (là bộ phận của thiết bị điện y tế khi làm việc bình thường nhất thiết phải tiếp xúc vật lý với bệnh nhân, hoặc có thể đưa vào tiếp xúc với bệnh nhân, hoặc bệnh nhân cần chạm vào).
+a) Nhóm 0 là khu vực y tế không sử dụng bộ phận áp sát (là bộ phận của thiết bị điện y tế khi làm việc bình thường nhất thiết phải tiếp xúc vật lý với bệnh nhân, hoặc có thể đưa vào tiếp xúc với bệnh nhân, hoặc bệnh nhân cần chạm vào).
 
-b) \- Nhóm 1 là khu vực y tế có sử dụng các bộ phận áp sát bên ngoài cơ thể bệnh nhân hoặc đưa sâu vào bất kì bộ phận nào của cơ thể bệnh nhân;
+b) Nhóm 1 là khu vực y tế có sử dụng các bộ phận áp sát bên ngoài cơ thể bệnh nhân hoặc đưa sâu vào bất kì bộ phận nào của cơ thể bệnh nhân;
 
-c) \- Nhóm 2 là khu vực y tế có sử dụng bộ phận áp sát cho những công việc mà nếu mất điện sẽ gây ra nguy hiểm đến tính mạng của bệnh nhân.
+c) Nhóm 2 là khu vực y tế có sử dụng bộ phận áp sát cho những công việc mà nếu mất điện sẽ gây ra nguy hiểm đến tính mạng của bệnh nhân.
 
 
 <a id="muc-2-10-5-3"></a>
@@ -2220,21 +2220,21 @@ c) \- Nhóm 2 là khu vực y tế có sử dụng bộ phận áp sát cho nh�
 <a id="muc-2-10-5-4"></a>
 ### 2.10.5.4  Biện pháp đảm bảo an toàn
 
-a) \- Biện pháp bảo vệ bằng bọc cách điện hoặc rào chắn là biện pháp chủ yếu.
+a) Biện pháp bảo vệ bằng bọc cách điện hoặc rào chắn là biện pháp chủ yếu.
 
-b) \- Trường hợp sử dụng SELV và PELV trong các khu vực các nhóm 1 và 2 thì điện áp danh định của các thiết bị điện không được vượt quá 25 V. Trong các khu vực nhóm 2, các vỏ kim loại của thiết bị phải nối vào vòng đẳng thế.
+b) Trường hợp sử dụng SELV và PELV trong các khu vực các nhóm 1 và 2 thì điện áp danh định của các thiết bị điện không được vượt quá 25 V. Trong các khu vực nhóm 2, các vỏ kim loại của thiết bị phải nối vào vòng đẳng thế.
 
-c) \- Biện pháp bảo vệ bằng vật cản và bằng cách đặt ngoài giới hạn thể tích trong tầm với không được áp dụng.
+c) Biện pháp bảo vệ bằng vật cản và bằng cách đặt ngoài giới hạn thể tích trong tầm với không được áp dụng.
 
-d) \- Giới hạn điện áp an toàn được chấp nhận không lớn hơn 25 V.
+d) Giới hạn điện áp an toàn được chấp nhận không lớn hơn 25 V.
 
-đ) \- Mạch điện cuối cùng của sơ đồ TN-S trong khu vực thuộc nhóm 1 với dòng điện đến 32 A phải có RCD với dòng điện tác động không lớn hơn 30 mA. Trong các khu vực thuộc nhóm 2, không được dùng RCD với dòng điện tác động không quá 30 mA trừ các mạch điện cấp cho bàn mổ; các thiết bị X quang di động được đưa vào khu vực thuộc nhóm 2; các thiết bị có công suất danh định lớn hơn 5 kVA; các thiết bị không quan trọng (không liên quan đến duy trì sự sống của con người).
+đ) Mạch điện cuối cùng của sơ đồ TN-S trong khu vực thuộc nhóm 1 với dòng điện đến 32 A phải có RCD với dòng điện tác động không lớn hơn 30 mA. Trong các khu vực thuộc nhóm 2, không được dùng RCD với dòng điện tác động không quá 30 mA trừ các mạch điện cấp cho bàn mổ; các thiết bị X quang di động được đưa vào khu vực thuộc nhóm 2; các thiết bị có công suất danh định lớn hơn 5 kVA; các thiết bị không quan trọng (không liên quan đến duy trì sự sống của con người).
 
 Trong các khu vực thuộc các nhóm 1 và 2 không được dùng các RCD ngoài loại A và B;
 
-e) \- Đối với sơ đồ TT: Trong các khu vực thuộc các nhóm 1 và 2 phải thực hiện mọi quy định nêu tại Điểm đ và trong tất cả các trường hợp đó đều phải dùng RCD;
+e) Đối với sơ đồ TT: Trong các khu vực thuộc các nhóm 1 và 2 phải thực hiện mọi quy định nêu tại Điểm đ và trong tất cả các trường hợp đó đều phải dùng RCD;
 
-g) \- Đối với sơ đồ IT: Phải dùng sơ đồ IT cho các mạch cấp điện cho các thiết bị điện y tế có tính chất quyết định đến sinh mạng của bệnh nhân, các thiết bị phẫu thuật và thiết bị trong không gian xung quanh bệnh nhân (là không gian mà bệnh nhân có thể chạm trực tiếp hoặc qua người khác chạm vào các bộ phận của thiết bị điện y tế) trong các khu vực thuộc nhóm 2 (ngoài những thiết bị thuộc nhóm 2 nêu tại Điểm đ).
+g) Đối với sơ đồ IT: Phải dùng sơ đồ IT cho các mạch cấp điện cho các thiết bị điện y tế có tính chất quyết định đến sinh mạng của bệnh nhân, các thiết bị phẫu thuật và thiết bị trong không gian xung quanh bệnh nhân (là không gian mà bệnh nhân có thể chạm trực tiếp hoặc qua người khác chạm vào các bộ phận của thiết bị điện y tế) trong các khu vực thuộc nhóm 2 (ngoài những thiết bị thuộc nhóm 2 nêu tại Điểm đ).
 
 Mỗi nhóm phòng có cùng một chức năng phải dùng một sơ đồ IT riêng biệt. Trong sơ đồ IT phải có thiết bị giám sát cách điện đáp ứng các yêu cầu sau:
 
@@ -2248,7 +2248,7 @@ Mỗi nhóm phòng có cùng một chức năng phải dùng một sơ đồ IT 
 
 Mỗi sơ đồ IT dùng trong khu vực y tế phải có tín hiệu cảnh báo bằng âm thanh và ánh sáng đặt tại chỗ nhân viên của đơn vị y tế có thể giám sát được; phải có bộ phận kiểm soát quá tải và nhiệt độ máy biến áp chuyên dùng cho y tế trong sơ đồ IT;
 
-h) \- Trong mỗi khu vực y tế thuộc các nhóm 1 và 2 phải có vòng đẳng thế phụ trong không gian xung quanh bệnh nhân.
+h) Trong mỗi khu vực y tế thuộc các nhóm 1 và 2 phải có vòng đẳng thế phụ trong không gian xung quanh bệnh nhân.
 
 
 <a id="muc-2-10-5-5"></a>
@@ -2266,23 +2266,23 @@ h) \- Trong mỗi khu vực y tế thuộc các nhóm 1 và 2 phải có vòng �
 <a id="muc-2-10-6-1"></a>
 ### 2.10.6.1  Bảo vệ chống điện giật và bảo vệ chống quá dòng:
 
-a) \- Hệ thống chiếu sáng bằng ELV phải sử dụng từ nguồn SELV;
+a) Hệ thống chiếu sáng bằng ELV phải sử dụng từ nguồn SELV;
 
-b) \- Nguồn cấp cho nguồn SELV phải lắp đặt cố định. Các máy biến áp trong mạch thứ cấp làm việc song song phải được mắc song song trong mạch sơ cấp và có đặc tính về điện giống hệt nhau. Khi các máy biến áp vận hành song song thì mạch sơ cấp phải được nối cố định với thiết bị cách ly chung để cách ly và đóng cắt;
+b) Nguồn cấp cho nguồn SELV phải lắp đặt cố định. Các máy biến áp trong mạch thứ cấp làm việc song song phải được mắc song song trong mạch sơ cấp và có đặc tính về điện giống hệt nhau. Khi các máy biến áp vận hành song song thì mạch sơ cấp phải được nối cố định với thiết bị cách ly chung để cách ly và đóng cắt;
 
-c) \- Mạch SELV phải được bảo vệ chống quá dòng bằng thiết bị bảo vệ chung hoặc thiết bị bảo vệ dùng cho từng mạch SELV.
+c) Mạch SELV phải được bảo vệ chống quá dòng bằng thiết bị bảo vệ chung hoặc thiết bị bảo vệ dùng cho từng mạch SELV.
 
 
 <a id="muc-2-10-6-2"></a>
 ### 2.10.6.2  Bảo vệ chống cháy:
 
-a) \- Đèn và các phụ kiện của đèn phải được thiết kế, lắp đặt sao cho tránh nguy hiểm về nhiệt độ cho các vật liệu và môi trường xung quanh;
+a) Đèn và các phụ kiện của đèn phải được thiết kế, lắp đặt sao cho tránh nguy hiểm về nhiệt độ cho các vật liệu và môi trường xung quanh;
 
-b) \- Các thiết bị, dây dẫn của hệ thống chiếu sáng bằng ELV phải đáp ứng các yêu cầu về chống cháy.
+b) Các thiết bị, dây dẫn của hệ thống chiếu sáng bằng ELV phải đáp ứng các yêu cầu về chống cháy.
 
-c) \- Phải tuân thủ các hướng dẫn của nhà chế tạo, kể cả hướng dẫn về lắp đặt trên các bề mặt dễ cháy hoặc không cháy;
+c) Phải tuân thủ các hướng dẫn của nhà chế tạo, kể cả hướng dẫn về lắp đặt trên các bề mặt dễ cháy hoặc không cháy;
 
-d) \- Máy biến áp phải chịu được ngắn mạch và được bảo vệ ở phía sơ cấp phù hợp với các yêu cầu sau:
+d) Máy biến áp phải chịu được ngắn mạch và được bảo vệ ở phía sơ cấp phù hợp với các yêu cầu sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Giám sát liên tục dòng điện của các đèn;
 
@@ -2294,39 +2294,39 @@ d) \- Máy biến áp phải chịu được ngắn mạch và được bảo v�
 <a id="muc-2-10-6-3"></a>
 ### 2.10.6.3  Hệ thống đường dẫn điện cho chiếu sáng bằng ELV phải:
 
-a) \- Đặt dây dẫn trong ống, hộp;
+a) Đặt dây dẫn trong ống, hộp;
 
-b) \- Phù hợp với yêu cầu của hệ thống chiếu sáng bằng đèn sợi nung;
+b) Phù hợp với yêu cầu của hệ thống chiếu sáng bằng đèn sợi nung;
 
-c) \- Phù hợp với yêu cầu của hệ thống ray tiếp xúc dùng cho chiếu sáng;
+c) Phù hợp với yêu cầu của hệ thống ray tiếp xúc dùng cho chiếu sáng;
 
-d) \- Không sử dụng phần kết cấu của nhà làm vật dẫn điện.
+d) Không sử dụng phần kết cấu của nhà làm vật dẫn điện.
 
 
 <a id="muc-2-10-6-4"></a>
 ### 2.10.6.4  Tiết diện dây dẫn phải đáp ứng các yêu cầu sau:
 
-a) \- Dây dẫn nối với đầu ra của nguồn cấp điện (máy biến áp hoặc bộ chuyển đổi) phù hợp với dòng điện tải;
+a) Dây dẫn nối với đầu ra của nguồn cấp điện (máy biến áp hoặc bộ chuyển đổi) phù hợp với dòng điện tải;
 
-b) \- Trường hợp treo đèn chiếu sáng trên dây dẫn nối với đầu ra của nguồn cấp điện thì tiết diện theo độ bền cơ không nhỏ hơn 4 $mm^{2}$.
+b) Trường hợp treo đèn chiếu sáng trên dây dẫn nối với đầu ra của nguồn cấp điện thì tiết diện theo độ bền cơ không nhỏ hơn 4 $mm^{2}$.
 
 
 <a id="muc-2-10-6-5"></a>
 ### 2.10.6.5  Thiết bị cách ly, đóng cắt, bảo vệ và các thiết bị khác sử dụng trong hệ thống chiếu sáng bằng ELV phải đáp ứng các yêu cầu sau:
 
-a) \- Bố trí ở vị trí dễ tiếp cận;
+a) Bố trí ở vị trí dễ tiếp cận;
 
-b) \- Có biển báo về nơi lắp đặt thiết bị bảo vệ;
+b) Có biển báo về nơi lắp đặt thiết bị bảo vệ;
 
-c) \- Có nhãn mác hoặc biển nhận dạng mạch điện và mục đích bảo vệ;
+c) Có nhãn mác hoặc biển nhận dạng mạch điện và mục đích bảo vệ;
 
-d) \- Lắp đặt cố định ở vị trí trần giả hoặc tương tự;
+d) Lắp đặt cố định ở vị trí trần giả hoặc tương tự;
 
-đ) \- Sử dụng đèn điện tiết kiệm năng lượng, đáp ứng yêu cầu về độ rọi, an toàn;
+đ) Sử dụng đèn điện tiết kiệm năng lượng, đáp ứng yêu cầu về độ rọi, an toàn;
 
-e) \- Thiết bị bảo vệ lắp cố định trong mạch điện;
+e) Thiết bị bảo vệ lắp cố định trong mạch điện;
 
-g) \- Nguồn SELV và thiết bị bảo vệ của nó phải được lắp đặt đảm bảo:
+g) Nguồn SELV và thiết bị bảo vệ của nó phải được lắp đặt đảm bảo:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Tránh tác động cơ trong đấu nối điện;
 
@@ -2352,9 +2352,9 @@ g) \- Nguồn SELV và thiết bị bảo vệ của nó phải được lắp �
 <a id="muc-3-1-3"></a>
 ### 3.1.3  Việc kiểm tra gồm có hai bước như sau:
 
-a) \- Kiểm tra trực quan;
+a) Kiểm tra trực quan;
 
-b) \- Kiểm tra bằng thử nghiệm.
+b) Kiểm tra bằng thử nghiệm.
 
 
 <a id="muc-3-1-4"></a>
@@ -2372,33 +2372,33 @@ b) \- Kiểm tra bằng thử nghiệm.
 <a id="muc-3-2-2"></a>
 ### 3.2.2  Kiểm tra trực quan phải bao gồm ít nhất là các nội dung sau đây:
 
-a) \- Các biện pháp bảo đảm an toàn chống điện giật;
+a) Các biện pháp bảo đảm an toàn chống điện giật;
 
-b) \- Các biện pháp bảo đảm an toàn chống cháy lan;
+b) Các biện pháp bảo đảm an toàn chống cháy lan;
 
-c) \- Việc lựa chọn và lắp đặt các thiết bị bảo vệ, giám sát;
+c) Việc lựa chọn và lắp đặt các thiết bị bảo vệ, giám sát;
 
-d) \- Việc lựa chọn và lắp đặt dây dẫn;
+d) Việc lựa chọn và lắp đặt dây dẫn;
 
-đ) \- Việc lựa chọn và lắp đặt thiết bị đóng cắt và cách ly;
+đ) Việc lựa chọn và lắp đặt thiết bị đóng cắt và cách ly;
 
-e) \- Việc lựa chọn, lắp đặt thiết bị và biện pháp bảo vệ thích hợp với các ảnh hưởng từ bên ngoài;
+e) Việc lựa chọn, lắp đặt thiết bị và biện pháp bảo vệ thích hợp với các ảnh hưởng từ bên ngoài;
 
-g) \- Nhận dạng đúng dây trung tính (dây N) và dây PE;
+g) Nhận dạng đúng dây trung tính (dây N) và dây PE;
 
-h) \- Có các sơ đồ cùng với các thông tin cần thiết trên tủ điện;
+h) Có các sơ đồ cùng với các thông tin cần thiết trên tủ điện;
 
-i) \- Nhận biết các mạch điện;
+i) Nhận biết các mạch điện;
 
-k) \- Tình trạng của các mối đấu, nối;
+k) Tình trạng của các mối đấu, nối;
 
-l) \- Sự có mặt đầy đủ và phù hợp của các dây PE, bao gồm cả các vòng đẳng thế chính và phụ;
+l) Sự có mặt đầy đủ và phù hợp của các dây PE, bao gồm cả các vòng đẳng thế chính và phụ;
 
-m) \- Khả năng tiếp cận để thao tác và bảo trì;
+m) Khả năng tiếp cận để thao tác và bảo trì;
 
-n) \- Thiết bị đóng cắt một cực không lắp đặt trên dây N;
+n) Thiết bị đóng cắt một cực không lắp đặt trên dây N;
 
-o) \- Việc lựa chọn, lắp đặt LPS.
+o) Việc lựa chọn, lắp đặt LPS.
 
 
 <a id="muc-3-3"></a>
@@ -2408,23 +2408,23 @@ o) \- Việc lựa chọn, lắp đặt LPS.
 <a id="muc-3-3-1"></a>
 ### 3.3.1  Phải tiến hành thử nghiệm (nếu có các phần tử cần kiểm tra) theo các nội dung chủ yếu sau:
 
-a) \- Tính liên tục của dây PE, của mạch đẳng thế chính và phụ;
+a) Tính liên tục của dây PE, của mạch đẳng thế chính và phụ;
 
-b) \- Điện trở cách điện của hệ thống điện nhà;
+b) Điện trở cách điện của hệ thống điện nhà;
 
-c) \- Biện pháp bảo vệ bằng mạch điện tách biệt; nguồn SELV hoặc nguồn PELV;
+c) Biện pháp bảo vệ bằng mạch điện tách biệt; nguồn SELV hoặc nguồn PELV;
 
-d) \- Điện trở cách điện của sàn và tường cách điện;
+d) Điện trở cách điện của sàn và tường cách điện;
 
-đ) \- Biện pháp bảo vệ bổ sung bằng RCD độ nhạy cao;
+đ) Biện pháp bảo vệ bổ sung bằng RCD độ nhạy cao;
 
-e) \- Tự động cắt nguồn cấp điện;
+e) Tự động cắt nguồn cấp điện;
 
-g) \- Thứ tự pha;
+g) Thứ tự pha;
 
-h) \- Thử nghiệm chức năng;
+h) Thử nghiệm chức năng;
 
-i) \- Điện trở nối đất của LPS.
+i) Điện trở nối đất của LPS.
 
 
 <a id="muc-3-3-2"></a>
@@ -2463,7 +2463,7 @@ i) \- Điện trở nối đất của LPS.
 <a id="muc-3-3-8"></a>
 ### 3.3.8  Phải thực hiện kiểm tra các điều kiện của biện pháp bảo vệ bằng cách tự động cắt nguồn cấp điện để chống tiếp xúc trực tiếp như sau:
 
-a) \- Đối với sơ đồ TN-S: Phải đo tổng trở của mạch sự cố Zs; Kết quả đo phải đáp ứng điều kiện
+a) Đối với sơ đồ TN-S: Phải đo tổng trở của mạch sự cố Zs; Kết quả đo phải đáp ứng điều kiện
 
 
 <a id="formula-6"></a>
@@ -2478,9 +2478,9 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $U_{o}$ là điện áp giữa dây pha với đất, tính bằng vôn (V).
 
-b) \- Đối với sơ đồ TT: Phải đo điện trở nối đất của hệ thống điện nhà; Kết quả đo phải đáp ứng điều kiện quy định tại mục 2.4.2.3.
+b) Đối với sơ đồ TT: Phải đo điện trở nối đất của hệ thống điện nhà; Kết quả đo phải đáp ứng điều kiện quy định tại mục 2.4.2.3.
 
-c) \- Đối với sơ đồ IT:
+c) Đối với sơ đồ IT:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Phải tính hoặc đo dòng điện khi có sự cố thứ nhất;
 

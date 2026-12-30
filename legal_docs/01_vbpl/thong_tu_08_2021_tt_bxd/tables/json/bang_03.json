@@ -1,6 +1,9 @@
 {
   "table_id": "bang_03",
-  "title": "Bảng 03",
+  "table_number": "03",
+  "title": "Bảng 3: Định mức chi phí lập danh mục công trình kiến trúc có giá trị",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 2,
   "columns_count": 6,
   "headers": [

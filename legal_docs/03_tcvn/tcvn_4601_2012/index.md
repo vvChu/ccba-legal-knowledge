@@ -21,9 +21,9 @@
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [1  PHẠM VI ÁP DỤNG](./tcvn_4601_2012.md#muc-1) `[L57–L58]`
-- [1.1  Tiêu chuẩn này áp dụng khi thiết kế mới, hoặc thiết kế cải tạo nâng cấp nhà công sở của các cơ quan ](./tcvn_4601_2012.md#muc-1-1) `[L61–L62]` *(tr. 1)*
+- [1.1  Tiêu chuẩn này áp dụng khi thiết kế mới, hoặc thiết kế cải tạo nâng cấp nhà công sở của các cơ quan…](./tcvn_4601_2012.md#muc-1-1) `[L61–L62]` *(tr. 1)*
 - [1.2  Tiêu chuẩn này chỉ đề cập đến công sở cơ quan hành chính nhà nước cấp Bộ, cấp Tỉnh và cấp Huyện.](./tcvn_4601_2012.md#muc-1-2) `[L65–L66]` *(tr. 1)*
-- [1.3  Tiêu chuẩn này được tham khảo áp dụng khi thiết kế xây dựng nhà công sở của các cơ quan không sử dụn](./tcvn_4601_2012.md#muc-1-3) `[L69–L72]` *(tr. 1)*
+- [1.3  Tiêu chuẩn này được tham khảo áp dụng khi thiết kế xây dựng nhà công sở của các cơ quan không sử dụn…](./tcvn_4601_2012.md#muc-1-3) `[L69–L72]` *(tr. 1)*
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_4601_2012.md#muc-2) `[L75–L114]` *(tr. 1)*
 - [3  THUẬT NGỮ VÀ ĐỊNH NGHĨA](./tcvn_4601_2012.md#muc-3) `[L117–L118]` *(tr. 2)*
 - [3.1  Cơ quan hành chính nhà nước](./tcvn_4601_2012.md#muc-3-1) `[L121–L126]` *(tr. 2)*
@@ -40,10 +40,10 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`10` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Yêu cầu về chất lượng sử dụng và chất lượng xây dựng công sở cơ quan HCNN theo cấp côn
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Yêu cầu về chất lượng sử dụng và chất lượng xây dựng công sở cơ quan HCNN theo cấp côn…
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 2 - Chiều rộng hành lang trong công sở
 - [`bang_03`](./tables/csv/bang_03.csv): Bảng 3 - Chiều rộng thông thủy cầu thang
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 4 - Khoảng cách giới hạn cho phép đi theo đường thoát nạn từ cửa ra vào của phòng xa nhất 
+- [`bang_04`](./tables/csv/bang_04.csv): Bảng 4 - Khoảng cách giới hạn cho phép đi theo đường thoát nạn từ cửa ra vào của phòng xa nhất…
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng 5 - Hệ số độ rọi tự nhiên tối thiểu
 - [`bang_06`](./tables/csv/bang_06.csv): Bảng 6 - Độ rọi tối thiểu trên bề mặt làm việc hoặc vật cần phân biệt
 - [`bang_a_1`](./tables/csv/bang_a_1.csv): Bảng A.1 - Tiêu chuẩn diện tích một chỗ làm việc của cán bộ, công chức trong cơ quan nhà nước

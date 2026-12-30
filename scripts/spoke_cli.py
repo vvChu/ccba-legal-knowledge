@@ -9,12 +9,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import sys
-import re
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict
+from typing import Any
 
 import yaml
 
@@ -37,13 +37,13 @@ if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
 try:
-    from ccba_legal import convert_docx_to_okf_bundle  # noqa: E402
+    from ccba_legal import convert_docx_to_okf_bundle
 except ImportError:
     convert_docx_to_okf_bundle = None
 from scripts.validate_legal_spoke import LegalSpokeValidator  # noqa: E402
 
 
-def get_spoke_stats(root_dir: Path) -> Dict[str, Any]:
+def get_spoke_stats(root_dir: Path) -> dict[str, Any]:
     """Compute comprehensive metrics for the legal knowledge spoke."""
     registry_file = root_dir / "legal_registry.yaml"
     legal_docs_dir = root_dir / "legal_docs"
@@ -101,7 +101,7 @@ def get_spoke_stats(root_dir: Path) -> Dict[str, Any]:
     )
 
     doc_count = 0
-    categories_count: Dict[str, int] = {}
+    categories_count: dict[str, int] = {}
     if registry_file.exists():
         try:
             reg_data = yaml.safe_load(registry_file.read_text(encoding="utf-8"))
@@ -884,7 +884,9 @@ def _handle_ingest_pdf_and_attachments(
             shutil.copy2(pdf_arg, raw_scan_target)
         try:
             if convert_fn is None:
-                from ccba_ooxml.converter import convert_to_pdf as convert_fn  # type: ignore[no-redef]
+                from ccba_ooxml.converter import (
+                    convert_to_pdf as convert_fn,  # type: ignore[no-redef]
+                )
             convert_fn(input_docx, target_pdf)
             if target_pdf.exists() and target_pdf.stat().st_size > 0:
                 return target_pdf, raw_scan_target, True
@@ -928,7 +930,7 @@ def _extract_docx_header_hints(docx_path: Path) -> dict[str, str]:
         if m_num and "document_number" not in hints:
             hints["document_number"] = m_num.group(1).strip()
         m_date = re.search(
-            r"ngày\s+(\d{1,2})\s+tháng\s+(\d{1,2})\s+năm\s+(\d{4})", line, re.I
+            r"ngày\s+(\d{1,2})\s+tháng\s+(\d{1,2})\s+năm\s+(\d{4})", line, re.IGNORECASE
         )
         if m_date and "issued_date" not in hints:
             hints["issued_date"] = (
@@ -1116,7 +1118,9 @@ def _bundle_has_dirty_tables(bundle_dir: Path) -> bool:
     if not csv_files:
         return False
     for cp in csv_files:
-        if cp.stem in ("bang_s", "bang_T") or not re.fullmatch(r"^[a-z0-9_]+$", cp.stem):
+        if cp.stem in ("bang_s", "bang_T") or not re.fullmatch(
+            r"^[a-z0-9_]+$", cp.stem
+        ):
             return True
         with open(cp, encoding="utf-8-sig", newline="") as fh:
             for row in import_csv.reader(fh):
@@ -1131,7 +1135,9 @@ def _bundle_has_dirty_tables(bundle_dir: Path) -> bool:
             for item in tlist:
                 if isinstance(item, dict):
                     for fn in item.get("footnotes") or []:
-                        if isinstance(fn, str) and LegalSpokeValidator._detect_cell_triplication(fn):
+                        if isinstance(
+                            fn, str
+                        ) and LegalSpokeValidator._detect_cell_triplication(fn):
                             return True
         except (OSError, json.JSONDecodeError):
             return True
@@ -1147,8 +1153,16 @@ def _extract_md_table_headings(md_path: Path) -> dict[str, str]:
         s = line.strip()
         if not s.startswith("#"):
             continue
-        clean = re.sub(r"<[^>]+>", "", s).lstrip("#").replace("**", "").replace("__", "").strip()
-        m = re.match(r"^(Bảng\s+([0-9A-Za-z.\-_]+))\s*[:.\-–—]\s*(.+)$", clean, re.IGNORECASE)
+        clean = (
+            re.sub(r"<[^>]+>", "", s)
+            .lstrip("#")
+            .replace("**", "")
+            .replace("__", "")
+            .strip()
+        )
+        m = re.match(
+            r"^(Bảng\s+([0-9A-Za-z.\-_]+))\s*[:.\-–—]\s*(.+)$", clean, re.IGNORECASE
+        )
         if m and len(m.group(3).strip()) >= 4:
             num_tok = m.group(2).strip(".-").lower()
             full_t = f"Bảng {m.group(2).strip('.-')} — {m.group(3).strip()}"
@@ -1209,7 +1223,11 @@ def _pair_old_table_refs_to_extracted(
             if old_toks and new_toks:
                 score = len(old_toks & new_toks) / max(1, len(old_toks | new_toks))
             else:
-                score = 1.0 if Path(str(new_tbl.get("csv_path") or "")).stem == old_stem else 0.0
+                score = (
+                    1.0
+                    if Path(str(new_tbl.get("csv_path") or "")).stem == old_stem
+                    else 0.0
+                )
             if Path(str(new_tbl.get("csv_path") or "")).stem == old_stem:
                 score += 0.15
             if len(old_refs) == len(extracted) and n_idx == pos_idx:
@@ -1251,6 +1269,7 @@ def _stage_clean_tables(
 ) -> tuple[dict[str, str], int]:
     """Stage OKF v2.5 tables/ compartment (re-extracting dirty tables or normalizing clean catalogs)."""
     import csv as csv_mod
+
     from ccba_legal import (
         DocxCanonicalSanitizer,
         classify_and_extract_tables,
@@ -1262,7 +1281,12 @@ def _stage_clean_tables(
     if not src_tables.is_dir():
         return link_remap, 0
 
-    if _bundle_has_dirty_tables(bundle_dir) and not is_vbhn and docx_path and docx_path.is_file():
+    if (
+        _bundle_has_dirty_tables(bundle_dir)
+        and not is_vbhn
+        and docx_path
+        and docx_path.is_file()
+    ):
         old_refs = list(
             dict.fromkeys(
                 re.findall(
@@ -1295,7 +1319,9 @@ def _stage_clean_tables(
     if cat_file.is_file():
         try:
             raw_cat = json.loads(cat_file.read_text(encoding="utf-8"))
-            raw_items = raw_cat.get("tables", []) if isinstance(raw_cat, dict) else raw_cat
+            raw_items = (
+                raw_cat.get("tables", []) if isinstance(raw_cat, dict) else raw_cat
+            )
             for item in raw_items:
                 if isinstance(item, dict):
                     for k in ("file_stem", "table_id", "id", "csv_path", "csv_file"):
@@ -1324,10 +1350,16 @@ def _stage_clean_tables(
             except (OSError, json.JSONDecodeError):
                 pass
 
-        raw_title = str(prev.get("title") or j_meta.get("title") or f"Bảng {stem.removeprefix('bang_')}").strip()
+        raw_title = str(
+            prev.get("title")
+            or j_meta.get("title")
+            or f"Bảng {stem.removeprefix('bang_')}"
+        ).strip()
         title_src = str(prev.get("title_source") or "caption")
         if bare_re.match(raw_title):
-            num_key = str(prev.get("table_number") or stem.removeprefix("bang_")).lower()
+            num_key = str(
+                prev.get("table_number") or stem.removeprefix("bang_")
+            ).lower()
             if stem.lower() in heading_map:
                 raw_title = heading_map[stem.lower()]
                 title_src = "markdown_heading"
@@ -1341,23 +1373,38 @@ def _stage_clean_tables(
                     title_src = "banner_row"
 
         footnotes = prev.get("footnotes") or j_meta.get("footnotes") or []
-        normalized_entries.append(
-            {
-                "table_id": str(prev.get("table_id") or prev.get("id") or stem),
-                "file_stem": stem,
-                "table_number": str(prev.get("table_number") or stem.removeprefix("bang_")),
-                "part_id": prev.get("part_id") or j_meta.get("part_id"),
-                "archetype": str(prev.get("archetype") or j_meta.get("archetype") or "FLAT_MATRIX"),
-                "title": raw_title,
-                "title_source": title_src,
-                "rows_count": int(prev.get("rows_count") or data_rows),
-                "columns_count": int(prev.get("columns_count") or len(headers)),
-                "headers": prev.get("headers") or headers,
-                "csv_path": f"tables/csv/{cp.name}",
-                "json_path": f"tables/json/{stem}.json" if json_p.is_file() else "",
-                "footnotes": footnotes if isinstance(footnotes, list) else [],
-            }
+        entry_dict: dict[str, Any] = {
+            "table_id": str(prev.get("table_id") or prev.get("id") or stem),
+            "file_stem": stem,
+            "table_number": str(prev.get("table_number") or stem.removeprefix("bang_")),
+            "part_id": prev.get("part_id") or j_meta.get("part_id"),
+            "archetype": str(
+                prev.get("archetype") or j_meta.get("archetype") or "FLAT_MATRIX"
+            ),
+            "title": raw_title,
+            "title_source": title_src,
+            "rows_count": data_rows if rows else int(prev.get("rows_count") or 0),
+            "columns_count": len(headers)
+            if headers
+            else int(prev.get("columns_count") or 0),
+            "headers": headers if headers else (prev.get("headers") or []),
+            "csv_path": f"tables/csv/{cp.name}",
+            "json_path": f"tables/json/{stem}.json" if json_p.is_file() else "",
+            "footnotes": footnotes if isinstance(footnotes, list) else [],
+        }
+        unit_v = j_meta.get("unit") or prev.get("unit")
+        if unit_v:
+            entry_dict["unit"] = unit_v
+        j_keep = j_meta.get("keep_soft_br_rows")
+        p_keep = prev.get("keep_soft_br_rows")
+        keep_v = (
+            j_keep
+            if isinstance(j_keep, list) and j_keep
+            else (p_keep if isinstance(p_keep, list) and p_keep else None)
         )
+        if keep_v is not None:
+            entry_dict["keep_soft_br_rows"] = keep_v
+        normalized_entries.append(entry_dict)
 
     write_tables_catalog_v25(staging_dir, normalized_entries, doc_id=bundle_dir.name)
     return link_remap, len(normalized_entries)
@@ -1370,6 +1417,7 @@ def _stage_clean_templates(
 ) -> tuple[dict[str, str], int]:
     """Stage pure-ASCII templates/ files preserving verbatim form bodies + templates_catalog.json."""
     import hashlib
+
     from ccba_legal import sanitize_slug, write_templates_catalog_v25
 
     link_remap: dict[str, str] = {}
@@ -1416,19 +1464,27 @@ def _stage_clean_templates(
         if not appendix_str and sub_key != "." and sub_key.startswith("phu_luc_"):
             appendix_str = f"Phụ lục {sub_key.removeprefix('phu_luc_').upper()}"
 
-        m_prefix = re.match(r"^((?:mau_[0-9a-z]+|phu_luc_[ivxlcdm0-9]+))_(.*)$", tf.stem, re.IGNORECASE)
+        m_prefix = re.match(
+            r"^((?:mau_[0-9a-z]+|phu_luc_[ivxlcdm0-9]+))_(.*)$", tf.stem, re.IGNORECASE
+        )
         if m_prefix:
             prefix = sanitize_slug(m_prefix.group(1), max_len=20)
             if not form_num and prefix.startswith("mau_"):
                 form_num = f"Mẫu số {prefix.removeprefix('mau_').upper()}"
         elif form_num:
-            num_tok = sanitize_slug(re.sub(r"^mẫu\s+số\s*", "", form_num, flags=re.I), max_len=12)
+            num_tok = sanitize_slug(
+                re.sub(r"^mẫu\s+số\s*", "", form_num, flags=re.IGNORECASE), max_len=12
+            )
             prefix = f"mau_{num_tok}"
         else:
             prefix = ""
 
-        if re.fullmatch(r"^[a-z0-9_]+$", tf.stem) and not _AGENCY_PLACEHOLDER_TITLE_RE.match(
-            re.sub(r"^(?:Mẫu\s+số\s+\S+\s*[-–—:]\s*)", "", old_title, flags=re.I).strip()
+        if re.fullmatch(
+            r"^[a-z0-9_]+$", tf.stem
+        ) and not _AGENCY_PLACEHOLDER_TITLE_RE.match(
+            re.sub(
+                r"^(?:Mẫu\s+số\s+\S+\s*[-–—:]\s*)", "", old_title, flags=re.IGNORECASE
+            ).strip()
         ):
             base_stem = tf.stem
         else:
@@ -1454,17 +1510,29 @@ def _stage_clean_templates(
             for ln in mid_block.splitlines():
                 if not replaced_h1 and ln.lstrip().startswith("# "):
                     h1_prefix = form_num if form_num else (appendix_str or "Biểu mẫu")
-                    new_mid_lines.append(f"# {h1_prefix} — {clean_title}" if clean_title not in h1_prefix else f"# {clean_title}")
+                    new_mid_lines.append(
+                        f"# {h1_prefix} — {clean_title}"
+                        if clean_title not in h1_prefix
+                        else f"# {clean_title}"
+                    )
                     replaced_h1 = True
                 else:
                     new_mid_lines.append(ln)
-            new_txt = f"---\n{_dump_yaml_clean(fm_dict).strip()}\n---\n" + "\n".join(new_mid_lines) + f"\n---\n{body_txt}"
+            new_txt = (
+                f"---\n{_dump_yaml_clean(fm_dict).strip()}\n---\n"
+                + "\n".join(new_mid_lines)
+                + f"\n---\n{body_txt}"
+            )
         elif layout_kind == "hdr_only":
             new_hdr_lines = []
             replaced_h1 = False
             for ln in mid_block.splitlines():
                 if not replaced_h1 and ln.lstrip().startswith("# "):
-                    prefix_lbl = f"{appendix_str} — {form_num}" if (appendix_str and form_num) else (form_num or appendix_str or "Biểu mẫu")
+                    prefix_lbl = (
+                        f"{appendix_str} — {form_num}"
+                        if (appendix_str and form_num)
+                        else (form_num or appendix_str or "Biểu mẫu")
+                    )
                     new_hdr_lines.append(f"# {prefix_lbl}: {clean_title}")
                     replaced_h1 = True
                 else:
@@ -1478,11 +1546,17 @@ def _stage_clean_templates(
         if old_rel != new_rel:
             link_remap[old_rel] = new_rel
 
-        app_id = sanitize_slug(appendix_str, max_len=20) if appendix_str else (sub_key if sub_key != "." else None)
+        app_id = (
+            sanitize_slug(appendix_str, max_len=20)
+            if appendix_str
+            else (sub_key if sub_key != "." else None)
+        )
         code_str = form_num or appendix_str or final_stem
         catalog_entries.append(
             {
-                "template_id": f"{app_id}_{final_stem}" if (app_id and sub_key != ".") else final_stem,
+                "template_id": f"{app_id}_{final_stem}"
+                if (app_id and sub_key != ".")
+                else final_stem,
                 "code": code_str,
                 "title": clean_title,
                 "appendix_id": app_id,
@@ -1524,6 +1598,7 @@ def _patch_primary_md_frontmatter_and_links(
     link_remap: dict[str, str],
 ) -> str:
     """Update only YAML frontmatter v2.5 fields and remapped body links without clobbering hex SHA."""
+
     def _apply_body_remap(body_str: str) -> str:
         if not link_remap:
             return body_str
@@ -1571,11 +1646,12 @@ def _backup_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
         "metadata.yaml",
         "clauses.json",
         "qa_benchmark.json",
+        "formulas_override.yaml",
     ):
         fp = bundle_dir / fname
         if fp.is_file():
             shutil.copy2(fp, backup_dir / fname)
-    for dname in ("tables", "templates"):
+    for dname in ("tables", "templates", "annexes", "figures"):
         dp = bundle_dir / dname
         if dp.is_dir():
             shutil.copytree(dp, backup_dir / dname)
@@ -1583,11 +1659,18 @@ def _backup_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
 
 def _restore_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
     """Restore pre-upgrade bundle state from backup_dir upon error or gate failure."""
-    for dname in ("tables", "templates", ".staging_v25", ".tables_staging"):
+    for dname in (
+        "tables",
+        "templates",
+        "annexes",
+        "figures",
+        ".staging_v25",
+        ".tables_staging",
+    ):
         dp = bundle_dir / dname
         if dp.exists():
             shutil.rmtree(dp, ignore_errors=True)
-    for dname in ("tables", "templates"):
+    for dname in ("tables", "templates", "annexes", "figures"):
         bdp = backup_dir / dname
         if bdp.is_dir():
             shutil.copytree(bdp, bundle_dir / dname)
@@ -1597,10 +1680,29 @@ def _restore_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
         "metadata.yaml",
         "clauses.json",
         "qa_benchmark.json",
+        "formulas_override.yaml",
     ):
         bfp = backup_dir / fname
+        target_fp = bundle_dir / fname
         if bfp.is_file():
-            shutil.copy2(bfp, bundle_dir / fname)
+            shutil.copy2(bfp, target_fp)
+        elif fname == "formulas_override.yaml" and target_fp.exists():
+            target_fp.unlink(missing_ok=True)
+
+
+def _fix_figure_cards_relative_paths(bundle_dir: Path) -> int:
+    """Repair `figures/cards/*.md` image paths from bundle-root `figures/images/` to `../images/`."""
+    cards_dir = bundle_dir / "figures" / "cards"
+    if not cards_dir.is_dir():
+        return 0
+    fixed = 0
+    for card_p in sorted(cards_dir.glob("*.md")):
+        raw = card_p.read_text(encoding="utf-8")
+        patched = raw.replace("](figures/images/", "](../images/")
+        if patched != raw:
+            card_p.write_text(patched, encoding="utf-8")
+            fixed += 1
+    return fixed
 
 
 def _upgrade_single_bundle_v25(
@@ -1612,6 +1714,7 @@ def _upgrade_single_bundle_v25(
     *,
     dry_run: bool = False,
     keep_backups: bool = False,
+    visual_rehydrate: bool = False,
 ) -> dict[str, Any]:
     """Transactionally upgrade one OKF bundle to v2.5 and enforce 15-Gate scoped pass."""
     from ccba_legal import (
@@ -1630,9 +1733,7 @@ def _upgrade_single_bundle_v25(
     )
     sec_key, reg_idx = _find_existing_registry_entry(reg_data, slug, old_meta)
     reg_entry: dict[str, Any] = (
-        reg_data[sec_key][reg_idx]
-        if (sec_key is not None and reg_idx >= 0)
-        else {}
+        reg_data[sec_key][reg_idx] if (sec_key is not None and reg_idx >= 0) else {}
     )
     reg_snapshot = json.loads(json.dumps(reg_entry)) if reg_entry else None
 
@@ -1641,11 +1742,19 @@ def _upgrade_single_bundle_v25(
             old_meta["okf_version"] = CURRENT_OKF_VERSION
             old_meta["okf_spec"] = CURRENT_OKF_SPEC
             meta_path.write_text(_dump_yaml_clean(old_meta), encoding="utf-8")
-        return {"slug": slug, "category": category, "status": "internal_updated", "tables": 0, "templates": 0}
+        return {
+            "slug": slug,
+            "category": category,
+            "status": "internal_updated",
+            "tables": 0,
+            "templates": 0,
+        }
 
     sources_dir = bundle_dir / "sources"
     pdf_candidates = (
-        sorted(p for p in sources_dir.glob("*.pdf") if not p.name.endswith("_raw_scan.pdf"))
+        sorted(
+            p for p in sources_dir.glob("*.pdf") if not p.name.endswith("_raw_scan.pdf")
+        )
         if sources_dir.is_dir()
         else []
     )
@@ -1654,7 +1763,9 @@ def _upgrade_single_bundle_v25(
         if (sources_dir / f"{slug}.pdf").is_file()
         else (pdf_candidates[0] if pdf_candidates else None)
     )
-    raw_scans = sorted(sources_dir.glob("*_raw_scan.pdf")) if sources_dir.is_dir() else []
+    raw_scans = (
+        sorted(sources_dir.glob("*_raw_scan.pdf")) if sources_dir.is_dir() else []
+    )
     raw_scan_path = raw_scans[0] if raw_scans else None
     docx_candidates = sorted(sources_dir.glob("*.docx")) if sources_dir.is_dir() else []
     docx_path = (
@@ -1663,8 +1774,13 @@ def _upgrade_single_bundle_v25(
         else (docx_candidates[0] if docx_candidates else None)
     )
 
-    declared_origin = str(old_meta.get("pdf_origin") or reg_entry.get("pdf_origin") or "").strip() or None
-    pdf_origin = classify_pdf_origin(pdf_path, raw_scan_path, declared_origin=declared_origin)
+    declared_origin = (
+        str(old_meta.get("pdf_origin") or reg_entry.get("pdf_origin") or "").strip()
+        or None
+    )
+    pdf_origin = classify_pdf_origin(
+        pdf_path, raw_scan_path, declared_origin=declared_origin
+    )
     if pdf_path and pdf_path.is_file():
         pdf_sha = _calc_file_sha256(pdf_path)
     else:
@@ -1699,9 +1815,14 @@ def _upgrade_single_bundle_v25(
             )
         pdf_sha = distinct_hex[0] if distinct_hex else "UNVERIFIED"
 
-    is_vbhn = (bundle_dir / "bang_so_sanh_thay_doi.md").is_file() or (
-        isinstance(old_meta.get("verification_scope"), dict)
-        and old_meta["verification_scope"].get("type") == "vbhn_consolidation"
+    is_vbhn = (
+        (bundle_dir / "bang_so_sanh_thay_doi.md").is_file()
+        or "vbhn" in slug.lower()
+        or "văn bản hợp nhất" in str(old_meta.get("type") or "").strip().lower()
+        or (
+            isinstance(old_meta.get("verification_scope"), dict)
+            and old_meta["verification_scope"].get("type") == "vbhn_consolidation"
+        )
     )
     dirty_tbl = _bundle_has_dirty_tables(bundle_dir) and not is_vbhn and bool(docx_path)
     if dry_run:
@@ -1734,10 +1855,47 @@ def _upgrade_single_bundle_v25(
             old_meta.get("document_number") or reg_entry.get("document_number") or slug
         ).strip()
 
-        tbl_remap, tbl_cnt = _stage_clean_tables(
-            bundle_dir, staging_dir, docx_path, is_vbhn, primary_md_text
-        )
-        tpl_remap, tpl_cnt = _stage_clean_templates(bundle_dir, staging_dir, doc_num_str)
+        appendix_links_md = ""
+        staged_annexes = False
+        if (
+            visual_rehydrate
+            and category == "01_vbpl"
+            and not is_vbhn
+            and docx_path
+            and docx_path.is_file()
+        ):
+            from ccba_legal import (
+                DocxCanonicalSanitizer,
+                classify_and_extract_tables,
+                extract_vbpl_appendices_from_docx,
+                write_tables_catalog_v25,
+            )
+
+            sanitizer = DocxCanonicalSanitizer()
+            sanitized_stream = sanitizer.sanitize(docx_path)
+            extracted_tbls = classify_and_extract_tables(sanitized_stream, staging_dir)
+            if extracted_tbls:
+                write_tables_catalog_v25(staging_dir, extracted_tbls, doc_id=slug)
+            tbl_remap, tbl_cnt = {}, len(extracted_tbls)
+            app_res = extract_vbpl_appendices_from_docx(
+                sanitized_stream,
+                bundle_dir,
+                doc_num_str,
+                templates_dir=staging_dir / "templates",
+                annexes_dir=staging_dir / "annexes",
+                figures_dir=staging_dir / "figures",
+            )
+            tpl_remap = {}
+            tpl_cnt = len(app_res.get("templates") or [])
+            staged_annexes = bool(app_res.get("annexes"))
+            appendix_links_md = str(app_res.get("appendix_links_md") or "")
+        else:
+            tbl_remap, tbl_cnt = _stage_clean_tables(
+                bundle_dir, staging_dir, docx_path, is_vbhn, primary_md_text
+            )
+            tpl_remap, tpl_cnt = _stage_clean_templates(
+                bundle_dir, staging_dir, doc_num_str
+            )
         combined_remap = {**tbl_remap, **tpl_remap}
 
         new_meta = dict(old_meta)
@@ -1750,10 +1908,14 @@ def _upgrade_single_bundle_v25(
         if reg_entry.get("status"):
             new_meta["status"] = reg_entry["status"]
 
-        if docx_path and docx_path.is_file() and (
-            not new_meta.get("issued_by")
-            or not new_meta.get("signer")
-            or new_meta.get("signer") == "Đang cập nhật"
+        if (
+            docx_path
+            and docx_path.is_file()
+            and (
+                not new_meta.get("issued_by")
+                or not new_meta.get("signer")
+                or new_meta.get("signer") == "Đang cập nhật"
+            )
         ):
             hints = _extract_docx_header_hints(docx_path)
             if not new_meta.get("issued_by") and hints.get("issued_by"):
@@ -1796,7 +1958,9 @@ def _upgrade_single_bundle_v25(
                         old_clauses = [c for c in raw_nodes if isinstance(c, dict)]
             except (OSError, json.JSONDecodeError):
                 old_clauses = []
-        old_by_id = {str(c.get("clause_id")): c for c in old_clauses if c.get("clause_id")}
+        old_by_id = {
+            str(c.get("clause_id")): c for c in old_clauses if c.get("clause_id")
+        }
 
         # Swap staged tables, templates, metadata.yaml, and patched <slug>.md
         if (bundle_dir / "tables").exists():
@@ -1806,13 +1970,90 @@ def _upgrade_single_bundle_v25(
 
         if (bundle_dir / "templates").exists():
             shutil.rmtree(bundle_dir / "templates")
-        if (staging_dir / "templates").is_dir():
+        if (staging_dir / "templates").is_dir() and list(
+            (staging_dir / "templates").rglob("*.md")
+        ):
             shutil.move(str(staging_dir / "templates"), str(bundle_dir / "templates"))
+
+        if staged_annexes and (staging_dir / "annexes").is_dir():
+            if (bundle_dir / "annexes").exists():
+                shutil.rmtree(bundle_dir / "annexes")
+            shutil.move(str(staging_dir / "annexes"), str(bundle_dir / "annexes"))
+        elif (
+            visual_rehydrate
+            and category == "01_vbpl"
+            and not is_vbhn
+            and tpl_cnt > 0
+            and (bundle_dir / "annexes").is_dir()
+        ):
+            roman_alias_map = {
+                "i": {"i", "1", "01"},
+                "ii": {"ii", "2", "02"},
+                "iii": {"iii", "3", "03"},
+                "iv": {"iv", "4", "04"},
+                "v": {"v", "5", "05"},
+                "vi": {"vi", "6", "06"},
+                "vii": {"vii", "7", "07"},
+                "viii": {"viii", "8", "08"},
+                "ix": {"ix", "9", "09"},
+                "x": {"x", "10"},
+            }
+            covered_ordinals: set[str] = set()
+            if (bundle_dir / "templates").is_dir():
+                for tp in sorted((bundle_dir / "templates").iterdir()):
+                    m_tp = re.match(
+                        r"^phu_luc_([a-z0-9]+)(?:_|$)",
+                        tp.stem if tp.is_file() else tp.name,
+                    )
+                    if m_tp:
+                        ord_tok = m_tp.group(1).lower()
+                        covered_ordinals.add(ord_tok)
+                        covered_ordinals.update(roman_alias_map.get(ord_tok, set()))
+            for af in sorted((bundle_dir / "annexes").glob("*.md")):
+                m_af = re.match(r"^phu_luc_([a-z0-9]+)(?:_|$)", af.stem)
+                if m_af and m_af.group(1).lower() in covered_ordinals:
+                    af.unlink()
+            if not any((bundle_dir / "annexes").iterdir()):
+                shutil.rmtree(bundle_dir / "annexes")
+
+        if (staging_dir / "figures").is_dir():
+            for src_f in sorted((staging_dir / "figures").rglob("*")):
+                if src_f.is_file():
+                    rel_f = src_f.relative_to(staging_dir / "figures")
+                    dst_f = bundle_dir / "figures" / rel_f
+                    dst_f.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(src_f, dst_f)
+
+        _fix_figure_cards_relative_paths(bundle_dir)
+
+        if visual_rehydrate and category == "01_vbpl" and not is_vbhn:
+            from ccba_legal import rehydrate_vbpl_primary_markdown
+
+            rehydrate_vbpl_primary_markdown(bundle_dir, docx_path)
+            if primary_md_path.is_file():
+                primary_md_text = primary_md_path.read_text(encoding="utf-8")
+
+        if visual_rehydrate and category in ("02_qcvn", "03_tcvn") and not is_vbhn:
+            from ccba_legal import rehydrate_standard_visual_fidelity
+
+            rehydrate_standard_visual_fidelity(bundle_dir, docx_path)
+            if primary_md_path.is_file():
+                primary_md_text = primary_md_path.read_text(encoding="utf-8")
 
         if primary_md_path.is_file():
             patched_md = _patch_primary_md_frontmatter_and_links(
                 primary_md_text, pdf_sha, pdf_origin, combined_remap
             )
+            if visual_rehydrate and appendix_links_md:
+                m_fm = re.match(r"^(---\r?\n[\s\S]*?\r?\n---\r?\n)", patched_md)
+                fm_prefix = m_fm.group(1) if m_fm else ""
+                body_part = patched_md[len(fm_prefix) :]
+                body_part = re.sub(
+                    r"(?:\r?\n---\r?\n+)?\r?\n*## 📑[\s\S]*$",
+                    "",
+                    body_part,
+                ).rstrip()
+                patched_md = fm_prefix + body_part + appendix_links_md
             if patched_md != primary_md_text:
                 primary_md_path.write_text(patched_md, encoding="utf-8")
 
@@ -1823,10 +2064,17 @@ def _upgrade_single_bundle_v25(
         cb_num = str(
             new_meta.get("cong_bao_number")
             or reg_entry.get("cong_bao_number")
-            or next((c.get("cong_bao_number") for c in old_clauses if c.get("cong_bao_number")), "")
+            or next(
+                (
+                    c.get("cong_bao_number")
+                    for c in old_clauses
+                    if c.get("cong_bao_number")
+                ),
+                "",
+            )
             or ("Đang cập nhật" if category == "02_qcvn" else "")
         ).strip()
-        new_clauses, _ = generate_bundle_ast_and_qa(
+        new_clauses, new_qa = generate_bundle_ast_and_qa(
             bundle_dir=bundle_dir,
             output_dir=bundle_dir,
             doc_title=str(new_meta.get("title") or doc_num_str),
@@ -1835,42 +2083,87 @@ def _upgrade_single_bundle_v25(
         )
 
         valid_jurs = {"CQXD", "CONG_AN", "CHU_DAU_TU_TU_THAM_DINH"}
+        issued_by_low = str(new_meta.get("issued_by") or "").lower()
+        is_bca_or_fire = (
+            "bca" in slug.lower()
+            or "công an" in issued_by_low
+            or "qcvn_06" in slug.lower()
+            or "pccc" in slug.lower()
+        )
         default_jur = next(
-            (str(c.get("jurisdiction")) for c in old_clauses if c.get("jurisdiction") in valid_jurs),
-            "CONG_AN" if "bca" in slug else "CQXD",
+            (
+                str(c.get("jurisdiction"))
+                for c in old_clauses
+                if c.get("jurisdiction") in valid_jurs
+            ),
+            "CONG_AN"
+            if ("bca" in slug.lower() or "công an" in issued_by_low)
+            else "CQXD",
         )
         if new_clauses:
+            jur_by_anchor: dict[str, str] = {}
             for c_item in new_clauses:
                 cid = str(c_item.get("clause_id") or "")
                 prev_c = old_by_id.get(cid)
                 if prev_c:
-                    for keep_k in ("jurisdiction", "cong_bao_number", "compliance_severity", "grace_period_end"):
+                    for keep_k in (
+                        "jurisdiction",
+                        "cong_bao_number",
+                        "compliance_severity",
+                        "grace_period_end",
+                    ):
                         if prev_c.get(keep_k):
                             c_item[keep_k] = prev_c[keep_k]
-                if category == "02_qcvn":
-                    if c_item.get("jurisdiction") not in valid_jurs:
-                        c_item["jurisdiction"] = default_jur
-                    if not c_item.get("cong_bao_number"):
-                        c_item["cong_bao_number"] = cb_num or "Đang cập nhật"
+                if c_item.get("jurisdiction") not in valid_jurs or (
+                    not is_bca_or_fire
+                    and c_item.get("jurisdiction") == "CONG_AN"
+                    and default_jur != "CONG_AN"
+                    and not any(k in cid.lower() for k in ("chua-chay", "cuu-nan"))
+                ):
+                    c_item["jurisdiction"] = default_jur
+                if category == "02_qcvn" and not c_item.get("cong_bao_number"):
+                    c_item["cong_bao_number"] = cb_num or "Đang cập nhật"
+                jur_by_anchor[str(c_item.get("anchor") or cid)] = str(
+                    c_item["jurisdiction"]
+                )
             clauses_path.write_text(
                 json.dumps(new_clauses, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
             )
+            if new_qa:
+                for qa_item in new_qa:
+                    anc = str(qa_item.get("anchor") or "")
+                    if anc in jur_by_anchor:
+                        qa_item["jurisdiction"] = jur_by_anchor[anc]
+                (bundle_dir / "qa_benchmark.json").write_text(
+                    json.dumps(new_qa, ensure_ascii=False, indent=2) + "\n",
+                    encoding="utf-8",
+                )
         elif old_clauses:
             for c_item in old_clauses:
-                c_item.setdefault("breadcrumb", f"{doc_num_str} > {c_item.get('title', '')}".strip(" >"))
+                c_item.setdefault(
+                    "breadcrumb",
+                    f"{doc_num_str} > {c_item.get('title', '')}".strip(" >"),
+                )
                 c_item.setdefault("pdf_page_start", None)
                 c_item.setdefault("pdf_page_end", None)
                 c_item.setdefault(
                     "adjacency",
-                    {"tables": [], "templates": [], "internal_refs": [], "external_refs": []},
+                    {
+                        "tables": [],
+                        "templates": [],
+                        "internal_refs": [],
+                        "external_refs": [],
+                    },
                 )
             clauses_path.write_text(
                 json.dumps(old_clauses, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
             )
 
-        index_md = build_agent_index_md(bundle_dir, new_meta, spec_version=CURRENT_OKF_SPEC)
+        index_md = build_agent_index_md(
+            bundle_dir, new_meta, spec_version=CURRENT_OKF_SPEC
+        )
         (bundle_dir / "index.md").write_text(index_md, encoding="utf-8")
 
         # Sync registry entry in memory & disk before running scoped 15-Gate validator
@@ -1907,6 +2200,7 @@ def _upgrade_single_bundle_v25(
         validator.validate_table_knowledge_and_matrix_regularity()
         validator.validate_katex_syntax_integrity()
         validator.validate_provenance_and_version_attestation()
+        validator.validate_v25_visual_fidelity_subgates()
 
         unexpected_warns = [
             w for w in validator.warnings if not w.startswith("[VBHN Telemetry]")
@@ -1947,6 +2241,7 @@ def run_okf_v25_upgrade(
     dry_run: bool = False,
     keep_backups: bool = False,
     skip_upgraded: bool = False,
+    visual_rehydrate: bool = False,
 ) -> int:
     """Upgrade one or all Spoke bundles to OKF v2.5 with per-bundle transactional rollback."""
     registry_file = root_dir / "legal_registry.yaml"
@@ -1986,15 +2281,25 @@ def run_okf_v25_upgrade(
             if mp.is_file():
                 try:
                     cur_m = yaml.safe_load(mp.read_text(encoding="utf-8")) or {}
-                    if isinstance(cur_m, dict) and str(cur_m.get("okf_spec") or "") == CURRENT_OKF_SPEC:
+                    if (
+                        isinstance(cur_m, dict)
+                        and str(cur_m.get("okf_spec") or "") == CURRENT_OKF_SPEC
+                    ):
                         if not _bundle_has_dirty_tables(b_dir):
                             tbl_cat_p = b_dir / "tables" / "tables_catalog.json"
                             bad_doc_id = False
                             if tbl_cat_p.is_file():
-                                tc_obj = json.loads(tbl_cat_p.read_text(encoding="utf-8"))
-                                bad_doc_id = isinstance(tc_obj, dict) and tc_obj.get("doc_id") == ".staging_v25"
+                                tc_obj = json.loads(
+                                    tbl_cat_p.read_text(encoding="utf-8")
+                                )
+                                bad_doc_id = (
+                                    isinstance(tc_obj, dict)
+                                    and tc_obj.get("doc_id") == ".staging_v25"
+                                )
                             if not bad_doc_id:
-                                results.append({"slug": b_dir.name, "status": "already_v25"})
+                                results.append(
+                                    {"slug": b_dir.name, "status": "already_v25"}
+                                )
                                 continue
                 except Exception:
                     pass
@@ -2006,6 +2311,7 @@ def run_okf_v25_upgrade(
             reg_lookup,
             dry_run=dry_run,
             keep_backups=keep_backups,
+            visual_rehydrate=visual_rehydrate,
         )
         results.append(res)
         print(
@@ -2018,14 +2324,19 @@ def run_okf_v25_upgrade(
         global_validator.validate_spoke_cleanliness()
         global_validator.validate_adr_parity_and_sync()
         if global_validator.errors:
-            print(f"[ERROR] Global Spoke Cleanliness / ADR gates failed: {global_validator.errors}", file=sys.stderr)
+            print(
+                f"[ERROR] Global Spoke Cleanliness / ADR gates failed: {global_validator.errors}",
+                file=sys.stderr,
+            )
             return 1
         if not keep_backups:
             backup_root = root_dir / ".md" / "scratch" / "backup_v25"
             if backup_root.is_dir() and not any(backup_root.iterdir()):
                 backup_root.rmdir()
 
-    print(f"\n[OKF v2.5 UPGRADE COMPLETE]: Processed {len(results)} bundle(s) with 0 gate errors.")
+    print(
+        f"\n[OKF v2.5 UPGRADE COMPLETE]: Processed {len(results)} bundle(s) with 0 gate errors."
+    )
     return 0
 
 
@@ -2078,6 +2389,11 @@ def main() -> None:
         "--skip-upgraded",
         action="store_true",
         help="Skip bundles already stamped and validated at OKF v2.5 Universal",
+    )
+    upgrade_parser.add_argument(
+        "--visual-rehydrate",
+        action="store_true",
+        help="Re-extract 5-Zone 2D appendices/templates/tables and repair card paths from sources/*.docx",
     )
 
     # Command: stats
@@ -2225,6 +2541,7 @@ def main() -> None:
             dry_run=args.dry_run,
             keep_backups=args.keep_backups,
             skip_upgraded=args.skip_upgraded,
+            visual_rehydrate=args.visual_rehydrate,
         )
         sys.exit(code)
 
@@ -2503,6 +2820,7 @@ def main() -> None:
 
     elif args.command == "sync-notebooklm":
         import asyncio
+
         from scripts.sync_notebooklm_knowledge import (
             execute_sync,
             get_canonical_manifest,

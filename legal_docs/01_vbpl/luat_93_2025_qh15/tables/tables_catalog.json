@@ -10,13 +10,13 @@
       "table_number": "01",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 01 — CHỦ TỊCH QUỐC HỘITrần Thanh Mẫn",
-      "title_source": "banner_row",
-      "rows_count": 0,
+      "title": "Bảng 01 (Điều 73. Quy định chuyển tiếp)",
+      "title_source": "section_context",
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
         "",
-        "CHỦ TỊCH QUỐC HỘITrần Thanh Mẫn"
+        "CHỦ TỊCH QUỐC HỘI\nTrần Thanh Mẫn"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",

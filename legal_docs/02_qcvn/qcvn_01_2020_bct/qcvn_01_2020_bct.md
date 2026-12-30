@@ -126,9 +126,9 @@ Là phương pháp nhập xăng dầu từ phương tiện vận chuyển xăng 
 <a id="muc-9"></a>
 ## 9  NƯỚC THẢI CỦA CỬA HÀNG XĂNG DẦU BAO GỒM:
 
-a) \- Nước thải nhiễm xăng dầu gồm nước thải phát sinh từ các nguồn: nước rửa xe, nước vệ sinh nền bãi khu rửa xe, bảo dưỡng xe, nước súc rửa bể, nước mưa chảy tràn khu vực có khả năng nhiễm xăng dầu.
+a) Nước thải nhiễm xăng dầu gồm nước thải phát sinh từ các nguồn: nước rửa xe, nước vệ sinh nền bãi khu rửa xe, bảo dưỡng xe, nước súc rửa bể, nước mưa chảy tràn khu vực có khả năng nhiễm xăng dầu.
 
-b) \- Nước thải sinh hoạt không nhiễm xăng dầu, nước mặt.
+b) Nước thải sinh hoạt không nhiễm xăng dầu, nước mặt.
 
 
 <a id="muc-10"></a>
@@ -200,7 +200,7 @@ Cửa hàng xăng dầu được phân cấp theo tổng dung tích chứa xăng
 
 Ngoài các yêu cầu từ Khoản 1 đến Khoản 5 Điều này, cửa hàng xăng dầu trên mặt đất phải đáp ứng các yêu cầu sau:
 
-a) \- Khoảng cách giữa các hạng mục xây dựng trong cửa hàng xăng dầu không nhỏ hơn quy định trong Bảng 2.
+a) Khoảng cách giữa các hạng mục xây dựng trong cửa hàng xăng dầu không nhỏ hơn quy định trong Bảng 2.
 
 
 <a id="bang-bang-02"></a>
@@ -217,17 +217,17 @@ a) \- Khoảng cách giữa các hạng mục xây dựng trong cửa hàng xăn
 >
 > **CHÚ THÍCH 2:** Không quy định khoảng cách an toàn giữa cột bơm với tường nhà nhưng phải đảm bảo thuận tiện cho việc lắp đặt, thao tác và sửa chữa.
 
-b) \- Kết cấu và vật liệu cho khu bán hàng và các hạng mục xây dựng khác phải có bậc chịu lửa I, II theo quy định tại QCVN 06:2020/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình; phải đảm bảo khả năng chịu lực ổn định trước tác động của trọng tải, ăn mòn của môi trường xung quanh trong suốt thời hạn sử dụng công trình.
+b) Kết cấu và vật liệu cho khu bán hàng và các hạng mục xây dựng khác phải có bậc chịu lửa I, II theo quy định tại QCVN 06:2020/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình; phải đảm bảo khả năng chịu lực ổn định trước tác động của trọng tải, ăn mòn của môi trường xung quanh trong suốt thời hạn sử dụng công trình.
 
-c) \- Đường và bãi đỗ xe dành cho xe ra vào mua hàng và nhập hàng phải đảm bảo các yêu cầu sau:
+c) Đường và bãi đỗ xe dành cho xe ra vào mua hàng và nhập hàng phải đảm bảo các yêu cầu sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Chiều rộng một làn xe đi trong cửa hàng không nhỏ hơn 3,5 m. Đường hai làn xe đi không nhỏ hơn 6,5 m.
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Bãi đỗ xe để xuất, nhập xăng dầu không được phủ bằng vật liệu có nhựa đường.
 
-d) \- Cửa hàng xăng dầu tiếp giáp với công trình xây dựng khác phải có tường bao kín có chiều cao không nhỏ hơn 2,2 m (so với cốt nền sân bên trong cửa hàng), bằng vật liệu không cháy. Đối với các hạng mục công trình dân dụng và các công trình xây dựng khác ngoài cửa hàng (không bao gồm nơi sản xuất có phát lửa hoặc tia lửa và công trình công cộng) có bậc chịu lửa I, II, trường hợp mặt tường về phía cửa hàng xăng dầu là tường ngăn cháy thì không yêu cầu khoảng cách an toàn từ hạng mục đó đến tường rào cửa hàng xăng dầu nhưng phải tuân thủ các quy định về xây dựng hiện hành.
+d) Cửa hàng xăng dầu tiếp giáp với công trình xây dựng khác phải có tường bao kín có chiều cao không nhỏ hơn 2,2 m (so với cốt nền sân bên trong cửa hàng), bằng vật liệu không cháy. Đối với các hạng mục công trình dân dụng và các công trình xây dựng khác ngoài cửa hàng (không bao gồm nơi sản xuất có phát lửa hoặc tia lửa và công trình công cộng) có bậc chịu lửa I, II, trường hợp mặt tường về phía cửa hàng xăng dầu là tường ngăn cháy thì không yêu cầu khoảng cách an toàn từ hạng mục đó đến tường rào cửa hàng xăng dầu nhưng phải tuân thủ các quy định về xây dựng hiện hành.
 
-đ) \- Khu vực đặt cột bơm xăng dầu nếu có mái che bán hàng, chiều cao của mái che không nhỏ hơn 4,75 m.
+đ) Khu vực đặt cột bơm xăng dầu nếu có mái che bán hàng, chiều cao của mái che không nhỏ hơn 4,75 m.
 
 
 <a id="muc-7"></a>
@@ -235,9 +235,9 @@ d) \- Cửa hàng xăng dầu tiếp giáp với công trình xây dựng khác 
 
 Ngoài các yêu cầu từ Khoản 1 đến Khoản 5 Điều này, cửa hàng xăng dầu trên mặt nước phải đáp ứng các yêu cầu sau:
 
-a) \- Kết cấu và vật liệu cho khu bán hàng và các hạng mục xây dựng khác phải có bậc chịu lửa II, III theo quy định tại QCVN 06:2020/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình hoặc QCVN 72:2013/BGTVT Quy chuẩn quốc gia về quy phạm phân cấp và đóng phương tiện thủy nội địa.
+a) Kết cấu và vật liệu cho khu bán hàng và các hạng mục xây dựng khác phải có bậc chịu lửa II, III theo quy định tại QCVN 06:2020/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình hoặc QCVN 72:2013/BGTVT Quy chuẩn quốc gia về quy phạm phân cấp và đóng phương tiện thủy nội địa.
 
-b) \- Phải có phương án phòng chống lụt bão, phải xác định vị trí neo đậu tránh bão theo quy định. Đối với cửa hàng xăng dầu xây cố định phải có biện pháp chống, néo và sơ tán để tránh bão theo quy định.
+b) Phải có phương án phòng chống lụt bão, phải xác định vị trí neo đậu tránh bão theo quy định. Đối với cửa hàng xăng dầu xây cố định phải có biện pháp chống, néo và sơ tán để tránh bão theo quy định.
 
 Điều 7. Phân cấp vùng nguy hiểm Cửa hàng xăng dầu
 
@@ -266,9 +266,9 @@ Phân cấp vùng nguy hiểm cháy nổ đối với các hạng mục công tr
 
 1. Đối với cửa hàng xăng dầu trên mặt đất
 
-a) \- Vật liệu làm bể chứa xăng dầu là vật liệu chịu xăng dầu và không cháy.
+a) Vật liệu làm bể chứa xăng dầu là vật liệu chịu xăng dầu và không cháy.
 
-b) \- Lắp đặt bể chứa xăng dầu tại cửa hàng phải tuân thủ các quy định sau đây:
+b) Lắp đặt bể chứa xăng dầu tại cửa hàng phải tuân thủ các quy định sau đây:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Không được lắp đặt bể chứa xăng dầu nổi trên mặt đất.
 
@@ -282,29 +282,29 @@ b) \- Lắp đặt bể chứa xăng dầu tại cửa hàng phải tuân thủ 
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đối với bể chứa bằng vật liệu không dẫn điện phải có biện pháp triệt tiêu tĩnh điện khi xuất, nhập xăng dầu.
 
-c) \- Bề mặt ngoài của bể chứa bằng thép lắp đặt ngầm phải có lớp bọc chống ăn mòn có cấp độ không thấp hơn mức tăng cường quy định tại TCVN 4090:1985 Kho tàng, trạm và đường ống dẫn xăng dầu - Đường ống chính dẫn dầu và sản phẩm dầu - Tiêu chuẩn thiết kế.
+c) Bề mặt ngoài của bể chứa bằng thép lắp đặt ngầm phải có lớp bọc chống ăn mòn có cấp độ không thấp hơn mức tăng cường quy định tại TCVN 4090:1985 Kho tàng, trạm và đường ống dẫn xăng dầu - Đường ống chính dẫn dầu và sản phẩm dầu - Tiêu chuẩn thiết kế.
 
-d) \- Khoảng cách an toàn từ bể chứa xăng dầu đến các công trình bên ngoài cửa hàng được quy định trong Bảng 4.
+d) Khoảng cách an toàn từ bể chứa xăng dầu đến các công trình bên ngoài cửa hàng được quy định trong Bảng 4.
 
 2. Đối với cửa hàng xăng dầu trên mặt nước
 
-a) \- Vật liệu làm bể chứa xăng dầu là vật liệu chịu xăng dầu và không cháy.
+a) Vật liệu làm bể chứa xăng dầu là vật liệu chịu xăng dầu và không cháy.
 
-b) \- Đối với bể chứa bằng vật liệu không dẫn điện phải có biện pháp triệt tiêu tĩnh điện khi xuất, nhập xăng dầu.
+b) Đối với bể chứa bằng vật liệu không dẫn điện phải có biện pháp triệt tiêu tĩnh điện khi xuất, nhập xăng dầu.
 
-c) \- Ở khu vực bể chứa xăng dầu phải thường xuyên vệ sinh công nghiệp và niêm yết biển báo “không phận sự miễn vào”.
+c) Ở khu vực bể chứa xăng dầu phải thường xuyên vệ sinh công nghiệp và niêm yết biển báo “không phận sự miễn vào”.
 
 Điều 9. Cột bơm xăng dầu
 
 1. Đối với cửa hàng xăng dầu trên mặt đất.
 
-a) \- Vị trí lắp đặt cột bơm xăng dầu trong cửa hàng xăng dầu phải phù hợp các yêu cầu sau:
+a) Vị trí lắp đặt cột bơm xăng dầu trong cửa hàng xăng dầu phải phù hợp các yêu cầu sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Cột bơm phải được đặt tại các vị trí thông thoáng. Trường hợp cột bơm đặt trong nhà, phải đặt trong gian riêng biệt, có biện pháp thông gió và có cánh cửa mở quay ra ngoài.
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đảm bảo các phương tiện có thể dừng đỗ dễ dàng dọc theo cột bơm và không làm cản trở các phương tiện giao thông khác ra, vào cửa hàng.
 
-b) \- Cột bơm phải được đặt trên đảo bơm. Đảo bơm phải được thiết kế phù hợp với các yêu cầu sau:
+b) Cột bơm phải được đặt trên đảo bơm. Đảo bơm phải được thiết kế phù hợp với các yêu cầu sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Cao độ phải cao hơn mặt bằng bãi đỗ xe ít nhất 0,15 m.
 
@@ -312,7 +312,7 @@ b) \- Cột bơm phải được đặt trên đảo bơm. Đảo bơm phải đ
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đầu đảo bơm phải cách mép cột đỡ mái che bán hàng hoặc cột bơm ít nhất 0,5 m.
 
-c) \- Khoảng cách an toàn từ cột bơm đến các công trình bên ngoài cửa hàng được quy định trong Bảng 4.
+c) Khoảng cách an toàn từ cột bơm đến các công trình bên ngoài cửa hàng được quy định trong Bảng 4.
 
 
 <a id="bang-bang-04"></a>
@@ -345,9 +345,9 @@ c) \- Khoảng cách an toàn từ cột bơm đến các công trình bên ngo�
 
 Vị trí lắp đặt cột bơm xăng dầu trong cửa hàng xăng dầu phải phù hợp các yêu cầu sau:
 
-a) \- Cột bơm phải được đặt tại các vị trí thông thoáng, thuận tiện.
+a) Cột bơm phải được đặt tại các vị trí thông thoáng, thuận tiện.
 
-b) \- Đảm bảo các phương tiện có thể dừng đỗ dễ dàng dọc theo cột bơm và không làm cản trở các phương tiện giao thông khác ra, vào cửa hàng.
+b) Đảm bảo các phương tiện có thể dừng đỗ dễ dàng dọc theo cột bơm và không làm cản trở các phương tiện giao thông khác ra, vào cửa hàng.
 
 
 <a id="bang-bang-05"></a>
@@ -381,45 +381,45 @@ b) \- Đảm bảo các phương tiện có thể dừng đỗ dễ dàng dọc 
 
 7. Đối với cửa hàng xăng dầu trên mặt đất ngoài tuân thủ các yêu cầu quy định từ Khoản 1 đến Khoản 6 điều này, đường ống công nghệ phải tuân thủ:
 
-a) \- Đường ống công nghệ trong cửa hàng phải đặt ngầm trực tiếp trong đất hoặc đặt trong rãnh có nắp, xung quanh ống phải chèn chặt bằng cát. Chiều dày lớp chèn ít nhất bằng 15 cm (Nếu đường ống nằm trong hào chiều dày lớp chèn ít nhất bằng 5 cm). Cho phép đặt nổi đường ống công nghệ tại các vị trí không bị tác động bởi người và phương tiện qua lại. Riêng đối với cửa hàng xăng dầu trên mặt nước chỉ cần đảm bảo đường ống công nghệ trong cửa hàng phải đặt tại các vị trí không bị tác động bởi người và phương tiện qua lại.
+a) Đường ống công nghệ trong cửa hàng phải đặt ngầm trực tiếp trong đất hoặc đặt trong rãnh có nắp, xung quanh ống phải chèn chặt bằng cát. Chiều dày lớp chèn ít nhất bằng 15 cm (Nếu đường ống nằm trong hào chiều dày lớp chèn ít nhất bằng 5 cm). Cho phép đặt nổi đường ống công nghệ tại các vị trí không bị tác động bởi người và phương tiện qua lại. Riêng đối với cửa hàng xăng dầu trên mặt nước chỉ cần đảm bảo đường ống công nghệ trong cửa hàng phải đặt tại các vị trí không bị tác động bởi người và phương tiện qua lại.
 
 Đường ống công nghệ trong các khu vực ô tô qua lại, phải đặt trong ống lồng đặt ngầm hoặc trong rãnh chèn cát có nắp. Hai đầu ống lồng phải được xảm kín. Độ sâu chôn ống phải đảm bảo không ảnh hưởng tới độ bền của toàn bộ hệ thống đường ống.
 
-b) \- Đối với bể chôn ngầm, đường ống công nghệ phải dốc về phía bể chứa, độ dốc phải đảm bảo khả năng hút của máy bơm.
+b) Đối với bể chôn ngầm, đường ống công nghệ phải dốc về phía bể chứa, độ dốc phải đảm bảo khả năng hút của máy bơm.
 
 8. Đối với cửa hàng xăng dầu trên mặt nước, ngoài tuân thủ các yêu cầu quy định từ Khoản 1 đến Khoản 6 điều này, đường ống công nghệ phải tuân thủ:
 
-a) \- Đường ống công nghệ trong cửa hàng phải đặt tại các vị trí không bị tác động bởi người, phương tiện qua lại.
+a) Đường ống công nghệ trong cửa hàng phải đặt tại các vị trí không bị tác động bởi người, phương tiện qua lại.
 
-b) \- Khoảng cách từ miệng ống hút của đường ống xuất xăng dầu đến đáy bể chứa để xuất xăng dầu cho cột bơm phải cách đáy bể ít nhất 15 cm.
+b) Khoảng cách từ miệng ống hút của đường ống xuất xăng dầu đến đáy bể chứa để xuất xăng dầu cho cột bơm phải cách đáy bể ít nhất 15 cm.
 
-c) \- Đối với công nghệ bơm hút, khi một bể chứa cùng cấp xăng dầu cho nhiều cột bơm thì mỗi cột bơm phải có đường ống xuất riêng biệt, ống xuất trong bể chứa phải có van một chiều.
+c) Đối với công nghệ bơm hút, khi một bể chứa cùng cấp xăng dầu cho nhiều cột bơm thì mỗi cột bơm phải có đường ống xuất riêng biệt, ống xuất trong bể chứa phải có van một chiều.
 
 9) Yêu cầu đối với van thở
 
-a) \- Thông số kỹ thuật phù hợp với kết cấu, dung tích và điều kiện vận hành bể chứa. Miệng xả của van thở phải hướng sang ngang hoặc hướng lên phía trên.
+a) Thông số kỹ thuật phù hợp với kết cấu, dung tích và điều kiện vận hành bể chứa. Miệng xả của van thở phải hướng sang ngang hoặc hướng lên phía trên.
 
-b) \- Đường kính trong của ống nối từ bể tới van thở không được nhỏ hơn 50 mm.
+b) Đường kính trong của ống nối từ bể tới van thở không được nhỏ hơn 50 mm.
 
-c) \- Van thở của cửa hàng xăng dầu phải có bình ngăn lửa, hệ thống chống sét đánh thẳng riêng hoặc phải nằm trong vùng bảo vệ của hệ thống chống sét đánh thẳng chung của cửa hàng xăng dầu.
+c) Van thở của cửa hàng xăng dầu phải có bình ngăn lửa, hệ thống chống sét đánh thẳng riêng hoặc phải nằm trong vùng bảo vệ của hệ thống chống sét đánh thẳng chung của cửa hàng xăng dầu.
 
-d) \- Van thở của Cửa hàng trên mặt đất, ngoài tuân thủ các yêu cầu quy định từ điểm a đến điểm c Khoản nảy phải tuân thủ:
+d) Van thở của Cửa hàng trên mặt đất, ngoài tuân thủ các yêu cầu quy định từ điểm a đến điểm c Khoản nảy phải tuân thủ:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trường hợp ống nối van thở lắp dọc theo tường bao của cửa hàng xăng dầu: cho phép điều chỉnh ống nối van thở chếch 45° theo phương thẳng đứng, đảm bảo khoảng cách từ van thở đến mép trong bờ tường về phía cửa hàng xăng dầu không nhỏ hơn 2 m. Khoảnh cách này được giảm còn 0,5 m nếu cửa hàng có lắp đặt hệ thống thu hồi hơi xăng dầu.
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trường hợp ống nối van thở lắp dọc theo tường, cột của các hạng mục xây dựng thì miệng xả của van thở phải cao hơn nóc hoặc mái nhà ít nhất 1 m và cách các loại cửa không ít hơn 3,5 m.
 
-đ) \- Van thở của Cửa hàng trên mặt nước, ngoài tuân thủ các yêu cầu quy định từ điểm a đến điểm c Khoản này phải tuân thủ: Miệng xả của van thở phải cao hơn nóc hoặc mái che của cửa hàng ít nhất 1 m.
+đ) Van thở của Cửa hàng trên mặt nước, ngoài tuân thủ các yêu cầu quy định từ điểm a đến điểm c Khoản này phải tuân thủ: Miệng xả của van thở phải cao hơn nóc hoặc mái che của cửa hàng ít nhất 1 m.
 
 Điều 11. Hệ thống điện
 
 1. Đối với cửa hàng xăng dầu trên mặt đất
 
-a) \- Các yêu cầu về an toàn trong thiết kế, lắp đặt và sử dụng trang thiết bị điện cho cửa hàng xăng dầu phải phù hợp với TCVN 5334:2007 Thiết bị điện kho dầu mỏ và sản phẩm dầu mỏ - Yêu cầu an toàn trong thiết kế, lắp đặt và sử dụng.
+a) Các yêu cầu về an toàn trong thiết kế, lắp đặt và sử dụng trang thiết bị điện cho cửa hàng xăng dầu phải phù hợp với TCVN 5334:2007 Thiết bị điện kho dầu mỏ và sản phẩm dầu mỏ - Yêu cầu an toàn trong thiết kế, lắp đặt và sử dụng.
 
-b) \- Trường hợp sử dụng máy phát điện trong khu vực cửa hàng xăng dầu thì vị trí đặt máy nằm ngoài vùng nguy hiểm cháy nổ. Ống khói của máy phát điện phải có bộ dập lửa và bọc cách nhiệt.
+b) Trường hợp sử dụng máy phát điện trong khu vực cửa hàng xăng dầu thì vị trí đặt máy nằm ngoài vùng nguy hiểm cháy nổ. Ống khói của máy phát điện phải có bộ dập lửa và bọc cách nhiệt.
 
-c) \- Dây dẫn và cáp điện lắp đặt trong cửa hàng xăng dầu phải đáp ứng các yêu cầu sau:
+c) Dây dẫn và cáp điện lắp đặt trong cửa hàng xăng dầu phải đáp ứng các yêu cầu sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Dây dẫn và cáp điện sử dụng loại ruột đồng, cách điện bằng nhựa tổng hợp.
 
@@ -437,33 +437,33 @@ Cấm đặt cáp điện chung trong hào đặt ống dẫn xăng dầu.
 
 &nbsp;&nbsp;\- Các ống lồng để luồn cáp được nối với nhau bằng ren. Khi nối hoặc chia nhánh dây dẫn, dây cáp phải dùng hộp nối dây và hộp chia dây phòng nổ.
 
-d) \- Các đường dây cáp sử dụng cho thiết bị tự động hóa, thông tin tín hiệu phải tuân thủ theo điểm c khoản 1 Điều này.
+d) Các đường dây cáp sử dụng cho thiết bị tự động hóa, thông tin tín hiệu phải tuân thủ theo điểm c khoản 1 Điều này.
 
-đ) \- Thiết bị lắp đặt tại các vị trí nguy hiểm cháy nổ cấp $Z_{0}$ và $Z_{1}$ phải là loại phòng nổ.
+đ) Thiết bị lắp đặt tại các vị trí nguy hiểm cháy nổ cấp $Z_{0}$ và $Z_{1}$ phải là loại phòng nổ.
 
-e) \- Phải có hệ thống chống sét đánh thẳng cho các hạng mục xây dựng trong cửa hàng.
+e) Phải có hệ thống chống sét đánh thẳng cho các hạng mục xây dựng trong cửa hàng.
 
 Hệ thống nối đất chống sét đánh thẳng có trị số điện trở nối đất không vượt quá 10 Ω. Chiều cao của kim thu sét phải đảm bảo cho van thở nằm hoàn toàn trong vùng bảo vệ của kim thu sét. Trường hợp các van thở đặt cao mà không nằm trong vùng bảo vệ chống sét của các công trình cao xung quanh thì phải chống sét đánh thẳng cho van thở bằng các cột thu sét được nối đẳng thế. Đầu kim thu sét phải cách van thở ít nhất là 5 m.
 
-g) \- Để chống sét cảm ứng và chống tĩnh điện, yêu cầu các bể chứa bằng thép phải hàn nối ít nhất mỗi bể hai dây kim loại với hệ thống nối đất chống sét cảm ứng và chống tĩnh điện. Điện trở nối đất của hệ thống này không vượt quá 10 Ω.
+g) Để chống sét cảm ứng và chống tĩnh điện, yêu cầu các bể chứa bằng thép phải hàn nối ít nhất mỗi bể hai dây kim loại với hệ thống nối đất chống sét cảm ứng và chống tĩnh điện. Điện trở nối đất của hệ thống này không vượt quá 10 Ω.
 
-h) \- Tại các vị trí nhập xăng dầu phải có thiết bị nối đất chống tĩnh điện dùng để tiếp địa cho phương tiện khi nhập xăng dầu vào bể chứa.
+h) Tại các vị trí nhập xăng dầu phải có thiết bị nối đất chống tĩnh điện dùng để tiếp địa cho phương tiện khi nhập xăng dầu vào bể chứa.
 
-i) \- Hệ thống nối đất an toàn phải có trị số điện trở nối đất không vượt quá 4 Ω. Tất cả các phần kim loại không mang điện của các thiết bị điện và cột bơm đều phải nối đất an toàn.
+i) Hệ thống nối đất an toàn phải có trị số điện trở nối đất không vượt quá 4 Ω. Tất cả các phần kim loại không mang điện của các thiết bị điện và cột bơm đều phải nối đất an toàn.
 
 &nbsp;&nbsp;\- Hệ thống nối đất này cần phải cách hệ thống nối đất chống sét đánh thẳng là 5 m (khoảng cách trong đất).
 
 &nbsp;&nbsp;\- Khi nối chung hệ thống nối đất an toàn với hệ thống nối đất chống sét đánh thẳng yêu cầu trị số điện trở nối đất không vượt quá 1 Ω.
 
-k) \- Thiết kế chống sét và nối đất cho cửa hàng xăng dầu phải phù hợp với quy định hiện hành về thiết kế thi công bảo vệ chống sét cho kho xăng dầu.
+k) Thiết kế chống sét và nối đất cho cửa hàng xăng dầu phải phù hợp với quy định hiện hành về thiết kế thi công bảo vệ chống sét cho kho xăng dầu.
 
 2. Đối với cửa hàng xăng dầu trên mặt nước
 
-a) \- Các yêu cầu về an toàn trong thiết kế, lắp đặt và sử dụng trang thiết bị điện cho cửa hàng xăng dầu phải phù hợp với TCVN 5334:2007.
+a) Các yêu cầu về an toàn trong thiết kế, lắp đặt và sử dụng trang thiết bị điện cho cửa hàng xăng dầu phải phù hợp với TCVN 5334:2007.
 
-b) \- Trường hợp sử dụng máy phát điện trong khu vực cửa hàng xăng dầu thì vị trí đặt máy nằm ngoài vùng nguy hiểm cháy nổ. Ống khói của máy phát điện phải có bộ dập lửa và bọc cách nhiệt. Nơi đặt máy phát điện phải có vách ngăn với khu vực bể hoặc ngăn chứa hay khu vực bán hàng.
+b) Trường hợp sử dụng máy phát điện trong khu vực cửa hàng xăng dầu thì vị trí đặt máy nằm ngoài vùng nguy hiểm cháy nổ. Ống khói của máy phát điện phải có bộ dập lửa và bọc cách nhiệt. Nơi đặt máy phát điện phải có vách ngăn với khu vực bể hoặc ngăn chứa hay khu vực bán hàng.
 
-c) \- Dây dẫn và cáp điện lắp đặt trong cửa hàng xăng dầu phải đáp ứng các yêu cầu sau:
+c) Dây dẫn và cáp điện lắp đặt trong cửa hàng xăng dầu phải đáp ứng các yêu cầu sau:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Dây dẫn và cáp điện sử dụng loại ruột đồng, cách điện bằng nhựa tổng hợp, được luồn trong một ống lồng.
 
@@ -473,9 +473,9 @@ c) \- Dây dẫn và cáp điện lắp đặt trong cửa hàng xăng dầu ph�
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Các ống lồng để luồn cáp được nối với nhau bằng ren. Khi nối hoặc chia nhánh dây dẫn, dây cáp phải dùng hộp nối dây và hộp chia dây phòng nổ.
 
-d) \- Đối với các đường dây cáp sử dụng cho thiết bị tự động hóa, thông tin tín hiệu phải tuân thủ theo điểm c khoản 1 Điều này.
+d) Đối với các đường dây cáp sử dụng cho thiết bị tự động hóa, thông tin tín hiệu phải tuân thủ theo điểm c khoản 1 Điều này.
 
-đ) \- Phải có hệ thống chống sét đánh thẳng cho các hạng mục xây dựng trong cửa hàng. Chiều cao của kim thu sét phải đảm bảo cho van thở nằm hoàn toàn trong vùng bảo vệ của kim thu sét. Trường hợp các van thở đặt cao mà không nằm trong vùng bảo vệ chống sét của các công trình cao xung quanh thì phải chống sét đánh thẳng cho van thở bằng các cột thu sét được nối đẳng thế. Hệ thống chống sét phải được kiểm tra định kỳ hàng năm theo quy định hiện hành.
+đ) Phải có hệ thống chống sét đánh thẳng cho các hạng mục xây dựng trong cửa hàng. Chiều cao của kim thu sét phải đảm bảo cho van thở nằm hoàn toàn trong vùng bảo vệ của kim thu sét. Trường hợp các van thở đặt cao mà không nằm trong vùng bảo vệ chống sét của các công trình cao xung quanh thì phải chống sét đánh thẳng cho van thở bằng các cột thu sét được nối đẳng thế. Hệ thống chống sét phải được kiểm tra định kỳ hàng năm theo quy định hiện hành.
 
 Điều 12. Trang thiết bị phòng cháy chữa cháy
 
@@ -504,23 +504,23 @@ d) \- Đối với các đường dây cáp sử dụng cho thiết bị tự đ
 | 7. Phòng bảo vệ | - | 1 (1) | - |
 | 8. Máy phát điện, trạm biến áp | 1 | 2 | - |
 
-a) \- Căn cứ điều kiện cụ thể của cửa hàng mà có thể thay thế bình bột chữa cháy bằng bình bọt, khí CO2 phù hợp với từng loại chất cháy.
+a) Căn cứ điều kiện cụ thể của cửa hàng mà có thể thay thế bình bột chữa cháy bằng bình bọt, khí CO2 phù hợp với từng loại chất cháy.
 
-b) \- Số lượng bình chữa cháy trong ngoặc đơn () là số lượng bình dự trữ. Bình dự trữ được bố trí thành một cụm riêng bên trong cửa hàng.
+b) Số lượng bình chữa cháy trong ngoặc đơn () là số lượng bình dự trữ. Bình dự trữ được bố trí thành một cụm riêng bên trong cửa hàng.
 
-c) \- Tại cửa hàng phải bố trí phương tiện chứa nước phù hợp để thấm ướt chăn sợi kịp thời khi xảy ra sự cố cháy.
+c) Tại cửa hàng phải bố trí phương tiện chứa nước phù hợp để thấm ướt chăn sợi kịp thời khi xảy ra sự cố cháy.
 
 
 <a id="muc-5"></a>
 ## 5  BỐ TRÍ PHƯƠNG TIỆN DỤNG CỤ CHỮA CHÁY PHẢI ĐẢM BẢO:
 
-a) \- Dễ thấy.
+a) Dễ thấy.
 
-b) \- Dễ lấy sử dụng.
+b) Dễ lấy sử dụng.
 
-c) \- Không cản trở lối thoát nạn, lối đi và các hoạt động khác.
+c) Không cản trở lối thoát nạn, lối đi và các hoạt động khác.
 
-d) \- Tránh mưa, nắng và sự phá hủy môi trường.
+d) Tránh mưa, nắng và sự phá hủy môi trường.
 
 
 <a id="muc-6"></a>
@@ -534,23 +534,23 @@ d) \- Tránh mưa, nắng và sự phá hủy môi trường.
 
 1. Đối với cửa hàng xăng dầu trên mặt đất
 
-a) \- Nước sinh hoạt, nước chữa cháy tại cửa hàng xăng dầu được lấy từ nguồn nước công cộng, nước ngầm hoặc nước mặt.
+a) Nước sinh hoạt, nước chữa cháy tại cửa hàng xăng dầu được lấy từ nguồn nước công cộng, nước ngầm hoặc nước mặt.
 
-b) \- Có thể kết hợp đường ống cung cấp nước sinh hoạt và nước chữa cháy cho cửa hàng.
+b) Có thể kết hợp đường ống cung cấp nước sinh hoạt và nước chữa cháy cho cửa hàng.
 
-c) \- Nước thải nhiễm dầu của cửa hàng phải được thu gom theo hệ thống rãnh thoát riêng có nắp đậy bằng tấm đan bê tông cốt thép có lỗ thoát khí hoặc tấm đan nan thép để tránh tích tụ hơi xăng dầu. Phải bố trí hố bịt trước khi đấu nối hệ thống rãnh thoát nước thải nhiễm dầu vào hệ thống thoát nước chung.
+c) Nước thải nhiễm dầu của cửa hàng phải được thu gom theo hệ thống rãnh thoát riêng có nắp đậy bằng tấm đan bê tông cốt thép có lỗ thoát khí hoặc tấm đan nan thép để tránh tích tụ hơi xăng dầu. Phải bố trí hố bịt trước khi đấu nối hệ thống rãnh thoát nước thải nhiễm dầu vào hệ thống thoát nước chung.
 
-d) \- Nước thải nhiễm dầu của cửa hàng phải được xử lý đáp ứng các quy định tại QCVN 29:2010/BTNMT Quy chuẩn kỹ thuật quốc gia về nước thải của kho và cửa hàng xăng dầu trước khi xả ra môi trường bên ngoài.
+d) Nước thải nhiễm dầu của cửa hàng phải được xử lý đáp ứng các quy định tại QCVN 29:2010/BTNMT Quy chuẩn kỹ thuật quốc gia về nước thải của kho và cửa hàng xăng dầu trước khi xả ra môi trường bên ngoài.
 
-đ) \- Các công cụ, chất thải đã nhiễm dầu phải được phân loại, lưu giữ, thu gom, vận chuyển và xử lý theo quy định tại Nghị định số 38/2015/NĐ-CP ngày 24 tháng 4 năm 2015 của Chính phủ về quản lý chất thải và phế liệu; Nghị định số 40/2019/NĐ-CP ngày 13 tháng 5 nám 2019 sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết, hướng dẫn thi hành Luật Bảo vệ môi trường; Thông tư số 36/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ Tài nguyên và Môi trường về quản lý chất thải nguy hại.
+đ) Các công cụ, chất thải đã nhiễm dầu phải được phân loại, lưu giữ, thu gom, vận chuyển và xử lý theo quy định tại Nghị định số 38/2015/NĐ-CP ngày 24 tháng 4 năm 2015 của Chính phủ về quản lý chất thải và phế liệu; Nghị định số 40/2019/NĐ-CP ngày 13 tháng 5 nám 2019 sửa đổi, bổ sung một số điều của các Nghị định quy định chi tiết, hướng dẫn thi hành Luật Bảo vệ môi trường; Thông tư số 36/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ Tài nguyên và Môi trường về quản lý chất thải nguy hại.
 
 2. Đối với cửa hàng xăng dầu trên mặt nước
 
-a) \- Nước thải nhiễm dầu của cửa hàng phải được thu gom theo hệ thống rãnh thoát riêng có nắp đậy chắc chắn, có lỗ thoát khí hoặc tấm đan nan thép để tránh tích tụ hơi xăng dầu.
+a) Nước thải nhiễm dầu của cửa hàng phải được thu gom theo hệ thống rãnh thoát riêng có nắp đậy chắc chắn, có lỗ thoát khí hoặc tấm đan nan thép để tránh tích tụ hơi xăng dầu.
 
-b) \- Nước thải nhiễm dầu của cửa hàng phải được xử lý đáp ứng các quy định tại QCVN 29:2010/BTNMT trước khi xả ra môi trường bên ngoài.
+b) Nước thải nhiễm dầu của cửa hàng phải được xử lý đáp ứng các quy định tại QCVN 29:2010/BTNMT trước khi xả ra môi trường bên ngoài.
 
-c) \- Khi bơm rót nhiên liệu phải có công cụ để hứng xăng dầu thừa từ vòi bơm, không được để xăng dầu rơi xuống mặt nước. Các công cụ, chất thải đã nhiễm dầu phải được để vào thùng kín và xử lý theo quy định tại Thông tư số 36/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ Tài nguyên và Môi trường về quản lý chất thải nguy hại.
+c) Khi bơm rót nhiên liệu phải có công cụ để hứng xăng dầu thừa từ vòi bơm, không được để xăng dầu rơi xuống mặt nước. Các công cụ, chất thải đã nhiễm dầu phải được để vào thùng kín và xử lý theo quy định tại Thông tư số 36/2015/TT-BTNMT ngày 30 tháng 6 năm 2015 của Bộ Tài nguyên và Môi trường về quản lý chất thải nguy hại.
 
 Điều 14. Hệ thống thu hồi hơi xăng dầu
 
@@ -564,13 +564,13 @@ c) \- Khi bơm rót nhiên liệu phải có công cụ để hứng xăng dầu
 <a id="muc-4"></a>
 ## 4  YÊU CẦU CHUNG ĐỐI VỚI HỆ THỐNG THU HỒI HƠI:
 
-a) \- Hệ thống van thở của các bể chứa phải đáp ứng các quy định tại Quy chuẩn này.
+a) Hệ thống van thở của các bể chứa phải đáp ứng các quy định tại Quy chuẩn này.
 
-b) \- Họng chờ thu hồi hơi của cửa hàng được lắp đặt độc lập tương ứng với hệ thống van thở của bể chứa.
+b) Họng chờ thu hồi hơi của cửa hàng được lắp đặt độc lập tương ứng với hệ thống van thở của bể chứa.
 
-c) \- Các khớp nối nhanh phải đảm bảo yêu cầu chất lượng và độ kín: gioăng cao su phải là loại chịu dầu, đầu đực và đầu cái của các khớp nối nhanh tại cửa hàng xăng dầu và trên ôtô xitéc phải đồng bộ.
+c) Các khớp nối nhanh phải đảm bảo yêu cầu chất lượng và độ kín: gioăng cao su phải là loại chịu dầu, đầu đực và đầu cái của các khớp nối nhanh tại cửa hàng xăng dầu và trên ôtô xitéc phải đồng bộ.
 
-d) \- Sau khi lắp đặt hệ thống phải tiến hành thử nghiệm độ kín và kiểm tra chất lượng của các chi tiết van thở, van chặn, khớp nối nhanh của toàn bộ hệ thống.
+d) Sau khi lắp đặt hệ thống phải tiến hành thử nghiệm độ kín và kiểm tra chất lượng của các chi tiết van thở, van chặn, khớp nối nhanh của toàn bộ hệ thống.
 
 Điều 15. Khoảng cách cửa hàng xăng dầu đến các công trình hạ tầng khác
 
@@ -606,9 +606,9 @@ QUY ĐỊNH QUẢN LÝ
 <a id="muc-3"></a>
 ## 3  QUY CHUẨN NÀY THAY THẾ CHO CÁC QUY CHUẨN KỸ THUẬT QUỐC GIA:
 
-a) \- QCVN 01:2013/BCT Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng xăng dầu;
+a) QCVN 01:2013/BCT Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng xăng dầu;
 
-b) \- QCVN 10:2015/BCT Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng xăng dầu trên mặt nước.
+b) QCVN 10:2015/BCT Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng xăng dầu trên mặt nước.
 
 4. Tổ chức, cá nhân trong quá trình thực hiện Quy chuẩn này, trường hợp phát hiện những điều chưa phù hợp đề nghị phản ánh về Bộ Công Thương để xem xét, nghiên cứu, điều chỉnh./.
 

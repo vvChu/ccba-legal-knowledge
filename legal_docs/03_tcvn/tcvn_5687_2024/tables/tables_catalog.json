@@ -98,7 +98,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng B.1 - Các thông số của không khí bên ngoài cho điều hoà không khí theo số giờ không bảo đảm m hoặc xác suất bảo đảm $P_{e}$",
       "title_source": "caption",
-      "rows_count": 406,
+      "rows_count": 405,
       "columns_count": 7,
       "headers": [
         "m,<br>h/năm",
@@ -111,8 +111,10 @@
       ],
       "csv_path": "tables/csv/bang_b_1.csv",
       "json_path": "tables/json/bang_b_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong Bảng B.1: m là số giờ cho phép không bảo đảm chế độ nhiệt ẩm bên trong nhà; $P_{e}$ là xác suất đảm bảo điều kiện tiện nghi nhiệt trong nhà; I là Entanpy của không khí; t là nhiệt độ khô của không khí; $t_{u}$ là nhiệt độ ướt của không khí; φ là độ ẩm tương đối của không khí; $P_{kq}$ là áp suất khí quyển."
+      ],
       "pdf_page_start": 21,
       "pdf_page_end": 31,
       "referenced_by_clauses": [
@@ -179,7 +181,8 @@
       "pdf_page_end": 37,
       "referenced_by_clauses": [
         "bang-bang-d-1"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_2",
@@ -203,7 +206,8 @@
       "pdf_page_end": 37,
       "referenced_by_clauses": [
         "bang-bang-d-2"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng sợi/mL"
     },
     {
       "table_id": "bang_d_3",
@@ -227,7 +231,8 @@
       "pdf_page_end": 37,
       "referenced_by_clauses": [
         "bang-bang-d-3"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_4",
@@ -253,7 +258,8 @@
       "pdf_page_end": 38,
       "referenced_by_clauses": [
         "bang-bang-d-4"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_5",
@@ -277,7 +283,8 @@
       "pdf_page_end": 38,
       "referenced_by_clauses": [
         "bang-bang-d-5"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_6",
@@ -302,7 +309,8 @@
       "pdf_page_end": 38,
       "referenced_by_clauses": [
         "bang-bang-d-6"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_e_1",
@@ -312,7 +320,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng E.1 - Tiêu chuẩn lưu lượng không khí ngoài cấp cho các phòng điều hòa không khí tiện nghi theo yêu cầu vệ sinh môi trường",
       "title_source": "caption",
-      "rows_count": 66,
+      "rows_count": 65,
       "columns_count": 5,
       "headers": [
         "Tên phòng",
@@ -323,8 +331,10 @@
       ],
       "csv_path": "tables/csv/bang_e_1.csv",
       "json_path": "tables/json/bang_e_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Diện tích này là diện tích thực tế dành cho vị trí chiếm chỗ của người trong phòng."
+      ],
       "pdf_page_start": 38,
       "pdf_page_end": 40,
       "referenced_by_clauses": [
@@ -339,7 +349,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng F.1 - Số lần (bội số) trao đổi không khí",
       "title_source": "caption",
-      "rows_count": 15,
+      "rows_count": 14,
       "columns_count": 2,
       "headers": [
         "Loại phòng, công trình",
@@ -347,8 +357,10 @@
       ],
       "csv_path": "tables/csv/bang_f_1.csv",
       "json_path": "tables/json/bang_f_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Áp dụng đối với chiều cao phòng 2,5 m. Khi chiều cao phòng trên 2,5 m, phải tính theo tỷ lệ tăng của chiều cao. <sup>2)</sup> Sảnh có diện tích dưới 10 $m^{2}$ không yêu cầu phải có thông gió cơ khí."
+      ],
       "pdf_page_start": 40,
       "pdf_page_end": 43,
       "referenced_by_clauses": [
@@ -363,7 +375,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng G.1 - Chênh lệch áp suất qua các bộ phận cản khói",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 3,
       "headers": [
         "Loại công trình",
@@ -372,8 +384,10 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Đối với hệ thống kiểm soát khói theo vùng, chênh lệch áp suất được yêu cầu đo giữa vùng khói và không gian bên cạnh khi mà các khu vực bị ảnh hưởng ở trạng thái kiểm soát khói."
+      ],
       "pdf_page_start": 43,
       "pdf_page_end": 44,
       "referenced_by_clauses": [

@@ -316,7 +316,8 @@
       "referenced_by_clauses": [
         "bang-bang-a-1",
         "muc-a-1"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng kilôniutơn trên mét khối"
     },
     {
       "table_id": "bang_b_1",
@@ -409,7 +410,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.10 - Các giá trị $\\beta_{min}$, $\\beta_{b}$, $c_{min}$ và $c_{b}$",
       "title_source": "caption",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 5,
       "headers": [
         "Re",
@@ -420,8 +421,10 @@
       ],
       "csv_path": "tables/csv/bang_f_10.csv",
       "json_path": "tables/json/bang_f_10.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong Bảng F.10: $\\beta_{min}$ là vị trí có giá trị áp lực gió nhỏ nhất; $c_{min}$ là giá trị hệ số khí động áp lực gió nhỏ nhất; $\\beta_{b}$ là vị trí dòng gió tách nhánh; $c_{b}$ là giá trị hệ số khí động áp lực gió nền."
+      ],
       "pdf_page_start": 43,
       "pdf_page_end": 43,
       "referenced_by_clauses": [
@@ -471,9 +474,9 @@
       "columns_count": 4,
       "headers": [
         "Sơ đồ tiết diện và hướng gió",
-        "θ (°)",
+        "θ,°",
         "n (số cạnh)",
-        "cx∞ khi Re > 4.10^5"
+        "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>"
       ],
       "csv_path": "tables/csv/bang_f_12.csv",
       "json_path": "tables/json/bang_f_12.json",
@@ -527,7 +530,7 @@
       "columns_count": 2,
       "headers": [
         "Dạng đường bao tiết diện ngang và hướng gió",
-        "Giá trị $k_1$"
+        "Giá trị k<sub>1</sub>"
       ],
       "csv_path": "tables/csv/bang_f_14.csv",
       "json_path": "tables/json/bang_f_14.json",
@@ -548,11 +551,13 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.15 - Độ mảnh hiệu dụng $\\lambda_{e}$",
       "title_source": "caption",
-      "rows_count": 4,
-      "columns_count": 2,
+      "rows_count": 1,
+      "columns_count": 4,
       "headers": [
-        "Sơ đồ cấu tạo và vị trí của công trình trong không gian",
-        "Độ mảnh hiệu dụng $\\lambda_e$"
+        "λ<sub>e</sub>= λ/2",
+        "λ<sub>e</sub>= λ",
+        "λ<sub>e</sub>= 2λ",
+        "λ<sub>e</sub>= ∞"
       ],
       "csv_path": "tables/csv/bang_f_15.csv",
       "json_path": "tables/json/bang_f_15.json",
@@ -590,7 +595,8 @@
       "referenced_by_clauses": [
         "bang-bang-f-15",
         "bang-bang-f-16"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng mét"
     },
     {
       "table_id": "bang_f_2",
@@ -885,7 +891,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng G.1 - Độ võng đứng giới hạn $f_{u}$ và tải trọng tương ứng để xác định độ võng đứng f",
       "title_source": "caption",
-      "rows_count": 17,
+      "rows_count": 16,
       "columns_count": 4,
       "headers": [
         "Cấu kiện kết cấu",
@@ -895,8 +901,10 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong Bảng G.1: L là nhịp tính toán của cấu kiện. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
+      ],
       "pdf_page_start": 50,
       "pdf_page_end": 52,
       "referenced_by_clauses": [
@@ -974,7 +982,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng G.4 - Độ võng đứng giới hạn $f_{u}$ và tải trọng tương ứng để xác định độ võng đứng f",
       "title_source": "caption",
-      "rows_count": 17,
+      "rows_count": 16,
       "columns_count": 4,
       "headers": [
         "Cấu kiện kết cấu",
@@ -984,8 +992,10 @@
       ],
       "csv_path": "tables/csv/bang_g_4.csv",
       "json_path": "tables/json/bang_g_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong Bảng G.4: L là nhịp tính toán của cấu kiện kết cấu. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
+      ],
       "pdf_page_start": 53,
       "pdf_page_end": 54,
       "referenced_by_clauses": [

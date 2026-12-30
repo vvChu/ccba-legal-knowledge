@@ -2,106 +2,99 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "nghi_dinh_06_2021_nd_cp",
-  "total_templates": 9,
+  "total_templates": 7,
   "templates": [
     {
-      "template_id": "phu_luc_i",
-      "code": "phu_luc_i",
-      "title": "PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_i.md",
-      "sha256": "827b0306d34c1c7d13053e84c1c2cb830749e8150360ecd922978db91ea6f709",
+      "template_id": "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh",
+      "code": "Phụ lục II",
+      "title": "Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh.md",
+      "sha256": "90e88d7d8e26a4b9cfac5d4951fa48bc43e581a01f9636e7c2c90480e66eea26",
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "dieu-13-khoan-13"
+      ]
     },
     {
-      "template_id": "phu_luc_ii",
-      "code": "phu_luc_ii",
-      "title": "NHẬT KÝ THI CÔNG XÂY DỰNG CÔNG TRÌNH",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_ii.md",
-      "sha256": "704094c878ee9246d9053b94f5a5e1276f2f1b8dad395afdc9b749bf7f4c19e0",
+      "template_id": "phu_luc_ii_mau_01_bieu_mau_so_01",
+      "code": "Mẫu số 01",
+      "title": "Biểu mẫu số 01",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_01_bieu_mau_so_01.md",
+      "sha256": "0862f259efc95d63768e2ff0783d1ed76f7af477ae8e89e9bcbe8bc1958b9e27",
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "dieu-13-khoan-13"
+      ]
     },
     {
-      "template_id": "phu_luc_iii",
-      "code": "phu_luc_iii",
-      "title": "KẾ HOẠCH TỔNG HỢP VỀ AN TOÀN",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_iii.md",
-      "sha256": "25cf919baf4b4d9c830bc76c26920ffb7d9238ea97f09b3cb4ecfd5bfdbd6d9b",
+      "template_id": "phu_luc_ii_mau_02_bieu_mau_so_02",
+      "code": "Mẫu số 02",
+      "title": "Biểu mẫu số 02",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_02_bieu_mau_so_02.md",
+      "sha256": "a5353c6ce9bfa713834f23e10c3661cce31f20acdef54dc34bc124250709aed5",
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "dieu-13-khoan-13"
+      ]
     },
     {
-      "template_id": "phu_luc_iv",
-      "code": "phu_luc_iv",
-      "title": "……., ngày……. tháng……. năm……… BÁO CÁO ĐỊNH KỲ VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH/HẠNG MỤC CÔNG TRÌNH",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_iv.md",
-      "sha256": "480c4f03cad83de364a87a7347de79dd8892e104ef28549b608844d6192749ee",
+      "template_id": "phu_luc_iv_bao_cao_cong_tac_giam_sat_thi_cong_xay",
+      "code": "Phụ lục IV",
+      "title": "BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH",
+      "appendix_id": "phu_luc_iv",
+      "rel_path": "templates/phu_luc_iv_bao_cao_cong_tac_giam_sat_thi_cong_xay.md",
+      "sha256": "453c2af7b3b678764d0a47e03d544b3779f0998951940f19a5bf81fecd0ec94a",
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "dieu-19-khoan-5"
+      ]
     },
     {
-      "template_id": "phu_luc_ix",
-      "code": "phu_luc_ix",
-      "title": "DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, VẬN HÀNH VÀ BẢO TRÌ CÔNG TRÌNH",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_ix.md",
-      "sha256": "c7919017badaf3cb935645a18e6ea377df6a2f74c7b20a9d2fc2e9b15efab903",
+      "template_id": "phu_luc_v_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd",
+      "code": "Phụ lục V",
+      "title": "(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
+      "appendix_id": "phu_luc_v",
+      "rel_path": "templates/phu_luc_v_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md",
+      "sha256": "70d67056d940f761abd805c280a80bcbef885acabba64667c7c697fd3b62ca40",
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "dieu-14-khoan-3",
+        "dieu-24-khoan-5"
+      ]
     },
     {
-      "template_id": "phu_luc_v",
-      "code": "phu_luc_v",
-      "title": "……., ngày……. tháng……. năm……… THÔNG BÁO KHỞI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_v.md",
-      "sha256": "ac8f298a0c2e7241dd83d0be469bf959a92d3e4638221f3491899f8db55eafb3",
+      "template_id": "phu_luc_vi_ho_so_de_nghi_kiem_tra_cong_tac_nghiem_thu",
+      "code": "Phụ lục VI",
+      "title": "HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
+      "appendix_id": "phu_luc_vi",
+      "rel_path": "templates/phu_luc_vi_ho_so_de_nghi_kiem_tra_cong_tac_nghiem_thu.md",
+      "sha256": "f8c0990b3d3ba35e8658d4c45eb5fcd5506b02ee60fcb4df78be7e71c6356948",
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "dieu-24-khoan-6"
+      ]
     },
     {
-      "template_id": "phu_luc_vi",
-      "code": "phu_luc_vi",
-      "title": "……., ngày……. tháng……. năm……… BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_vi.md",
-      "sha256": "ee55133125729b5532eb8857c329afdd58e26c134ff4158820326b59a897385b",
+      "template_id": "phu_luc_vii_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd",
+      "code": "Phụ lục VII",
+      "title": "(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
+      "appendix_id": "phu_luc_vii",
+      "rel_path": "templates/phu_luc_vii_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md",
+      "sha256": "e481f606d714d33b212e46f59c8cb49d84c0ee3a5ff37f89bcfd9883baf097ec",
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "template_id": "phu_luc_vii",
-      "code": "phu_luc_vii",
-      "title": "……., ngày……. tháng……. năm……… THÔNG BÁO",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_vii.md",
-      "sha256": "1d0b1bc29b6a60d672d69b3221c52699fcb21e5a351fc508a67fc18970bb1f96",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "template_id": "phu_luc_viii",
-      "code": "phu_luc_viii",
-      "title": "DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_viii.md",
-      "sha256": "0085a94fd716f321b0b62ba58ad4f82fa44b988d50a8987716459ae47b1a3690",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "dieu-24-khoan-6"
+      ]
     }
   ]
 }

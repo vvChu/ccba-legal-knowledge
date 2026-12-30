@@ -12,9 +12,10 @@
 
 - [Toàn văn Quy phạm](./thong_tu_32_2026_tt_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `31` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `31` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `32` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `32` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -23,7 +24,7 @@
 - [Điều 3. Quan trắc công trình trong quá trình thi công xây dựng](./thong_tu_32_2026_tt_bxd.md#dieu-3) `[L85–L86]` *(tr. 2)*
 - [Điều 4. Kiểm định xây dựng](./thong_tu_32_2026_tt_bxd.md#dieu-4) `[L98–L99]` *(tr. 3)*
 - [Điều 5. Trình tự thực hiện và thông báo kết luận giám định xây dựng](./thong_tu_32_2026_tt_bxd.md#dieu-5) `[L154–L155]` *(tr. 4)*
-- [Điều 6. Quan trắc phục vụ công tác bảo trì đối với công trình xây dựng thuộc thẩm quyền quản lý của Bộ Xâ](./thong_tu_32_2026_tt_bxd.md#dieu-6) `[L184–L185]` *(tr. 5)*
+- [Điều 6. Quan trắc phục vụ công tác bảo trì đối với công trình xây dựng thuộc thẩm quyền quản lý của Bộ Xâ…](./thong_tu_32_2026_tt_bxd.md#dieu-6) `[L184–L185]` *(tr. 5)*
 - [Điều 7. Nội dung báo cáo và công bố công trình hết thời hạn sử dụng theo thiết kế](./thong_tu_32_2026_tt_bxd.md#dieu-7) `[L201–L202]` *(tr. 5)*
 - [Điều 8. Hiệu lực thi hành](./thong_tu_32_2026_tt_bxd.md#dieu-8) `[L223–L224]` *(tr. 6)*
 

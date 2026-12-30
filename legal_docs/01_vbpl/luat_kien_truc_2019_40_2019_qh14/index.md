@@ -14,9 +14,14 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `170` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `170` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - `luat_kien_truc_2019_40_2019_qh14.md` `[L185–L492]`: **Chương II**
-- `luat_kien_truc_2019_40_2019_qh14.md` `[L493–L778]`: **2. Tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc, cơ sở nghiên cứu, cơ sở đào tạo về kiến trúc tổ chức t**
+- `luat_kien_truc_2019_40_2019_qh14.md` `[L493–L778]`: **2. Tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc, cơ sở nghiên cứu, cơ sở đào tạo về kiến trúc tổ chức t…**
 - `luat_kien_truc_2019_40_2019_qh14.md` `[L779–L950]`: **Chương IV**
+
+## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
+
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 41. Quy định chuyển tiếp)

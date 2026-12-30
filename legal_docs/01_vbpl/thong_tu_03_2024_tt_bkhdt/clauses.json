@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -51,6 +53,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -70,6 +73,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -89,6 +93,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -108,21 +113,49 @@
     "adjacency": {
       "tables": [],
       "templates": [
-        "phu_luc_i_mau_01_van_ban_dang_ky_thuc_hien_du_an_dia_diem",
-        "phu_luc_i_mau_02_giay_uy_quyen_hom_nay_ngay_thang_nam_tai",
-        "phu_luc_i_mau_03_thoa_thuan_lien_danh_dia_diem_ngay_thang",
-        "phu_luc_i_mau_04_thong_tin_ve_nha_dau_tu_dia_diem_ngay",
-        "phu_luc_i_mau_05_cac_doi_tac_cung_thuc_hien_du_an_ten_doi",
-        "phu_luc_i_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
-        "phu_luc_i_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
-        "phu_luc_i_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu_dia",
-        "phu_luc_i_mau_09_de_xuat_ve_ky_thuat",
-        "phu_luc_i_mau_10_mau_10_bieu_mau_so_10",
-        "phu_luc_i_mau_11_kinh_nghiem_cua_doi_ngu_nhan_su_chu_chot",
-        "phu_luc_i_mau_13_don_du_thau_thuoc_ho_so_de_xuat_ve_tai",
-        "phu_luc_i_mau_14_de_xuat_ve_tai_chinh_nha_dau_tu_de_xuat_cu",
-        "phu_luc_i_mau_15_thu_chap_thuan_ho_so_du_thau_va_trao_hop"
+        "phu_luc_i_mau_01_van_ban_dang_ky_thuc_hien_du_an",
+        "phu_luc_i_mau_02_giay_uy_quyen",
+        "phu_luc_i_mau_03_thoa_thuan_lien_danh",
+        "phu_luc_i_mau_04_thong_tin_ve_nha_dau_tu_va_cac_doi_tac",
+        "phu_luc_i_mau_05_nang_luc_tai_chinh_cua_nha_dau_tu",
+        "phu_luc_i_mau_06_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+        "phu_luc_i_quy_dinh_chung_quy_dinh_chung_mau_thong_bao_moi_quan_tam",
+        "phu_luc_ii_mau_01_don_du_thau",
+        "phu_luc_ii_mau_02_giay_uy_quyen",
+        "phu_luc_ii_mau_03_thoa_thuan_lien_danh",
+        "phu_luc_ii_mau_04_thong_tin_ve_nha_dau_tu",
+        "phu_luc_ii_mau_05_cac_doi_tac_cung_thuc_hien_du_an",
+        "phu_luc_ii_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
+        "phu_luc_ii_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
+        "phu_luc_ii_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+        "phu_luc_ii_mau_09_de_xuat_ve_ky_thuat",
+        "phu_luc_ii_mau_10_bao_lanh_du_thau",
+        "phu_luc_ii_mau_11_kinh_nghiem_doi_ngu_nhan_su_chu_chot_trang",
+        "phu_luc_ii_mau_12_lich_su_tranh_chap_khieu_kien_doi_voi_cac",
+        "phu_luc_ii_mau_13_de_xuat_ve_tai_chinh",
+        "phu_luc_ii_mau_14_thu_chap_thuan_ho_so_du_thau_va_trao_hop",
+        "phu_luc_ii_mau_15_bao_lanh_thuc_hien_hop_dong",
+        "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_ho_so_moi_thau",
+        "phu_luc_iii_mau_01_don_du_thau_thuoc_hsdxkt",
+        "phu_luc_iii_mau_02_giay_uy_quyen",
+        "phu_luc_iii_mau_03_thoa_thuan_lien_danh",
+        "phu_luc_iii_mau_04_thong_tin_ve_nha_dau_tu",
+        "phu_luc_iii_mau_05_cac_doi_tac_cung_thuc_hien_du_an",
+        "phu_luc_iii_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
+        "phu_luc_iii_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
+        "phu_luc_iii_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+        "phu_luc_iii_mau_09_de_xuat_ve_ky_thuat",
+        "phu_luc_iii_mau_10_bao_lanh_du_thau",
+        "phu_luc_iii_mau_11_kinh_nghiem_cua_doi_ngu_nhan_su_chu_chot",
+        "phu_luc_iii_mau_12_lich_su_tranh_chap_khieu_kien_doi_voi",
+        "phu_luc_iii_mau_13_don_du_thau_thuoc_hsdxtc",
+        "phu_luc_iii_mau_14_de_xuat_ve_tai_chinh",
+        "phu_luc_iii_mau_14_de_xuat_ve_tai_chinh_2",
+        "phu_luc_iii_mau_15_thu_chap_thuan_ho_so_du_thau_va_trao_hop",
+        "phu_luc_iii_mau_16_bao_lanh_thuc_hien_hop_dong",
+        "phu_luc_iii_quy_dinh_chung_quy_dinh_chung_mau_ho_so_moi_thau"
       ],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -142,21 +175,15 @@
     "adjacency": {
       "tables": [],
       "templates": [
-        "phu_luc_i_mau_01_van_ban_dang_ky_thuc_hien_du_an_dia_diem",
-        "phu_luc_i_mau_02_giay_uy_quyen_hom_nay_ngay_thang_nam_tai",
-        "phu_luc_i_mau_03_thoa_thuan_lien_danh_dia_diem_ngay_thang",
-        "phu_luc_i_mau_04_thong_tin_ve_nha_dau_tu_dia_diem_ngay",
-        "phu_luc_i_mau_05_cac_doi_tac_cung_thuc_hien_du_an_ten_doi",
-        "phu_luc_i_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
-        "phu_luc_i_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
-        "phu_luc_i_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu_dia",
-        "phu_luc_i_mau_09_de_xuat_ve_ky_thuat",
-        "phu_luc_i_mau_10_mau_10_bieu_mau_so_10",
-        "phu_luc_i_mau_11_kinh_nghiem_cua_doi_ngu_nhan_su_chu_chot",
-        "phu_luc_i_mau_13_don_du_thau_thuoc_ho_so_de_xuat_ve_tai",
-        "phu_luc_i_mau_14_de_xuat_ve_tai_chinh_nha_dau_tu_de_xuat_cu",
-        "phu_luc_i_mau_15_thu_chap_thuan_ho_so_du_thau_va_trao_hop"
+        "phu_luc_i_mau_01_van_ban_dang_ky_thuc_hien_du_an",
+        "phu_luc_i_mau_02_giay_uy_quyen",
+        "phu_luc_i_mau_03_thoa_thuan_lien_danh",
+        "phu_luc_i_mau_04_thong_tin_ve_nha_dau_tu_va_cac_doi_tac",
+        "phu_luc_i_mau_05_nang_luc_tai_chinh_cua_nha_dau_tu",
+        "phu_luc_i_mau_06_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+        "phu_luc_i_quy_dinh_chung_quy_dinh_chung_mau_thong_bao_moi_quan_tam"
       ],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -175,7 +202,25 @@
     "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
-      "templates": [],
+      "templates": [
+        "phu_luc_ii_mau_01_don_du_thau",
+        "phu_luc_ii_mau_02_giay_uy_quyen",
+        "phu_luc_ii_mau_03_thoa_thuan_lien_danh",
+        "phu_luc_ii_mau_04_thong_tin_ve_nha_dau_tu",
+        "phu_luc_ii_mau_05_cac_doi_tac_cung_thuc_hien_du_an",
+        "phu_luc_ii_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
+        "phu_luc_ii_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
+        "phu_luc_ii_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+        "phu_luc_ii_mau_09_de_xuat_ve_ky_thuat",
+        "phu_luc_ii_mau_10_bao_lanh_du_thau",
+        "phu_luc_ii_mau_11_kinh_nghiem_doi_ngu_nhan_su_chu_chot_trang",
+        "phu_luc_ii_mau_12_lich_su_tranh_chap_khieu_kien_doi_voi_cac",
+        "phu_luc_ii_mau_13_de_xuat_ve_tai_chinh",
+        "phu_luc_ii_mau_14_thu_chap_thuan_ho_so_du_thau_va_trao_hop",
+        "phu_luc_ii_mau_15_bao_lanh_thuc_hien_hop_dong",
+        "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_ho_so_moi_thau"
+      ],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "luat_dau_thau_2023_22_2023_qh15",
@@ -198,6 +243,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -217,6 +263,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -230,12 +277,13 @@
     "source_file": "thong_tu_03_2024_tt_bkhdt.md",
     "jurisdiction": "CQXD",
     "line_start": 68,
-    "line_end": 73,
+    "line_end": 75,
     "pdf_page_start": 2,
     "pdf_page_end": 257,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },

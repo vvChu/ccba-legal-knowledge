@@ -21,7 +21,7 @@ pdf_anchor:
   path: ./sources/temp_convert.pdf
   sha256: 68f56e36b6ce9d5f4244154249db15e62eaae32bcaaa29013b47d5305dfddcba
   cong_bao_number: Đang cập nhật
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

@@ -667,7 +667,7 @@ và không được nhỏ hơn 50 mm với 2 thanh thép gờ đường kính 12
 
 mm hai đầu được uốn vai bò như Hình 2.
 
-Cốt thép gia cường cạnh tam 66 Bố tri cấu tạo 50 400 $6 Bồ trí câu tao
+Cốt thép gia cường cạnh tấm ϕ6 Bố trí cấu tạo 50 400 ϕ6 Bố trí cấu tạo
 
 8 |
 
@@ -701,13 +701,13 @@ cách mép tự do của tắm tối thiểu 100 mm.
 
 ai 1200
 
-$12~14 | S
+ϕ12~14 | S
 
 2X 1200 =2400 =
 
 LAST,
 
-s $14~16
+s ϕ14~16
 
 Ñ 4/3
 
@@ -1037,7 +1037,7 @@ Tê Vật liệu chong dinh Op
 
 eres
 
-SN F$ ^
+SN F\$ ^
 
 Pe Cot thép truyện lực
 

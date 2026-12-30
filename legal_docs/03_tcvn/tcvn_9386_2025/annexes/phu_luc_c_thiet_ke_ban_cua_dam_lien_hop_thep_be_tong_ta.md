@@ -2,7 +2,6 @@
 <a id="phu-luc-c"></a>
 ## PHỤ LỤC C (Quy định) — Thiết kế bản của dầm liên hợp thép-bê tông tại liên kết dầm-cột trong khung chịu mô men
 
-
 <a id="muc-c-1"></a>
 ### C.1  Yêu cầu chung
 
@@ -18,26 +17,21 @@
 
 (4) Điều kiện thứ nhất yêu cầu một giới hạn trên cho diện tích tiết diện ngang $A_{s}$​ của cốt thép dọc nằm trong phạm vi chiều rộng hữu hiệu của bản bê tông. Điều kiện thứ hai yêu cầu một giới hạn dưới cho tiết diện ngang $A_{T}$​ của cốt thép ngang ở phía trước cột (xem Hình C.1).
 
-
 <a id="muc-c-2"></a>
 ### C.2  Yêu cầu nhằm ngăn ngừa phần thép bị mất ổn định sớm
 
 (1) Áp dụng 7.6.1(4).
 
-
 <a id="muc-c-3"></a>
 ### C.3  Yêu cầu nhằm ngăn ngừa bê tông bị vỡ sớm
 
-
 <a id="muc-c-3-1"></a>
 ### C.3.1  Cột biên - mô men uốn của cột theo phương vuông góc với mặt tiền; mô men âm đặt lên dầm (M < 0)
-
 
 <a id="muc-c-3-1-1"></a>
 ### C.3.1.1  Không có dầm biên và không có dải biên công xôn bê tông, xem Hình C.1(b)
 
 (1) Khi không có dầm biên và không có dải biên công xôn bê tông thì khả năng chịu mô men của nút phải lấy bằng khả năng chịu mô men dẻo của chỉ riêng dầm thép.
-
 
 <a id="muc-c-3-1-2"></a>
 ### C.3.1.2  Không có dầm biên và có dải biên công xôn bê tông, xem Hình C.1(c).
@@ -45,13 +39,13 @@
 (1) Khi không có dầm biên và có dải biên công xôn bê tông thì áp dụng EN 1994-1-1:2004 để tính toán khả năng chịu mô men của nút.
 
 
-$$M < 0$$
-<!-- formula_id: "F_TCVN_9386_2025_RID288" -->
+<a id="hinh-c_1"></a>
 
-(a) mặt đứng
+<p align="center">
 
+![Hình C.1](../figures/images/hinh_c_1.png)
 
-<!-- DIAGRAM: word/media/image286.png -->
+</p>
 
 **CHÚ DẪN:**
 
@@ -64,15 +58,6 @@ C  cột biên;
 D  dầm biên;
 
 E  dải biên công xôn bê tông.
-
-
-<a id="hinh-c_1"></a>
-
-<p align="center">
-
-![Hình C.1](../figures/images/hinh_c_1.png)
-
-</p>
 
 <p align="center"><strong>Hình C.1 — Liên kết dầm - cột liên hợp ở cột biên dưới tác dụng của mô men âm trong mặt phẳng vuông góc với mặt tiền</strong></p>
 
@@ -92,7 +77,6 @@ E  dải biên công xôn bê tông.
 
 (6) Các đinh chống cắt phải thỏa mãn:
 
-
 <a id="formula-c_1"></a>
 $$nP_{Rd} \ge 1,1 F_{Rds} \qquad (C.1)$$
 <!-- formula_id: "F_TCVN_9386_2025_FORMULA_C_1" -->
@@ -109,7 +93,6 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- (7) Dầm biên phải được kiểm tra chịu uốn, chịu cắt và xoắn dưới tác dụng của lực ngang $F_{Rds}$ ​đặt lên các đinh chống cắt.
 
-
 <a id="muc-c-3-1-4"></a>
 ### C.3.1.4  Khi cột biên có dầm biên và có dải biên công xôn bê tông (Hình C.1(e))
 
@@ -119,10 +102,8 @@ trong đó:
 
 (3) Phần khả năng chịu lực do diện tích tiết diện ngang của cốt thép chịu lực được neo vào phạm vi dải biên công xôn bê tông có thể được xác định theo EN 1994-1-1:2004.
 
-
 <a id="muc-c-3-2"></a>
 ### C.3.2  Cột biên - Mô men uốn của cột theo phương vuông góc với mặt phẳng khung; mô men đặt lên dầm là mô men dương (M > 0)
-
 
 <a id="muc-c-3-2-1"></a>
 ### C.3.2.1  Không có dầm biên; bản kéo dài tới mặt trong của cột (Hình C.2(b-c))
@@ -141,7 +122,6 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- (3) Cần phải hạn chế nở ngang của vùng bê tông lân cận cánh cột. Diện tích tiết diện ngang của phần thép gia cường này phải thỏa mãn điều kiện:
 
-
 $$A_T \ge 0,25d_{\text{eff}} b_b \frac{0,15L - b_b}{0,15L} \frac{f_{cd}}{f_{yd,T}} \tag{C.3}$$
 <!-- formula_id: "F_TCVN_9386_2025_RID290" -->
 
@@ -155,14 +135,12 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- (4) Diện tích tiết diện ngang $A_{T}$ của cốt thép ngang nếu trong (3) có thể được lấy từ diện tích của những thanh thép được đặt tại vị trí đó do các mục đích khác, ví dụ khả năng chịu mô men uốn của bản. Nếu diện tích thép nằm trong vùng đó nhỏ hơn $A_{T}$ thì phải bổ sung thêm.
 
-
 <a id="muc-c-3-2-2"></a>
 ### C.3.2.2  Không có dầm biên; có bản kéo dài tới mặt ngoài của cột hoặc vươn ra như một dải biên công xôn bê tông (Hình C.2c, d, e)
 
 (1) Khi không có dầm biên thì khả năng chịu mô men của nút có thể được tính toán từ lực nén được phát triển bởi tổ hợp của 2 cơ chế sau:
 
 Cơ chế 1: lực nén truyền thẳng vào cột. Lực nén theo cơ chế này không được vượt quá giá trị nêu trong biểu thức sau:
-
 
 <a id="formula-c_4"></a>
 $$F_{Rd1} = b_{b}d_{eff}f_{cd} \qquad (C.4)$$
@@ -179,13 +157,13 @@ trong đó:
 &nbsp;&nbsp;&nbsp;&nbsp;\- $h_{c}$ ​ là chiều cao tiết diện cột thép.
 
 
-$$M > 0$$
-<!-- formula_id: "F_TCVN_9386_2025_RID291" -->
+<a id="hinh-c_2"></a>
 
-a) \- mặt đứng
+<p align="center">
 
+![Hình C.2](../figures/images/hinh_c_2.png)
 
-<!-- DIAGRAM: word/media/image289.png -->
+</p>
 
 **CHÚ DẪN:**
 
@@ -201,19 +179,9 @@ E  dải biên công xôn bê tông
 
 F  tấm gia cường
 
-
-<a id="hinh-c_2"></a>
-
-<p align="center">
-
-![Hình C.2](../figures/images/hinh_c_2.png)
-
-</p>
-
 <p align="center"><strong>Hình C.2 — Các liên kết dầm - cột biên liên hợp dưới tác dụng của mô men dương trong mặt phẳng khung và sự có thể truyền các lực của bản</strong></p>
 
 (2) Diện tích tiết diện của thanh giằng chịu kéo $A_{T}$ theo cơ chế 2 phải thỏa mãn biểu thức sau (xem Hình C.2.(e)):
-
 
 $$A_T \ge 0,5 \frac{F_{Rd2}}{f_{yd,T}} \tag{C.6}$$
 <!-- formula_id: "F_TCVN_9386_2025_RID293" -->
@@ -222,7 +190,6 @@ $$A_T \ge 0,5 \frac{F_{Rd2}}{f_{yd,T}} \tag{C.6}$$
 
 (4) Khả năng chịu mô men của nút có thể được tính từ giá trị của lực nén lớn nhất có thể truyền:
 
-
 <a id="formula-c_7"></a>
 $$F_{Rd1} + F_{Rd2} = b_{eff} d_{eff} f_{cd} \qquad (C.7)$$
 <!-- formula_id: "F_TCVN_9386_2025_FORMULA_C_7" -->
@@ -230,7 +197,6 @@ $$F_{Rd1} + F_{Rd2} = b_{eff} d_{eff} f_{cd} \qquad (C.7)$$
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $b_{eff}$  là chiều rộng tính toán của bản tại nút được xác định ở 7.6.3 và Bảng 7.5.II. Trong trường hợp này thì $b_{eff}$ = 0,7$h_{c}$ + $b_{b}$.
-
 
 <a id="muc-c-3-2-3"></a>
 ### C.3.2.3  Khi có dầm biên; có bản kéo dài tới mặt ngoài của cột hoặc vươn ra như một dải biên công xôn bê tông (Hình C.2c, e, f, g)
@@ -249,17 +215,14 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- (3) Giá trị lớn nhất của lực nén mà có thể được truyền là giá trị của tích số $b_{eff}$ $d_{eff}$ $f_{cd}$. Sự truyền lực theo cơ chế thứ 3 xảy ra khi tích số này thỏa mãn điều kiện sau:
 
-
 <a id="formula-c_9"></a>
 $$b_{eff} d_{eff} f_{cd} ​< F_{Rd1} ​ + F_{Rd2} ​+ F_{Rd3} ​ \qquad (C.9)$$
 <!-- formula_id: "F_TCVN_9386_2025_FORMULA_C_9" -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Khả năng chịu mô men dẻo hỗn hợp toàn phần thu được bằng cách chọn số đinh chống cắt n để đạt được lực đủ lớn $F_{Rd3}$. Chiều rộng tính toán lớn nhất tương đương với $b_{eff}$ được xác định theo 7.6.3 và Bảng 7.5.II. Trong trường hợp này thì $b_{eff}$ = 0,15L.
 
-
 <a id="muc-c-3-3"></a>
 ### C.3.3  Cột giữa
-
 
 <a id="muc-c-3-3-1"></a>
 ### C.3.3.1  Khi không có dầm ngang (Hình C.3b, c)
@@ -268,20 +231,17 @@ $$b_{eff} d_{eff} f_{cd} ​< F_{Rd1} ​ + F_{Rd2} ​+ F_{Rd3} ​ \qquad (C.9
 
 Cơ chế 1: lực nén tác dụng thẳng vào cột. Lực được truyền theo cơ chế này không được vượt quá giá trị nêu trong biểu thức sau:
 
-
 <a id="formula-c_10"></a>
 $$F_{Rd1} = b_{b} d_{eff} f_{cd} \qquad (C.10)$$
 <!-- formula_id: "F_TCVN_9386_2025_FORMULA_C_10" -->
 
 Cơ chế 2: lực nén truyền lên cột thông qua các dải truyền lực nghiêng. Nếu góc nghiêng của dải truyền lực bằng 45° thì lực được truyền bằng cơ chế này không được vượt quá giá trị nêu trong biểu thức
 
-
 <a id="formula-c_11"></a>
 $$F_{Rd2} = 0,7 h_{c} d_{eff} f_{cd} \qquad (C.11)$$
 <!-- formula_id: "F_TCVN_9386_2025_FORMULA_C_11" -->
 
 (2) Tổng diện tích tiết diện của cốt thép ngang chịu kéo $A_{T}$ theo cơ chế 2 phải thỏa mãn biểu thức sau:
-
 
 $$A_T \ge 0{,}5 \frac{F_{Rd2}}{f_{yd,T}} \tag{C.12}$$
 <!-- formula_id: "F_TCVN_9386_2025_RID294" -->
@@ -290,13 +250,11 @@ $$A_T \ge 0{,}5 \frac{F_{Rd2}}{f_{yd,T}} \tag{C.12}$$
 
 (4) Giá trị của lực nén được phát triển bởi tổ hợp của 2 cơ chế là:
 
-
 <a id="formula-c_13"></a>
 $$F_{Rd1} + F_{Rd2} = (0,7 h_{c} + b_{b} ) d_{eff} f_{cd} \qquad (C.13)$$
 <!-- formula_id: "F_TCVN_9386_2025_FORMULA_C_13" -->
 
 (5) Tổng hệ quả tác động được phát triển trong bản do mô men uốn trên các mặt đối diện của cột và cần được truyền lên cột thông qua tổ hợp các cơ chế 1 và 2 là tổng lực kéo $F_{st}$ trong các thanh cốt thép song song với dầm tại bề mặt cột, nơi có mô men âm và tổng lực nén $F_{sc}$​ trong bê tông tại bề mặt cột, nơi có mô men dương:
-
 
 <a id="formula-c_14"></a>
 $$F_{st} + F_{sc} = A_{s}f_{yd} + b_{eff} d_{eff} f_{cd} \qquad (C.14)$$
@@ -313,7 +271,6 @@ trong đó
 &nbsp;&nbsp;&nbsp;&nbsp;\- 1,2 ($F_{sc}$ + $F_{st}$) ≤ $F_{Rd1}$ + $F_{Rd2}$                                              ​(C.15)
 
 Nếu điều kiện trên không thỏa mãn thì khả năng chịu lực của nút để truyền lực từ bản vào cột phải được tăng lên bằng cách bố trí dầm ngang (xem C.3.3.2) hoặc bổ sung các thép chống nở ngang của bê tông (xem C.3.2.1).
-
 
 <a id="muc-c-3-3-2"></a>
 ### C.3.3.2  Khi có dầm ngang (Hình C.3d)
@@ -344,14 +301,16 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- 1,2 ($F_{sc}$ + $F_{st}$) ≤ $F_{Rd1}$ + $F_{Rd2}$ + $F_{Rd3}$                                        ​(C.18)
 
-
-$$M > 0, \quad M < 0$$
-<!-- formula_id: "F_TCVN_9386_2025_RID295" -->
-
 &nbsp;&nbsp;&nbsp;&nbsp;\- (a) mặt đứng
 
 
-<!-- DIAGRAM: word/media/image293.png -->
+<a id="hinh-c_3"></a>
+
+<p align="center">
+
+![Hình C.3](../figures/images/hinh_c_3.png)
+
+</p>
 
 **CHÚ DẪN:**
 
@@ -362,14 +321,5 @@ B  bản
 C  cột giữa
 
 D  dầm dọc
-
-
-<a id="hinh-c_3"></a>
-
-<p align="center">
-
-![Hình C.3](../figures/images/hinh_c_3.png)
-
-</p>
 
 <p align="center"><strong>Hình C.3 — Sự truyền lực của bản trong nút liên kết dầm - cột liên hợp của cột giữa có hoặc không có dầm dọc, dưới tác dụng của mô men dương ở một mặt và mô men âm ở mặt còn lại</strong></p>

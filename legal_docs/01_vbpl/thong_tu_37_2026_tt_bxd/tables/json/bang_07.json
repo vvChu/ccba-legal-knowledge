@@ -1,0 +1,17 @@
+{
+  "table_id": "bang_07",
+  "table_number": "07",
+  "title": "Bảng 07 (PHỤ LỤC I)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "rows_count": 1,
+  "columns_count": 4,
+  "headers": [
+    "Đại diện chủ đầu tư\n(ký, ghi rõ họ tên)",
+    "Đơn vị tư vấn giám sát (nếu có)\n(ký, ghi rõ họ tên)",
+    "Nhà thầu thi công xây dựng\n(ký, ghi rõ họ tên)",
+    "Đơn vị thực hiện khảo sát\n(ký, ghi rõ họ tên)"
+  ],
+  "records": [],
+  "footnotes": []
+}

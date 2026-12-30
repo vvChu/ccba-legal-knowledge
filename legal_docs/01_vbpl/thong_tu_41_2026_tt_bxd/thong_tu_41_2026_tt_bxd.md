@@ -390,9 +390,10 @@ __ __
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG](./templates/phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung.md)**
-- 📄 **[Phụ lục II: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO](./templates/phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md)**
-- 📄 **[Phụ lục III: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH](./templates/phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md)**
+- 📊 **[Phụ lục: (Ban hành kèm theo Thông tư số 41/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)](./annexes/phu_luc_ban_hanh_kem_theo_thong_tu_so_41_2026_tt.md)**
+- 📊 **[Phụ lục I: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG](./annexes/phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung.md)**
+- 📊 **[Phụ lục II: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO](./annexes/phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md)**
+- 📊 **[Phụ lục III: DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH](./annexes/phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md)**
 - 📄 **[Phụ lục IV: BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG](./templates/phu_luc_iv_bao_cao_tinh_hinh_kiem_tra_chat_luong_san.md)**

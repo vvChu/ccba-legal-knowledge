@@ -91,8 +91,8 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (1)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (1)$$ (tcvn_14496_2025.md#formula-1).",
+    "question": "Quy định tại $$Q = Q_{S} + Q_{D} + Q_{TN} \\qquad (1)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q = Q_{S} + Q_{D} + Q_{TN} \\qquad (1)$$ (tcvn_14496_2025.md#formula-1).",
     "anchor": "formula-1",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD"
@@ -228,53 +228,53 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5  THIẾT KẾ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG BẰNG NƯỚC MỘT TẦNG ĐẦU PHUN (tcvn_14496_2025.md#muc-5).",
     "anchor": "muc-5",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.1  Các yêu cầu của phần này chỉ áp dụng cho việc thiết kế hệ thống chữa cháy tự động bằng nước một tầng đầu phun lắp đặt dưới mái của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng thuộc nhóm nguy cơ cháy nhóm 5 hoặc nhóm 6 theo Phụ lục B TCVN 7336 với chiều cao gian phòng không quá 14 m và chiều cao xếp hàng hóa đến 12,5 m. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.1  Các yêu cầu của phần này chỉ áp dụng cho việc thiết kế hệ thống chữa cháy tự động bằng nước một tầng đầu phun lắp đặt dưới mái của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng thuộc nhóm nguy cơ cháy nhóm 5 hoặc nhóm 6 theo Phụ lục B TCVN 7336 với chiều cao gian phòng không quá 14 m và chiều cao xếp hàng hóa đến 12,5 m. (tcvn_14496_2025.md#muc-5-1).",
     "anchor": "muc-5-1",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.2  Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa tối thiểu là 0,9 m. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2  Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa tối thiểu là 0,9 m. (tcvn_14496_2025.md#muc-5-2).",
     "anchor": "muc-5-2",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.3  Diện tích tính toán để xác định lưu lượng nước chữa cháy tối thiểu là 90 $m^{2}$. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.3  Diện tích tính toán để xác định lưu lượng nước chữa cháy tối thiểu là 90 $m^{2}$. (tcvn_14496_2025.md#muc-5-3).",
     "anchor": "muc-5-3",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.4  Khoảng cách giữa các đầu phun: của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.4  Khoảng cách giữa các đầu phun: (tcvn_14496_2025.md#muc-5-4).",
     "anchor": "muc-5-4",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.5  Chỉ số thời gian phản ứng nhiệt của đầu phun theo TCVN 7336 và không lớn hơn 45 (m.s)$^{0,5}$. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.5  Chỉ số thời gian phản ứng nhiệt của đầu phun theo TCVN 7336 và không lớn hơn 45 (m.s)$^{0,5}$. (tcvn_14496_2025.md#muc-5-5).",
     "anchor": "muc-5-5",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.6  Lưu lượng tối thiểu của đầu phun chủ đạo được tính theo công thức: của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.6  Lưu lượng tối thiểu của đầu phun chủ đạo được tính theo công thức: (tcvn_14496_2025.md#muc-5-6).",
     "anchor": "muc-5-6",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (2)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (2)$$ (tcvn_14496_2025.md#formula-2).",
+    "question": "Quy định tại $$q_{\\text{cđ}}= [q_{5,5} + 0,19(h - 5,5)][1 + \\psi (H - 10)] \\qquad (2)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại $$q_{\\text{cđ}}= [q_{5,5} + 0,19(h - 5,5)][1 + \\psi (H - 10)] \\qquad (2)$$ (tcvn_14496_2025.md#formula-2).",
     "anchor": "formula-2",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD"
@@ -284,7 +284,7 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.7  Hệ số thay đổi chiều cao của gian phòng xác định theo Bảng 2. (tcvn_14496_2025.md#muc-5-7).",
     "anchor": "muc-5-7",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại Bảng 2 - Hệ số thay đổi chiều cao của gian phòng của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
@@ -298,7 +298,7 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.8  Hệ số lưu lượng (hệ số K của đầu phun) sử dụng trong hệ thống chữa cháy tự động bằng nước một tầng đầu phun tối thiểu là 1,26 l/(s.$mcn^{0,5}$). Với đầu phun có hệ số K bằng 1,26 l/( s.$mcn^{0,5}$) phải đảm bảo cường độ phun theo Bảng 3, tại độ cao 2,5 m trong diện tích vòng tròn 9,6 $m^{2}$ (đường kính vòng tròn 3,5 m). (tcvn_14496_2025.md#muc-5-8).",
     "anchor": "muc-5-8",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại Bảng 3 - Cường độ phun của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
@@ -312,18 +312,18 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.9  Cường độ phun của đầu phun sử dụng trong hệ thống chữa cháy tự động một tầng đầu phun, với hệ số $K_{x}$ > 1,26 l/(s.$mcn^{0,5}$) được xác định: (tcvn_14496_2025.md#muc-5-9).",
     "anchor": "muc-5-9",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (3)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (3)$$ (tcvn_14496_2025.md#formula-3).",
+    "question": "Quy định tại $$i_{\\text{cđ}} = 0,27 + 0,22(K_{x} -1,26) \\quad \\text{tại áp suất 0,1 MPa} \\qquad (3)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại $$i_{\\text{cđ}} = 0,27 + 0,22(K_{x} -1,26) \\quad \\text{tại áp suất 0,1 MPa} \\qquad (3)$$ (tcvn_14496_2025.md#formula-3).",
     "anchor": "formula-3",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (4)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (4)$$ (tcvn_14496_2025.md#formula-4).",
+    "question": "Quy định tại $$i_{\\text{cđ}} = 0,46 + 0,36(K_{x} -1,26) \\quad \\text{tại áp suất 0,3 MPa} \\qquad (4)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại $$i_{\\text{cđ}} = 0,46 + 0,36(K_{x} -1,26) \\quad \\text{tại áp suất 0,3 MPa} \\qquad (4)$$ (tcvn_14496_2025.md#formula-4).",
     "anchor": "formula-4",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD"
@@ -333,49 +333,49 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.10  Lượng tiêu thụ nước của hệ thống chữa cháy tự động bằng nước một tầng đầu phun được xác định bằng tất cả các đầu phun nằm trong diện tích tối thiểu 90 $m^{2}$ kích hoạt chữa cháy đồng thời. (tcvn_14496_2025.md#muc-5-10).",
     "anchor": "muc-5-10",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.11  Cho phép áp suất thiết kế trong mạng đường ống của hệ thống chữa cháy tự động bằng nước một tầng đầu phun lớn hơn 1 MPa với điều kiện sử dụng các thiết bị kỹ thuật phù hợp. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.11  Cho phép áp suất thiết kế trong mạng đường ống của hệ thống chữa cháy tự động bằng nước một tầng đầu phun lớn hơn 1 MPa với điều kiện sử dụng các thiết bị kỹ thuật phù hợp. (tcvn_14496_2025.md#muc-5-11).",
     "anchor": "muc-5-11",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.12  Giá đỡ của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng không được bố trí các thanh chắn ngang (trừ các thanh ngang là một phần kết cấu chịu lực của giá đỡ) hoặc sử dụng các giá đỡ có bề mặt đỡ ngang dạng đặc. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.12  Giá đỡ của nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng không được bố trí các thanh chắn ngang (trừ các thanh ngang là một phần kết cấu chịu lực của giá đỡ) hoặc sử dụng các giá đỡ có bề mặt đỡ ngang dạng đặc. (tcvn_14496_2025.md#muc-5-12).",
     "anchor": "muc-5-12",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.13  Việc sử dụng các pallet nhựa hoặc gỗ để đựng hàng hóa phải sử dụng các kết cấu giá đỡ chuyên dụng. Chiều cao lưu trữ hàng hóa trong trường hợp này không được vượt quá 7,5 m. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.13  Việc sử dụng các pallet nhựa hoặc gỗ để đựng hàng hóa phải sử dụng các kết cấu giá đỡ chuyên dụng. Chiều cao lưu trữ hàng hóa trong trường hợp này không được vượt quá 7,5 m. (tcvn_14496_2025.md#muc-5-13).",
     "anchor": "muc-5-13",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6  THIẾT KẾ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG BẰNG NƯỚC NHIỀU TẦNG ĐẦU PHUN của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6  THIẾT KẾ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG BẰNG NƯỚC NHIỀU TẦNG ĐẦU PHUN (tcvn_14496_2025.md#muc-6).",
     "anchor": "muc-6",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.1  Các yêu cầu của phần này áp dụng cho thiết kế hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun cho các nhà kho có giá đỡ cao tầng với giá đỡ cố định có chiều cao lưu trữ hàng hóa lên đến 25 m và hệ thống chữa cháy tự động bằng nước gồm mạng đầu phun nằm dưới mái và các tầng đầu phun khác theo chiều cao của giá đỡ. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1  Các yêu cầu của phần này áp dụng cho thiết kế hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun cho các nhà kho có giá đỡ cao tầng với giá đỡ cố định có chiều cao lưu trữ hàng hóa lên đến 25 m và hệ thống chữa cháy tự động bằng nước gồm mạng đầu phun nằm dưới mái và các tầng đầu phun khác theo chiều cao của giá đỡ. (tcvn_14496_2025.md#muc-6-1).",
     "anchor": "muc-6-1",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2  Trong trường hợp giá đỡ hàng hóa đồng thời là kết cấu chịu lực của công trình, các đầu phun dưới mái phải được bố trí theo các lối đi như Hình 1. Trong trường hợp này, khoảng cách giữa các đầu phun dọc theo các lối đi không được quá 2 m. Nếu giá đỡ không phải là kết cấu chịu lực, thì đầu phun được bố trí không phụ thuộc vào các lối đi. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2  Trong trường hợp giá đỡ hàng hóa đồng thời là kết cấu chịu lực của công trình, các đầu phun dưới mái phải được bố trí theo các lối đi như Hình 1. Trong trường hợp này, khoảng cách giữa các đầu phun dọc theo các lối đi không được quá 2 m. Nếu giá đỡ không phải là kết cấu chịu lực, thì đầu phun được bố trí không phụ thuộc vào các lối đi. (tcvn_14496_2025.md#muc-6-2).",
     "anchor": "muc-6-2",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại ![Hình 1](figures/images/hinh_1.png) của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
@@ -389,42 +389,42 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3  Việc bố trí đầu phun dưới mái phải được thực hiện theo TCVN 7336. (tcvn_14496_2025.md#muc-6-3).",
     "anchor": "muc-6-3",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4  Các kết cấu khung dạng ống của giá đỡ có thể được sử dụng làm ống để vận chuyển chất chữa cháy khi đảm bảo độ bền, lưu lượng và độ kín. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4  Các kết cấu khung dạng ống của giá đỡ có thể được sử dụng làm ống để vận chuyển chất chữa cháy khi đảm bảo độ bền, lưu lượng và độ kín. (tcvn_14496_2025.md#muc-6-4).",
     "anchor": "muc-6-4",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.5  Trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng có giá đỡ chịu lực cho mái, nên sử dụng đầu phun theo TCVN 7336 có các đặc tính thủy lực tương ứng với Điều 6.8 của tiêu chuẩn này. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.5  Trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng có giá đỡ chịu lực cho mái, nên sử dụng đầu phun theo TCVN 7336 có các đặc tính thủy lực tương ứng với Điều 6.8 của tiêu chuẩn này. (tcvn_14496_2025.md#muc-6-5).",
     "anchor": "muc-6-5",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.6  Đối với hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun được đặt dưới mái, với chiều cao xếp hàng lên đến 16 m, cường độ phun tối thiểu phải là 0,12 l/(s.$m^{2}$) và chiều cao xếp hàng trên 16 m, cường độ phun tối thiểu phải là 0,18 l/(s.$m^{2}$). Diện tích tính toán, không phụ thuộc vào cách bố trí đầu phun, tối thiểu phải là 90 $m^{2}$. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.6  Đối với hệ thống chữa cháy tự động bằng nước nhiều tầng đầu phun được đặt dưới mái, với chiều cao xếp hàng lên đến 16 m, cường độ phun tối thiểu phải là 0,12 l/(s.$m^{2}$) và chiều cao xếp hàng trên 16 m, cường độ phun tối thiểu phải là 0,18 l/(s.$m^{2}$). Diện tích tính toán, không phụ thuộc vào cách bố trí đầu phun, tối thiểu phải là 90 $m^{2}$. (tcvn_14496_2025.md#muc-6-6).",
     "anchor": "muc-6-6",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.7  Trong không gian giá đỡ, các đầu phun được lắp đặt dưới các tấm chắn. Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa lưu trữ không nhỏ hơn 0,05 m. Khoảng cách phần tử nhạy cảm về nhiệt của đầu phun và tấm chắn nằm trong khoảng từ 0,08 m đến 0,3 m. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.7  Trong không gian giá đỡ, các đầu phun được lắp đặt dưới các tấm chắn. Khoảng cách giữa tán của đầu phun và đỉnh của hàng hóa lưu trữ không nhỏ hơn 0,05 m. Khoảng cách phần tử nhạy cảm về nhiệt của đầu phun và tấm chắn nằm trong khoảng từ 0,08 m đến 0,3 m. (tcvn_14496_2025.md#muc-6-7).",
     "anchor": "muc-6-7",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.8  Trong không gian giá đỡ phải sử dụng đầu phun đảm bảo các yêu cầu theo Bảng 4 hoặc các đầu phun khác có thông số kỹ thuật tương đương. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.8  Trong không gian giá đỡ phải sử dụng đầu phun đảm bảo các yêu cầu theo Bảng 4 hoặc các đầu phun khác có thông số kỹ thuật tương đương. (tcvn_14496_2025.md#muc-6-8).",
     "anchor": "muc-6-8",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại Bảng 4 - Đặc điểm kỹ thuật của đầu phun lắp đặt bên trong giá đỡ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
@@ -438,7 +438,7 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.9  Các phương án lắp đặt đầu phun trong không gian giá đỡ được thể hiện trong Hình 2 và Hình 3. (tcvn_14496_2025.md#muc-6-9).",
     "anchor": "muc-6-9",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại ![Hình 2](figures/images/hinh_2.png) của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
@@ -459,11 +459,11 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.10  Lưu lượng nước tiêu thụ cho các đầu phun lắp đặt trong không gian kệ hàng được xác định bởi công thức: (tcvn_14496_2025.md#muc-6-10).",
     "anchor": "muc-6-10",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (5)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (5)$$ (tcvn_14496_2025.md#formula-5).",
+    "question": "Quy định tại $$Q_r = A \\cdot B \\sum_{i}^{n} i \\qquad (5)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_r = A \\cdot B \\sum_{i}^{n} i \\qquad (5)$$ (tcvn_14496_2025.md#formula-5).",
     "anchor": "formula-5",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD"
@@ -473,7 +473,7 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.11  Chiều dài tính toán được xác định theo Bảng 5 phụ thuộc vào loại pallet sử dụng để làm khay đựng hàng. (tcvn_14496_2025.md#muc-6-11).",
     "anchor": "muc-6-11",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại Bảng 5 - Chiều dài tính toán A, m của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
@@ -487,7 +487,7 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.12  Cường độ phun yêu cầu trong không gian kệ hàng được xác định theo Bảng 6. (tcvn_14496_2025.md#muc-6-12).",
     "anchor": "muc-6-12",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại Bảng 6 - Cường độ phun yêu cầu trong không gian kệ hàng của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
@@ -501,11 +501,11 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.13  Tổng lưu lượng nước chữa cháy trong nhà kho lưu trữ hàng hóa trên giá đỡ cao tầng được xác định theo công thức: (tcvn_14496_2025.md#muc-6-13).",
     "anchor": "muc-6-13",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (6)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (6)$$ (tcvn_14496_2025.md#formula-6).",
+    "question": "Quy định tại $$Q = Q_{r} + Q_{m} \\qquad (6)$$ của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q = Q_{r} + Q_{m} \\qquad (6)$$ (tcvn_14496_2025.md#formula-6).",
     "anchor": "formula-6",
     "source_file": "tcvn_14496_2025.md",
     "jurisdiction": "CQXD"
@@ -515,28 +515,28 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.14  Cho phép sử dụng các đầu phun lắp đặt ở dưới mái để bảo vệ hàng hóa lưu trữ trên kệ hàng ở tầng trên cùng (trừ các giá đỡ chịu lực) phía trên các tấm chắn cao tới 1 m (trừ các sản phẩm cao su). Đồng thời, cường độ phun tối thiểu phải là 0,16 l/(s.$m^{2}$) và khoảng cách từ đỉnh hàng hóa lưu trữ đến mái không vượt quá 10 m. (tcvn_14496_2025.md#muc-6-14).",
     "anchor": "muc-6-14",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.15  Kệ hàng được bố trí các tấm chắn ngang dạng đặc (không có lỗ), nên được bố trí theo các bước cao độ không quá 4,5 m. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.15  Kệ hàng được bố trí các tấm chắn ngang dạng đặc (không có lỗ), nên được bố trí theo các bước cao độ không quá 4,5 m. (tcvn_14496_2025.md#muc-6-15).",
     "anchor": "muc-6-15",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.16  Tấm chắn phải bao phủ toàn bộ mặt cắt ngang của giá đỡ, bao gồm các khoảng trống giữa các kệ hàng hai hãy, kệ hàng nhiều dãy. Khoảng cách đến tấm chắn đầu tiên được xác định từ sàn. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.16  Tấm chắn phải bao phủ toàn bộ mặt cắt ngang của giá đỡ, bao gồm các khoảng trống giữa các kệ hàng hai hãy, kệ hàng nhiều dãy. Khoảng cách đến tấm chắn đầu tiên được xác định từ sàn. (tcvn_14496_2025.md#muc-6-16).",
     "anchor": "muc-6-16",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.17  Tấm chắn phải được làm bằng vật liệu không cháy. Danh mục các vật liệu sử dụng để chế tạo tấm chắn được trình bày trong Bảng 7. của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.17  Tấm chắn phải được làm bằng vật liệu không cháy. Danh mục các vật liệu sử dụng để chế tạo tấm chắn được trình bày trong Bảng 7. (tcvn_14496_2025.md#muc-6-17).",
     "anchor": "muc-6-17",
     "source_file": "tcvn_14496_2025.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại Bảng 7 - Vật liệu được sử dụng để chế tạo tấm chắn của Tiêu chuẩn TCVN 14496:2025 về Hệ thống chữa cháy tự động bằng nước cho nhà kho là gì?",

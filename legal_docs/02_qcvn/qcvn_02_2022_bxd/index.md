@@ -20,8 +20,8 @@
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [1.1  Phạm vi điều chỉnh](./qcvn_02_2022_bxd.md#muc-1-1) `[L184–L185]` *(tr. 6)*
-- [1.1.1  Quy chuẩn kỹ thuật này quy định các số liệu điều kiện tự nhiên áp dụng trong việc lập, thẩm định, ](./qcvn_02_2022_bxd.md#muc-1-1-1) `[L188–L189]` *(tr. 12)*
-- [1.1.2  Trong một số trường hợp riêng biệt, cho phép sử dụng số liệu gió, động đất và các số liệu điều kiệ](./qcvn_02_2022_bxd.md#muc-1-1-2) `[L192–L193]` *(tr. 12)*
+- [1.1.1  Quy chuẩn kỹ thuật này quy định các số liệu điều kiện tự nhiên áp dụng trong việc lập, thẩm định,…](./qcvn_02_2022_bxd.md#muc-1-1-1) `[L188–L189]` *(tr. 12)*
+- [1.1.2  Trong một số trường hợp riêng biệt, cho phép sử dụng số liệu gió, động đất và các số liệu điều kiệ…](./qcvn_02_2022_bxd.md#muc-1-1-2) `[L192–L193]` *(tr. 12)*
 - [1.2  Đối tượng áp dụng](./qcvn_02_2022_bxd.md#muc-1-2) `[L196–L200]` *(tr. 12)*
 - [1.3  Giải thích từ ngữ](./qcvn_02_2022_bxd.md#muc-1-3) `[L203–L207]` *(tr. 12)*
 - [1.3.1  Áp thấp nhiệt đới](./qcvn_02_2022_bxd.md#muc-1-3-1) `[L210–L214]` *(tr. 12)*

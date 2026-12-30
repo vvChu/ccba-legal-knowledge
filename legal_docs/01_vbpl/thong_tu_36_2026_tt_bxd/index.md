@@ -12,10 +12,12 @@
 
 - [Toàn văn Quy phạm](./thong_tu_36_2026_tt_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `65` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `65` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `71` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `71` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `41` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `16` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `8` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `6` phụ lục quy phạm độc lập.
+- [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -27,7 +29,7 @@
 - [Điều 6. Xác định, điều chỉnh dự toán xây dựng công trình](./thong_tu_36_2026_tt_bxd.md#dieu-6) `[L136–L137]` *(tr. 6)*
 - [Điều 7. Xác định, điều chỉnh dự toán gói thầu xây dựng](./thong_tu_36_2026_tt_bxd.md#dieu-7) `[L188–L189]` *(tr. 8)*
 - [Điều 8. Xác định, điều chỉnh dự toán công việc xây dựng](./thong_tu_36_2026_tt_bxd.md#dieu-8) `[L204–L205]` *(tr. 8)*
-- [Điều 9. Xác định chi phí đầu tư xây dựng đối với dự án, công trình khẩn cấp, cấp bách và dự án đầu tư côn](./thong_tu_36_2026_tt_bxd.md#dieu-9) `[L214–L215]` *(tr. 8)*
+- [Điều 9. Xác định chi phí đầu tư xây dựng đối với dự án, công trình khẩn cấp, cấp bách và dự án đầu tư côn…](./thong_tu_36_2026_tt_bxd.md#dieu-9) `[L214–L215]` *(tr. 8)*
 - [Điều 10. Quản lý định mức xây dựng](./thong_tu_36_2026_tt_bxd.md#dieu-10) `[L232–L233]` *(tr. 9)*
 - [Điều 11. Quản lý giá xây dựng và giá các yếu tố chi phí trực tiếp cấu thành giá công tác xây dựng](./thong_tu_36_2026_tt_bxd.md#dieu-11) `[L247–L248]` *(tr. 10)*
 - [Điều 12. Xác định giá xây dựng công trình](./thong_tu_36_2026_tt_bxd.md#dieu-12) `[L289–L290]` *(tr. 12)*
@@ -50,19 +52,16 @@
 - [`bang_2_3`](./tables/csv/bang_2_3.csv): Bảng 2.3: CHI PHÍ QUẢN LÝ MUA SẮM THIẾT BỊ
 - *(Xem đầy đủ `41` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
 
-## 4. Biểu Mẫu Hành Chính (`16` mẫu)
+## 4. Biểu Mẫu Hành Chính (`8` mẫu)
 
-- [Phụ lục I](./templates/phu_luc_i_phuong_phap_xac_dinh_so_bo_tong_muc_dau_tu.md): PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG
-- [Phụ lục II](./templates/phu_luc_ii_phuong_phap_xac_dinh_du_toan_xay_dung.md): PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG
-- [Phụ lục III](./templates/phu_luc_iii_phuong_phap_xac_dinh_chi_phi_xay_dung.md): PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG
-- [Phụ lục IV](./templates/phu_luc_iv_phuong_phap_xac_dinh_gia_cong_tac_xay_dung.md): PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CÔNG TÁC XÂY DỰNG VÀ GIÁ NHÓM CÔNG TÁC XÂY DỰNG
-- [Phụ lục V](./templates/phu_luc_v_phuong_phap_xac_dinh_du_toan_chi_phi_khao_sat.md): PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY D
-- [Phụ lục VI](./templates/phu_luc_vi_phuong_phap_xac_dinh_du_toan_chi_phi_tu_van.md): PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ TƯ VẤN
-- [Mẫu số 01](./templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung.md): Công bố giá vật liệu xây dựng (tháng/quý/năm) trên địa bàn tỉnh/thành phố
-- [Mẫu số 02](./templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung.md): Công bố giá nhân công xây dựng năm trên địa bàn tỉnh/thành phố
-- [Mẫu số 03](./templates/phu_luc_vii/mau_03_cong_bo_gia_ca_may_va_thiet_bi_thi_cong.md): Công bố giá ca máy và thiết bị thi công năm trên địa bàn tỉnh/thành phố
+- [Mẫu số 01](./templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung_thang_quy.md): CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
+- [Mẫu số 02](./templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung_nam_tren.md): CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
+- [Mẫu số 03](./templates/phu_luc_vii/mau_03_cong_bo_gia_ca_may_va_thiet_bi_thi_cong.md): Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......
 - [Mẫu số 01](./templates/phu_luc_viii/mau_01_bao_cao_ket_qua_tham_tra_tong_muc_dau_tu.md): Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng
-- *(Xem đầy đủ `16` biểu mẫu tại [templates_catalog.json](./templates/templates_catalog.json))*
+- [Mẫu số 02](./templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md): Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng
+- [Mẫu số 03](./templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md): Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư g…
+- [Mẫu số 05](./templates/phu_luc_viii/mau_05_bao_cao_ket_qua_tham_tra_du_toan_xay_dung.md): Báo cáo kết quả thẩm tra dự toán xây dựng công trình
+- [Mẫu số 07](./templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_xay_dung.md): Báo cáo kết quả thẩm định dự toán xây dựng công trình
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

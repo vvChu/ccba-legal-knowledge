@@ -22,6 +22,10 @@ figures:
   anchor: hinh-d_1
   image_relpath: figures/images/hinh_d_1.png
   has_image: true
+  source_media:
+  - word/media/image30.png
+  source_rids:
+  - rId33
 - figure_id: FIG_TCVN2737_D_2
   tag: D.2
   title: Hình ảnh minh họa địa hình dạng B
@@ -29,6 +33,10 @@ figures:
   anchor: hinh-d_2
   image_relpath: figures/images/hinh_d_2.png
   has_image: true
+  source_media:
+  - word/media/image31.png
+  source_rids:
+  - rId34
 - figure_id: FIG_TCVN2737_D_3
   tag: D.3
   title: Hình ảnh minh họa địa hình dạng C
@@ -36,6 +44,10 @@ figures:
   anchor: hinh-d_3
   image_relpath: figures/images/hinh_d_3.png
   has_image: true
+  source_media:
+  - word/media/image32.png
+  source_rids:
+  - rId35
 - figure_id: FIG_TCVN2737_F_1
   tag: F.1
   title: Các vùng trên tường phẳng, hàng rào và kết cấu tương tự
@@ -57,6 +69,10 @@ figures:
     - Vùng E (mặt hút gió)
     related_tables:
     - F.1
+  source_media:
+  - word/media/image46.png
+  source_rids:
+  - rId49
 - figure_id: FIG_TCVN2737_F_2
   tag: F.2
   title: Bảng quảng cáo
@@ -72,6 +88,10 @@ figures:
     - zg (khoảng hở đáy)
     related_tables:
     - F.2
+  source_media:
+  - word/media/image48.png
+  source_rids:
+  - rId51
 - figure_id: FIG_TCVN2737_F_3
   tag: F.3
   title: Mái bằng
@@ -92,6 +112,12 @@ figures:
     related_tables:
     - F.3a
     - F.3b
+  source_media:
+  - word/media/image49.png
+  - word/media/image50.png
+  source_rids:
+  - rId52
+  - rId53
 - figure_id: FIG_TCVN2737_F_4
   tag: F.4
   title: Mái dốc một phía
@@ -113,6 +139,14 @@ figures:
     related_tables:
     - F.3a
     - F.3b
+  source_media:
+  - word/media/image51.png
+  - word/media/image52.png
+  - word/media/image53.png
+  source_rids:
+  - rId54
+  - rId55
+  - rId56
 - figure_id: FIG_TCVN2737_F_5A
   tag: F.5a
   title: Tường thẳng đứng của nhà có mặt bằng chữ nhật
@@ -135,6 +169,10 @@ figures:
     related_tables:
     - F.4a
     - F.4b
+  source_media:
+  - word/media/image54.png
+  source_rids:
+  - rId57
 - figure_id: FIG_TCVN2737_F_5B
   tag: F.5b
   title: Tường nghiêng của nhà có mặt bằng chữ nhật
@@ -149,6 +187,10 @@ figures:
     related_tables:
     - F.4a
     - F.4b
+  source_media:
+  - word/media/image55.png
+  source_rids:
+  - rId58
 - figure_id: FIG_TCVN2737_F_6
   tag: F.6
   title: Mái dốc hai phía của nhà có mặt bằng chữ nhật
@@ -171,6 +213,14 @@ figures:
     related_tables:
     - F.5a
     - F.5b
+  source_media:
+  - word/media/image56.png
+  - word/media/image57.png
+  - word/media/image58.png
+  source_rids:
+  - rId59
+  - rId60
+  - rId61
 - figure_id: FIG_TCVN2737_F_7
   tag: F.7
   title: Mái dốc bốn phía
@@ -189,6 +239,14 @@ figures:
     related_tables:
     - F.6a
     - F.6b
+  source_media:
+  - word/media/image59.png
+  - word/media/image60.png
+  - word/media/image61.png
+  source_rids:
+  - rId62
+  - rId63
+  - rId64
 - figure_id: FIG_TCVN2737_F_8
   tag: F.8
   title: Phân bố hệ số khí động ce trên bề mặt mái vòm và mái gần giống vòm
@@ -209,6 +267,12 @@ figures:
     related_tables:
     - F.7a
     - F.7b
+  source_media:
+  - word/media/image62.png
+  - word/media/image63.png
+  source_rids:
+  - rId65
+  - rId66
 - figure_id: FIG_TCVN2737_F_9A
   tag: F.9a
   title: Mái chòm cầu
@@ -216,6 +280,12 @@ figures:
   anchor: hinh-f_9a
   image_relpath: figures/images/hinh_f_9a.png
   has_image: true
+  source_media:
+  - word/media/image64.png
+  - word/media/image65.png
+  source_rids:
+  - rId67
+  - rId68
 - figure_id: FIG_TCVN2737_F_9B
   tag: F.9b
   title: Mái nón
@@ -223,6 +293,10 @@ figures:
   anchor: hinh-f_9b
   image_relpath: figures/images/hinh_f_9b.png
   has_image: true
+  source_media:
+  - word/media/image66.png
+  source_rids:
+  - rId69
 - figure_id: FIG_TCVN2737_F_10A
   tag: F.10a
   title: Nhà có cửa trời dọc nhà
@@ -244,6 +318,10 @@ figures:
   anchor: hinh-f_11
   image_relpath: figures/images/hinh_f_11.png
   has_image: true
+  source_media:
+  - word/media/image69.png
+  source_rids:
+  - rId72
 - figure_id: FIG_TCVN2737_F_12
   tag: F.12
   title: Nhà có mái răng cưa
@@ -251,6 +329,10 @@ figures:
   anchor: hinh-f_12
   image_relpath: figures/images/hinh_f_12.png
   has_image: true
+  source_media:
+  - word/media/image70.png
+  source_rids:
+  - rId73
 - figure_id: FIG_TCVN2737_F_13
   tag: F.13
   title: Mặt bằng của nhà có góc lõm
@@ -258,6 +340,10 @@ figures:
   anchor: hinh-f_13
   image_relpath: figures/images/hinh_f_13.png
   has_image: true
+  source_media:
+  - word/media/image71.png
+  source_rids:
+  - rId74
 - figure_id: FIG_TCVN2737_F_14
   tag: F.14
   title: Các hệ số khí động có xét đến áp lực trong
@@ -265,6 +351,12 @@ figures:
   anchor: hinh-f_14
   image_relpath: figures/images/hinh_f_14.png
   has_image: true
+  source_media:
+  - word/media/image72.png
+  - word/media/image73.png
+  source_rids:
+  - rId75
+  - rId76
 - figure_id: FIG_TCVN2737_F_15
   tag: F.15
   title: Các sơ đồ phân bố hệ số ce cho mái che
@@ -272,6 +364,10 @@ figures:
   anchor: hinh-f_15
   image_relpath: figures/images/hinh_f_15.png
   has_image: true
+  source_media:
+  - word/media/image74.png
+  source_rids:
+  - rId77
 - figure_id: FIG_TCVN2737_F_16
   tag: F.16
   title: Khối cầu
@@ -279,6 +375,10 @@ figures:
   anchor: hinh-f_16
   image_relpath: figures/images/hinh_f_16.png
   has_image: true
+  source_media:
+  - word/media/image75.png
+  source_rids:
+  - rId78
 - figure_id: FIG_TCVN2737_F_17
   tag: F.17
   title: Hệ số khí động cản chính diện cx của khối cầu
@@ -286,6 +386,10 @@ figures:
   anchor: hinh-f_17
   image_relpath: figures/images/hinh_f_17.png
   has_image: true
+  source_media:
+  - word/media/image76.png
+  source_rids:
+  - rId79
 - figure_id: FIG_TCVN2737_F_18
   tag: F.18
   title: Hệ số khí động của công trình và các cấu kiện kết cấu có bề mặt trụ tròn
@@ -293,6 +397,10 @@ figures:
   anchor: hinh-f_18
   image_relpath: figures/images/hinh_f_18.png
   has_image: true
+  source_media:
+  - word/media/image79.png
+  source_rids:
+  - rId82
 - figure_id: FIG_TCVN2737_F_19
   tag: F.19
   title: Sự phân bố hệ số cβ trên bề mặt trụ tròn
@@ -300,6 +408,10 @@ figures:
   anchor: hinh-f_19
   image_relpath: figures/images/hinh_f_19.png
   has_image: true
+  source_media:
+  - word/media/image80.png
+  source_rids:
+  - rId83
 - figure_id: FIG_TCVN2737_F_20
   tag: F.20
   title: Hệ số cx∞
@@ -307,6 +419,10 @@ figures:
   anchor: hinh-f_20
   image_relpath: figures/images/hinh_f_20.png
   has_image: true
+  source_media:
+  - word/media/image81.png
+  source_rids:
+  - rId84
 - figure_id: FIG_TCVN2737_F_21
   tag: F.21
   title: Cấu kiện nằm nghiêng
@@ -314,6 +430,10 @@ figures:
   anchor: hinh-f_21
   image_relpath: figures/images/hinh_f_21.png
   has_image: true
+  source_media:
+  - word/media/image82.png
+  source_rids:
+  - rId85
 - figure_id: FIG_TCVN2737_F_22
   tag: F.22
   title: Hệ số khí động cản chính diện cx của công trình hình lăng trụ
@@ -321,6 +441,10 @@ figures:
   anchor: hinh-f_22
   image_relpath: figures/images/hinh_f_22.png
   has_image: true
+  source_media:
+  - word/media/image83.png
+  source_rids:
+  - rId86
 - figure_id: FIG_TCVN2737_F_23
   tag: F.23
   title: Kết cấu rỗng phẳng đứng độc lập
@@ -328,6 +452,10 @@ figures:
   anchor: hinh-f_23
   image_relpath: figures/images/hinh_f_23.png
   has_image: true
+  source_media:
+  - word/media/image86.png
+  source_rids:
+  - rId89
 - figure_id: FIG_TCVN2737_F_24
   tag: F.24
   title: Dãy kết cấu rỗng phẳng song song nhau
@@ -335,6 +463,10 @@ figures:
   anchor: hinh-f_24
   image_relpath: figures/images/hinh_f_24.png
   has_image: true
+  source_media:
+  - word/media/image87.png
+  source_rids:
+  - rId90
 - figure_id: FIG_TCVN2737_F_25
   tag: F.25
   title: Tháp rỗng và giàn không gian
@@ -342,6 +474,10 @@ figures:
   anchor: hinh-f_25
   image_relpath: figures/images/hinh_f_25.png
   has_image: true
+  source_media:
+  - word/media/image88.png
+  source_rids:
+  - rId91
 - figure_id: FIG_TCVN2737_F_26
   tag: F.26
   title: Các thông số để xác định hệ số đặc φ của giàn
@@ -349,6 +485,10 @@ figures:
   anchor: hinh-f_26
   image_relpath: figures/images/hinh_f_26.png
   has_image: true
+  source_media:
+  - word/media/image93.png
+  source_rids:
+  - rId96
 - figure_id: FIG_TCVN2737_F_27
   tag: F.27
   title: Hệ số kλ
@@ -356,6 +496,10 @@ figures:
   anchor: hinh-f_27
   image_relpath: figures/images/hinh_f_27.png
   has_image: true
+  source_media:
+  - word/media/image94.png
+  source_rids:
+  - rId97
 - figure_id: FIG_TCVN2737_G_1
   tag: G.1
   title: Sơ đồ xác định các giá trị L (L1, L2, L3) khi có tường ngăn nằm giữa các
@@ -364,6 +508,12 @@ figures:
   anchor: hinh-g_1
   image_relpath: figures/images/hinh_g_1.png
   has_image: true
+  source_media:
+  - word/media/image100.png
+  - word/media/image99.png
+  source_rids:
+  - rId102
+  - rId103
 - figure_id: FIG_TCVN2737_G_2
   tag: G.2
   title: Sơ đồ tính độ võng của kết cấu vì kèo khi có đường ray của cần trục treo
@@ -371,6 +521,10 @@ figures:
   anchor: hinh-g_2
   image_relpath: figures/images/hinh_g_2.png
   has_image: true
+  source_media:
+  - word/media/image101.png
+  source_rids:
+  - rId104
 - figure_id: FIG_TCVN2737_G_3
   tag: G.3
   title: Sơ đồ độ nghiêng lệch của mảng tường (thuộc phạm vi các tầng) tiếp giáp với
@@ -379,6 +533,10 @@ figures:
   anchor: hinh-g_3
   image_relpath: figures/images/hinh_g_3.png
   has_image: true
+  source_media:
+  - word/media/image104.png
+  source_rids:
+  - rId107
 - figure_id: FIG_TCVN2737_E_1A
   tag: E.1a
   title: Mặt bằng công trình hình chữ U

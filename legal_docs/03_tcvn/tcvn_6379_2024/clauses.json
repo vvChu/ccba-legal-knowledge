@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10356",
@@ -58,6 +60,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -77,6 +80,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -96,6 +100,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -115,6 +120,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -134,6 +140,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -153,6 +160,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -174,6 +182,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -195,6 +204,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -206,7 +216,7 @@
     "title": "5  YÊU CẦU KỸ THUẬT",
     "breadcrumb": "TCVN 6379:2024 > 3.3  Lượng nước đọng lại trong trụ nước (amount of water remaining in the fire hydrant) > 5  YÊU CẦU KỸ THUẬT",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 144,
     "line_end": 145,
     "pdf_page_start": null,
@@ -214,6 +224,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -225,7 +236,7 @@
     "title": "5.1  Trụ nước được chế tạo phù hợp với tiêu chuẩn này.",
     "breadcrumb": "TCVN 6379:2024 > 3.3  Lượng nước đọng lại trong trụ nước (amount of water remaining in the fire hydrant) > 5.1  Trụ nước được chế tạo phù hợp với tiêu chuẩn này.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 148,
     "line_end": 149,
     "pdf_page_start": 3,
@@ -233,6 +244,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -244,7 +256,7 @@
     "title": "5.2  Trụ nước phải chịu được áp suất thử bền bằng 1,5 lần áp suất làm việc. Khi thử theo 6.10, trụ nước không có dấu hiệu nứt gãy hoặc biến dạng có thể nhìn thấy.",
     "breadcrumb": "TCVN 6379:2024 > 5.1  Trụ nước được chế tạo phù hợp với tiêu chuẩn này. > 5.2  Trụ nước phải chịu được áp suất thử bền bằng 1,5 lần áp suất làm việc. Khi thử theo 6.10, trụ n",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 152,
     "line_end": 153,
     "pdf_page_start": 3,
@@ -252,6 +264,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -263,7 +276,7 @@
     "title": "5.3  Sau khi lắp ráp trụ nước phải đảm bảo áp suất thử kín bằng áp suất làm việc. Khi áp suất thử bằng áp suất làm việc, momen xoay để mở và đóng van trụ nước không lớn hơn 150 N·m.",
     "breadcrumb": "TCVN 6379:2024 > 5.2  Trụ nước phải chịu được áp suất thử bền bằng 1,5 lần áp suất làm việc. Khi thử theo 6 > 5.3  Sau khi lắp ráp trụ nước phải đảm bảo áp suất thử kín bằng áp suất làm việc. Khi áp suất thử bằ",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 156,
     "line_end": 157,
     "pdf_page_start": 3,
@@ -271,6 +284,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -282,7 +296,7 @@
     "title": "5.4  Trụ nước phải có bộ phận xả nước đọng tự động khi đóng kín van chính. Lượng nước đọng lại trong trụ nước không được vượt quá giá trị nêu tại Bảng 1.",
     "breadcrumb": "TCVN 6379:2024 > 5.3  Sau khi lắp ráp trụ nước phải đảm bảo áp suất thử kín bằng áp suất làm việc. Khi áp s > 5.4  Trụ nước phải có bộ phận xả nước đọng tự động khi đóng kín van chính. Lượng nước đọng lại trong",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 160,
     "line_end": 161,
     "pdf_page_start": 3,
@@ -292,6 +306,7 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -303,7 +318,7 @@
     "title": "5.5  Lỗ xả nước đọng của trụ nước phải tự động đóng kín khi van chính mở.",
     "breadcrumb": "TCVN 6379:2024 > 5.4  Trụ nước phải có bộ phận xả nước đọng tự động khi đóng kín van chính. Lượng nước đọng > 5.5  Lỗ xả nước đọng của trụ nước phải tự động đóng kín khi van chính mở.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 164,
     "line_end": 165,
     "pdf_page_start": 3,
@@ -311,6 +326,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -322,7 +338,7 @@
     "title": "5.6  Khớp nối của họng chờ trụ nước và khớp nối cột lấy nước phải kín khít khi thử theo 6.11.",
     "breadcrumb": "TCVN 6379:2024 > 5.5  Lỗ xả nước đọng của trụ nước phải tự động đóng kín khi van chính mở. > 5.6  Khớp nối của họng chờ trụ nước và khớp nối cột lấy nước phải kín khít khi thử theo 6.11.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 168,
     "line_end": 169,
     "pdf_page_start": 3,
@@ -330,6 +346,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -341,7 +358,7 @@
     "title": "5.7  Trục van trụ nước phải quay nhẹ nhàng, không bị kẹt khi mở và đóng hoàn toàn.",
     "breadcrumb": "TCVN 6379:2024 > 5.6  Khớp nối của họng chờ trụ nước và khớp nối cột lấy nước phải kín khít khi thử theo 6. > 5.7  Trục van trụ nước phải quay nhẹ nhàng, không bị kẹt khi mở và đóng hoàn toàn.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 172,
     "line_end": 173,
     "pdf_page_start": 3,
@@ -349,6 +366,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -360,7 +378,7 @@
     "title": "5.8  Họng chờ của trụ nổi phải phù hợp với đầu nối loại ĐRT.H-125 đối với họng lớn và đầu nối loại ĐRT.P-80 hoặc đầu nối loại ĐCR-80 đối với họng nhỏ theo TCVN 5739.",
     "breadcrumb": "TCVN 6379:2024 > 5.7  Trục van trụ nước phải quay nhẹ nhàng, không bị kẹt khi mở và đóng hoàn toàn. > 5.8  Họng chờ của trụ nổi phải phù hợp với đầu nối loại ĐRT.H-125 đối với họng lớn và đầu nối loại Đ",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 176,
     "line_end": 177,
     "pdf_page_start": 3,
@@ -368,6 +386,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 5739"
@@ -381,7 +400,7 @@
     "title": "5.9  Ren trục van là ren hình thang theo TCVN 2254.",
     "breadcrumb": "TCVN 6379:2024 > 5.8  Họng chờ của trụ nổi phải phù hợp với đầu nối loại ĐRT.H-125 đối với họng lớn và đầu  > 5.9  Ren trục van là ren hình thang theo TCVN 2254.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 180,
     "line_end": 181,
     "pdf_page_start": 4,
@@ -389,6 +408,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 2254"
@@ -402,7 +422,7 @@
     "title": "5.10  Mối ghép ren giữa các chi tiết là 7H/8g theo TCVN 1917.",
     "breadcrumb": "TCVN 6379:2024 > 5.9  Ren trục van là ren hình thang theo TCVN 2254. > 5.10  Mối ghép ren giữa các chi tiết là 7H/8g theo TCVN 1917.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 184,
     "line_end": 185,
     "pdf_page_start": 4,
@@ -410,6 +430,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 1917"
@@ -423,7 +444,7 @@
     "title": "5.11  Thân và van của trụ nước phải được chế tạo bằng vật liệu kim loại có độ bền kéo không nhỏ hơn 15 kG/mm² và độ bền uốn không nhỏ hơn 32 kG/mm².",
     "breadcrumb": "TCVN 6379:2024 > 5.10  Mối ghép ren giữa các chi tiết là 7H/8g theo TCVN 1917. > 5.11  Thân và van của trụ nước phải được chế tạo bằng vật liệu kim loại có độ bền kéo không nhỏ hơn ",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 188,
     "line_end": 189,
     "pdf_page_start": 4,
@@ -431,6 +452,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -442,7 +464,7 @@
     "title": "5.12  Phần có ren của trục van trụ nước phải được chế tạo bằng thép không gỉ với tính chất cơ lý không thấp hơn thép 30Cr13 theo TCVN 10356.",
     "breadcrumb": "TCVN 6379:2024 > 5.11  Thân và van của trụ nước phải được chế tạo bằng vật liệu kim loại có độ bền kéo khôn > 5.12  Phần có ren của trục van trụ nước phải được chế tạo bằng thép không gỉ với tính chất cơ lý khô",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 192,
     "line_end": 193,
     "pdf_page_start": 4,
@@ -450,6 +472,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10356"
@@ -463,7 +486,7 @@
     "title": "5.13  Phần có ren của khớp nối trụ ngầm phải được chế tạo bằng vật liệu có cơ tính không thấp hơn hợp kim đồng có các thông số chính nêu tại Bảng 2.",
     "breadcrumb": "TCVN 6379:2024 > 5.12  Phần có ren của trục van trụ nước phải được chế tạo bằng thép không gỉ với tính chất > 5.13  Phần có ren của khớp nối trụ ngầm phải được chế tạo bằng vật liệu có cơ tính không thấp hơn hợ",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 196,
     "line_end": 197,
     "pdf_page_start": 4,
@@ -473,6 +496,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -494,6 +518,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -505,7 +530,7 @@
     "title": "5.14  Vòng đệm của van trụ nước phải được chế tạo bằng cao su theo ISO 4633. Cho phép sử dụng các loại vật liệu khác có cơ tính tương đương.",
     "breadcrumb": "TCVN 6379:2024 > 5.13  Phần có ren của khớp nối trụ ngầm phải được chế tạo bằng vật liệu có cơ tính không t > 5.14  Vòng đệm của van trụ nước phải được chế tạo bằng cao su theo ISO 4633. Cho phép sử dụng các lo",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 208,
     "line_end": 209,
     "pdf_page_start": 4,
@@ -513,6 +538,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -524,7 +550,7 @@
     "title": "5.15  Kết cấu và cách cố định trục van của trụ nước phải bảo đảm độ chắc chắn và độ tin cậy của khớp nối, không để xảy ra khả năng khớp nối bị xoay khi mở khóa cột lấy nước chữa cháy.",
     "breadcrumb": "TCVN 6379:2024 > 5.14  Vòng đệm của van trụ nước phải được chế tạo bằng cao su theo ISO 4633. Cho phép sử d > 5.15  Kết cấu và cách cố định trục van của trụ nước phải bảo đảm độ chắc chắn và độ tin cậy của khớp",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 212,
     "line_end": 213,
     "pdf_page_start": 4,
@@ -532,6 +558,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -543,7 +570,7 @@
     "title": "5.16  Phần nối với trục van của van trụ nước phải được chế tạo bằng vật liệu có cơ tính không thấp hơn hợp kim đồng có các thông số chính nêu tại Bảng 2.",
     "breadcrumb": "TCVN 6379:2024 > 5.15  Kết cấu và cách cố định trục van của trụ nước phải bảo đảm độ chắc chắn và độ tin cậ > 5.16  Phần nối với trục van của van trụ nước phải được chế tạo bằng vật liệu có cơ tính không thấp h",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 216,
     "line_end": 217,
     "pdf_page_start": 4,
@@ -553,6 +580,7 @@
         "bang_02"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -564,7 +592,7 @@
     "title": "5.17  Lớp sơn bên ngoài bề mặt ngoài trụ nước không được bong tróc và phải đạt được Loại 0 theo TCVN 2097 khi thử theo 6.9. Toàn bộ nắp bảo vệ của trụ nổi phải sơn phản quang màu da cam hoặc màu vàng.",
     "breadcrumb": "TCVN 6379:2024 > 5.16  Phần nối với trục van của van trụ nước phải được chế tạo bằng vật liệu có cơ tính kh > 5.17  Lớp sơn bên ngoài bề mặt ngoài trụ nước không được bong tróc và phải đạt được Loại 0 theo TCVN",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 220,
     "line_end": 221,
     "pdf_page_start": 4,
@@ -572,6 +600,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 2097"
@@ -585,7 +614,7 @@
     "title": "5.18  Phần hình vuông của trục van để nối trụ ngầm với cột lấy nước chữa cháy có kích thước (22x22) ± 0,5 mm. Bề mặt phần hình vuông có độ cứng (26 — 38) HRC.",
     "breadcrumb": "TCVN 6379:2024 > 5.17  Lớp sơn bên ngoài bề mặt ngoài trụ nước không được bong tróc và phải đạt được Loại 0 > 5.18  Phần hình vuông của trục van để nối trụ ngầm với cột lấy nước chữa cháy có kích thước (22x22) ",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 224,
     "line_end": 225,
     "pdf_page_start": 4,
@@ -593,6 +622,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -604,7 +634,7 @@
     "title": "5.19  Nắp đậy trụ ngầm phải là kiểu lật, không gây cản trở khi lắp cột lấy nước. Nắp đậy của họng nước và trục van của trụ nổi phải được mở bằng chìa khóa chuyên dùng 5 cạnh Z22.",
     "breadcrumb": "TCVN 6379:2024 > 5.18  Phần hình vuông của trục van để nối trụ ngầm với cột lấy nước chữa cháy có kích thướ > 5.19  Nắp đậy trụ ngầm phải là kiểu lật, không gây cản trở khi lắp cột lấy nước. Nắp đậy của họng nư",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 228,
     "line_end": 229,
     "pdf_page_start": 4,
@@ -612,6 +642,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -623,7 +654,7 @@
     "title": "6  PHƯƠNG PHÁP THỬ",
     "breadcrumb": "TCVN 6379:2024 > 5.19  Nắp đậy trụ ngầm phải là kiểu lật, không gây cản trở khi lắp cột lấy nước. Nắp đậy c > 6  PHƯƠNG PHÁP THỬ",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 232,
     "line_end": 233,
     "pdf_page_start": null,
@@ -631,6 +662,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -642,7 +674,7 @@
     "title": "6.1  Điều kiện thử nghiệm: Nhiệt độ thử (23 ± 5) °C.",
     "breadcrumb": "TCVN 6379:2024 > 5.19  Nắp đậy trụ ngầm phải là kiểu lật, không gây cản trở khi lắp cột lấy nước. Nắp đậy c > 6.1  Điều kiện thử nghiệm: Nhiệt độ thử (23 ± 5) °C.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 236,
     "line_end": 237,
     "pdf_page_start": 4,
@@ -650,6 +682,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -661,7 +694,7 @@
     "title": "6.2  Đo áp suất bằng áp kế có cấp chính xác không thấp hơn 1,5. Trong các thử nghiệm, chọn áp kế sao cho giá trị áp suất thử nằm trong khoảng từ 1/3 đến 2/3 phạm vi đo của áp kế.",
     "breadcrumb": "TCVN 6379:2024 > 6.1  Điều kiện thử nghiệm: Nhiệt độ thử (23 ± 5) °C. > 6.2  Đo áp suất bằng áp kế có cấp chính xác không thấp hơn 1,5. Trong các thử nghiệm, chọn áp kế sao",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 240,
     "line_end": 241,
     "pdf_page_start": 5,
@@ -669,6 +702,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -680,7 +714,7 @@
     "title": "6.3  Kiểm tra kích thước hình học bằng thước cặp cơ khí hoặc thước đo chuyên dùng có sai số đo không quá 0,1 mm.",
     "breadcrumb": "TCVN 6379:2024 > 6.2  Đo áp suất bằng áp kế có cấp chính xác không thấp hơn 1,5. Trong các thử nghiệm, chọn > 6.3  Kiểm tra kích thước hình học bằng thước cặp cơ khí hoặc thước đo chuyên dùng có sai số đo không",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 244,
     "line_end": 245,
     "pdf_page_start": 5,
@@ -688,6 +722,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -699,7 +734,7 @@
     "title": "6.4  Kiểm tra ren trục van theo TCVN 2254.",
     "breadcrumb": "TCVN 6379:2024 > 6.3  Kiểm tra kích thước hình học bằng thước cặp cơ khí hoặc thước đo chuyên dùng có sai s > 6.4  Kiểm tra ren trục van theo TCVN 2254.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 248,
     "line_end": 249,
     "pdf_page_start": 5,
@@ -707,6 +742,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 2254"
@@ -720,7 +756,7 @@
     "title": "6.5  Kiểm tra chất lượng bề mặt và lớp phủ bằng mắt thường.",
     "breadcrumb": "TCVN 6379:2024 > 6.4  Kiểm tra ren trục van theo TCVN 2254. > 6.5  Kiểm tra chất lượng bề mặt và lớp phủ bằng mắt thường.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 252,
     "line_end": 253,
     "pdf_page_start": 5,
@@ -728,6 +764,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -739,7 +776,7 @@
     "title": "6.6  Kiểm tra cơ tính của vật liệu kim loại bằng các mẫu thử chuẩn theo quy định hiện hành.",
     "breadcrumb": "TCVN 6379:2024 > 6.5  Kiểm tra chất lượng bề mặt và lớp phủ bằng mắt thường. > 6.6  Kiểm tra cơ tính của vật liệu kim loại bằng các mẫu thử chuẩn theo quy định hiện hành.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 256,
     "line_end": 257,
     "pdf_page_start": 5,
@@ -747,6 +784,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -758,7 +796,7 @@
     "title": "6.7  Kiểm tra momen xoay mở và đóng van bằng chìa vặn lực chuyên dụng.",
     "breadcrumb": "TCVN 6379:2024 > 6.6  Kiểm tra cơ tính của vật liệu kim loại bằng các mẫu thử chuẩn theo quy định hiện hành > 6.7  Kiểm tra momen xoay mở và đóng van bằng chìa vặn lực chuyên dụng.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 260,
     "line_end": 261,
     "pdf_page_start": 5,
@@ -766,6 +804,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -777,7 +816,7 @@
     "title": "6.8  Kiểm tra lượng nước đọng bằng ống đong đo thể tích tiêu chuẩn.",
     "breadcrumb": "TCVN 6379:2024 > 6.7  Kiểm tra momen xoay mở và đóng van bằng chìa vặn lực chuyên dụng. > 6.8  Kiểm tra lượng nước đọng bằng ống đong đo thể tích tiêu chuẩn.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 264,
     "line_end": 265,
     "pdf_page_start": 5,
@@ -785,6 +824,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -796,7 +836,7 @@
     "title": "6.9  Thử độ bám dính của màng sơn theo TCVN 2097.",
     "breadcrumb": "TCVN 6379:2024 > 6.8  Kiểm tra lượng nước đọng bằng ống đong đo thể tích tiêu chuẩn. > 6.9  Thử độ bám dính của màng sơn theo TCVN 2097.",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 268,
     "line_end": 269,
     "pdf_page_start": 5,
@@ -804,6 +844,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 2097"
@@ -817,7 +858,7 @@
     "title": "6.10  Thử độ bền thủy lực của trụ nước dưới áp suất thử bằng 1,5 lần áp suất làm việc trong thời gian không ít hơn 2 min.",
     "breadcrumb": "TCVN 6379:2024 > 6.9  Thử độ bám dính của màng sơn theo TCVN 2097. > 6.10  Thử độ bền thủy lực của trụ nước dưới áp suất thử bằng 1,5 lần áp suất làm việc trong thời gia",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 272,
     "line_end": 273,
     "pdf_page_start": 5,
@@ -825,6 +866,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -836,7 +878,7 @@
     "title": "6.11  Thử độ kín khít của van và các khớp nối dưới áp suất làm việc trong thời gian không ít hơn 2 min.",
     "breadcrumb": "TCVN 6379:2024 > 6.10  Thử độ bền thủy lực của trụ nước dưới áp suất thử bằng 1,5 lần áp suất làm việc tron > 6.11  Thử độ kín khít của van và các khớp nối dưới áp suất làm việc trong thời gian không ít hơn 2 m",
     "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 276,
     "line_end": 277,
     "pdf_page_start": 5,
@@ -844,6 +886,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -863,6 +906,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -882,6 +926,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -901,6 +946,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -920,6 +966,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -939,6 +986,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -958,6 +1006,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -977,6 +1026,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -996,6 +1046,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1015,6 +1066,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1034,6 +1086,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1053,6 +1106,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_c_cot_lay_nuoc_chua_chay"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1072,6 +1128,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1091,6 +1148,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_d_ho_tru_nuoc_chua_chay_ngam"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1110,6 +1170,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN-06-2022-BXD",

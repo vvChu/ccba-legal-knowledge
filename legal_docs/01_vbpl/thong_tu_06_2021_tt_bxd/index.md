@@ -15,10 +15,9 @@
 
 - [Toàn văn Quy phạm](./thong_tu_06_2021_tt_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `39` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `39` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `21` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `21` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `6` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `3` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `3` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -32,18 +31,12 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`6` bảng)
 
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 1.1 Phân cấp công trình sử dụng cho mục đích dân dụng (công trình dân dụng)
+- [`bang_01_2`](./tables/csv/bang_01_2.csv): Bảng 1.2 Phân cấp công trình sử dụng cho mục đích sản xuất công nghiệp (công trình công nghiệp)
+- [`bang_01_3`](./tables/csv/bang_01_3.csv): Bảng 1.3 Phân cấp công trình cung cấp cơ sở, tiện ích hạ tầng kỹ thuật (công trình hạ tầng kỹ t…
+- [`bang_01_4`](./tables/csv/bang_01_4.csv): Bảng 1.4 Phân cấp công trình phục vụ giao thông vận tải (công trình giao thông)
+- [`bang_01_5`](./tables/csv/bang_01_5.csv): Bảng 1.5 Phân cấp công trình phục vụ nông nghiệp và phát triển nông thôn (công trình nông nghiệ…
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 2. Phân cấp công trình xây dựng theo quy mô kết cấu
-- [`bang_1_1`](./tables/csv/bang_1_1.csv): Bảng 1.1 Phân cấp công trình sử dụng cho mục đích dân dụng (công trình dân dụng)
-- [`bang_1_2`](./tables/csv/bang_1_2.csv): Bảng 1.2 Phân cấp công trình sử dụng cho mục đích sản xuất công nghiệp (công trình công nghiệp)
-- [`bang_1_3`](./tables/csv/bang_1_3.csv): Bảng 1.3 Phân cấp công trình cung cấp cơ sở, tiện ích hạ tầng kỹ thuật (công trình hạ tầng kỹ t
-- [`bang_1_4`](./tables/csv/bang_1_4.csv): Bảng 1.4 Phân cấp công trình phục vụ giao thông vận tải (công trình giao thông)
-- [`bang_1_5`](./tables/csv/bang_1_5.csv): Bảng 1.5 Phân cấp công trình phục vụ nông nghiệp và phát triển nông thôn (công trình nông nghiệ
-
-## 4. Biểu Mẫu Hành Chính (`3` mẫu)
-
-- [phu_luc_i](./templates/phu_luc_i.md): PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT
-- [phu_luc_ii](./templates/phu_luc_ii.md): PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU
-- [phu_luc_iii](./templates/phu_luc_iii.md): VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

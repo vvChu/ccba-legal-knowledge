@@ -44,14 +44,9 @@
       "$t_{ef.min}$mm": "240",
       "($h_{ef}$/$t_{ef}$)​$_{max}$": "15",
       "(L/h)$_{min}$​": "không hạn chế"
-    },
-    {
-      "_row_id": 6,
-      "Loại khối xây": "**Các ký hiệu trong bảng:\n$t_{ef}$  là chiều dày hữu hiệu của tường (xem EN 1996-1-1: 2005);\n$h_{ef}$  là chiều cao hữu hiệu của tường (xem EN 1996-1-1: 2005);\nh  là chiều cao thông thủy lớn nhất của các lỗ mở liền kề với tường;\nL  là chiều dài tường**",
-      "$t_{ef.min}$mm": "",
-      "($h_{ef}$/$t_{ef}$)​$_{max}$": "",
-      "(L/h)$_{min}$​": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Các ký hiệu trong bảng:\n$t_{ef}$  là chiều dày hữu hiệu của tường (xem EN 1996-1-1: 2005);\n$h_{ef}$  là chiều cao hữu hiệu của tường (xem EN 1996-1-1: 2005);\nh  là chiều cao thông thủy lớn nhất của các lỗ mở liền kề với tường;\nL  là chiều dài tường"
+  ]
 }

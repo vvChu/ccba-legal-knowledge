@@ -16,7 +16,9 @@ WORKTREE_ROOT = Path(__file__).resolve().parents[2]
 
 def _load_validator_module() -> Any:
     script_path = WORKTREE_ROOT / "scripts" / "validate_legal_spoke.py"
-    spec = importlib.util.spec_from_file_location("_seam2_validate_legal_spoke", script_path)
+    spec = importlib.util.spec_from_file_location(
+        "_seam2_validate_legal_spoke", script_path
+    )
     assert spec is not None and spec.loader is not None
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
@@ -124,8 +126,7 @@ def test_gate_8_uncollapsed_list_detects_uppercase_suffixed_and_nfd_articles(
         "Điều 16a. Bổ sung\n\n"
         "- Mục 3\n"
         "Điều 16đ. Chuyển tiếp\n\n"
-        "- Mục 4\n"
-        + unicodedata.normalize("NFD", "Điều 17. Kết thúc\n")
+        "- Mục 4\n" + unicodedata.normalize("NFD", "Điều 17. Kết thúc\n")
     )
     md_file.write_text(content, encoding="utf-8")
 
@@ -208,7 +209,9 @@ def test_gate_12_accepts_json_figure_card_without_missing_md_file_error(
 
     (images_dir / "hinh_1.png").write_bytes(b"\x89PNG\r\n\x1a\nfake")
     (cards_dir / "fig_1_chart.json").write_text(
-        json.dumps({"id": "1", "title": "Hình 1", "image": "figures/images/hinh_1.png"}),
+        json.dumps(
+            {"id": "1", "title": "Hình 1", "image": "figures/images/hinh_1.png"}
+        ),
         encoding="utf-8",
     )
     (bundle_dir / "figures" / "figures_catalog.yaml").write_text(
@@ -416,7 +419,9 @@ def test_gate_10_non_ascii_hub_adr_filename_and_nested_fence_session_learnings(
     assert v10b.errors == []
 
 
-def test_gate_12_null_figures_and_inner_hinh_substring_card_slug(tmp_path: Path) -> None:
+def test_gate_12_null_figures_and_inner_hinh_substring_card_slug(
+    tmp_path: Path,
+) -> None:
     """Seam 2 adversarial: figures: null must not error; hinh_mo_hinh_1.md must use removeprefix, not replace."""
     mod = _load_validator_module()
     bundle_null = tmp_path / "legal_docs" / "02_qcvn" / "qcvn_null_figs"
@@ -473,6 +478,7 @@ def test_gate_14_and_15_katex_intervals_linebreak_braces_quoted_git_and_non_asci
     )
 
     validator = mod.LegalSpokeValidator(repo_root)
+
     # Verify quoted git status path parsing
     class _FakeProc:
         stdout = ' M "legal_docs/02_qcvn/qcvn_math/file with spaces.md"\n'
@@ -526,7 +532,9 @@ def test_gate_4_and_6_handle_mixed_bold_italic_emphasis(tmp_path: Path) -> None:
     assert any("Annex Leakage Error" in e for e in v6.errors)
 
 
-def test_gate_3_and_9_scope_target_bundle_relative_to_legal_docs(tmp_path: Path) -> None:
+def test_gate_3_and_9_scope_target_bundle_relative_to_legal_docs(
+    tmp_path: Path,
+) -> None:
     """Seam 2 adversarial: Ancestor dir matching target_bundle must not widen Gate 3 or Gate 9 scope."""
     mod = _load_validator_module()
     repo_root = tmp_path / "my_target" / "repo"
@@ -610,7 +618,9 @@ def test_okf_v25_subgates_13_5_8_4_and_5_5(tmp_path: Path) -> None:
     assert any("PDF SHA-256 Split-Brain Error" in e for e in v.errors)
     assert any("Template Filename Error" in e for e in v.errors)
     assert any("Template Catalog Error" in e for e in v.errors)
-    assert any("Legacy list-schema 'tables_catalog.json' prohibited" in e for e in v.errors)
+    assert any(
+        "Legacy list-schema 'tables_catalog.json' prohibited" in e for e in v.errors
+    )
     assert any("Table Cell Triplication Error" in e for e in v.errors)
 
     # 3. Registry vs Frontmatter Split-Brain (even when metadata.yaml lacks pdf_sha256),
@@ -677,14 +687,343 @@ def test_okf_v25_subgates_13_5_8_4_and_5_5(tmp_path: Path) -> None:
     )
     (bundle3 / "index.md").write_text("# Bản đồ không có dòng SHA\n", encoding="utf-8")
 
-    v3 = mod.LegalSpokeValidator(tmp_path, target_bundle="doc_empty_reg_sha", no_cache=True)
+    v3 = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="doc_empty_reg_sha", no_cache=True
+    )
     v3.validate_okf_bundles()
     v3.validate_pdf_metadata_and_ast_enrichment()
     split_errs = [e for e in v3.errors if "PDF SHA-256 Split-Brain Error" in e]
     assert len(split_errs) >= 2
-    assert any("legal_registry.yaml" in e and "<missing_pdf_anchor>" in e and "<missing_sha_line>" in e for e in split_errs)
+    assert any(
+        "legal_registry.yaml" in e
+        and "<missing_pdf_anchor>" in e
+        and "<missing_sha_line>" in e
+        for e in split_errs
+    )
 
 
+def test_v25_visual_fidelity_subgates_detect_all_5_classes_and_ignore_code_fences(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """OKF v2.5 Sub-Gates 2.4, 8.5, 13.6, 14.4, 14.5 must run deterministically offline and respect code fences/exemptions."""
+    monkeypatch.setenv("AI_SKIP_VISION", "1")
+    mod = _load_validator_module()
+    assert mod.ENFORCE_V25_VISUAL_GATES_DEFAULT is True
+
+    # 1. Dirty TCVN bundle triggering Sub-Gates 2.4, 8.5, 13.6, 14.4, 14.5 while ignoring fenced/inline code
+    b_dirty = tmp_path / "legal_docs" / "03_tcvn" / "tcvn_dirty"
+    (b_dirty / "tables" / "csv").mkdir(parents=True)
+    (b_dirty / "figures").mkdir(parents=True)
+    (b_dirty / "figures" / "figures_catalog.yaml").write_text(
+        "schema_version: '2.5'\nfigures:\n  - figure_id: FIG_1\n    source_rids: ['rId659']\n",
+        encoding="utf-8",
+    )
+    (b_dirty / "tables" / "tables_catalog.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "tables": [
+                    {"file_stem": "bang_soft", "keep_soft_br_rows": [0]},
+                    {"file_stem": "bang_stacked"},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    stacked_csv = (
+        "fu,fc,fcd\n360<br>365<br>370,343/327<br>348/332<br>352/336,9/9<br>9/9<br>9/9\n"
+    )
+    (b_dirty / "tables" / "csv" / "bang_soft.csv").write_text(
+        stacked_csv, encoding="utf-8-sig"
+    )
+    (b_dirty / "tables" / "csv" / "bang_stacked.csv").write_text(
+        stacked_csv, encoding="utf-8-sig"
+    )
+
+    (b_dirty / "tcvn_dirty.md").write_text(
+        "# TCVN Test\n\n"
+        "- [PDF gốc](./sources/tcvn_dirty.pdf)\n"
+        "- [Link hỏng](./tables/missing.csv)\n"
+        "![Ảnh hỏng](./figures/images/missing.png)\n"
+        "![Base64](data:image/png;base64,iVBORw0KGgo=)\n\n"
+        "```markdown\n$$`not_real_math_inside_fence`$$\n`$\\ddot{\\sigma}$ là ứng suất pháp tương đối`\n```\n\n"
+        "Inline code `` `$\\ddot{\\sigma}$ là ứng suất pháp tương đối` `` is ignored.\n\n"
+        "<!-- DIAGRAM: word/media/image9.png -->\n\n"
+        "$$`real_backtick_in_math`$$\n\n"
+        "$$\\dots \\qquad (1)$$\n\n"
+        '$$\\bar{\\sigma}$$\n<!-- formula_id: "F_TCVN_DIRTY_RID659" -->\n\n'
+        "$\\ddot{\\sigma} = c_f f_r$ là ứng suất pháp tương đối\n\n"
+        "$$x = 1 + y\n",
+        encoding="utf-8",
+    )
+
+    v_dirty = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="tcvn_dirty", no_cache=True
+    )
+    v_dirty.validate_v25_visual_fidelity_subgates()
+    errs = "\n".join(v_dirty.errors)
+    assert "Sub-Gate 2.4 Broken Link" in errs and "sources/tcvn_dirty.pdf" not in errs
+    assert "Sub-Gate 2.4 Broken Image" in errs
+    assert "Sub-Gate 8.5 Inline Base64" in errs
+    assert "Sub-Gate 14.4 Raw Diagram Comment" in errs
+    assert (
+        "Sub-Gate 14.4 Backtick in Math" in errs
+        and "not_real_math_inside_fence" not in errs
+    )
+    assert "Sub-Gate 14.4 Unclosed Display Math" in errs
+    assert "Sub-Gate 14.4 Orphan Dots Equation" in errs
+    assert "Sub-Gate 14.5 Figure-Formula Collision" in errs
+    assert errs.count("Sub-Gate 14.5 Suspect Inline OCR") == 1
+    assert "Sub-Gate 13.6 Unexpanded Stacked CSV" in errs
+    assert "bang_stacked.csv" in errs and "bang_soft.csv" not in errs
+
+    # Verify --no-strict-visual-gates (enforce_v25_visual_gates=False) routes to visual_telemetry instead of errors
+    v_warn = mod.LegalSpokeValidator(
+        tmp_path,
+        target_bundle="tcvn_dirty",
+        no_cache=True,
+        enforce_v25_visual_gates=False,
+    )
+    v_warn.validate_v25_visual_fidelity_subgates()
+    assert not v_warn.errors and len(v_warn.visual_telemetry) >= 8
 
 
+def test_wave2_subgates_dual_backtick_cot_decoded_json_2up_1tok_and_dual_pdf(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Wave 2: catch dual-backtick `$` CoT across table cells, decoded JSON CoT, 2-up/1-to-K CSVs, and DOCX-only docx_vector_rendered."""
+    monkeypatch.setenv("AI_SKIP_VISION", "1")
+    mod = _load_validator_module()
 
+    b_w2 = tmp_path / "legal_docs" / "03_tcvn" / "tcvn_w2"
+    (b_w2 / "sources").mkdir(parents=True)
+    (b_w2 / "tables" / "csv").mkdir(parents=True)
+    (b_w2 / "tables" / "json").mkdir(parents=True)
+    (b_w2 / "sources" / "tcvn_w2.pdf").write_bytes(b"%PDF-1.4\n")
+    (b_w2 / "sources" / "tcvn_w2.docx").write_bytes(b"PK\x03\x04")
+    (b_w2 / "metadata.yaml").write_text(
+        "document_number: TCVN W2\npdf_origin: docx_vector_rendered\n",
+        encoding="utf-8",
+    )
+
+    # Sub-Gate 5.2 must emit ZERO warnings when raw_scan_pdf is undeclared and DOCX source exists,
+    # and MUST emit Dual-PDF Warning when BOTH raw_scan_pdf and DOCX source are missing
+    v_pdf = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_w2", no_cache=True)
+    v_pdf._validate_dual_pdf_archive_invariant()
+    assert v_pdf.errors == [] and v_pdf.warnings == []
+
+    (b_w2 / "sources" / "tcvn_w2.docx").unlink()
+    v_pdf_missing = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="tcvn_w2", no_cache=True
+    )
+    v_pdf_missing._validate_dual_pdf_archive_invariant()
+    assert any(
+        "missing both raw scan and DOCX source" in w for w in v_pdf_missing.warnings
+    )
+    (b_w2 / "sources" / "tcvn_w2.docx").write_bytes(b"PK\x03\x04")
+
+    # Dual backticks across two GFM cells + pure multiline inline `$` + banned diagram placeholder
+    (b_w2 / "tcvn_w2.md").write_text(
+        "| $` delimiters as requested.$ | $0,75 + 0,02 ` as requested.$ |\n\n"
+        "Multiline: $x + y\n= z$ end.\n\n"
+        "*(Hình vẽ kỹ thuật — xem PDF gốc)*\n",
+        encoding="utf-8",
+    )
+    # Decoded JSON CoT + 2-up parallel CSV + 1-to-K CSV with row 0 exempted via keep_soft_br_rows
+    (b_w2 / "tables" / "tables_catalog.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "tables": [
+                    {
+                        "file_stem": "bang_1tok",
+                        "headers": ["Độ mảnh $` final string is `$"],
+                        "keep_soft_br_rows": [0],
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (b_w2 / "tables" / "json" / "bang_1tok.json").write_text(
+        json.dumps({"rows": [{"_row_id": 1, "col": "$as requested.$"}]}),
+        encoding="utf-8",
+    )
+    (b_w2 / "tables" / "csv" / "bang_2up.csv").write_text(
+        'λ,a,λ,a\n"0,4<br>0,6<br>0,8","1,0<br>0,9<br>0,8","4,6<br>4,8","0,3<br>0,2"\n'
+        '"0,4<br>0,6<br>0,8","1,0<br>0,9<br>0,8","5,8<br>6,0","0,1<br>0,05"\n',
+        encoding="utf-8-sig",
+    )
+    (b_w2 / "tables" / "csv" / "bang_1tok.csv").write_text(
+        "δ,m,η1,η2\n"
+        '"soft","a<br>b<br>c<br>d","prose one<br>prose two<br>prose three<br>prose four","1<br>2<br>3<br>4"\n'
+        '"δ=-1","1<br>2<br>3<br>4","0,10<br>0,15<br>0,20<br>0,25","0,30<br>0,35<br>0,40<br>0,45"\n',
+        encoding="utf-8-sig",
+    )
+
+    v_w2 = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_w2", no_cache=True)
+    v_w2.validate_v25_visual_fidelity_subgates()
+    errs = "\n".join(v_w2.errors)
+    assert (
+        errs.count("Sub-Gate 14.4 Backtick in Math") == 3
+    )  # 2 in MD + 1 in catalog JSON
+    assert "tables_catalog.json" in errs
+    assert "Sub-Gate 14.4 Multiline Inline Math" in errs
+    assert "bang_1tok.json" in errs and "Sub-Gate 14.4 LLM Chatter in Math" in errs
+    assert "Sub-Gate 14.4 Diagram Placeholder" in errs
+    assert "Sub-Gate 13.6 Unfolded 2-Up Parallel CSV" in errs
+    assert "bang_1tok.csv" in errs and "Sub-Gate 13.6 Unexpanded Stacked CSV" in errs
+
+    # Wave 2.1: ellipsis placeholder math, sprinkler few-shot leak, raw [Sơ đồ: ...] in MD, and recursive HTML math AST
+    (b_w2 / "annexes").mkdir(exist_ok=True)
+    (b_w2 / "annexes" / "phu_luc_d.md").write_text(
+        "$$...$$\n\n"
+        "$$q_1 = 10 \\cdot K \\cdot \\sqrt{P} \\tag{1}$$\n\n"
+        "| 1 | [Sơ đồ: ../figures/images/tbl_f_1_abc.png] |\n| :--- | :--- |\n\n"
+        "| \u0430) Nút chữ K | b) Nút chữ Y |\n| :--- | :--- |\n\n"
+        '<a id="hinh-i_2"></a>\n<p align="center"><strong>Hình I.2 — Nút</strong></p>\n',
+        encoding="utf-8",
+    )
+    v_w2b = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_w2", no_cache=True)
+    v_w2b.validate_v25_visual_fidelity_subgates()
+    errs_b = "\n".join(v_w2b.errors)
+    assert errs_b.count("Sub-Gate 14.4 Placeholder or Few-Shot Leak") >= 2
+    assert "Sub-Gate 14.4 Raw CSV Diagram Marker" in errs_b
+    assert "Sub-Gate 8.5 Ghost Figure Layout Table" in errs_b
+
+    # Decoded JSON/CSV leaf checks: valid canonical [Sơ đồ: figures/images/<existing>] passes, malformed/missing or \arcsin(\dots) fails
+    (b_w2 / "figures" / "images").mkdir(parents=True, exist_ok=True)
+    (b_w2 / "figures" / "images" / "tbl_ok_01.png").write_bytes(b"\x89PNG\r\n")
+    (b_w2 / "tables" / "json" / "bang_leaf.json").write_text(
+        json.dumps(
+            {
+                "headers": ["A", "B"],
+                "rows": [
+                    {
+                        "_row_id": 1,
+                        "A": "[Sơ đồ: figures/images/tbl_ok_01.png]",
+                        "B": "[Sơ đồ: ../figures/images/tbl_missing.png]",
+                    },
+                    {"_row_id": 2, "A": "$\\arcsin(\\dots)$", "B": "1"},
+                ],
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+    v_w2c = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_w2", no_cache=True)
+    v_w2c.validate_v25_visual_fidelity_subgates()
+    errs_c = "\n".join(v_w2c.errors)
+    assert "tbl_ok_01.png" not in errs_c
+    assert (
+        "bang_leaf.json" in errs_c
+        and "Sub-Gate 14.4 Invalid CSV/JSON Diagram Marker" in errs_c
+    )
+    assert (
+        "bang_leaf.json:L1" in errs_c
+        and "Sub-Gate 14.4 Placeholder or Few-Shot Leak" in errs_c
+    )
+
+    # Verify offline recursive balanced-brace HTML math renderer handles nested \frac with {1}/{2} and {,}
+    spec = importlib.util.spec_from_file_location(
+        "render_bundle_visual_diff",
+        Path(__file__).resolve().parents[2]
+        / ".md"
+        / "tools"
+        / "render_bundle_visual_diff.py",
+    )
+    assert spec and spec.loader
+    vdiff_mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(vdiff_mod)
+
+    html_d1 = vdiff_mod._format_offline_math_html(
+        r"c_{\max} = \frac{2}{1 + \delta B + \sqrt{(1 - \delta B)^2 + \frac{16}{\mu}\left(\alpha - \frac{e_x}{h}\right)^2}}"
+    )
+    assert "\\frac" not in html_d1 and html_d1.count('class="m-frac"') == 3
+    html_d6 = vdiff_mod._format_offline_math_html(
+        r"\frac{\eta_{1}\left(3\eta_{1}+2\right)}{\left(6\eta_{1}+\eta_{1}\right)^{2}}"
+    )
+    assert "\\frac" not in html_d6 and 'class="m-frac"' in html_d6
+    html_comma = vdiff_mod._format_offline_math_html(
+        r"\delta = -1{,}0; \quad \mu = 0{,}156"
+    )
+    assert "{,}" not in html_comma and "-1,0" in html_comma and "0,156" in html_comma
+    # Bounded recursion ceiling (40 nested \frac levels must degrade gracefully without RecursionError)
+    deep_ltx = "x"
+    for _ in range(40):
+        deep_ltx = f"\\frac{{1}}{{{deep_ltx}}}"
+    html_deep = vdiff_mod._format_offline_math_html(deep_ltx)
+    assert 'class="m-frac"' in html_deep and 'class="m-txt"' in html_deep
+
+    # Wave 2.3/2.4: Sub-Gate 14.5b detects >520-char plain-text CHÚ DẪN, bullet-then-fake-heading,
+    # and synthetic ### Bảng Phụ lục under **CHÚ DẪN:** above <a id="hinh-...">.
+    long_legend = "\n\n".join(
+        f"- {idx} Chú dẫn chi tiết thành phần kết cấu thép số {idx} có chiều dài vượt ngưỡng 520 ký tự"
+        for idx in range(1, 10)
+    )
+    assert len(long_legend) > 560
+    (b_w2 / "annexes" / "phu_luc_i.md").write_text(
+        '<a id="hinh-i_9_ok"></a>\n\n<p align="center">\n\n![Hình I.9](../figures/images/tbl_ok_01.png)\n\n</p>\n\n'
+        "**CHÚ DẪN:**\n\nA Mũi\n\nB Điểm bên\n\n"
+        '<p align="center"><strong>Hình I.9 — Sơ đồ chuẩn</strong></p>\n\n'
+        '<a id="hinh-i_10_ok"></a>\n\n<p align="center">\n\n![Hình I.10](../figures/images/tbl_ok_01.png)\n\n</p>\n\n'
+        '<p align="center"><strong>Hình I.10 — Đồ thị tiếp theo</strong></p>\n\n'
+        f"**CHÚ DẪN:**\n\n{long_legend}\n\n"
+        '<a id="hinh-i_9_bad"></a>\n\n<p align="center">\n\n![Hình I.9](../figures/images/tbl_ok_01.png)\n\n</p>\n\n'
+        '<p align="center"><strong>Hình I.9 — Sơ đồ lỗi</strong></p>\n\n'
+        '**CHÚ DẪN:**\n\n- 1 Dòng chú dẫn đầu tiên\n\n<a id="phu-luc-i-muc-2"></a>\n## 2 THANH BỤNG\n\n'
+        '<a id="hinh-i_14_bad"></a>\n\n<p align="center">\n\n![Hình I.14](../figures/images/tbl_ok_01.png)\n\n</p>\n\n'
+        '<p align="center"><strong>Hình I.14 — Nút giao lỗi</strong></p>\n\n'
+        '**CHÚ DẪN:**\n\n<a id="bang-bang-phu-luc-a-2"></a>\n### Bảng Phụ lục A (Phần 2)\n\n'
+        "| A | Mặt đường chữa cháy |\n| :--- | :--- |\n\n"
+        '<a id="hinh-a_2_bad"></a>\n\n<p align="center">\n\n![Hình A.2](../figures/images/tbl_ok_01.png)\n\n</p>\n\n'
+        '<p align="center"><strong>Hình A.2 — Lỗi bảng phụ lục</strong></p>\n',
+        encoding="utf-8",
+    )
+    v_w23 = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_w2", no_cache=True)
+    v_w23.validate_v25_visual_fidelity_subgates()
+    inv_errs = [e for e in v_w23.errors if "Sub-Gate 14.5b" in e]
+    assert (
+        len(inv_errs) == 3
+        and any("hinh-i_9_bad" in e for e in inv_errs)
+        and any("hinh-i_14_bad" in e for e in inv_errs)
+        and any("hinh-a_2_bad" in e for e in inv_errs)
+        and not any("hinh-i_10_ok" in e for e in inv_errs)
+    )
+
+    from docx import Document as _DocxDoc
+
+    # Sub-Gate 11.3 MUST run when has_amendments=true is pending_effective (not vbhn_consolidation),
+    # MUST catch Eurocode (5) & trailing equation numbers (6.15), and MUST exempt type: Văn bản hợp nhất.
+    b_g11 = tmp_path / "legal_docs" / "03_tcvn" / "tcvn_g113"
+    (b_g11 / "sources").mkdir(parents=True)
+    (b_g11 / "metadata.yaml").write_text(
+        "status: current\nhas_amendments: true\namendments:\n  - id: SD1\n    status: pending_effective\n",
+        encoding="utf-8",
+    )
+    d113 = _DocxDoc()
+    kept_lines = [
+        f"I.1.{k} Quy định kỹ thuật bắt buộc đối với thanh giàn thép chịu nén số {k}."
+        for k in range(1, 95)
+    ]
+    for kl in kept_lines:
+        d113.add_paragraph(kl)
+    d113.add_paragraph(
+        "I.1.2.4.2 Tỷ số chiều cao trên chiều dày thành của thanh cánh không lớn hơn 45."
+    )
+    d113.add_paragraph(
+        "(5) Nếu tỷ số lực dọc vượt quá 0,15 thì phải thỏa mãn cả hai điều kiện tại hai đầu đoạn nối."
+    )
+    d113.add_paragraph("V_Ed <= V_p,link (6.15)")
+    d113.save(b_g11 / "sources" / "tcvn_g113.docx")
+    (b_g11 / "tcvn_g113.md").write_text(
+        "\n\n".join(kept_lines) + "\n", encoding="utf-8"
+    )
+    v_g113 = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_g113", no_cache=True)
+    v_g113.validate_docx_to_markdown_verbatim_parity()
+    assert any("3 numbered clause(s) missing" in e for e in v_g113.errors)
+
+    (b_g11 / "metadata.yaml").write_text("type: Văn bản hợp nhất\n", encoding="utf-8")
+    v_vbhn = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_g113", no_cache=True)
+    v_vbhn.validate_docx_to_markdown_verbatim_parity()
+    assert not any("Sub-Gate 11.3" in e for e in v_vbhn.errors)

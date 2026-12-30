@@ -204,8 +204,8 @@ b) Việc điều chỉnh thiết kế xây dựng làm thay đổi về mức �
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT](./templates/phu_luc_i_phan_cap_cong_trinh_xay_dung_theo_muc_do.md)**
-- 📄 **[Phụ lục II: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU](./templates/phu_luc_ii_phan_cap_cong_trinh_xay_dung_theo_quy_mo.md)**
-- 📄 **[Phụ lục III: VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN LÝ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iii_vi_du_xac_dinh_cap_cong_trinh_va_ap_dung.md)**
+- 📊 **[Phụ lục I: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT](./annexes/phu_luc_i_phan_cap_cong_trinh_xay_dung_theo_muc_do.md)**
+- 📊 **[Phụ lục II: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU](./annexes/phu_luc_ii_phan_cap_cong_trinh_xay_dung_theo_quy_mo.md)**
+- 📊 **[Phụ lục III: VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH VÀ ÁP DỤNG CẤP CÔNG TRÌNH TRONG QUẢN LÝ HOẠT ĐỘNG XÂY DỰNG](./annexes/phu_luc_iii_vi_du_xac_dinh_cap_cong_trinh_va_ap_dung.md)**

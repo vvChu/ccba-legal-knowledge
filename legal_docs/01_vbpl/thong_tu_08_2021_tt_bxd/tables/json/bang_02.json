@@ -1,6 +1,9 @@
 {
   "table_id": "bang_02",
-  "title": "Bảng 02",
+  "table_number": "02",
+  "title": "Bảng 2: Định mức chi phí lập quy chế quản lý kiến trúc điểm dân cư nông thôn",
+  "title_source": "caption",
+  "archetype": "FOOTNOTE_RICH",
   "rows_count": 2,
   "columns_count": 6,
   "headers": [
@@ -21,5 +24,7 @@
       "100": "1,511"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Ghi chú:"
+  ]
 }

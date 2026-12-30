@@ -602,19 +602,9 @@
       "Giới hạn bền kéo, MPa — nhỏ nhất": "520÷670",
       "Độ giãn dài tương đối, % — nhỏ nhất": "18 T",
       "Gia công nhiệt": "CtR, N, QT hoặc NT"
-    },
-    {
-      "_row_id": 60,
-      "Tiêu chuẩn": "**Các ký hiệu trong cột (7):\nCtR - control rolled; HR - hot rolled; N - normalized; NN - double normalized; NT - normalized and tempered; QT - quenched and tempered.**",
-      "Ký hiệu": "",
-      "Chiều dày tiết diện, mm — nhỏ nhất": "",
-      "Giới hạn chảy, MPa — nhỏ nhất": "",
-      "Giới hạn bền kéo, MPa — nhỏ nhất": "",
-      "Độ giãn dài tương đối, % — nhỏ nhất": "",
-      "Gia công nhiệt": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem trong các tiêu chuẩn sản phẩm tương ứng."
-  }
+  "footnotes": [
+    "Các ký hiệu trong cột (7):\nCtR - control rolled; HR - hot rolled; N - normalized; NN - double normalized; NT - normalized and tempered; QT - quenched and tempered."
+  ]
 }

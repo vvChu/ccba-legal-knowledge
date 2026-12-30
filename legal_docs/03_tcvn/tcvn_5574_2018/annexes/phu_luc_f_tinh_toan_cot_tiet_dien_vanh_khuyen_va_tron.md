@@ -12,13 +12,13 @@ Tính toán độ bền tiết diện vành khuyên của cột (Hình F.1) có 
 $$\xi_{cir} = \frac{N + R_s A_{s,tot}}{R_b A + (R_{sc} + 1,7R_s) A_{s,tot}} \tag{F.1}$$
 <!-- formula_id: "F_TCVN_5574_2018_FORMULA_F_1" -->
 
-a) \- Khi 0,15 < $\xi_{cir}$ < 0,6: theo điều kiện
+a) Khi 0,15 < $\xi_{cir}$ < 0,6: theo điều kiện
 
 
 $$M \le \left(R_b A_r m + R_s A_{s,tot} r_s\right)\frac{\sin \pi\,\xi_{cir}}{\pi} + R_s A_{s,tot} r_s \left(1 - 1,7\,\xi_{cir}\right)\left(0,2 + 1,3\,\xi_{cir}\right) \tag{F.2}$$
 <!-- formula_id: "F_TCVN_5574_2018_FORMULA_F_2" -->
 
-b) \- Khi $\xi_{cir}$ ≤ 0,15: theo điều kiện
+b) Khi $\xi_{cir}$ ≤ 0,15: theo điều kiện
 
 
 $$M \le \left(R_b A_r m + R_s A_{s,tot} r_s\right)\frac{\sin \pi \xi_{cir1}}{\pi} + 0,295 R_s A_{s,tot} r_s \tag{F.3}$$
@@ -53,7 +53,7 @@ $r_{s}$  là bán kính đường tròn đi qua trọng tâm các thanh cốt th
 Mô men uốn M được xác định có kể đến ảnh hưởng của uốn dọc cấu kiện.
 
 
-<!-- DIAGRAM: word/media/image275.png -->
+
 
 
 <a id="hinh-f_1"></a>
@@ -118,7 +118,7 @@ $A_{s,tot}$  là diện tích tiết diện toàn bộ cốt thép dọc.
 Mô men uốn M được xác định có kể đến ảnh hưởng của uốn dọc cấu kiện.
 
 
-<!-- DIAGRAM: word/media/image279.png -->
+
 
 
 <a id="hinh-f_2"></a>

@@ -27,16 +27,9 @@
       "_row_id": 4,
       "Nhóm kết cấu thép": "Nhóm 4",
       "Tên các kết cấu thép": "1. Các kết cấu phụ của nhà và công trình:\n&nbsp;&nbsp;\\- Hệ giằng, trừ hệ giằng đã nêu trong nhóm 3;\n&nbsp;&nbsp;\\- Các cấu kiện của khung tường;\n&nbsp;&nbsp;\\- Cầu thang;\n&nbsp;&nbsp;\\- Đường dốc;\n&nbsp;&nbsp;\\- Sàn công tác;\n&nbsp;&nbsp;\\- Kết cấu bao che;\n&nbsp;&nbsp;\\- Kết cấu thép của kênh cáp;\n&nbsp;&nbsp;\\- Các cấu kiện phụ của công trình và tương tự.\n2. Công trình cấp C1 (theo [2]): nhà trồng rau thủy canh; nhà được dự tính không có người thường xuyên lui tới (nhà di động tháo lắp được và nhà công ten nơ, kho tạm và công trình tạm có thời hạn sử dụng hạn chế, tường cừ hố đào, trụ chống đỡ tạm và tương tự).\n3. Kết cấu và các cấu kiện của nó thuộc nhóm 3 khi không có liên kết hàn."
-    },
-    {
-      "_row_id": 5,
-      "Nhóm kết cấu thép": "**1) Kết cấu hoặc các cấu kiện nó được coi là có liên kết hàn, nếu chúng nằm tại các vị trí chịu tác dụng của ứng suất kéo tính toán đáng kể ( σ > 0, 3$f_{yd}$ ; σ > 0, 3$f_{wf}$ hoặc σ > 0,3$f_{ws}$ ) hoặc tại các vị trí mà ở đó có thể xảy ra phá hoại liên kết hàn, ví dụ do ứng suất dư đáng kể dẫn đến kết cấu tổng thể không đáp ứng yêu cầu sử dụng.\n2) Các kết cấu được xếp vào loại chịu tác dụng của tải trọng động, nếu tỉ số giữa giá trị tuyệt đối của ứng suất pháp gây ra tải trọng động và tổng ứng suất kéo do tất cả các tải trọng trong cùng một tiết diện α > 0, 2 (xem công thức (169)).**",
-      "Tên các kết cấu thép": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "CHÚ THÍCH 2: Khi chiều dày thép cán t > 40 mm, số thứ tự nhóm kết cấu được giảm xuống một đơn vị (đối với các nhóm từ 2 đến 4); khi chiều dày t ≤ 6 mm, tăng lên một đơn vị (đối với các nhóm từ 1 đến 3).",
-    "fn_2": "CHÚ THÍCH 2: Khi chiều dày thép cán t > 40 mm, số thứ tự nhóm kết cấu được giảm xuống một đơn vị (đối với các nhóm từ 2 đến 4); khi chiều dày t ≤ 6 mm, tăng lên một đơn vị (đối với các nhóm từ 1 đến 3).",
-    "[2]": "**CHÚ THÍCH:** Khi lựa chọn thép cho kết cấu nhà và công trình cấp C3 (theo [2]), số thứ tự nhóm kết cấu được giảm xuống một đơn vị (đối với các nhóm từ 2 đến 4)."
-  }
+  "footnotes": [
+    "1) Kết cấu hoặc các cấu kiện nó được coi là có liên kết hàn, nếu chúng nằm tại các vị trí chịu tác dụng của ứng suất kéo tính toán đáng kể ( σ > 0, 3$f_{yd}$ ; σ > 0, 3$f_{wf}$ hoặc σ > 0,3$f_{ws}$ ) hoặc tại các vị trí mà ở đó có thể xảy ra phá hoại liên kết hàn, ví dụ do ứng suất dư đáng kể dẫn đến kết cấu tổng thể không đáp ứng yêu cầu sử dụng.\n2) Các kết cấu được xếp vào loại chịu tác dụng của tải trọng động, nếu tỉ số giữa giá trị tuyệt đối của ứng suất pháp gây ra tải trọng động và tổng ứng suất kéo do tất cả các tải trọng trong cùng một tiết diện α > 0, 2 (xem công thức (169))."
+  ]
 }

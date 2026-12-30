@@ -22,19 +22,19 @@
 
 - [1  QUY ĐỊNH CHUNG](./qcvn_10_2024_bxd.md#muc-1) `[L96–L97]`
 - [1.1  Phạm vi điều chỉnh](./qcvn_10_2024_bxd.md#muc-1-1) `[L100–L101]` *(tr. 1)*
-- [1.1.1  Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi xây dựng mới hoặc cải tạo c](./qcvn_10_2024_bxd.md#muc-1-1-1) `[L104–L107]` *(tr. 2)*
+- [1.1.1  Quy chuẩn này quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi xây dựng mới hoặc cải tạo c…](./qcvn_10_2024_bxd.md#muc-1-1-1) `[L104–L107]` *(tr. 2)*
 - [1.1.2  Các công trình xây dựng phải đảm bảo tiếp cận sử dụng cho người gặp khó khăn khi tiếp cận bao gồm:](./qcvn_10_2024_bxd.md#muc-1-1-2) `[L110–L133]` *(tr. 2)*
 - [1.2  Đối tượng áp dụng](./qcvn_10_2024_bxd.md#muc-1-2) `[L136–L139]` *(tr. 2)*
 - [1.3  Tài liệu viện dẫn](./qcvn_10_2024_bxd.md#muc-1-3) `[L142–L151]` *(tr. 2)*
 - [1.4  Giải thích từ ngữ](./qcvn_10_2024_bxd.md#muc-1-4) `[L154–L237]` *(tr. 3)*
 - [2  QUY ĐỊNH KỸ THUẬT](./qcvn_10_2024_bxd.md#muc-2) `[L240–L241]` *(tr. 4)*
 - [2.1  Bãi đỗ xe và điểm dừng chờ xe](./qcvn_10_2024_bxd.md#muc-2-1) `[L244–L245]` *(tr. 4)*
-- [2.1.1  Trong bãi đỗ xe công cộng và bãi đỗ xe của các tòa nhà phải có chỗ đỗ xe cho người gặp khó khăn kh](./qcvn_10_2024_bxd.md#muc-2-1-1) `[L248–L249]` *(tr. 4)*
+- [2.1.1  Trong bãi đỗ xe công cộng và bãi đỗ xe của các tòa nhà phải có chỗ đỗ xe cho người gặp khó khăn kh…](./qcvn_10_2024_bxd.md#muc-2-1-1) `[L248–L249]` *(tr. 4)*
 - [Bảng 1 - Số lượng chỗ đỗ xe cho người gặp khó khăn khi tiếp cận trong bãi đỗ xe](./qcvn_10_2024_bxd.md#bang-bang-01) `[L252–L275]` *(tr. 4)*
-- [2.1.2  Vị trí chỗ đỗ xe cho người gặp khó khăn khi tiếp cận phải được bố trí gần đường vào, lối vào công ](./qcvn_10_2024_bxd.md#muc-2-1-2) `[L278–L279]` *(tr. 4)*
-- [2.1.3  Tại các điểm dừng chờ xe khi có sự thay đổi cao độ phải bố trí vệt dốc hay đường dốc và đặt các tấ](./qcvn_10_2024_bxd.md#muc-2-1-3) `[L282–L283]` *(tr. 4)*
-- [2.1.4  Tại các điểm dừng chờ xe phải bố trí chỗ ngồi cho người gặp khó khăn khi tiếp cận và có không gian](./qcvn_10_2024_bxd.md#muc-2-1-4) `[L286–L287]` *(tr. 4)*
-- [2.1.5  Tại khu vực dành cho người gặp khó khăn khi tiếp cận phải có biển báo, biển chỉ dẫn hoặc các dấu h](./qcvn_10_2024_bxd.md#muc-2-1-5) `[L290–L291]` *(tr. 4)*
+- [2.1.2  Vị trí chỗ đỗ xe cho người gặp khó khăn khi tiếp cận phải được bố trí gần đường vào, lối vào công…](./qcvn_10_2024_bxd.md#muc-2-1-2) `[L278–L279]` *(tr. 4)*
+- [2.1.3  Tại các điểm dừng chờ xe khi có sự thay đổi cao độ phải bố trí vệt dốc hay đường dốc và đặt các tấ…](./qcvn_10_2024_bxd.md#muc-2-1-3) `[L282–L283]` *(tr. 4)*
+- [2.1.4  Tại các điểm dừng chờ xe phải bố trí chỗ ngồi cho người gặp khó khăn khi tiếp cận và có không gian…](./qcvn_10_2024_bxd.md#muc-2-1-4) `[L286–L287]` *(tr. 4)*
+- [2.1.5  Tại khu vực dành cho người gặp khó khăn khi tiếp cận phải có biển báo, biển chỉ dẫn hoặc các dấu h…](./qcvn_10_2024_bxd.md#muc-2-1-5) `[L290–L291]` *(tr. 4)*
 - [![Hình 1](figures/images/hinh_1.png)](./qcvn_10_2024_bxd.md#hinh-1) `[L294–L305]`
 - *(… và 101 điều/mục khác trong `clauses.json`)*
 

@@ -1,0 +1,53 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "luat_quy_hoach_do_thi_va_nong_thon_2024_47_2024_qh15",
+  "total_tables": 2,
+  "tables": [
+    {
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (Điều 57. Sửa đổi, bổ sung, bãi bỏ một số điều, khoản của các luật có liên quan đến hoạt động quy hoạch đô thị và nông th)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 3,
+      "headers": [
+        "3.2",
+        "Phí thẩm định quy hoạch đô thị và nông thôn",
+        "Bộ Tài chính"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_02",
+      "file_stem": "bang_02",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 02 (Điều 59. Quy định chuyển tiếp)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "",
+        "CHỦ TỊCH QUỐC HỘI\n(Đã ký)\nTrần Thanh Mẫn"
+      ],
+      "csv_path": "tables/csv/bang_02.csv",
+      "json_path": "tables/json/bang_02.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

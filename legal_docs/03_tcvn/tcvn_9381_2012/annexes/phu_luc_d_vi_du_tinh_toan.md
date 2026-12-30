@@ -23,19 +23,19 @@ Xác định tỷ số phần trăm nguy hiểm nhất của các bộ phận nh
 Tỷ số phần trăm cấu kiện nguy hiểm trong nền móng là:
 
 
-$$r_{fdm} = \frac{12}{34}x100\% = 35\%$$
+$$r_{fdm} = \frac{12}{34}x100\% = 35\%$$
 <!-- formula_id: "F_TCVN_9381_2012_RID102" -->
 
 Tỷ số phần trăm cấu kiện nguy hiểm trong kết cấu chịu lực là:
 
 
-$$r_{sdm} = \frac{(2,4x36 + 2,4x16 + 1,9x12 + 1,4x16 + 10)}{(2,4x180 + 2,4x80 + 1,9x60 + 1,4x80 + 50)}x100\% = 20\%$$
+$$r_{sdm} = \frac{(2,4x36 + 2,4x16 + 1,9x12 + 1,4x16 + 10)}{(2,4x180 + 2,4x80 + 1,9x60 + 1,4x80 + 50)}x100\% = 20\%$$
 <!-- formula_id: "F_TCVN_9381_2012_RID104" -->
 
 Tỷ số phần trăm cấu kiện nguy hiểm trong kết cấu bao che:
 
 
-$$r_{esdm} = \frac{20}{80}x100\% = 25\%$$
+$$r_{esdm} = \frac{20}{80}x100\% = 25\%$$
 <!-- formula_id: "F_TCVN_9381_2012_RID106" -->
 
 Xác định hàm phụ thuộc của các bộ phận nhà theo các cấp a, b, c, d theo các công thức tổng quát (4), (5), (6) và (7). Đối với từng bộ phận nhà cụ thể: móng, kết cấu chịu lực, kết cấu bao che là $_{af}$, $_{as}$, $_{aes}$... (ký hiệu xem các công thức từ (8) đến (11).

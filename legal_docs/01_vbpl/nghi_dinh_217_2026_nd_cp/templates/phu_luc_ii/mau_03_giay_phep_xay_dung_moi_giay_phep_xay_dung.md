@@ -1,43 +1,39 @@
 ---
-title: Mẫu số 03 - GIẤY PHÉP XÂY DỰNG MỚI/GIẤY PHÉP XÂY DỰNG ĐIỀU CHỈNH/GIA HẠN
-document: 217/2026/NĐ-CP
-appendix: Phụ lục II
-form_number: Mẫu số 03
+title: "Mẫu số 03 - Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, t"
+document: "217/2026/NĐ-CP"
+appendix: "Phụ lục II"
+form_number: "Mẫu số 03"
 type: form_template
-usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu số 03 — GIẤY PHÉP XÂY DỰNG MỚI/GIẤY PHÉP XÂY DỰNG ĐIỀU CHỈNH/GIA HẠN
-*(Kèm theo Phụ lục II 217/2026/NĐ-CP)*
+# Phụ lục II — Mẫu số 03: Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, t
+*(Kèm theo 217/2026/NĐ-CP)*
+
 ---
 
-__Mẫu số 03__
+**Mẫu số 03**
 
-__CƠ QUAN CẤP GIẤY PHÉP  
-XÂY DỰNG...  
--------__
+**CƠ QUAN CẤP GIẤY PHÉP
+XÂY DỰNG...
+-------**
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc  
----------------__
-
- 
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+---------------**
 
 *......, ngày ... tháng ... năm ...*
 
- 
-
-__GIẤY PHÉP XÂY DỰNG MỚI/GIẤY PHÉP XÂY DỰNG ĐIỀU CHỈNH/GIA HẠN__
+**GIẤY PHÉP XÂY DỰNG MỚI/GIẤY PHÉP XÂY DỰNG ĐIỀU CHỈNH/GIA HẠN**
 
 Số: .../GPXD
 
 *(Sử dụng cho công trình: Không theo tuyến/Theo tuyến/Tín ngưỡng, tôn giáo/Tượng đài, tranh hoành tráng /Nhà ở riêng lẻ/Sửa chữa, cải tạo/Theo giai đoạn cho công trình không theo tuyến/Theo giai đoạn cho công trình theo tuyến/Dự án/Di dời công trình)*
 
-**1.** Cấp cho: ...........; Số định danh cá nhân/Mã số doanh nghiệp: ............................
+1. Cấp cho: ...........; Số định danh cá nhân/Mã số doanh nghiệp: ............................
 
 Địa chỉ: Số nhà: ......đường/phố ..... phường/xã: .... tỉnh/thành phố ....
 
-**2.** Nội dung cấp phép:
+2. Nội dung cấp phép:
 
 2.1. Đối với công trình không theo tuyến
 
@@ -59,29 +55,29 @@ Số: .../GPXD
 
 - Gồm các nội dung sau:
 
-\+ Vị trí xây dựng (ghi rõ lô đất, địa chỉ): .........................................................................
++ Vị trí xây dựng (ghi rõ lô đất, địa chỉ): .........................................................................
 
-\+ Cốt xây dựng: .......m.
++ Cốt xây dựng: .......m.
 
-\+ Khoảng lùi (nếu có): ......m.
++ Khoảng lùi (nếu có): ......m.
 
-\+ Mật độ xây dựng:.........................., hệ số sử dụng đất: ...............................................
++ Mật độ xây dựng:.........................., hệ số sử dụng đất: ...............................................
 
-\+ Chỉ giới đường đỏ:........................, chỉ giới xây dựng: ................................................
++ Chỉ giới đường đỏ:........................, chỉ giới xây dựng: ................................................
 
-\+ Màu sắc công trình (nếu có): .......................................................................................
++ Màu sắc công trình (nếu có): .......................................................................................
 
-\+ Chiều sâu công trình (đối với công trình có tầng hầm): ..............................................
++ Chiều sâu công trình (đối với công trình có tầng hầm): ..............................................
 
 Đối với công trình dân dụng và công trình có kết cấu dạng nhà, bổ sung các nội dung sau:
 
-\+ Diện tích xây dựng tầng 1 (tầng trệt): ..................... m2
++ Diện tích xây dựng tầng 1 (tầng trệt): ..................... m2
 
-\+ Tổng diện tích sàn (bao gồm cả tầng hầm và tầng lửng): ..................... m2
++ Tổng diện tích sàn (bao gồm cả tầng hầm và tầng lửng): ..................... m2
 
-\+ Chiều cao công trình: .................. m;
++ Chiều cao công trình: .................. m;
 
-\+ Số tầng (trong đó ghi rõ số tầng hầm và tầng lửng): ........................................
++ Số tầng (trong đó ghi rõ số tầng hầm và tầng lửng): ........................................
 
 2.2. Đối với công trình ngầm
 
@@ -105,9 +101,9 @@ Số: .../GPXD
 
 - Vị trí xây dựng: ............................................................................
 
-\+ Điểm đầu công trình (Đối với công trình theo tuyến): .................................................
++ Điểm đầu công trình (Đối với công trình theo tuyến): .................................................
 
-\+ Điểm cuối công trình (Đối với công trình theo tuyến): .................................................
++ Điểm cuối công trình (Đối với công trình theo tuyến): .................................................
 
 - Khoảng lùi (nếu có): ........ m.
 
@@ -139,13 +135,13 @@ Số: .../GPXD
 
 - Gồm các nội dung sau: .......................................................................................................
 
-\+ Vị trí xây dựng (ghi rõ vị trí, địa chỉ): ...................................................................................
++ Vị trí xây dựng (ghi rõ vị trí, địa chỉ): ...................................................................................
 
-\+ Hướng tuyến công trình: .....................................................................................................
++ Hướng tuyến công trình: .....................................................................................................
 
-\+ Cốt xây dựng: .......................................................................................................................
++ Cốt xây dựng: .......................................................................................................................
 
-\+ Chiều sâu công trình (đối với công trình ngầm theo tuyến): ................................................
++ Chiều sâu công trình (đối với công trình ngầm theo tuyến): ................................................
 
 2.4. Sử dụng cấp theo giai đoạn của công trình không theo tuyến
 
@@ -161,43 +157,43 @@ Số: .../GPXD
 
 - Gồm các nội dung sau:
 
-\+ Vị trí xây dựng (ghi rõ lô đất, địa chỉ): ...................................................................................
++ Vị trí xây dựng (ghi rõ lô đất, địa chỉ): ...................................................................................
 
-\+ Cốt xây dựng: ........................................................................................................................
++ Cốt xây dựng: ........................................................................................................................
 
-\+ Khoảng lùi (nếu có): ..... m.
++ Khoảng lùi (nếu có): ..... m.
 
-\+ Mật độ xây dựng:.................., hệ số sử dụng đất: ...............................................................
++ Mật độ xây dựng:.................., hệ số sử dụng đất: ...............................................................
 
-\+ Chỉ giới đường đỏ:...................., chỉ giới xây dựng: .............................................................
++ Chỉ giới đường đỏ:...................., chỉ giới xây dựng: .............................................................
 
-\+ Diện tích xây dựng: ....... m2
++ Diện tích xây dựng: ....... m2
 
-\* Giai đoạn 1:
+* Giai đoạn 1:
 
-\+ Chiều sâu công trình (tính từ cốt 0,00 đối với công trình có tầng hầm): ...;
++ Chiều sâu công trình (tính từ cốt 0,00 đối với công trình có tầng hầm): ...;
 
-\+ Diện tích xây dựng tầng 1 (nếu có): ....................... m2
++ Diện tích xây dựng tầng 1 (nếu có): ....................... m2
 
-\+ Tổng diện tích sàn xây dựng giai đoạn 1 (bao gồm cả tầng hầm):.... m 2
++ Tổng diện tích sàn xây dựng giai đoạn 1 (bao gồm cả tầng hầm):.... m 2
 
-\+ Chiều cao xây dựng giai đoạn 1: ................... m;
++ Chiều cao xây dựng giai đoạn 1: ................... m;
 
-\+ Số tầng xây dựng giai đoạn 1 (ghi rõ số tầng hầm, tầng lửng): ..................
++ Số tầng xây dựng giai đoạn 1 (ghi rõ số tầng hầm, tầng lửng): ..................
 
-\+ Màu sắc công trình (nếu có): ……………………
++ Màu sắc công trình (nếu có): ……………………
 
-\* Giai đoạn 2:
+* Giai đoạn 2:
 
-\+ Tổng diện tích sàn xây dựng giai đoạn 1 và giai đoạn 2: ........ m2
++ Tổng diện tích sàn xây dựng giai đoạn 1 và giai đoạn 2: ........ m2
 
-\+ Chiều cao công trình giai đoạn 2: .......... m
++ Chiều cao công trình giai đoạn 2: .......... m
 
-\+ Số tầng xây dựng giai đoạn 2 (ghi rõ số tầng hầm, tầng lửng 2 giai đoạn):
++ Số tầng xây dựng giai đoạn 2 (ghi rõ số tầng hầm, tầng lửng 2 giai đoạn):
 
-\+ Màu sắc công trình (nếu có): .....................................................................
++ Màu sắc công trình (nếu có): .....................................................................
 
-\* Giai đoạn ...: (ghi tương tự như các nội dung của giai đoạn 2 tương ứng với giai đoạn đề nghị cấp giấy phép xây dựng)
+* Giai đoạn ...: (ghi tương tự như các nội dung của giai đoạn 2 tương ứng với giai đoạn đề nghị cấp giấy phép xây dựng)
 
 2.5. Sử dụng cấp theo giai đoạn của công trình theo tuyến
 
@@ -217,27 +213,27 @@ Số: .../GPXD
 
 - Gồm các nội dung sau:
 
-\* Giai đoạn 1:
+* Giai đoạn 1:
 
-\+ Vị trí xây dựng (ghi rõ vị trí, địa chỉ): .............................................................................
++ Vị trí xây dựng (ghi rõ vị trí, địa chỉ): .............................................................................
 
-\+ Hướng tuyến công trình: ...............................................................................................
++ Hướng tuyến công trình: ...............................................................................................
 
-\+ Cốt xây dựng: ................................................................................................................
++ Cốt xây dựng: ................................................................................................................
 
-\+ Chiều sâu công trình (đối với công trình ngầm theo tuyến):
++ Chiều sâu công trình (đối với công trình ngầm theo tuyến):
 
-\* Giai đoạn 2:
+* Giai đoạn 2:
 
-\+ Vị trí xây dựng (ghi rõ vị trí, địa chỉ): .............................................................................
++ Vị trí xây dựng (ghi rõ vị trí, địa chỉ): .............................................................................
 
-\+ Hướng tuyến công trình: ...............................................................................................
++ Hướng tuyến công trình: ...............................................................................................
 
-\+ Cốt xây dựng: ................................................................................................................
++ Cốt xây dựng: ................................................................................................................
 
-\+ Chiều sâu công trình (đối với công trình ngầm theo tuyến):
++ Chiều sâu công trình (đối với công trình ngầm theo tuyến):
 
-\* Giai đoạn ...:
+* Giai đoạn ...:
 
 2.6. Sử dụng cấp cho dự án
 
@@ -253,9 +249,9 @@ Số: .../GPXD
 
 - Ghi nhận các công trình đã khởi công:
 
-\+ Công trình: .................................................................................................................
++ Công trình: .................................................................................................................
 
-\+ Công trình: .................................................................................................................
++ Công trình: .................................................................................................................
 
 2.7. Sử dụng cho công trình nhà ở riêng lẻ
 
@@ -269,63 +265,55 @@ Số: .../GPXD
 
 - Gồm các nội dung sau:
 
-\+ Vị trí xây dựng (ghi rõ lô đất, địa chỉ): ...............................................................................
++ Vị trí xây dựng (ghi rõ lô đất, địa chỉ): ...............................................................................
 
-\+ Cốt xây dựng: ...................................................................................................................
++ Cốt xây dựng: ...................................................................................................................
 
-\+ Khoảng lùi (nếu có): ......... m.
++ Khoảng lùi (nếu có): ......... m.
 
-\+ Mật độ xây dựng: ................., hệ số sử dụng đất: ..............................................................
++ Mật độ xây dựng: ................., hệ số sử dụng đất: ..............................................................
 
-\+ Chỉ giới đường đỏ, chỉ giới xây dựng: ................................................................................
++ Chỉ giới đường đỏ, chỉ giới xây dựng: ................................................................................
 
-\+ Màu sắc công trình (nếu có): ..............................................................................................
++ Màu sắc công trình (nếu có): ..............................................................................................
 
-\+ Diện tích xây dựng tầng 1 (tầng trệt): ........................................................................... m2
++ Diện tích xây dựng tầng 1 (tầng trệt): ........................................................................... m2
 
-\+ Tổng diện tích sàn (bao gồm cả tầng hầm và tầng lửng) ............................................. m2
++ Tổng diện tích sàn (bao gồm cả tầng hầm và tầng lửng) ............................................. m2
 
-\+ Chiều cao công trình: ..............................m; số tầng ......................................................
++ Chiều cao công trình: ..............................m; số tầng ......................................................
 
-\+ Số tầng (trong đó ghi rõ số tầng hầm và tầng lửng): ......................................................
++ Số tầng (trong đó ghi rõ số tầng hầm và tầng lửng): ......................................................
 
-**3.** Giấy tờ về đất đai (nếu có): ............................................................................................
+3. Giấy tờ về đất đai (nếu có): ............................................................................................
 
-**4.** Dự kiến thời gian hoàn thành công trình: ............................................. tháng
+4. Dự kiến thời gian hoàn thành công trình: ............................................. tháng
 
-**5.** Giấy phép này có hiệu lực khởi công xây dựng trong thời hạn 12 tháng kể từ ngày cấp; quá thời hạn trên thì phải đề nghị gia hạn giấy phép xây dựng.
+5. Giấy phép này có hiệu lực khởi công xây dựng trong thời hạn 12 tháng kể từ ngày cấp; quá thời hạn trên thì phải đề nghị gia hạn giấy phép xây dựng.
 
- 
-
-__*Nơi nhận:*__  
-- Chủ đầu tư;  
+***Nơi nhận:***
+- Chủ đầu tư;
 - Lưu: VT, ....
 
-__CƠ QUAN CẤP GIẤY PHÉP XÂY DỰNG__  
+**CƠ QUAN CẤP GIẤY PHÉP XÂY DỰNG**
 *(Ký tên, đóng dấu)*
 
- 
+**CHỦ ĐẦU TƯ PHẢI THỰC HIỆN CÁC NỘI DUNG SAU ĐÂY:**
 
-__CHỦ ĐẦU TƯ PHẢI THỰC HIỆN CÁC NỘI DUNG SAU ĐÂY:__
+1. Phải hoàn toàn chịu trách nhiệm trước pháp luật nếu xâm phạm các quyền hợp pháp của các chủ sở hữu liền kề.
 
-**1.** Phải hoàn toàn chịu trách nhiệm trước pháp luật nếu xâm phạm các quyền hợp pháp của các chủ sở hữu liền kề.
+2. Phải thực hiện đúng các quy định của pháp luật về đất đai, về đầu tư xây dựng và Giấy phép xây dựng này.
 
-**2.** Phải thực hiện đúng các quy định của pháp luật về đất đai, về đầu tư xây dựng và Giấy phép xây dựng này.
+3. Thực hiện thông báo khởi công xây dựng công trình theo quy định.
 
-**3.** Thực hiện thông báo khởi công xây dựng công trình theo quy định.
+4. Xuất trình Giấy phép xây dựng cho cơ quan có thẩm quyền khi được yêu cầu theo quy định của pháp luật và treo biển báo tại địa điểm xây dựng theo quy định.
 
-**4.** Xuất trình Giấy phép xây dựng cho cơ quan có thẩm quyền khi được yêu cầu theo quy định của pháp luật và treo biển báo tại địa điểm xây dựng theo quy định.
+5. Khi điều chỉnh thiết kế làm thay đổi một trong các nội dung quy định tại khoản 1 Điều 63 Nghị định này thì phải đề nghị điều chỉnh giấy phép xây dựng và chờ quyết định của cơ quan cấp giấy phép.
 
-**5.** Khi điều chỉnh thiết kế làm thay đổi một trong các nội dung quy định tại khoản 1 Điều 63 Nghị định này thì phải đề nghị điều chỉnh giấy phép xây dựng và chờ quyết định của cơ quan cấp giấy phép.
+**ĐIỀU CHỈNH/GIA HẠN GIẤY PHÉP**
 
-__ĐIỀU CHỈNH/GIA HẠN GIẤY PHÉP__
+1. Nội dung điều chỉnh/gia hạn: .............................................................................................
 
-**1.** Nội dung điều chỉnh/gia hạn: .............................................................................................
-
- 
-
- 
-
-*..., ngày ... tháng ... năm ...*  
-__CƠ QUAN CẤP GIẤY PHÉP XÂY DỰNG__  
+*..., ngày ... tháng ... năm ...*
+**CƠ QUAN CẤP GIẤY PHÉP XÂY DỰNG**
 *(Ký tên, đóng dấu)*

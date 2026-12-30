@@ -51,13 +51,9 @@
       "Liên kết giữa tường, tường ngăn với khung nhà": "lớn hơn hoặc bằng 30",
       "Chuyển vị giới hạn $f_{u}$": "Mềm",
       "col_4": "$h_{s}$/300"
-    },
-    {
-      "_row_id": 8,
-      "Nhà, tường và tường ngăn": "Các ký hiệu trong bảng:h  là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái.$h_{s}$  là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới - bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn mái; đối với các tầng còn lại - bằng khoảng cách giữa các trục của các xà liền kề.",
-      "Liên kết giữa tường, tường ngăn với khung nhà": "",
-      "Chuyển vị giới hạn $f_{u}$": "",
-      "col_4": ""
     }
+  ],
+  "footnotes": [
+    "Các ký hiệu trong bảng:\nh  là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái.\n$h_{s}$  là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới - bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn mái; đối với các tầng còn lại - bằng khoảng cách giữa các trục của các xà liền kề."
   ]
 }

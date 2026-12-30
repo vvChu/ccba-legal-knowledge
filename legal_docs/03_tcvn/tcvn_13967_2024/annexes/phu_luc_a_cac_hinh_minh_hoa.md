@@ -5,20 +5,6 @@
 **CHÚ THÍCH:** Các hình trong Phụ lục này chỉ mang tính chất minh họa.
 
 
-<!-- DIAGRAM: word/media/image2.png -->
-
-**CHÚ DẪN**
-
-
-<a id="bang-bang-phu-luc-a"></a>
-### Bảng Phụ lục A
-
-| A1, A2 | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| B | Một nửa khoảng cách từ sàn đến trần của tầng trên cùng |
-| H1, H2 | Chiều cao PCCC |
-
-
 <a id="hinh-a_1"></a>
 
 <p align="center">
@@ -27,23 +13,15 @@
 
 </p>
 
+**CHÚ DẪN:**
+
+- A1, A2; Mặt đường cho xe chữa cháy
+- B; Một nửa khoảng cách từ sàn đến trần của tầng trên cùng
+- H1, H2; Chiều cao PCCC
+
 **CHÚ THÍCH:** Trường hợp các mặt đường tiếp cận nhà có cao độ khác nhau thì nhà có thể có các chiều cao PCCC khác nhau tùy thuộc vào phương án thiết kế an toàn cháy cụ thể.
 
 <p align="center"><strong>Hình A.1 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà có mặt đường cho xe chữa cháy tiếp cận ở các cao độ khác nhau</strong></p>
-
-
-<!-- DIAGRAM: word/media/image3.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-2"></a>
-### Bảng Phụ lục A (Phần 2)
-
-| A | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| B | Một nửa khoảng cách từ sàn đến trần của tầng trên cùng |
-| H1, H2 | Chiều cao PCCC |
 
 
 <a id="hinh-a_2"></a>
@@ -54,23 +32,15 @@
 
 </p>
 
+**CHÚ DẪN:**
+
+- A; Mặt đường cho xe chữa cháy
+- B; Một nửa khoảng cách từ sàn đến trần của tầng trên cùng
+- H1, H2; Chiều cao PCCC
+
 **CHÚ THÍCH:** Lựa chọn giá trị lớn hơn giữa H1 và H2 làm chiều cao PCCC của nhà.
 
 <p align="center"><strong>Hình A.2 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà có tầng nửa/bán hầm</strong></p>
-
-
-<!-- DIAGRAM: word/media/image4.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-3"></a>
-### Bảng Phụ lục A (Phần 3)
-
-| A | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| B | Một nửa khoảng cách từ sàn đến trần của tầng trên cùng |
-| H1, H2 | Chiều cao PCCC |
 
 
 <a id="hinh-a_3"></a>
@@ -81,23 +51,15 @@
 
 </p>
 
+**CHÚ DẪN:**
+
+- A; Mặt đường cho xe chữa cháy
+- B; Một nửa khoảng cách từ sàn đến trần của tầng trên cùng
+- H1, H2; Chiều cao PCCC
+
 **CHÚ THÍCH:** Lựa chọn giá trị lớn hơn giữa H1 và H2 làm chiều cao PCCC của nhà.
 
 <p align="center"><strong>Hình A.3 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà không có tầng nửa/bán hầm</strong></p>
-
-
-<!-- DIAGRAM: word/media/image5.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-4"></a>
-### Bảng Phụ lục A (Phần 4)
-
-| A | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| B | Một nửa khoảng cách từ sàn đến trần của tầng trên cùng |
-| H | Chiều cao PCCC |
 
 
 <a id="hinh-a_4"></a>
@@ -108,20 +70,13 @@
 
 </p>
 
-<p align="center"><strong>Hình A.4 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà không có lỗ mở (cửa sổ) ở tầng trên cùng</strong></p>
-
-
-<!-- DIAGRAM: word/media/image6.png -->
-
 **CHÚ DẪN:**
 
+- A; Mặt đường cho xe chữa cháy
+- B; Một nửa khoảng cách từ sàn đến trần của tầng trên cùng
+- H; Chiều cao PCCC
 
-<a id="bang-bang-phu-luc-a-5"></a>
-### Bảng Phụ lục A (Phần 5)
-
-| A | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| H | Chiều cao PCCC |
+<p align="center"><strong>Hình A.4 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà không có lỗ mở (cửa sổ) ở tầng trên cùng</strong></p>
 
 
 <a id="hinh-a_5"></a>
@@ -132,21 +87,12 @@
 
 </p>
 
-<p align="center"><strong>Hình A.5 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà lệch tầng chỉ có đường cho xe chữa cháy tiếp cận ở một phía</strong></p>
-
-
-<!-- DIAGRAM: word/media/image7.png -->
-
 **CHÚ DẪN:**
 
+- A; Mặt đường cho xe chữa cháy
+- H; Chiều cao PCCC
 
-<a id="bang-bang-phu-luc-a-6"></a>
-### Bảng Phụ lục A (Phần 6)
-
-| A | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| B | Một nửa khoảng cách từ sàn đến trần của tầng trên cùng |
-| H1, H2 | Chiều cao PCCC |
+<p align="center"><strong>Hình A.5 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà lệch tầng chỉ có đường cho xe chữa cháy tiếp cận ở một phía</strong></p>
 
 
 <a id="hinh-a_6"></a>
@@ -157,22 +103,15 @@
 
 </p>
 
+**CHÚ DẪN:**
+
+- A; Mặt đường cho xe chữa cháy
+- B; Một nửa khoảng cách từ sàn đến trần của tầng trên cùng
+- H1, H2; Chiều cao PCCC
+
 **CHÚ THÍCH:** Lựa chọn giá trị lớn hơn giữa H1 và H2 làm chiều cao PCCC của nhà.
 
 <p align="center"><strong>Hình A.6 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà lệch tầng có đường cho xe chữa cháy tiếp cận ở hai phía (một mặt ngoài không có lỗ mở, cửa sổ ở tầng trên cùng)</strong></p>
-
-
-<!-- DIAGRAM: word/media/image8.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-7"></a>
-### Bảng Phụ lục A (Phần 7)
-
-| A | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| H1, H2 | Chiều cao PCCC |
 
 
 <a id="hinh-a_7"></a>
@@ -183,22 +122,14 @@
 
 </p>
 
+**CHÚ DẪN:**
+
+- A; Mặt đường cho xe chữa cháy
+- H1, H2; Chiều cao PCCC
+
 **CHÚ THÍCH:** Lựa chọn giá trị lớn hơn giữa H1 và H2 làm chiều cao PCCC của nhà.
 
 <p align="center"><strong>Hình A.7 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà lệch tầng có đường cho xe chữa cháy tiếp cận ở hai phía (hai phía đều có lỗ mở, cửa sổ ở mặt ngoài tầng trên cùng)</strong></p>
-
-
-<!-- DIAGRAM: word/media/image9.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-8"></a>
-### Bảng Phụ lục A (Phần 8)
-
-| A | Mặt đường cho xe chữa cháy |
-| :--- | :--- |
-| H | Chiều cao PCCC |
 
 
 <a id="hinh-a_8"></a>
@@ -209,21 +140,12 @@
 
 </p>
 
-<p align="center"><strong>Hình A.8 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà lệch tầng chỉ có đường cho xe chữa cháy tiếp cận ở một phía và có sân thượng có người sử dụng</strong></p>
-
-
-<!-- DIAGRAM: word/media/image10.png -->
-
 **CHÚ DẪN:**
 
+- A; Mặt đường cho xe chữa cháy
+- H; Chiều cao PCCC
 
-<a id="bang-bang-phu-luc-a-9"></a>
-### Bảng Phụ lục A (Phần 9)
-
-| Ht | Chiều cao thông thủy cầu thang bộ |
-| :--- | :--- |
-| H | Chiều cao bậc thang |
-| B | Chiều rộng bậc thang |
+<p align="center"><strong>Hình A.8 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà lệch tầng chỉ có đường cho xe chữa cháy tiếp cận ở một phía và có sân thượng có người sử dụng</strong></p>
 
 
 <a id="hinh-a_9"></a>
@@ -233,6 +155,12 @@
 ![Hình A.9](../figures/images/hinh_a_9.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+- Ht; Chiều cao thông thủy cầu thang bộ
+- H; Chiều cao bậc thang
+- B; Chiều rộng bậc thang
 
 <p align="center"><strong>Hình A.9 — Ví dụ minh họa chiều cao thông thủy cầu thang bộ; chiều cao bậc thang và chiều rộng mặt bậc thang</strong></p>
 
@@ -248,22 +176,6 @@
 <p align="center"><strong>Hình A.10 — Ví dụ minh họa chiều cao thông thủy các bộ phận nhô ra</strong></p>
 
 
-<!-- DIAGRAM: word/media/image12.png -->
-
-a) \- Bố trí các ô cửa lấy sáng theo từng tầng
-
-
-<!-- DIAGRAM: word/media/image13.png -->
-
-b) \- Chiếu sáng tự nhiên đường thoát nạn, lấy sáng từ trên mái
-
-**CHÚ DẪN:**
-
-A  Ô cửa lấy sáng ở từng tầng
-
-B  Ô lấy sáng trên mái
-
-
 <a id="hinh-a_11"></a>
 
 <p align="center">
@@ -272,16 +184,13 @@ B  Ô lấy sáng trên mái
 
 </p>
 
-<p align="center"><strong>Hình A.11 — Ví dụ minh họa giải pháp chiếu sáng tự nhiên cho đường thoát nạn</strong></p>
-
-
-<!-- DIAGRAM: word/media/image14.png -->
-
 **CHÚ DẪN:**
 
-A  Vùng mặt bậc an toàn cho di chuyển
+A  Ô cửa lấy sáng ở từng tầng
 
-B  Dải đánh dấu mép bậc
+B  Ô lấy sáng trên mái
+
+<p align="center"><strong>Hình A.11 — Ví dụ minh họa giải pháp chiếu sáng tự nhiên cho đường thoát nạn</strong></p>
 
 
 <a id="hinh-a_12"></a>
@@ -292,21 +201,13 @@ B  Dải đánh dấu mép bậc
 
 </p>
 
-<p align="center"><strong>Hình A.12 — Ví dụ minh họa tăng cường nhận biết đối với cầu thang có bậc thang chéo (rẻ quạt)</strong></p>
-
-
-<!-- DIAGRAM: word/media/image15.png -->
-
 **CHÚ DẪN:**
 
+A  Vùng mặt bậc an toàn cho di chuyển
 
-<a id="bang-bang-phu-luc-a-10"></a>
-### Bảng Phụ lục A (Phần 10)
+B  Dải đánh dấu mép bậc
 
-| A | Thang dùng cho thoát nạn khẩn cấp | D | Chỉ giới xây dựng |
-| :--- | :--- | :--- | :--- |
-| B | Lối ra khẩn cấp qua lỗ mở trên sàn | E | Chỉ giới đường đỏ |
-| C | Thang cơ động dẫn xuống đất |  |  |
+<p align="center"><strong>Hình A.12 — Ví dụ minh họa tăng cường nhận biết đối với cầu thang có bậc thang chéo (rẻ quạt)</strong></p>
 
 
 <a id="hinh-a_13"></a>
@@ -316,6 +217,12 @@ B  Dải đánh dấu mép bậc
 ![Hình A.13](../figures/images/hinh_a_13.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+- A; Thang dùng cho thoát nạn khẩn cấp; D; Chỉ giới xây dựng
+- B; Lối ra khẩn cấp qua lỗ mở trên sàn; E; Chỉ giới đường đỏ
+- C; Thang cơ động dẫn xuống đất
 
 <p align="center"><strong>Hình A.13 — Ví dụ minh họa giải pháp bố trí thang thoát nạn ngoài nhà lắp đặt cố định và lối ra khẩn cấp qua lỗ mở trên sàn ban công, lô gia</strong></p>
 
@@ -331,32 +238,6 @@ B  Dải đánh dấu mép bậc
 <p align="center"><strong>Hình A.14 — Ví dụ minh họa thang thoát nạn ngoài nhà cố định</strong></p>
 
 
-<!-- DIAGRAM: word/media/image17.png -->
-
-
-<a id="bang-bang-phu-luc-a-11"></a>
-### Bảng Phụ lục A (Phần 11)
-
-| a) Nhà có không gian trống ở mặt sau (mặt bằng) | b) Nhà có không gian trống ở bên cạnh (mặt bằng) |
-| :--- | :--- |
-
-
-<!-- DIAGRAM: word/media/image18.png -->
-
-c) \- Nhà có khoảng lùi ở mặt tiền (mặt bằng)
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-12"></a>
-### Bảng Phụ lục A (Phần 12)
-
-| A | Thang dùng cho thoát nạn khẩn cấp | D | Chỉ giới xây dựng |
-| :--- | :--- | :--- | :--- |
-| B | Lối ra khẩn cấp qua lỗ mở trên sàn | E | Chỉ giới đường đỏ |
-| C | Lối thoát ra ngoài |  |  |
-
-
 <a id="hinh-a_15"></a>
 
 <p align="center">
@@ -365,20 +246,13 @@ c) \- Nhà có khoảng lùi ở mặt tiền (mặt bằng)
 
 </p>
 
-<p align="center"><strong>Hình A.15 — Ví dụ minh họa một số giải pháp bố trí lối ra khẩn cấp và thang thoát nạn ngoài nhà</strong></p>
-
-
-<!-- DIAGRAM: word/media/image19.png -->
-
 **CHÚ DẪN:**
 
+- A; Thang dùng cho thoát nạn khẩn cấp; D; Chỉ giới xây dựng
+- B; Lối ra khẩn cấp qua lỗ mở trên sàn; E; Chỉ giới đường đỏ
+- C; Lối thoát ra ngoài
 
-<a id="bang-bang-phu-luc-a-13"></a>
-### Bảng Phụ lục A (Phần 13)
-
-| A | Khu vực lánh nạn tạm thời | L2 | Chiều rộng thông thủy của ban công (L2 ≥ 600) |
-| :--- | :--- | :--- | :--- |
-| L1 | Chiều dài của mảng tường đặc (L1 ≥ 1 200) | L3 | Chiều rộng thông thủy của lô gia (L3 ≥ 600) |
+<p align="center"><strong>Hình A.15 — Ví dụ minh họa một số giải pháp bố trí lối ra khẩn cấp và thang thoát nạn ngoài nhà</strong></p>
 
 
 <a id="hinh-a_16"></a>
@@ -388,6 +262,11 @@ c) \- Nhà có khoảng lùi ở mặt tiền (mặt bằng)
 ![Hình A.16](../figures/images/hinh_a_16.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+- A; Khu vực lánh nạn tạm thời; L2; Chiều rộng thông thủy của ban công (L2 ≥ 600)
+- L1; Chiều dài của mảng tường đặc (L1 ≥ 1 200); L3; Chiều rộng thông thủy của lô gia (L3 ≥ 600)
 
 <p align="center"><strong>Hình A.16 — Ví dụ minh họa bố trí khu vực lánh nạn tạm thời tại ban công, lô gia</strong></p>
 
@@ -414,22 +293,6 @@ c) \- Nhà có khoảng lùi ở mặt tiền (mặt bằng)
 <p align="center"><strong>Hình A.18 — Ví dụ minh họa thang thoát nạn khẩn cấp tích hợp lan can tự hạ ở mặt ngoài nhà (trạng thái mở để thoát nạn của một phân đoạn thang trong phạm vi 1 tầng)</strong></p>
 
 
-<!-- DIAGRAM: word/media/image22.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-14"></a>
-### Bảng Phụ lục A (Phần 14)
-
-| 1 | Cầu thang bộ loại 1 (cầu thang kín, trong nhà): cầu thang bên trong nhà, được bao che kín bởi kết cấu buồng thang và cửa ra vào có khả năng chịu lửa (ngăn cháy). Tường phía ngoài có thể có lỗ mở |
-| :---: | :--- |
-| 2 | Cầu thang bộ loại 2 (cầu thang bộ hở, trong nhà): cầu thang bên trong nhà, không được bao kín bởi kết cấu buồng thang, không gian cầu thang thông với các không gian khác của nhà |
-| 3 | Cầu thang bộ loại 3 (cầu thang bộ hở, ngoài nhà); cầu thang nằm phía ngoài nhà và không có buồng thang |
-| 4 | Buồng thang bộ loại L1: kết cấu bao che cầu thang bộ trong nhà, có khả năng chịu lửa (ngăn cháy), có lỗ mở lấy ánh sáng ở tường ngoài trên mỗi tầng |
-| 5 | Buồng thang bộ loại L2: kết cấu bao che cầu thang bộ trong nhà, có khả năng chịu lửa (ngăn cháy), có lỗ mở lấy ánh sáng từ trên mái của buồng thang |
-
-
 <a id="hinh-a_19"></a>
 
 <p align="center">
@@ -438,16 +301,15 @@ c) \- Nhà có khoảng lùi ở mặt tiền (mặt bằng)
 
 </p>
 
-<p align="center"><strong>Hình A.19 — Ví dụ minh họa các dạng cầu thang và buồng thang bộ thông thường</strong></p>
-
-
-<!-- DIAGRAM: word/media/image23.png -->
-
 **CHÚ DẪN:**
 
-A  Mặt đất
+- 1; Cầu thang bộ loại 1 (cầu thang kín, trong nhà): cầu thang bên trong nhà, được bao che kín bởi kết cấu buồng thang và cửa ra vào có khả năng chịu lửa (ngăn cháy). Tường phía ngoài có thể có lỗ mở
+- 2; Cầu thang bộ loại 2 (cầu thang bộ hở, trong nhà): cầu thang bên trong nhà, không được bao kín bởi kết cấu buồng thang, không gian cầu thang thông với các không gian khác của nhà
+- 3; Cầu thang bộ loại 3 (cầu thang bộ hở, ngoài nhà); cầu thang nằm phía ngoài nhà và không có buồng thang
+- 4; Buồng thang bộ loại L1: kết cấu bao che cầu thang bộ trong nhà, có khả năng chịu lửa (ngăn cháy), có lỗ mở lấy ánh sáng ở tường ngoài trên mỗi tầng
+- 5; Buồng thang bộ loại L2: kết cấu bao che cầu thang bộ trong nhà, có khả năng chịu lửa (ngăn cháy), có lỗ mở lấy ánh sáng từ trên mái của buồng thang
 
-T  Số tầng nhà
+<p align="center"><strong>Hình A.19 — Ví dụ minh họa các dạng cầu thang và buồng thang bộ thông thường</strong></p>
 
 
 <a id="hinh-a_20"></a>
@@ -458,16 +320,13 @@ T  Số tầng nhà
 
 </p>
 
-<p align="center"><strong>Hình A.20 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà không có tầng hầm hoặc tầng nửa/bán hầm</strong></p>
-
-
-<!-- DIAGRAM: word/media/image24.png -->
-
 **CHÚ DẪN:**
 
 A  Mặt đất
 
 T  Số tầng nhà
+
+<p align="center"><strong>Hình A.20 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà không có tầng hầm hoặc tầng nửa/bán hầm</strong></p>
 
 
 <a id="hinh-a_21"></a>
@@ -478,20 +337,13 @@ T  Số tầng nhà
 
 </p>
 
-<p align="center"><strong>Hình A.21 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà có tầng nửa/bán hầm</strong></p>
-
-
-<!-- DIAGRAM: word/media/image25.png -->
-
 **CHÚ DẪN:**
 
+A  Mặt đất
 
-<a id="bang-bang-phu-luc-a-15"></a>
-### Bảng Phụ lục A (Phần 15)
+T  Số tầng nhà
 
-| A1, A2 | Mặt đất |
-| :--- | :--- |
-| T | Số tầng nhà |
+<p align="center"><strong>Hình A.21 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà có tầng nửa/bán hầm</strong></p>
 
 
 <a id="hinh-a_22"></a>
@@ -502,16 +354,12 @@ T  Số tầng nhà
 
 </p>
 
-<p align="center"><strong>Hình A.22 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà có các cao độ mặt đất khác nhau</strong></p>
-
-
-<!-- DIAGRAM: word/media/image26.png -->
-
 **CHÚ DẪN:**
 
-A  Mặt đất
+- A1, A2; Mặt đất
+- T; Số tầng nhà
 
-T  Số tầng nhà
+<p align="center"><strong>Hình A.22 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà có các cao độ mặt đất khác nhau</strong></p>
 
 
 <a id="hinh-a_23"></a>
@@ -521,6 +369,12 @@ T  Số tầng nhà
 ![Hình A.23](../figures/images/hinh_a_23.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+A  Mặt đất
+
+T  Số tầng nhà
 
 <p align="center"><strong>Hình A.23 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà lệch tầng</strong></p>
 
@@ -540,20 +394,6 @@ Kích thước tính bằng milimét
 Kích thước tính bằng milimét
 
 
-<!-- DIAGRAM: word/media/image28.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-16"></a>
-### Bảng Phụ lục A (Phần 16)
-
-| A | Tay vịn lan can | D | Bản thang |
-| :--- | :--- | :--- | :--- |
-| B | Thanh lan can | E | Chiều rộng tính toán thoát nạn của vế thang |
-| C | Vế thang |  |  |
-
-
 <a id="hinh-a_25"></a>
 
 <p align="center">
@@ -562,24 +402,15 @@ Kích thước tính bằng milimét
 
 </p>
 
+**CHÚ DẪN:**
+
+- A; Tay vịn lan can; D; Bản thang
+- B; Thanh lan can; E; Chiều rộng tính toán thoát nạn của vế thang
+- C; Vế thang
+
 <p align="center"><strong>Hình A.25 — Ví dụ minh họa cách xác định chiều rộng tính toán thoát nạn của vế thang (trường hợp có tường ở một bên vế thang)</strong></p>
 
 Kích thước tính bằng milimét
-
-
-<!-- DIAGRAM: word/media/image29.png -->
-
-**CHÚ DẪN:**
-
-
-<a id="bang-bang-phu-luc-a-17"></a>
-### Bảng Phụ lục A (Phần 17)
-
-| A | Tay vịn lan can |
-| :--- | :--- |
-| B | Thanh lan can |
-| H | Chiều cao tay vịn lan can |
-| L | Chiều rộng khe hở giữa hai thanh lan can |
 
 
 <a id="hinh-a_26"></a>
@@ -590,22 +421,14 @@ Kích thước tính bằng milimét
 
 </p>
 
-<p align="center"><strong>Hình A.26 — Ví dụ minh họa lan can bảo vệ ở các cạnh hở của vế thang, chiếu tới, chiếu nghỉ</strong></p>
-
-
-<!-- DIAGRAM: word/media/image30.png -->
-
 **CHÚ DẪN:**
 
+- A; Tay vịn lan can
+- B; Thanh lan can
+- H; Chiều cao tay vịn lan can
+- L; Chiều rộng khe hở giữa hai thanh lan can
 
-<a id="bang-bang-phu-luc-a-18"></a>
-### Bảng Phụ lục A (Phần 18)
-
-| A | Mặt đất | C | Sàn mái tum |
-| :--- | :--- | :--- | :--- |
-| $A_{m}$ | Diện tích sàn mái | D | Tầng tum |
-| $A_{t}$ | Diện tích sàn mái tum | M1 | Mặt bằng tầng |
-| B | Sàn mái | M2 | Mặt bằng mái |
+<p align="center"><strong>Hình A.26 — Ví dụ minh họa lan can bảo vệ ở các cạnh hở của vế thang, chiếu tới, chiếu nghỉ</strong></p>
 
 
 <a id="hinh-a_27"></a>
@@ -616,23 +439,14 @@ Kích thước tính bằng milimét
 
 </p>
 
-<p align="center"><strong>Hình A.27 — Ví dụ minh họa cách xác định số tầng nhà trường hợp có tầng tum</strong></p>
-
-
-<!-- DIAGRAM: word/media/image31.png -->
-
 **CHÚ DẪN:**
 
+- A; Mặt đất; C; Sàn mái tum
+- $A_{m}$; Diện tích sàn mái; D; Tầng tum
+- $A_{t}$; Diện tích sàn mái tum; M1; Mặt bằng tầng
+- B; Sàn mái; M2; Mặt bằng mái
 
-<a id="bang-bang-phu-luc-a-19"></a>
-### Bảng Phụ lục A (Phần 19)
-
-| 1 | Vách ngăn cháy hoặc màn ngăn cháy bảo đảm El 45 |
-| :--- | :--- |
-| 2 | Đường thoát nạn đi qua cầu thang bộ |
-| 3 | Đường thoát nạn đi qua đường dốc |
-| CĐMĐ | Cao độ mặt đất |
-| CĐSH | Cao độ sàn tầng hầm hoặc tầng nửa/bán hầm |
+<p align="center"><strong>Hình A.27 — Ví dụ minh họa cách xác định số tầng nhà trường hợp có tầng tum</strong></p>
 
 
 <a id="hinh-a_28"></a>
@@ -643,20 +457,15 @@ Kích thước tính bằng milimét
 
 </p>
 
-<p align="center"><strong>Hình A.28 — Ví dụ minh họa ngăn cách khu vực để xe ở tầng hầm hoặc nửa hầm theo 9.3.3.5.4</strong></p>
-
-
-<!-- DIAGRAM: word/media/image32.png -->
-
 **CHÚ DẪN:**
 
+- 1; Vách ngăn cháy hoặc màn ngăn cháy bảo đảm El 45
+- 2; Đường thoát nạn đi qua cầu thang bộ
+- 3; Đường thoát nạn đi qua đường dốc
+- CĐMĐ; Cao độ mặt đất
+- CĐSH; Cao độ sàn tầng hầm hoặc tầng nửa/bán hầm
 
-<a id="phu-luc-a-muc-1"></a>
-## 1  BAN CÔNG
-
-
-<a id="phu-luc-a-muc-2"></a>
-## 2  LÔ GIA
+<p align="center"><strong>Hình A.28 — Ví dụ minh họa ngăn cách khu vực để xe ở tầng hầm hoặc nửa hầm theo 9.3.3.5.4</strong></p>
 
 
 <a id="hinh-a_29"></a>
@@ -666,6 +475,12 @@ Kích thước tính bằng milimét
 ![Hình A.29](../figures/images/hinh_a_29.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+- 1 Ban công
+
+- 2 Lô gia
 
 <p align="center"><strong>Hình A.29 — Ví dụ minh họa ban công, lô gia</strong></p>
 
@@ -679,16 +494,6 @@ Kích thước tính bằng milimét
 </p>
 
 <p align="center"><strong>Hình A.30 — Ví dụ minh họa giải pháp che chắn bồn nước lắp đặt trên mái</strong></p>
-
-
-<!-- DIAGRAM: word/media/image34.jpeg -->
-
-a) \- Thang ở trạng thái xếp dọc, ép sát bề mặt tường (vị trí lối ra khẩn cấp trên cùng)
-
-
-<!-- DIAGRAM: word/media/image35.jpeg -->
-
-b) \- Thang ở trạng thái mở ra để sử dụng (vị trí lối ra khẩn cấp trên cùng)
 
 
 <a id="hinh-a_31"></a>
@@ -738,7 +543,8 @@ Thư mục tài liệu tham khảo
 [15] TCVN 13456, Phòng cháy chữa cháy - Phương tiện chiếu sáng sự cố và chì dẫn thoát nạn - Yêu cầu thiết kế, lắp đặt;
 
 
-<!-- FORMULA_IMAGE_PLACEHOLDER: 4ad1597d -->
+[16] SP 486.1311500.2020 Перечень зданий, сооружений, помещений и оборудования, подлежащих защите автоматическими установками пожаротушения и системами пожарной сигнализации (Danh mục nhà, công trình, gian phòng và thiết bị phải được bảo vệ bằng các thiết bị chữa cháy tự động và hệ thống báo cháy)
+
 
 Mục lục
 

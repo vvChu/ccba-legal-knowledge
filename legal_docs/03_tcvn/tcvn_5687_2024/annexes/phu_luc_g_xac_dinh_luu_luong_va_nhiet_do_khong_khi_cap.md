@@ -6,69 +6,49 @@
 <a id="muc-g-1"></a>
 ### G.1  Lưu lượng không khí cấp vào L, tính bằng $m^{3}$/h, cho hệ thống thông gió và điều hoà không khí phải được xác định trên cơ sở tính toán và chọn giá trị lưu lượng lớn nhất để đảm bảo:
 
-a) \- Tiêu chuẩn vệ sinh - theo G.2;
+a) Tiêu chuẩn vệ sinh - theo G.2;
 
-b) \- Tiêu chuẩn phòng chống cháy nổ - theo G.3.
+b) Tiêu chuẩn phòng chống cháy nổ - theo G.3.
 
 
 <a id="muc-g-2"></a>
 ### G.2  Lưu lượng không khí phải được xác định riêng biệt cho điều kiện mùa nóng và mùa lạnh khi lấy đại lượng lớn nhất tính theo các công thức từ (G.1) đến (G.7) với khối lượng riêng của không khí bằng 1,2 kg/$m^{3}$:
 
-a) \- Tính theo lượng nhiệt thừa (nhiệt hiện):
-
-
-$$L = L_{h,cb} + \frac{3,6Q - cL_{h,cb}(t_{h,cb} - t_V)}{c(t_R - t_V)}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID5" -->
+a) Tính theo lượng nhiệt thừa (nhiệt hiện):
 
 
 <a id="formula-g_1"></a>
-$$\dots \qquad (G.1)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_1" -->
-
+$$L = L_{h,cb} + \frac{3,6Q - cL_{h,cb}(t_{h,cb} - t_V)}{c(t_R - t_V)} \qquad (G.1)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID5" -->
 Nhiệt bức xạ mặt trời trực xạ và tán xạ đi vào công trình cần được tính toán khi thiết kế:
 
 &nbsp;&nbsp;\- Thông gió công trình: cho chu kỳ mùa nóng, kể cả thông gió làm mát có dùng phương pháp làm mát bằng bay hơi;
 
 &nbsp;&nbsp;\- Điều hoà không khí: cho cả chu kỳ mùa nóng hay mùa lạnh;
 
-b) \- Tính theo lượng độc hại hay lượng chất cháy nổ tỏa ra:
-
-
-$$L = L_{h,cb} + \frac{M_i - L_{h,cb}(C_{h,cb} - C_V)}{C_R - C_V}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID6" -->
+b) Tính theo lượng độc hại hay lượng chất cháy nổ tỏa ra:
 
 
 <a id="formula-g_2"></a>
-$$\dots \qquad (G.2)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_2" -->
-
+$$L = L_{h,cb} + \frac{M_i - L_{h,cb}(C_{h,cb} - C_V)}{C_R - C_V} \qquad (G.2)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID6" -->
 Khi có hiện tượng lan tỏa đồng thời một số chất độc hại mang hiệu ứng tác động tổng hợp thì lưu lượng không khí trao đổi được xác định như tổng lưu lượng thông gió xác định theo từng chất độc hại riêng biệt.
 
-c) \- Theo lượng ẩm thừa (hơi nước):
-
-
-$$L = L_{h,cb} + \frac{W - 1,2(d_{h,cb} - d_V)}{1,2(d_R - d_V)}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID7" -->
+c) Theo lượng ẩm thừa (hơi nước):
 
 
 <a id="formula-g_3"></a>
-$$\dots \qquad (G.3)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_3" -->
-
+$$L = L_{h,cb} + \frac{W - 1,2(d_{h,cb} - d_V)}{1,2(d_R - d_V)} \qquad (G.3)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID7" -->
 Đối với các phòng có lượng ẩm thừa còn cần phải kiểm tra lưu lượng trao đổi không khí có đủ cho mục đích ngăn ngừa hiện tượng đọng sương trên bề mặt trong của tường ngoài công trình hay không.
 
-d) \- Theo tổng lượng nhiệt thừa (nhiệt toàn phần):
-
-
-$$L = L_{h,cb} + \frac{3,6Q_0 - 1,2L_{h,cb}(I_{h,cb} - I_V)}{1,2(I_R - I_V)}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID8" -->
+d) Theo tổng lượng nhiệt thừa (nhiệt toàn phần):
 
 
 <a id="formula-g_4"></a>
-$$\dots \qquad (G.4)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_4" -->
-
-e) \- Theo số lần trao đổi không khí:
+$$L = L_{h,cb} + \frac{3,6Q_0 - 1,2L_{h,cb}(I_{h,cb} - I_V)}{1,2(I_R - I_V)} \qquad (G.4)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID8" -->
+e) Theo số lần trao đổi không khí:
 
 | L = $mV_{p}$ | (G.5) |
 | :--- | :--- |
@@ -113,25 +93,15 @@ Những thông số không khí như $t_{h,cb}$, $d_{h,cb}$, $I_{h,cb}$ cần ph
 ### G.4  Lưu lượng không khí $L_{ck}$ của hệ thống thông gió làm việc theo chu kỳ có công suất quạt là $L_{q}$ , $m^{3}$/h, được xác định từ số phút làm việc z liên tục trong mỗi giờ theo công thức sau:
 
 
-$$L_{ck} = \frac{L_q z}{60}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID9" -->
-
-
 <a id="formula-g_8"></a>
-$$\dots \qquad (G.8)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_8" -->
-
-
+$$L_{ck} = \frac{L_q z}{60} \qquad (G.8)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID9" -->
 <a id="muc-g-5"></a>
 ### G.5  Nhiệt độ không khí cấp vào phòng từ các hệ thống thông gió cơ khí và điều hoà không khí $t_{v}$ cần được kể đến độ tăng nhiệt độ Δt, tính bằng độ Kenvin (K), khi đi qua quạt:
 
-Δt = 10$^{-3}$ P
-
-
 <a id="formula-g_9"></a>
-$$\dots \qquad (G.9)$$
+$$\Delta t = 10^{-3} P \qquad (G.9)$$
 <!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_9" -->
-
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- P  là áp suất toàn phần của quạt, tính bằng Pascan (Pa).
@@ -174,7 +144,8 @@ Chênh lệch áp suất qua các bộ phận cản khói theo Bảng G.1.
 | 2. Có trang bị sprinkler | 2,745 | 25 |
 | 2. Có trang bị sprinkler | 4,575 | 35 |
 | 2. Có trang bị sprinkler | 6,405 | 45 |
-| **<sup>1)</sup> Đối với hệ thống kiểm soát khói theo vùng, chênh lệch áp suất được yêu cầu đo giữa vùng khói và không gian bên cạnh khi mà các khu vực bị ảnh hưởng ở trạng thái kiểm soát khói.** |  |  |
+
+<sup>1)</sup> Đối với hệ thống kiểm soát khói theo vùng, chênh lệch áp suất được yêu cầu đo giữa vùng khói và không gian bên cạnh khi mà các khu vực bị ảnh hưởng ở trạng thái kiểm soát khói.
 
 > **CHÚ THÍCH:**
 >
@@ -195,14 +166,9 @@ Hệ thống thanh lọc khói (purging air), nếu được cho phép theo [12]
 Lưu lượng không khí ($L_{a}$) để bù đắp lưu lượng các sản phẩm cháy ($L_{sm}$) được thải ra khỏi phòng/không gian khí có cháy được đảm bảo bằng cách cấp không khí bên ngoài vào phần dưới của phòng/không gian đó (là phần của gian phòng/không gian mà được bảo vệ bởi thông gió chống khói hút xả) nằm dưới lớp khói khi có cháy). Khối lượng không khí cấp $G_{a}$ được xác định theo công thức:
 
 
-$$G_a = \frac{G_{sm}}{1 - n}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID10" -->
-
-
 <a id="formula-g_10"></a>
-$$\dots \qquad (G.10)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_10" -->
-
+$$G_a = \frac{G_{sm}}{1 - n} \qquad (G.10)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID10" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $G_{sm}$  là khối lượng các sản phẩm cháy được thải, tính bằng kg/s;
@@ -212,25 +178,15 @@ trong đó:
 Để xác định lưu lượng không khí cấp cần thiết, sử dụng các công thức:
 
 
-$$L_a = \frac{G_{sm}}{\rho_a}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID11" -->
-
-
 <a id="formula-g_11"></a>
-$$\dots \qquad (G.11)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_11" -->
-
+$$L_a = \frac{G_{sm}}{\rho_a} \qquad (G.11)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID11" -->
 hoặc
 
 
-$$L_{sm} = L_a \frac{T_a}{T_{sm}}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID12" -->
-
-
 <a id="formula-g_12"></a>
-$$\dots \qquad (G.12)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_G_12" -->
-
+$$L_{sm} = L_a \frac{T_a}{T_{sm}} \qquad (G.12)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID12" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $L_{a}$, $L_{sm}$ là lưu lượng tương ứng của không khí cấp và các sản phẩm cháy được thải, tính bằng $m^{3}$/s hoặc $m^{3}$/h;

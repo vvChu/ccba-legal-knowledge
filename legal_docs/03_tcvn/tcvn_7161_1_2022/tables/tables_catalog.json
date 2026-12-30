@@ -2,7 +2,7 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "tcvn_7161_1_2022",
-  "total_tables": 18,
+  "total_tables": 16,
   "tables": [
     {
       "table_id": "bang_01",
@@ -151,7 +151,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 6 - Hệ số hiệu chỉnh",
       "title_source": "caption",
-      "rows_count": 3,
+      "rows_count": 10,
       "columns_count": 2,
       "headers": [
         "Độ cao tương đương<br>m",
@@ -443,50 +443,6 @@
         "bang-bang-g-6",
         "muc-g-5-1-1"
       ]
-    },
-    {
-      "table_id": "bang_phu_luc_1",
-      "file_stem": "bang_phu_luc_1",
-      "table_number": "PL1",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng Phụ lục 1",
-      "title_source": "caption",
-      "rows_count": 0,
-      "columns_count": 2,
-      "headers": [
-        "a) Lò nung và tủ chứa nhiên liệu",
-        "b) Chi tiết của chén nung"
-      ],
-      "csv_path": "tables/csv/bang_phu_luc_1.csv",
-      "json_path": "tables/json/bang_phu_luc_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_phu_luc_1_2",
-      "file_stem": "bang_phu_luc_1_2",
-      "table_number": "PL1_2",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng Phụ lục 1 (Phần 2)",
-      "title_source": "caption",
-      "rows_count": 0,
-      "columns_count": 2,
-      "headers": [
-        "1  Giắc chỉnh cao độ<br>2  Thiết bị đo lưu lượng<br>3  Không khí<br>4  Chất chữa cháy",
-        "5  Dây làm nóng giữa lớp vách bên trong và lớp vách bên ngoài<br>6  Cặp nhiệt điện<br>7  Đầu cấp nhiệt"
-      ],
-      "csv_path": "tables/csv/bang_phu_luc_1_2.csv",
-      "json_path": "tables/json/bang_phu_luc_1_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
     }
   ]
 }

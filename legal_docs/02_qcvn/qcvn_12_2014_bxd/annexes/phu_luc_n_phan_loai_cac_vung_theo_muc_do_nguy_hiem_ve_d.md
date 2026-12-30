@@ -2,14 +2,6 @@
 <a id="phu-luc-n"></a>
 ## PHỤ LỤC N (Quy định) — Phân loại các vùng theo mức độ nguy hiểm về điện
 
-a - Hình chiếu cạnh, khu vực có bồn tắm
-
-b - Hình chiếu bằng
-
-c - Hình chiếu bằng (có vách ngăn cố định và bán kính xác định khoảng cách nhỏ nhất quanh vách ngăn)
-
-d - Hình chiếu cạnh, khu vực có vòi hoa sen
-
 
 <a id="hinh-n_1"></a>
 
@@ -20,14 +12,6 @@ d - Hình chiếu cạnh, khu vực có vòi hoa sen
 </p>
 
 <p align="center"><strong>Hình N.1 — Kích thước các vùng trong khu vực có bồn tắm hoặc vòi hoa sen có chậu hứng</strong></p>
-
-a - Hình chiếu cạnh
-
-b - Hình chiếu cạnh (có vách ngăn cố định và bán kính xác định khoảng cách nhỏ nhất từ đầu phía trên của vách ngăn)
-
-c - Hình chiếu bằng (với vị trí khác nhau của đầu phun nước ra cố định)
-
-
 
 <a id="hinh-n_2"></a>
 

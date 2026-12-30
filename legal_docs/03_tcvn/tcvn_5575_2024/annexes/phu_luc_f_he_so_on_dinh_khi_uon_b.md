@@ -12,22 +12,12 @@
 
 &nbsp;&nbsp;\- Khi $\varphi_{1}$ ≤ 0,85
 
-$\varphi_{b}$ = $\varphi_{1}$
-
-
 <a id="formula-f_1"></a>
-$$\dots \qquad (F.1)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_F_1" -->
-
+$$\varphi_{b} = \varphi_{1} \qquad (F.1)$$
 &nbsp;&nbsp;\- Khi $\varphi_{1}$ > 0, 85
 
-$\varphi_{b}$ = 0,68 + 0,21$\varphi_{1}$ ≤ 1
-
-
 <a id="formula-f_2"></a>
-$$\dots \qquad (F.2)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_F_2" -->
-
+$$\varphi_{b} = 0,68 + 0,21\varphi_{1} \le 1 \qquad (F.2)$$
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $\varphi_{1}$ được tính theo công thức:
@@ -48,13 +38,10 @@ trong đó:
 <a id="muc-f-3"></a>
 ### F.3  Giá trị hệ số Ψ trong công thức (F.3) được tính theo các công thức trong các bảng F.1 và F.2 phụ thuộc vào số điểm liên kết cánh chịu nén, loại tải trọng và hệ số α. Giá trị hệ số α được tính như sau:
 
-a) \- Đối với thép chữ I cán:
+a) Đối với thép chữ I cán:
 
 
-$$`.
-    -   `\alpha = k \frac{I_t}{I_y} \left( \frac{L_{er}}{h} \right)^2`
-    -   Add the tag: `\qquad (F.4)`
-    -   End with `$$
+$$\alpha = k \frac{I_t}{I_y} \left(\frac{L_{ef}}{h}\right)^2 \qquad (F.4)$$
 <!-- formula_id: "F_TCVN_5575_2024_RID740" -->
 
 trong đó:
@@ -69,7 +56,7 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- 1,54 - khi có liên kết;
 
-b) \- Đối với chữ I tổ hợp hàn từ các bản thép hoặc tổ hợp bằng liên kết ma sát cánh với bụng:
+b) Đối với chữ I tổ hợp hàn từ các bản thép hoặc tổ hợp bằng liên kết ma sát cánh với bụng:
 
 
 $$\alpha = k \left( \frac{L_{ef} t_f}{h_m b_f} \right)^2 \left( 1 + \frac{0.5 h_m t_w^3}{b_f t_f^3} \right) \qquad (\text{F. 5})$$
@@ -121,63 +108,29 @@ Trong các trường hợp, khi tại phần công xôn của dầm cánh chịu
 <a id="bang-bang-f-1"></a>
 ### Bảng F.1 - Hệ số Ψ cho dầm tiết diện chữ I có hai trục đối xứng
 
-| Số điểm liên kết cánh chịu nén trong nhịp | Loại tải trọng trong nhịp | Biểu đồ $M_{x}$ trên đoạn $L_{ef}$ $L$ | $C_{1}$ | $C_{2}$ | Cánh được chất tải | Giá trị Ψ khi α — ≥ 0,1; ≤ 40 | Giá trị Ψ khi α — > 40; ≤ 400 |  |
-| :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $q_1 = 10 \cdot K \cdot \sqrt{P} \tag{1}$ | $và kết thúc bằng$ | 1,37 | 0,55 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $P, \quad \frac{L}{4}$ | $Hình ảnh bạn cung cấp là một biểu đồ hình học (biểu đồ nội lực hoặc biểu đồ phân bố tải trọng), không chứa công thức toán học hay ký hiệu văn bản nào để chuyển đổi sang LaTeX.$ | 1,49 | 0,41 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $\text{Hình ảnh không chứa công thức toán học để chuyển đổi sang LaTeX.}$ | $Hình ảnh bạn cung cấp là một biểu đồ hình học (biểu đồ bao mô-men hoặc biểu đồ phân bố tải trọng), không chứa công thức toán học hay ký hiệu văn bản. Do đó, không có nội dung để chuyển đổi sang mã LaTeX.$ | 1,10 | 0,50 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $Hình ảnh bạn cung cấp là một sơ đồ kết cấu (dầm chịu lực), không chứa công thức toán học. Do đó, không có mã LaTeX tương ứng để chuyển đổi.$ | $M_{\text{sup}} = M_{\text{sp}}$ | 1,73 | 1,40 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $Hình ảnh bạn cung cấp là một sơ đồ kết cấu (dầm đơn giản chịu tải trọng phân bố đều), không chứa công thức toán học. Do đó, không có nội dung để chuyển đổi sang mã LaTeX.$ | $--$ | 1,13 | 0,46 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $Ảnh này không chứa công thức toán học nào mà chỉ là một sơ đồ cơ học (dầm đơn giản chịu tải trọng phân bố đều và có các mômen tập trung ở hai đầu). Do không có công thức, hệ thống trả về khối trống hoặc không thể trích xuất.$ | $M_{s,p} = M_{s,\rho}$ |  |  | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $Xin lỗi, hình ảnh bạn cung cấp là một sơ đồ kết cấu cơ học (dầm đơn giản chịu momen) chứ không chứa công thức toán học nào. Vui lòng cung cấp hình ảnh có chứa công thức để tôi có thể chuyển đổi sang mã LaTeX KaTeX cho bạn.$ | $M \quad \text{.................} \quad M$ | 1,00 | - | - | $C_1\sqrt{0,95\alpha+5,78}$ | $C_1\sqrt{0,95\alpha+5,78}$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $Hình ảnh bạn cung cấp là một sơ đồ cơ học (dầm đơn giản chịu mô-men xoắn/uốn ở đầu) chứ không chứa công thức toán học hay ký hiệu LaTeX nào để chuyển đổi.$ | $M$ | 1,88 | - | - | $C_1\sqrt{0,95\alpha+5,78}$ | $C_1\sqrt{0,95\alpha+5,78}$ |  |
-| 1. Không có điểm liên kết $L_{ef}$ = L | $\text{Hình ảnh chỉ chứa sơ đồ dầm chịu lực, không có công thức toán học}$ | $M$ | 2,77 | - | - | $C_1\sqrt{0,95\alpha+5,78}$ | $C_1\sqrt{0,95\alpha+5,78}$ |  |
-| 2. Hai hay nhiều điểm liên kết chia nhịp L thành các đoạn bằng nhau | Bất kỳ | $L_{\text{ef}}$ | - | - | Bất kỳ | 2,25 + 0,07+ | 2,25 + 0,07+ | 3,6 + 0,04α - 3,5.10$^{-5}$ $\alpha^{2}$ |
-| 3. Một điểm liên kết ở giữa | $L/2, \quad P$ | $L_{\text{ef}}$ | - | - | Bất kỳ | 1,75$Ψ_{1}$ | 1,75$Ψ_{1}$ | 1,75$Ψ_{1}$ |
-| 3. Một điểm liên kết ở giữa | $P$ | $l_{ot}$ | - | - | Chịu nén | 1,14$Ψ_{1}$ | 1,14$Ψ_{1}$ | 1,14$Ψ_{1}$ |
-| 3. Một điểm liên kết ở giữa | $P$ | $l_{ot}$ | - | - | Chịu kéo | 1, 60$Ψ_{1}$ | 1, 60$Ψ_{1}$ | 1, 60$Ψ_{1}$ |
-| 3. Một điểm liên kết ở giữa | $Hình ảnh này không chứa công thức toán học nào cần chuyển đổi (chỉ hiển thị sơ đồ dầm đơn giản chịu tải trọng phân bố đều). Do đó, không có biểu thức LaTeX nào được tạo ra.$ | $L_{\text{ef}}$ | - | - | Chịu nén | 1,14$Ψ_{1}$ | 1,14$Ψ_{1}$ | 1,14$Ψ_{1}$ |
-| 3. Một điểm liên kết ở giữa | $Hình ảnh này không chứa công thức toán học nào cần chuyển đổi (chỉ hiển thị sơ đồ dầm đơn giản chịu tải trọng phân bố đều). Do đó, không có biểu thức LaTeX nào được tạo ra.$ | $L_{\text{ef}}$ | - | - | Chịu kéo | 1,30$Ψ_{1}$ | 1,30$Ψ_{1}$ | 1,30$Ψ_{1}$ |
+| Số điểm liên kết cánh chịu nén trong nhịp | Loại tải trọng trong nhịp | Biểu đồ M<sub>x</sub> trên đoạn L<sub>ef</sub> | C<sub>1</sub> | C<sub>2</sub> | Cánh được chất tải | Giá trị Ψ khi α — ≥ 0,1; ≤ 40 | Giá trị Ψ khi α — > 40; ≤ 400 | col_9 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_10694da1ad.png) | ![Sơ đồ](../figures/images/tbl_f_1_782a54287a.png) | 1,37 | 0,55 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_f21f21fdfa.png) | ![Sơ đồ](../figures/images/tbl_f_1_297d0141c1.png) | 1,49 | 0,41 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_8cae7043a7.png) | ![Sơ đồ](../figures/images/tbl_f_1_6fed3990ca.png) | 1,10 | 0,50 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_3218ba8878.png) | ![Sơ đồ](../figures/images/tbl_f_1_e31cae6cec.png) | 1,73 | 1,40 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_4ea2ffb9dc.png) | ![Sơ đồ](../figures/images/tbl_f_1_36f077ced4.png) | 1,13 | 0,46 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_175da9cae2.png) | ![Sơ đồ](../figures/images/tbl_f_1_5a0c8dd20c.png) |  |  | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_580857d23c.png) | ![Sơ đồ](../figures/images/tbl_f_1_bfbe219046.png) | 1,00 | - | - | $C_1\sqrt{0,95\alpha+5,78}$ | $C_1\sqrt{0,95\alpha+5,78}$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_cc3f05b173.png) | ![Sơ đồ](../figures/images/tbl_f_1_775015d385.png) | 1,88 | - | - | $C_1\sqrt{0,95\alpha+5,78}$ | $C_1\sqrt{0,95\alpha+5,78}$ |  |
+| 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_510363f85b.png) | ![Sơ đồ](../figures/images/tbl_f_1_2f0d06d06a.png) | 2,77 | - | - | $C_1\sqrt{0,95\alpha+5,78}$ | $C_1\sqrt{0,95\alpha+5,78}$ |  |
+| 2. Hai hay nhiều điểm liên kết chia nhịp L thành các đoạn bằng nhau | Bất kỳ | ![Sơ đồ](../figures/images/tbl_f_1_aae57fbe46.png) | - | - | Bất kỳ | 2,25 + 0,07+ | 2,25 + 0,07+ | 3,6 + 0,04α - 3,5.10<sup>-5</sup> α<sup>2</sup> |
+| 3. Một điểm liên kết ở giữa | ![Sơ đồ](../figures/images/tbl_f_1_6341759f99.png) | ![Sơ đồ](../figures/images/tbl_f_1_7e6747c063.png) | - | - | Bất kỳ | 1,75Ψ<sub>1</sub> | 1,75Ψ<sub>1</sub> | 1,75Ψ<sub>1</sub> |
+| 3. Một điểm liên kết ở giữa | ![Sơ đồ](../figures/images/tbl_f_1_14edfcfebb.png) | ![Sơ đồ](../figures/images/tbl_f_1_929fbb0cb9.png) | - | - | Chịu nén | 1,14Ψ<sub>1</sub> | 1,14Ψ<sub>1</sub> | 1,14Ψ<sub>1</sub> |
+| 3. Một điểm liên kết ở giữa | ↳ | ↳ | - | - | Chịu kéo | 1, 60Ψ<sub>1</sub> | 1, 60Ψ<sub>1</sub> | 1, 60Ψ<sub>1</sub> |
+| 3. Một điểm liên kết ở giữa | ![Sơ đồ](../figures/images/tbl_f_1_179bbc89da.png) | ![Sơ đồ](../figures/images/tbl_f_1_8a2816acb9.png) | - | - | Chịu nén | 1,14Ψ<sub>1</sub> | 1,14Ψ<sub>1</sub> | 1,14Ψ<sub>1</sub> |
+| 3. Một điểm liên kết ở giữa | ↳ | ↳ | - | - | Chịu kéo | 1,30Ψ<sub>1</sub> | 1,30Ψ<sub>1</sub> | 1,30Ψ<sub>1</sub> |
 
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
+> **CHÚ THÍCH 1:** Đối với các sơ đồ ở điểm 1 trong bảng, trong các công thức tính Ψ lấy dấu “-” khi tải trọng đặt ở cánh trên, lấy dấu “+” khi tải trọng đặt ở cánh dưới.
 >
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
+> **CHÚ THÍCH 2:** Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
 >
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> CHÚ THÍCH 2: Giá trị Ψ lấy bằng giá trị Ψ ứng với trường hợp có hai hay nhiều điểm liên kết cánh chịu nén trong nhịp (xem điểm 2).
->
-> CHÚ THÍCH 3: Các tiết diện gối tựa của dầm được giữ chống lật.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Đối với các sơ đồ ở điểm 1 trong bảng, trong các công thức tính Ψ lấy dấu “-” khi tải trọng đặt ở cánh trên, lấy dấu “+” khi tải trọng đặt ở cánh dưới.
+> **CHÚ THÍCH 3:** Các tiết diện gối tựa của dầm được giữ chống lật.
 
 
 <a id="bang-bang-f-2"></a>
@@ -185,9 +138,9 @@ Trong các trường hợp, khi tại phần công xôn của dầm cánh chịu
 
 | Loại tải trọng | Cánh được chất tải | Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — ≥ 4; ≤ 28 | Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — > 28; ≤ 100 |
 | :--- | :--- | :--- | :--- |
-| $P$ | Chịu kéo | 1,0 + 0,16α | 4,0 + 0, 05α |
-| $P$ | Chịu nén | 6,2 + 0, 08α | 7,0 + 0, 05α |
-| $q$ | Chịu kéo | $1,42\sqrt{\alpha}$ | $1,42\sqrt{\alpha}$ |
+| ![Sơ đồ](../figures/images/tbl_f_2_5b7bf7e31d.png) | Chịu kéo | 1,0 + 0,16α | 4,0 + 0, 05α |
+| ↳ | Chịu nén | 6,2 + 0, 08α | 7,0 + 0, 05α |
+| ![Sơ đồ](../figures/images/tbl_f_2_283a6b37ea.png) | Chịu kéo | $1,42\sqrt{\alpha}$ | $1,42\sqrt{\alpha}$ |
 
 > **CHÚ THÍCH:** Hệ số α lấy theo các công thức (F.4) và (F.5) với các giá trị k như đối với các sơ đồ có các liên kết cánh chịu nén trong nhịp: k = 1,54 và k = 8 ứng với $h_{m}$ tương ứng.
 
@@ -212,10 +165,7 @@ Trong các công thức từ (F.6) đến (F.8):
 $Ψ_{a}$ là hệ số, được tính theo công thức:
 
 
-$$`.
--   Write `\psi_a = (B + \sqrt{B^2 + C})D`.
--   Add the tag `\qquad (F.9)`.
--   End with `$$
+$$\psi_a = \left(B + \sqrt{B^2 + C}\right) D \qquad (F.9)$$
 <!-- formula_id: "F_TCVN_5575_2024_RID776" -->
 
 h  là khoảng cách giữa các trục của các cánh;
@@ -259,10 +209,7 @@ $$\delta = n + 0.734 \beta \qquad (F.10)$$
 <!-- formula_id: "F_TCVN_5575_2024_RID779" -->
 
 
-$$`.
-    *   Write `\mu = n + 1,145\beta`.
-    *   Add the tag: `\tag{F.11}`.
-    *   End with `$$
+$$\mu = n + 1,145\beta \qquad (F.11)$$
 <!-- formula_id: "F_TCVN_5575_2024_RID780" -->
 
 
@@ -291,10 +238,10 @@ trong đó: các giá trị n, $b_{1}$, h, $I_{2}$ , $L_{ef}$ được xác đ�
 
 | Sơ đồ tiết diện và vị trí đặt tải trọng | Hệ số B khi tải trọng — tập trung ở giữa nhịp | Hệ số B khi tải trọng — phân bố đều | Hệ số B khi tải trọng — gây uốn thuần tuý |
 | :--- | :--- | :--- | :--- |
-| $\begin{aligned}<br>I &\downarrow \\<br>T &\downarrow<br>\end{aligned}$ | δ | μ | β |
-| $Hình ảnh bạn cung cấp là các ký hiệu hình học/kỹ thuật (biểu diễn tải trọng tập trung lên dầm), không chứa công thức toán học hay ký tự văn bản để chuyển đổi sang LaTeX.$ | δ - 1 | μ - 1 | β |
-| $Hình ảnh bạn cung cấp là các ký hiệu hình học (ký hiệu dung sai độ vuông góc), không phải là một công thức toán học có chứa ký tự, số hiệu hay đơn vị đo lường. Do đó, không thể chuyển đổi thành mã LaTeX theo yêu cầu của bạn.$ | 1 - δ | 1 - μ | -β |
-| $Hình ảnh bạn cung cấp là sơ đồ minh họa kỹ thuật (hình vẽ), không chứa công thức toán học hay ký hiệu cần chuyển đổi sang LaTeX.$ | -δ | -μ | -β |
+| ![Sơ đồ](../figures/images/tbl_f_4_2f441e39d1.png) | δ | μ | β |
+| ![Sơ đồ](../figures/images/tbl_f_4_184504c4f0.png) | δ - 1 | μ - 1 | β |
+| ![Sơ đồ](../figures/images/tbl_f_4_ad7aa49cf6.png) | 1 - δ | 1 - μ | -β |
+| ![Sơ đồ](../figures/images/tbl_f_4_bfb738d65a.png) | -δ | -μ | -β |
 
 
 <a id="bang-bang-f-5"></a>

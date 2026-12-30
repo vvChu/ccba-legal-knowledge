@@ -4,25 +4,37 @@
   "table_title": "Bảng 10 - Độ mảnh quy ước giới hạn của phần vươn cánh cấu kiện chịu nén đúng tâm có tiết diện đặc $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
   "archetype": "FOOTNOTE_RICH",
   "headers": [
-    "Tiết diện — $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
-    "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — 0,36 + 0,10$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,43 + 0,08$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,40 + 0,07$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
-    "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — (36) — (37) — (38)"
+    "Tiết diện",
+    "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4",
+    "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4"
   ],
   "rows": [
     {
       "_row_id": 1,
-      "Tiết diện — $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$": "$b_{ef}, \\quad a_{ef}$",
-      "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — 0,36 + 0,10$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,43 + 0,08$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,40 + 0,07$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$": "0,85 + 0,19$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
-      "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — (36) — (37) — (38)": "(39)"
+      "Tiết diện": "[Sơ đồ: figures/images/tbl_10_c3eebcbf61.png]",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4": "0,85 + 0,19$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4 (2)": "(36)"
     },
     {
       "_row_id": 2,
-      "Tiết diện — $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$": "**Các ký hiệu trong Bảng 10:\n$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là độ mảnh quy ước của cấu kiện, dùng trong tính toán ổn định khi chịu nén đúng tâm.**",
-      "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — 0,36 + 0,10$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,43 + 0,08$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 0,40 + 0,07$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$": "",
-      "Giá trị $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ khi 0,8 ≤$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$≤ 4 — (36) — (37) — (38)": ""
+      "Tiết diện": "[Sơ đồ: figures/images/tbl_10_fc15d19175.png]",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4": "0,43 + 0,08",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4 (2)": "(37)"
+    },
+    {
+      "_row_id": 3,
+      "Tiết diện": "[Sơ đồ: figures/images/tbl_10_a4070d732c.png]",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4": "0,40 + 0,07",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4 (2)": "(38)"
+    },
+    {
+      "_row_id": 4,
+      "Tiết diện": "[Sơ đồ: figures/images/tbl_10_0bdd35fc07.png]",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4": "0,85 + 0,19",
+      "Giá trị $\\bar{\\lambda}_{uf}$ khi 0,8 ≤≤ 4 (2)": "(39)"
     }
   ],
-  "footnotes": {
-    "(36)": "**CHÚ THÍCH:** Đối với phần vươn cánh được viền bằng các sườn, giá trị độ mảnh quy ước giới hạn $\\bar{\\lambda}_{ef}$ tính được theo các công thức (36) và (37) cần được nhân với hệ số 1,5, còn theo công thức (38) - nhân với 1,6."
-  }
+  "footnotes": [
+    "Các ký hiệu trong Bảng 10:\n$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là độ mảnh quy ước của cấu kiện, dùng trong tính toán ổn định khi chịu nén đúng tâm."
+  ]
 }

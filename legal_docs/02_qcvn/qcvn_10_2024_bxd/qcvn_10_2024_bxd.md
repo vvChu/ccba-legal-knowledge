@@ -110,9 +110,9 @@ National technical regulation on constructions accessibility
 <a id="muc-1-1-2"></a>
 ### 1.1.2  Các công trình xây dựng phải đảm bảo tiếp cận sử dụng cho người gặp khó khăn khi tiếp cận bao gồm:
 
-a) \- Nhà chung cư;
+a) Nhà chung cư;
 
-b) \- Công trình công cộng:
+b) Công trình công cộng:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Công trình giáo dục, đào tạo, nghiên cứu;
 
@@ -126,7 +126,7 @@ b) \- Công trình công cộng:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Công trình thương mại, dịch vụ.
 
-c) \- Công trình hạ tầng kỹ thuật đô thị:
+c) Công trình hạ tầng kỹ thuật đô thị:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Công trình giao thông đô thị: nhà ga, bến tàu, bến xe, đường và hè phố, hầm đi bộ, cầu vượt bộ hành;
 

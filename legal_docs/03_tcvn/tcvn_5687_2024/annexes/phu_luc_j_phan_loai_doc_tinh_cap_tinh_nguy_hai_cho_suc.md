@@ -114,13 +114,13 @@ Vì lý do nhu cầu bảo vệ động vật, không khuyến khích thử nghi
 <a id="muc-j-3-3"></a>
 ### J.3.3  Để tận dụng tất cả các dữ liệu có sẵn cho mục đích phân loại các mối nguy hiểm của hỗn hợp, một số giả định nhất định đã được đưa ra và được áp dụng khi thích hợp theo cách tiếp cận theo từng cấp:
 
-a) \- “Các thành phần có liên quan” của hỗn hợp là những thành phần có nồng độ ≥ 1% (w/w (phần trăm theo thể tích) đối với chất rắn, chất lỏng, bụi, sương và hơi và v/v đối với chất khí), trừ khi có lý do để nghi ngờ rằng một thành phần hiện diện ở nồng độ < 1% vẫn phù hợp để phân loại hỗn hợp về độc tính cấp tính. Điểm này đặc biệt phù hợp khi phân loại các hỗn hợp chưa được thử nghiệm có chứa các thành phần được phân loại trong Loại 1 và loại 2;
+a) “Các thành phần có liên quan” của hỗn hợp là những thành phần có nồng độ ≥ 1% (w/w (phần trăm theo thể tích) đối với chất rắn, chất lỏng, bụi, sương và hơi và v/v đối với chất khí), trừ khi có lý do để nghi ngờ rằng một thành phần hiện diện ở nồng độ < 1% vẫn phù hợp để phân loại hỗn hợp về độc tính cấp tính. Điểm này đặc biệt phù hợp khi phân loại các hỗn hợp chưa được thử nghiệm có chứa các thành phần được phân loại trong Loại 1 và loại 2;
 
-b) \- Khi một hỗn hợp đã phân loại được sử dụng làm thành phần của một hỗn hợp khác, ước tính độc tính cấp tính thực tế hoặc có nguồn gốc (ATE) cho hỗn hợp đó có thể được sử dụng khi tính toán phân loại hỗn hợp mới bằng cách sử dụng các công thức trong J.1.3.6.1 và J.1.3.6.2.3;
+b) Khi một hỗn hợp đã phân loại được sử dụng làm thành phần của một hỗn hợp khác, ước tính độc tính cấp tính thực tế hoặc có nguồn gốc (ATE) cho hỗn hợp đó có thể được sử dụng khi tính toán phân loại hỗn hợp mới bằng cách sử dụng các công thức trong J.1.3.6.1 và J.1.3.6.2.3;
 
-c) \- Nếu ước tính điểm độc tính cấp tính đã chuyển đổi cho tất cả các thành phần của hỗn hợp nằm trong cùng một loại, thì hỗn hợp đó phải được phân loại trong loại đó;
+c) Nếu ước tính điểm độc tính cấp tính đã chuyển đổi cho tất cả các thành phần của hỗn hợp nằm trong cùng một loại, thì hỗn hợp đó phải được phân loại trong loại đó;
 
-d) \- Khi chỉ có dữ liệu về phạm vi (hoặc thông tin về loại nguy cơ độc tính cấp tính) đối với các thành phần trong hỗn hợp, chúng có thể được chuyển đổi thành ước tính điểm theo Bảng J.1 khi tính toán phân loại hỗn hợp mới bằng cách sử dụng các công thức trong J.1.3.6.1 và J.1.3.6.2.3.
+d) Khi chỉ có dữ liệu về phạm vi (hoặc thông tin về loại nguy cơ độc tính cấp tính) đối với các thành phần trong hỗn hợp, chúng có thể được chuyển đổi thành ước tính điểm theo Bảng J.1 khi tính toán phân loại hỗn hợp mới bằng cách sử dụng các công thức trong J.1.3.6.1 và J.1.3.6.2.3.
 
 
 <a id="muc-j-3-4"></a>
@@ -170,17 +170,17 @@ Nếu một hỗn hợp thử nghiệm được phân loại trong Loại 1, và
 
 Xem xét các trường hợp sau:
 
-a) \- Hai hỗn hợp:
+a) Hai hỗn hợp:
 
 1) A + B;
 
 2) C + B;
 
-b) \- Nồng độ của thành phần B về cơ bản là như nhau trong cả hai hỗn hợp;
+b) Nồng độ của thành phần B về cơ bản là như nhau trong cả hai hỗn hợp;
 
-c) \- Nồng độ của chất A trong hỗn hợp 1) bằng nồng độ của chất C trong hỗn hợp 2);
+c) Nồng độ của chất A trong hỗn hợp 1) bằng nồng độ của chất C trong hỗn hợp 2);
 
-d) \- Có sẵn dữ liệu về độc tính của A và C và về cơ bản là tương đương nhau, tức là chúng thuộc cùng một loại nguy hiểm và được cho là không ảnh hưởng đến độc tính của B.
+d) Có sẵn dữ liệu về độc tính của A và C và về cơ bản là tương đương nhau, tức là chúng thuộc cùng một loại nguy hiểm và được cho là không ảnh hưởng đến độc tính của B.
 
 Nếu hỗn hợp 1) hoặc 2) đã được phân loại dựa trên dữ liệu thử nghiệm, thì hỗn hợp còn lại có thể được phân loại được chỉ định cùng loại nguy hiểm.
 
@@ -200,25 +200,20 @@ Dạng son khí của hỗn hợp có thể được phân loại vào cùng lo�
 
 Để đảm bảo rằng việc phân loại hỗn hợp là chính xác và việc tính toán chỉ cần được thực hiện một lần cho tất cả các hệ thống, lĩnh vực và danh mục, nên xem xét ước tính độc tính cấp tính (ATE) của các thành phần như sau:
 
-a) \- Bao gồm các thành phần có độc tính cấp tính đã biết, thuộc bất kỳ loại nguy cơ độc tính cấp tính GHS nào;
+a) Bao gồm các thành phần có độc tính cấp tính đã biết, thuộc bất kỳ loại nguy cơ độc tính cấp tính GHS nào;
 
-b) \- Bỏ qua các thành phần được cho là không độc hại cấp tính (ví dụ: nước, đường);
+b) Bỏ qua các thành phần được cho là không độc hại cấp tính (ví dụ: nước, đường);
 
-c) \- Bỏ qua các thành phần nếu dữ liệu có sẵn là từ thử nghiệm liều giới hạn (ở mức trên ngưỡng đối với Loại 4 đối với lộ trình phơi nhiễm thích hợp như được cung cấp trong Bảng J.1) và không biểu hiện độc tính cấp tính.
+c) Bỏ qua các thành phần nếu dữ liệu có sẵn là từ thử nghiệm liều giới hạn (ở mức trên ngưỡng đối với Loại 4 đối với lộ trình phơi nhiễm thích hợp như được cung cấp trong Bảng J.1) và không biểu hiện độc tính cấp tính.
 
 Các thành phần nằm trong phạm vi của đoạn này được coi là thành phần có ATE đã biết. Xem CHÚ THÍCH 2, b) của Bảng J.1 và đoạn J.1.3.3 để biết cách áp dụng thích hợp dữ liệu có sẵn cho công thức (J.1) và J.1.3.6.2.3.
 
 ATE của hỗn hợp được xác định bằng cách tính toán từ các giá trị ATE cho tất cả các thành phần có liên quan theo công thức (J.1) đối với độc tính qua đường miệng, da hoặc đường hô hấp:
 
 
-$$\frac{100}{ATE_{mix}} = \sum_{i=1}^{n} \left(\frac{C_i}{ATE_i}\right)$$
-<!-- formula_id: "F_TCVN_5687_2024_RID23" -->
-
-
 <a id="formula-j_1"></a>
-$$\dots \qquad (J.1)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_J_1" -->
-
+$$\frac{100}{ATE_{mix}} = \sum_{i=1}^{n} \left(\frac{C_i}{ATE_i}\right) \qquad (J.1)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID23" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $C_{i}$  là nồng độ của thành phần thứ i;
@@ -235,13 +230,13 @@ trong đó:
 
 Điều này có thể bao gồm đánh giá về:
 
-a) \- Phép ngoại suy giữa ước tính độc tính cấp tính qua đường miệng, da và đường hô hấp. Việc đánh giá như vậy có thể yêu cầu dữ liệu dược lực học và dược động học thích hợp;
+a) Phép ngoại suy giữa ước tính độc tính cấp tính qua đường miệng, da và đường hô hấp. Việc đánh giá như vậy có thể yêu cầu dữ liệu dược lực học và dược động học thích hợp;
 
-b) \- Bằng chứng từ sự tiếp xúc của con người cho thấy tác động độc hại nhưng không cung cấp dữ liệu về liều lượng gây chết người;
+b) Bằng chứng từ sự tiếp xúc của con người cho thấy tác động độc hại nhưng không cung cấp dữ liệu về liều lượng gây chết người;
 
-c) \- Bằng chứng từ bất kỳ thử nghiệm/xét nghiệm độc tính nào khác có sẵn đối với chất cho thấy tác dụng cấp tính độc hại nhưng không nhất thiết cung cấp dữ liệu về liều lượng gây chết người; hoặc
+c) Bằng chứng từ bất kỳ thử nghiệm/xét nghiệm độc tính nào khác có sẵn đối với chất cho thấy tác dụng cấp tính độc hại nhưng không nhất thiết cung cấp dữ liệu về liều lượng gây chết người; hoặc
 
-d) \- Dữ liệu từ các chất tương tự chặt chẽ sử dụng các mối quan hệ cấu trúc-hoạt động.
+d) Dữ liệu từ các chất tương tự chặt chẽ sử dụng các mối quan hệ cấu trúc-hoạt động.
 
 Cách tiếp cận này thường yêu cầu thông tin kỹ thuật bổ sung đáng kể và một chuyên gia có kinh nghiệm và được đào tạo chuyên sâu để ước tính độc tính cấp tính một cách đáng tin cậy. Nếu thông tin đó không có sẵn, hãy tiếp tục với các điều khoản của J.1.3.6.2.3.
 
@@ -254,15 +249,9 @@ Cách tiếp cận này thường yêu cầu thông tin kỹ thuật bổ sung �
 ### J.3.6.2.3  Nếu tổng nồng độ của (các) thành phần có liên quan với độc tính cấp tính chưa biết $C_{unknown}$ ≤ 10% thì nên sử dụng công thức nêu trong J.1.3.6.1. Nếu tổng nồng độ của (các) thành phần liên quan có độc tính chưa biết $C_{unknow}$ > 10%, thì công thức nêu trong J.1.3.6.1 phải được hiệu chỉnh để điều chỉnh tỷ lệ phần trăm của (các) thành phần chưa biết như sau:
 
 
-$$\frac{100 \Sigma C_{\text{unknown}}}{ATE_{\text{mix}}} = \sum_{i=1}^n \left( \frac{C_i}{ATE_i} \right)$$
-<!-- formula_id: "F_TCVN_5687_2024_RID24" -->
-
-
 <a id="formula-j_2"></a>
-$$\dots \qquad (J.2)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_J_2" -->
-
-
+$$\frac{100 \Sigma C_{\text{unknown}}}{ATE_{\text{mix}}} = \sum_{i=1}^n \left( \frac{C_i}{ATE_i} \right) \qquad (J.2)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID24" -->
 <a id="muc-j-4"></a>
 ### J.4  Truyền thông về nguy cơ
 

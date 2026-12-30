@@ -1,19 +1,25 @@
-# Phụ lục I — Mẫu số 01: ĐƠN ĐĂNG KÝ CẤP/CẤP LẠI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
-
-> [!NOTE]
-> **Văn bản ban hành:** 35/2023/NĐ-CP
-> **Biểu mẫu:** Mẫu số 01 thuộc Phụ lục I
+---
+title: "Mẫu số 01 - Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng"
+document: "35/2023/NĐ-CP"
+appendix: "Phụ lục I"
+form_number: "Mẫu số 01"
+type: form_template
 ---
 
-__Mẫu số 01. Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng__
+# Phụ lục I — Mẫu số 01: Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng
+*(Kèm theo 35/2023/NĐ-CP)*
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc   
----------------__
+---
+
+**Mẫu số 01. Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng**
+
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM**  
+**Độc lập - Tự do - Hạnh phúc**  
+**---------------**
 
 *…., ngày ... tháng ... năm ...*
 
-__ĐƠN ĐĂNG KÝ CẤP/CẤP LẠI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG__
+**ĐƠN ĐĂNG KÝ CẤP/CẤP LẠI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG**
 
 Kính gửi: Sở Xây dựng.
 
@@ -35,47 +41,11 @@ Mã số thuế: ………………………………………………………
 
 3. Danh mục các chỉ tiêu thí nghiệm đăng ký đủ điều kiện hoạt động:
 
-__TT__
+| TT | Tên chỉ tiêu thí nghiệm | Tiêu chuẩn kỹ thuật | Máy móc, thiết bị |
+| --- | --- | --- | --- |
+| (1) | (2) | (3) | (4) |
 
-__Tên chỉ tiêu thí nghiệm__
+(***Ghi chú:*** Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng chịu trách nhiệm về tính chính xác, hợp pháp của hồ sơ và nội dung kê khai trong đơn; cam kết hành nghề hoạt động thí nghiệm chuyên ngành xây dựng theo đúng nội dung ghi trong Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng được cấp và tuân thủ các quy định của pháp luật có liên quan).
 
-__Tiêu chuẩn kỹ thuật__
-
-__Máy móc, thiết bị__
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
-(__*Ghi chú:*__ Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng chịu trách nhiệm về tính chính xác, hợp pháp của hồ sơ và nội dung kê khai trong đơn; cam kết hành nghề hoạt động thí nghiệm chuyên ngành xây dựng theo đúng nội dung ghi trong Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng được cấp và tuân thủ các quy định của pháp luật có liên quan).
-
- 
-
- 
-
-__ĐẠI DIỆN  
-TỔ CHỨC HOẠT ĐỘNG   
-THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG  
-__*(Ký tên, đóng dấu)*
-
-* *
+|  | ĐẠI DIỆN<br>TỔ CHỨC HOẠT ĐỘNG<br>THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG<br>(Ký tên, đóng dấu) |
+| --- | --- |

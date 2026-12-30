@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_85_2020_nd_cp"
@@ -53,6 +55,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -72,6 +75,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -91,6 +95,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -110,6 +117,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -129,6 +137,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [
         "dieu-3-khoan-4"
       ],
@@ -150,6 +159,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -169,6 +181,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_ii_huong_dan_lap_du_toan_chi_phi"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -188,6 +203,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -207,6 +223,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -226,6 +243,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -245,6 +263,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -264,6 +285,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_ii_huong_dan_lap_du_toan_chi_phi"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -283,6 +307,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -302,6 +329,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -321,6 +349,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -340,6 +369,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -359,6 +389,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -378,6 +409,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -397,6 +429,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -416,6 +449,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -429,13 +463,65 @@
     "source_file": "thong_tu_08_2021_tt_bxd.md",
     "jurisdiction": "CQXD",
     "line_start": 128,
-    "line_end": 131,
+    "line_end": 133,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-i",
+    "anchor": "phu-luc-i",
+    "title": "Phụ lục I — ĐỊNH MỨC CHI PHÍ LẬP QUY CHẾ QUẢN LÝ KIẾN TRÚC",
+    "breadcrumb": "08/2021/TT-BXD > Phụ lục (phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien) > Phụ lục I — ĐỊNH MỨC CHI PHÍ LẬP QUY CHẾ QUẢN LÝ KIẾN TRÚC",
+    "source_file": "annexes/phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 93,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_01",
+        "bang_02",
+        "bang_03"
+      ],
+      "templates": [],
+      "annexes": [
+        "phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien"
+      ],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-ii",
+    "anchor": "phu-luc-ii",
+    "title": "Phụ lục II — HƯỚNG DẪN LẬP DỰ TOÁN CHI PHÍ",
+    "breadcrumb": "08/2021/TT-BXD > Phụ lục (phu_luc_ii_huong_dan_lap_du_toan_chi_phi) > Phụ lục II — HƯỚNG DẪN LẬP DỰ TOÁN CHI PHÍ",
+    "source_file": "annexes/phu_luc_ii_huong_dan_lap_du_toan_chi_phi.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 49,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_ii_huong_dan_lap_du_toan_chi_phi"
+      ],
+      "internal_refs": [
+        "dieu-2-khoan-4",
+        "dieu-3-khoan-3"
+      ],
       "external_refs": []
     },
     "cong_bao_number": "Đang cập nhật"

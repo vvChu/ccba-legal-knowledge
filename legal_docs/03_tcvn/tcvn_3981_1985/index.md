@@ -20,21 +20,21 @@
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [1  QUY ĐỊNH CHUNG](./tcvn_3981_1985.md#muc-1) `[L50–L53]`
-- [1.1  Quy mô các trường đại học được tính toán theo tổng số học sinh tính thuộc hệ dài hạn, chuyên tu, sau](./tcvn_3981_1985.md#muc-1-1) `[L56–L57]`
-- [Bảng 1](./tcvn_3981_1985.md#bang-bang-01) `[L60–L65]`
-- [1.2  Số lượng học sinh thuộc hệ bồi dưỡng và nâng cao nghiệp vụ tính theo luật chứng kinh tế kĩ thuật.](./tcvn_3981_1985.md#muc-1-2) `[L68–L69]`
-- [1.3  Số lượng học sinh hệ dự bị tính theo luận chứng kinh tế kĩ thuật, nhưng không được ít hơn 40 học sin](./tcvn_3981_1985.md#muc-1-3) `[L72–L75]`
-- [1.4  Trường đại học được thiết kế theo 4 cấp công trình: cấp I, cấp II, cấp III, cấp IV theo tiêu chuẩn 2](./tcvn_3981_1985.md#muc-1-4) `[L78–L87]`
-- [2  YÊU CẦU VỀ KHU ĐẤT XÂY DỰNG VÀ MẶT BẰNG TOÀN THỂ](./tcvn_3981_1985.md#muc-2) `[L90–L91]`
-- [2.1  Việc bố trí địa điểm xây dựng các trường đại học phải tính đến phát triển của trường trong tương lai](./tcvn_3981_1985.md#muc-2-1) `[L94–L95]`
-- [2.2  Khi xây dựng nhiều trường đại học trong cùng một thành phố, phải tập trung vào một khu hoặc thành cá](./tcvn_3981_1985.md#muc-2-2) `[L98–L99]`
-- [2.3  Các trường Tổng hợp và Bách khoa nên bố trí ngoài khu dân cư của thành phố, còn các trường Nông nghi](./tcvn_3981_1985.md#muc-2-3) `[L102–L103]`
-- [2.4  Một trường đại học gồm các khu vực sau đây:](./tcvn_3981_1985.md#muc-2-4) `[L106–L123]`
-- [2.5  Khu đất xây dựng trường đại học phải bảo đảm một số yêu cầu sau đây:](./tcvn_3981_1985.md#muc-2-5) `[L126–L135]`
-- [2.6  Diện tích đất xây dựng khu vực học tập của các trường đại học, áp dụng theo bảng 2.](./tcvn_3981_1985.md#muc-2-6) `[L138–L139]`
-- [2.7  Diện tích khu đất thể dục thể thao được tính l ha/1000 học sinh.](./tcvn_3981_1985.md#muc-2-7) `[L142–L151]`
-- [2.8  Diện tích đất xây dựng khu nhà ở của học sinh được tính từ 1,2 ha đến 2,0 ha/trên 1000 học sinh (nhà](./tcvn_3981_1985.md#muc-2-8) `[L154–L155]`
-- [Bảng 2](./tcvn_3981_1985.md#bang-bang-02) `[L158–L165]`
+- [1.1  Quy mô các trường đại học được tính toán theo tổng số học sinh tính thuộc hệ dài hạn, chuyên tu, sau…](./tcvn_3981_1985.md#muc-1-1) `[L56–L57]`
+- [Bảng 1](./tcvn_3981_1985.md#bang-bang-01) `[L60–L72]`
+- [1.2  Số lượng học sinh thuộc hệ bồi dưỡng và nâng cao nghiệp vụ tính theo luật chứng kinh tế kĩ thuật.](./tcvn_3981_1985.md#muc-1-2) `[L75–L76]`
+- [1.3  Số lượng học sinh hệ dự bị tính theo luận chứng kinh tế kĩ thuật, nhưng không được ít hơn 40 học sin…](./tcvn_3981_1985.md#muc-1-3) `[L79–L82]`
+- [1.4  Trường đại học được thiết kế theo 4 cấp công trình: cấp I, cấp II, cấp III, cấp IV theo tiêu chuẩn 2…](./tcvn_3981_1985.md#muc-1-4) `[L85–L94]`
+- [2  YÊU CẦU VỀ KHU ĐẤT XÂY DỰNG VÀ MẶT BẰNG TOÀN THỂ](./tcvn_3981_1985.md#muc-2) `[L97–L98]`
+- [2.1  Việc bố trí địa điểm xây dựng các trường đại học phải tính đến phát triển của trường trong tương lai…](./tcvn_3981_1985.md#muc-2-1) `[L101–L102]`
+- [2.2  Khi xây dựng nhiều trường đại học trong cùng một thành phố, phải tập trung vào một khu hoặc thành cá…](./tcvn_3981_1985.md#muc-2-2) `[L105–L106]`
+- [2.3  Các trường Tổng hợp và Bách khoa nên bố trí ngoài khu dân cư của thành phố, còn các trường Nông nghi…](./tcvn_3981_1985.md#muc-2-3) `[L109–L110]`
+- [2.4  Một trường đại học gồm các khu vực sau đây:](./tcvn_3981_1985.md#muc-2-4) `[L113–L130]`
+- [2.5  Khu đất xây dựng trường đại học phải bảo đảm một số yêu cầu sau đây:](./tcvn_3981_1985.md#muc-2-5) `[L133–L142]`
+- [2.6  Diện tích đất xây dựng khu vực học tập của các trường đại học, áp dụng theo bảng 2.](./tcvn_3981_1985.md#muc-2-6) `[L145–L146]`
+- [2.7  Diện tích khu đất thể dục thể thao được tính l ha/1000 học sinh.](./tcvn_3981_1985.md#muc-2-7) `[L149–L158]`
+- [2.8  Diện tích đất xây dựng khu nhà ở của học sinh được tính từ 1,2 ha đến 2,0 ha/trên 1000 học sinh (nhà…](./tcvn_3981_1985.md#muc-2-8) `[L161–L162]`
+- [Bảng 2](./tcvn_3981_1985.md#bang-bang-02) `[L165–L172]`
 - *(… và 135 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`22` bảng)

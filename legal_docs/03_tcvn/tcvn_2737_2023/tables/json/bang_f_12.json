@@ -11,31 +11,37 @@
   "rows": [
     {
       "_row_id": 1,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều [Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "5",
-      "cx∞ khi Re > 4.10^5": "1,8"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,8"
     },
     {
       "_row_id": 2,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều [Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "từ 6 đến 8",
-      "cx∞ khi Re > 4.10^5": "1,5"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,5"
     },
     {
       "_row_id": 3,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều [Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "10",
-      "cx∞ khi Re > 4.10^5": "1,2"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,2"
     },
     {
       "_row_id": 4,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều [Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "12",
-      "cx∞ khi Re > 4.10^5": "1,0"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,0"
     }
+  ],
+  "headers": [
+    "Sơ đồ tiết diện và hướng gió",
+    "θ,°",
+    "n (số cạnh)",
+    "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>"
   ]
 }

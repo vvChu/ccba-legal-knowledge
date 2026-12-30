@@ -57,20 +57,9 @@
       "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 63; ≤ 80": "390",
       "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 80; ≤100": "380",
       "Giới hạn bền kéo, MPa, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 100": "550÷720"
-    },
-    {
-      "_row_id": 5,
-      "Mác": "**1) Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán.\n2) Chỉ áp dụng cho sản phẩm dài.**",
-      "Chất lượng": "",
-      "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "",
-      "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40": "",
-      "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 40; ≤ 63": "",
-      "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 63; ≤ 80": "",
-      "Giới hạn chảy nhỏ nhất 1) , MPa, cho chiều dày danh nghĩa, mm — > 80; ≤100": "",
-      "Giới hạn bền kéo, MPa, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 100": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem TCVN 9986-2:2013 (ISO 630-2:2011)."
-  }
+  "footnotes": [
+    "<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán.\n<sup>2)</sup> Chỉ áp dụng cho sản phẩm dài."
+  ]
 }

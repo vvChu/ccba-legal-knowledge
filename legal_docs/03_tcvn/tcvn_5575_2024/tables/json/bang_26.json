@@ -37,14 +37,9 @@
       "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — chịu kéo": "0,7$L_{1}$",
       "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — không chịu lực": "",
       "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — chịu nén": ""
-    },
-    {
-      "_row_id": 5,
-      "Kết cấu nút giao các thanh của hệ thanh bụng chữ thập": "**Các ký hiệu trong Bảng 26 (xem Hình 15e):\nL  là khoảng cách từ tâm nút giàn (giằng) đến điểm giao các thanh;\n$L_{1}$ là tổng chiều dài hình học của thanh.**",
-      "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — chịu kéo": "",
-      "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — không chịu lực": "",
-      "Giá trị $L_{ef,1}$ khi thanh giao với thanh đang xét — chịu nén": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Các ký hiệu trong Bảng 26 (xem Hình 15e):\nL  là khoảng cách từ tâm nút giàn (giằng) đến điểm giao các thanh;\n$L_{1}$ là tổng chiều dài hình học của thanh."
+  ]
 }

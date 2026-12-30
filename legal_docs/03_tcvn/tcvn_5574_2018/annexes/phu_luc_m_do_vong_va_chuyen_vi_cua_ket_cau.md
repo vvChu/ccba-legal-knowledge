@@ -20,7 +20,7 @@ Phụ lục này không áp dụng cho các công trình thủy công, giao thô
 
 
 <a id="formula-m_1"></a>
-$$f \le f_{u} \tag{M.1}$$
+$$f \le f_u \tag{M.1}$$
 <!-- formula_id: "F_TCVN_5574_2018_FORMULA_M_1" -->
 
 trong đó:
@@ -124,12 +124,6 @@ Khe hở giữa mặt dưới của các cấu kiện của mái, sàn tầng v�
 Đối với các hệ khung giăng của nhà nhiều tầng có chiều cao trên 40 m thì độ nghiêng của các mảng tường (thuộc phạm vi các tầng) tiếp giáp với vách cứng lấy bằng $f_{1}$/$ h_{s}$ + $ f_{1}$/L (Hình M.3) không được vượt quá (xem Bảng M.4): L/300 đối với mục 2; L/500 đối với mục 2a và L/500 đối với mục 2b.
 
 
-<!-- DIAGRAM: word/media/image315.png -->
-
-**CHÚ DẪN:**
-
-| 1 - Tường chịu lực (hoặc cột); trọng<br>2 - Tường ngăn;<br>3 - Sàn tầng (hoặc mái) trước khi chịu tải trọng; | 4 - Sàn tầng (hoặc sàn mái) khi chịu tải<br>5 - Các đoạn thẳng móc để tính độ võng;<br>6 - Khe hở. |
-| :--- | :--- |
 
 
 <a id="hinh-m_1"></a>
@@ -140,22 +134,16 @@ Khe hở giữa mặt dưới của các cấu kiện của mái, sàn tầng v�
 
 </p>
 
+**CHÚ DẪN:**
+
+- Ký hiệu; Ý nghĩa
+- 1 - Tường chịu lực (hoặc cột); trọng; 4 - Sàn tầng (hoặc sàn mái) khi chịu tải
+- 2 - Tường ngăn;; 5 - Các đoạn thẳng móc để tính độ võng;
+- 3 - Sàn tầng (hoặc mái) trước khi chịu tải trọng;; 6 - Khe hở.
+
 <p align="center"><strong>Hình M.1 — Sơ đồ xác định các giá trị L (L1, L2, L3) khi có tường ngăn nằm giữa các tường chịu lực</strong></p>
 
 
-<!-- DIAGRAM: word/media/image316.png -->
-
-**CHÚ DẪN:**
-
-1 - Kết cấu vì kèo; 			3 - Cần trục treo;
-
-2 - Dầm đỡ đường ray cần trục treo; 	4 - Vị trí ban đầu của kết cấu vì kèo.
-
-**CHÚ THÍCH:** 
-
-$f_{1}$ - Độ võng của kết cấu vì kèo chịu tải nhiều nhất;
-
-$f_{2}$ - Độ võng của kết cấu vì kèo gắn kết cấu vì kèo chịu tải nhiều nhất.
 
 
 <a id="hinh-m_2"></a>
@@ -166,20 +154,21 @@ $f_{2}$ - Độ võng của kết cấu vì kèo gắn kết cấu vì kèo ch�
 
 </p>
 
+**CHÚ DẪN:**
+
+1 - Kết cấu vì kèo; 			3 - Cần trục treo;
+
+2 - Dầm đỡ đường ray cần trục treo; 	4 - Vị trí ban đầu của kết cấu vì kèo.
+
+**CHÚ THÍCH:**
+
+$f_{1}$ - Độ võng của kết cấu vì kèo chịu tải nhiều nhất;
+
+$f_{2}$ - Độ võng của kết cấu vì kèo gắn kết cấu vì kèo chịu tải nhiều nhất.
+
 <p align="center"><strong>Hình M.2 — Sơ đồ tính độ võng của kết cấu vì kèo khi có đường ray của cần trục treo</strong></p>
 
 
-<!-- DIAGRAM: word/media/image317.png -->
-
-**CHÚ DẪN:**
-
-1 - Vách cứng;
-
-2 - Mảng tường thuộc phạm vi các tầng.
-
-**CHÚ THÍCH:** 
-
-Đường nét liền chỉ sơ đồ ban đầu của khung trước khi chịu tải trọng.
 
 
 <a id="hinh-m_3"></a>
@@ -189,6 +178,16 @@ $f_{2}$ - Độ võng của kết cấu vì kèo gắn kết cấu vì kèo ch�
 ![Hình M.3](../figures/images/hinh_m_3.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+1 - Vách cứng;
+
+2 - Mảng tường thuộc phạm vi các tầng.
+
+**CHÚ THÍCH:**
+
+Đường nét liền chỉ sơ đồ ban đầu của khung trước khi chịu tải trọng.
 
 <p align="center"><strong>Hình M.3 — Sơ đồ độ lệch của mảng tường thuộc phạm vi các tầng, tiếp giáp với vách cứng trong nhà khung giằng</strong></p>
 
@@ -255,7 +254,12 @@ $f_{2}$ - Độ võng của kết cấu vì kèo gắn kết cấu vì kèo ch�
 | 4. Các bản sàn tầng, bản thang, chiếu nghỉ, chiếu tới, mà độ võng của chúng không bị cản trở bởi các cấu kiện liền kề | Tâm sinh lý | 0,7 mm | Tải trọng tập trung 1 kN ở giữa nhịp |
 | 5. Lanh tô, tấm tường treo phía trên lỗ cửa sổ và cửa đi (xà và xà gồ vách kính) | Cấu tạo | L/200 | Tải trọng làm giảm khe hở giữa các cấu kiện chịu lực và phần chèn của các cửa sổ, cửa đi dưới các cấu kiện chịu lực đó. |
 |  | Thẩm mỹ - tâm lý | Như trong mục 2a |  |
-| Các ký hiệu trong bảng:<br>L là nhịp tính toán của cấu kiện.<br>a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào. |  |  |  |
+
+Các ký hiệu trong bảng:
+
+L là nhịp tính toán của cấu kiện.
+
+a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.
 
 **CHÚ THÍCH 1:** Đối với công xôn L được lấy bằng hai lần chiều dài vươn công xôn.
 
@@ -302,7 +306,16 @@ trong đó:
 | Mục 1, 2, ngoại trừ phòng sinh hoạt và lớp học; Mục 4, 6b, 14b, 18b | 0,25 | Lấy theo Bảng 3 của TCVN 2737:1995 | 1,5 | $125 \sqrt{\frac{Q}{\alpha p a L}}$ |
 | Mục 2: phòng học và phòng sinh hoạt;<br>Mục 7, 8 ngoại trừ phòng khiêu vũ, khán đài;<br>Mục 14a, 15, 18a, 20 | 0,50 | Lấy theo Bảng 3 của TCVN 2737:1995 | 1,5 | $125 \sqrt{\frac{Q}{\alpha p a L}}$ |
 | Mục 8: phòng khiêu vũ, khán đài;<br>Mục 9 | 1,50 | 0,2 | 2,0 | 50 |
-| Các ký hiệu trong bảng:<br>Q  là trọng lượng của một người lấy bằng 0,8 kN.<br>α  là hệ số, lấy bằng 1,0 đối với cấu kiện tính theo sơ đồ dầm và bằng 0,6 đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê theo ba hoặc bốn cạnh).<br>a  là bước dầm, xà, chiều rộng của bản sàn, tính bằng mét (m).<br>L  là nhịp tính toán của cấu kiện, tính bằng mét (m). |  |  |  |  |
+
+Các ký hiệu trong bảng:
+
+Q  là trọng lượng của một người lấy bằng 0,8 kN.
+
+α  là hệ số, lấy bằng 1,0 đối với cấu kiện tính theo sơ đồ dầm và bằng 0,6 đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê theo ba hoặc bốn cạnh).
+
+a  là bước dầm, xà, chiều rộng của bản sàn, tính bằng mét (m).
+
+L  là nhịp tính toán của cấu kiện, tính bằng mét (m).
 
 
 <a id="muc-m-4-3"></a>
@@ -324,7 +337,12 @@ trong đó:
 | A1 đến A3 | h/500 | h/1500 | L/500 |
 | A4 đến A6 | h/1000 | h/2000 | L/1000 |
 | A7 đến A8 | h/2000 | h/2500 | L/2000 |
-| Các ký hiệu trong bảng:<br>h  là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng);<br>L  là nhịp tính toán của cấu kiện (dầm). |  |  |  |
+
+Các ký hiệu trong bảng:
+
+h  là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng);
+
+L  là nhịp tính toán của cấu kiện (dầm).
 
 **CHÚ THÍCH:** Nhóm chế độ làm việc của cầu trục lấy theo Phụ lục N.
 
@@ -359,7 +377,12 @@ trong đó:
 | 3. Nhà một tầng (với tường chịu tải bản thân) chiều cao tầng $h_{s}$, m | nhỏ hơn hoặc bằng 6 | Mềm | $h_{s}$/150 |
 | 3. Nhà một tầng (với tường chịu tải bản thân) chiều cao tầng $h_{s}$, m | bằng 15 | Mềm | $h_{s}$/200 |
 | 3. Nhà một tầng (với tường chịu tải bản thân) chiều cao tầng $h_{s}$, m | lớn hơn hoặc bằng 30 | Mềm | $h_{s}$/300 |
-| Các ký hiệu trong bảng:<br>h  là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái.<br>$h_{s}$  là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới - bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn mái; đối với các tầng còn lại - bằng khoảng cách giữa các trục của các xà liền kề. |  |  |  |
+
+Các ký hiệu trong bảng:
+
+h  là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái.
+
+$h_{s}$  là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới - bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn mái; đối với các tầng còn lại - bằng khoảng cách giữa các trục của các xà liền kề.
 
 **CHÚ THÍCH 1:** Đối với các giá trị trung gian của $h_{s}$ (theo mục 3) thì chuyển vị ngang giới hạn cần được xác định bằng nội suy tuyến tính.
 

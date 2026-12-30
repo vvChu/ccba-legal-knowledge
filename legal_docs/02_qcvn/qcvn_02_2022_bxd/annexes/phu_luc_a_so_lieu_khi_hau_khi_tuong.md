@@ -87,4 +87,4 @@ Bảng A.34 - Lượng mây tổng quan trung bình tháng và năm (ngày)
 Bảng A.35 - Lượng mây dưới trung bình tháng và năm (ngày)
 
 > [!TIP]
-> Toàn bộ 35 bảng số liệu chi tiết dạng CSV/JSON của Phụ lục A được lưu trữ tại thư mục [tables/phu_luc_a/](../tables/phu_luc_a/).
+> Toàn bộ 35 bảng số liệu chi tiết dạng CSV/JSON của Phụ lục A được lưu trữ tại thư mục [tables/phu_luc_a/](../tables/).

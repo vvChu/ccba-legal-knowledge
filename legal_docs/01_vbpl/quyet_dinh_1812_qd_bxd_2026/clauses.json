@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -45,12 +47,35 @@
     "source_file": "quyet_dinh_1812_qd_bxd_2026.md",
     "jurisdiction": "CQXD",
     "line_start": 38,
-    "line_end": 2876,
+    "line_end": 245,
     "pdf_page_start": 2,
     "pdf_page_end": 38,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "internal_refs": [],
+      "external_refs": [
+        "19/2025/QĐ-TTg"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc",
+    "anchor": "phu-luc",
+    "title": "Phụ lục — TỪ ĐIỂN DỮ LIỆU CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰNG VÀ NĂNG LỰC HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
+    "breadcrumb": "1812/QĐ-BXD > Phụ lục (phu_luc_tu_dien_du_lieu_co_so_du_lieu_quoc_gia_ve) > Phụ lục — TỪ ĐIỂN DỮ LIỆU CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰNG VÀ NĂNG LỰC HÀNH NGHỀ HOẠT ĐỘ",
+    "source_file": "annexes/phu_luc_tu_dien_du_lieu_co_so_du_lieu_quoc_gia_ve.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 195,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "19/2025/QĐ-TTg"

@@ -81,14 +81,9 @@ Cho phép sử dụng/bu lông lắp đặt sau vào lỗ khoan để neo giữ 
 ### L.4.2  Diện tích tiết diện ngang của bu lông (theo ren) được xác định theo điều kiện độ bền:
 
 
-$$A_{sa} \geq \frac{k_0 P}{f_{ba}}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1027" -->
-
-
 <a id="formula-l_1"></a>
-$$\dots \qquad (L.1)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_1" -->
-
+$$A_{sa} \geq \frac{k_0 P}{f_{ba}} \qquad (L.1)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1027" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $k_{0}$ là hệ số, lấy bằng:
@@ -106,14 +101,9 @@ trong đó:
 ### L.4.3  Khi có tác dụng của tải trọng động, tiết diện bu lông đã xác định được theo công thức (L.1) cần được kiểm tra chịu mỏi theo công thức:
 
 
-$$A_{s\theta} = \frac{1,8\chi\zeta}{\alpha} \cdot \frac{P}{f_{b\theta}}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1028" -->
-
-
 <a id="formula-l_2"></a>
-$$\dots \qquad (L.2)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_2" -->
-
+$$A_{s\theta} = \frac{1,8\chi\zeta}{\alpha} \cdot \frac{P}{f_{b\theta}} \qquad (L.2)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1028" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- χ  là hệ số tải trọng, lấy theo Bảng L.1 phụ thuộc vào dạng/bu lông;
@@ -128,30 +118,21 @@ trong đó:
 
 | Các thông số | Bu lông — chữ L | Bu lông — không tháo được có bản neo | Bu lông — tháo được có bản neo | Bu lông — thẳng | Bu lông — đầu côn |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1. Đường kính bu lông (theo ren), $d_{b}$, mm | ≥ 12; ≤ 48 | ≥ 12; ≤ 140 | ≥ 56; ≤ 125 | ≥ 12; ≤ 48 | ≥ 6; ≤ 48 |
-| 2. Sơ đồ |  |  |  | $H$ | $H$ |
-| 3. Chiều sâu ngàm tối thiểu, H | 25$d_{b}$ | 15$d_{b}$ | 30$d_{b}$ | 10$d_{b}$ | 10$d_{b}$ (8$d_{b}$)<sup>1)</sup> |
-| 4. Khoảng cách tối thiểu giữa các bu lông | 6$d_{b}$ | 8$d_{b}$ | 10$d_{b}$ | 5$d_{b}$ | 8$d_{b}$ |
-| 5. Khoảng cách tối thiểu từ trục bu lông đến mép móng | 4$d_{b}$ | 6$d_{b}$ | 6$d_{b}$ | 5$d_{b}$ | 8$d_{b}$ |
+| 1. Đường kính bu lông (theo ren), d<sub>b</sub>, mm | ≥ 12; ≤ 48 | ≥ 12; ≤ 140 | ≥ 56; ≤ 125 | ≥ 12; ≤ 48 | ≥ 6; ≤ 48 |
+| 2. Sơ đồ | ![Sơ đồ](../figures/images/tbl_l_1_2d8f57e71b.png) | ![Sơ đồ](../figures/images/tbl_l_1_4bc8936c38.png) | ![Sơ đồ](../figures/images/tbl_l_1_08d85748f9.png) | ![Sơ đồ](../figures/images/tbl_l_1_0333d33b77.png) | ![Sơ đồ](../figures/images/tbl_l_1_3ef8896157.png) |
+| 3. Chiều sâu ngàm tối thiểu, H | 25d<sub>b</sub> | 15d<sub>b</sub> | 30d<sub>b</sub> | 10d<sub>b</sub> | 10d<sub>b</sub> (8d<sub>b</sub>)<sup>1)</sup> |
+| 4. Khoảng cách tối thiểu giữa các bu lông | 6d<sub>b</sub> | 8d<sub>b</sub> | 10d<sub>b</sub> | 5d<sub>b</sub> | 8d<sub>b</sub> |
+| 5. Khoảng cách tối thiểu từ trục bu lông đến mép móng | 4d<sub>b</sub> | 6d<sub>b</sub> | 6d<sub>b</sub> | 5d<sub>b</sub> | 8d<sub>b</sub> |
 | 6. Hệ số tải trọng χ | 0,4 | 0,4 | 0,25 | 0,6 | 0,55 |
 | 7. Hệ số ổn định lực siết k | 1,9 (1,3) <sup>2)</sup> | 1,9 (1,3) <sup>2)</sup> | 1,5 | 2,5 (2,0) <sup>2)</sup> | 2,3 (1,8) <sup>2)</sup> |
-| **<sup>1)</sup> Trong ngoặc đơn là giá trị chiều sâu ngàm tối thiểu đối với bu lông có đường kính nhỏ hơn 16 mm.<br><sup>2)</sup> Trong ngoặc đơn là giá trị hệ số k cho tải trọng tĩnh.** |  |  |  |  |  |
 
-> CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.
->
-> CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.
->
-> CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.
->
-> CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.
->
-> CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.
->
-> CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.
->
-> _CHÚ THÍCH:_
+<sup>1)</sup> Trong ngoặc đơn là giá trị chiều sâu ngàm tối thiểu đối với bu lông có đường kính nhỏ hơn 16 mm.
 
-**CHÚ THÍCH 1:** ** Chiều sâu ngàm tối thiểu H trong Bảng L.1 được tính với bê tông có cấp cường độ chịu nén B12,5 (theo TCVN 5574:2018) và thép mác S235C (theo TCVN 9986-2:2013 (ISO 630-2:2011) hoặc tương đương.
+<sup>2)</sup> Trong ngoặc đơn là giá trị hệ số k cho tải trọng tĩnh.
+
+> **CHÚ THÍCH 1:** Chiều sâu ngàm tối thiểu H trong Bảng L.1 được tính với bê tông có cấp cường độ chịu nén B12,5 (theo TCVN 5574:2018) và thép mác S235C (theo TCVN 9986-2:2013 (ISO 630-2:2011) hoặc tương đương.
+>
+> **CHÚ THÍCH 2:** Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.
 
 
 <a id="bang-bang-l-2"></a>
@@ -186,14 +167,9 @@ trong đó:
 ### L.4.5  Khi lắp đặt nhóm bu lông để neo giữ thiết bị, giá trị tải trọng tính toán P cho một bu lông cần được xác định đối với bu lông chịu lực lớn nhất theo công thức:
 
 
-$$P = -\frac{N}{n} + \frac{My_1}{\sum y_i^2}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1034" -->
-
-
 <a id="formula-l_3"></a>
-$$\dots \qquad (L.3)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_3" -->
-
+$$P = -\frac{N}{n} + \frac{My_1}{\sum y_i^2} \qquad (L.3)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1034" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- N  là lực dọc tính toán;
@@ -213,14 +189,9 @@ trong đó:
 ### L.4.6  Đối với cột thép tiết diện rỗng có các chân đế riêng/biệt, giá trị tải trọng kéo tính toán tác dụng lên một bu lông được xác định theo công thức:
 
 
-$$P = \frac{M - N \cdot b}{n \cdot h}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1035" -->
-
-
 <a id="formula-l_4"></a>
-$$\dots \qquad (L.4)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_4" -->
-
+$$P = \frac{M - N \cdot b}{n \cdot h} \qquad (L.4)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1035" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- N và M  là lực dọc và mô men uốn trong cột tiết diện rỗng ở cao độ mặt móng;
@@ -236,14 +207,9 @@ trong đó:
 ### L.4.7  Đối với chân đế cột thép đặc, giá trị tải trọng tính toán tác dụng lên một bu lông chịu kéo được xác định theo công thức:
 
 
-$$P = \frac{R_b b_s x - N}{n}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1036" -->
-
-
 <a id="formula-l_5"></a>
-$$\dots \qquad (L.5)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_5" -->
-
+$$P = \frac{R_b b_s x - N}{n} \qquad (L.5)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1036" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $R_{b}$  là cường độ chịu nén tính toán của bê tông (xem TCVN 5574:2018);
@@ -261,14 +227,9 @@ trong đó:
 ### L.4.8  Lực siết trước bu lông F1 để chịu lực ngang (lực trượt) trong mặt phẳng gối tựa thiết bị lên móng được xác định theo công thức:
 
 
-$$F_1 = k \cdot \frac{V - N\mu}{n\mu}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1037" -->
-
-
 <a id="formula-l_6"></a>
-$$\dots \qquad (L.6)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_6" -->
-
+$$F_1 = k \cdot \frac{V - N\mu}{n\mu} \qquad (L.6)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1037" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- k  là hệ số ổn định lực siết, lấy theo Bảng L.1;
@@ -286,40 +247,24 @@ trong đó:
 ### L.4.9  Khi có tác dụng đồng thời của lực đứng và lực ngang (lực trượt), giá trị lực siết $F_{0}$ phải được xác định theo công thức:
 
 
-$$F_0 = F + \frac{F_1}{k}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1038" -->
-
-
 <a id="formula-l_7"></a>
-$$\dots \qquad (L.7)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_7" -->
-
-
+$$F_0 = F + \frac{F_1}{k} \qquad (L.7)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1038" -->
 <a id="muc-l-4-10"></a>
 ### L.4.10  Đối với cột thép tiết diện rỗng có các chân đế riêng/biệt dưới các nhánh cột, lực trượt V tác dụng trong mặt phẳng mô men uốn được phép chịu bởi lực ma sát dưới nhánh chịu nén của cột và thỏa mãn điều kiện:
 
 
-$$V \le \mu \cdot \frac{M + N(h - b)}{h}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1039" -->
-
-
 <a id="formula-l_8"></a>
-$$\dots \qquad (L.8)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_8" -->
-
+$$V \le \mu \cdot \frac{M + N(h - b)}{h} \qquad (L.8)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1039" -->
 trong đó: các ký hiệu lấy như trong công thức (L.4).
 
 Đối với cột thép tiết diện đặc, cũng như cột thép tiết diện rỗng (cột giằng) khi lực trươt V tác dụng vuông góc với mặt phẳng mô men uốn thì cho phép lực trượt được tiếp nhận bởi lực ma sát (do tác dụng của lực dọc và lực siết bu lông) thỏa mãn điều kiện:
 
 
-$$V \le \mu \left( \frac{nA_{sa}f_{ba}}{4} + N \right)$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1040" -->
-
-
 <a id="formula-l_9"></a>
-$$\dots \qquad (L.9)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_9" -->
-
+$$V \le \mu \left( \frac{nA_{sa}f_{ba}}{4} + N \right) \qquad (L.9)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1040" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- µ  là hệ số ma sát, lấy bằng 0,25;
@@ -341,14 +286,9 @@ trong đó:
 Với mác thép khác hoặc cấp cường độ chịu nén khác của bê tông, chiều sâu ngàm tối thiểu $H_{0}$ được xác định theo công thức:
 
 
-$$H_0 = H \cdot m_1 \cdot m_2$$
-<!-- formula_id: "F_TCVN_5575_2024_RID1041" -->
-
-
 <a id="formula-l_10"></a>
-$$\dots \qquad (L.10)$$
-<!-- formula_id: "F_TCVN_5575_2024_FORMULA_L_10" -->
-
+$$H_0 = H \cdot m_1 \cdot m_2 \qquad (L.10)$$
+<!-- formula_id: "F_TCVN_5575_2024_RID1041" -->
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $m_{1}$  là tỉ số cường độ chịu kéo tính toán của bê tông/b12,5 và cường độ chịu kéo tính toán của bê tông đã chọn. Đối với bu lông có đường kính 24 mm và lớn hơn được lắp đặt vào lỗ khoan của móng đã hoàn thành, hệ số $m_{1}$ được lấy bằng 1.

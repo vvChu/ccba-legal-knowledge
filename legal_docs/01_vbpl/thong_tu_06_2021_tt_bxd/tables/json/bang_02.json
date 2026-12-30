@@ -1,6 +1,9 @@
 {
   "table_id": "bang_02",
+  "table_number": "02",
   "title": "Bảng 2. Phân cấp công trình xây dựng theo quy mô kết cấu",
+  "title_source": "caption",
+  "archetype": "HIERARCHICAL_GRID",
   "rows_count": 62,
   "columns_count": 8,
   "headers": [
@@ -16,7 +19,7 @@
   "records": [
     {
       "STT": "2.1",
-      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà Cấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III. 2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2) 2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5) Ví dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
+      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà\nCấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III.\n2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2)\n2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5)\nVí dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
       "Tiêu chí phân cấp": "a) Chiều cao (m)",
       "Cấp công trình — Đặc biệt": "> 200",
       "Cấp công trình — I": "> 75 ÷ 200",
@@ -26,7 +29,7 @@
     },
     {
       "STT": "2.1",
-      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà Cấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III. 2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2) 2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5) Ví dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
+      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà\nCấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III.\n2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2)\n2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5)\nVí dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
       "Tiêu chí phân cấp": "b) Số tầng cao",
       "Cấp công trình — Đặc biệt": "> 50",
       "Cấp công trình — I": "25 ÷ 50",
@@ -36,7 +39,7 @@
     },
     {
       "STT": "2.1",
-      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà Cấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III. 2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2) 2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5) Ví dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
+      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà\nCấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III.\n2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2)\n2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5)\nVí dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
       "Tiêu chí phân cấp": "c) Tổng diện tích sàn (nghìn m2)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "> 30",
@@ -46,7 +49,7 @@
     },
     {
       "STT": "2.1",
-      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà Cấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III. 2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2) 2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5) Ví dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
+      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà\nCấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III.\n2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2)\n2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5)\nVí dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
       "Tiêu chí phân cấp": "d) Nhịp kết cấu lớn nhất (m)",
       "Cấp công trình — Đặc biệt": "> 200",
       "Cấp công trình — I": "100 ÷ 200",
@@ -56,7 +59,7 @@
     },
     {
       "STT": "2.1",
-      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà Cấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III. 2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2) 2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5) Ví dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
+      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà\nCấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III.\n2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2)\n2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5)\nVí dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
       "Tiêu chí phân cấp": "đ) Độ sâu ngầm (m)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "> 18",
@@ -66,7 +69,7 @@
     },
     {
       "STT": "2.1",
-      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà Cấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III. 2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2) 2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5) Ví dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
+      "Loại kết cấu": "2.1.1 Nhà, Kết cấu dạng nhà\nCấp công trình của nhà ở riêng lẻ, nhà ở riêng lẻ kết hợp các mục đích dân dụng khác được xác định theo quy mô kết cấu quy định tại mục này. Nhà ở biệt thự không thấp hơn cấp III.\n2.1.2 Công trình nhiều tầng có sàn (không bao gồm kết cấu mục 2.2)\n2.1.3 Kết cấu nhịp lớn dạng khung (không bao gồm kết cấu mục 2.3 và 2.5)\nVí dụ: Cổng chào, nhà cầu, cầu băng tải, khung treo biển báo giao thông, kết cấu tại các trạm thu phí trên các tuyến giao thông và các kết cấu nhịp lớn tương tự khác.",
       "Tiêu chí phân cấp": "e) Số tầng ngầm",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "≥ 5",
@@ -76,7 +79,7 @@
     },
     {
       "STT": "2.2",
-      "Loại kết cấu": "2.2.1 Kết cấu dạng cột, trụ, tháp trong các công trình dân dụng, công nghiệp, giao thông (không gồm mục 2.2.3) Ví dụ: Tượng đài, cột/tháp quảng cáo, cột truyền tải điện, ống khói, cột tín hiệu giao thông và các kết cấu tương tự khác.",
+      "Loại kết cấu": "2.2.1 Kết cấu dạng cột, trụ, tháp trong các công trình dân dụng, công nghiệp, giao thông (không gồm mục 2.2.3)\nVí dụ: Tượng đài, cột/tháp quảng cáo, cột truyền tải điện, ống khói, cột tín hiệu giao thông và các kết cấu tương tự khác.",
       "Tiêu chí phân cấp": "Chiều cao của kết cấu (m)",
       "Cấp công trình — Đặc biệt": "> 200",
       "Cấp công trình — I": "> 75 ÷ 200",
@@ -86,7 +89,7 @@
     },
     {
       "STT": "2.2",
-      "Loại kết cấu": "2.2.2 Kết cấu dạng cột, trụ, tháp trong công trình hạ tầng kỹ thuật Ví dụ: Cột ăng ten, tháp thu phát sóng truyền thanh/truyền hình; cột BTS; cột đèn, cột điện trong hệ thống chiếu sáng…",
+      "Loại kết cấu": "2.2.2 Kết cấu dạng cột, trụ, tháp trong công trình hạ tầng kỹ thuật\nVí dụ: Cột ăng ten, tháp thu phát sóng truyền thanh/truyền hình; cột BTS; cột đèn, cột điện trong hệ thống chiếu sáng…",
       "Tiêu chí phân cấp": "Chiều cao của kết cấu (m)",
       "Cấp công trình — Đặc biệt": "≥ 300",
       "Cấp công trình — I": "150 ÷ < 300",
@@ -126,7 +129,7 @@
     },
     {
       "STT": "2.4",
-      "Loại kết cấu": "Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật đặt thiết máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác). Đối với kết cấu chứa các chất độc hại (nguy hiểm tới sức khỏe con người, động vật, ảnh hưởng đến sự sống của thực vật): sau khi xác định cấp công trình theo Bảng này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt.",
+      "Loại kết cấu": "Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật đặt thiết máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác).\nĐối với kết cấu chứa các chất độc hại (nguy hiểm tới sức khỏe con người, động vật, ảnh hưởng đến sự sống của thực vật): sau khi xác định cấp công trình theo Bảng này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt.",
       "Tiêu chí phân cấp": "a) Dung tích chứa (nghìn m3)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "> 15",
@@ -136,17 +139,17 @@
     },
     {
       "STT": "2.4",
-      "Loại kết cấu": "Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật đặt thiết máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác). Đối với kết cấu chứa các chất độc hại (nguy hiểm tới sức khỏe con người, động vật, ảnh hưởng đến sự sống của thực vật): sau khi xác định cấp công trình theo Bảng này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt.",
+      "Loại kết cấu": "Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật đặt thiết máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác).\nĐối với kết cấu chứa các chất độc hại (nguy hiểm tới sức khỏe con người, động vật, ảnh hưởng đến sự sống của thực vật): sau khi xác định cấp công trình theo Bảng này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt.",
       "Tiêu chí phân cấp": "b) Chiều cao kết cấu chứa (m)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "≥ 75",
-      "Cấp công trình — II": "> 28 ÷     < 75",
+      "Cấp công trình — II": "> 28 ÷ < 75",
       "Cấp công trình — III": "6 ÷ 28",
       "Cấp công trình — IV": "< 6"
     },
     {
       "STT": "2.4",
-      "Loại kết cấu": "Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật đặt thiết máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác). Đối với kết cấu chứa các chất độc hại (nguy hiểm tới sức khỏe con người, động vật, ảnh hưởng đến sự sống của thực vật): sau khi xác định cấp công trình theo Bảng này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt.",
+      "Loại kết cấu": "Kết cấu dạng bể chứa, si lô (Bể bơi, bể/giếng chứa các chất lỏng, chất khí, vật liệu rời; các loại bể kỹ thuật đặt thiết máy móc/thiết bị; Si lô; Tháp nước và các kết cấu chứa tương tự khác).\nĐối với kết cấu chứa các chất độc hại (nguy hiểm tới sức khỏe con người, động vật, ảnh hưởng đến sự sống của thực vật): sau khi xác định cấp công trình theo Bảng này thì tăng lên một cấp, nhưng không thấp hơn cấp II và không có cấp đặc biệt.",
       "Tiêu chí phân cấp": "c) Độ sâu ngầm (m)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "> 18",
@@ -166,7 +169,7 @@
     },
     {
       "STT": "2.5",
-      "Loại kết cấu": "2.5.1 Cầu đường bộ: Xét theo các tiêu chí a và b 2.5.2 Cầu đường sắt: Xét theo các tiêu chí b và c",
+      "Loại kết cấu": "2.5.1 Cầu đường bộ: Xét theo các tiêu chí a và b\n2.5.2 Cầu đường sắt: Xét theo các tiêu chí b và c",
       "Tiêu chí phân cấp": "a) Nhịp kết cấu lớn nhất (m)",
       "Cấp công trình — Đặc biệt": "> 150",
       "Cấp công trình — I": "> 100 ÷ 150",
@@ -176,7 +179,7 @@
     },
     {
       "STT": "2.5",
-      "Loại kết cấu": "2.5.1 Cầu đường bộ: Xét theo các tiêu chí a và b 2.5.2 Cầu đường sắt: Xét theo các tiêu chí b và c",
+      "Loại kết cấu": "2.5.1 Cầu đường bộ: Xét theo các tiêu chí a và b\n2.5.2 Cầu đường sắt: Xét theo các tiêu chí b và c",
       "Tiêu chí phân cấp": "b) Chiều cao trụ cầu (m)",
       "Cấp công trình — Đặc biệt": "> 50",
       "Cấp công trình — I": "30 ÷ 50",
@@ -186,7 +189,7 @@
     },
     {
       "STT": "2.5",
-      "Loại kết cấu": "2.5.1 Cầu đường bộ: Xét theo các tiêu chí a và b 2.5.2 Cầu đường sắt: Xét theo các tiêu chí b và c",
+      "Loại kết cấu": "2.5.1 Cầu đường bộ: Xét theo các tiêu chí a và b\n2.5.2 Cầu đường sắt: Xét theo các tiêu chí b và c",
       "Tiêu chí phân cấp": "c) Nhịp kết cấu lớn nhất (m)",
       "Cấp công trình — Đặc biệt": "> 100",
       "Cấp công trình — I": "50 ÷ 100",
@@ -216,7 +219,7 @@
     },
     {
       "STT": "2.6",
-      "Loại kết cấu": "2.6.1 Hầm (hầm giao thông đường bộ, đường sắt; hầm thủy lợi, hầm thủy điện…) Mục này không bao gồm các loại hầm sau: hầm tàu điện ngầm, hầm dạng tuy nen kỹ thuật trong các nhà máy (mục 2.10.4.b) và hầm mỏ khai thác tài nguyên, khoáng sản.",
+      "Loại kết cấu": "2.6.1 Hầm (hầm giao thông đường bộ, đường sắt; hầm thủy lợi, hầm thủy điện…)\nMục này không bao gồm các loại hầm sau: hầm tàu điện ngầm, hầm dạng tuy nen kỹ thuật trong các nhà máy (mục 2.10.4.b) và hầm mỏ khai thác tài nguyên, khoáng sản.",
       "Tiêu chí phân cấp": "a) Tổng chiều dài (m)",
       "Cấp công trình — Đặc biệt": "> 1.500",
       "Cấp công trình — I": "500 ÷ 1.500",
@@ -226,7 +229,7 @@
     },
     {
       "STT": "2.6",
-      "Loại kết cấu": "2.6.1 Hầm (hầm giao thông đường bộ, đường sắt; hầm thủy lợi, hầm thủy điện…) Mục này không bao gồm các loại hầm sau: hầm tàu điện ngầm, hầm dạng tuy nen kỹ thuật trong các nhà máy (mục 2.10.4.b) và hầm mỏ khai thác tài nguyên, khoáng sản.",
+      "Loại kết cấu": "2.6.1 Hầm (hầm giao thông đường bộ, đường sắt; hầm thủy lợi, hầm thủy điện…)\nMục này không bao gồm các loại hầm sau: hầm tàu điện ngầm, hầm dạng tuy nen kỹ thuật trong các nhà máy (mục 2.10.4.b) và hầm mỏ khai thác tài nguyên, khoáng sản.",
       "Tiêu chí phân cấp": "b) Diện tích mặt cắt ngang theo kích thước thông thủy của hầm (m2)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "≥ 100",
@@ -236,7 +239,7 @@
     },
     {
       "STT": "2.6",
-      "Loại kết cấu": "2.6.1 Hầm (hầm giao thông đường bộ, đường sắt; hầm thủy lợi, hầm thủy điện…) Mục này không bao gồm các loại hầm sau: hầm tàu điện ngầm, hầm dạng tuy nen kỹ thuật trong các nhà máy (mục 2.10.4.b) và hầm mỏ khai thác tài nguyên, khoáng sản.",
+      "Loại kết cấu": "2.6.1 Hầm (hầm giao thông đường bộ, đường sắt; hầm thủy lợi, hầm thủy điện…)\nMục này không bao gồm các loại hầm sau: hầm tàu điện ngầm, hầm dạng tuy nen kỹ thuật trong các nhà máy (mục 2.10.4.b) và hầm mỏ khai thác tài nguyên, khoáng sản.",
       "Tiêu chí phân cấp": "c) Kết cấu vỏ hầm",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "",
@@ -256,23 +259,23 @@
     },
     {
       "STT": "2.7",
-      "Loại kết cấu": "Tường chắn, Kè Đối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Tiêu chí phân cấp": "Tường chắn, Kè Đối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — Đặc biệt": "Tường chắn, Kè Đối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — I": "Tường chắn, Kè Đối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — II": "Tường chắn, Kè Đối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — III": "Tường chắn, Kè Đối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — IV": "Tường chắn, Kè Đối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV."
+      "Loại kết cấu": "Tường chắn, Kè\nĐối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Tiêu chí phân cấp": "Tường chắn, Kè\nĐối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — Đặc biệt": "Tường chắn, Kè\nĐối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — I": "Tường chắn, Kè\nĐối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — II": "Tường chắn, Kè\nĐối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — III": "Tường chắn, Kè\nĐối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — IV": "Tường chắn, Kè\nĐối với tường chắn, kè có tổng chiều dài ≤ 500 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV."
     },
     {
       "STT": "2.7",
-      "Loại kết cấu": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9) Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
-      "Tiêu chí phân cấp": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9) Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
-      "Cấp công trình — Đặc biệt": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9) Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
-      "Cấp công trình — I": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9) Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
-      "Cấp công trình — II": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9) Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
-      "Cấp công trình — III": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9) Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
-      "Cấp công trình — IV": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9) Tường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này"
+      "Loại kết cấu": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9)\nTường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
+      "Tiêu chí phân cấp": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9)\nTường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
+      "Cấp công trình — Đặc biệt": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9)\nTường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
+      "Cấp công trình — I": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9)\nTường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
+      "Cấp công trình — II": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9)\nTường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
+      "Cấp công trình — III": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9)\nTường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này",
+      "Cấp công trình — IV": "2.7.1 Tường chắn (Tường chắn đất, đá, trên cạn, không gồm kết cấu mục 2.9)\nTường chắn sử dụng trong công trình chỉnh trị thuộc mục 2.11 và 2.12 thì xét thêm các tiêu chí của kết cấu tại các mục này"
     },
     {
       "STT": "2.7",
@@ -416,53 +419,53 @@
     },
     {
       "STT": "2.10",
-      "Loại kết cấu": "Đường ống/cống Đối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Tiêu chí phân cấp": "Đường ống/cống Đối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — Đặc biệt": "Đường ống/cống Đối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — I": "Đường ống/cống Đối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — II": "Đường ống/cống Đối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — III": "Đường ống/cống Đối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — IV": "Đường ống/cống Đối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV."
+      "Loại kết cấu": "Đường ống/cống\nĐối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Tiêu chí phân cấp": "Đường ống/cống\nĐối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — Đặc biệt": "Đường ống/cống\nĐối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — I": "Đường ống/cống\nĐối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — II": "Đường ống/cống\nĐối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — III": "Đường ống/cống\nĐối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — IV": "Đường ống/cống\nĐối với đường ống/cống có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV."
     },
     {
       "STT": "2.10",
       "Loại kết cấu": "2.10.1 Đường ống cấp nước (nước thô hoặc nước sạch)",
-      "Tiêu chí phân cấp": "Đường kính trong của ống (mm) hoặc Diện tích mặt cắt ngang bên trong ống (m2)",
+      "Tiêu chí phân cấp": "Đường kính trong của ống (mm) hoặc\nDiện tích mặt cắt ngang bên trong ống (m2)",
       "Cấp công trình — Đặc biệt": "",
-      "Cấp công trình — I": "≥ 800 hoặc ≥ 0,51",
-      "Cấp công trình — II": "400 ÷ < 800 hoặc 0,13 ÷ < 0,51",
-      "Cấp công trình — III": "150 ÷ < 400 hoặc 0,02 ÷ < 0,13",
-      "Cấp công trình — IV": "< 150 hoặc < 0,02"
+      "Cấp công trình — I": "≥ 800\nhoặc\n≥ 0,51",
+      "Cấp công trình — II": "400 ÷ < 800\nhoặc\n0,13 ÷ < 0,51",
+      "Cấp công trình — III": "150 ÷ < 400\nhoặc\n0,02 ÷ < 0,13",
+      "Cấp công trình — IV": "< 150\nhoặc\n< 0,02"
     },
     {
       "STT": "",
       "Loại kết cấu": "2.10.2 Cống thoát nước mưa, cống chung",
       "Tiêu chí phân cấp": "",
       "Cấp công trình — Đặc biệt": "",
-      "Cấp công trình — I": "≥ 2.000 hoặc ≥ 3,14",
-      "Cấp công trình — II": "1.500 ÷ < 2.000 hoặc 1,77 ÷ < 3,14",
-      "Cấp công trình — III": "600 ÷ < 1.500 hoặc 0,28 ÷ < 1,77",
-      "Cấp công trình — IV": "< 600 hoặc < 0,28"
+      "Cấp công trình — I": "≥ 2.000\nhoặc\n≥ 3,14",
+      "Cấp công trình — II": "1.500 ÷ < 2.000\nhoặc\n1,77 ÷ < 3,14",
+      "Cấp công trình — III": "600 ÷ < 1.500\nhoặc\n0,28 ÷ < 1,77",
+      "Cấp công trình — IV": "< 600\nhoặc\n< 0,28"
     },
     {
       "STT": "",
       "Loại kết cấu": "2.10.3 Cống thoát nước thải",
       "Tiêu chí phân cấp": "",
       "Cấp công trình — Đặc biệt": "",
-      "Cấp công trình — I": "≥ 1.000 hoặc ≥ 0,79",
-      "Cấp công trình — II": "600 ÷ < 1.000 hoặc 0,28 ÷ < 0,79",
-      "Cấp công trình — III": "200 ÷ < 600 hoặc 0,03 ÷ < 0,28",
-      "Cấp công trình — IV": "< 200 hoặc < 0,03"
+      "Cấp công trình — I": "≥ 1.000\nhoặc\n≥ 0,79",
+      "Cấp công trình — II": "600 ÷ < 1.000\nhoặc\n0,28 ÷ < 0,79",
+      "Cấp công trình — III": "200 ÷ < 600\nhoặc\n0,03 ÷ < 0,28",
+      "Cấp công trình — IV": "< 200\nhoặc\n< 0,03"
     },
     {
       "STT": "",
-      "Loại kết cấu": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy) Đối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Tiêu chí phân cấp": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy) Đối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — Đặc biệt": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy) Đối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — I": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy) Đối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — II": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy) Đối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — III": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy) Đối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
-      "Cấp công trình — IV": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy) Đối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV."
+      "Loại kết cấu": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy)\nĐối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Tiêu chí phân cấp": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy)\nĐối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — Đặc biệt": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy)\nĐối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — I": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy)\nĐối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — II": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy)\nĐối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — III": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy)\nĐối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV.",
+      "Cấp công trình — IV": "2.10.4 Cống cáp, hào, tuy nen (sử dụng trong: công trình thông tin, truyền thông; hầm dạng tuy nen kỹ thuật trong các nhà máy)\nĐối với cống cáp, hào, tuy nen có tổng chiều dài ≤ 1.000 m: Sau khi xác định cấp công trình theo Bảng này thì hạ xuống một cấp nhưng không thấp hơn cấp IV."
     },
     {
       "STT": "",
@@ -476,7 +479,7 @@
     },
     {
       "STT": "",
-      "Loại kết cấu": "b) Tuy nen kỹ thuật (Hầm dạng tuy nen kỹ thuật trong các nhà máy không lớn hơn cấp I)",
+      "Loại kết cấu": "b) Tuy nen kỹ thuật\n(Hầm dạng tuy nen kỹ thuật trong các nhà máy không lớn hơn cấp I)",
       "Tiêu chí phân cấp": "Bề rộng thông thủy (m)",
       "Cấp công trình — Đặc biệt": "> 7",
       "Cấp công trình — I": "> 3 ÷ 7",
@@ -536,7 +539,7 @@
     },
     {
       "STT": "2.11",
-      "Loại kết cấu": "2.11.2 Các kết cấu chỉnh trị cửa biển, ven biển (đê chắn sóng, đê chắn cát, kè hướng dòng, kè bảo vệ bờ...) 2.11.3 Bến phà, cảng và cầu cảng ngoài đảo, bến cảng chuyên dụng, công trình trên biển (bến phao, đê thủy khí, bến cảng nổi đa năng...)",
+      "Loại kết cấu": "2.11.2 Các kết cấu chỉnh trị cửa biển, ven biển (đê chắn sóng, đê chắn cát, kè hướng dòng, kè bảo vệ bờ...)\n2.11.3 Bến phà, cảng và cầu cảng ngoài đảo, bến cảng chuyên dụng, công trình trên biển (bến phao, đê thủy khí, bến cảng nổi đa năng...)",
       "Tiêu chí phân cấp": "Chiều cao lớn nhất của công trình (m) hoặc Độ sâu mực nước (m)",
       "Cấp công trình — Đặc biệt": "> 16",
       "Cấp công trình — I": "> 12 ÷ 16",
@@ -556,7 +559,7 @@
     },
     {
       "STT": "2.12",
-      "Loại kết cấu": "2.12.1 Cảng, bến hàng hóa, bến hành khách, cầu cảng đường thủy nội địa; 2.12.2 Các kết cấu chỉnh trị trong sông",
+      "Loại kết cấu": "2.12.1 Cảng, bến hàng hóa, bến hành khách, cầu cảng đường thủy nội địa;\n2.12.2 Các kết cấu chỉnh trị trong sông",
       "Tiêu chí phân cấp": "a) Chiều cao bến (m) hoặc Độ sâu mực nước (m)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "> 8",
@@ -566,7 +569,7 @@
     },
     {
       "STT": "2.12",
-      "Loại kết cấu": "2.12.1 Cảng, bến hàng hóa, bến hành khách, cầu cảng đường thủy nội địa; 2.12.2 Các kết cấu chỉnh trị trong sông",
+      "Loại kết cấu": "2.12.1 Cảng, bến hàng hóa, bến hành khách, cầu cảng đường thủy nội địa;\n2.12.2 Các kết cấu chỉnh trị trong sông",
       "Tiêu chí phân cấp": "b) Diện tích mặt bến (nghìn m2)",
       "Cấp công trình — Đặc biệt": "",
       "Cấp công trình — I": "≥ 10",
@@ -625,5 +628,7 @@
       "Cấp công trình — IV": "2.14.3 Khối xây gạch/đá/bê tông hay tấm bê tông để làm các kết cấu nhỏ lẻ như bồn hoa, bia, mộ, mốc quan trắc (trên đất liền)… và các kết cấu có quy mô nhỏ, lẻ khác: cấp IV."
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Ghi chú:"
+  ]
 }

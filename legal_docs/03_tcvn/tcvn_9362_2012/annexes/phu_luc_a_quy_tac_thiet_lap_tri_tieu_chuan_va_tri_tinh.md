@@ -134,7 +134,7 @@ trong đó:
 <a id="muc-a-2-5"></a>
 ### A.2.5  Sai số toàn phương trung bình  được tính toán theo các công thức:
 
-a) \- Đối với c và .
+a) Đối với c và .
 
 
 $$\begin{aligned}
@@ -151,13 +151,13 @@ $$\sigma_{\tau} = \sqrt{\frac{1}{n-2} \times \sum_{1}^{n} (p_i \times \text{tg}\
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- có ý nghĩa như trong công thức (A.5)
 
-b) \- Đối với $R_{n}$:
+b) Đối với $R_{n}$:
 
 
 $$\sigma_{R_n} = \sqrt{\frac{1}{n-1} \times \sum_{1}^{n} (R_n^{tc} - R_{ni})^2} \qquad (\text{A.13})$$
 <!-- formula_id: "F_TCVN_9362_2012_RID111" -->
 
-c) \- Đối với :
+c) Đối với :
 
 
 $$\sigma_{\gamma} = \sqrt{\frac{1}{n-1} \times \sum_{1}^{n} (\gamma^{tc} - \gamma_i)^2} \qquad (A.14)$$

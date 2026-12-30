@@ -15,10 +15,11 @@
 
 - [Toàn văn Quy phạm](./nghi_dinh_06_2021_nd_cp.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `367` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `367` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `6` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `9` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `371` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `371` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `7` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `4` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -28,32 +29,25 @@
 - `nghi_dinh_06_2021_nd_cp.md` `[L1050–L1117]`: **Mục 1. BẢO HÀNH CÔNG TRÌNH XÂY DỰNG**
 - `nghi_dinh_06_2021_nd_cp.md` `[L1118–L1359]`: **Mục 2. BẢO TRÌ CÔNG TRÌNH XÂY DỰNG**
 - `nghi_dinh_06_2021_nd_cp.md` `[L1360–L1463]`: **Mục 3. ĐÁNH GIÁ AN TOÀN CÔNG TRÌNH**
-- `nghi_dinh_06_2021_nd_cp.md` `[L1464–L1599]`: **Mục 4. XỬ LÝ ĐỐI VỚI CÔNG TRÌNH CÓ DẤU HIỆU NGUY HIỂM, CÔNG TRÌNH HẾT THỜI HẠN SỬ DỤNG, PHÁ DỠ CÔNG TRÌNH XÂY **
+- `nghi_dinh_06_2021_nd_cp.md` `[L1464–L1599]`: **Mục 4. XỬ LÝ ĐỐI VỚI CÔNG TRÌNH CÓ DẤU HIỆU NGUY HIỂM, CÔNG TRÌNH HẾT THỜI HẠN SỬ DỤNG, PHÁ DỠ CÔNG TRÌNH XÂY…**
 - `nghi_dinh_06_2021_nd_cp.md` `[L1600–L1603]`: **Chương IV**
 - `nghi_dinh_06_2021_nd_cp.md` `[L1604–L1736]`: **Mục 1. SỰ CỐ CÔNG TRÌNH XÂY DỰNG**
 - `nghi_dinh_06_2021_nd_cp.md` `[L1737–L1842]`: **Mục 2. SỰ CỐ GÂY MẤT AN TOÀN LAO ĐỘNG TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH**
-- `nghi_dinh_06_2021_nd_cp.md` `[L1843–L1939]`: **Chương V**
+- `nghi_dinh_06_2021_nd_cp.md` `[L1843–L1958]`: **Chương V**
 
-## 3. Bảng Tra Cứu Trọng Tâm (`6` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 — TÊN NHÀ THẦU THI CÔNG XÂY DỰNG
-- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 — TÊN NHÀ THẦU THI CÔNG XÂY DỰNG
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04
-- [`bang_05`](./tables/csv/bang_05.csv): Bảng 05
-- [`bang_06`](./tables/csv/bang_06.csv): Bảng 06
+- [`bang_pl_viii`](./tables/csv/bang_pl_viii.csv): Phụ lục VIII — DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP (Ban hành kèm theo Nghị định s…
 
-## 4. Biểu Mẫu Hành Chính (`9` mẫu)
+## 4. Biểu Mẫu Hành Chính (`7` mẫu)
 
-- [phu_luc_i](./templates/phu_luc_i.md): PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG
-- [phu_luc_ii](./templates/phu_luc_ii.md): NHẬT KÝ THI CÔNG XÂY DỰNG CÔNG TRÌNH
-- [phu_luc_iii](./templates/phu_luc_iii.md): KẾ HOẠCH TỔNG HỢP VỀ AN TOÀN
-- [phu_luc_iv](./templates/phu_luc_iv.md): ……., ngày……. tháng……. năm……… BÁO CÁO ĐỊNH KỲ VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH/
-- [phu_luc_ix](./templates/phu_luc_ix.md): DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, VẬN HÀNH VÀ BẢO TRÌ CÔNG TRÌNH
-- [phu_luc_v](./templates/phu_luc_v.md): ……., ngày……. tháng……. năm……… THÔNG BÁO KHỞI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY D
-- [phu_luc_vi](./templates/phu_luc_vi.md): ……., ngày……. tháng……. năm……… BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌ
-- [phu_luc_vii](./templates/phu_luc_vii.md): ……., ngày……. tháng……. năm……… THÔNG BÁO
-- [phu_luc_viii](./templates/phu_luc_viii.md): DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP
+- [Phụ lục II](./templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh.md): Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Ch…
+- [Mẫu số 01](./templates/phu_luc_ii/mau_01_bieu_mau_so_01.md): Biểu mẫu số 01
+- [Mẫu số 02](./templates/phu_luc_ii/mau_02_bieu_mau_so_02.md): Biểu mẫu số 02
+- [Phụ lục IV](./templates/phu_luc_iv_bao_cao_cong_tac_giam_sat_thi_cong_xay.md): BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
+- [Phụ lục V](./templates/phu_luc_v_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md): (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)
+- [Phụ lục VI](./templates/phu_luc_vi_ho_so_de_nghi_kiem_tra_cong_tac_nghiem_thu.md): HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
+- [Phụ lục VII](./templates/phu_luc_vii_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md): (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

@@ -35,11 +35,11 @@
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng 5 - Mã IP thấp nhất cho phép của thiết bị điện
 - [`bang_06`](./tables/csv/bang_06.csv): Bảng 6 - Điện trở cách điện thấp nhất cho phép
 - [`bang_c_1`](./tables/csv/bang_c_1.csv): Bảng C.1 - Độ rọi nhỏ nhất cho phép theo đặc điểm công việc
-- [`bang_c_2`](./tables/csv/bang_c_2.csv): Bảng C.2 - Độ rọi nhỏ nhất cho phép trên bề mặt làm việc khi sử dụng hệ thống chiếu sáng nhân t
+- [`bang_c_2`](./tables/csv/bang_c_2.csv): Bảng C.2 - Độ rọi nhỏ nhất cho phép trên bề mặt làm việc khi sử dụng hệ thống chiếu sáng nhân t…
 - [`bang_c_3`](./tables/csv/bang_c_3.csv): Bảng C.3 - Độ rọi nhỏ nhất cho phép tại các diện tích dùng chung trong nhà công cộng
-- [`bang_d_1`](./tables/csv/bang_d_1.csv): Bảng D.1 - Những biện pháp cần thiết để hạn chế chói lóa phản xạ từ bề mặt làm việc có đặc tính
+- [`bang_d_1`](./tables/csv/bang_d_1.csv): Bảng D.1 - Những biện pháp cần thiết để hạn chế chói lóa phản xạ từ bề mặt làm việc có đặc tính…
 - *(Xem đầy đủ `17` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
 
 ## 4. Biểu Mẫu Hành Chính (`1` mẫu)
 
-- [bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy.md): Biểu mẫu Hành chính — QCVN 12:2014/BXD Quy chuẩn kỹ thuật quốc gia QCVN 12:2014/BXD về Hệ thống
+- [bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy.md): Biểu mẫu Hành chính — QCVN 12:2014/BXD Quy chuẩn kỹ thuật quốc gia QCVN 12:2014/BXD về Hệ thống…

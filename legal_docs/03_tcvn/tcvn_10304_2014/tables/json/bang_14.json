@@ -31,5 +31,8 @@
   "footnotes": {
     "fn_1": "**CHÚ THÍCH 1:** Xuyên loại I là loại xuyên cơ, mũi xuyên cấu tạo từ chóp nón đường kính 35,7 mm với góc ở đỉnh 60° và vỏ xuyên phía trên để đo ma sát dài 74 mm. Xuyên loại II là xuyên điện có mũi xuyên cấu tạo từ chóp nón đường kính 35,7 mm với góc ở đỉnh 60° và ống ma sát phía trên dài từ 90 mm đến 210 mm.",
     "fn_2": "**CHÚ THÍCH 2:** Khi dùng cọc vít trong nền cát bão hòa nước, hệ số $b_{1}$ phải giảm 2 lần."
-  }
+  },
+  "keep_soft_br_rows": [
+    0
+  ]
 }

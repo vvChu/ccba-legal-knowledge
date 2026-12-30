@@ -6,6 +6,8 @@
 <a id="bang-bang-d-1"></a>
 ### Bảng D.1 - Giá trị giới hạn tiếp xúc tối đa cho phép các yếu tố hóa học tại nơi làm việc
 
+*(Đơn vị tính bằng mg/m3)*
+
 | Tên hóa chất | Tên hóa chất tiếng Anh | Công thức hóa học | Phân tử lượng | Số CAS | Giới hạn tiếp xúc ca làm việc (TWA) | Giới hạn tiếp xúc ngắn (STEL) | Nhóm độc tính theo IARC |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | Aceton | Acetone | ($CH_{3}$)$_{2}$CO | 58,08 | 67-64-1 | 200 | 1000 | - |
@@ -69,6 +71,8 @@
 <a id="bang-bang-d-2"></a>
 ### Bảng D.2 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi amiăng tại nơi làm việc theo [1]
 
+*(Đơn vị tính bằng sợi/mL)*
+
 | Tên chất | Giới hạn tiếp xúc ca làm việc (TWA) |
 | :--- | :---: |
 | 1. Serpentine (chrysotile) | 0,1 |
@@ -78,6 +82,8 @@
 <a id="bang-bang-d-3"></a>
 ### Bảng D.3 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi silic tại nơi làm việc theo [1]
 
+*(Đơn vị tính bằng mg/m3)*
+
 | Tên chất | Giới hạn tiếp xúc ca làm việc (TWA) |
 | :--- | :---: |
 | 1. Nồng độ silic tự do trong bụi toàn phần | 0,3 |
@@ -86,6 +92,8 @@
 
 <a id="bang-bang-d-4"></a>
 ### Bảng D.4 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi không chứa silic tại nơi làm việc theo [1]
+
+*(Đơn vị tính bằng mg/m3)*
 
 | Nhóm | Tên chất | Giới hạn tiếp xúc ca làm việc (TWA) — Bụi toàn phần | Giới hạn tiếp xúc ca làm việc (TWA) — Bụi hô hấp |
 | :---: | :--- | :---: | :---: |
@@ -98,6 +106,8 @@
 <a id="bang-bang-d-5"></a>
 ### Bảng D.5 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi bông tại nơi làm việc theo [1]
 
+*(Đơn vị tính bằng mg/m3)*
+
 | Tên chất | Giới hạn tiếp xúc ca làm việc (TWA) |
 | :--- | :---: |
 | Bụi bông | 1,0 |
@@ -105,6 +115,8 @@
 
 <a id="bang-bang-d-6"></a>
 ### Bảng D.6 - Giá trị giới hạn tiếp xúc tối đa cho phép bụi than tại nơi làm việc theo [1]
+
+*(Đơn vị tính bằng mg/m3)*
 
 | Thông số | Giới hạn tiếp xúc ca làm việc (TWA) | Hàm lượng silic tự do |
 | :--- | :---: | :--- |

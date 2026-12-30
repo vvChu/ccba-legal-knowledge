@@ -5,37 +5,35 @@
   "total_tables": 3,
   "tables": [
     {
-      "table_id": "bang_01",
-      "file_stem": "bang_01",
-      "table_number": "01",
+      "table_id": "bang_pl_i",
+      "file_stem": "bang_pl_i",
+      "table_number": "pl_i",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 01 (PHỤ LỤC I)",
-      "title_source": "section_context",
+      "title": "Phụ lục I — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG",
+      "title_source": "caption",
       "rows_count": 217,
       "columns_count": 2,
       "headers": [
         "TT",
         "Danh mục các loại sản phẩm, hàng hóa vật liệu xây dựng"
       ],
-      "csv_path": "tables/csv/bang_01.csv",
-      "json_path": "tables/json/bang_01.json",
+      "csv_path": "tables/csv/bang_pl_i.csv",
+      "json_path": "tables/json/bang_pl_i.json",
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": null,
       "pdf_page_end": null,
-      "referenced_by_clauses": [
-        "dieu-18-khoan-2"
-      ]
+      "referenced_by_clauses": []
     },
     {
-      "table_id": "bang_02",
-      "file_stem": "bang_02",
-      "table_number": "02",
+      "table_id": "bang_pl_ii",
+      "file_stem": "bang_pl_ii",
+      "table_number": "pl_ii",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 02 (PHỤ LỤC II)",
-      "title_source": "section_context",
+      "title": "Phụ lục II — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO",
+      "title_source": "caption",
       "rows_count": 10,
       "columns_count": 4,
       "headers": [
@@ -44,8 +42,8 @@
         "Mã HS",
         "Phương thức đánh giá hợp quy*"
       ],
-      "csv_path": "tables/csv/bang_02.csv",
-      "json_path": "tables/json/bang_02.json",
+      "csv_path": "tables/csv/bang_pl_ii.csv",
+      "json_path": "tables/json/bang_pl_ii.json",
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": null,
@@ -53,13 +51,13 @@
       "referenced_by_clauses": []
     },
     {
-      "table_id": "bang_03",
-      "file_stem": "bang_03",
-      "table_number": "03",
+      "table_id": "bang_pl_iii",
+      "file_stem": "bang_pl_iii",
+      "table_number": "pl_iii",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 03 (PHỤ LỤC III)",
-      "title_source": "section_context",
+      "title": "Phụ lục III — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH",
+      "title_source": "caption",
       "rows_count": 14,
       "columns_count": 5,
       "headers": [
@@ -69,8 +67,8 @@
         "Phương thức đánh giá hợp quy*",
         "col_5"
       ],
-      "csv_path": "tables/csv/bang_03.csv",
-      "json_path": "tables/json/bang_03.json",
+      "csv_path": "tables/csv/bang_pl_iii.csv",
+      "json_path": "tables/json/bang_pl_iii.json",
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": null,

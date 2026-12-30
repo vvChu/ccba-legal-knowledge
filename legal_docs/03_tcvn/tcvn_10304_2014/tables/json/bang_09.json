@@ -6,17 +6,80 @@
   "headers": [
     "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ",
     "Hệ số — $_{1}$",
-    "Hệ số — $_{2}$",
-    "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ",
-    "Hệ số — $_{1}$",
     "Hệ số — $_{2}$"
   ],
   "rows": [
     {
       "_row_id": 1,
-      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "24\n26\n28\n30\n32\n34",
-      "Hệ số — $_{1}$": "18,0\n23,1\n29,5\n38,0\n48,4\n64,9",
-      "Hệ số — $_{2}$": "9,2\n12,3\n16,5\n22,5\n31,0\n44,4"
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "13",
+      "Hệ số — $_{1}$": "7,8",
+      "Hệ số — $_{2}$": "2,8"
+    },
+    {
+      "_row_id": 2,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "15",
+      "Hệ số — $_{1}$": "8,4",
+      "Hệ số — $_{2}$": "3,3"
+    },
+    {
+      "_row_id": 3,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "16",
+      "Hệ số — $_{1}$": "9,4",
+      "Hệ số — $_{2}$": "3,8"
+    },
+    {
+      "_row_id": 4,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "18",
+      "Hệ số — $_{1}$": "10,1",
+      "Hệ số — $_{2}$": "4,5"
+    },
+    {
+      "_row_id": 5,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "20",
+      "Hệ số — $_{1}$": "12,1",
+      "Hệ số — $_{2}$": "5,5"
+    },
+    {
+      "_row_id": 6,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "22",
+      "Hệ số — $_{1}$": "15,0",
+      "Hệ số — $_{2}$": "7,0"
+    },
+    {
+      "_row_id": 7,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "24",
+      "Hệ số — $_{1}$": "18,0",
+      "Hệ số — $_{2}$": "9,2"
+    },
+    {
+      "_row_id": 8,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "26",
+      "Hệ số — $_{1}$": "23,1",
+      "Hệ số — $_{2}$": "12,3"
+    },
+    {
+      "_row_id": 9,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "28",
+      "Hệ số — $_{1}$": "29,5",
+      "Hệ số — $_{2}$": "16,5"
+    },
+    {
+      "_row_id": 10,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "30",
+      "Hệ số — $_{1}$": "38,0",
+      "Hệ số — $_{2}$": "22,5"
+    },
+    {
+      "_row_id": 11,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "32",
+      "Hệ số — $_{1}$": "48,4",
+      "Hệ số — $_{2}$": "31,0"
+    },
+    {
+      "_row_id": 12,
+      "Trị tính toán góc ma sát trong của đất trong vùng làm việc $_{I}$ độ": "34",
+      "Hệ số — $_{1}$": "64,9",
+      "Hệ số — $_{2}$": "44,4"
     }
   ],
   "footnotes": []

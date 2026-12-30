@@ -1,0 +1,4 @@
+# Verified Ground-Truth Formula Overrides for TCVN 5687:2024 (OKF v2.5)
+rId14:
+  formula_id: "F_TCVN_5687_2024_RID14"
+  latex: 'A_d = \left(\sum A_1 + K_1 \sum A_2 + K_2 \sum A_3\right) K_3'

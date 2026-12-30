@@ -364,29 +364,22 @@ c) Việc quản lý, sử dụng chi phí dự phòng;
 
 ---
 
-## 📑 HỆ THỐNG PHỤ LỤC & BIỂU MẪU KÈM THEO
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ 8 Phụ lục phương pháp và hệ thống Biểu mẫu thẩm định/công bố giá của Thông tư đã được chuẩn hóa thành các Module nguyên tử độc lập tại [`./templates/`](./templates/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
 
-### 📚 Các Module Phương Pháp Xác Định Chi Phí (Phụ lục I - VI):
-- 📄 [Phụ lục I: Phương pháp xác định sơ bộ tổng mức đầu tư, tổng mức đầu tư](./templates/phu_luc_i_phuong_phap_xac_dinh_so_bo_tong_muc_dau_tu.md)
-- 📄 [Phụ lục II: Phương pháp xác định dự toán xây dựng](./templates/phu_luc_ii_phuong_phap_xac_dinh_du_toan_xay_dung.md)
-- 📄 [Phụ lục III: Phương pháp xác định chi phí xây dựng](./templates/phu_luc_iii_phuong_phap_xac_dinh_chi_phi_xay_dung.md)
-- 📄 [Phụ lục IV: Phương pháp xác định giá công tác xây dựng và giá nhóm công tác](./templates/phu_luc_iv_phuong_phap_xac_dinh_gia_cong_tac_xay_dung.md)
-- 📄 [Phụ lục V: Phương pháp xác định dự toán chi phí khảo sát và thí nghiệm chuyên ngành](./templates/phu_luc_v_phuong_phap_xac_dinh_du_toan_chi_phi_khao_sat.md)
-- 📄 [Phụ lục VI: Phương pháp xác định dự toán chi phí tư vấn](./templates/phu_luc_vi_phuong_phap_xac_dinh_du_toan_chi_phi_tu_van.md)
-
-### 📋 Hệ Thống Mẫu Biểu Công Bố Giá (Phụ lục VII):
-- 📋 [Phụ lục VII - Mẫu số 01: Công bố giá vật liệu xây dựng](./templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung.md)
-- 📋 [Phụ lục VII - Mẫu số 02: Công bố giá nhân công xây dựng](./templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung.md)
-- 📋 [Phụ lục VII - Mẫu số 03: Công bố giá ca máy và thiết bị thi công](./templates/phu_luc_vii/mau_03_cong_bo_gia_ca_may_va_thiet_bi_thi_cong.md)
-
-### 📋 Hệ Thống Mẫu Biểu Báo Cáo Thẩm Tra, Thẩm Định (Phụ lục VIII):
-- 📋 [Phụ lục VIII - Mẫu số 01: Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng](./templates/phu_luc_viii/mau_01_bao_cao_ket_qua_tham_tra_tong_muc_dau_tu.md)
-- 📋 [Phụ lục VIII - Mẫu số 02: Thông báo kết quả thẩm định tổng mức đầu tư (CQ chuyên môn)](./templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau_tu_co_quan_chuyen_mon.md)
-- 📋 [Phụ lục VIII - Mẫu số 03: Thông báo kết quả thẩm định tổng mức đầu tư (CQ được giao)](./templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau_tu_co_quan_duoc_giao.md)
-- 📋 [Phụ lục VIII - Mẫu số 04: Báo cáo kết quả thẩm định tổng mức đầu tư (Chủ đầu tư)](./templates/phu_luc_viii/mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu_chu_dau_tu.md)
-- 📋 [Phụ lục VIII - Mẫu số 05: Báo cáo kết quả thẩm tra dự toán xây dựng công trình](./templates/phu_luc_viii/mau_05_bao_cao_ket_qua_tham_tra_du_toan_xay_dung.md)
-- 📋 [Phụ lục VIII - Mẫu số 06: Thông báo kết quả thẩm định dự toán xây dựng (CQ chuyên môn)](./templates/phu_luc_viii/mau_06_thong_bao_ket_qua_tham_dinh_du_toan_co_quan_chuyen_mon.md)
-- 📋 [Phụ lục VIII - Mẫu số 07: Báo cáo kết quả thẩm định dự toán xây dựng (Chủ đầu tư)](./templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_chu_dau_tu.md)
+- 📊 **[Phụ lục I: PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG](./annexes/phu_luc_i_phuong_phap_xac_dinh_so_bo_tong_muc_dau_tu.md)**
+- 📊 **[Phụ lục II: PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG](./annexes/phu_luc_ii_phuong_phap_xac_dinh_du_toan_xay_dung.md)**
+- 📊 **[Phụ lục III: PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG](./annexes/phu_luc_iii_phuong_phap_xac_dinh_chi_phi_xay_dung.md)**
+- 📊 **[Phụ lục IV: PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CÔNG TÁC XÂY DỰNG VÀ GIÁ NHÓM CÔNG TÁC XÂY DỰNG](./annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_cong_tac_xay_dung.md)**
+- 📊 **[Phụ lục V: PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG](./annexes/phu_luc_v_phuong_phap_xac_dinh_du_toan_chi_phi_khao.md)**
+- 📊 **[Phụ lục VI: PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ TƯ VẤN](./annexes/phu_luc_vi_phuong_phap_xac_dinh_du_toan_chi_phi_tu_van.md)**
+- 📄 **[Phụ lục VII - Mẫu số 01: CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ](./templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung_thang_quy.md)**
+- 📄 **[Phụ lục VII - Mẫu số 02: CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ](./templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung_nam_tren.md)**
+- 📄 **[Phụ lục VII - Mẫu số 03: Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......](./templates/phu_luc_vii/mau_03_cong_bo_gia_ca_may_va_thiet_bi_thi_cong.md)**
+- 📄 **[Phụ lục VIII - Mẫu số 01: Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng](./templates/phu_luc_viii/mau_01_bao_cao_ket_qua_tham_tra_tong_muc_dau_tu.md)**
+- 📄 **[Phụ lục VIII - Mẫu số 02: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng](./templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md)**
+- 📄 **[Phụ lục VIII - Mẫu số 03: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định](./templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md)**
+- 📄 **[Phụ lục VIII - Mẫu số 05: Báo cáo kết quả thẩm tra dự toán xây dựng công trình](./templates/phu_luc_viii/mau_05_bao_cao_ket_qua_tham_tra_du_toan_xay_dung.md)**
+- 📄 **[Phụ lục VIII - Mẫu số 07: Báo cáo kết quả thẩm định dự toán xây dựng công trình](./templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_xay_dung.md)**

@@ -1,11 +1,14 @@
 {
   "table_id": "bang_06",
-  "title": "Bảng 06",
+  "table_number": "06",
+  "title": "Bảng 06 (Phụ lục II)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "Người được ủy quyền [Ghi tên, chức danh, ký tên và đóng dấu (nếu có)(2)]",
-    "Người ủy quyền [Ghi tên người đại diện theo pháp luật của nhà đầu tư, chức danh, ký tên và đóng dấu (nếu có)(3)]"
+    "Tên dự án:",
+    "______________________________"
   ],
   "records": [],
   "footnotes": []

@@ -796,3 +796,28 @@ rId112:
 M.1:
   formula_id: F_TCVN_5574_2018_FORMULA_M_1
   latex: f \le f_u \tag{M.1}
+
+rId74:
+  formula_id: "F_TCVN_5574_2018_RID74"
+  sha256: "1b7bc7712988"
+  latex: "M'_{u}"
+rId76:
+  formula_id: "F_TCVN_5574_2018_RID76"
+  sha256: "7d6433ca3651"
+  latex: "M'_{u}"
+rId405:
+  formula_id: "F_TCVN_5574_2018_RID405"
+  sha256: "8defe2afaa"
+  latex: "b'_f / b = b_f /"
+rId407:
+  formula_id: "F_TCVN_5574_2018_RID407"
+  sha256: "2117ddeb1a"
+  latex: "h'_f / h = h_f / h"
+rId410:
+  formula_id: "F_TCVN_5574_2018_RID410"
+  sha256: "084ca6fde2"
+  latex: "h'_f / h = h_f / h"
+rId418:
+  formula_id: "F_TCVN_5574_2018_RID418"
+  sha256: "9c5089cb7f"
+  latex: "b'_f / b"

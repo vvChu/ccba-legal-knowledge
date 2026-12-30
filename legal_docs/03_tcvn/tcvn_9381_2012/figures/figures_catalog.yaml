@@ -11,6 +11,10 @@ figures:
   anchor: hinh-a_1
   image_relpath: figures/images/hinh_a_1.png
   has_image: true
+  source_media:
+  - word/media/image37.png
+  source_rids:
+  - rId80
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1
@@ -19,6 +23,16 @@ figures:
   anchor: hinh-b_1
   image_relpath: figures/images/hinh_b_1.png
   has_image: true
+  source_media:
+  - word/media/image42.png
+  - word/media/image43.png
+  - word/media/image44.png
+  - word/media/image45.png
+  source_rids:
+  - rId85
+  - rId86
+  - rId87
+  - rId88
 - figure_id: FIG_B_2
   slug: b_2
   tag: B.2
@@ -27,6 +41,10 @@ figures:
   anchor: hinh-b_2
   image_relpath: figures/images/hinh_b_2.png
   has_image: true
+  source_media:
+  - word/media/image46.png
+  source_rids:
+  - rId89
 - figure_id: FIG_B_3
   slug: b_3
   tag: B.3
@@ -35,6 +53,14 @@ figures:
   anchor: hinh-b_3
   image_relpath: figures/images/hinh_b_3.png
   has_image: true
+  source_media:
+  - word/media/image47.png
+  - word/media/image48.png
+  - word/media/image49.png
+  source_rids:
+  - rId90
+  - rId91
+  - rId92
 - figure_id: FIG_B_4
   slug: b_4
   tag: B.4
@@ -43,6 +69,10 @@ figures:
   anchor: hinh-b_4
   image_relpath: figures/images/hinh_b_4.png
   has_image: true
+  source_media:
+  - word/media/image50.png
+  source_rids:
+  - rId93
 - figure_id: FIG_C_1
   slug: c_1
   tag: C.1
@@ -51,6 +81,12 @@ figures:
   anchor: hinh-c_1
   image_relpath: figures/images/hinh_c_1.png
   has_image: true
+  source_media:
+  - word/media/image51.png
+  - word/media/image52.png
+  source_rids:
+  - rId94
+  - rId95
 - figure_id: FIG_C_2
   slug: c_2
   tag: C.2
@@ -59,3 +95,17 @@ figures:
   anchor: hinh-c_2
   image_relpath: figures/images/hinh_c_2.png
   has_image: true
+  source_media:
+  - word/media/image53.png
+  - word/media/image54.png
+  - word/media/image55.png
+  - word/media/image56.png
+  - word/media/image57.png
+  - word/media/image58.png
+  source_rids:
+  - rId100
+  - rId101
+  - rId96
+  - rId97
+  - rId98
+  - rId99

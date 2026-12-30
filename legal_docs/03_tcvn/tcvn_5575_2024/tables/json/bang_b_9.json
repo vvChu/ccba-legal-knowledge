@@ -152,19 +152,9 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≤ 5": "19 1)",
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 5; ≤ 16": "26 2)",
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 16; ≤ 50": "20 3)"
-    },
-    {
-      "_row_id": 15,
-      "Ký hiệu loại thép hình": "**1) Cho chiều dày ≤ 16 mm; 2) Cho chiều dày > 16 mm và ≤ 20 mm; 3) Cho chiều dày > 20 mm.**",
-      "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "",
-      "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40": "",
-      "Giới hạn bền kéo, MPa": "",
-      "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≤ 5": "",
-      "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 5; ≤ 16": "",
-      "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 16; ≤ 50": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Các ký hiệu “A”, “US”, “IS’, “HS” biểu thị lần lượt là thép góc, chữ U (hoặc C), chữ I và chữ H. Ký hiệu “WS” biểu thị “kết cấu hàn”."
-  }
+  "footnotes": [
+    "<sup>1)</sup> Cho chiều dày ≤ 16 mm; <sup>2)</sup> Cho chiều dày > 16 mm và ≤ 20 mm; <sup>3)</sup> Cho chiều dày > 20 mm."
+  ]
 }

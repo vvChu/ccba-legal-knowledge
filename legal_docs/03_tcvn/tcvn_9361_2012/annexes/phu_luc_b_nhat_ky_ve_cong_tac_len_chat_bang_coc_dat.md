@@ -28,17 +28,17 @@ Nhật ký về công tác lèn chặt bằng cọc đất
 <a id="phu-luc-b-muc-5"></a>
 ## 5  TRỌNG LƯỢNG CỦA DỤNG CỤ ĐẬP
 
-a) \- Để xuyên lỗ khoan:     T
+a) Để xuyên lỗ khoan:     T
 
-b) \- Để đầm nện đất đổ vào lỗ khoan:     T
+b) Để đầm nện đất đổ vào lỗ khoan:     T
 
 
 <a id="phu-luc-b-muc-6"></a>
 ## 6  ĐẶC TRƯNG CỦA ĐẤT LẤP:
 
-a) \- Tên đất:
+a) Tên đất:
 
-b) \- Độ ẩm tối ưu:     %
+b) Độ ẩm tối ưu:     %
 
 
 <a id="phu-luc-b-muc-7"></a>

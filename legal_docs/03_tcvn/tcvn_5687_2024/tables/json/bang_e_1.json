@@ -530,15 +530,9 @@
       "Lượng không khí ngoài yêu cầu — $m^{3}$/(h·người)": "30",
       "Lượng không khí ngoài yêu cầu — ($m^{3}$/h·$m^{2}$)": "-",
       "Ghi chú": ""
-    },
-    {
-      "_row_id": 66,
-      "Tên phòng": "**1) Diện tích này là diện tích thực tế dành cho vị trí chiếm chỗ của người trong phòng.**",
-      "Diện tích 1), $m^{2}$/người": "",
-      "Lượng không khí ngoài yêu cầu — $m^{3}$/(h·người)": "",
-      "Lượng không khí ngoài yêu cầu — ($m^{3}$/h·$m^{2}$)": "",
-      "Ghi chú": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "<sup>1)</sup> Diện tích này là diện tích thực tế dành cho vị trí chiếm chỗ của người trong phòng."
+  ]
 }

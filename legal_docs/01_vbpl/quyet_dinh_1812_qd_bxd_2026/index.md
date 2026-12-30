@@ -12,19 +12,20 @@
 
 - [Toàn văn Quy phạm](./quyet_dinh_1812_qd_bxd_2026.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `3` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `3` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `4` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `4` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Ban hành kèm theo Quyết định này Từ điển dữ liệu Cơ sở dữ liệu quốc gia về hoạt động xây dựng và ](./quyet_dinh_1812_qd_bxd_2026.md#dieu-1) `[L30–L31]` *(tr. 2)*
+- [Điều 1. Ban hành kèm theo Quyết định này Từ điển dữ liệu Cơ sở dữ liệu quốc gia về hoạt động xây dựng và…](./quyet_dinh_1812_qd_bxd_2026.md#dieu-1) `[L30–L31]` *(tr. 2)*
 - [Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.](./quyet_dinh_1812_qd_bxd_2026.md#dieu-2) `[L34–L35]` *(tr. 2)*
-- [Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xây dựng, Giám đốc Tr](./quyet_dinh_1812_qd_bxd_2026.md#dieu-3) `[L38–L2876]` *(tr. 2)*
+- [Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xây dựng, Giám đốc Tr…](./quyet_dinh_1812_qd_bxd_2026.md#dieu-3) `[L38–L245]` *(tr. 2)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xâ…
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

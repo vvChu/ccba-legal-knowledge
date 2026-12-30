@@ -12,9 +12,10 @@
 
 - [Toàn văn Quy phạm](./thong_tu_05_2024_tt_bkhdt.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `34` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `34` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `36` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `36` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `4` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `2` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -23,7 +24,7 @@
 - `thong_tu_05_2024_tt_bkhdt.md` `[L152–L197]`: **Chương III.**
 - `thong_tu_05_2024_tt_bkhdt.md` `[L198–L216]`: **Chương IV.**
 - `thong_tu_05_2024_tt_bkhdt.md` `[L217–L233]`: **PHỤ LỤC I.**
-- `thong_tu_05_2024_tt_bkhdt.md` `[L234–L247]`: **PHỤ LỤC II.**
+- `thong_tu_05_2024_tt_bkhdt.md` `[L234–L257]`: **PHỤ LỤC II.**
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 

@@ -19,10 +19,6 @@ TCVN 14177-2:2024, (5.1.7.a) nêu rõ: “Môi trường dữ liệu chung của
 Mã định danh (ID) duy nhất cho các công-te-nơ thông tin trong môi trường dữ liệu chung có thể được xác định bằng cách sử dụng các trường sau, được phân tách bằng dấu cách, theo quy ước sau.
 
 
-$$\text{Dự án} - \text{Bên khởi tạo} - \text{Khối tích/Hệ thống} - \text{Tầng/Vị trí} - \text{Loại} - \text{Vai trò} - \text{Số thứ tự}$$
-<!-- formula_id: "F_TCVN_ISO_19650_2_2021_RID21" -->
-
-
 <a id="hinh-b_1"></a>
 
 <p align="center">
@@ -323,11 +319,11 @@ Tại 5.2.1 nêu rõ: “Bên đặt hàng phải thiết lập yêu cầu thôn
 
 Các mẫu thông tin được trao đối với bên đặt hàng, trừ khi có quy định ngược lại trong tiêu chuẩn thông tin dự án, nên bao gồm
 
-a) \- Thông tin hình học ở định dạng độc quyền hoặc định dạng dữ liệu mở;
+a) Thông tin hình học ở định dạng độc quyền hoặc định dạng dữ liệu mở;
 
-b) \- Thông tin phi hình học ở định dạng dữ liệu mở, được chứa trong một công-te-nơ thông tin duy nhất; và
+b) Thông tin phi hình học ở định dạng dữ liệu mở, được chứa trong một công-te-nơ thông tin duy nhất; và
 
-c) \- Tài liệu ở định dạng dữ liệu mở.
+c) Tài liệu ở định dạng dữ liệu mở.
 
 **CHÚ THÍCH 1:** Dữ liệu thông tin hình học: Thông tin hình học là dữ liệu chính tạo nên mô hình 3D. Chúng có thể hiểu đơn giản là các thông tin được tạo nên từ toán học, các dạng hình học được hình thành bằng các đường, điểm hoặc đường cong., chúng là các thông tin/ dữ liệu dùng để lắp đặt, xây dựng nền công trình, (nếu hình dạng chúng không xác định được bằng toán học thì nó không phải là thông tin hình học).
 

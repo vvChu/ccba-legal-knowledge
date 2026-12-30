@@ -2,42 +2,15 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_39_2026_tt_bxd",
-  "total_templates": 7,
+  "total_templates": 5,
   "templates": [
-    {
-      "template_id": "phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon",
-      "code": "Phụ lục I",
-      "title": "DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon.md",
-      "sha256": "cf77fbad915df19a57188f3485f8cf575e4dfda660d93fb7e0b733c7d8bfcda2",
-      "pdf_page_start": 13,
-      "pdf_page_end": 52,
-      "referenced_by_clauses": [
-        "dieu-4-khoan-1",
-        "dieu-6-khoan-1"
-      ]
-    },
-    {
-      "template_id": "phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung",
-      "code": "Phụ lục III",
-      "title": "THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG",
-      "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung.md",
-      "sha256": "086a4af01cb92fa5157f066fb531ba40a2ee11ad623619bf9bf8728ff9498506",
-      "pdf_page_start": 52,
-      "pdf_page_end": 59,
-      "referenced_by_clauses": [
-        "dieu-5-khoan-4"
-      ]
-    },
     {
       "template_id": "phu_luc_iv_mau_01_phieu_de_nghi_dang_tai_thong_tin",
       "code": "Mẫu số 01",
-      "title": "PHIẾU ĐỀ NGHỊ ĐĂNG TẢI THÔNG TIN",
+      "title": "Phiếu đề nghị đăng tải thông tin",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv/mau_01_phieu_de_nghi_dang_tai_thong_tin.md",
-      "sha256": "87d7b4d939c5e88cadb6a54f40bb3ffc543b89d6af2272c83368726a206470e7",
+      "sha256": "975c5966f26f0ccfd62d44065637b1b42c85b3212224e923a70a5bf7deb3dd2b",
       "pdf_page_start": 59,
       "pdf_page_end": 59,
       "referenced_by_clauses": [
@@ -48,10 +21,10 @@
     {
       "template_id": "phu_luc_iv_mau_02_phieu_dang_ky_tai_khoan",
       "code": "Mẫu số 02",
-      "title": "PHIẾU ĐĂNG KÝ TÀI KHOẢN",
+      "title": "Phiếu đăng ký tài khoản",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv/mau_02_phieu_dang_ky_tai_khoan.md",
-      "sha256": "349a05cc3fb1b63cdb21a7cd6067b2a28f1eb9392257215cf6e81ebc7d6544ee",
+      "sha256": "4ad6d046bb66a97312bd56c42d10c7dadda5c9eb48d85f37d2dbd7f746ca55bc",
       "pdf_page_start": 59,
       "pdf_page_end": 59,
       "referenced_by_clauses": [
@@ -62,10 +35,10 @@
     {
       "template_id": "phu_luc_iv_mau_03_phieu_thay_doi_thong_tin_tai_khoan",
       "code": "Mẫu số 03",
-      "title": "PHIẾU THAY ĐỔI THÔNG TIN TÀI KHOẢN",
+      "title": "Phiếu thay đổi thông tin tài khoản",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv/mau_03_phieu_thay_doi_thong_tin_tai_khoan.md",
-      "sha256": "2928bfd26719bf20e8073b33d9c90c8c9a7d047ba5e60a428692bec481b06b2e",
+      "sha256": "4b370a111c49800a5fa5ed7e6bf0ff99a3fb6645739abe0db9b79912e9af7d9e",
       "pdf_page_start": 59,
       "pdf_page_end": 66,
       "referenced_by_clauses": [
@@ -74,26 +47,26 @@
       ]
     },
     {
-      "template_id": "phu_luc_v_mau_01_ngay_thang_nam",
+      "template_id": "phu_luc_v_mau_01_van_ban_dien_tu_de_nghi_cung_cap_thong_tin",
       "code": "Mẫu số 01",
-      "title": "..., ngày ...tháng ... năm …",
+      "title": "Văn bản điện tử đề nghị cung cấp thông tin",
       "appendix_id": "phu_luc_v",
-      "rel_path": "templates/phu_luc_v/mau_01_ngay_thang_nam.md",
-      "sha256": "8ae97ecae5f45510d8cfdbed6e6b6347eb5b40ba1d161f6eb91d02f2225090eb",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "rel_path": "templates/phu_luc_v/mau_01_van_ban_dien_tu_de_nghi_cung_cap_thong_tin.md",
+      "sha256": "3fd8ee7ea0e07ac1b11b27fe5e5a71c2994fa1ff96ed6c0a62f725bf650607b6",
+      "pdf_page_start": 66,
+      "pdf_page_end": 66,
       "referenced_by_clauses": [
         "dieu-13-khoan-1",
         "dieu-15-khoan-4"
       ]
     },
     {
-      "template_id": "phu_luc_v_mau_02_van_ban_dien_tu_cung_cap_thong_tin_trong",
+      "template_id": "phu_luc_v_mau_02_van_ban_dien_tu_cung_cap_thong_tin",
       "code": "Mẫu số 02",
-      "title": "VĂN BẢN ĐIỆN TỬ CUNG CẤP THÔNG TIN (Trong Hệ thống thông tin về hoạt động xây dựng)",
+      "title": "Văn bản điện tử cung cấp thông tin",
       "appendix_id": "phu_luc_v",
-      "rel_path": "templates/phu_luc_v/mau_02_van_ban_dien_tu_cung_cap_thong_tin_trong.md",
-      "sha256": "ce0183c0e10a7f0778223f9029fcfa87f355b9859a3eb2c3c6fac13a74c86d03",
+      "rel_path": "templates/phu_luc_v/mau_02_van_ban_dien_tu_cung_cap_thong_tin.md",
+      "sha256": "a119a4e008cdad15acb790af493d3c56f489aa4d5d908a443701aac68869bd1b",
       "pdf_page_start": 66,
       "pdf_page_end": 68,
       "referenced_by_clauses": [

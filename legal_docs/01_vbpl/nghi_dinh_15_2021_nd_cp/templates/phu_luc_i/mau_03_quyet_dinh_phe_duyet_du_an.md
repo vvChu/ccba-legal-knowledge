@@ -1,42 +1,48 @@
-# Phụ lục I — Mẫu số 03: QUYẾT ĐỊNH Phê duyệt dự án (tên dự án.....) (CƠ QUAN PHÊ DUYỆT)
-
-> [!NOTE]
-> **Văn bản ban hành:** 15/2021/NĐ-CP
-> **Biểu mẫu:** Mẫu số 03 thuộc Phụ lục I
+---
+title: "Mẫu số 03 - Quyết định phê duyệt dự án"
+document: "15/2021/NĐ-CP"
+appendix: "Phụ lục I"
+form_number: "Mẫu số 03"
+type: form_template
 ---
 
-__Mẫu số 03__
+# Phụ lục I — Mẫu số 03: Quyết định phê duyệt dự án
+*(Kèm theo 15/2021/NĐ-CP)*
 
-__CƠ QUAN PHÊ DUYỆT  
---------__
+---
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc  
----------------__
+Mẫu số 03
+
+**CƠ QUAN PHÊ DUYỆT
+--------**
+
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc 
+---------------**
 
 Số:.........
 
 *........., ngày... tháng... năm......*
 
-__QUYẾT ĐỊNH__
+**QUYẾT ĐỊNH**
 
-__Phê duyệt dự án (tên dự án.....)\*__
+**Phê duyệt dự án (tên dự án.....)***
 
-__(CƠ QUAN PHÊ DUYỆT)__
+**(CƠ QUAN PHÊ DUYỆT)**
 
-Căn cứ Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14, Luật số 35/2018/QH14, Luật số 40/2019/QH14 và Luật số 62/2020/QH14;
+*Căn cứ Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14, Luật số 35/2018/QH14, Luật số 40/2019/QH14 và Luật số 62/2020/QH14;*
 
-Căn cứ Nghị định số..../2021/NĐ-CP ngày... tháng... năm 2021 của Chính phủ quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng;
+*Căn cứ Nghị định số..../2021/NĐ-CP ngày... tháng... năm 2021 của Chính phủ quy định chi tiết một số nội dung về quản lý dự án đầu tư xây dựng;*
 
-Các căn cứ pháp lý khác có liên quan;
+*Các căn cứ pháp lý khác có liên quan;*
 
-Căn cứ Thông báo kết quả thẩm định số... của cơ quan thẩm định (nếu có)
+*Căn cứ Thông báo kết quả thẩm định số... của cơ quan thẩm định (nếu có)*
 
-Theo đề nghị của.... tại Tờ trình số... ngày... của.......
+*Theo đề nghị của.... tại Tờ trình số... ngày... của.......*
 
-__QUYẾT ĐỊNH:__
+**QUYẾT ĐỊNH:**
 
-__Điều 1.__ Phê duyệt dự án (tên dự án....) với các nội dung chủ yếu như sau:
+**Điều 1.** Phê duyệt dự án (tên dự án....) với các nội dung chủ yếu như sau:
 
 1. Tên dự án:
 
@@ -68,16 +74,16 @@ __Điều 1.__ Phê duyệt dự án (tên dự án....) với các nội dung c
 
 15. Các nội dung khác (nếu có).
 
-__Điều 2.__ Tổ chức thực hiện.
+**Điều 2.** Tổ chức thực hiện.
 
-__Điều 3.__ Tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.
+**Điều 3.** Tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.
 
-__*Nơi nhận:  
-*__- Như Điều 3;  
-- Các cơ quan có liên quan;  
+***Nơi nhận:
+***- Như Điều 3;
+- Các cơ quan có liên quan;
 - Lưu:...
 
-__CƠ QUAN PHÊ DUYỆT  
-__*(Ký, ghi rõ họ tên, chức vụ và đóng dấu)*
+**CƠ QUAN PHÊ DUYỆT
+***(Ký, ghi rõ họ tên, chức vụ và đóng dấu)*
 
-\* Ghi chú: Mẫu số 03 áp dụng đối với dự án đầu tư xây dựng có yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng và lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng.
+**** Ghi chú:*** Mẫu số 03 áp dụng đối với dự án đầu tư xây dựng có yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng và lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng.

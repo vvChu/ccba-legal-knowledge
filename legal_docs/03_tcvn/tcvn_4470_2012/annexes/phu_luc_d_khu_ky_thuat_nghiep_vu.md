@@ -36,4 +36,8 @@
 <p align="center"><strong>Hình D.3 — Hệ thống khí sạch phòng mổ</strong></p>
 
 
-<!-- DIAGRAM: word/media/image16.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image16.png)
+
+</p>

@@ -12,13 +12,154 @@
   "rows": [
     {
       "_row_id": 1,
-      "Giới hạn bền kéo, fu": "360\n365\n370\n380\n390\n400\n430\n440\n450\n460\n470\n480\n490\n500\n510\n520\n530\n540\n570\n590\n635",
-      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "343/327\n348/332\n352/336\n362/346\n371/355\n381/364\n409/391\n419/400\n429/409\n438/418\n448/427\n457/436\n467/446\n476/455\n486/464\n495/473\n505/482\n514/491\n543/518\n562/536\n605/577",
-      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "171/164\n174/166\n176/168\n181/173\n186/177\n191/182\n205/196\n210/200\n214/205\n219/209\n224/214\n229/218\n233/223\n238/227\n243/232\n248/236\n252/241\n257/246\n271/259\n281/268\n302/289",
-      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "9/9\n9/9\n9/9\n9/9\n10/10\n10/10\n10/10\n11/11\n11/11\n11/11\n11/11\n12/12\n12/12\n12/12\n12/12\n12/12\n12/12\n13/13\n14/14\n14/14\n15/15"
+      "Giới hạn bền kéo, fu": "360",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "343/327",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "171/164",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "9/9"
+    },
+    {
+      "_row_id": 2,
+      "Giới hạn bền kéo, fu": "365",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "348/332",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "174/166",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "9/9"
+    },
+    {
+      "_row_id": 3,
+      "Giới hạn bền kéo, fu": "370",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "352/336",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "176/168",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "9/9"
+    },
+    {
+      "_row_id": 4,
+      "Giới hạn bền kéo, fu": "380",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "362/346",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "181/173",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "9/9"
+    },
+    {
+      "_row_id": 5,
+      "Giới hạn bền kéo, fu": "390",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "371/355",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "186/177",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "10/10"
+    },
+    {
+      "_row_id": 6,
+      "Giới hạn bền kéo, fu": "400",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "381/364",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "191/182",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "10/10"
+    },
+    {
+      "_row_id": 7,
+      "Giới hạn bền kéo, fu": "430",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "409/391",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "205/196",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "10/10"
+    },
+    {
+      "_row_id": 8,
+      "Giới hạn bền kéo, fu": "440",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "419/400",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "210/200",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "11/11"
+    },
+    {
+      "_row_id": 9,
+      "Giới hạn bền kéo, fu": "450",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "429/409",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "214/205",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "11/11"
+    },
+    {
+      "_row_id": 10,
+      "Giới hạn bền kéo, fu": "460",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "438/418",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "219/209",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "11/11"
+    },
+    {
+      "_row_id": 11,
+      "Giới hạn bền kéo, fu": "470",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "448/427",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "224/214",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "11/11"
+    },
+    {
+      "_row_id": 12,
+      "Giới hạn bền kéo, fu": "480",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "457/436",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "229/218",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "12/12"
+    },
+    {
+      "_row_id": 13,
+      "Giới hạn bền kéo, fu": "490",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "467/446",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "233/223",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "12/12"
+    },
+    {
+      "_row_id": 14,
+      "Giới hạn bền kéo, fu": "500",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "476/455",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "238/227",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "12/12"
+    },
+    {
+      "_row_id": 15,
+      "Giới hạn bền kéo, fu": "510",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "486/464",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "243/232",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "12/12"
+    },
+    {
+      "_row_id": 16,
+      "Giới hạn bền kéo, fu": "520",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "495/473",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "248/236",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "12/12"
+    },
+    {
+      "_row_id": 17,
+      "Giới hạn bền kéo, fu": "530",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "505/482",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "252/241",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "12/12"
+    },
+    {
+      "_row_id": 18,
+      "Giới hạn bền kéo, fu": "540",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "514/491",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "257/246",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "13/13"
+    },
+    {
+      "_row_id": 19,
+      "Giới hạn bền kéo, fu": "570",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "543/518",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "271/259",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "14/14"
+    },
+    {
+      "_row_id": 20,
+      "Giới hạn bền kéo, fu": "590",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "562/536",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "281/268",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "14/14"
+    },
+    {
+      "_row_id": 21,
+      "Giới hạn bền kéo, fu": "635",
+      "Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$": "605/577",
+      "Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$": "302/289",
+      "Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$": "15/15"
     }
   ],
   "footnotes": {
     "fn_1": "**CHÚ THÍCH:** Giá trị các cường độ tính toán trong Bảng B.13 (đã được làm tròn) được tính theo các công thức nêu trong Bảng 2 với $\\gamma_{m}$ = 1,05 (ở tử số) và với $\\gamma_{m}$ = 1,1 (ở mẫu số)."
-  }
+  },
+  "unit": "Đơn vị tính bằng megapascan (MPa)"
 }

@@ -1,11 +1,14 @@
 {
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "title": "Bảng 01 (Phụ lục này bao gồm:)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
     "",
-    "Đại diện của Bên mời quan tâm [ghi tên, chức danh, ký tên và đóng dấu]"
+    "Đại diện của Bên mời quan tâm\n[ghi tên, chức danh, ký tên và đóng dấu]"
   ],
   "records": [],
   "footnotes": []

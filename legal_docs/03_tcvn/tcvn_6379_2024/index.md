@@ -32,9 +32,9 @@
 - [Bảng 1 - Thông số và kích thước cơ bản của trụ nước chữa cháy](./tcvn_6379_2024.md#bang-bang-01) `[L126–L141]` *(tr. 2)*
 - [5  YÊU CẦU KỸ THUẬT](./tcvn_6379_2024.md#muc-5) `[L144–L145]`
 - [5.1  Trụ nước được chế tạo phù hợp với tiêu chuẩn này.](./tcvn_6379_2024.md#muc-5-1) `[L148–L149]` *(tr. 3)*
-- [5.2  Trụ nước phải chịu được áp suất thử bền bằng 1,5 lần áp suất làm việc. Khi thử theo 6.10, trụ nước k](./tcvn_6379_2024.md#muc-5-2) `[L152–L153]` *(tr. 3)*
-- [5.3  Sau khi lắp ráp trụ nước phải đảm bảo áp suất thử kín bằng áp suất làm việc. Khi áp suất thử bằng áp](./tcvn_6379_2024.md#muc-5-3) `[L156–L157]` *(tr. 3)*
-- [5.4  Trụ nước phải có bộ phận xả nước đọng tự động khi đóng kín van chính. Lượng nước đọng lại trong trụ ](./tcvn_6379_2024.md#muc-5-4) `[L160–L161]` *(tr. 3)*
+- [5.2  Trụ nước phải chịu được áp suất thử bền bằng 1,5 lần áp suất làm việc. Khi thử theo 6.10, trụ nước k…](./tcvn_6379_2024.md#muc-5-2) `[L152–L153]` *(tr. 3)*
+- [5.3  Sau khi lắp ráp trụ nước phải đảm bảo áp suất thử kín bằng áp suất làm việc. Khi áp suất thử bằng áp…](./tcvn_6379_2024.md#muc-5-3) `[L156–L157]` *(tr. 3)*
+- [5.4  Trụ nước phải có bộ phận xả nước đọng tự động khi đóng kín van chính. Lượng nước đọng lại trong trụ…](./tcvn_6379_2024.md#muc-5-4) `[L160–L161]` *(tr. 3)*
 - [5.5  Lỗ xả nước đọng của trụ nước phải tự động đóng kín khi van chính mở.](./tcvn_6379_2024.md#muc-5-5) `[L164–L165]` *(tr. 3)*
 - *(… và 32 điều/mục khác trong `clauses.json`)*
 

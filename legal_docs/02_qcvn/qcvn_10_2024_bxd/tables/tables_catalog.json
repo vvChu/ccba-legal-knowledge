@@ -27,7 +27,8 @@
       "referenced_by_clauses": [
         "bang-bang-01",
         "muc-2-1-1"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng Chỗ"
     },
     {
       "table_id": "bang_02",
@@ -52,7 +53,8 @@
       "referenced_by_clauses": [
         "bang-bang-02",
         "muc-2-5-2-4"
-      ]
+      ],
+      "unit": "Đơn vị tính bằng Chỗ"
     }
   ]
 }

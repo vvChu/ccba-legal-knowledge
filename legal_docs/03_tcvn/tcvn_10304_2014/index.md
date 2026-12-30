@@ -4,7 +4,7 @@
 > **Văn bản:** TCVN 10304:2014 Móng cọc - Tiêu chuẩn thiết kế
 > **Cơ quan ban hành:** Bộ Khoa học và Công nghệ.
 > **Hiệu lực:** 2014-12-29 (`status: active`).
-> **Mỏ neo PDF Số hóa Vector gốc (`born_digital_vector_pdf`):** [tcvn_10304_2014.pdf](./sources/tcvn_10304_2014.pdf) *(SHA-256: `6aa781e27949748eb06ea62962c5bd4c7f3f8e8e73d35dda02c5457e5b21c31e`)*. 
+> **Mỏ neo PDF Vector Kết xuất Song song (Dual-PDF) (`docx_vector_rendered`):** [tcvn_10304_2014.pdf](./sources/tcvn_10304_2014.pdf) *(SHA-256: `6aa781e27949748eb06ea62962c5bd4c7f3f8e8e73d35dda02c5457e5b21c31e`)*. 
 
 ---
 

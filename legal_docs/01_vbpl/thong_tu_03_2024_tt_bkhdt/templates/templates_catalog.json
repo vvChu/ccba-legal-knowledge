@@ -2,141 +2,15 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_03_2024_tt_bkhdt",
-  "total_templates": 14,
+  "total_templates": 41,
   "templates": [
     {
-      "template_id": "phu_luc_i_mau_01_van_ban_dang_ky_thuc_hien_du_an_dia_diem",
-      "code": "Mẫu số 01",
-      "title": "VĂN BẢN ĐĂNG KÝ THỰC HIỆN DỰ ÁN (Địa điểm), ngày_ tháng_ năm",
+      "template_id": "phu_luc_i_quy_dinh_chung_quy_dinh_chung_mau_thong_bao_moi_quan_tam",
+      "code": "Phụ lục I",
+      "title": "Quy định chung — MẪU THÔNG BÁO MỜI QUAN TÂM, HỒ SƠ MỜI QUAN TÂM",
       "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_01_van_ban_dang_ky_thuc_hien_du_an_dia_diem.md",
-      "sha256": "bfffae5a3dfcf4a652b9c609e3884243b1e94356fb62d82f2e272a903cc7265a",
-      "pdf_page_start": 35,
-      "pdf_page_end": 38,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_02_giay_uy_quyen_hom_nay_ngay_thang_nam_tai",
-      "code": "Mẫu số 02",
-      "title": "GIẤY ỦY QUYỀN Hôm nay, ngày_ tháng_ năm_, tại Tôi là_ [ghi tên, số CMND/CCCD hoặc số hộ chiếu, chức danh của người đại diện theo pháp luật của nhà đầu tư], là n",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_02_giay_uy_quyen_hom_nay_ngay_thang_nam_tai.md",
-      "sha256": "01319beaa49924f195c4642c8e619866f85dcc36d39bb6eae08a17a226b8d861",
-      "pdf_page_start": 38,
-      "pdf_page_end": 40,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_03_thoa_thuan_lien_danh_dia_diem_ngay_thang",
-      "code": "Mẫu số 03",
-      "title": "THỎA THUẬN LIÊN DANH (Địa điểm), ngày_ tháng_ năm Chúng tôi, đại diện cho các bên ký thỏa thuận liên danh, gồm có",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_03_thoa_thuan_lien_danh_dia_diem_ngay_thang.md",
-      "sha256": "7bc41c7bb1cd883da989398d8deda081abe24f2e49d29696b9b1785a399ad162",
-      "pdf_page_start": 40,
-      "pdf_page_end": 132,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_04_thong_tin_ve_nha_dau_tu_dia_diem_ngay",
-      "code": "Mẫu số 04",
-      "title": "THÔNG TIN VỀ NHÀ ĐẦU TƯ (Địa điểm), ngày_ tháng_ năm",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_04_thong_tin_ve_nha_dau_tu_dia_diem_ngay.md",
-      "sha256": "41f3734c45fd223bfe0d51ba07a500216a6d17f718b72964c368e790fe227603",
-      "pdf_page_start": 132,
-      "pdf_page_end": 132,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_05_cac_doi_tac_cung_thuc_hien_du_an_ten_doi",
-      "code": "Mẫu số 05",
-      "title": "CÁC ĐỐI TÁC CÙNG THỰC HIỆN DỰ ÁN Tên đối tác Quốc gia nơi đăng ký hoạt động",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_05_cac_doi_tac_cung_thuc_hien_du_an_ten_doi.md",
-      "sha256": "cfd206666ede0d4f91f373442964d4279dd95ca4841d46ee9f586976e61884a1",
-      "pdf_page_start": 124,
-      "pdf_page_end": 124,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
-      "code": "Mẫu số 06",
-      "title": "NĂNG LỰC TÀI CHÍNH CỦA NHÀ ĐẦU TƯ",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_06_nang_luc_tai_chinh_cua_nha_dau_tu.md",
-      "sha256": "f02ffc0aa3711620ac89ac442417274e4ebd9b91133b6e7d9bfca6d33660c0b5",
-      "pdf_page_start": 124,
-      "pdf_page_end": 124,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
-      "code": "Mẫu số 07",
-      "title": "CAM KẾT NGUỒN CUNG CẤP TÀI CHÍNH, TÍN DỤNG CHO NHÀ ĐẦU TƯ (Địa điểm), ngày_ tháng_ năm",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung.md",
-      "sha256": "e036ccf75c12341abad53d192b73f116841773daaad588375185c5e2cc131f7e",
-      "pdf_page_start": 124,
-      "pdf_page_end": 124,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu_dia",
-      "code": "Mẫu số 08",
-      "title": "KINH NGHIỆM THỰC HIỆN DỰ ÁN TƯƠNG TỰ (Địa điểm), ngày_ tháng_ năm [Nhà đầu tư liệt kê kinh nghiệm thực hiện dự án tương tự theo yêu cầu của HSMT]",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu_dia.md",
-      "sha256": "08c57a06f3b22f64bc72e2e3f91be2f6abba231d3590c2d8c3d3cfdecd50cf50",
-      "pdf_page_start": 124,
-      "pdf_page_end": 124,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_09_de_xuat_ve_ky_thuat",
-      "code": "Mẫu số 09",
-      "title": "ĐỀ XUẤT VỀ KỸ THUẬT",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_09_de_xuat_ve_ky_thuat.md",
-      "sha256": "a427c2b4241d25019776581363dd1abb33fdf2cd0f811ce93644836dc5fd3ca5",
-      "pdf_page_start": 124,
-      "pdf_page_end": 144,
-      "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_i_mau_10_mau_10_bieu_mau_so_10",
-      "code": "Mẫu số 10",
-      "title": "mau_10_biểu_mẫu_số_10",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_10_mau_10_bieu_mau_so_10.md",
-      "sha256": "86cf19856b9d2d4bcfb8c4af3c79ce300cbaa112b699f7f17b26d2e67b83fdcf",
+      "rel_path": "templates/phu_luc_i/quy_dinh_chung_quy_dinh_chung_mau_thong_bao_moi_quan_tam.md",
+      "sha256": "77a1fe487052d37c47614a31a5f3de2f5f00272d7d9b3f688e47a4e4aed7f30f",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
@@ -145,59 +19,545 @@
       ]
     },
     {
-      "template_id": "phu_luc_i_mau_11_kinh_nghiem_cua_doi_ngu_nhan_su_chu_chot",
+      "template_id": "phu_luc_i_mau_01_van_ban_dang_ky_thuc_hien_du_an",
+      "code": "Mẫu số 01",
+      "title": "VĂN BẢN ĐĂNG KÝ THỰC HIỆN DỰ ÁN",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_01_van_ban_dang_ky_thuc_hien_du_an.md",
+      "sha256": "a0fe8c6f13aa8cbbe1ae3a2cc9cf8d1fac2a178687a2a9d9a6b4a021f7c29685",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_i_mau_02_giay_uy_quyen",
+      "code": "Mẫu số 02",
+      "title": "GIẤY ỦY QUYỀN",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_02_giay_uy_quyen.md",
+      "sha256": "64e260d74044313b94962030e91bd7a9414edeb39679913a428d3f6aa438e358",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_i_mau_03_thoa_thuan_lien_danh",
+      "code": "Mẫu số 03",
+      "title": "THỎA THUẬN LIÊN DANH",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_03_thoa_thuan_lien_danh.md",
+      "sha256": "df424ddbae4e993fd143e70467db7f57d4467e47f28083e80c7d5722c2374574",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_i_mau_04_thong_tin_ve_nha_dau_tu_va_cac_doi_tac",
+      "code": "Mẫu số 04",
+      "title": "THÔNG TIN VỀ NHÀ ĐẦU TƯ VÀ CÁC ĐỐI TÁC CÙNG THỰC HIỆN",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_04_thong_tin_ve_nha_dau_tu_va_cac_doi_tac.md",
+      "sha256": "a6176c30e404446d26aebfb70ac5feb059146d92cbc7aa26d4f5545a959fceee",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_i_mau_05_nang_luc_tai_chinh_cua_nha_dau_tu",
+      "code": "Mẫu số 05",
+      "title": "NĂNG LỰC TÀI CHÍNH CỦA NHÀ ĐẦU TƯ",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_05_nang_luc_tai_chinh_cua_nha_dau_tu.md",
+      "sha256": "9a17b21b63003b09ec0da4f115386839a22831295fdbbba81739992db282e16b",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_i_mau_06_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+      "code": "Mẫu số 06",
+      "title": "KINH NGHIỆM THỰC HIỆN DỰ ÁN TƯƠNG TỰ",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/mau_06_kinh_nghiem_thuc_hien_du_an_tuong_tu.md",
+      "sha256": "16d8950b9fe595794f7dcf25e6662c5cf41046b651dbf1e7e657ceb061e4c21c",
+      "pdf_page_start": 35,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_ho_so_moi_thau",
+      "code": "Phụ lục II",
+      "title": "Quy định chung — HỒ SƠ MỜI THẦU",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ho_so_moi_thau.md",
+      "sha256": "9ca9d303fc1cfd435fc86f0d87c674988a2964b8e2fba353812dbabcfc5e698b",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_01_don_du_thau",
+      "code": "Mẫu số 01",
+      "title": "Đơn dự thầu",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_01_don_du_thau.md",
+      "sha256": "f1e2c4785af3023a52f9d523a3c0998a74ae89291c9792a47937075143ea5c9d",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_02_giay_uy_quyen",
+      "code": "Mẫu số 02",
+      "title": "Giấy ủy quyền",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_02_giay_uy_quyen.md",
+      "sha256": "0616f9b3156d718906b437fe9814444e126e50dc1d6aba172002a86f45c8194f",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_03_thoa_thuan_lien_danh",
+      "code": "Mẫu số 03",
+      "title": "Thỏa thuận liên danh",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_03_thoa_thuan_lien_danh.md",
+      "sha256": "f3769d306caf49fdbe318e80df535e39502c9de67921f2601bf31c636540be22",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_04_thong_tin_ve_nha_dau_tu",
+      "code": "Mẫu số 04",
+      "title": "Thông tin về nhà đầu tư",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_04_thong_tin_ve_nha_dau_tu.md",
+      "sha256": "a3d9a4e18994614421f032ec714d6564931a5951f4e416ba3375d7fd030905f8",
+      "pdf_page_start": 35,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_05_cac_doi_tac_cung_thuc_hien_du_an",
+      "code": "Mẫu số 05",
+      "title": "Các đối tác cùng thực hiện dự án",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_05_cac_doi_tac_cung_thuc_hien_du_an.md",
+      "sha256": "35c235570faa778f1084cb01bb0e01612c7612d3cfe448deecdaf840f073dab7",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
+      "code": "Mẫu số 06",
+      "title": "Năng lực tài chính của nhà đầu tư",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_06_nang_luc_tai_chinh_cua_nha_dau_tu.md",
+      "sha256": "452d083a1310ba52be986f7104d26dd6a8d203bab9f3b7e4071cb42c15b75e1a",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
+      "code": "Mẫu số 07",
+      "title": "Cam kết nguồn cung cấp tài chính, tín dụng cho nhà đầu tư",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung.md",
+      "sha256": "f4737387f6f1a46a99dea21f8173c5c2872212b9ae6ad187aa3bafbff57444f7",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+      "code": "Mẫu số 08",
+      "title": "Kinh nghiệm thực hiện dự án tương tự",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu.md",
+      "sha256": "506ccace0a904b9c62977a5c19a43ed2f6708b52d8f94389b877bb07153ae888",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_09_de_xuat_ve_ky_thuat",
+      "code": "Mẫu số 09",
+      "title": "Đề xuất về kỹ thuật",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_09_de_xuat_ve_ky_thuat.md",
+      "sha256": "8a57f9b2fa5940bc2b5f9256e496870e57b799c980187f8595ba7d7e98e9392a",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_10_bao_lanh_du_thau",
+      "code": "Mẫu số 10",
+      "title": "Bảo lãnh dự thầu",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_10_bao_lanh_du_thau.md",
+      "sha256": "c21e2973634680657a21c36a47ea997fba672c27ae6451d20b59e41a6a980df5",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_11_kinh_nghiem_doi_ngu_nhan_su_chu_chot_trang",
       "code": "Mẫu số 11",
-      "title": "KINH NGHIỆM CỦA ĐỘI NGŨ NHÂN SỰ CHỦ CHỐT, TRANG THIẾT BỊ CHUYÊN DÙNG",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_11_kinh_nghiem_cua_doi_ngu_nhan_su_chu_chot.md",
-      "sha256": "586723b063e0e6a8e978e2c171957ee4470612d3a4b23324bc1eccdf2fceeb39",
-      "pdf_page_start": 144,
-      "pdf_page_end": 247,
+      "title": "Kinh nghiệm đội ngũ nhân sự chủ chốt, trang thiết bị chuyên dùng",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_11_kinh_nghiem_doi_ngu_nhan_su_chu_chot_trang.md",
+      "sha256": "11df3a0960526f4e87c5449b3f9b4f420a75135efbeb5a1d409f6fcca4ef907b",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
       "referenced_by_clauses": [
         "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
+        "dieu-2-khoan-3"
       ]
     },
     {
-      "template_id": "phu_luc_i_mau_13_don_du_thau_thuoc_ho_so_de_xuat_ve_tai",
+      "template_id": "phu_luc_ii_mau_12_lich_su_tranh_chap_khieu_kien_doi_voi_cac",
+      "code": "Mẫu số 12",
+      "title": "Lịch sử tranh chấp, khiếu kiện đối với các dự án đã và đang thực hiện",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_12_lich_su_tranh_chap_khieu_kien_doi_voi_cac.md",
+      "sha256": "473441e41d8926436b07de7f4b5bc0047b624d274b0ad913e54cf84337e00cc3",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_13_de_xuat_ve_tai_chinh",
       "code": "Mẫu số 13",
-      "title": "ĐƠN DỰ THẦU THUỘC HỒ SƠ ĐỀ XUẤT VỀ TÀI CHÍNH (Địa điểm), ngày_ tháng_ năm",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_13_don_du_thau_thuoc_ho_so_de_xuat_ve_tai.md",
-      "sha256": "73863972db6100e4645e2f979d99d36ef39852c31d146c6d430d11242faf34c9",
-      "pdf_page_start": 247,
-      "pdf_page_end": 249,
+      "title": "Đề xuất về tài chính",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_13_de_xuat_ve_tai_chinh.md",
+      "sha256": "56d3baa1ad3481c6058b8464f2b809bfce47ce8fdb693414e2fee5551eea96fa",
+      "pdf_page_start": 124,
+      "pdf_page_end": 152,
       "referenced_by_clauses": [
         "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
+        "dieu-2-khoan-3"
       ]
     },
     {
-      "template_id": "phu_luc_i_mau_14_de_xuat_ve_tai_chinh_nha_dau_tu_de_xuat_cu",
+      "template_id": "phu_luc_ii_mau_14_thu_chap_thuan_ho_so_du_thau_va_trao_hop",
       "code": "Mẫu số 14",
-      "title": "ĐỀ XUẤT VỀ TÀI CHÍNH Nhà đầu tư đề xuất cụ thể phương án để thuyết minh hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương phù hợp với giá trị đã nêu tại Đơ",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_14_de_xuat_ve_tai_chinh_nha_dau_tu_de_xuat_cu.md",
-      "sha256": "a63a8f3016f1d53973a8befa87311c6a81b3896f4245e18cc4aaf6edc4ff804c",
-      "pdf_page_start": 249,
+      "title": "THƯ CHẤP THUẬN HỒ SƠ DỰ THẦU VÀ TRAO HỢP ĐỒNG",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_14_thu_chap_thuan_ho_so_du_thau_va_trao_hop.md",
+      "sha256": "2068d8ce360af6b52f16bec2e5afd208ae007bf160b99d62f400a1b032862d9b",
+      "pdf_page_start": 152,
+      "pdf_page_end": 154,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_mau_15_bao_lanh_thuc_hien_hop_dong",
+      "code": "Mẫu số 15",
+      "title": "BẢO LÃNH THỰC HIỆN HỢP ĐỒNG",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/mau_15_bao_lanh_thuc_hien_hop_dong.md",
+      "sha256": "9afb92698bce96538a8ad779bd4a9c474750612fb3a8caaf86acc7743d1148a2",
+      "pdf_page_start": 154,
+      "pdf_page_end": 226,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_quy_dinh_chung_quy_dinh_chung_mau_ho_so_moi_thau",
+      "code": "Phụ lục III",
+      "title": "Quy định chung — MẪU HỒ SƠ MỜI THẦU",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/quy_dinh_chung_quy_dinh_chung_mau_ho_so_moi_thau.md",
+      "sha256": "6e63a86e95a7c10bd04bc3f16bb0b9c8fdffca5b2f568fa6ec5ebce822720fb5",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_14_de_xuat_ve_tai_chinh",
+      "code": "Mẫu số 14",
+      "title": "Đề xuất về tài chính",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_14_de_xuat_ve_tai_chinh.md",
+      "sha256": "fb34b97c7e6a5271d385c2437de7c1341518bb5b71054b7265a94d2a5966137a",
+      "pdf_page_start": 226,
+      "pdf_page_end": 226,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_01_don_du_thau_thuoc_hsdxkt",
+      "code": "Mẫu số 01",
+      "title": "Đơn dự thầu thuộc HSĐXKT",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_01_don_du_thau_thuoc_hsdxkt.md",
+      "sha256": "c8ff149e01860fec62cce5e67e722eee90e7bd9d52063c49ae5b6782cb66e7fc",
+      "pdf_page_start": 226,
+      "pdf_page_end": 226,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_02_giay_uy_quyen",
+      "code": "Mẫu số 02",
+      "title": "Giấy ủy quyền",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_02_giay_uy_quyen.md",
+      "sha256": "17f085228e27b1f6d8771765cd6d543420bbb1c2b0912d58bda8e32beca0eabf",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_03_thoa_thuan_lien_danh",
+      "code": "Mẫu số 03",
+      "title": "Thỏa thuận liên danh",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_03_thoa_thuan_lien_danh.md",
+      "sha256": "0a5b82b65bf64f2753a359faadcf968d98e3516be89b1d28f69f158267fe2d1d",
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_04_thong_tin_ve_nha_dau_tu",
+      "code": "Mẫu số 04",
+      "title": "Thông tin về nhà đầu tư",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_04_thong_tin_ve_nha_dau_tu.md",
+      "sha256": "88e028640b16d8260f32d1bcdd1cd3d0ff4b22b58532d54ca4d94e942f053a63",
+      "pdf_page_start": 35,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_05_cac_doi_tac_cung_thuc_hien_du_an",
+      "code": "Mẫu số 05",
+      "title": "Các đối tác cùng thực hiện dự án",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_05_cac_doi_tac_cung_thuc_hien_du_an.md",
+      "sha256": "1dab7011e92aa924255593e3598e27963bf892dee440a0e2e1903ecefb35f464",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_06_nang_luc_tai_chinh_cua_nha_dau_tu",
+      "code": "Mẫu số 06",
+      "title": "Năng lực tài chính của nhà đầu tư",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_06_nang_luc_tai_chinh_cua_nha_dau_tu.md",
+      "sha256": "0d58f8d1b96016edc7898b8fac2e88ad3402d9ce878777d60a3137332bf5a3b5",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung",
+      "code": "Mẫu số 07",
+      "title": "Cam kết nguồn cung cấp tài chính, tín dụng cho nhà đầu tư",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_07_cam_ket_nguon_cung_cap_tai_chinh_tin_dung.md",
+      "sha256": "086450661c5d5ae5736106e2f83b9e3d347e82eb9ec666b86a27573f928459d7",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu",
+      "code": "Mẫu số 08",
+      "title": "Kinh nghiệm thực hiện dự án tương tự",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_08_kinh_nghiem_thuc_hien_du_an_tuong_tu.md",
+      "sha256": "e899f8898c24d98b231703e0194d6f9700ad3951fe6ca7181e36d8f8c6cb0819",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_09_de_xuat_ve_ky_thuat",
+      "code": "Mẫu số 09",
+      "title": "Đề xuất về kỹ thuật",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_09_de_xuat_ve_ky_thuat.md",
+      "sha256": "2ca038fa2722b6c620816a022b8e8b973a90adc87ff132516a1c5a8fc28cd231",
+      "pdf_page_start": 124,
+      "pdf_page_end": 124,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_10_bao_lanh_du_thau",
+      "code": "Mẫu số 10",
+      "title": "Bảo lãnh dự thầu",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_10_bao_lanh_du_thau.md",
+      "sha256": "1091c359a131a0873a85e712d9b24e289fa392ad1fef50a0d4b219a0351c97e0",
+      "pdf_page_start": 124,
+      "pdf_page_end": 144,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_11_kinh_nghiem_cua_doi_ngu_nhan_su_chu_chot",
+      "code": "Mẫu số 11",
+      "title": "KINH NGHIỆM CỦA ĐỘI NGŨ NHÂN SỰ CHỦ CHỐT,",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_11_kinh_nghiem_cua_doi_ngu_nhan_su_chu_chot.md",
+      "sha256": "2bbe423c5d8b456b23853aca9d856f288d252f38181c4460841b84c10c640eaf",
+      "pdf_page_start": 144,
+      "pdf_page_end": 144,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_12_lich_su_tranh_chap_khieu_kien_doi_voi",
+      "code": "Mẫu số 12",
+      "title": "LỊCH SỬ TRANH CHẤP, KHIẾU KIỆN ĐỐI VỚI",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_12_lich_su_tranh_chap_khieu_kien_doi_voi.md",
+      "sha256": "33fd8ff7b0670dfad904220b1b031fe9d9361e91529806e8b4a1cb439f4c89b6",
+      "pdf_page_start": 124,
+      "pdf_page_end": 226,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_13_don_du_thau_thuoc_hsdxtc",
+      "code": "Mẫu số 13",
+      "title": "Đơn dự thầu thuộc HSĐXTC",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_13_don_du_thau_thuoc_hsdxtc.md",
+      "sha256": "dd6d72037add5f50730d54e723823ea62dc2e16c5df54ea21a8cbbc67b0fb026",
+      "pdf_page_start": 226,
+      "pdf_page_end": 226,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_14_de_xuat_ve_tai_chinh_2",
+      "code": "Mẫu số 14",
+      "title": "Đề xuất về tài chính",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_14_de_xuat_ve_tai_chinh_2.md",
+      "sha256": "c83920d17a3e9eb56ceeefaf4264d76578ab4c6cd286accc7d4c32dd5abd7bb0",
+      "pdf_page_start": 226,
       "pdf_page_end": 255,
       "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
+        "dieu-2-khoan-1"
       ]
     },
     {
-      "template_id": "phu_luc_i_mau_15_thu_chap_thuan_ho_so_du_thau_va_trao_hop",
+      "template_id": "phu_luc_iii_mau_15_thu_chap_thuan_ho_so_du_thau_va_trao_hop",
       "code": "Mẫu số 15",
       "title": "THƯ CHẤP THUẬN HỒ SƠ DỰ THẦU VÀ TRAO HỢP ĐỒNG",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/mau_15_thu_chap_thuan_ho_so_du_thau_va_trao_hop.md",
-      "sha256": "4af2dfbe2c3a597937cb09a5ff70ade003ed8756c85f078228e69d63aef87387",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_15_thu_chap_thuan_ho_so_du_thau_va_trao_hop.md",
+      "sha256": "9d7544cb82a200fac65b96929dab7c57ff8b4b546da13b9465a5c8b6a19aed52",
       "pdf_page_start": 255,
       "pdf_page_end": 257,
       "referenced_by_clauses": [
-        "dieu-2-khoan-1",
-        "dieu-2-khoan-2"
+        "dieu-2-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_iii_mau_16_bao_lanh_thuc_hien_hop_dong",
+      "code": "Mẫu số 16",
+      "title": "BẢO LÃNH THỰC HIỆN HỢP ĐỒNG",
+      "appendix_id": "phu_luc_iii",
+      "rel_path": "templates/phu_luc_iii/mau_16_bao_lanh_thuc_hien_hop_dong.md",
+      "sha256": "6574562088736644860ceb99c0aabf5fee537d61c6ff6b07539f3f421499bb99",
+      "pdf_page_start": 257,
+      "pdf_page_end": 257,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1"
       ]
     }
   ]

@@ -18,10 +18,10 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Ban hành kèm theo Thông tư này Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an ](./thong_tu_09_2023_tt_bxd.md#dieu-1) `[L46–L49]`
+- [Điều 1. Ban hành kèm theo Thông tư này Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an…](./thong_tu_09_2023_tt_bxd.md#dieu-1) `[L46–L49]`
 - [Điều 2. Thông tư này có hiệu lực kể từ ngày 01/12/2023.](./thong_tu_09_2023_tt_bxd.md#dieu-2) `[L51–L52]`
 - [Điều 3. Quy định chuyển tiếp](./thong_tu_09_2023_tt_bxd.md#dieu-3) `[L54–L55]`
-- [Điều 4. Các Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc](./thong_tu_09_2023_tt_bxd.md#dieu-4) `[L66–L67]`
+- [Điều 4. Các Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc…](./thong_tu_09_2023_tt_bxd.md#dieu-4) `[L66–L67]`
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

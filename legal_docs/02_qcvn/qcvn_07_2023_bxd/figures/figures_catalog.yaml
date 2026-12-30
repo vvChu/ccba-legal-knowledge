@@ -11,6 +11,10 @@ figures:
   anchor: hinh-1
   image_relpath: figures/images/hinh_1.png
   has_image: true
+  source_media:
+  - word/media/image1.png
+  source_rids:
+  - rId4
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -19,3 +23,7 @@ figures:
   anchor: hinh-2
   image_relpath: figures/images/hinh_2.png
   has_image: true
+  source_media:
+  - word/media/image2.png
+  source_rids:
+  - rId5

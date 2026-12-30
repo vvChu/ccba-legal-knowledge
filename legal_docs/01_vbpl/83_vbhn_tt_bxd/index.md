@@ -15,7 +15,7 @@
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `41` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `41` cặp đối soát.
 - [Ma Trận So Sánh Hợp Nhất VBHN](./bang_so_sanh_thay_doi.md) — Đối chiếu điều khoản sửa đổi/bổ sung.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `3` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Kho Biểu Mẫu Nguyên Tử](./templates/) — `1` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
@@ -23,17 +23,15 @@
 - `83_vbhn_tt_bxd.md` `[L27–L69]`: **Chương I**
 - `83_vbhn_tt_bxd.md` `[L70–L244]`: **Chương II**
 - `83_vbhn_tt_bxd.md` `[L245–L269]`: **Chương III**
-- `83_vbhn_tt_bxd.md` `[L270–L507]`: **Chương IV**
+- `83_vbhn_tt_bxd.md` `[L270–L313]`: **Chương IV**
 
-## 3. Bảng Tra Cứu Trọng Tâm (`3` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01
-- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03
+- [`bang_pl_i`](./tables/csv/bang_pl_i.csv): Phụ lục I — [3]
 
 ## 4. Biểu Mẫu Hành Chính (`1` mẫu)
 
-- [phu_luc_ii](./templates/phu_luc_ii.md): CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
+- [Phụ lục II](./templates/phu_luc_ii_mau_chung_chi_hanh_nghe_kien_truc.md): MẪU CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

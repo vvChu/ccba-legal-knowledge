@@ -13,6 +13,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +33,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -51,6 +53,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -70,6 +73,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -89,6 +93,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10273-1",
@@ -119,6 +124,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -138,6 +144,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -157,6 +164,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -176,6 +184,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -195,6 +204,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -216,6 +226,9 @@
         "bang_2_1"
       ],
       "templates": [],
+      "annexes": [
+        "phu_luc_5_he_so_hap_thu_buc_xa_cua_be_mat_vat_lieu"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -238,6 +251,7 @@
         "bang_2_2a"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -259,6 +273,7 @@
         "bang_2_2a"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -280,6 +295,7 @@
         "bang_2_2b"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -299,6 +315,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_1_tong_nhiet_tro_r0_cua_lop_vo_bao_che"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4605:1988",
@@ -321,6 +340,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -340,6 +360,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -359,6 +380,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -381,6 +403,7 @@
         "bang_2_4"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -402,6 +425,7 @@
         "bang_2_3"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10273-1",
@@ -429,6 +453,7 @@
         "bang_2_4"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 5687:2010"
@@ -450,6 +475,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -469,6 +495,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -490,6 +517,7 @@
         "bang_2_5"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN-12-2014-BXD"
@@ -513,6 +541,7 @@
         "bang_2_5"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -534,6 +563,7 @@
         "bang_2_6"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7540-2"
@@ -559,6 +589,7 @@
         "bang_2_8"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -580,6 +611,7 @@
         "bang_2_7"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -601,6 +633,7 @@
         "bang_2_8"
       ],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -620,6 +653,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -639,6 +673,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -658,6 +693,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -677,6 +713,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -696,6 +733,7 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -715,6 +753,12 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_1_tong_nhiet_tro_r0_cua_lop_vo_bao_che",
+        "phu_luc_2_he_so_dan_nhiet_cua_vat_lieu_xay_dung",
+        "phu_luc_3_he_so_trao_doi_nhiet_be_mat_cua_ket_cau_vo_ba",
+        "phu_luc_4_nhiet_tro_lop_khong_khi_khong_duoc_thong_gio"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -734,6 +778,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_2_he_so_dan_nhiet_cua_vat_lieu_xay_dung"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -753,6 +800,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_3_he_so_trao_doi_nhiet_be_mat_cua_ket_cau_vo_ba"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -772,6 +822,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_4_nhiet_tro_lop_khong_khi_khong_duoc_thong_gio"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -791,6 +844,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_5_he_so_hap_thu_buc_xa_cua_be_mat_vat_lieu"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -810,6 +866,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_6_tong_nhiet_tro_r0_cua_mot_so_loai_tuong_va_ma"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN 1450:2009",

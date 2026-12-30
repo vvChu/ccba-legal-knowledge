@@ -1,33 +1,31 @@
 ---
-title: Mẫu số 16 - PHIẾU THÔNG BÁO TẠM DỪNG THẨM ĐỊNH
-document: 217/2026/NĐ-CP
-appendix: Phụ lục I
-form_number: Mẫu số 16
+title: "Mẫu số 16 - Phiếu thông báo tạm dừng thẩm định"
+document: "217/2026/NĐ-CP"
+appendix: "Phụ lục I"
+form_number: "Mẫu số 16"
 type: form_template
-usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu số 16 — PHIẾU THÔNG BÁO TẠM DỪNG THẨM ĐỊNH
-*(Kèm theo Phụ lục I 217/2026/NĐ-CP)*
+# Phụ lục I — Mẫu số 16: Phiếu thông báo tạm dừng thẩm định
+*(Kèm theo 217/2026/NĐ-CP)*
+
 ---
 
-__Mẫu số 16__
+**Mẫu số 16**
 
-__CƠ QUAN CHUYÊN MÔN  
-VỀ XÂY DỰNG1  
--------__
+**CƠ QUAN CHUYÊN MÔN
+VỀ XÂY DỰNG1
+-------**
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc  
----------------__
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+---------------**
 
 Số: ...
 
 *..., ngày ... tháng ... năm ...*
 
- 
-
-__PHIẾU THÔNG BÁO TẠM DỪNG THẨM ĐỊNH__
+**PHIẾU THÔNG BÁO TẠM DỪNG THẨM ĐỊNH**
 
 Kính gửi: *(Cơ quan chuẩn bị dự án).*
 
@@ -35,7 +33,7 @@ Kính gửi: *(Cơ quan chuẩn bị dự án).*
 
 1.. ..
 
-**2.** ...
+2. ...
 
 …
 
@@ -47,13 +45,11 @@ Căn cứ quy định tại khoản 5 Điều 36 Nghị định số ... /NĐ-CP
 
 Trên đây là ý kiến của *(cơ quan chuyên môn về xây dựng),* đề nghị *(tên đơn vị trình)* nghiên cứu, thực hiện theo quy định.
 
- 
-
-__*Nơi nhận:*__  
-- Như trên;  
+***Nơi nhận:***
+- Như trên;
 - Lưu:...
 
-__CƠ QUAN CHUYÊN MÔN VỀ XÂY DỰNG__  
+**CƠ QUAN CHUYÊN MÔN VỀ XÂY DỰNG**
 *(Ký, ghi rõ họ và tên, chức vụ và đóng dấu)*
 
 ________________________________

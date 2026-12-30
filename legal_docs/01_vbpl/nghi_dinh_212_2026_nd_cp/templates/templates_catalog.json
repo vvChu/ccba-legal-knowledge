@@ -2,43 +2,15 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "nghi_dinh_212_2026_nd_cp",
-  "total_templates": 16,
+  "total_templates": 13,
   "templates": [
     {
-      "template_id": "phu_luc_i_chuyen_mon_va_linh_vuc_cap_chung_chi_hanh",
-      "code": "Phụ lục I",
-      "title": "CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i_chuyen_mon_va_linh_vuc_cap_chung_chi_hanh.md",
-      "sha256": "e65a1913b91ed63d1bbd33e3cdb90a7a619054d3fde9cf51c55dcc3b14d5c42d",
-      "pdf_page_start": 25,
-      "pdf_page_end": 27,
-      "referenced_by_clauses": [
-        "dieu-33-khoan-2",
-        "dieu-38-khoan-1",
-        "dieu-38-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_ii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua",
-      "code": "Phụ lục II",
-      "title": "LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
-      "appendix_id": "phu_luc_ii",
-      "rel_path": "templates/phu_luc_ii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md",
-      "sha256": "7180a255c481a8fa8a06c3aebdc90517329a8639f820c646b4779c0a60d686f9",
-      "pdf_page_start": 27,
-      "pdf_page_end": 32,
-      "referenced_by_clauses": [
-        "dieu-28-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_iii_mau_01_don_de_nghi_cap_chung_chi_hanh_nghe",
+      "template_id": "phu_luc_iii_mau_01_don_de_nghi_cap_chung_chi_hanh_nghe_hoat",
       "code": "Mẫu số 01",
-      "title": "ĐƠN ĐỀ NGHỊ CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
+      "title": "Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_01_don_de_nghi_cap_chung_chi_hanh_nghe.md",
-      "sha256": "c0bb30676e1bf4631886db41ed7f9cdb8bebda1d532ceb9247acf047e62b9941",
+      "rel_path": "templates/phu_luc_iii/mau_01_don_de_nghi_cap_chung_chi_hanh_nghe_hoat.md",
+      "sha256": "647cdfd7b0e4f76a7d38407415b4685ff4d5780a3c06fa3f097b1c5254b0eba3",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -54,12 +26,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh_nghe",
+      "template_id": "phu_luc_iii_mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh",
       "code": "Mẫu số 02",
-      "title": "ĐƠN ĐỀ NGHỊ CẤP CHUYỂN ĐỔI CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
+      "title": "Đơn đề nghị cấp chuyển đổi chứng chỉ hành nghề hoạt động xây dựng",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh_nghe.md",
-      "sha256": "fb68f9604f06a6e9d1bfb16a078531162313a2d7d30263f29be112ef9815fc70",
+      "rel_path": "templates/phu_luc_iii/mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh.md",
+      "sha256": "d5d45a4c94171b9a69821b595f24f7b3e3282fe5b843546a66f2d126810930a4",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -77,10 +49,10 @@
     {
       "template_id": "phu_luc_iii_mau_03_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung",
       "code": "Mẫu số 03",
-      "title": "MẪU CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
+      "title": "Mẫu chứng chỉ hành nghề hoạt động xây dựng",
       "appendix_id": "phu_luc_iii",
       "rel_path": "templates/phu_luc_iii/mau_03_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung.md",
-      "sha256": "e33a4dfff266ff5accd907fded6d195d829e145ca1d06e1fcdcb8a7fca31f2e5",
+      "sha256": "8166980578f49515c4ba2e32c47b8c6e78b567958062d673a96074a1d30a371e",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -96,12 +68,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_to_chuc",
+      "template_id": "phu_luc_iii_mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay",
       "code": "Mẫu số 04",
-      "title": "ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG (Đối với nhà thầu là tổ chức)",
+      "title": "Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là tổ chức)",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_to_chuc.md",
-      "sha256": "aef6c17d30af94f112ef7ff9623f2e20ce40e9fb1c6c169f1e70afbe7e11257e",
+      "rel_path": "templates/phu_luc_iii/mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay.md",
+      "sha256": "922ca527353f04dcd484bd594656fad220603b839893de2582a2c2c62aa89fd3",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -117,12 +89,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_05_bao_cao_cong_viec_du_an_3_nam_gan_nhat",
+      "template_id": "phu_luc_iii_mau_05_bao_cao_cac_cong_viec_du_an_da_thuc_hien",
       "code": "Mẫu số 05",
-      "title": "BÁO CÁO CÁC CÔNG VIỆC/DỰ ÁN ĐÃ THỰC HIỆN TRONG 3 NĂM GẦN NHẤT",
+      "title": "Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_05_bao_cao_cong_viec_du_an_3_nam_gan_nhat.md",
-      "sha256": "5b1af374ca615248da49cb498e8ce4c17375d78082df66decbc0283f2226efbd",
+      "rel_path": "templates/phu_luc_iii/mau_05_bao_cao_cac_cong_viec_du_an_da_thuc_hien.md",
+      "sha256": "5e31551628df140911cc4aff4b705970f28bd757958c5526e1a108f1c2c7fa68",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -140,10 +112,10 @@
     {
       "template_id": "phu_luc_iii_mau_06_giay_uy_quyen",
       "code": "Mẫu số 06",
-      "title": "GIẤY ỦY QUYỀN",
+      "title": "Giấy ủy quyền",
       "appendix_id": "phu_luc_iii",
       "rel_path": "templates/phu_luc_iii/mau_06_giay_uy_quyen.md",
-      "sha256": "b0648f148b6ac866ebf0b6e27671ffcbcf2e76ee8140d2e277928d64195f50f9",
+      "sha256": "615ce70f27164d8456378dbbd1569b115716038e121778fd99523c955463ea03",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -159,12 +131,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_ca_nhan",
+      "template_id": "phu_luc_iii_mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay",
       "code": "Mẫu số 07",
-      "title": "ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG (Đối với nhà thầu là cá nhân)",
+      "title": "Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là cá nhân)",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_ca_nhan.md",
-      "sha256": "2fc91bcccc8adb87cb8785c831545e138f14ffd1c8973708ca3a03a3a7767a48",
+      "rel_path": "templates/phu_luc_iii/mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay.md",
+      "sha256": "c03fad947ec8c8195fd6bd243bdfa0b3e0871b600313196a44b55a3a89bc614e",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -180,12 +152,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay_dung_nha_thau_nuoc_ngoai",
+      "template_id": "phu_luc_iii_mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay",
       "code": "Mẫu số 08",
-      "title": "QUYẾT ĐỊNH CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO NHÀ THẦU NƯỚC NGOÀI",
+      "title": "Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay_dung_nha_thau_nuoc_ngoai.md",
-      "sha256": "7ef577fde988affa6052e248f35bbc59cd2f92ef1fb35539e02f123fbc763178",
+      "rel_path": "templates/phu_luc_iii/mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay.md",
+      "sha256": "cc69a78965d0b698970b8727098ae8e31dc134216143cd38b51f6fa1c094c28b",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -201,12 +173,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_09_quyet_dinh_cap_giay_phep_hoat_dong_xay_dung_ca_nhan",
+      "template_id": "phu_luc_iii_mau_09_quyet_dinh_cap_giay_phep_hoat_dong_xay",
       "code": "Mẫu số 09",
-      "title": "QUYẾT ĐỊNH CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO CÁ NHÂN",
+      "title": "Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_09_quyet_dinh_cap_giay_phep_hoat_dong_xay_dung_ca_nhan.md",
-      "sha256": "01571e89f6ff14c20244502aa19e0a55ae492be2ff85bf8392cb25efb420a480",
+      "rel_path": "templates/phu_luc_iii/mau_09_quyet_dinh_cap_giay_phep_hoat_dong_xay.md",
+      "sha256": "2515364c1c8b25edec9a67124fdac007641f594e6f191ae678f2b0c4c7cca1c3",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -222,12 +194,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_10_quyet_dinh_dieu_chinh_giay_phep_hoat_dong_xay_dung_nha_thau_nuoc_ngoai",
+      "template_id": "phu_luc_iii_mau_10_quyet_dinh_dieu_chinh_giay_phep_hoat_dong",
       "code": "Mẫu số 10",
-      "title": "QUYẾT ĐỊNH ĐIỀU CHỈNH GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO NHÀ THẦU NƯỚC NGOÀI",
+      "title": "Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_10_quyet_dinh_dieu_chinh_giay_phep_hoat_dong_xay_dung_nha_thau_nuoc_ngoai.md",
-      "sha256": "d73a6d6b5118c7f05d9a1eb4fb319c8b3fd9cc740fad9ca0a09a8dabc7a895bf",
+      "rel_path": "templates/phu_luc_iii/mau_10_quyet_dinh_dieu_chinh_giay_phep_hoat_dong.md",
+      "sha256": "26bcfb9e6f5dad5a7ebb2bad46c6e9aa2a73a9fb91368f1afc23e96eb44ac103",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -243,12 +215,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_11_don_de_nghi_dieu_chinh_giay_phep_hoat_dong_xay_dung",
+      "template_id": "phu_luc_iii_mau_11_don_de_nghi_dieu_chinh_giay_phep_hoat_dong",
       "code": "Mẫu số 11",
-      "title": "ĐƠN ĐỀ NGHỊ ĐIỀU CHỈNH GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG",
+      "title": "Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_11_don_de_nghi_dieu_chinh_giay_phep_hoat_dong_xay_dung.md",
-      "sha256": "c394381d6076e752689c215c98f3d2ea5edd9e977bb6695a5f0bdb927993ace9",
+      "rel_path": "templates/phu_luc_iii/mau_11_don_de_nghi_dieu_chinh_giay_phep_hoat_dong.md",
+      "sha256": "fedd253ccb3c605fd9e9d69262c9f5ba32ddc6e187593b7734ccf1c08cedf7f0",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -264,12 +236,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_12_thong_bao_tinh_hinh_hoat_dong_cua_nha_thau_nuoc_ngoai",
+      "template_id": "phu_luc_iii_mau_12_thong_bao_tinh_hinh_hoat_dong_cua_nha_thau",
       "code": "Mẫu số 12",
-      "title": "THÔNG BÁO TÌNH HÌNH HOẠT ĐỘNG CỦA NHÀ THẦU NƯỚC NGOÀI",
+      "title": "Thông báo tình hình hoạt động của nhà thầu nước ngoài",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_12_thong_bao_tinh_hinh_hoat_dong_cua_nha_thau_nuoc_ngoai.md",
-      "sha256": "bd7e064a09ad955211f13d65f98c634904728eb6a9d364381bf2404f7dd60478",
+      "rel_path": "templates/phu_luc_iii/mau_12_thong_bao_tinh_hinh_hoat_dong_cua_nha_thau.md",
+      "sha256": "0add4d567c39ac6670d4cf8d237fece2d38c7dd9d1e31c236c6c834a6ba702b2",
       "pdf_page_start": 32,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
@@ -285,12 +257,12 @@
       ]
     },
     {
-      "template_id": "phu_luc_iii_mau_13_thong_bao_van_phong_dieu_hanh_cua_nha_thau_nuoc_ngoai",
+      "template_id": "phu_luc_iii_mau_13_thong_bao_van_phong_dieu_hanh_cua_nha_thau",
       "code": "Mẫu số 13",
-      "title": "THÔNG BÁO VĂN PHÒNG ĐIỀU HÀNH CỦA NHÀ THẦU NƯỚC NGOÀI",
+      "title": "Thông báo văn phòng điều hành của nhà thầu nước ngoài",
       "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii/mau_13_thong_bao_van_phong_dieu_hanh_cua_nha_thau_nuoc_ngoai.md",
-      "sha256": "c88660b3ec98a4fc2c9c8a46d514af5994c71b22e16b3fa71f932b615fd39a65",
+      "rel_path": "templates/phu_luc_iii/mau_13_thong_bao_van_phong_dieu_hanh_cua_nha_thau.md",
+      "sha256": "479de4c7e063e96edc59965d6a8ea28a918aaa7413a30abb262b94a6e2e35a8d",
       "pdf_page_start": 32,
       "pdf_page_end": 42,
       "referenced_by_clauses": [
@@ -303,19 +275,6 @@
         "dieu-45-khoan-1",
         "dieu-45-khoan-2",
         "dieu-48-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_iv_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat",
-      "code": "Phụ lục IV",
-      "title": "KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
-      "appendix_id": "phu_luc_iv",
-      "rel_path": "templates/phu_luc_iv_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat.md",
-      "sha256": "dda66ff9a548e3b3d22ebee58101baa6613a1c29489f2be0f4c5a5f2d1634569",
-      "pdf_page_start": 42,
-      "pdf_page_end": 42,
-      "referenced_by_clauses": [
-        "dieu-27-khoan-7"
       ]
     }
   ]

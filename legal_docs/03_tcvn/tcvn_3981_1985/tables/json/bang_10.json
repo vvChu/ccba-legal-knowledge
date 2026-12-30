@@ -10,8 +10,33 @@
   "rows": [
     {
       "_row_id": 1,
-      "Số lượng học sinh": "1000\n2000\n3000\n4000\n5000\n6000",
-      "Số chỗ trong phòng diễn giảng": "50\n50\n50\n100\n100\n150"
+      "Số lượng học sinh": "1000",
+      "Số chỗ trong phòng diễn giảng": "50"
+    },
+    {
+      "_row_id": 2,
+      "Số lượng học sinh": "2000",
+      "Số chỗ trong phòng diễn giảng": "50"
+    },
+    {
+      "_row_id": 3,
+      "Số lượng học sinh": "3000",
+      "Số chỗ trong phòng diễn giảng": "50"
+    },
+    {
+      "_row_id": 4,
+      "Số lượng học sinh": "4000",
+      "Số chỗ trong phòng diễn giảng": "100"
+    },
+    {
+      "_row_id": 5,
+      "Số lượng học sinh": "5000",
+      "Số chỗ trong phòng diễn giảng": "100"
+    },
+    {
+      "_row_id": 6,
+      "Số lượng học sinh": "6000",
+      "Số chỗ trong phòng diễn giảng": "150"
     }
   ],
   "footnotes": []
