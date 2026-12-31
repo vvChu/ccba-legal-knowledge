@@ -40,7 +40,7 @@ try:
     from ccba_legal import convert_docx_to_okf_bundle
 except ImportError:
     convert_docx_to_okf_bundle = None
-from scripts.validate_legal_spoke import LegalSpokeValidator  # noqa: E402
+from scripts.validate_legal_spoke import LegalSpokeValidator
 
 
 def get_spoke_stats(root_dir: Path) -> dict[str, Any]:
@@ -1273,6 +1273,7 @@ def _stage_clean_tables(
     from ccba_legal import (
         DocxCanonicalSanitizer,
         classify_and_extract_tables,
+        normalize_staged_tables_json_v25,
         write_tables_catalog_v25,
     )
 
@@ -1300,6 +1301,7 @@ def _stage_clean_tables(
         extracted = classify_and_extract_tables(stream, staging_dir)
         if extracted:
             write_tables_catalog_v25(staging_dir, extracted, doc_id=bundle_dir.name)
+            normalize_staged_tables_json_v25(staging_dir / "tables")
         if old_refs:
             link_remap = _pair_old_table_refs_to_extracted(
                 bundle_dir, staging_dir, old_refs, extracted
@@ -1407,6 +1409,7 @@ def _stage_clean_tables(
         normalized_entries.append(entry_dict)
 
     write_tables_catalog_v25(staging_dir, normalized_entries, doc_id=bundle_dir.name)
+    normalize_staged_tables_json_v25(staging_dir / "tables")
     return link_remap, len(normalized_entries)
 
 
@@ -1621,6 +1624,8 @@ def _patch_primary_md_frontmatter_and_links(
     fm["okf_version"] = CURRENT_OKF_VERSION
     if "schema" in fm:
         fm["schema"] = "https://ccba.vn/schemas/okf/v2.5/normative-doc.json"
+    if str(fm.get("timestamp") or "").strip() == "2026-08-26T00:00:00Z":
+        fm["timestamp"] = str(fm.get("issued_date") or "")
     is_hex_sha = bool(re.fullmatch(r"[0-9a-fA-F]{64}", pdf_sha))
     if isinstance(fm.get("pdf_anchor"), dict) or is_hex_sha:
         anchor = dict(fm.get("pdf_anchor") or {})
@@ -1647,6 +1652,8 @@ def _backup_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
         "clauses.json",
         "qa_benchmark.json",
         "formulas_override.yaml",
+        "bang_so_sanh_thay_doi.md",
+        "patch_manifest.yaml",
     ):
         fp = bundle_dir / fname
         if fp.is_file():
@@ -1681,6 +1688,8 @@ def _restore_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
         "clauses.json",
         "qa_benchmark.json",
         "formulas_override.yaml",
+        "bang_so_sanh_thay_doi.md",
+        "patch_manifest.yaml",
     ):
         bfp = backup_dir / fname
         target_fp = bundle_dir / fname
@@ -1688,6 +1697,36 @@ def _restore_mutable_bundle_state(bundle_dir: Path, backup_dir: Path) -> None:
             shutil.copy2(bfp, target_fp)
         elif fname == "formulas_override.yaml" and target_fp.exists():
             target_fp.unlink(missing_ok=True)
+
+
+def _compute_bundle_content_digest(bundle_dir: Path) -> str:
+    """Compute SHA-256 digest of all mutable bundle files excluding `metadata.yaml:extracted_at`."""
+    import hashlib
+
+    h = hashlib.sha256()
+    for fp in sorted(bundle_dir.rglob("*"), key=lambda p: str(p)):
+        if not fp.is_file():
+            continue
+        rel_parts = fp.relative_to(bundle_dir).parts
+        if rel_parts[0] in ("sources", ".staging_v25", ".tables_staging"):
+            continue
+        rel_s = "/".join(rel_parts)
+        h.update(rel_s.encode("utf-8"))
+        h.update(b"\x00")
+        if rel_s == "metadata.yaml":
+            try:
+                m_obj = yaml.safe_load(fp.read_text(encoding="utf-8")) or {}
+                if isinstance(m_obj, dict):
+                    m_copy = dict(m_obj)
+                    m_copy.pop("extracted_at", None)
+                    h.update(_dump_yaml_clean(m_copy).encode("utf-8"))
+                    h.update(b"\x00")
+                    continue
+            except (OSError, yaml.YAMLError):
+                pass
+        h.update(fp.read_bytes())
+        h.update(b"\x00")
+    return h.hexdigest()
 
 
 def _fix_figure_cards_relative_paths(bundle_dir: Path) -> int:
@@ -1705,6 +1744,150 @@ def _fix_figure_cards_relative_paths(bundle_dir: Path) -> int:
     return fixed
 
 
+def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
+    """Repair 0-row tables, signature blocks, trailing `col_N`, and duplicate footnotes in-place."""
+    import csv as _csv
+
+    from ccba_legal.converters._openxml_sym_decoder import is_signature_block_table_v25
+    from ccba_legal.converters._table_headerless_guard_v25 import (
+        build_synthetic_headers_v25,
+        dedupe_footnote_entries_v25,
+        prune_trailing_orphan_columns_v25,
+    )
+
+    tables_dir = bundle_dir / "tables"
+    csv_dir = tables_dir / "csv"
+    json_dir = tables_dir / "json"
+    cat_path = tables_dir / "tables_catalog.json"
+    if not tables_dir.is_dir():
+        return 0
+
+    cat_obj: dict[str, Any] | None = None
+    if cat_path.is_file():
+        try:
+            loaded = json.loads(cat_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict) and isinstance(loaded.get("tables"), list):
+                cat_obj = loaded
+        except (OSError, json.JSONDecodeError):
+            cat_obj = None
+
+    pruned_stems: set[str] = set()
+    updated_dims: dict[str, tuple[list[str], int]] = {}
+    repaired = 0
+
+    if csv_dir.is_dir():
+        for cp in sorted(csv_dir.glob("*.csv")):
+            stem = cp.stem
+            jp = json_dir / f"{stem}.json"
+            try:
+                with open(cp, encoding="utf-8-sig", newline="") as fh:
+                    raw_rows = [r for r in _csv.reader(fh) if any(c.strip() for c in r)]
+            except OSError:
+                continue
+            if not raw_rows:
+                cp.unlink(missing_ok=True)
+                jp.unlink(missing_ok=True)
+                pruned_stems.add(stem)
+                repaired += 1
+                continue
+
+            headers = raw_rows[0]
+            data_rows = raw_rows[1:]
+            changed = False
+
+            if not data_rows:
+                if is_signature_block_table_v25(
+                    " ".join(headers), 1, len(headers), 0.0
+                ):
+                    cp.unlink(missing_ok=True)
+                    jp.unlink(missing_ok=True)
+                    pruned_stems.add(stem)
+                    repaired += 1
+                    continue
+                data_rows = [headers]
+                headers = build_synthetic_headers_v25(data_rows)
+                changed = True
+
+            new_h, new_rows = prune_trailing_orphan_columns_v25(headers, data_rows)
+            if new_h != headers or new_rows != data_rows:
+                headers, data_rows = new_h, new_rows
+                changed = True
+
+            if changed:
+                with open(cp, "w", encoding="utf-8-sig", newline="") as fh:
+                    w = _csv.writer(fh)
+                    w.writerow(headers)
+                    w.writerows(data_rows)
+                updated_dims[stem] = (headers, len(data_rows))
+                repaired += 1
+
+            if jp.is_file():
+                try:
+                    j_obj = json.loads(jp.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    j_obj = None
+                if isinstance(j_obj, dict):
+                    j_dirty = False
+                    if changed or len(j_obj.get("rows") or []) == 0:
+                        from ccba_legal.converters._table_schema_v25 import (
+                            build_table_rows_dicts,
+                        )
+
+                        j_obj["headers"] = headers
+                        j_obj["rows"] = build_table_rows_dicts(headers, data_rows)
+                        j_obj["rows_count"] = len(j_obj["rows"])
+                        j_dirty = True
+                    fns = j_obj.get("footnotes")
+                    if isinstance(fns, list) and fns:
+                        deduped = dedupe_footnote_entries_v25(fns)
+                        if deduped != fns:
+                            j_obj["footnotes"] = deduped
+                            j_dirty = True
+                    if j_dirty:
+                        jp.write_text(
+                            json.dumps(j_obj, ensure_ascii=False, indent=2) + "\n",
+                            encoding="utf-8",
+                        )
+                        repaired += 1
+
+    if cat_obj is not None:
+        cat_dirty = False
+        kept_entries: list[dict[str, Any]] = []
+        for te in cat_obj["tables"]:
+            if not isinstance(te, dict):
+                continue
+            st = str(te.get("file_stem") or te.get("table_id") or "")
+            if st in pruned_stems:
+                cat_dirty = True
+                continue
+            if st in updated_dims:
+                u_h, u_rc = updated_dims[st]
+                te["headers"] = u_h
+                te["rows_count"] = u_rc
+                te["columns_count"] = len(u_h)
+                cat_dirty = True
+            fns_c = te.get("footnotes")
+            if isinstance(fns_c, list) and fns_c:
+                ded_c = dedupe_footnote_entries_v25(fns_c)
+                if ded_c != fns_c:
+                    te["footnotes"] = ded_c
+                    cat_dirty = True
+            kept_entries.append(te)
+        if cat_dirty:
+            if not kept_entries:
+                shutil.rmtree(tables_dir, ignore_errors=True)
+            else:
+                cat_obj["tables"] = kept_entries
+                cat_obj["total_tables"] = len(kept_entries)
+                cat_path.write_text(
+                    json.dumps(cat_obj, ensure_ascii=False, indent=2) + "\n",
+                    encoding="utf-8",
+                )
+    elif pruned_stems and csv_dir.is_dir() and not any(csv_dir.glob("*.csv")):
+        shutil.rmtree(tables_dir, ignore_errors=True)
+    return repaired
+
+
 def _upgrade_single_bundle_v25(
     root_dir: Path,
     category: str,
@@ -1714,13 +1897,19 @@ def _upgrade_single_bundle_v25(
     *,
     dry_run: bool = False,
     keep_backups: bool = False,
-    visual_rehydrate: bool = False,
+    visual_rehydrate: bool = True,
+    reextract_from_docx: bool = False,
 ) -> dict[str, Any]:
     """Transactionally upgrade one OKF bundle to v2.5 and enforce 15-Gate scoped pass."""
     from ccba_legal import (
         build_agent_index_md,
         classify_pdf_origin,
+        ensure_bundle_templates_frontmatter_v25,
         generate_bundle_ast_and_qa,
+        normalize_bundle_markdown_anchors_v25,
+        normalize_staged_tables_json_v25,
+        sync_bundle_figures_catalog_v25,
+        write_annexes_catalog_v25,
     )
 
     slug = bundle_dir.name
@@ -1739,9 +1928,12 @@ def _upgrade_single_bundle_v25(
 
     if category == "04_appendices":
         if not dry_run and meta_path.is_file():
+            old_raw_m = meta_path.read_text(encoding="utf-8")
             old_meta["okf_version"] = CURRENT_OKF_VERSION
             old_meta["okf_spec"] = CURRENT_OKF_SPEC
-            meta_path.write_text(_dump_yaml_clean(old_meta), encoding="utf-8")
+            new_raw_m = _dump_yaml_clean(old_meta)
+            if new_raw_m != old_raw_m:
+                meta_path.write_text(new_raw_m, encoding="utf-8")
         return {
             "slug": slug,
             "category": category,
@@ -1817,6 +2009,8 @@ def _upgrade_single_bundle_v25(
 
     is_vbhn = (
         (bundle_dir / "bang_so_sanh_thay_doi.md").is_file()
+        or (bundle_dir / "patch_manifest.yaml").is_file()
+        or (sources_dir.is_dir() and any(sources_dir.glob("sua_doi_*.md")))
         or "vbhn" in slug.lower()
         or "văn bản hợp nhất" in str(old_meta.get("type") or "").strip().lower()
         or (
@@ -1836,9 +2030,13 @@ def _upgrade_single_bundle_v25(
 
     backup_dir = root_dir / ".md" / "scratch" / "backup_v25" / slug
     staging_dir = bundle_dir / ".staging_v25"
+    pre_bundle_digest = _compute_bundle_content_digest(bundle_dir)
     _backup_mutable_bundle_state(bundle_dir, backup_dir)
     registry_file = root_dir / "legal_registry.yaml"
     md_data_reg = root_dir / ".md" / "data" / "legal_registry.yaml"
+    pre_registry_text = (
+        registry_file.read_text(encoding="utf-8") if registry_file.is_file() else ""
+    )
 
     try:
         if staging_dir.exists():
@@ -1873,10 +2071,43 @@ def _upgrade_single_bundle_v25(
 
             sanitizer = DocxCanonicalSanitizer()
             sanitized_stream = sanitizer.sanitize(docx_path)
+            existing_tbl_cnt = (
+                len(list((bundle_dir / "tables" / "csv").glob("*.csv")))
+                if (bundle_dir / "tables" / "csv").is_dir()
+                else 0
+            )
             extracted_tbls = classify_and_extract_tables(sanitized_stream, staging_dir)
-            if extracted_tbls:
+            if extracted_tbls and (
+                reextract_from_docx
+                or len(extracted_tbls) >= existing_tbl_cnt
+                or dirty_tbl
+            ):
                 write_tables_catalog_v25(staging_dir, extracted_tbls, doc_id=slug)
-            tbl_remap, tbl_cnt = {}, len(extracted_tbls)
+                normalize_staged_tables_json_v25(staging_dir / "tables")
+                tbl_remap, tbl_cnt = {}, len(extracted_tbls)
+            elif reextract_from_docx and not extracted_tbls and existing_tbl_cnt > 0:
+                if (staging_dir / "tables").exists():
+                    shutil.rmtree(staging_dir / "tables", ignore_errors=True)
+                tbl_remap, tbl_cnt = _stage_clean_tables(
+                    bundle_dir, staging_dir, docx_path, is_vbhn, primary_md_text
+                )
+            else:
+                if (staging_dir / "tables").exists():
+                    shutil.rmtree(staging_dir / "tables", ignore_errors=True)
+                tbl_remap, tbl_cnt = _stage_clean_tables(
+                    bundle_dir, staging_dir, docx_path, is_vbhn, primary_md_text
+                )
+            existing_tpl_cnt = (
+                len(
+                    [
+                        p
+                        for p in (bundle_dir / "templates").rglob("*.md")
+                        if p.name.lower() != "readme.md"
+                    ]
+                )
+                if (bundle_dir / "templates").is_dir()
+                else 0
+            )
             app_res = extract_vbpl_appendices_from_docx(
                 sanitized_stream,
                 bundle_dir,
@@ -1885,10 +2116,19 @@ def _upgrade_single_bundle_v25(
                 annexes_dir=staging_dir / "annexes",
                 figures_dir=staging_dir / "figures",
             )
-            tpl_remap = {}
-            tpl_cnt = len(app_res.get("templates") or [])
+            extracted_tpls = list(app_res.get("templates") or [])
+            if extracted_tpls and len(extracted_tpls) >= existing_tpl_cnt:
+                tpl_remap = {}
+                tpl_cnt = len(extracted_tpls)
+                appendix_links_md = str(app_res.get("appendix_links_md") or "")
+            else:
+                if (staging_dir / "templates").exists():
+                    shutil.rmtree(staging_dir / "templates", ignore_errors=True)
+                tpl_remap, tpl_cnt = _stage_clean_templates(
+                    bundle_dir, staging_dir, doc_num_str
+                )
+                appendix_links_md = ""
             staged_annexes = bool(app_res.get("annexes"))
-            appendix_links_md = str(app_res.get("appendix_links_md") or "")
         else:
             tbl_remap, tbl_cnt = _stage_clean_tables(
                 bundle_dir, staging_dir, docx_path, is_vbhn, primary_md_text
@@ -1907,6 +2147,8 @@ def _upgrade_single_bundle_v25(
             new_meta["title"] = reg_entry["title"]
         if reg_entry.get("status"):
             new_meta["status"] = reg_entry["status"]
+        if reg_entry.get("issued_by"):
+            new_meta["issued_by"] = reg_entry["issued_by"]
 
         if (
             docx_path
@@ -1924,7 +2166,8 @@ def _upgrade_single_bundle_v25(
         new_meta["okf_version"] = CURRENT_OKF_VERSION
         new_meta["okf_spec"] = CURRENT_OKF_SPEC
         new_meta["converter_version"] = CURRENT_CONVERTER_VERSION
-        new_meta["extracted_at"] = now_iso
+        prev_extracted_at = str(old_meta.get("extracted_at") or "").strip()
+        new_meta["extracted_at"] = prev_extracted_at or now_iso
         new_meta["pdf_origin"] = pdf_origin
         is_valid_hex_sha = bool(re.fullmatch(r"[0-9a-fA-F]{64}", pdf_sha))
         if is_valid_hex_sha or not new_meta.get("pdf_sha256"):
@@ -1962,23 +2205,53 @@ def _upgrade_single_bundle_v25(
             str(c.get("clause_id")): c for c in old_clauses if c.get("clause_id")
         }
 
-        # Swap staged tables, templates, metadata.yaml, and patched <slug>.md
-        if (bundle_dir / "tables").exists():
-            shutil.rmtree(bundle_dir / "tables")
-        if (staging_dir / "tables").is_dir():
+        # Swap staged tables & templates ONLY when non-empty staged replacements exist (COND-04)
+        if (staging_dir / "tables").is_dir() and any(
+            (staging_dir / "tables").rglob("*.csv")
+        ):
+            if (bundle_dir / "tables").exists():
+                shutil.rmtree(bundle_dir / "tables")
             shutil.move(str(staging_dir / "tables"), str(bundle_dir / "tables"))
 
-        if (bundle_dir / "templates").exists():
-            shutil.rmtree(bundle_dir / "templates")
-        if (staging_dir / "templates").is_dir() and list(
+        if (staging_dir / "templates").is_dir() and any(
             (staging_dir / "templates").rglob("*.md")
         ):
+            if (bundle_dir / "templates").exists():
+                shutil.rmtree(bundle_dir / "templates")
             shutil.move(str(staging_dir / "templates"), str(bundle_dir / "templates"))
 
-        if staged_annexes and (staging_dir / "annexes").is_dir():
-            if (bundle_dir / "annexes").exists():
-                shutil.rmtree(bundle_dir / "annexes")
-            shutil.move(str(staging_dir / "annexes"), str(bundle_dir / "annexes"))
+        staged_annex_mds = (
+            sorted(
+                p
+                for p in (staging_dir / "annexes").rglob("*.md")
+                if p.is_file() and p.name.lower() != "readme.md"
+            )
+            if (staging_dir / "annexes").is_dir()
+            else []
+        )
+        existing_annex_mds = (
+            sorted(
+                p
+                for p in (bundle_dir / "annexes").rglob("*.md")
+                if p.is_file() and p.name.lower() != "readme.md"
+            )
+            if (bundle_dir / "annexes").is_dir()
+            else []
+        )
+        if staged_annexes and staged_annex_mds:
+            if len(staged_annex_mds) >= len(existing_annex_mds):
+                if (bundle_dir / "annexes").exists():
+                    shutil.rmtree(bundle_dir / "annexes")
+                shutil.move(str(staging_dir / "annexes"), str(bundle_dir / "annexes"))
+            else:
+                # Non-Shrinking Annex Guard (COND-01/04): merge staged annexes without deleting manual/attachment annexes
+                (bundle_dir / "annexes").mkdir(parents=True, exist_ok=True)
+                for src_a in sorted((staging_dir / "annexes").rglob("*")):
+                    if src_a.is_file():
+                        rel_a = src_a.relative_to(staging_dir / "annexes")
+                        dst_a = bundle_dir / "annexes" / rel_a
+                        dst_a.parent.mkdir(parents=True, exist_ok=True)
+                        shutil.copy2(src_a, dst_a)
         elif (
             visual_rehydrate
             and category == "01_vbpl"
@@ -2057,7 +2330,20 @@ def _upgrade_single_bundle_v25(
             if patched_md != primary_md_text:
                 primary_md_path.write_text(patched_md, encoding="utf-8")
 
-        meta_path.write_text(_dump_yaml_clean(new_meta), encoding="utf-8")
+        if (bundle_dir / "tables").is_dir():
+            _repair_tables_compartment_v25(bundle_dir)
+        if (bundle_dir / "tables").is_dir():
+            normalize_staged_tables_json_v25(bundle_dir / "tables")
+        ensure_bundle_templates_frontmatter_v25(bundle_dir, doc_num_str)
+        normalize_bundle_markdown_anchors_v25(bundle_dir, category, is_vbhn=is_vbhn)
+        sync_bundle_figures_catalog_v25(bundle_dir)
+
+        rendered_meta_initial = _dump_yaml_clean(new_meta)
+        old_meta_raw = (
+            meta_path.read_text(encoding="utf-8") if meta_path.is_file() else ""
+        )
+        if rendered_meta_initial != old_meta_raw:
+            meta_path.write_text(rendered_meta_initial, encoding="utf-8")
         shutil.rmtree(staging_dir, ignore_errors=True)
 
         # Refresh clauses.json (breadcrumb + pdf_page_start/end + 1-hop adjacency) & qa_benchmark.json
@@ -2126,19 +2412,27 @@ def _upgrade_single_bundle_v25(
                 jur_by_anchor[str(c_item.get("anchor") or cid)] = str(
                     c_item["jurisdiction"]
                 )
-            clauses_path.write_text(
-                json.dumps(new_clauses, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8",
+            rendered_clauses = (
+                json.dumps(new_clauses, ensure_ascii=False, indent=2) + "\n"
             )
+            old_clauses_raw = (
+                clauses_path.read_text(encoding="utf-8")
+                if clauses_path.is_file()
+                else ""
+            )
+            if rendered_clauses != old_clauses_raw:
+                clauses_path.write_text(rendered_clauses, encoding="utf-8")
+            write_annexes_catalog_v25(bundle_dir, clauses=new_clauses)
             if new_qa:
                 for qa_item in new_qa:
                     anc = str(qa_item.get("anchor") or "")
                     if anc in jur_by_anchor:
                         qa_item["jurisdiction"] = jur_by_anchor[anc]
-                (bundle_dir / "qa_benchmark.json").write_text(
-                    json.dumps(new_qa, ensure_ascii=False, indent=2) + "\n",
-                    encoding="utf-8",
-                )
+                qa_p = bundle_dir / "qa_benchmark.json"
+                rendered_qa = json.dumps(new_qa, ensure_ascii=False, indent=2) + "\n"
+                old_qa_raw = qa_p.read_text(encoding="utf-8") if qa_p.is_file() else ""
+                if rendered_qa != old_qa_raw:
+                    qa_p.write_text(rendered_qa, encoding="utf-8")
         elif old_clauses:
             for c_item in old_clauses:
                 c_item.setdefault(
@@ -2152,21 +2446,37 @@ def _upgrade_single_bundle_v25(
                     {
                         "tables": [],
                         "templates": [],
+                        "figures": [],
+                        "formulas": [],
+                        "annexes": [],
                         "internal_refs": [],
                         "external_refs": [],
                     },
                 )
-            clauses_path.write_text(
-                json.dumps(old_clauses, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8",
+            rendered_clauses = (
+                json.dumps(old_clauses, ensure_ascii=False, indent=2) + "\n"
             )
+            if rendered_clauses != (
+                clauses_path.read_text(encoding="utf-8")
+                if clauses_path.is_file()
+                else ""
+            ):
+                clauses_path.write_text(rendered_clauses, encoding="utf-8")
+            write_annexes_catalog_v25(bundle_dir, clauses=old_clauses)
 
         index_md = build_agent_index_md(
             bundle_dir, new_meta, spec_version=CURRENT_OKF_SPEC
         )
-        (bundle_dir / "index.md").write_text(index_md, encoding="utf-8")
+        index_p = bundle_dir / "index.md"
+        if not index_p.is_file() or index_p.read_text(encoding="utf-8") != index_md:
+            index_p.write_text(index_md, encoding="utf-8")
 
-        # Sync registry entry in memory & disk before running scoped 15-Gate validator
+        post_bundle_digest = _compute_bundle_content_digest(bundle_dir)
+        if post_bundle_digest != pre_bundle_digest or not prev_extracted_at:
+            new_meta["extracted_at"] = now_iso
+            meta_path.write_text(_dump_yaml_clean(new_meta), encoding="utf-8")
+
+        # Sync registry entry in memory & disk ONLY when YAML content actually changes (COND-06)
         if reg_entry:
             reg_entry["pdf_origin"] = pdf_origin
             if pdf_sha != "UNVERIFIED":
@@ -2182,9 +2492,11 @@ def _upgrade_single_bundle_v25(
                 if isinstance(reg_entry.get(p_field), str):
                     reg_entry[p_field] = reg_entry[p_field].replace("\\", "/")
             _recompute_registry_summary(reg_data)
-            registry_file.write_text(_dump_yaml_clean(reg_data), encoding="utf-8")
-            if md_data_reg.is_file():
-                shutil.copy2(registry_file, md_data_reg)
+            rendered_reg = _dump_yaml_clean(reg_data)
+            if rendered_reg != pre_registry_text:
+                registry_file.write_text(rendered_reg, encoding="utf-8")
+                if md_data_reg.is_file():
+                    shutil.copy2(registry_file, md_data_reg)
 
         validator = LegalSpokeValidator(root_dir, target_bundle=slug, no_cache=True)
         validator.validate_registry()
@@ -2241,7 +2553,8 @@ def run_okf_v25_upgrade(
     dry_run: bool = False,
     keep_backups: bool = False,
     skip_upgraded: bool = False,
-    visual_rehydrate: bool = False,
+    visual_rehydrate: bool = True,
+    reextract_from_docx: bool = False,
 ) -> int:
     """Upgrade one or all Spoke bundles to OKF v2.5 with per-bundle transactional rollback."""
     registry_file = root_dir / "legal_registry.yaml"
@@ -2312,6 +2625,7 @@ def run_okf_v25_upgrade(
             dry_run=dry_run,
             keep_backups=keep_backups,
             visual_rehydrate=visual_rehydrate,
+            reextract_from_docx=reextract_from_docx,
         )
         results.append(res)
         print(
@@ -2320,6 +2634,19 @@ def run_okf_v25_upgrade(
         )
 
     if not dry_run:
+        if len(targets) > 1:
+            from ccba_legal import (
+                rewrite_modular_annex_fragments,
+                write_annexes_catalog_v25,
+            )
+
+            for cat, b_dir in targets:
+                if (
+                    cat != "04_appendices"
+                    and rewrite_modular_annex_fragments(b_dir) > 0
+                ):
+                    write_annexes_catalog_v25(b_dir)
+
         global_validator = LegalSpokeValidator(root_dir, no_cache=True)
         global_validator.validate_spoke_cleanliness()
         global_validator.validate_adr_parity_and_sync()
@@ -2392,8 +2719,21 @@ def main() -> None:
     )
     upgrade_parser.add_argument(
         "--visual-rehydrate",
+        dest="visual_rehydrate",
         action="store_true",
-        help="Re-extract 5-Zone 2D appendices/templates/tables and repair card paths from sources/*.docx",
+        default=True,
+        help="Re-extract 5-Zone 2D appendices/templates/tables and repair card paths from sources/*.docx (default: True)",
+    )
+    upgrade_parser.add_argument(
+        "--no-visual-rehydrate",
+        dest="visual_rehydrate",
+        action="store_false",
+        help="Skip DOCX visual re-hydration during OKF v2.5 upgrade",
+    )
+    upgrade_parser.add_argument(
+        "--reextract-from-docx",
+        action="store_true",
+        help="2-Track VBHN-safe re-extraction from sources/*.docx (re-split forms, unwrap signature blocks, repair 0-row/orphan tables)",
     )
 
     # Command: stats
@@ -2542,6 +2882,7 @@ def main() -> None:
             keep_backups=args.keep_backups,
             skip_upgraded=args.skip_upgraded,
             visual_rehydrate=args.visual_rehydrate,
+            reextract_from_docx=args.reextract_from_docx,
         )
         sys.exit(code)
 

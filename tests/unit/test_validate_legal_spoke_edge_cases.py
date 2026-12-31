@@ -1027,3 +1027,456 @@ def test_wave2_subgates_dual_backtick_cot_decoded_json_2up_1tok_and_dual_pdf(
     v_vbhn = mod.LegalSpokeValidator(tmp_path, target_bundle="tcvn_g113", no_cache=True)
     v_vbhn.validate_docx_to_markdown_verbatim_parity()
     assert not any("Sub-Gate 11.3" in e for e in v_vbhn.errors)
+
+
+def test_okf_v25_unified_subgates_2_5_5_6_8_6_12_4_and_13_7(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Verify collision-free Sub-Gates 2.5, 5.6, 8.6, 12.4, and 13.7 positive & negative contracts."""
+    import hashlib
+
+    monkeypatch.setenv("AI_SKIP_VISION", "1")
+    mod = _load_validator_module()
+
+    b_dir = tmp_path / "legal_docs" / "02_qcvn" / "qcvn_v25_gates"
+    (b_dir / "sources").mkdir(parents=True)
+    (b_dir / "annexes").mkdir(parents=True)
+    (b_dir / "templates").mkdir(parents=True)
+    (b_dir / "figures" / "images").mkdir(parents=True)
+    (b_dir / "figures" / "cards").mkdir(parents=True)
+    (b_dir / "tables" / "json").mkdir(parents=True)
+    (b_dir / "metadata.yaml").write_text(
+        "id: qcvn_v25_gates\nokf_spec: 'v2.5 Universal'\npdf_origin: 'born_digital_vector_pdf'\n",
+        encoding="utf-8",
+    )
+
+    # 1. Negative contract: trigger all 5 new Sub-Gates simultaneously
+    (b_dir / "qcvn_v25_gates.md").write_text(
+        "---\nokf_version: '2.5'\n---\n\n"
+        '<a id="muc-1"></a>\n## 1 QUY ĐỊNH\n\n'
+        '<a id="muc-1"></a>\n## 1 TRÙNG ANCHOR\n\n'
+        '<a id="muc-2"></a>\n## 2 LIÊN KẾT HỎNG\n'
+        "Xem [Phụ lục A](annexes/phu_luc_a.md#missing-frag).\n\n"
+        '<a id="formula-1"></a>\n$$x = 1$$\n',
+        encoding="utf-8",
+    )
+    (b_dir / "annexes" / "phu_luc_a.md").write_text(
+        '<a id="phu-luc-a"></a>\n# PHỤ LỤC A\n', encoding="utf-8"
+    )
+    (b_dir / "clauses.json").write_text(
+        json.dumps(
+            [
+                {
+                    "clause_id": "muc-1",
+                    "anchor": "muc-1",
+                    "title": "1 QUY ĐỊNH",
+                    "jurisdiction": "CQXD",
+                    "cong_bao_number": "Đang cập nhật",
+                    "adjacency": {"formulas": [], "figures": [], "tables": []},
+                },
+                {
+                    "clause_id": "formula-1",
+                    "anchor": "formula-1",
+                    "title": "Formula leak",
+                    "jurisdiction": "CQXD",
+                    "cong_bao_number": "Đang cập nhật",
+                    "adjacency": {},
+                },
+            ]
+        ),
+        encoding="utf-8",
+    )
+    (b_dir / "templates" / "mau_01.md").write_text(
+        "# Mẫu không frontmatter\n", encoding="utf-8"
+    )
+    (b_dir / "figures" / "images" / "sketch_cell.png").write_bytes(b"\x89PNG\r\n")
+    (b_dir / "figures" / "images" / "orphan_unreg.png").write_bytes(b"\x89PNG\r\n")
+    (b_dir / "figures" / "figures_catalog.yaml").write_text(
+        "schema_version: '2.4'\nfigures:\n"
+        "  - figure_id: FIG_CELL\n    tag: cell_1\n    slug: cell_1\n"
+        "    role: table_cell_sketch\n    image_relpath: figures/images/sketch_cell.png\n",
+        encoding="utf-8",
+    )
+    (b_dir / "tables" / "json" / "bang_01.json").write_text(
+        json.dumps([{"A": "legacy_list"}]), encoding="utf-8"
+    )
+
+    v_neg = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="qcvn_v25_gates", no_cache=True
+    )
+    v_neg._validate_ast_anchor_conservation()
+    v_neg._validate_compartment_frontmatter_and_annexes_catalog()
+    v_neg.validate_multimodal_assets_and_cards_gate()
+    v_neg.validate_v25_visual_fidelity_subgates()
+    errs_neg = "\n".join(v_neg.errors)
+    assert "Sub-Gate 2.5 Duplicate Anchor" in errs_neg
+    assert "Sub-Gate 2.5 Broken Fragment" in errs_neg
+    assert "Sub-Gate 5.6 Asset Anchor Leak" in errs_neg
+    assert "Sub-Gate 5.6 Dropped AST Anchors" in errs_neg
+    assert "Sub-Gate 8.6 Template Frontmatter Error" in errs_neg
+    assert "Sub-Gate 8.6 Annexes Catalog Error" in errs_neg
+    assert "Sub-Gate 12.4 Figures Catalog Schema Error" in errs_neg
+    assert "Sub-Gate 12.4 Unregistered Figure Image" in errs_neg
+    # table_cell_sketch must NOT trigger Missing Figure Card!
+    assert "Missing Figure Card" not in errs_neg
+    assert "Sub-Gate 13.7 Table JSON Schema" in errs_neg
+
+    # 2. Positive contract: fix all 5 compartments and confirm 0 errors across all 5 Sub-Gates
+    (b_dir / "qcvn_v25_gates.md").write_text(
+        "---\nokf_version: '2.5'\n---\n\n"
+        '<a id="muc-1"></a>\n## 1 QUY ĐỊNH\n'
+        "Xem [Phụ lục A](annexes/phu_luc_a.md#phu-luc-a).\n\n"
+        '<a id="formula-1"></a>\n$$x = 1$$\n',
+        encoding="utf-8",
+    )
+    anx_bytes = (b_dir / "annexes" / "phu_luc_a.md").read_bytes()
+    (b_dir / "annexes" / "annexes_catalog.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "okf_spec": "v2.5 Universal",
+                "doc_id": "qcvn_v25_gates",
+                "total_annexes": 1,
+                "annexes": [
+                    {
+                        "annex_id": "phu_luc_a",
+                        "code": "Phụ lục A",
+                        "title": "PHỤ LỤC A",
+                        "normative_status": "quy_dinh",
+                        "rel_path": "annexes/phu_luc_a.md",
+                        "sha256": hashlib.sha256(anx_bytes).hexdigest(),
+                        "clauses_count": 1,
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (b_dir / "clauses.json").write_text(
+        json.dumps(
+            [
+                {
+                    "clause_id": "muc-1",
+                    "anchor": "muc-1",
+                    "title": "1 QUY ĐỊNH",
+                    "jurisdiction": "CQXD",
+                    "cong_bao_number": "Đang cập nhật",
+                    "adjacency": {
+                        "formulas": ["formula-1"],
+                        "figures": [],
+                        "tables": [],
+                    },
+                },
+                {
+                    "clause_id": "phu-luc-a",
+                    "anchor": "phu-luc-a",
+                    "title": "PHỤ LỤC A",
+                    "jurisdiction": "CQXD",
+                    "cong_bao_number": "Đang cập nhật",
+                    "adjacency": {"formulas": [], "figures": [], "tables": []},
+                },
+            ]
+        ),
+        encoding="utf-8",
+    )
+    (b_dir / "templates" / "mau_01.md").write_text(
+        "---\ntemplate_id: mau_01\ntitle: Mẫu 01\ndoc_id: qcvn_v25_gates\n---\n\n# Mẫu 01\n",
+        encoding="utf-8",
+    )
+    (b_dir / "figures" / "images" / "orphan_unreg.png").unlink()
+    (b_dir / "figures" / "figures_catalog.yaml").write_text(
+        "schema_version: '2.5'\nfigures:\n"
+        "  - figure_id: FIG_CELL\n    tag: cell_1\n    slug: cell_1\n"
+        "    role: table_cell_sketch\n    image_relpath: figures/images/sketch_cell.png\n",
+        encoding="utf-8",
+    )
+    (b_dir / "tables" / "json" / "bang_01.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "table_id": "bang_01",
+                "title": "Bảng 1 — Định mức",
+                "headers": ["A"],
+                "rows_count": 1,
+                "columns_count": 1,
+                "rows": [{"_row_id": 1, "A": "10"}],
+                "footnotes": [],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    v_pos = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="qcvn_v25_gates", no_cache=True
+    )
+    v_pos._validate_ast_anchor_conservation()
+    v_pos._validate_compartment_frontmatter_and_annexes_catalog()
+    v_pos.validate_multimodal_assets_and_cards_gate()
+    v_pos.validate_v25_visual_fidelity_subgates()
+    assert v_pos.errors == []
+
+    # 3. Standalone GitHub Actions CI fallback (ccba_legal absent):
+    #    - Clean bundle passes with 0 errors across all stubbed gates (13.6, 14.4 math, 14.5)
+    #    - Pure-stdlib Sub-Gates (2.5, 8.5, 13.7) STILL actively catch violations while
+    #      ccba_legal-backed math/stacked-CSV checks skip gracefully without crashing.
+    monkeypatch.setitem(sys.modules, "ccba_legal", None)
+    (b_dir / "tables" / "csv").mkdir(parents=True, exist_ok=True)
+    (b_dir / "tables" / "csv" / "bang_01.csv").write_text(
+        "A,B\n1<br>2<br>3,4<br>5<br>6\n", encoding="utf-8-sig"
+    )
+    v_ci = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="qcvn_v25_gates", no_cache=True
+    )
+    v_ci.validate_v25_visual_fidelity_subgates()
+    assert v_ci.errors == []
+
+    (b_dir / "qcvn_v25_gates.md").write_text(
+        '<a id="muc-1"></a>\n<a id="muc-1"></a>\n'
+        "Xem [hỏng](#missing-target)\n"
+        "![b64](data:image/png;base64,AAAA)\n"
+        "$$unclosed_math_skipped_when_no_ccba_legal\n",
+        encoding="utf-8",
+    )
+    (b_dir / "tables" / "json" / "bang_01.json").write_text("[]", encoding="utf-8")
+    v_ci_neg = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="qcvn_v25_gates", no_cache=True
+    )
+    v_ci_neg.validate_v25_visual_fidelity_subgates()
+    errs_ci = "\n".join(v_ci_neg.errors)
+    assert "Sub-Gate 2.5 Duplicate Anchor" in errs_ci
+    assert "Sub-Gate 2.5 Broken Fragment" in errs_ci
+    assert "Sub-Gate 8.5 Inline Base64" in errs_ci
+    assert "Sub-Gate 13.7 Table JSON Schema" in errs_ci
+    assert "Sub-Gate 13.6" not in errs_ci
+    assert "Unclosed Display Math" not in errs_ci
+
+
+def test_pure_stdlib_subgates_13_8_and_14_6_standalone_without_ccba_legal(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """cond-04: Pure-stdlib Sub-Gates 13.8 & 14.6 must run standalone across VBPL/QCVN/TCVN without ccba_legal."""
+    mod = _load_validator_module()
+    monkeypatch.setitem(sys.modules, "ccba_legal", None)
+
+    # 1. Negative checks on QCVN/TCVN when ccba_legal is absent:
+    b_neg = tmp_path / "legal_docs" / "03_tcvn" / "tcvn_bad_2025"
+    (b_neg / "tables" / "csv").mkdir(parents=True)
+    (b_neg / "tables" / "json").mkdir(parents=True)
+    (b_neg / "metadata.yaml").write_text(
+        "okf_spec: 'v2.5 Universal'\n", encoding="utf-8"
+    )
+    (b_neg / "tcvn_bad_2025.md").write_text(
+        '<a id="bang-bang-10"></a>\n'
+        "### Bảng 10 - Độ mảnh $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$\n\n"
+        "| Tiết diện | Giá trị khi 0,8 ≤≤ 4 | Giá trị khi 0,8 ≤≤ 4 |\n"
+        "| :--- | :--- | :--- |\n"
+        "| Sơ đồ 1 | 0,85 | (36) |\n\n"
+        "Các ký hiệu trong Bảng 10:\n\n"
+        "> **CHÚ THÍCH:** Ghi chú bị bỏ sót trong catalog.\n",
+        encoding="utf-8",
+    )
+    (b_neg / "tables" / "csv" / "bang_10.csv").write_text(
+        "Tiết diện,Giá trị,Giá trị\nSơ đồ 1,0.85,(36)\n", encoding="utf-8-sig"
+    )
+    (b_neg / "tables" / "csv" / "bang_dup.csv").write_text(
+        "Hạng mục,Định mức,Định mức\nA,10,10\nB,20,20\n", encoding="utf-8-sig"
+    )
+    (b_neg / "tables" / "tables_catalog.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "tables": [
+                    {
+                        "table_id": "bang_10",
+                        "file_stem": "bang_10",
+                        "footnotes": ["Các ký hiệu trong Bảng 10: a là hệ số"],
+                    },
+                    {
+                        "table_id": "bang_01",
+                        "file_stem": "bang_01",
+                        "footnotes": [
+                            "CHÚ THÍCH 2: Mục hai.",
+                            "**CHÚ THÍCH:** Mục một bị đảo.",
+                        ],
+                    },
+                ],
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+    v_neg = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="tcvn_bad_2025", no_cache=True
+    )
+    v_neg.validate_v25_visual_fidelity_subgates()
+    errs = "\n".join(v_neg.errors)
+    assert "Sub-Gate 14.6 Cross-Bundle Symbol Leak" in errs
+    assert "Sub-Gate 14.6 Dropped-Variable Double Operator" in errs
+    assert "Sub-Gate 13.8 Footnote Numbering Order" in errs
+    assert "Sub-Gate 13.8 Missing Post-Table Footnote Sync" in errs
+    assert "Sub-Gate 13.8 Unmerged Equation-Tag Subcolumn" in errs
+    assert "Sub-Gate 13.8 Uncoalesced Duplicate Column" in errs
+
+    # 2. Positive checks across Law/Decree (`01_vbpl`), QCVN (`02_qcvn`), and `tcvn_5574_2018` (`03_tcvn`):
+    #    - `tcvn_5574_2018` legitimately owns `q_{sw,1}` and `\le \left(` must NOT trigger double-operator
+    #    - `nghi_dinh_217` 2-col parent-child taxonomy (`Loại công trình | Loại công trình`) must NOT trigger 13.8
+    b_5574 = tmp_path / "legal_docs" / "03_tcvn" / "tcvn_5574_2018"
+    b_5574.mkdir(parents=True)
+    (b_5574 / "tcvn_5574_2018.md").write_text(
+        "$$\\frac{q_{sw,1} Z_1}{R_s A_{s,1}} \\le \\left( \\frac{s_{w,\\max}}{h_0} \\right)$$\n",
+        encoding="utf-8",
+    )
+    b_nd = tmp_path / "legal_docs" / "01_vbpl" / "nghi_dinh_tax"
+    (b_nd / "tables" / "csv").mkdir(parents=True)
+    (b_nd / "nghi_dinh_tax.md").write_text("### Điều 1. Phân cấp\n", encoding="utf-8")
+    (b_nd / "tables" / "csv" / "bang_01.csv").write_text(
+        "TT,Loại công trình,Loại công trình,Cấp I\n1,Nhà ở,Chung cư,≥ 20 tầng\n",
+        encoding="utf-8-sig",
+    )
+    for b_clean in ("tcvn_5574_2018", "nghi_dinh_tax"):
+        v_ok = mod.LegalSpokeValidator(tmp_path, target_bundle=b_clean, no_cache=True)
+        v_ok.validate_v25_visual_fidelity_subgates()
+        assert v_ok.errors == []
+
+
+def test_subgate_57_pdf_page_mapping_monotonicity_and_bounds(tmp_path: Path) -> None:
+    """Sub-Gate 5.7: catch inverted spans, non-monotonic clauses, and >=5 template directory collapses."""
+    mod = _load_validator_module()
+    b_bad = tmp_path / "legal_docs" / "01_vbpl" / "tt_bad_pages"
+    (b_bad / "templates").mkdir(parents=True)
+    (b_bad / "metadata.yaml").write_text(
+        "pdf_origin: born_digital_vector_pdf\n", encoding="utf-8"
+    )
+    (b_bad / "clauses.json").write_text(
+        json.dumps(
+            [
+                {
+                    "clause_id": "dieu-1",
+                    "source_file": "tt_bad_pages.md",
+                    "pdf_page_start": 5,
+                    "pdf_page_end": 5,
+                },
+                {
+                    "clause_id": "dieu-2",
+                    "source_file": "tt_bad_pages.md",
+                    "pdf_page_start": 2,
+                    "pdf_page_end": 4,
+                },
+                {
+                    "clause_id": "dieu-3",
+                    "source_file": "tt_bad_pages.md",
+                    "pdf_page_start": 8,
+                    "pdf_page_end": 6,
+                },
+            ]
+        ),
+        encoding="utf-8",
+    )
+    (b_bad / "templates" / "templates_catalog.json").write_text(
+        json.dumps(
+            {
+                "templates": [
+                    {
+                        "template_id": f"m_{i}",
+                        "pdf_page_start": 35,
+                        "pdf_page_end": 35,
+                    }
+                    for i in range(5)
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    v = mod.LegalSpokeValidator(tmp_path, target_bundle="tt_bad_pages", no_cache=True)
+    v._validate_pdf_page_mapping_integrity()
+    errs = "\n".join(v.errors)
+    assert "Sub-Gate 5.7 Non-Monotonic Clause Page" in errs
+    assert "Sub-Gate 5.7 Invalid PDF Page Span" in errs
+    assert "Sub-Gate 5.7 Template TOC Collapse" in errs
+
+
+def test_subgates_58_85_139_visual_remediation_regression_locks(tmp_path: Path) -> None:
+    """Verify pure-stdlib regression Sub-Gates 5.8, 8.5, and 13.9."""
+    mod = _load_validator_module()
+    b_dir = tmp_path / "legal_docs" / "01_vbpl" / "doc_reg_test"
+    (b_dir / "annexes").mkdir(parents=True)
+    (b_dir / "templates").mkdir(parents=True)
+    (b_dir / "tables" / "json").mkdir(parents=True)
+    (b_dir / "metadata.yaml").write_text(
+        "okf_spec: v2.5 Universal\npdf_origin: born_digital_vector_pdf\n",
+        encoding="utf-8",
+    )
+    (b_dir / "doc_reg_test.md").write_text("# Test\n", encoding="utf-8")
+
+    # 1. Sub-Gate 5.8: bleed overlap (18 > 14) fails, transition page (14 == 14) passes
+    (b_dir / "annexes" / "annexes_catalog.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "annexes": [
+                    {
+                        "annex_id": "phu_luc_a",
+                        "pdf_page_start": 10,
+                        "pdf_page_end": 18,
+                    },
+                    {
+                        "annex_id": "phu_luc_b",
+                        "pdf_page_start": 14,
+                        "pdf_page_end": 20,
+                    },
+                    {
+                        "annex_id": "phu_luc_c",
+                        "pdf_page_start": 20,
+                        "pdf_page_end": 25,
+                    },
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    v58 = mod.LegalSpokeValidator(tmp_path, target_bundle="doc_reg_test", no_cache=True)
+    v58._validate_pdf_page_mapping_integrity()
+    assert any("Sub-Gate 5.8 Annex Page Bleed Overlap" in e for e in v58.errors)
+    assert not any("phu_luc_b" in e and "phu_luc_c" in e for e in v58.errors)
+
+    # 2. Sub-Gate 8.5: unsplit secondary Mẫu số 02 fails; prose mention & quy_dinh_chung exempt
+    (b_dir / "templates" / "mau_01.md").write_text(
+        "---\ntitle: Mau 01\ntemplate_id: mau_01\n---\n\n"
+        "# Mẫu số 01\n" + "\n".join(f"Dòng {i}" for i in range(1, 10)) + "\n"
+        "**Mẫu số 02: THÔNG BÁO KẾT QUẢ THẨM ĐỊNH**\n",
+        encoding="utf-8",
+    )
+    (b_dir / "templates" / "mau_03.md").write_text(
+        "---\ntitle: Mau 03\ntemplate_id: mau_03\n---\n\n"
+        "# Mẫu số 03\n" + "\n".join(f"Dòng {i}" for i in range(1, 10)) + "\n"
+        "Mẫu số 01(i)/DT-QLDA lập riêng cho dự án CNTT.\n",
+        encoding="utf-8",
+    )
+    v85 = mod.LegalSpokeValidator(tmp_path, target_bundle="doc_reg_test", no_cache=True)
+    v85._validate_compartment_frontmatter_and_annexes_catalog()
+    assert any(
+        "Sub-Gate 8.5 Unsplit Secondary Template" in e and "mau_01.md" in e
+        for e in v85.errors
+    )
+    assert not any("mau_03.md" in e for e in v85.errors)
+
+    # 3. Sub-Gate 13.9: 0-row JSON table fails
+    (b_dir / "tables" / "json" / "bang_01.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "title": "Bảng 01",
+                "headers": ["A", "B"],
+                "rows": [],
+                "rows_count": 0,
+                "footnotes": [],
+            }
+        ),
+        encoding="utf-8",
+    )
+    v139 = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="doc_reg_test", no_cache=True
+    )
+    v139.validate_v25_visual_fidelity_subgates()
+    assert any("Sub-Gate 13.9 Zero-Row Table" in e for e in v139.errors)

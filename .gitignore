@@ -78,6 +78,7 @@ legal_docs/**/*.rar
 .md/data/legal_registry.yaml
 .md/legal_docs/
 .md/reports/*.html
+.md/reports/visual_audit_v25/
 .md/reports/parity_report_*
 .md/reports/parity_temp_*
 .md/reports/nightly_*
