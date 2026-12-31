@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03 (Điều 5. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 6,
+  "unit": null,
+  "rows_count": 5,
   "columns_count": 5,
   "headers": [
     "Số TT",
@@ -13,7 +16,7 @@
     "Cơ quan ban hành",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "I\n1\n2\n3\n…",
       "Tên văn bản": "Các văn bản pháp lý\n…\n…\n…\n…",

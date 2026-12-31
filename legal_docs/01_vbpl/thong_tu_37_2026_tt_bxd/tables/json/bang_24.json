@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_24",
   "table_number": "24",
+  "part_id": null,
   "title": "Bảng 24 (CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 663,
+  "unit": null,
+  "rows_count": 662,
   "columns_count": 9,
   "headers": [
     "Mã hiệu",
@@ -17,7 +20,7 @@
     "Nhân công vận hành, điều khiển máy",
     "Nguyên giá tham khảo (1.000 VND)"
   ],
-  "records": [
+  "rows": [
     {
       "Mã hiệu": "1",
       "Loại máy và thiết bị": "2",

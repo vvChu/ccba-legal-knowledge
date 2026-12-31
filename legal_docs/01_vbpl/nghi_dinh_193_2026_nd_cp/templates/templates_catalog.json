@@ -12,10 +12,10 @@
       "rel_path": "templates/phu_luc/mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_giua.md",
       "sha256": "227cc001ee05990051693e7b84c5a36daf44101f10266c63a06592c876a46dbe",
       "pdf_page_start": 14,
-      "pdf_page_end": 15,
+      "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "dieu-7-khoan-1",
-        "dieu-7-khoan-2"
+        "quy-dinh-dieu-7-khoan-1",
+        "quy-dinh-dieu-7-khoan-2"
       ]
     },
     {
@@ -28,7 +28,7 @@
       "pdf_page_start": 15,
       "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "dieu-7-khoan-5"
+        "quy-dinh-dieu-7-khoan-5"
       ]
     }
   ]

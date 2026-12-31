@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 01 (MỤC LỤC)",
       "title_source": "section_context",
-      "rows_count": 3,
+      "rows_count": 2,
       "columns_count": 3,
       "headers": [
         "col_1",
@@ -23,8 +23,8 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 1,
+      "pdf_page_end": 3,
       "referenced_by_clauses": []
     },
     {
@@ -35,7 +35,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 02 (Phần này giới thiệu khái quát thông tin về dự án như sau:)",
       "title_source": "section_context",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 7,
       "headers": [
         "Nội dung thống kê",
@@ -50,8 +50,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
       "referenced_by_clauses": []
     },
     {
@@ -62,7 +62,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 03 (Phần này giới thiệu khái quát thông tin về dự án như sau:)",
       "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -73,8 +73,8 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 42,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -85,7 +85,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng số 1 (Phần kinh phí không dùng để mua sắm;)",
       "title_source": "section_context",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 5,
       "headers": [
         "STT",
@@ -100,8 +100,8 @@
       "footnotes": [
         "Ghi chú:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 46,
+      "pdf_page_end": 48,
       "referenced_by_clauses": []
     },
     {
@@ -112,7 +112,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng số 2 (Phần kinh phí không dùng để mua sắm;)",
       "title_source": "section_context",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 4,
       "headers": [
         "STT",
@@ -126,8 +126,8 @@
       "footnotes": [
         "Ghi chú:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 48,
       "referenced_by_clauses": []
     },
     {
@@ -138,7 +138,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng số 3 (Phần kinh phí không dùng để mua sắm;)",
       "title_source": "section_context",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 13,
       "headers": [
         "Stt",
@@ -161,8 +161,8 @@
       "footnotes": [
         "Ghi chú:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 48,
+      "pdf_page_end": 50,
       "referenced_by_clauses": []
     },
     {
@@ -173,7 +173,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng số 4 (Phần kinh phí không dùng để mua sắm;)",
       "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -184,8 +184,8 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 53,
+      "pdf_page_end": 54,
       "referenced_by_clauses": []
     },
     {
@@ -196,7 +196,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng số 5 (Phần kinh phí không dùng để mua sắm;)",
       "title_source": "section_context",
-      "rows_count": 7,
+      "rows_count": 6,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -207,8 +207,8 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 53,
+      "pdf_page_end": 56,
       "referenced_by_clauses": []
     },
     {
@@ -219,7 +219,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 09 (Phần kinh phí không dùng để mua sắm;)",
       "title_source": "section_context",
-      "rows_count": 11,
+      "rows_count": 10,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -230,8 +230,8 @@
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 55,
+      "pdf_page_end": 56,
       "referenced_by_clauses": []
     },
     {
@@ -242,7 +242,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 10 (Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký. [Người đứng đầu cơ quan chủ đầu tư hoặc đơn vị được giao trác)",
       "title_source": "section_context",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 13,
       "headers": [
         "Stt",
@@ -263,8 +263,8 @@
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 57,
+      "pdf_page_end": 57,
       "referenced_by_clauses": []
     }
   ]

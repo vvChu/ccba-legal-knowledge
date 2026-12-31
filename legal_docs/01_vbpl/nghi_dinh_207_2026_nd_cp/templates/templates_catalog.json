@@ -11,8 +11,8 @@
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_phu_luc_iia_nhat_ky_thi.md",
       "sha256": "395d8f6d8d34a2af2d6240babec720a677f97eb87e0c90b853adfb6d9920fb4d",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 69,
+      "pdf_page_end": 70,
       "referenced_by_clauses": [
         "dieu-15-khoan-13"
       ]
@@ -24,8 +24,8 @@
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_01_bieu_mau_so_01.md",
       "sha256": "559e7fef26deb7c0224a7e05b65f64f9736870915f3302bf3e6fa33350666228",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 71,
+      "pdf_page_end": 71,
       "referenced_by_clauses": [
         "dieu-15-khoan-13"
       ]
@@ -37,8 +37,8 @@
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_02_bieu_mau_so_02.md",
       "sha256": "8ca1f526378622d1650c5d4182719400d32b0db054bb3bd0ceef74c2b7ddfdfc",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 71,
+      "pdf_page_end": 72,
       "referenced_by_clauses": [
         "dieu-15-khoan-13"
       ]
@@ -51,7 +51,7 @@
       "rel_path": "templates/phu_luc_iv_bao_cao_ve_cong_tac_giam_sat_thi_cong_xay.md",
       "sha256": "c8106fe3807b9e52cbecc16472e767dd9ab101fd7458265aae956d23e46dcc19",
       "pdf_page_start": 73,
-      "pdf_page_end": 79,
+      "pdf_page_end": 77,
       "referenced_by_clauses": [
         "dieu-20-khoan-3"
       ]
@@ -63,8 +63,8 @@
       "appendix_id": "phu_luc_v",
       "rel_path": "templates/phu_luc_v_thong_bao.md",
       "sha256": "da2e2338ce01d2d8d366aa03e0702e65e20af39b28d2f4c73845fa9f8d9012b4",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 77,
+      "pdf_page_end": 78,
       "referenced_by_clauses": [
         "dieu-12-khoan-2"
       ]
@@ -77,7 +77,7 @@
       "rel_path": "templates/phu_luc_vi_bao_cao_hoan_thanh_thi_cong_xay_dung_hang.md",
       "sha256": "d10dce9b3451b4556ae29eff77fc0509d9725d9a3d60793fffa6da4c71c63bca",
       "pdf_page_start": 79,
-      "pdf_page_end": 89,
+      "pdf_page_end": 83,
       "referenced_by_clauses": [
         "dieu-27-khoan-4"
       ]
@@ -89,8 +89,8 @@
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii_thong_bao.md",
       "sha256": "a93fc72bc668fcb722dc18b244e55584ded934b2ca76549870c63c6327165109",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 83,
+      "pdf_page_end": 88,
       "referenced_by_clauses": [
         "dieu-27-khoan-4"
       ]
@@ -102,8 +102,8 @@
       "appendix_id": "phu_luc_xi",
       "rel_path": "templates/phu_luc_xi.md",
       "sha256": "967903b5e75b5114b2d0461b7e3ee4bb83c558db5cbcecd6b2d587696d4e8477",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 88,
+      "pdf_page_end": 89,
       "referenced_by_clauses": []
     }
   ]

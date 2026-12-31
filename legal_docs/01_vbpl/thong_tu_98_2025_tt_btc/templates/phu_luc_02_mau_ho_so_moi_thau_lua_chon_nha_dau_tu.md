@@ -1,4 +1,14 @@
-# Biểu mẫu: NỘI DUNG TRAO ĐỔI VỀ HỒ SƠ MỜI THẦU ĐỐI VỚI DỰ ÁN ÁP DỤNG HÌNH THỨC ĐÀM PHÁN CẠNH TRANH (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của
+---
+template_id: phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu
+code: phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu
+title: NỘI DUNG TRAO ĐỔI VỀ HỒ SƠ MỜI THẦU ĐỐI VỚI DỰ ÁN ÁP DỤNG HÌNH THỨC ĐÀM PHÁN
+  CẠNH TRANH (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của
+document: 98/2025/TT-BTC
+appendix: Phụ lục
+type: form_template
+---
+
+# Phụ lục — NỘI DUNG TRAO ĐỔI VỀ HỒ SƠ MỜI THẦU ĐỐI VỚI DỰ ÁN ÁP DỤNG HÌNH THỨC ĐÀM PHÁN CẠNH TRANH (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của
 
 *(Ban hành kèm theo Thông tư số 98/2025/TT-BTC ngày 27/10/2025 của Bộ trưởng Bộ Tài chính)*
 ---

@@ -25,7 +25,7 @@
 - `nghi_dinh_105_2025_nd_cp.md` `[L921–L1100]`: **Chương V**
 - `nghi_dinh_105_2025_nd_cp.md` `[L1101–L1448]`: **Chương VI**
 - `nghi_dinh_105_2025_nd_cp.md` `[L1449–L1682]`: **Chương VII**
-- `nghi_dinh_105_2025_nd_cp.md` `[L1683–L1836]`: **Chương VIII**
+- `nghi_dinh_105_2025_nd_cp.md` `[L1683–L1831]`: **Chương VIII**
 
 ## 4. Biểu Mẫu Hành Chính (`4` mẫu)
 

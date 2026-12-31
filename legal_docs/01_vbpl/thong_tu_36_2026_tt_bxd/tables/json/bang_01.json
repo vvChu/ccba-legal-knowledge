@@ -1,16 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01 (Điều 16. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 8,
+  "unit": null,
+  "rows_count": 7,
   "columns_count": 2,
   "headers": [
     "Phụ lục I",
     "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng"
   ],
-  "records": [
+  "rows": [
     {
       "Phụ lục I": "Phụ lục II",
       "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Phương pháp xác định dự toán xây dựng"

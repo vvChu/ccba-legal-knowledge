@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "quyet_dinh_1812_qd_bxd_2026",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_tu_dien_du_lieu_co_so_du_lieu_quoc_gia_ve",
+      "code": "Phụ lục TU",
+      "title": "Phụ lục — TỪ ĐIỂN DỮ LIỆU CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰNG VÀ NĂNG LỰC HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_tu_dien_du_lieu_co_so_du_lieu_quoc_gia_ve.md",
+      "sha256": "231213c4bd58d4a4a61eda12bbfbeb1e5894d9b6c94e73824b51705e8dedeab3",
+      "clauses_count": 1,
+      "pdf_page_start": 3,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": []
+    }
+  ]
+}

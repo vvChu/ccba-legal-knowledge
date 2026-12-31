@@ -117,5 +117,8 @@ Công trình:...................................................................
 | 6 | Chi phí dự phòng | (Ccg + Cql + Ck + TL + T) x Tỷ lệ |  | Cdp |
 |  | TỔNG CỘNG | Ccg + Cql + Ck + TL + T + Cdp |  | CTV |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*

@@ -2,7 +2,7 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_02_2024_tt_bkhdt",
-  "total_tables": 4,
+  "total_tables": 3,
   "tables": [
     {
       "table_id": "bang_01",
@@ -28,8 +28,8 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 41,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -52,8 +52,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 42,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -65,7 +65,7 @@
       "title": "Bảng 03",
       "title_source": "caption",
       "rows_count": 3,
-      "columns_count": 8,
+      "columns_count": 7,
       "headers": [
         "Stt",
         "Tên kỳ cấp gia hạn",
@@ -73,37 +73,14 @@
         "Số lượng thí sinh được cấp gia hạn chứng chỉ",
         "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
         "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
-        "Ghi chú",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_04",
-      "file_stem": "bang_04",
-      "table_number": "04",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 04 — Đại diện hợp pháp của cơ quan, đơn vị [Ghi tên, chức danh, ký tên và đóng dấu]",
-      "title_source": "banner_row",
-      "rows_count": 0,
-      "columns_count": 2,
-      "headers": [
-        "",
-        "Đại diện hợp pháp của cơ quan, đơn vị [Ghi tên, chức danh, ký tên và đóng dấu]"
-      ],
-      "csv_path": "tables/csv/bang_04.csv",
-      "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 42,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     }
   ]

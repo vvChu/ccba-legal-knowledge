@@ -33,7 +33,6 @@ pdf_anchor:
 __SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 36/2025/TT- BKHCN QUY ĐỊNH KHUNG VỀ TRÌNH TỰ, THỦ TỤC XÂY DỰNG, THẨM ĐỊNH, BAN HÀNH, QUẢN LÝ, TỔ CHỨC THỰC HIỆN CHƯƠNG TRÌNH KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO VÀ QUY ĐỊNH VỀ TRÌNH TỰ, THỦ TỤC XÉT TÀI TRỢ, ĐẶT HÀNG, KÝ HỢP ĐỒNG, TỔ CHỨC THỰC HIỆN, CHẤM DỨT THỰC HIỆN, THANH LÝ HỢP ĐỒNG GIAO NHIỆM VỤ VÀ ĐÁNH GIÁ ĐỐI VỚI NHIỆM VỤ KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO__
 
 
-<a id="dieu-1"></a>
 ### Điều 1. Sửa đổi, bổ sung khoản 1 Điều 5
 
  “1. Căn cứ Thông báo kế hoạch tài trợ, đặt hàng của cơ quan quản lý nhiệm vụ quy định tại Điều 10 Nghị định số 267/2025/NĐ-CP, tổ chức, doanh nghiệp gửi 01 (một) bộ hồ sơ đăng ký xét tài trợ, đặt hàng nhiệm vụ về cơ quan quản lý nhiệm vụ.”.
@@ -53,10 +52,8 @@ __SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 43/2025/TT- B
 ### Điều 3. Sửa đổi, bổ sung Điều 13
 
 
-<a id="dieu-13"></a>
 ### Điều 13. Hỗ trợ hoạt động nâng cao năng lực khoa học và công nghệ__ __dành cho tổ chức
 
-<a id="dieu-13-khoan-1"></a>
 **1.** Hỗ trợ hoạt động nâng cao năng lực khoa học và công nghệ dành cho tổ chức bao gồm các hoạt động sau:
 
 a) Hỗ trợ hoạt động nghiên cứu của nghiên cứu viên sau tiến sĩ;
@@ -67,16 +64,12 @@ c) Hỗ trợ hoạt động nghiên cứu của nhà khoa học xuất sắc c�
 
 d) Hỗ trợ nhà khoa học trẻ tài năng, kỹ sư trẻ tài năng.
 
-<a id="dieu-13-khoan-2"></a>
 **2.** Nội dung hỗ trợ thực hiện theo quy định tại khoản 1 Điều 48, khoản 1 Điều 49, khoản 1 Điều 50 và khoản 1 Điều 54 Nghị định số 267/2025/NĐ-CP tương ứng với từng loại hình hoạt động được hỗ trợ.
 
-<a id="dieu-13-khoan-3"></a>
 **3.** Điều kiện xem xét hỗ trợ thực hiện theo quy định tại khoản 2 Điều 48, khoản 2 Điều 49, khoản 2 Điều 50 và khoản 2 Điều 54 Nghị định số 267/2025/NĐ- CP tương ứng với từng loại hình hoạt động được hỗ trợ.
 
-<a id="dieu-13-khoan-4"></a>
 **4.** Tiêu chí xem xét hỗ trợ thực hiện theo quy định tại khoản 3 Điều 48, khoản 3 Điều 49, khoản 3 Điều 50 và khoản 3 Điều 54 Nghị định số 267/2025/NĐ- CP tương ứng với từng loại hình hoạt động được hỗ trợ.
 
-<a id="dieu-13-khoan-5"></a>
 **5.** Hồ sơ đăng ký bao gồm:
 
 a) Đơn đề nghị hỗ trợ hoạt động nâng cao năng lực khoa học và công nghệ dành cho tổ chức theo Mẫu NCNL-16 quy định tại Phụ lục ban hành kèm theo Thông tư này;
@@ -136,7 +129,6 @@ __SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 10/2026/TT- B
 ### Điều 10. Sửa đổi, bổ sung Điều 2
 
 
-<a id="dieu-2"></a>
 ### Điều 2. Đối tượng áp dụng
 
 Tổ chức, cá nhân thực hiện thủ tục liên quan đến quyền sở hữu công nghiệp, thủ tục khiếu nại, giải quyết khiếu nại liên quan đến các thủ tục về sở hữu công nghiệp, tổ chức, cá nhân liên quan đến việc bảo đảm thông tin sở hữu công nghiệp, tổ chức, cá nhân liên quan đến đào tạo pháp luật về sở hữu công nghiệp và tổ chức, cá nhân khác có liên quan.”.
@@ -146,10 +138,8 @@ Tổ chức, cá nhân thực hiện thủ tục liên quan đến quyền sở 
 ### Điều 11. Sửa đổi, bổ sung Điều 108
 
 
-<a id="dieu-108"></a>
 ### Điều 108. Duy trì, gia hạn hiệu lực văn bằng bảo hộ
 
-<a id="dieu-108-khoan-1"></a>
 **1.** Hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ bao gồm các tài liệu sau đây:
 
 a) Tờ khai theo Mẫu số 01 tại Phụ lục II của Thông tư này. Trường hợp yêu cầu gia hạn hiệu lực cho nhiều Bằng độc quyền kiểu dáng công nghiệp hoặc nhiều Giấy chứng nhận đăng ký nhãn hiệu thì phải nêu rõ các số văn bằng trong Tờ khai;
@@ -158,7 +148,6 @@ b) Bản gốc Bằng độc quyền kiểu dáng công nghiệp, Giấy chứng
 
 c) Văn bản ủy quyền (trường hợp yêu cầu được nộp thông qua đại diện). Trường hợp chỉ gia hạn hiệu lực một số phương án đối với Bằng độc quyền kiểu dáng công nghiệp hoặc một phần danh mục hàng hóa, dịch vụ đối với Giấy chứng nhận đăng ký nhãn hiệu, phải có thông tin về việc ủy quyền gia hạn hiệu lực với phạm vi tương ứng.
 
-<a id="dieu-108-khoan-2"></a>
 **2.** Hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ và phí thẩm định yêu cầu duy trì, gia hạn hiệu lực, lệ phí duy trì, gia hạn hiệu lực văn bằng bảo hộ, phí sử dụng văn bằng bảo hộ, phí đăng bạ, phí công bố phải được chủ văn bằng bảo hộ nộp cho Cục Sở hữu trí tuệ trong thời hạn sau đây:
 
 a) Trước ngày kết thúc kỳ hạn hiệu lực của Bằng độc quyền sáng chế, Bằng độc quyền giải pháp hữu ích;
@@ -167,12 +156,10 @@ b) Trong vòng 06 tháng tính đến trước ngày hết hiệu lực của B�
 
 c) Hồ sơ duy trì, gia hạn hiệu lực có thể được nộp sau thời hạn quy định tại điểm a, b khoản này nhưng không được quá 06 tháng kể từ ngày kết thúc kỳ hạn hiệu lực của Bằng độc quyền sáng chế, Bằng độc quyền giải pháp hữu ích hoặc kể từ ngày Bằng độc quyền kiểu dáng công nghiệp, Giấy chứng nhận đăng ký nhãn hiệu hết hiệu lực với điều kiện chủ văn bằng bảo hộ phải nộp lệ phí cho mỗi tháng bị muộn theo quy định của pháp luật về phí, lệ phí.
 
-<a id="dieu-108-khoan-3"></a>
 **3.** Bằng độc quyền kiểu dáng công nghiệp được gia hạn nhiều nhất 02 lần liên tiếp, mỗi lần 05 năm. Trường hợp kiểu dáng công nghiệp được bảo hộ có nhiều phương án thì Bằng độc quyền có thể được gia hạn đối với tất cả hoặc một số phương án, trong đó phải có phương án cơ bản.
 
 Giấy chứng nhận đăng ký nhãn hiệu có thể được gia hạn nhiều lần liên tiếp, mỗi lần 10 năm đối với toàn bộ hoặc một phần danh mục hàng hóa, dịch vụ.
 
-<a id="dieu-108-khoan-4"></a>
 **4.** Hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ bị coi là không hợp lệ nếu thuộc một trong các trường hợp sau đây:
 
 a) Hồ sơ không có đủ các tài liệu theo quy định tại khoản 1 Điều này hoặc tài liệu không hợp lệ;
@@ -185,7 +172,6 @@ d) Hồ sơ duy trì, gia hạn hiệu lực nộp không đúng thời hạn th
 
 đ) Thiếu thông tin khẳng định chủ văn bằng bảo hộ ủy quyền chỉ gia hạn hiệu lực đối với một số phương án kiểu dáng công nghiệp hoặc một phần danh mục hàng hóa, dịch vụ (trường hợp yêu cầu được nộp qua đại diện).
 
-<a id="dieu-108-khoan-5"></a>
 **5.** Hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ được xử lý như sau:
 
 a) Trường hợp hồ sơ hợp lệ, trong thời hạn 01 tháng kể từ ngày nhận được hồ sơ, Cục Sở hữu trí tuệ ra thông báo về việc duy trì, gia hạn hiệu lực văn bằng bảo hộ, ghi nhận gia hạn hiệu lực vào Bằng độc quyền kiểu dáng công nghiệp, Giấy chứng nhận đăng ký nhãn hiệu (nếu có yêu cầu), ghi nhận vào Sổ đăng ký quốc gia về sở hữu công nghiệp và công bố trên Công báo Sở hữu công nghiệp trong thời hạn 30 ngày kể từ ngày ra thông báo;
@@ -200,7 +186,6 @@ d1) Văn bằng bảo hộ đã bị chấm dứt hiệu lực hoặc hết th�
 
 d2) Văn bằng bảo hộ đã bị hủy bỏ hiệu lực tại thời điểm nộp hồ sơ hoặc trong quá trình xử lý hồ sơ.
 
-<a id="dieu-108-khoan-6"></a>
 **6.** Trường hợp người nộp đơn có văn bản rút hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ, trong thời hạn 01 tháng kể từ ngày nhận được văn bản, Cục Sở hữu trí tuệ xử lý rút hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ như sau:
 
 a) Trường hợp văn bản rút hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ hợp lệ, Cục Sở hữu trí tuệ ra thông báo chấp nhận rút hồ sơ và chấm dứt việc xử lý hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ. Hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ đã rút không thể được khôi phục.
@@ -209,7 +194,6 @@ b) Trường hợp văn bản rút hồ sơ duy trì, gia hạn hiệu lực vă
 
 Nếu kết thúc thời hạn đã ấn định mà người nộp đơn không khắc phục thiếu sót hoặc khắc phục thiếu sót nhưng không đạt yêu cầu, Cục Sở hữu trí tuệ thông báo từ chối rút hồ sơ duy trì, gia hạn hiệu lực văn bằng bảo hộ.
 
-<a id="dieu-108-khoan-7"></a>
 **7.** Sau khi thủ tục gia hạn hiệu lực đã hoàn tất, trường hợp chủ Bằng độc quyền kiểu dáng công nghiệp, Giấy chứng nhận đăng ký nhãn hiệu yêu cầu Cục Sở hữu trí tuệ ghi nhận quyết định gia hạn hiệu lực vào văn bằng bảo hộ thì phải thực hiện thủ tục sửa đổi thông tin trên văn bằng bảo hộ và nộp phí, lệ phí theo quy định.”
 
 
@@ -217,10 +201,8 @@ Nếu kết thúc thời hạn đã ấn định mà người nộp đơn không
 ### Điều 12. Sửa đổi, bổ sung Điều 110
 
 
-<a id="dieu-110"></a>
 ### Điều 110. Sửa đổi văn bằng bảo hộ
 
-<a id="dieu-110-khoan-1"></a>
 **1.** Chủ văn bằng bảo hộ, tổ chức, cá nhân thực hiện quyền đăng ký chỉ dẫn địa lý, tổ chức quản lý chỉ dẫn địa lý có quyền yêu cầu sửa đổi những thông tin sau đây trên văn bằng bảo hộ với điều kiện phải nộp phí thẩm định yêu cầu sửa đổi văn bằng bảo hộ, phí tra cứu (trong trường hợp sửa đổi do chuyển nhượng nhãn hiệu), lệ phí cấp giấy chứng nhận đăng ký nhãn hiệu (trong trường hợp sửa đổi do chuyển nhượng một phần danh mục hàng hóa, dịch vụ mang nhãn hiệu), phí đăng bạ và phí công bố quyết định ghi nhận sửa đổi văn bằng bảo hộ:
 
 a) Thay đổi về tên và địa chỉ của chủ văn bằng bảo hộ; tên, địa chỉ và quốc tịch của tác giả sáng chế, kiểu dáng công nghiệp, thiết kế bố trí;
@@ -229,7 +211,6 @@ b) Thay đổi chủ văn bằng bảo hộ (chuyển dịch quyền sở hữu 
 
 c) Sửa đổi bản mô tả chỉ dẫn địa lý, khu vực địa lý tương ứng với chỉ dẫn địa lý, quy chế sử dụng nhãn hiệu tập thể, quy chế sử dụng nhãn hiệu chứng nhận, chuyển nhượng nhãn hiệu tập thể, nhãn hiệu chứng nhận. Trường hợp này chủ văn bằng bảo hộ phải nộp thêm phí thẩm định để thẩm định lại đối tượng nêu trong đơn.
 
-<a id="dieu-110-khoan-2"></a>
 **2.** Chủ văn bằng bảo hộ có quyền yêu cầu thu hẹp phạm vi bảo hộ theo quy định tại khoản 3 Điều 97 của Luật Sở hữu trí tuệ với điều kiện phải nộp phí thẩm định yêu cầu sửa đổi văn bằng bảo hộ, phí thẩm định yêu cầu thu hẹp phạm vi bảo hộ (nếu có), phí đăng bạ và phí công bố quyết định sửa đổi văn bằng bảo hộ trong các trường hợp sau đây:
 
 a) Yêu cầu giảm bớt một hoặc một số điểm độc lập hoặc phụ thuộc thuộc yêu cầu bảo hộ ghi trong Bằng độc quyền sáng chế, Bằng độc quyền giải pháp hữu ích;
@@ -238,7 +219,6 @@ b) Yêu cầu loại bỏ một hoặc một số phương án kiểu dáng côn
 
 c) Yêu cầu giảm bớt một hoặc một số hàng hóa, dịch vụ hoặc nhóm hàng hóa, dịch vụ thuộc danh mục hàng hóa, dịch vụ ghi trong Giấy chứng nhận đăng ký nhãn hiệu hoặc loại bỏ các chi tiết nhỏ là yếu tố bị loại trừ (không bảo hộ riêng) nhưng không làm thay đổi khả năng phân biệt của nhãn hiệu ghi trong Giấy chứng nhận đăng ký nhãn hiệu.
 
-<a id="dieu-110-khoan-3"></a>
 **3.** Hồ sơ sửa đổi văn bằng bảo hộ quy định tại khoản 1 và 2 Điều này bao gồm các tài liệu sau đây:
 
 a) Tờ khai sửa đổi văn bằng bảo hộ theo Mẫu số 03 tại Phụ lục II của Thông tư này, trong đó nêu rõ yêu cầu sửa đổi. Một tờ khai sửa đổi có thể yêu cầu sửa đổi nhiều văn bằng bảo hộ (cho cùng loại đối tượng quyền sở hữu công nghiệp) nếu có cùng nội dung sửa đổi, cùng bên nhận chuyển nhượng, với điều kiện người yêu cầu phải nộp phí theo quy định đối với từng văn bằng bảo hộ;
@@ -267,7 +247,6 @@ g4) Tài liệu chứng minh quyền nộp đơn của bên nhận chuyển như
 
 h) Văn bản ủy quyền (trường hợp yêu cầu được nộp thông qua đại diện). Đối với trường hợp sửa đổi văn bằng bảo hộ theo quy định tại khoản 2 Điều này, phải có thông tin về việc ủy quyền yêu cầu thu hẹp phạm vi bảo hộ.
 
-<a id="dieu-110-khoan-4"></a>
 **4.** Hồ sơ sửa đổi văn bằng bảo hộ bị coi là không hợp lệ nếu thuộc một trong các trường hợp dưới đây:
 
 a) Hồ sơ không có đủ các tài liệu theo quy định tại khoản 3 Điều này hoặc tài liệu không hợp lệ. Đối với trường hợp sửa đổi văn bằng bảo hộ do chuyển
@@ -288,7 +267,6 @@ e) Có căn cứ để khẳng định rằng việc chuyển nhượng quyền 
 
 g) Hồ sơ yêu cầu thay đổi chủ văn bằng bảo hộ do chuyển nhượng quyền sở hữu công nghiệp trong đó việc chuyển nhượng được thực hiện theo nhiều hợp đồng khác nhau mà các hợp đồng này không có cùng bên nhận chuyển nhượng.
 
-<a id="dieu-110-khoan-5"></a>
 **5.** Hồ sơ sửa đổi văn bằng bảo hộ được xử lý như sau:
 
 a) Trường hợp hồ sơ hợp lệ, trong thời hạn 02 tháng kể từ ngày nhận hồ sơ hoặc kể từ ngày kết thúc thời hạn thẩm định lại quy định tại điểm d khoản này, Cục Sở hữu trí tuệ ra quyết định sửa đổi văn bằng bảo hộ, ghi nhận vào văn bằng bảo hộ, đăng bạ và công bố quyết định sửa đổi trên Công báo sở hữu công nghiệp trong thời hạn 30 ngày kể từ ngày ra quyết định. Trường hợp sửa đổi văn bằng bảo hộ do chuyển nhượng một phần danh mục hàng hóa, dịch vụ mang nhãn hiệu được bảo hộ thì cấp Giấy chứng nhận đăng ký nhãn hiệu cho bên được chuyển nhượng và xác định giới hạn danh mục hàng hóa, dịch vụ trong văn bằng bảo hộ gốc đối với phần chuyển nhượng đó;
@@ -303,7 +281,6 @@ d) Đối với các yêu cầu sửa đổi quy định tại điểm c khoản
 
 e) Cục Sở hữu trí tuệ tạm dừng xử lý yêu cầu sửa đổi văn bằng bảo hộ trong trường hợp nhận được văn bản của cơ quan có thẩm quyền đề nghị tạm dừng xử lý để thực hiện các quyết định, thủ tục liên quan theo quy định pháp luật hoặc văn bản về việc đối tượng quyền sở hữu công nghiệp theo văn bằng bảo hộ đang được sử dụng làm tài sản bảo đảm hoặc bản sao thông báo thụ lý vụ án của Tòa án hoặc bản sao thông báo của Trung tâm trọng tài (hoặc văn bản tương đương) về tranh chấp liên quan đến hợp đồng chuyển nhượng quyền sở hữu công nghiệp. Trong thời hạn 15 ngày làm việc kể từ ngày nhận được văn bản quy định tại điểm này, Cục Sở hữu trí tuệ ra thông báo về tạm dừng xử lý yêu cầu sửa đổi văn bằng bảo hộ và gửi cho các bên liên quan. Yêu cầu sửa đổi sẽ được tiếp tục xử lý khi Cục Sở hữu trí tuệ nhận được các tài liệu chứng minh quyết định, thủ tục liên quan đã chấm dứt.
 
-<a id="dieu-110-khoan-6"></a>
 **6.** Trường hợp người nộp đơn có văn bản yêu cầu rút hồ sơ sửa đổi văn bằng bảo hộ, trong thời hạn 01 tháng kể từ ngày nhận được văn bản, Cục Sở hữu trí tuệ xử lý yêu cầu rút hồ sơ như sau:
 
 a) Trường hợp yêu cầu rút hồ sơ sửa đổi hợp lệ, Cục Sở hữu trí tuệ ra thông báo chấp nhận rút yêu cầu và chấm dứt việc xử lý yêu cầu sửa đổi văn bằng bảo hộ. Yêu cầu sửa đổi văn bằng bảo hộ đã rút không thể được khôi phục.
@@ -314,7 +291,6 @@ Nếu kết thúc thời hạn đã ấn định mà người nộp đơn không
 
 c) Trường hợp một trong các bên ký kết hợp đồng chuyển nhượng quyền sở hữu công nghiệp muốn rút hồ sơ sửa đổi văn bằng bảo hộ, yêu cầu rút hồ sơ sửa đổi theo quy định tại khoản này chỉ được Cục Sở hữu trí tuệ xử lý nếu có ý kiến đồng thuận của bên còn lại về việc rút hồ sơ, trừ trường hợp rút hồ sơ do không thể khắc phục được các thiếu sót theo yêu cầu của Cục Sở hữu trí tuệ.
 
-<a id="dieu-110-khoan-7"></a>
 **7.** Trường hợp phát hiện có thiếu sót trong văn bằng bảo hộ, Cục Sở hữu trí tuệ tự mình hoặc theo yêu cầu của người phát hiện ra thiếu sót thực hiện việc sửa đổi thông tin thiếu sót và phát hành lại văn bằng bảo hộ hoặc ghi nhận nội dung sửa đổi vào văn bằng bảo hộ gốc.
 
 Đối với văn bằng bảo hộ dạng giấy, chủ văn bằng bảo hộ cần nộp bản gốc văn bằng bảo hộ có thiếu sót cho Cục Sở hữu trí tuệ để thu hồi và phát hành lại văn bằng bảo hộ với thông tin đã được sửa đổi hoặc ghi nhận nội dung sửa đổi vào văn bằng bảo hộ gốc. Trong thời hạn 02 tháng kể từ ngày Cục Sở hữu trí tuệ nhận được văn bằng bảo hộ gốc, Cục Sở hữu trí tuệ thực hiện sửa đổi thông tin thiếu sót và gửi kết quả cho chủ văn bằng bảo hộ. Chủ văn bằng bảo hộ phải nộp phí thẩm định yêu cầu sửa đổi văn bằng bảo hộ theo quy định tại khoản 1 Điều 97 của Luật Sở hữu trí tuệ, phí đăng bạ và phí công bố thông tin sửa đổi nếu thiếu sót do lỗi của chủ văn bằng bảo hộ, trừ trường hợp thiếu sót đó do lỗi của Cục Sở hữu trí tuệ.”.
@@ -330,22 +306,18 @@ c) Trường hợp một trong các bên ký kết hợp đồng chuyển như�
 ### Điều 14. Sửa đổi, bổ sung Điều 127
 
 
-<a id="dieu-127"></a>
 ### Điều 127. Công nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp
 
 Việc công nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp được thực hiện như sau:
 
-<a id="dieu-127-khoan-1"></a>
 **1.** Cơ sở đào tạo có nhu cầu công nhận đủ điều kiện tổ chức khóa đào tạo pháp luật về sở hữu công nghiệp theo quy định tại khoản 2 Điều 62 của Nghị định số 65/2023/NĐ-CP nộp hồ sơ yêu cầu công nhận cho Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương.
 
-<a id="dieu-127-khoan-2"></a>
 **2.** Hồ sơ yêu cầu công nhận theo quy định tại khoản 1 Điều này gồm các tài liệu sau đây:
 
 a) Văn bản yêu cầu công nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp làm theo Mẫu số 01 tại Phụ lục III của Thông tư này;
 
 b) Các tài liệu chứng minh tổ chức đáp ứng tiêu chí, điều kiện công nhận (Điều kiện về cơ sở vật chất, trang thiết bị; thông tin về viên chức trong biên chế đã tham gia giảng dạy ở trình độ đại học về sở hữu trí tuệ từ 05 năm trở lên; danh sách thông tin giảng viên tham gia chương trình đào tạo; bộ tài liệu chuẩn được phê duyệt để sử dụng, phù hợp với các nội dung được quy định trong cấu trúc Chương trình đào tạo pháp luật về sở hữu công nghiệp).
 
-<a id="dieu-127-khoan-3"></a>
 **3.** Hồ sơ yêu cầu công nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp
 
 được Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương xử lý trong thời hạn 15 ngày làm việc kể từ ngày tiếp nhận theo trình tự sau đây:
@@ -356,7 +328,6 @@ b) Trường hợp hồ sơ không hợp lệ, ra thông báo bổ sung, hoàn t
 
 c) Trường hợp người nộp hồ sơ không sửa chữa thiếu sót hoặc sửa chữa thiếu sót không đạt yêu cầu, trong thời hạn 15 ngày làm việc kể từ ngày kết thúc thời hạn nêu tại điểm b khoản này, ban hành quyết định từ chối công nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp, trong đó nêu rõ lý do từ chối.
 
-<a id="dieu-127-khoan-4"></a>
 **4.** Danh sách cơ sở đào tạo được công nhận theo quy định tại Điều này được đăng tải, cập nhật trên Cổng thông tin điện tử của Cục Sở hữu trí tuệ.”.
 
 
@@ -426,3 +397,17 @@ __TỔ CHỨC THỰC HIỆN__
 
 <a id="dieu-18-khoan-3"></a>
 **3.** Trong quá trình thực hiện Thông tư này, nếu có vướng mắc phát sinh, các tổ chức, cá nhân phản ánh kịp thời về Bộ Khoa học và Công nghệ để xem xét, hướng dẫn./.
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./templates/`](./templates/), [`./tables/`](./tables/):
+
+- 📄 **[Phụ lục I - Mẫu số 01: Mời thương thảo hợp đồng đặt hàng cung cấp dịch vụ viễn thông phổ cập](./templates/phu_luc_i/mau_01_moi_thuong_thao_hop_dong_dat_hang_cung_cap.md)**
+- 📄 **[Phụ lục I - Mẫu số 02: Mời thương thảo hợp đồng đặt hàng hỗ trợ sử dụng dịch vụ viễn thông công ích](./templates/phu_luc_i/mau_02_moi_thuong_thao_hop_dong_dat_hang_ho_tro.md)**
+- 📄 **[Phụ lục II - Mẫu số 01: Tờ khai duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp](./templates/phu_luc_ii/mau_01_to_khai_duy_tri_gia_han_hieu_luc_van_bang.md)**
+- 📄 **[Phụ lục II - Mẫu số 02: Tờ khai sửa đổi văn bằng bảo hộ đối tượng sở hữu công nghiệp](./templates/phu_luc_ii/mau_02_to_khai_sua_doi_van_bang_bao_ho_doi_tuong.md)**
+- 📄 **[Phụ lục II - Mẫu số 03: Yêu cầu công nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp](./templates/phu_luc_ii/mau_03_yeu_cau_cong_nhan_co_so_dao_tao_phap_luat.md)**
+- 📄 **[Phụ lục II - Mẫu số 04: Giấy chứng nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp](./templates/phu_luc_ii/mau_04_giay_chung_nhan_co_so_dao_tao_phap_luat_ve.md)**

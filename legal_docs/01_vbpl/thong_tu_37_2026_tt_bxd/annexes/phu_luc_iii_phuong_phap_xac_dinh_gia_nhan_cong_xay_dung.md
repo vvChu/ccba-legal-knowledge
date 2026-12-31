@@ -225,9 +225,6 @@ Ví dụ chuyển đổi nhân công cho Nhóm lái xe:
 | --- | --- | --- | --- | --- |
 | TT | Loại máy và thiết bị | Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026 | Đơn giá nhân công theo công bố của địa phương (đồng/ngày công) | Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công) |
 | TT | Loại máy và thiết bị | Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026 | Đơn giá nhân công theo công bố của địa phương (đồng/ngày công) | Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công) |
-| TT | Loại máy và thiết bị | Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026 | Đơn giá nhân công theo công bố của địa phương (đồng/ngày công) | Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công) |
-| TT | Loại máy và thiết bị | Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026 | Đơn giá nhân công theo công bố của địa phương (đồng/ngày công) | Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công) |
-| TT | Loại máy và thiết bị | Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026 | Đơn giá nhân công theo công bố của địa phương (đồng/ngày công) | Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công) |
 | 1 | Cần trục ô tô - sức nâng 16 t | 1x1/4+1x3/4 lái xe | 250.000 + 350.000 = 600.000 | 303.750 |
 | 2 | Xe nâng - chiều cao nâng 18 m | 1x1/4+1x3/4 lái xe | 250.000 + 350.000 = 600.000 | 303.750 |
 | 2 | Xe nâng - chiều cao nâng 18 m | 1x1/4+1x3/4 lái xe | 250.000 + 350.000 = 600.000 | 303.750 |
@@ -332,8 +329,9 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 |  | .. |  |  |
 |  | Giá nhân công xây dựng bình quân nhóm (đ/ngày công) |  |  |
 
-| Đơn vị khảo sát | Đại diện nhà thầu | Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng |
+| Cột 1 | Cột 2 | Cột 3 |
 | --- | --- | --- |
+| Đơn vị khảo sát | Đại diện nhà thầu | Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng |
 
 **BẢNG 3.3**
 
@@ -353,8 +351,9 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 | .. | ... | ... |  |  |  |  |
 |  | Giá nhân công xây dựng bình quân nhóm (đ/ngc) | Giá nhân công xây dựng bình quân nhóm (đ/ngc) | Giá nhân công xây dựng bình quân nhóm (đ/ngc) | Giá nhân công xây dựng bình quân nhóm (đ/ngc) |  |  |
 
-| Đơn vị khảo sát | Chủ đầu tư | Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng |
+| Cột 1 | Cột 2 | Cột 3 |
 | --- | --- | --- |
+| Đơn vị khảo sát | Chủ đầu tư | Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng |
 
 **BẢNG 3.4**
 
@@ -373,8 +372,9 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 | ... |  |  |  |
 |  | Giá nhân công xây dựng bình quân (đ/ngc) | GiXD |  |
 
-| Đơn vị khảo sát | Chuyên gia | Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng |
+| Cột 1 | Cột 2 | Cột 3 |
 | --- | --- | --- |
+| Đơn vị khảo sát | Chuyên gia | Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng |
 
 **BẢNG 3.5**
 
@@ -390,8 +390,9 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 | 2 | Nhóm 2: |  |  |  |  |  |  |  |  |  |  |  |  |
 | ... | ... |  |  |  |  |  |  |  |  |  |  |  |  |
 
-| ĐƠN VỊ KHẢO SÁT | ĐẠI DIỆN CƠ QUAN ĐƯỢC PHÂN CÔNG THỰC HIỆN NHIỆM VỤ XÂY DỰNG |
+| Cột 1 | Cột 2 |
 | --- | --- |
+| ĐƠN VỊ KHẢO SÁT | ĐẠI DIỆN CƠ QUAN ĐƯỢC PHÂN CÔNG THỰC HIỆN NHIỆM VỤ XÂY DỰNG |
 
 **BẢNG 3.6**
 
@@ -412,8 +413,9 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 | **....** | **....** |  |  |
 | ... | ... | ... | ... |
 
-| Đơn vị khảo sát | Đại diện doanh nghiệp được khảo sát | Đại diện đơn vị Tổ chức khảo sát |
+| Cột 1 | Cột 2 | Cột 3 |
 | --- | --- | --- |
+| Đơn vị khảo sát | Đại diện doanh nghiệp được khảo sát | Đại diện đơn vị Tổ chức khảo sát |
 
 **BẢNG 3.7**
 
@@ -427,5 +429,6 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 | 2 | ... | ... | ... | ... |
 |  | Giá nhân công xây dựng bình quân (đ/ngc) |  |  |  |
 
-| Đơn vị khảo sát | Đại diện đơn vị Tổ chức khảo sát |
+| Cột 1 | Cột 2 |
 | --- | --- |
+| Đơn vị khảo sát | Đại diện đơn vị Tổ chức khảo sát |

@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục I",
       "title_source": "caption",
-      "rows_count": 3,
+      "rows_count": 2,
       "columns_count": 2,
       "headers": [
         "Mẫu số",
@@ -34,7 +34,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục IV — MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ",
       "title_source": "caption",
-      "rows_count": 33,
+      "rows_count": 32,
       "columns_count": 4,
       "headers": [
         "Mã định danh LAS-XD",
@@ -58,7 +58,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 03 (PHỤ LỤC VII)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -84,7 +84,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 04 (PHỤ LỤC VII)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -110,8 +110,8 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 05 (PHỤ LỤC VII)",
       "title_source": "section_context",
-      "rows_count": 2,
-      "columns_count": 8,
+      "rows_count": 1,
+      "columns_count": 7,
       "headers": [
         "STT",
         "Lĩnh vực hoạt động xây dựng",
@@ -119,8 +119,7 @@
         "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II",
         "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
         "Ghi chú — Hạng III",
-        "Ghi chú",
-        "col_8"
+        "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
@@ -138,7 +137,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 06 (PHỤ LỤC VII)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -164,8 +163,8 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 07 (PHỤ LỤC VII)",
       "title_source": "section_context",
-      "rows_count": 2,
-      "columns_count": 8,
+      "rows_count": 1,
+      "columns_count": 7,
       "headers": [
         "STT",
         "Lĩnh vực hoạt động xây dựng",
@@ -173,7 +172,6 @@
         "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II",
         "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
         "Phạm vi hoạt động xây dựng của chứng chỉ năng lực",
-        "Ghi chú",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_07.csv",
@@ -192,7 +190,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 08 (PHỤ LỤC VII)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -218,7 +216,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 09 (PHỤ LỤC VII)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 6,
       "headers": [
         "STT",

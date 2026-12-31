@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 01 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 14,
+      "rows_count": 13,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -25,8 +25,8 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 5,
+      "pdf_page_end": 7,
       "referenced_by_clauses": []
     },
     {
@@ -37,7 +37,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 02 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -50,8 +50,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
       "referenced_by_clauses": []
     },
     {
@@ -62,7 +62,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 03 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -75,8 +75,8 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 8,
+      "pdf_page_end": 9,
       "referenced_by_clauses": []
     },
     {
@@ -87,37 +87,32 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 04 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 19,
-      "columns_count": 21,
+      "rows_count": 17,
+      "columns_count": 16,
       "headers": [
         "Số TT",
         "Nội dung",
         "Số liệu của chủ đầu tư — Số vốn được giao",
-        "Số liệu của chủ đầu tư — Số vốn đã giải ngân",
-        "Số liệu của chủ đầu tư — Số vốn đã giải ngân",
-        "Số liệu của chủ đầu tư — Số vốn đã giải ngân",
+        "Số liệu của chủ đầu tư — Số vốn đã giải ngân — Tổng số",
+        "Số liệu của chủ đầu tư — Số vốn đã giải ngân — Thanh toán khối lượng hoàn thành",
+        "Số liệu của chủ đầu tư — Số vốn đã giải ngân — Tạm ứng",
+        "Số liệu của cơ quan thanh toán — Số vốn được giao — Tạm ứng",
         "Số liệu của cơ quan thanh toán — Số vốn được giao",
-        "Số liệu của cơ quan thanh toán — Số vốn được giao",
         "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân",
-        "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân",
-        "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân",
-        "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân",
-        "Chênh lệch",
+        "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tổng Số",
+        "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Thanh toán khối lượng hoàn thành",
+        "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng",
+        "Chênh lệch — Tạm ứng",
         "Chênh lệch",
         "Ghi chú",
-        "Ghi chú",
-        "col_17",
-        "col_18",
-        "col_19",
-        "col_20",
-        "col_21"
+        "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 10,
+      "pdf_page_end": 11,
       "referenced_by_clauses": []
     },
     {
@@ -128,7 +123,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 05 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 20,
+      "rows_count": 19,
       "columns_count": 6,
       "headers": [
         "Số TT",
@@ -142,8 +137,8 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
       "referenced_by_clauses": []
     },
     {
@@ -154,7 +149,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 06 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 8,
       "headers": [
         "Số TT",
@@ -170,8 +165,8 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 13,
+      "pdf_page_end": 14,
       "referenced_by_clauses": []
     },
     {
@@ -182,8 +177,8 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 07 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 9,
-      "columns_count": 8,
+      "rows_count": 8,
+      "columns_count": 7,
       "headers": [
         "Số TT",
         "Danh mục",
@@ -191,15 +186,14 @@
         "Số lượng",
         "Giá đơn vị (đồng)",
         "Giá trị còn lại (đồng)",
-        "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)",
-        "col_8"
+        "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)"
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
       "referenced_by_clauses": []
     },
     {
@@ -210,7 +204,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 08 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 8,
       "headers": [
         "Số TT",
@@ -226,8 +220,8 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 15,
+      "pdf_page_end": 18,
       "referenced_by_clauses": []
     },
     {
@@ -238,7 +232,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 09 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 16,
+      "rows_count": 15,
       "columns_count": 4,
       "headers": [
         "Số TT",
@@ -250,8 +244,8 @@
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 16,
+      "pdf_page_end": 17,
       "referenced_by_clauses": []
     },
     {
@@ -262,7 +256,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 10 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 14,
+      "rows_count": 13,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -275,8 +269,8 @@
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 5,
+      "pdf_page_end": 7,
       "referenced_by_clauses": []
     },
     {
@@ -287,7 +281,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 11 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -300,8 +294,8 @@
       "json_path": "tables/json/bang_11.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
       "referenced_by_clauses": []
     },
     {
@@ -312,7 +306,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 12 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 11,
+      "rows_count": 10,
       "columns_count": 10,
       "headers": [
         "Số TT",
@@ -330,8 +324,8 @@
       "json_path": "tables/json/bang_12.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 21,
+      "pdf_page_end": 24,
       "referenced_by_clauses": []
     },
     {
@@ -342,7 +336,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 13 (Điều 2. Kết quả đầu tư)",
       "title_source": "section_context",
-      "rows_count": 9,
+      "rows_count": 8,
       "columns_count": 4,
       "headers": [
         "Số TT",
@@ -354,8 +348,8 @@
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 23,
+      "pdf_page_end": 23,
       "referenced_by_clauses": []
     },
     {
@@ -366,7 +360,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 14 (Điều 2. Kết quả đầu tư)",
       "title_source": "section_context",
-      "rows_count": 15,
+      "rows_count": 14,
       "columns_count": 4,
       "headers": [
         "Số TT",
@@ -378,8 +372,8 @@
       "json_path": "tables/json/bang_14.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 23,
+      "pdf_page_end": 25,
       "referenced_by_clauses": []
     },
     {
@@ -390,7 +384,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 15 (Điều 3. Trách nhiệm của chủ đầu tư và các đơn vị liên quan)",
       "title_source": "section_context",
-      "rows_count": 14,
+      "rows_count": 13,
       "columns_count": 4,
       "headers": [
         "Số TT",
@@ -402,8 +396,8 @@
       "json_path": "tables/json/bang_15.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 5,
+      "pdf_page_end": 7,
       "referenced_by_clauses": []
     },
     {
@@ -414,41 +408,41 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 16 (Điều 4: Trách nhiệm thi hành)",
       "title_source": "section_context",
-      "rows_count": 28,
+      "rows_count": 26,
       "columns_count": 32,
       "headers": [
         "Số TT",
         "Nội dung",
         "Tổng số dự án",
         "Trong thời gian quyết toán theo quy định — Số dự án",
-        "Trong thời gian quyết toán theo quy định — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án",
-        "Trong thời gian quyết toán theo quy định — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án",
-        "Trong thời gian quyết toán theo quy định — Giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
+        "Trong thời gian quyết toán theo quy định — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án — Tổng số",
+        "Trong thời gian quyết toán theo quy định — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án — Trong đó: ngân sách trung ương",
+        "Trong thời gian quyết toán theo quy định — Giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Trong đó: ngân sách trung ương",
         "Trong thời gian quyết toán theo quy định — Giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
         "Trong thời gian quyết toán theo quy định — Giá trị quyết toán được duyệt (nếu có)",
         "Trong thời gian quyết toán theo quy định — Giá trị quyết toán được duyệt (nếu có)",
         "Trong thời gian quyết toán theo quy định — Vốn đã giải ngân",
         "Trong thời gian quyết toán theo quy định — Vốn đã giải ngân",
         "Trong thời gian quyết toán theo quy định — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
-        "Trong thời gian quyết toán theo quy định — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
-        "Trong thời gian quyết toán theo quy định — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
-        "Trong thời gian quyết toán theo quy định — Số dự án",
+        "Trong thời gian quyết toán theo quy định — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Tổng số",
+        "Trong thời gian quyết toán theo quy định — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Trong đó: ngân sách trung ương",
+        "Trong thời gian quyết toán theo quy định — Số dự án — Trong đó: ngân sách trung ương",
+        "Vi phạm quy định về thời gian quyết toán — Số dự án — Trong đó: ngân sách trung ương",
         "Vi phạm quy định về thời gian quyết toán — Số dự án",
-        "Vi phạm quy định về thời gian quyết toán — Số dự án",
         "Vi phạm quy định về thời gian quyết toán — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án",
-        "Vi phạm quy định về thời gian quyết toán — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án",
-        "Vi phạm quy định về thời gian quyết toán — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án",
-        "Vi phạm quy định về thời gian quyết toán — Giá trị chủ đầu tư đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
+        "Vi phạm quy định về thời gian quyết toán — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án — Tổng số",
+        "Vi phạm quy định về thời gian quyết toán — Tổng mức đầu tư được duyệt hoặc điều chỉnh lần cuối của dự án — Trong đó: ngân sách trung ương",
+        "Vi phạm quy định về thời gian quyết toán — Giá trị chủ đầu tư đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Trong đó: ngân sách trung ương",
         "Vi phạm quy định về thời gian quyết toán — Giá trị chủ đầu tư đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
         "Vi phạm quy định về thời gian quyết toán — Giá trị quyết toán được duyệt (nếu có)",
         "Vi phạm quy định về thời gian quyết toán — Giá trị quyết toán được duyệt (nếu có)",
         "Vi phạm quy định về thời gian quyết toán — Vốn đã giải ngân",
         "Vi phạm quy định về thời gian quyết toán — Vốn đã giải ngân",
         "Vi phạm quy định về thời gian quyết toán — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
-        "Vi phạm quy định về thời gian quyết toán — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
-        "Vi phạm quy định về thời gian quyết toán — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
-        "Vi phạm quy định về thời gian quyết toán",
-        "col_32"
+        "Vi phạm quy định về thời gian quyết toán — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Tổng số",
+        "Vi phạm quy định về thời gian quyết toán — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Trong đó: ngân sách trung ương",
+        "Vi phạm quy định về thời gian quyết toán — Trong đó: ngân sách trung ương",
+        "Trong đó: ngân sách trung ương"
       ],
       "csv_path": "tables/csv/bang_16.csv",
       "json_path": "tables/json/bang_16.json",
@@ -460,8 +454,8 @@
         "- Cột 10 và cột 18: Chỉ báo cáo vốn đầu tư công còn lại chưa được bố trí.",
         "- Các bộ, cơ quan trung ương, tập đoàn, tổng công ty nhà nước, Ủy ban nhân dân cấp tỉnh gửi báo cáo tình hình quyết toán dự án sử dụng vốn đầu tư công hoàn thành và dừng thực hiện trong năm do đơn vị mình quản lý đến Bộ Tài chính."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 28,
+      "pdf_page_end": 31,
       "referenced_by_clauses": []
     },
     {
@@ -472,7 +466,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 17 (Điều 4: Trách nhiệm thi hành)",
       "title_source": "section_context",
-      "rows_count": 16,
+      "rows_count": 15,
       "columns_count": 4,
       "headers": [
         "Số TT",
@@ -484,8 +478,8 @@
       "json_path": "tables/json/bang_17.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 30,
+      "pdf_page_end": 31,
       "referenced_by_clauses": []
     },
     {
@@ -499,15 +493,15 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "...., ngày ....tháng.... năm.....\nBÊN NHẬN HỒ SƠ\n(Ký, ghi đầy đủ họ tên)",
-        "....., ngày ....tháng.... năm....\nBÊN GIAO HỒ SƠ\n(Ký, ghi đầy đủ họ tên)"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_18.csv",
       "json_path": "tables/json/bang_18.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 31,
+      "pdf_page_end": 31,
       "referenced_by_clauses": []
     }
   ]

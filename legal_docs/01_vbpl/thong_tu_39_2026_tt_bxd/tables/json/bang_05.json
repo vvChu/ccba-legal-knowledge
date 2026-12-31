@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "05",
+  "part_id": null,
   "title": "Bảng 05 (PHỤ LỤC III)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 19,
+  "unit": null,
+  "rows_count": 18,
   "columns_count": 3,
   "headers": [
     "STT",
     "Loại dự án đầu tư xây dựng/công trình xây dựng",
     "Chỉ tiêu, thông số chính"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "I",
       "Loại dự án đầu tư xây dựng/công trình xây dựng": "DỰ ÁN ĐẦU TƯ XÂY DỰNG CÔNG TRÌNH DÂN DỤNG",

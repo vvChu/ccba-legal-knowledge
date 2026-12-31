@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_02_2024_tt_bkhdt",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_1_chuong_trinh_khung_dao_tao_boi_duong",
+      "code": "Phụ lục 1",
+      "title": "CHƯƠNG TRÌNH KHUNG ĐÀO TẠO, BỒI DƯỠNG NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_1_chuong_trinh_khung_dao_tao_boi_duong.md",
+      "sha256": "f1a2c81a2344c7b30819193b8ed68e5f528d020c3245b81abcf3b3dd0e22e211",
+      "clauses_count": 1,
+      "pdf_page_start": 26,
+      "pdf_page_end": 42,
+      "referenced_by_clauses": [
+        "dieu-6-khoan-1",
+        "phu-luc-1"
+      ]
+    }
+  ]
+}

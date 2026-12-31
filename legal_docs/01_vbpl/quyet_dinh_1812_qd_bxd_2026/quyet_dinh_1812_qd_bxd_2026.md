@@ -26,7 +26,6 @@ pdf_anchor:
   pdf_origin: born_digital_signed_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1. __Ban hành kèm theo Quyết định này Từ điển dữ liệu Cơ sở dữ liệu quốc gia về hoạt động xây dựng và năng lực hành nghề hoạt động xây dựng (Phiên bản 1.0).
 

@@ -24,7 +24,6 @@ pdf_anchor:
   pdf_origin: born_digital_vector_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1. Phạm vi điều chỉnh
 

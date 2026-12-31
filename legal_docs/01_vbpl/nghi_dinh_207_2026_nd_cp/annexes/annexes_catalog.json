@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_207_2026_nd_cp",
+  "total_annexes": 5,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung",
+      "code": "Phụ lục I",
+      "title": "PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung.md",
+      "sha256": "1207f541ef58978fb85c0f25ca9ee8235965a0647ef94992096b44d5267aa1cf",
+      "clauses_count": 1,
+      "pdf_page_start": 62,
+      "pdf_page_end": 71,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-1",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_bien_phap_bao_dam_an_toan_trong_thi_cong",
+      "code": "Phụ lục III",
+      "title": "BIỆN PHÁP BẢO ĐẢM AN TOÀN TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_bien_phap_bao_dam_an_toan_trong_thi_cong.md",
+      "sha256": "67d8d3dc6a2828554084ac1d5e94091cdc9b6dc7b19e1aad51a8703bd5847b7a",
+      "clauses_count": 1,
+      "pdf_page_start": 71,
+      "pdf_page_end": 80,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-18",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_vii_danh_muc_ho_so_hoan_thanh_cong_trinh",
+      "code": "Phụ lục VII",
+      "title": "DANH MỤC HỒ SƠ HOÀN THÀNH CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_vii_danh_muc_ho_so_hoan_thanh_cong_trinh.md",
+      "sha256": "eb448bcd8448a567dfbbd14f49be930078cb96fac2e938e4471a073bf2877813",
+      "clauses_count": 1,
+      "pdf_page_start": 80,
+      "pdf_page_end": 85,
+      "referenced_by_clauses": [
+        "dieu-11-khoan-1",
+        "dieu-28-khoan-1",
+        "phu-luc-vii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ix_danh_muc_cong_trinh_quy_mo_lon_ky_thuat",
+      "code": "Phụ lục IX",
+      "title": "DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ix_danh_muc_cong_trinh_quy_mo_lon_ky_thuat.md",
+      "sha256": "1dc7222987febbcf01469e72ca3869fb8cdeb4bb1592924a88eb7a8de972d148",
+      "clauses_count": 1,
+      "pdf_page_start": 85,
+      "pdf_page_end": 85,
+      "referenced_by_clauses": [
+        "dieu-25-khoan-1",
+        "phu-luc-ix"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_x_danh_muc_ho_so_phuc_vu_quan_ly_su_dung",
+      "code": "Phụ lục X",
+      "title": "DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_x_danh_muc_ho_so_phuc_vu_quan_ly_su_dung.md",
+      "sha256": "3d15711d9b1365de5ea06e7c3a52682d12003a1d6b4232493f187f2d6a6b69b4",
+      "clauses_count": 1,
+      "pdf_page_start": 85,
+      "pdf_page_end": 89,
+      "referenced_by_clauses": [
+        "dieu-30-khoan-5",
+        "dieu-31-khoan-3",
+        "phu-luc-x"
+      ]
+    }
+  ]
+}

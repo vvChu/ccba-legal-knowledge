@@ -1,16 +1,25 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03 (Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 3,
   "headers": [
-    "11.",
-    "Quy hoạch đô thị và nông thôn",
-    "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15"
+    "Mã / STT",
+    "Nội dung",
+    "Ghi chú / Tham chiếu"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Mã / STT": "11.",
+      "Nội dung": "Quy hoạch đô thị và nông thôn",
+      "Ghi chú / Tham chiếu": "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15"
+    }
+  ],
   "footnotes": []
 }

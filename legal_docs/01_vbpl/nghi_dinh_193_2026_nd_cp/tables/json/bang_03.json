@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03 (Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 4,
+  "unit": null,
+  "rows_count": 3,
   "columns_count": 5,
   "headers": [
     "Dự án",
@@ -13,7 +16,7 @@
     "Nhóm B",
     "Nhóm C"
   ],
-  "records": [
+  "rows": [
     {
       "Dự án": "Thời gian chủ đầu tư lập hồ sơ quyết toán trình phê duyệt",
       "Quan trọng quốc gia": "09 tháng",

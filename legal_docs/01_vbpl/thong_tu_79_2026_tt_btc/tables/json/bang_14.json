@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_14",
   "table_number": "14",
+  "part_id": null,
   "title": "Bảng 14 (Điều 1: Duyệt quyết toán thu, chi năm....)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 21,
+  "unit": null,
+  "rows_count": 20,
   "columns_count": 8,
   "headers": [
     "Số TT",
@@ -16,7 +19,7 @@
     "Quyết toán được duyệt — Dự án được giao quản lý",
     "Quyết toán được duyệt — Nguồn hợp pháp khác của đơn vị"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Nội dung": "2",

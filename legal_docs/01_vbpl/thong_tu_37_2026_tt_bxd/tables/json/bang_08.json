@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
   "table_number": "08",
+  "part_id": null,
   "title": "Bảng 08 (PHỤ LỤC III)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 7,
+  "unit": null,
+  "rows_count": 6,
   "columns_count": 5,
   "headers": [
     "TT",
@@ -13,7 +16,7 @@
     "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)",
     "Giá nhân công quy đổi sang Nhóm 1 (đồng/ngày công)"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "1",
       "Tên công tác xây dựng": "Chặt cây ở địa hình bằng phẳng",

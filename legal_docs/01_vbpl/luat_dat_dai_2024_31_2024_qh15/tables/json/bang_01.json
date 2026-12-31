@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01 (Điều 243. Sửa đổi, bổ sung một số điều của Luật Quy hoạch số 21/2017/QH14 đã được sửa đổi, bổ sung một số điều theo Luật)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 2,
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 3,
   "headers": [
     "STT",
     "TÊN QUY HOẠCH",
     "VĂN BẢN QUY ĐỊNH"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1a.",
       "TÊN QUY HOẠCH": "Quy hoạch sử dụng đất cấp tỉnh",

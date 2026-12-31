@@ -19,9 +19,9 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Ban hành kèm theo Quyết định này Từ điển dữ liệu Cơ sở dữ liệu quốc gia về hoạt động xây dựng và…](./quyet_dinh_1812_qd_bxd_2026.md#dieu-1) `[L30–L31]` *(tr. 2)*
-- [Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.](./quyet_dinh_1812_qd_bxd_2026.md#dieu-2) `[L34–L35]` *(tr. 2)*
-- [Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xây dựng, Giám đốc Tr…](./quyet_dinh_1812_qd_bxd_2026.md#dieu-3) `[L38–L245]` *(tr. 2)*
+- [Điều 1. Ban hành kèm theo Quyết định này Từ điển dữ liệu Cơ sở dữ liệu quốc gia về hoạt động xây dựng và…](./quyet_dinh_1812_qd_bxd_2026.md#dieu-1) `[L29–L30]` *(tr. 2)*
+- [Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.](./quyet_dinh_1812_qd_bxd_2026.md#dieu-2) `[L33–L34]` *(tr. 2)*
+- [Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xây dựng, Giám đốc Tr…](./quyet_dinh_1812_qd_bxd_2026.md#dieu-3) `[L37–L244]` *(tr. 2)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 

@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_5",
   "table_number": "3.5",
+  "part_id": null,
   "title": "Bảng 3.5: ĐỊNH MỨC CHI PHÍ MỘT SỐ CÔNG VIỆC KHÔNG XÁC ĐỊNH ĐƯỢC KHỐI LƯỢNG TỪ THIẾT KẾ",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 10,
+  "unit": null,
+  "rows_count": 9,
   "columns_count": 3,
   "headers": [
     "STT",
     "Loại công trình",
     "Tỷ lệ (%)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "[1]",
       "Loại công trình": "[2]",

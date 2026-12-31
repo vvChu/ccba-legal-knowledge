@@ -1,15 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02 (Điều 59. Quy định chuyển tiếp)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "",
-    "CHỦ TỊCH QUỐC HỘI\n(Đã ký)\nTrần Thanh Mẫn"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "",
+      "Cột 2": "CHỦ TỊCH QUỐC HỘI\n(Đã ký)\nTrần Thanh Mẫn"
+    }
+  ],
   "footnotes": []
 }

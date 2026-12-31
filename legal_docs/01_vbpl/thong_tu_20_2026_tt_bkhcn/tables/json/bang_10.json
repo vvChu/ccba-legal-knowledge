@@ -1,13 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
+  "table_number": "10",
+  "part_id": null,
   "title": "Bảng 10",
-  "rows_count": 19,
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 18,
   "columns_count": 2,
   "headers": [
     "(VII) DANH MỤC CÁC TÀI LIỆU CÓ TRONG ĐƠN",
     "KIỂM TRA DANH MỤC"
   ],
-  "records": [
+  "rows": [
     {
       "(VII) DANH MỤC CÁC TÀI LIỆU CÓ TRONG ĐƠN": "[ ] Tờ khai, gồm …….trang",
       "KIỂM TRA DANH MỤC": "[ ]"

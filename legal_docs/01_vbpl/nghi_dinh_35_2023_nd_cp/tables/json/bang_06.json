@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
   "table_number": "06",
+  "part_id": null,
   "title": "Bảng 06 (PHỤ LỤC VII)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 2,
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,7 +17,7 @@
     "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "3.5",
       "Lĩnh vực hoạt động xây dựng": "Thiết kế, thẩm tra thiết kế xây dựng công trình công nghiệp năng lượng (không bao gồm các nội dung về công nghệ thuộc chuyên ngành điện), gồm:\n3.5.1. Nhiệt điện, điện địa nhiệt\n3.5.2. Điện hạt nhân\n3.5.3. Thủy điện\n3.5.4. Điện gió, điện mặt trời, điện thủy triều\n3.5.5. Điện sinh khối, điện rác, điện khí biogas\n3.5.6. Đường dây và trạm biến áp",

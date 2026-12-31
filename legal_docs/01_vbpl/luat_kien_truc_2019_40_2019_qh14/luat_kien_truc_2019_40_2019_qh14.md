@@ -47,17 +47,23 @@ Luật này áp dụng đối với cơ quan, tổ chức, cá nhân trong hoạ
 
 Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
-1.* Kiến trúc *là nghệ thuật và khoa học, kỹ thuật về tổ chức không gian, tạo lập môi trường sống bền vững đáp ứng nhu cầu của con người và xã hội. 
+<a id="dieu-3-khoan-1"></a>
+**1.** Kiến trúc *là nghệ thuật và khoa học, kỹ thuật về tổ chức không gian, tạo lập môi trường sống bền vững đáp ứng nhu cầu của con người và xã hội.
 
-2.* Hoạt động kiến trúc *gồm quản lý kiến trúc và hành nghề kiến trúc.
+<a id="dieu-3-khoan-2"></a>
+**2.** Hoạt động kiến trúc *gồm quản lý kiến trúc và hành nghề kiến trúc.
 
-3.* Thiết kế kiến trúc *là việc lập phương án kiến trúc, thể hiện ý tưởng kiến trúc, giải pháp kỹ thuật về kiến trúc trong hồ sơ thiết kế quy hoạch, xây dựng, thiết kế nội thất, ngoại thất và kiến trúc cảnh quan. 
+<a id="dieu-3-khoan-3"></a>
+**3.** Thiết kế kiến trúc *là việc lập phương án kiến trúc, thể hiện ý tưởng kiến trúc, giải pháp kỹ thuật về kiến trúc trong hồ sơ thiết kế quy hoạch, xây dựng, thiết kế nội thất, ngoại thất và kiến trúc cảnh quan.
 
-4.* Công trình kiến trúc* là một hoặc tổ hợp công trình, hạng mục công trình được xây dựng theo ý tưởng kiến trúc hoặc thiết kế kiến trúc. 
+<a id="dieu-3-khoan-4"></a>
+**4.** Công trình kiến trúc* là một hoặc tổ hợp công trình, hạng mục công trình được xây dựng theo ý tưởng kiến trúc hoặc thiết kế kiến trúc.
 
-5.* Công trình kiến trúc có giá trị* là công trình kiến trúc tiêu biểu, có giá trị về kiến trúc, lịch sử, văn hóa, nghệ thuật được cấp có thẩm quyền phê duyệt.
+<a id="dieu-3-khoan-5"></a>
+**5.** Công trình kiến trúc có giá trị* là công trình kiến trúc tiêu biểu, có giá trị về kiến trúc, lịch sử, văn hóa, nghệ thuật được cấp có thẩm quyền phê duyệt.
 
-6.* Hành nghề kiến trúc* là hoạt động nghề nghiệp của tổ chức, cá nhân cung cấp dịch vụ kiến trúc.
+<a id="dieu-3-khoan-6"></a>
+**6.** Hành nghề kiến trúc* là hoạt động nghề nghiệp của tổ chức, cá nhân cung cấp dịch vụ kiến trúc.
 
 
 <a id="dieu-4"></a>
@@ -258,7 +264,8 @@ c) Đối với khu vực thường xảy ra thiên tai, khuyến khích áp d�
 <a id="dieu-13"></a>
 ### Điều 13. Quản lý công trình kiến trúc có giá trị
 
-1.__ __Công trình kiến trúc có giá trị đã được xếp hạng di tích lịch sử - văn hóa được quản lý theo quy định của pháp luật về di sản văn hóa. 
+<a id="dieu-13-khoan-1"></a>
+**1.** __Công trình kiến trúc có giá trị đã được xếp hạng di tích lịch sử - văn hóa được quản lý theo quy định của pháp luật về di sản văn hóa.
 
 <a id="dieu-13-khoan-2"></a>
 **2.** Công trình kiến trúc có giá trị không thuộc quy định tại khoản 1 Điều này được Ủy ban nhân dân cấp tỉnh rà soát, đánh giá hằng năm, lập danh mục công trình kiến trúc có giá trị để tổ chức quản lý.
@@ -292,14 +299,11 @@ d) Không tự ý thay đổi hình thức kiến trúc bên ngoài, kết cấu
 <a id="dieu-14-khoan-2"></a>
 **2.** Quy chế quản lý kiến trúc phải bảo đảm đáp ứng các yêu cầu sau đây:
 
-<a id="dieu-14-khoan-1"></a>
 **1.** Phù hợp với quy định tại các điều 10, 11 và 13 của Luật này;
-<a id="dieu-14-khoan-2"></a>
 **2.** Phù hợp với thiết kế đô thị đã được cấp có thẩm quyền phê duyệt và tiêu chuẩn, quy chuẩn kỹ thuật quốc gia;
 <a id="dieu-14-khoan-3"></a>
 **3.** Phù hợp với bản sắc văn hóa dân tộc*,* đặc điểm, điều kiện thực tế của địa phương.
 
-<a id="dieu-14-khoan-3"></a>
 **3.** Quy chế quản lý kiến trúc bao gồm các nội dung sau đây:
 
 a) Quy định về quản lý kiến trúc đối với toàn bộ khu vực lập quy chế; kiến trúc cho những khu vực, tuyến đường cụ thể;
@@ -418,13 +422,13 @@ Mục 1
 QUY ĐỊNH CHUNG VỀ HÀNH NGHỀ KIẾN TRÚC
 
 
-<a id="dieu-19"></a>
+<a id="quy-dinh-dieu-19"></a>
 ### Điều 19. Dịch vụ kiến trúc
 
-<a id="dieu-19-khoan-1"></a>
+<a id="quy-dinh-dieu-19-khoan-1"></a>
 **1.** Dịch vụ kiến trúc là loại hình kinh doanh dịch vụ tổ chức thiết kế, thẩm tra thiết kế xây dựng.
 
-<a id="dieu-19-khoan-2"></a>
+<a id="quy-dinh-dieu-19-khoan-2"></a>
 **2.** Dịch vụ kiến trúc bao gồm:
 
 a) Thiết kế kiến trúc công trình;
@@ -442,29 +446,29 @@ e) Đánh giá kiến trúc công trình;
 g) Thẩm tra thiết kế kiến trúc.
 
 
-<a id="dieu-20"></a>
+<a id="quy-dinh-dieu-20"></a>
 ### Điều 20. Tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc
 
 Tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc được thành lập và tổ chức, hoạt động theo quy định của Luật này và quy định khác của pháp luật có liên quan. 
 
 
-<a id="dieu-21"></a>
+<a id="quy-dinh-dieu-21"></a>
 ### Điều 21. Điều kiện hành nghề kiến trúc
 
-<a id="dieu-21-khoan-1"></a>
+<a id="quy-dinh-dieu-21-khoan-1"></a>
 **1.** Cá nhân đảm nhận chức danh chủ trì thiết kế kiến trúc, cá nhân chịu trách nhiệm chuyên môn về kiến trúc trong tổ chức hành nghề kiến trúc, kiến trúc sư hành nghề với tư cách cá nhân phải có chứng chỉ hành nghề kiến trúc, trừ trường hợp quy định tại Điều 31 của Luật này.
 
-<a id="dieu-21-khoan-2"></a>
+<a id="quy-dinh-dieu-21-khoan-2"></a>
 **2.** Cá nhân không có chứng chỉ hành nghề kiến trúc được tham gia thực hiện dịch vụ kiến trúc trong tổ chức hành nghề kiến trúc hoặc hợp tác với kiến trúc sư hành nghề với tư cách cá nhân.
 
-<a id="dieu-21-khoan-3"></a>
+<a id="quy-dinh-dieu-21-khoan-3"></a>
 **3.** Tổ chức hành nghề kiến trúc phải đáp ứng các điều kiện quy định tại Điều 33 của Luật này.
 
 
-<a id="dieu-22"></a>
+<a id="quy-dinh-dieu-22"></a>
 ### Điều 22. Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề
 
-<a id="dieu-22-khoan-1"></a>
+<a id="quy-dinh-dieu-22-khoan-1"></a>
 **1.** Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề phải phù hợp với quy định của pháp luật và có các nội dung cơ bản sau đây:
 
 a) Nguyên tắc hành nghề;
@@ -477,32 +481,32 @@ d) Quyền sở hữu trí tuệ;
 
 đ) Ứng xử nghề nghiệp đối với đồng nghiệp và khách hàng. 
 
-<a id="dieu-22-khoan-2"></a>
+<a id="quy-dinh-dieu-22-khoan-2"></a>
 **2.** Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề được áp dụng đối với tổ chức, cá nhân hành nghề kiến trúc.
 
-<a id="dieu-22-khoan-3"></a>
+<a id="quy-dinh-dieu-22-khoan-3"></a>
 **3.** Chính phủ quy định thẩm quyền, trình tự, thủ tục ban hành Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề.
 
 
-<a id="dieu-23"></a>
+<a id="quy-dinh-dieu-23"></a>
 ### Điều 23. Phát triển nghề nghiệp liên tục
 
-<a id="dieu-23-khoan-1"></a>
+<a id="quy-dinh-dieu-23-khoan-1"></a>
 **1.** Phát triển nghề nghiệp liên tục gồm hoạt động cập nhật, duy trì, tăng cường, nâng cao kiến thức, kỹ năng của kiến trúc sư hành nghề.
 
 # 2. Tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc, cơ sở nghiên cứu, cơ sở đào tạo về kiến trúc tổ chức thực hiện các hoạt động quy định tại khoản 1 Điều này và đánh giá phát triển nghề nghiệp liên tục của kiến trúc sư hành nghề. 
 
-<a id="dieu-23-khoan-3"></a>
+<a id="quy-dinh-dieu-23-khoan-3"></a>
 **3.** Chính phủ quy định chi tiết Điều này.
 
 
-<a id="dieu-24"></a>
+<a id="quy-dinh-dieu-24"></a>
 ### Điều 24. Quản lý thông tin hành nghề kiến trúc
 
-<a id="dieu-24-khoan-1"></a>
+<a id="quy-dinh-dieu-24-khoan-1"></a>
 **1.** Trong thời hạn 05 ngày làm việc kể từ ngày cấp chứng chỉ hành nghề kiến trúc hoặc nhận được thông báo của tổ chức hành nghề kiến trúc có trụ sở hoạt động tại địa phương, cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh phải đăng tải công khai thông tin về tổ chức, cá nhân hành nghề kiến trúc trên trang thông tin điện tử do mình quản lý và gửi thông tin đến Bộ Xây dựng.
 
-<a id="dieu-24-khoan-2"></a>
+<a id="quy-dinh-dieu-24-khoan-2"></a>
 **2.** Trong thời hạn 05 ngày làm việc kể từ ngày nhận được thông tin của cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh, Bộ Xây dựng phải đăng tải công khai thông tin về tổ chức, cá nhân hành nghề kiến trúc trên Cổng thông tin điện tử của Bộ.
 
 
@@ -512,23 +516,23 @@ Mục 2
 HÀNH NGHỀ KIẾN TRÚC CỦA CÁ NHÂN
 
 
-<a id="dieu-25"></a>
+<a id="quy-dinh-dieu-25"></a>
 ### Điều 25. Kiến trúc sư hành nghề với tư cách cá nhân
 
-<a id="dieu-25-khoan-1"></a>
+<a id="quy-dinh-dieu-25-khoan-1"></a>
 **1.** Kiến trúc sư hành nghề với tư cách cá nhân là kiến trúc sư có chứng chỉ hành nghề kiến trúc không thuộc tổ chức hành nghề kiến trúc, nhân danh cá nhân mình thực hiện các dịch vụ kiến trúc.
 
-<a id="dieu-25-khoan-2"></a>
+<a id="quy-dinh-dieu-25-khoan-2"></a>
 **2.** Kiến trúc sư hành nghề với tư cách cá nhân thực hiện dịch vụ kiến trúc theo hợp đồng đã giao kết với tổ chức, cá nhân theo quy định của Luật này và quy định khác của pháp luật có liên quan.
 
 
-<a id="dieu-26"></a>
+<a id="quy-dinh-dieu-26"></a>
 ### Điều 26. Sát hạch cấp chứng chỉ hành nghề kiến trúc
 
-<a id="dieu-26-khoan-1"></a>
+<a id="quy-dinh-dieu-26-khoan-1"></a>
 **1.** Tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc, cơ sở nghiên cứu, cơ sở đào tạo về kiến trúc tổ chức thực hiện sát hạch cấp chứng chỉ hành nghề kiến trúc.
 
-<a id="dieu-26-khoan-2"></a>
+<a id="quy-dinh-dieu-26-khoan-2"></a>
 **2.** Nội dung sát hạch cấp chứng chỉ hành nghề kiến trúc bao gồm:
 
 a) Kinh nghiệm nghề nghiệp về kiến trúc;
@@ -539,7 +543,7 @@ c) Kiến thức chuyên ngành về kiến trúc;
 
 d) Kiến thức về Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề.
 
-<a id="dieu-26-khoan-3"></a>
+<a id="quy-dinh-dieu-26-khoan-3"></a>
 **3.** Tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc, cơ sở nghiên cứu, cơ sở đào tạo về kiến trúc được công nhận đủ điều kiện sát hạch cấp chứng chỉ hành nghề kiến trúc khi đáp ứng các yêu cầu sau đây:
 
 a) Được thành lập theo quy định của pháp luật; 
@@ -548,27 +552,27 @@ b) Có lĩnh vực hoạt động liên quan đến hoạt động kiến trúc;
 
 c) Có đầy đủ nhân lực, cơ sở vật chất phục vụ tổ chức sát hạch.
 
-<a id="dieu-26-khoan-4"></a>
+<a id="quy-dinh-dieu-26-khoan-4"></a>
 **4.** Chính phủ quy định chi tiết chương trình, nội dung, hình thức tổ chức sát hạch; thời hạn có hiệu lực của kết quả sát hạch; điều kiện thực hiện sát hạch cấp chứng chỉ hành nghề kiến trúc đối với tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc, cơ sở nghiên cứu, cơ sở đào tạo về kiến trúc.
 
 
-<a id="dieu-27"></a>
+<a id="quy-dinh-dieu-27"></a>
 ### Điều 27. Thẩm quyền cấp, gia hạn, thu hồi, cấp lại chứng chỉ hành nghề kiến trúc; thời hạn của chứng chỉ hành nghề kiến trúc
 
-<a id="dieu-27-khoan-1"></a>
+<a id="quy-dinh-dieu-27-khoan-1"></a>
 **1.** Cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh có thẩm quyền cấp, gia hạn, thu hồi, cấp lại chứng chỉ hành nghề kiến trúc.
 
-<a id="dieu-27-khoan-2"></a>
+<a id="quy-dinh-dieu-27-khoan-2"></a>
 **2.** Chứng chỉ hành nghề kiến trúc có thời hạn 10 năm và có giá trị sử dụng trong phạm vi cả nước.
 
-<a id="dieu-27-khoan-3"></a>
+<a id="quy-dinh-dieu-27-khoan-3"></a>
 **3.** Bộ trưởng Bộ Xây dựng quy định về mẫu chứng chỉ hành nghề kiến trúc.
 
 
-<a id="dieu-28"></a>
+<a id="quy-dinh-dieu-28"></a>
 ### Điều 28. Điều kiện cấp, gia hạn chứng chỉ hành nghề kiến trúc
 
-<a id="dieu-28-khoan-1"></a>
+<a id="quy-dinh-dieu-28-khoan-1"></a>
 **1.** Ðiều kiện cấp chứng chỉ hành nghề kiến trúc được quy định như sau:
 
 a) Có trình độ từ__* *__đại học__* *__trở lên về lĩnh vực__* *__kiến trúc; 
@@ -577,7 +581,7 @@ b) Có kinh nghiệm tham gia thực hiện dịch vụ kiến trúc tối thi�
 
 c) Đạt yêu cầu sát hạch cấp chứng chỉ hành nghề kiến trúc.
 
-<a id="dieu-28-khoan-2"></a>
+<a id="quy-dinh-dieu-28-khoan-2"></a>
 **2.** Ðiều kiện gia hạn chứng chỉ hành nghề kiến trúc được quy định như sau:
 
 a) Chứng chỉ hành nghề kiến trúc hết thời hạn sử dụng;
@@ -586,36 +590,36 @@ b) Bảo đảm phát triển nghề nghiệp liên tục;
 
 c) Không vi phạm Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề.
 
-<a id="dieu-28-khoan-3"></a>
+<a id="quy-dinh-dieu-28-khoan-3"></a>
 **3.** Cá nhân có thời gian liên tục từ 10 năm trở lên trực tiếp tham gia quản lý nhà nước về kiến trúc, đào tạo trình độ đại học trở lên về lĩnh vực kiến trúc, hành nghề kiến trúc được miễn điều kiện quy định tại điểm c khoản 1 Điều này.
 
-<a id="dieu-28-khoan-4"></a>
+<a id="quy-dinh-dieu-28-khoan-4"></a>
 **4.** Cá nhân đạt giải thưởng kiến trúc quốc gia hoặc giải thưởng quốc tế về kiến trúc được miễn điều kiện quy định tại điểm b khoản 1 Điều này.
 
 
-<a id="dieu-29"></a>
+<a id="quy-dinh-dieu-29"></a>
 ### Điều 29. Cấp, gia hạn chứng chỉ hành nghề kiến trúc
 
-<a id="dieu-29-khoan-1"></a>
+<a id="quy-dinh-dieu-29-khoan-1"></a>
 **1.** Cá nhân đề nghị cấp, gia hạn chứng chỉ hành nghề kiến trúc nộp 01 bộ hồ sơ trực tiếp, trực tuyến hoặc qua đường bưu điện đến cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh.
 
-<a id="dieu-29-khoan-2"></a>
+<a id="quy-dinh-dieu-29-khoan-2"></a>
 **2.** Cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh thành lập hội đồng xét cấp, gia hạn chứng chỉ hành nghề kiến trúc. Thành phần hội đồng gồm đại diện cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh, tổ chức xã hội - nghề nghiệp về hành nghề kiến trúc hoặc cơ sở nghiên cứu, cơ sở đào tạo về kiến trúc, chuyên gia về kiến trúc.
 
-<a id="dieu-29-khoan-3"></a>
+<a id="quy-dinh-dieu-29-khoan-3"></a>
 **3.** Hội đồng và thành viên hội đồng xét cấp, gia hạn chứng chỉ hành nghề kiến trúc chịu trách nhiệm trước pháp luật, trước người quyết định thành lập hội đồng về nội dung tham mưu, tư vấn của mình.
 
-<a id="dieu-29-khoan-4"></a>
+<a id="quy-dinh-dieu-29-khoan-4"></a>
 **4.** Thành viên hội đồng xét cấp, gia hạn chứng chỉ hành nghề kiến trúc làm việc theo chế độ kiêm nhiệm; hội đồng tự giải thể khi hoàn thành nhiệm vụ.
 
-<a id="dieu-29-khoan-5"></a>
+<a id="quy-dinh-dieu-29-khoan-5"></a>
 **5.** Chính phủ quy định chi tiết hồ sơ, trình tự, thủ tục cấp, gia hạn chứng chỉ hành nghề kiến trúc.
 
 
-<a id="dieu-30"></a>
+<a id="quy-dinh-dieu-30"></a>
 ### Điều 30. Thu hồi, cấp lại chứng chỉ hành nghề kiến trúc
 
-<a id="dieu-30-khoan-1"></a>
+<a id="quy-dinh-dieu-30-khoan-1"></a>
 **1.** Chứng chỉ hành nghề kiến trúc bị thu hồi trong trường hợp sau đây:
 
 a) Không còn đủ điều kiện cấp, gia hạn chứng chỉ hành nghề kiến trúc quy định tại Điều 28 của Luật này;
@@ -628,45 +632,45 @@ d) Có sai sót chuyên môn kỹ thuật trong hành nghề kiến trúc gây h
 
 đ) Bị cấm hành nghề hoặc cấm làm công việc liên quan về kiến trúc theo bản án, quyết định có hiệu lực pháp luật của Tòa án.
 
-<a id="dieu-30-khoan-2"></a>
+<a id="quy-dinh-dieu-30-khoan-2"></a>
 **2.** Chứng chỉ hành nghề kiến trúc được cấp lại trong trường hợp sau đây:
 
 a) Chứng chỉ hành nghề kiến trúc bị mất hoặc hư hỏng;
 
 b) Thay đổi thông tin cá nhân được ghi trong chứng chỉ hành nghề kiến trúc.
 
-<a id="dieu-30-khoan-3"></a>
+<a id="quy-dinh-dieu-30-khoan-3"></a>
 **3.** Trường hợp bị thu hồi, chứng chỉ hành nghề kiến trúc chỉ được cấp lại sau 12 tháng kể từ ngày bị thu hồi đối với trường hợp quy định tại điểm c và điểm d khoản 1 Điều này hoặc sau 12 tháng kể từ ngày hết thời gian bị cấm hành nghề hoặc cấm làm công việc liên quan về kiến trúc đối với trường hợp quy định tại điểm đ khoản 1 Điều này khi bảo đảm các điều kiện quy định tại khoản 1 Điều 28 của Luật này.
 
-<a id="dieu-30-khoan-4"></a>
+<a id="quy-dinh-dieu-30-khoan-4"></a>
 **4.** Chính phủ quy định chi tiết hồ sơ, trình tự, thủ tục thu hồi, cấp lại chứng chỉ hành nghề kiến trúc.
 
 
-<a id="dieu-31"></a>
+<a id="quy-dinh-dieu-31"></a>
 ### Điều 31. Hành nghề kiến trúc của người nước ngoài tại Việt Nam
 
-<a id="dieu-31-khoan-1"></a>
+<a id="quy-dinh-dieu-31-khoan-1"></a>
 **1.** Người nước ngoài được hành nghề kiến trúc tại Việt Nam khi đáp ứng các điều kiện sau đây:
 
 a) Có chứng chỉ hành nghề kiến trúc tại Việt Nam hoặc có chứng chỉ hành nghề kiến trúc đang có hiệu lực do cơ quan, tổ chức có thẩm quyền của nước ngoài cấp và được Việt Nam công nhận, chuyển đổi; 
 
 b) Tuân thủ pháp luật Việt Nam và Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề của Việt Nam.
 
-<a id="dieu-31-khoan-2"></a>
+<a id="quy-dinh-dieu-31-khoan-2"></a>
 **2.** Việc công nhận, chuyển đổi chứng chỉ hành nghề kiến trúc được quy định như sau:
 
 a) Người nước ngoài đã có chứng chỉ hành nghề kiến trúc đang có hiệu lực do cơ quan, tổ chức có thẩm quyền của nước ngoài cấp, tham gia dịch vụ kiến trúc ở Việt Nam dưới 06 tháng thì thực hiện thủ tục công nhận chứng chỉ hành nghề kiến trúc, từ 06 tháng trở lên thì thực hiện thủ tục chuyển đổi chứng chỉ hành nghề kiến trúc tại cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh;
 
 b) Việc công nhận, chuyển đổi chứng chỉ hành nghề kiến trúc giữa Việt Nam với các quốc gia, vùng lãnh thổ được thực hiện theo quy định của thỏa thuận quốc tế hoặc điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
-<a id="dieu-31-khoan-3"></a>
+<a id="quy-dinh-dieu-31-khoan-3"></a>
 **3.** Chính phủ quy định chi tiết cách xác định thời gian tham gia dịch vụ kiến trúc ở Việt Nam; quy định hồ sơ, trình tự, thủ tục công nhận, chuyển đổi chứng chỉ hành nghề kiến trúc của người nước ngoài hành nghề kiến trúc ở Việt Nam.
 
 
-<a id="dieu-32"></a>
+<a id="quy-dinh-dieu-32"></a>
 ### Điều 32. Quyền và nghĩa vụ của kiến trúc sư có chứng chỉ hành nghề kiến trúc
 
-<a id="dieu-32-khoan-1"></a>
+<a id="quy-dinh-dieu-32-khoan-1"></a>
 **1.** Kiến trúc sư có chứng chỉ hành nghề kiến trúc có quyền sau đây:
 
 a) Thực hiện dịch vụ kiến trúc; 
@@ -683,7 +687,7 @@ e) Từ chối nghiệm thu công trình, hạng mục công trình không đún
 
 g) Yêu cầu chủ đầu tư thực hiện đúng hợp đồng.
 
-<a id="dieu-32-khoan-2"></a>
+<a id="quy-dinh-dieu-32-khoan-2"></a>
 **2.** Kiến trúc sư có chứng chỉ hành nghề kiến trúc có nghĩa vụ sau đây:
 
 a) Tuân thủ Quy tắc ứng xử nghề nghiệp của kiến trúc sư hành nghề;
@@ -699,10 +703,10 @@ Mục 3
 HÀNH NGHỀ KIẾN TRÚC CỦA TỔ CHỨC
 
 
-<a id="dieu-33"></a>
+<a id="quy-dinh-dieu-33"></a>
 ### Điều 33. Điều kiện hoạt động và hình thức tổ chức hành nghề kiến trúc
 
-<a id="dieu-33-khoan-1"></a>
+<a id="quy-dinh-dieu-33-khoan-1"></a>
 **1.** Điều kiện hoạt động của tổ chức hành nghề kiến trúc được quy định như sau:
 
 a) Được thành lập theo quy định của pháp luật;
@@ -711,17 +715,17 @@ b) Có cá nhân chịu trách nhiệm chuyên môn về kiến trúc hoặc ch�
 
 c) Thông báo thông tin quy định tại điểm a và điểm b khoản này cho cơ quan chuyên môn về kiến trúc thuộc Ủy ban nhân dân cấp tỉnh nơi tổ chức hành nghề kiến trúc có trụ sở hoạt động.
 
-<a id="dieu-33-khoan-2"></a>
+<a id="quy-dinh-dieu-33-khoan-2"></a>
 **2.** Tổ chức hành nghề kiến trúc gồm văn phòng kiến trúc sư, tổ chức sự nghiệp, doanh nghiệp khác được tổ chức, hoạt động theo quy định của Luật này, Luật Doanh nghiệp và quy định khác của pháp luật có liên quan.
 
-<a id="dieu-33-khoan-3"></a>
+<a id="quy-dinh-dieu-33-khoan-3"></a>
 **3.** Văn phòng kiến trúc sư do kiến trúc sư có chứng chỉ hành nghề kiến trúc thành lập và hoạt động theo loại hình doanh nghiệp.
 
 
-<a id="dieu-34"></a>
+<a id="quy-dinh-dieu-34"></a>
 ### Điều 34. Quyền và nghĩa vụ của tổ chức hành nghề kiến trúc
 
-<a id="dieu-34-khoan-1"></a>
+<a id="quy-dinh-dieu-34-khoan-1"></a>
 **1.** Tổ chức hành nghề kiến trúc có quyền sau đây:
 
 a) Thực hiện dịch vụ kiến trúc;
@@ -736,7 +740,7 @@ d) Yêu cầu chủ đầu tư, nhà thầu thi công xây dựng thực hiện 
 
 e) Từ chối nghiệm thu công trình, hạng mục công trình không đúng thiết kế kiến trúc được duyệt.
 
-<a id="dieu-34-khoan-2"></a>
+<a id="quy-dinh-dieu-34-khoan-2"></a>
 **2.** Tổ chức hành nghề kiến trúc có nghĩa vụ sau đây:
 
 a) Hoạt động đúng ngành, nghề đã đăng ký;
@@ -748,13 +752,13 @@ c) Mua bảo hiểm trách nhiệm nghề nghiệp theo quy định của pháp 
 d) Chịu trách nhiệm về chất lượng công việc theo hợp đồng đã giao kết, bồi thường thiệt hại theo quy định của pháp luật khi sử dụng thông tin, tài liệu, tiêu chuẩn, quy chuẩn kỹ thuật, giải pháp kỹ thuật, tổ chức quản lý không phù hợp hoặc vi phạm hợp đồng gây thiệt hại.
 
 
-<a id="dieu-35"></a>
+<a id="quy-dinh-dieu-35"></a>
 ### Điều 35. Giám sát tác giả
 
-<a id="dieu-35-khoan-1"></a>
+<a id="quy-dinh-dieu-35-khoan-1"></a>
 **1.** Tổ chức hành nghề kiến trúc, kiến trúc sư hành nghề với tư cách cá nhân có trách nhiệm giám sát tác giả trong quá trình thi công xây dựng công trình.
 
-<a id="dieu-35-khoan-2"></a>
+<a id="quy-dinh-dieu-35-khoan-2"></a>
 **2.** Chủ thể thực hiện giám sát tác giả có quyền sau đây:
 
 a) Yêu cầu chủ đầu tư, nhà thầu thi công thực hiện đúng thiết kế kiến trúc được duyệt;
@@ -767,7 +771,7 @@ d) Từ chối yêu cầu điều chỉnh thiết kế kiến trúc bất hợp 
 
 đ) Từ chối ký vào biên bản nghiệm thu công trình khi thi công không đúng với thiết kế kiến trúc được duyệt.
 
-<a id="dieu-35-khoan-3"></a>
+<a id="quy-dinh-dieu-35-khoan-3"></a>
 **3.** Chủ thể thực hiện giám sát tác giả có nghĩa vụ sau đây:
 
 a) Tham gia nghiệm thu hoàn công công trình theo quy định của pháp luật và hợp đồng với chủ đầu tư;
@@ -781,47 +785,47 @@ c) Thông báo cho chủ đầu tư, cơ quan quản lý nhà nước về kiế
 __QUẢN LÝ NHÀ NƯỚC VỀ KIẾN TRÚC__
 
 
-<a id="dieu-36"></a>
+<a id="quy-dinh-dieu-36"></a>
 ### Điều 36. Nội dung quản lý nhà nước về kiến trúc
 
-<a id="dieu-36-khoan-1"></a>
+<a id="quy-dinh-dieu-36-khoan-1"></a>
 **1.** Ban hành, trình cơ quan có thẩm quyền ban hành và tổ chức thực hiện văn bản quy phạm pháp luật về hoạt động kiến trúc.
 
-<a id="dieu-36-khoan-2"></a>
+<a id="quy-dinh-dieu-36-khoan-2"></a>
 **2.** Xây dựng, tổ chức thực hiện định hướng phát triển kiến trúc Việt Nam, chiến lược, chương trình, đề án, kế hoạch trong hoạt động kiến trúc.
 
-<a id="dieu-36-khoan-3"></a>
+<a id="quy-dinh-dieu-36-khoan-3"></a>
 **3.** Tổ chức, thống nhất quản lý kiến trúc đô thị và kiến trúc nông thôn; quản lý hành nghề kiến trúc.
 
-<a id="dieu-36-khoan-4"></a>
+<a id="quy-dinh-dieu-36-khoan-4"></a>
 **4.** Cấp, gia hạn, thu hồi, cấp lại chứng chỉ hành nghề kiến trúc.
 
-<a id="dieu-36-khoan-5"></a>
+<a id="quy-dinh-dieu-36-khoan-5"></a>
 **5.** Xây dựng và ban hành tiêu chuẩn, quy chuẩn kỹ thuật về kiến trúc.
 
-<a id="dieu-36-khoan-6"></a>
+<a id="quy-dinh-dieu-36-khoan-6"></a>
 **6.** Tổ chức, quản lý hoạt động nghiên cứu khoa học và ứng dụng công nghệ về kiến trúc; đào tạo, bồi dưỡng nhân lực hoạt động kiến trúc.
 
-<a id="dieu-36-khoan-7"></a>
+<a id="quy-dinh-dieu-36-khoan-7"></a>
 **7.** Tuyên truyền, phổ biến, giáo dục pháp luật về hoạt động kiến trúc.
 
-<a id="dieu-36-khoan-8"></a>
+<a id="quy-dinh-dieu-36-khoan-8"></a>
 **8.** Hợp tác quốc tế về kiến trúc.
 
-<a id="dieu-36-khoan-9"></a>
+<a id="quy-dinh-dieu-36-khoan-9"></a>
 **9.** Xây dựng, quản lý lưu trữ hồ sơ, cơ sở dữ liệu, cung cấp thông tin phục vụ hoạt động kiến trúc.
 
-<a id="dieu-36-khoan-10"></a>
+<a id="quy-dinh-dieu-36-khoan-10"></a>
 **10.** Hướng dẫn, thanh tra, kiểm tra việc thực hiện pháp luật về kiến trúc; giải quyết khiếu nại, tố cáo, khen thưởng và xử lý vi phạm pháp luật trong hoạt động kiến trúc.
 
 
-<a id="dieu-37"></a>
+<a id="quy-dinh-dieu-37"></a>
 ### Điều 37. Trách nhiệm của Chính phủ, Bộ, cơ quan ngang Bộ
 
-<a id="dieu-37-khoan-1"></a>
+<a id="quy-dinh-dieu-37-khoan-1"></a>
 **1.** Chính phủ thống nhất quản lý nhà nước về kiến trúc trên phạm vi cả nước.
 
-<a id="dieu-37-khoan-2"></a>
+<a id="quy-dinh-dieu-37-khoan-2"></a>
 **2.** Bộ Xây dựng là cơ quan đầu mối giúp Chính phủ thực hiện quản lý nhà nước về hoạt động kiến trúc trong phạm vi cả nước và có trách nhiệm sau đây:
 
 a) Xây dựng, trình Thủ tướng Chính phủ phê duyệt định hướng phát triển kiến trúc Việt Nam;
@@ -846,14 +850,14 @@ k) Xây dựng cơ sở dữ liệu về kiến trúc và hành nghề kiến tr
 
 l) Hợp tác quốc tế về kiến trúc.
 
-<a id="dieu-37-khoan-3"></a>
+<a id="quy-dinh-dieu-37-khoan-3"></a>
 **3.** Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm phối hợp với Bộ Xây dựng thực hiện nhiệm vụ quản lý nhà nước về hoạt động kiến trúc.
 
 
-<a id="dieu-38"></a>
+<a id="quy-dinh-dieu-38"></a>
 ### Điều 38. Trách nhiệm của Ủy ban nhân dân các cấp
 
-<a id="dieu-38-khoan-1"></a>
+<a id="quy-dinh-dieu-38-khoan-1"></a>
 **1.** Ủy ban nhân dân cấp tỉnh, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm sau đây:
 
 a) Thực hiện quản lý nhà nước về hoạt động kiến trúc theo quy định của Luật này và phân cấp của Chính phủ; ban hành văn bản theo thẩm quyền; tổ chức hướng dẫn, kiểm tra, thanh tra và xử lý vi phạm pháp luật trong hoạt động kiến trúc;
@@ -866,7 +870,7 @@ d) Xây dựng cơ sở dữ liệu về kiến trúc và hành nghề kiến tr
 
 đ) Hằng năm, báo cáo Bộ Xây dựng về tình hình thực hiện công tác quản lý nhà nước về hoạt động kiến trúc.
 
-<a id="dieu-38-khoan-2"></a>
+<a id="quy-dinh-dieu-38-khoan-2"></a>
 **2.** Ủy ban nhân dân cấp huyện, Ủy ban nhân dân cấp xã, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm sau đây:
 
 a) Thực hiện quản lý nhà nước về hoạt động kiến trúc trên địa bàn theo quy định của pháp luật; 
@@ -878,10 +882,10 @@ Chương V
 ĐIỀU KHOẢN THI HÀNH
 
 
-<a id="dieu-39"></a>
+<a id="quy-dinh-dieu-39"></a>
 ### Điều 39. Sửa đổi, bổ sung một số điều của các luật có liên quan đến hoạt động kiến trúc
 
-<a id="dieu-39-khoan-1"></a>
+<a id="quy-dinh-dieu-39-khoan-1"></a>
 **1.** Sửa đổi, bổ sung một số điều của Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14 và Luật số 35/2018/QH14 như sau:
 
 a) Sửa đổi, bổ sung khoản 1 Điều 91 như sau: 
@@ -902,7 +906,7 @@ d) Bổ sung khoản 4 vào sau khoản 3 Điều 149 như sau:
 
 đ) Bãi bỏ Điều 81.
 
-<a id="dieu-39-khoan-2"></a>
+<a id="quy-dinh-dieu-39-khoan-2"></a>
 **2.** Sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị số 30/2009/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 77/2015/QH13 và Luật số 35/2018/QH14 như sau:
 
 a) Sửa đổi, bổ sung khoản 1 Điều 69 như sau: 
@@ -915,7 +919,7 @@ b) Sửa đổi, bổ sung khoản 6 Điều 72 như sau:
 
 c) Bãi bỏ Điều 60.
 
-<a id="dieu-39-khoan-3"></a>
+<a id="quy-dinh-dieu-39-khoan-3"></a>
 **3.** Thay thế cụm từ tại một số luật sau đây:
 
 a) Thay thế cụm từ “quy chế quản lý quy hoạch, kiến trúc đô thị” bằng cụm từ “quy chế quản lý kiến trúc” tại khoản 2 Điều 93 của Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14 và Luật số 35/2018/QH14;
@@ -924,27 +928,27 @@ b) Thay thế cụm từ “quy chế quản lý quy hoạch kiến trúc đô t
 
 c) Thay thế cụm từ “quy chế quản lý quy hoạch, kiến trúc đô thị” bằng cụm từ “quy chế quản lý kiến trúc” tại Điều 5, điểm e khoản 3 Điều 12, khoản 3 Điều 13, khoản 1 Điều 52 của Luật Quy hoạch đô thị số 30/2009/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 77/2015/QH13 và Luật số 35/2018/QH14.
 
-<a id="dieu-39-khoan-4"></a>
+<a id="quy-dinh-dieu-39-khoan-4"></a>
 **4.** Bỏ cụm từ “hoặc được tuyển chọn” tại điểm d khoản 1 Điều 22 của Luật Đấu thầu số 43/2013/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14 và Luật số 04/2017/QH14.
 
 
-<a id="dieu-40"></a>
+<a id="quy-dinh-dieu-40"></a>
 ### Điều 40. Hiệu lực thi hành
 
 Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2020.
 
 
-<a id="dieu-41"></a>
+<a id="quy-dinh-dieu-41"></a>
 ### Điều 41. Quy định chuyển tiếp
 
-<a id="dieu-41-khoan-1"></a>
+<a id="quy-dinh-dieu-41-khoan-1"></a>
 **1.** Quy chế quản lý quy hoạch, kiến trúc đô thị đã được phê duyệt theo quy định của Luật Quy hoạch đô thị trước ngày Luật này có hiệu lực thi hành thì được tiếp tục thực hiện đến hết ngày 31 tháng 12 năm 2021.
 
-<a id="dieu-41-khoan-2"></a>
+<a id="quy-dinh-dieu-41-khoan-2"></a>
 **2.** Cuộc thi tuyển, tuyển chọn thiết kế kiến trúc công trình xây dựng theo quy định của Luật Xây dựng đã phê duyệt kế hoạch tuyển chọn trước ngày Luật này có hiệu lực thi hành thì được tiếp tục thực hiện đến hết ngày 31 tháng 12 năm 2021.
 
-<a id="dieu-41-khoan-3"></a>
+<a id="quy-dinh-dieu-41-khoan-3"></a>
 **3.** Chứng chỉ hành nghề hoạt động xây dựng được cấp cho cá nhân thực hiện thiết kế kiến trúc công trình, thẩm tra thiết kế kiến trúc công trình theo quy định của pháp luật về xây dựng có giá trị đến khi hết thời hạn sử dụng, trừ trường hợp quy định tại khoản 4 Điều này.
 
-<a id="dieu-41-khoan-4"></a>
+<a id="quy-dinh-dieu-41-khoan-4"></a>
 **4.** Chứng chỉ hành nghề hoạt động xây dựng được cấp cho cá nhân thực hiện thiết kế kiến trúc công trình, thẩm tra thiết kế kiến trúc công trình hết thời hạn sử dụng trong khoảng thời gian từ ngày 01 tháng 7 năm 2020 đến hết ngày 31 tháng 12 năm 2020 thì được tiếp tục sử dụng đến hết ngày 31 tháng 12 năm 2020; trường hợp bị mất hoặc hư hỏng thì được cấp lại theo quy định của pháp luật về xây dựng.

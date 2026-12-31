@@ -21,8 +21,9 @@ KINH NGHIỆM THỰC HIỆN DỰ ÁN TƯƠNG TỰ(1)
 
 1. Dự án số 01:___ *[ghi tên dự án]*
 
-| Tên nhà đầu tư/thành viên liên danh/đối tác cùng thực hiện dự án — 1 | Tên nhà đầu tư/thành viên liên danh/đối tác cùng thực hiện dự án — Số hợp đồng: Ngày ký: |
+| Tên nhà đầu tư/thành viên liên danh/đối tác cùng thực hiện dự án | Tên nhà đầu tư/thành viên liên danh/đối tác cùng thực hiện dự án |
 | --- | --- |
+| 1 | Số hợp đồng: Ngày ký: |
 | 2 | Tên dự án/gói thầu/hợp đồng: |
 | 3 | Lĩnh vực đầu tư của dự án: |
 | 4 | Tham gia dự án với vai trò:<br>Nhà đầu tư độc lập Thành viên liên danh<br>Nhà thầu xây lắp Nhà thầu vận hành |

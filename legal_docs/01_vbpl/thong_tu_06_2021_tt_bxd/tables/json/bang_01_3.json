@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_3",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 1.3 Phân cấp công trình cung cấp cơ sở, tiện ích hạ tầng kỹ thuật (công trình hạ tầng kỹ thuật)",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 24,
+  "unit": null,
+  "rows_count": 23,
   "columns_count": 10,
   "headers": [
     "STT",
@@ -18,7 +21,7 @@
     "Cấp công trình — IV",
     "Cấp công trình — IV"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1.3.1",
       "Loại công trình": "Công trình cấp nước",
@@ -27,7 +30,9 @@
       "Cấp công trình — I": "Công trình cấp nước",
       "Cấp công trình — II": "Công trình cấp nước",
       "Cấp công trình — III": "Công trình cấp nước",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "Công trình cấp nước",
+      "Cấp công trình — IV": "Công trình cấp nước",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.1",
@@ -37,7 +42,9 @@
       "Cấp công trình — I": "≥ 30",
       "Cấp công trình — II": "10 ÷ < 30",
       "Cấp công trình — III": "< 10",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 10",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "",
@@ -47,7 +54,9 @@
       "Cấp công trình — I": "≥ 40",
       "Cấp công trình — II": "12 ÷ < 40",
       "Cấp công trình — III": "< 12",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 12",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.2",
@@ -57,7 +66,9 @@
       "Cấp công trình — I": "Công trình thoát nước",
       "Cấp công trình — II": "Công trình thoát nước",
       "Cấp công trình — III": "Công trình thoát nước",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "Công trình thoát nước",
+      "Cấp công trình — IV": "Công trình thoát nước",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.2",
@@ -67,7 +78,9 @@
       "Cấp công trình — I": "≥ 20",
       "Cấp công trình — II": "15 ÷ < 20",
       "Cấp công trình — III": "1 ÷ < 15",
-      "Cấp công trình — IV": "< 1"
+      "Cấp công trình — III_2": "1 ÷ < 15",
+      "Cấp công trình — IV": "< 1",
+      "Cấp công trình — IV_2": "< 1"
     },
     {
       "STT": "1.3.2",
@@ -77,7 +90,9 @@
       "Cấp công trình — I": "≥ 25",
       "Cấp công trình — II": "10 ÷ < 25",
       "Cấp công trình — III": "< 10",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 10",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.2",
@@ -87,7 +102,9 @@
       "Cấp công trình — I": "≥ 20",
       "Cấp công trình — II": "10 ÷ < 20",
       "Cấp công trình — III": "< 10",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 10",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.2",
@@ -97,7 +114,9 @@
       "Cấp công trình — I": "≥ 1.200",
       "Cấp công trình — II": "700 ÷ < 1.200",
       "Cấp công trình — III": "< 700",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 700",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.2",
@@ -107,7 +126,9 @@
       "Cấp công trình — I": "≥ 1.000",
       "Cấp công trình — II": "200 ÷ < 1.000",
       "Cấp công trình — III": "< 200",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 200",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.3",
@@ -117,7 +138,9 @@
       "Cấp công trình — I": "Công trình xử lý chất thải rắn (CTR)",
       "Cấp công trình — II": "Công trình xử lý chất thải rắn (CTR)",
       "Cấp công trình — III": "Công trình xử lý chất thải rắn (CTR)",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "Công trình xử lý chất thải rắn (CTR)",
+      "Cấp công trình — IV": "Công trình xử lý chất thải rắn (CTR)",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.3",
@@ -127,7 +150,9 @@
       "Cấp công trình — I": "",
       "Cấp công trình — II": "",
       "Cấp công trình — III": "",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.3",
@@ -137,7 +162,9 @@
       "Cấp công trình — I": "≥ 500",
       "Cấp công trình — II": "200 ÷ < 500",
       "Cấp công trình — III": "100 ÷ < 200",
-      "Cấp công trình — IV": "< 100"
+      "Cấp công trình — III_2": "100 ÷ < 200",
+      "Cấp công trình — IV": "< 100",
+      "Cấp công trình — IV_2": "< 100"
     },
     {
       "STT": "",
@@ -147,7 +174,9 @@
       "Cấp công trình — I": "200 ÷ < 500",
       "Cấp công trình — II": "50 ÷ < 200",
       "Cấp công trình — III": "< 50",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 50",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "",
@@ -157,7 +186,9 @@
       "Cấp công trình — I": "> 100",
       "Cấp công trình — II": "20 ÷ 100",
       "Cấp công trình — III": "< 20",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 20",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.4",
@@ -167,7 +198,9 @@
       "Cấp công trình — I": "> 20",
       "Cấp công trình — II": "10 ÷ 20",
       "Cấp công trình — III": "5 ÷ < 10",
-      "Cấp công trình — IV": "< 5"
+      "Cấp công trình — III_2": "5 ÷ < 10",
+      "Cấp công trình — IV": "< 5",
+      "Cấp công trình — IV_2": "< 5"
     },
     {
       "STT": "1.3.5",
@@ -177,7 +210,9 @@
       "Cấp công trình — I": "> 60",
       "Cấp công trình — II": "30 ÷ 60",
       "Cấp công trình — III": "10 ÷ < 30",
-      "Cấp công trình — IV": "< 10"
+      "Cấp công trình — III_2": "10 ÷ < 30",
+      "Cấp công trình — IV": "< 10",
+      "Cấp công trình — IV_2": "< 10"
     },
     {
       "STT": "1.3.6",
@@ -187,7 +222,9 @@
       "Cấp công trình — I": "Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II.",
       "Cấp công trình — II": "Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II.",
       "Cấp công trình — III": "Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II.",
-      "Cấp công trình — IV": "Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II."
+      "Cấp công trình — III_2": "Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II.",
+      "Cấp công trình — IV": "Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II.",
+      "Cấp công trình — IV_2": "Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II."
     },
     {
       "STT": "1.3.7",
@@ -197,7 +234,9 @@
       "Cấp công trình — I": "Cấp II với mọi quy mô.",
       "Cấp công trình — II": "Cấp II với mọi quy mô.",
       "Cấp công trình — III": "Cấp II với mọi quy mô.",
-      "Cấp công trình — IV": "Cấp II với mọi quy mô."
+      "Cấp công trình — III_2": "Cấp II với mọi quy mô.",
+      "Cấp công trình — IV": "Cấp II với mọi quy mô.",
+      "Cấp công trình — IV_2": "Cấp II với mọi quy mô."
     },
     {
       "STT": "1.3.8",
@@ -206,8 +245,10 @@
       "Cấp công trình — Đặc biệt": "Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị",
       "Cấp công trình — I": "Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị",
       "Cấp công trình — II": "Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị",
-      "Cấp công trình — III": "",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III": "Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị",
+      "Cấp công trình — III_2": "",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.8",
@@ -217,7 +258,9 @@
       "Cấp công trình — I": "≥ 500",
       "Cấp công trình — II": "300 ÷ < 500",
       "Cấp công trình — III": "< 300",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "< 300",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.3.8",
@@ -227,7 +270,9 @@
       "Cấp công trình — I": "≥ 1.000",
       "Cấp công trình — II": "500 ÷ < 1.000",
       "Cấp công trình — III": "100 ÷ < 500",
-      "Cấp công trình — IV": "< 100"
+      "Cấp công trình — III_2": "100 ÷ < 500",
+      "Cấp công trình — IV": "< 100",
+      "Cấp công trình — IV_2": "< 100"
     },
     {
       "STT": "",
@@ -237,7 +282,9 @@
       "Cấp công trình — I": "",
       "Cấp công trình — II": "",
       "Cấp công trình — III": "> 2,5",
-      "Cấp công trình — IV": "≤ 2,5"
+      "Cấp công trình — III_2": "> 2,5",
+      "Cấp công trình — IV": "≤ 2,5",
+      "Cấp công trình — IV_2": "≤ 2,5"
     },
     {
       "STT": "1.3.9",
@@ -247,7 +294,9 @@
       "Cấp công trình — I": "Liên tỉnh",
       "Cấp công trình — II": "Nội tỉnh",
       "Cấp công trình — III": "",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — III_2": "",
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     }
   ],
   "footnotes": [

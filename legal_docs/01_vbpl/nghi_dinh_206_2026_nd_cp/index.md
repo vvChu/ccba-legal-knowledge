@@ -27,7 +27,7 @@
 - `nghi_dinh_206_2026_nd_cp.md` `[L680–L737]`: **Chương V.**
 - `nghi_dinh_206_2026_nd_cp.md` `[L738–L835]`: **Chương VI.**
 - `nghi_dinh_206_2026_nd_cp.md` `[L836–L910]`: **Chương VII.**
-- `nghi_dinh_206_2026_nd_cp.md` `[L911–L963]`: **Chương VIII.**
+- `nghi_dinh_206_2026_nd_cp.md` `[L911–L961]`: **Chương VIII.**
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

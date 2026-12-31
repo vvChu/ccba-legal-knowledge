@@ -2204,20 +2204,20 @@ c) Phương pháp, công thức, hạng mục và các nội dung cần thiết 
 
 __Điều 71. Ký kết hợp đồng và nguyên tắc thực hiện hợp đồng dự án đầu tư kinh doanh__
 
-<a id="dieu-70-khoan-1"></a>
+<a id="dieu-70-khoan-1-dup2"></a>
 **1.** Việc ký kết hợp đồng dự án đầu tư kinh doanh phải đáp ứng đủ các điều kiện sau đây:
 
 a) Tại thời điểm ký kết, hồ sơ dự thầu của nhà đầu tư được lựa chọn còn hiệu lực;
 
 b) Tại thời điểm ký kết, nhà đầu tư được lựa chọn phải bảo đảm đáp ứng năng lực kỹ thuật, tài chính để thực hiện dự án đầu tư kinh doanh theo yêu cầu của hồ sơ mời thầu.
 
-<a id="dieu-70-khoan-2"></a>
+<a id="dieu-70-khoan-2-dup2"></a>
 **2.** Hợp đồng được ký kết giữa các bên phải phù hợp với nội dung trong hồ sơ mời thầu, hồ sơ dự thầu, quyết định phê duyệt kết quả lựa chọn nhà đầu tư và biên bản đàm phán, hoàn thiện hợp đồng.
 
-<a id="dieu-70-khoan-3"></a>
+<a id="dieu-70-khoan-3-dup2"></a>
 **3.** Cơ quan có thẩm quyền hoặc bên mời thầu (trong trường hợp được ủy quyền) ký kết hợp đồng với nhà đầu tư được lựa chọn. Đối với nhà đầu tư liên danh, tất cả các thành viên liên danh phải trực tiếp ký, đóng dấu (nếu có) vào văn bản hợp đồng.
 
-<a id="dieu-70-khoan-4"></a>
+<a id="dieu-70-khoan-4-dup2"></a>
 **4.** Việc thực hiện hợp đồng dự án đầu tư kinh doanh tuân thủ nguyên tắc quy định tại Điều 69 của Luật này.
 
 

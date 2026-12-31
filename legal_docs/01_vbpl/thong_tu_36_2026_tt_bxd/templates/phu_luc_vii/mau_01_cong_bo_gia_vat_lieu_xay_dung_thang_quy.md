@@ -15,9 +15,8 @@ type: form_template
 
 **CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ**
 
-| Stt | Nhóm vật liệu* | Tên vật liệu, loại vật liệu* | Đơn vị tính* | Tiêu chuẩn kỹ thuật* | Quy cách | Nhà sản xuất | Xuất xứ | Điều kiện thương mại | Vận chuyển* | Ghi chú | Giá bán (chưa bao gồm thuế giá trị gia tăng) (đồng)* | Giá bán (chưa bao gồm thuế giá trị gia tăng) (đồng)* | Giá bán (chưa bao gồm thuế giá trị gia tăng) (đồng)* |
+| Stt | Nhóm vật liệu* | Tên vật liệu, loại vật liệu* | Đơn vị tính* | Tiêu chuẩn kỹ thuật* | Quy cách | Nhà sản xuất | Xuất xứ | Điều kiện thương mại | Vận chuyển* | Ghi chú | Giá bán (chưa bao gồm thuế giá trị gia tăng) (đồng)* — Khu vực … | Giá bán (chưa bao gồm thuế giá trị gia tăng) (đồng)* — Khu vực … | Giá bán (chưa bao gồm thuế giá trị gia tăng) (đồng)* — Khu vực … |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Stt | Nhóm vật liệu* | Tên vật liệu, loại vật liệu* | Đơn vị tính* | Tiêu chuẩn kỹ thuật* | Quy cách | Nhà sản xuất | Xuất xứ | Điều kiện thương mại | Vận chuyển* | Ghi chú | Khu vực … | Khu vực … | Khu vực … |
 | [1] | [2] | [3] | [4] | [5] | [6] | [7] | [8] | [9] | [10] | [11] | [12] | [13] | [14] |
 
 **Ghi chú:**

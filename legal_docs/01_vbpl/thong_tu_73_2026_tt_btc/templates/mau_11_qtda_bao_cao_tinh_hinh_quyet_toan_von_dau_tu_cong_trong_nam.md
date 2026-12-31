@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 11/QTDA - Mẫu số 11/QTDA — Báo cáo tình hình quyết toán dự án sử dụng
-  vốn đầu tư công trong năm
+title: 'Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số
+  11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu
+  số 11/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 11/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 11/QTDA — Mẫu số 11/QTDA — Báo cáo tình hình quyết toán dự án sử dụng vốn đầu tư công trong năm
+# Mẫu số 11/QTDA — Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 11/QTDA - Mẫu số 
 ## BÁO CÁO TÌNH HÌNH QUYẾT TOÁN DỰ ÁN SỬ DỤNG VỐN ĐẦU TƯ CÔNG TRONG NĂM
 
 > [!NOTE]

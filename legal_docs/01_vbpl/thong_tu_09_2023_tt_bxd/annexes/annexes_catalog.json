@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_09_2023_tt_bxd",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "sua_doi_1_2023_qcvn_06_2022_bxd",
+      "code": "sua_doi_1_2023_qcvn_06_2022_bxd",
+      "title": "SỬA ĐỔI 1:2023 QCVN 06:2022/BXD",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/sua_doi_1_2023_qcvn_06_2022_bxd.md",
+      "sha256": "7c32e70c340c8948b8f2a26a29e8360ec376f18cffd37f0e6c3263bab16052bb",
+      "clauses_count": 145,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

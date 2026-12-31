@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
+  "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03",
-  "rows_count": 4,
-  "columns_count": 8,
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 7,
   "headers": [
     "Stt",
     "Tên kỳ cấp gia hạn",
@@ -10,16 +16,16 @@
     "Số lượng thí sinh được cấp gia hạn chứng chỉ",
     "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
     "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
-    "Ghi chú",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Stt": "1",
       "Tên kỳ cấp gia hạn": "",
       "Số lượng thí sinh đã được cấp chứng chỉ lần đầu": "",
       "Số lượng thí sinh được cấp gia hạn chứng chỉ": "",
       "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ": "",
+      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ_2": "",
       "Ghi chú": ""
     },
     {
@@ -28,6 +34,7 @@
       "Số lượng thí sinh đã được cấp chứng chỉ lần đầu": "",
       "Số lượng thí sinh được cấp gia hạn chứng chỉ": "",
       "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ": "",
+      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ_2": "",
       "Ghi chú": ""
     },
     {
@@ -35,7 +42,8 @@
       "Tên kỳ cấp gia hạn": "Tổng cộng",
       "Số lượng thí sinh đã được cấp chứng chỉ lần đầu": "Tổng cộng",
       "Số lượng thí sinh được cấp gia hạn chứng chỉ": "Tổng cộng",
-      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ": "",
+      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ": "Tổng cộng",
+      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ_2": "",
       "Ghi chú": ""
     }
   ],

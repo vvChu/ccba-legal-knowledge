@@ -12,7 +12,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Phụ lục VI — LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 23,
+      "rows_count": 22,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -38,7 +38,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Phụ lục VII — LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 37,
+      "rows_count": 36,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -64,7 +64,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục VIII — KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG, CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 36,
+      "rows_count": 35,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -90,7 +90,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 04 (PHỤ LỤC X)",
       "title_source": "section_context",
-      "rows_count": 51,
+      "rows_count": 50,
       "columns_count": 4,
       "headers": [
         "Mã số",

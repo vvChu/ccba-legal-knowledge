@@ -1,17 +1,27 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "05",
+  "part_id": null,
   "title": "Bảng 05 (PHỤ LỤC I)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 4,
   "headers": [
-    "Đại diện chủ đầu tư\n(ký, ghi rõ họ tên)",
-    "Đơn vị tư vấn giám sát (nếu có)\n(ký, ghi rõ họ tên)",
-    "Nhà thầu thi công xây dựng\n(ký, ghi rõ họ tên)",
-    "Đơn vị thực hiện khảo sát\n(ký, ghi rõ họ tên)"
+    "Cột 1",
+    "Cột 2",
+    "Cột 3",
+    "Cột 4"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "Đại diện chủ đầu tư\n(ký, ghi rõ họ tên)",
+      "Cột 2": "Đơn vị tư vấn giám sát (nếu có)\n(ký, ghi rõ họ tên)",
+      "Cột 3": "Nhà thầu thi công xây dựng\n(ký, ghi rõ họ tên)",
+      "Cột 4": "Đơn vị thực hiện khảo sát\n(ký, ghi rõ họ tên)"
+    }
+  ],
   "footnotes": []
 }

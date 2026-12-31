@@ -6,35 +6,35 @@
   "templates": [
     {
       "template_id": "phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp",
-      "code": "phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp",
+      "code": "Phụ lục",
       "title": "MẪU THÔNG BÁO KHẢO SÁT SỰ QUAN TÂM DỰ ÁN PPP (Webform trên Hệ thống)",
-      "appendix_id": null,
+      "appendix_id": "phu_luc",
       "rel_path": "templates/phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp.md",
-      "sha256": "8ee52ea9e300ebf24444507a00fc216ca0042cea3b5366ca55e2cf676b21cca2",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "sha256": "d076123975645bdebe463e87b2166e5df958fc8163afbc120e9ebe756d5fe824",
+      "pdf_page_start": 18,
+      "pdf_page_end": 20,
       "referenced_by_clauses": []
     },
     {
       "template_id": "phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu",
-      "code": "phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu",
+      "code": "Phụ lục",
       "title": "NỘI DUNG TRAO ĐỔI VỀ HỒ SƠ MỜI THẦU ĐỐI VỚI DỰ ÁN ÁP DỤNG HÌNH THỨC ĐÀM PHÁN CẠNH TRANH (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của",
-      "appendix_id": null,
+      "appendix_id": "phu_luc",
       "rel_path": "templates/phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu.md",
-      "sha256": "5c5f2d569ffb2a9aab355110dfac2c9331359aa858c7c4340bc261b9484877a8",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "sha256": "6c5cc5aed7be42abf2f6f85f01fc5c9067d612b668035607a98d6d966107c8c0",
+      "pdf_page_start": 21,
+      "pdf_page_end": 26,
       "referenced_by_clauses": []
     },
     {
       "template_id": "phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu",
-      "code": "phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu",
+      "code": "Phụ lục",
       "title": "MẪU HỒ SƠ MỜI THẦU DỰ ÁN PPP (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)",
-      "appendix_id": null,
+      "appendix_id": "phu_luc",
       "rel_path": "templates/phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu.md",
-      "sha256": "9a237b8424f378e9f59f4a23a7d28c3d722ac2c76f6212358f512f2da30e764e",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "sha256": "69edad68c2d703e5a6613e15f89423175139d22531d86b0fc0552fb5d6d444b3",
+      "pdf_page_start": 27,
+      "pdf_page_end": 82,
       "referenced_by_clauses": []
     }
   ]

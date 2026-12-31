@@ -279,5 +279,3 @@ g) Kết luận và kiến nghị (nếu có)*.*
 
 <a id="dieu-12-khoan-2"></a>
 **2.** Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, các cá nhân, tổ chức phản ánh kịp thời về Bộ Xây dựng để được xem xét, hướng dẫn./.
-
-

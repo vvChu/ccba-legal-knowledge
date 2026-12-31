@@ -2,4 +2,709 @@ schema_version: '2.5'
 okf_spec: v2.5 Universal
 doc_id: thong_tu_37_2026_tt_bxd
 total_figures: 0
-figures: []
+total_supporting_media: 64
+figures:
+- figure_id: MEDIA_phu_luc_i_img_01
+  tag: phu_luc_i_img_01
+  slug: phu_luc_i_img_01
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_01)
+  image_relpath: figures/images/phu_luc_i_img_01.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 6
+  pdf_page_end: 6
+- figure_id: MEDIA_phu_luc_i_img_02
+  tag: phu_luc_i_img_02
+  slug: phu_luc_i_img_02
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_02)
+  image_relpath: figures/images/phu_luc_i_img_02.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 6
+  pdf_page_end: 6
+- figure_id: MEDIA_phu_luc_i_img_03
+  tag: phu_luc_i_img_03
+  slug: phu_luc_i_img_03
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_03)
+  image_relpath: figures/images/phu_luc_i_img_03.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 6
+  pdf_page_end: 6
+- figure_id: MEDIA_phu_luc_i_img_04
+  tag: phu_luc_i_img_04
+  slug: phu_luc_i_img_04
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_04)
+  image_relpath: figures/images/phu_luc_i_img_04.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 7
+  pdf_page_end: 7
+- figure_id: MEDIA_phu_luc_i_img_05
+  tag: phu_luc_i_img_05
+  slug: phu_luc_i_img_05
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_05)
+  image_relpath: figures/images/phu_luc_i_img_05.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 7
+  pdf_page_end: 7
+- figure_id: MEDIA_phu_luc_i_img_06
+  tag: phu_luc_i_img_06
+  slug: phu_luc_i_img_06
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_06)
+  image_relpath: figures/images/phu_luc_i_img_06.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 8
+  pdf_page_end: 8
+- figure_id: MEDIA_phu_luc_i_img_07
+  tag: phu_luc_i_img_07
+  slug: phu_luc_i_img_07
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_07)
+  image_relpath: figures/images/phu_luc_i_img_07.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 7
+  pdf_page_end: 7
+- figure_id: MEDIA_phu_luc_i_img_08
+  tag: phu_luc_i_img_08
+  slug: phu_luc_i_img_08
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_08)
+  image_relpath: figures/images/phu_luc_i_img_08.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 8
+  pdf_page_end: 8
+- figure_id: MEDIA_phu_luc_i_img_09
+  tag: phu_luc_i_img_09
+  slug: phu_luc_i_img_09
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_i_img_09)
+  image_relpath: figures/images/phu_luc_i_img_09.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md
+  pdf_page_start: 9
+  pdf_page_end: 9
+- figure_id: MEDIA_phu_luc_ii_img_10
+  tag: phu_luc_ii_img_10
+  slug: phu_luc_ii_img_10
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_ii_img_10)
+  image_relpath: figures/images/phu_luc_ii_img_10.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_thong.md
+  pdf_page_start: 21
+  pdf_page_end: 21
+- figure_id: MEDIA_phu_luc_iii_img_11
+  tag: phu_luc_iii_img_11
+  slug: phu_luc_iii_img_11
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_11)
+  image_relpath: figures/images/phu_luc_iii_img_11.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 24
+  pdf_page_end: 24
+- figure_id: MEDIA_phu_luc_iii_img_12
+  tag: phu_luc_iii_img_12
+  slug: phu_luc_iii_img_12
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_12)
+  image_relpath: figures/images/phu_luc_iii_img_12.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 24
+  pdf_page_end: 24
+- figure_id: MEDIA_phu_luc_iii_img_13
+  tag: phu_luc_iii_img_13
+  slug: phu_luc_iii_img_13
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_13)
+  image_relpath: figures/images/phu_luc_iii_img_13.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 25
+  pdf_page_end: 25
+- figure_id: MEDIA_phu_luc_iii_img_14
+  tag: phu_luc_iii_img_14
+  slug: phu_luc_iii_img_14
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_14)
+  image_relpath: figures/images/phu_luc_iii_img_14.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 25
+  pdf_page_end: 25
+- figure_id: MEDIA_phu_luc_iii_img_15
+  tag: phu_luc_iii_img_15
+  slug: phu_luc_iii_img_15
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_15)
+  image_relpath: figures/images/phu_luc_iii_img_15.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_phu_luc_iii_img_16
+  tag: phu_luc_iii_img_16
+  slug: phu_luc_iii_img_16
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_16)
+  image_relpath: figures/images/phu_luc_iii_img_16.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_phu_luc_iii_img_17
+  tag: phu_luc_iii_img_17
+  slug: phu_luc_iii_img_17
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_17)
+  image_relpath: figures/images/phu_luc_iii_img_17.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_phu_luc_iii_img_18
+  tag: phu_luc_iii_img_18
+  slug: phu_luc_iii_img_18
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_18)
+  image_relpath: figures/images/phu_luc_iii_img_18.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_phu_luc_iii_img_19
+  tag: phu_luc_iii_img_19
+  slug: phu_luc_iii_img_19
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_19)
+  image_relpath: figures/images/phu_luc_iii_img_19.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_phu_luc_iii_img_20
+  tag: phu_luc_iii_img_20
+  slug: phu_luc_iii_img_20
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_20)
+  image_relpath: figures/images/phu_luc_iii_img_20.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_phu_luc_iv_img_21
+  tag: phu_luc_iv_img_21
+  slug: phu_luc_iv_img_21
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iv_img_21)
+  image_relpath: figures/images/phu_luc_iv_img_21.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md
+  pdf_page_start: 43
+  pdf_page_end: 43
+- figure_id: MEDIA_phu_luc_iv_img_22
+  tag: phu_luc_iv_img_22
+  slug: phu_luc_iv_img_22
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iv_img_22)
+  image_relpath: figures/images/phu_luc_iv_img_22.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md
+  pdf_page_start: 44
+  pdf_page_end: 44
+- figure_id: MEDIA_phu_luc_iv_img_23
+  tag: phu_luc_iv_img_23
+  slug: phu_luc_iv_img_23
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iv_img_23)
+  image_relpath: figures/images/phu_luc_iv_img_23.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md
+  pdf_page_start: 45
+  pdf_page_end: 45
+- figure_id: MEDIA_phu_luc_iv_img_24
+  tag: phu_luc_iv_img_24
+  slug: phu_luc_iv_img_24
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iv_img_24)
+  image_relpath: figures/images/phu_luc_iv_img_24.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md
+  pdf_page_start: 46
+  pdf_page_end: 46
+- figure_id: MEDIA_phu_luc_iv_img_25
+  tag: phu_luc_iv_img_25
+  slug: phu_luc_iv_img_25
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iv_img_25)
+  image_relpath: figures/images/phu_luc_iv_img_25.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md
+  pdf_page_start: 47
+  pdf_page_end: 47
+- figure_id: MEDIA_phu_luc_iv_img_26
+  tag: phu_luc_iv_img_26
+  slug: phu_luc_iv_img_26
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iv_img_26)
+  image_relpath: figures/images/phu_luc_iv_img_26.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md
+  pdf_page_start: 48
+  pdf_page_end: 48
+- figure_id: MEDIA_phu_luc_v_img_27
+  tag: phu_luc_v_img_27
+  slug: phu_luc_v_img_27
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_27)
+  image_relpath: figures/images/phu_luc_v_img_27.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 145
+  pdf_page_end: 145
+- figure_id: MEDIA_phu_luc_v_img_28
+  tag: phu_luc_v_img_28
+  slug: phu_luc_v_img_28
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_28)
+  image_relpath: figures/images/phu_luc_v_img_28.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 145
+  pdf_page_end: 145
+- figure_id: MEDIA_phu_luc_v_img_29
+  tag: phu_luc_v_img_29
+  slug: phu_luc_v_img_29
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_29)
+  image_relpath: figures/images/phu_luc_v_img_29.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 145
+  pdf_page_end: 145
+- figure_id: MEDIA_phu_luc_v_img_30
+  tag: phu_luc_v_img_30
+  slug: phu_luc_v_img_30
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_30)
+  image_relpath: figures/images/phu_luc_v_img_30.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 146
+  pdf_page_end: 146
+- figure_id: MEDIA_phu_luc_v_img_31
+  tag: phu_luc_v_img_31
+  slug: phu_luc_v_img_31
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_31)
+  image_relpath: figures/images/phu_luc_v_img_31.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 146
+  pdf_page_end: 146
+- figure_id: MEDIA_phu_luc_v_img_32
+  tag: phu_luc_v_img_32
+  slug: phu_luc_v_img_32
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_32)
+  image_relpath: figures/images/phu_luc_v_img_32.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 146
+  pdf_page_end: 146
+- figure_id: MEDIA_phu_luc_v_img_33
+  tag: phu_luc_v_img_33
+  slug: phu_luc_v_img_33
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_33)
+  image_relpath: figures/images/phu_luc_v_img_33.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 146
+  pdf_page_end: 146
+- figure_id: MEDIA_phu_luc_v_img_34
+  tag: phu_luc_v_img_34
+  slug: phu_luc_v_img_34
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_34)
+  image_relpath: figures/images/phu_luc_v_img_34.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 147
+  pdf_page_end: 147
+- figure_id: MEDIA_phu_luc_v_img_35
+  tag: phu_luc_v_img_35
+  slug: phu_luc_v_img_35
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_35)
+  image_relpath: figures/images/phu_luc_v_img_35.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 147
+  pdf_page_end: 147
+- figure_id: MEDIA_phu_luc_v_img_36
+  tag: phu_luc_v_img_36
+  slug: phu_luc_v_img_36
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_36)
+  image_relpath: figures/images/phu_luc_v_img_36.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 147
+  pdf_page_end: 147
+- figure_id: MEDIA_phu_luc_v_img_37
+  tag: phu_luc_v_img_37
+  slug: phu_luc_v_img_37
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_37)
+  image_relpath: figures/images/phu_luc_v_img_37.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 147
+  pdf_page_end: 147
+- figure_id: MEDIA_phu_luc_v_img_38
+  tag: phu_luc_v_img_38
+  slug: phu_luc_v_img_38
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_38)
+  image_relpath: figures/images/phu_luc_v_img_38.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 148
+  pdf_page_end: 148
+- figure_id: MEDIA_phu_luc_v_img_39
+  tag: phu_luc_v_img_39
+  slug: phu_luc_v_img_39
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_39)
+  image_relpath: figures/images/phu_luc_v_img_39.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 143
+  pdf_page_end: 143
+- figure_id: MEDIA_phu_luc_v_img_40
+  tag: phu_luc_v_img_40
+  slug: phu_luc_v_img_40
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_40)
+  image_relpath: figures/images/phu_luc_v_img_40.jpg
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 148
+  pdf_page_end: 148
+- figure_id: MEDIA_phu_luc_v_img_41
+  tag: phu_luc_v_img_41
+  slug: phu_luc_v_img_41
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_41)
+  image_relpath: figures/images/phu_luc_v_img_41.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 148
+  pdf_page_end: 148
+- figure_id: MEDIA_phu_luc_v_img_42
+  tag: phu_luc_v_img_42
+  slug: phu_luc_v_img_42
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_42)
+  image_relpath: figures/images/phu_luc_v_img_42.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 148
+  pdf_page_end: 148
+- figure_id: MEDIA_phu_luc_v_img_43
+  tag: phu_luc_v_img_43
+  slug: phu_luc_v_img_43
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_43)
+  image_relpath: figures/images/phu_luc_v_img_43.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 148
+  pdf_page_end: 148
+- figure_id: MEDIA_phu_luc_v_img_44
+  tag: phu_luc_v_img_44
+  slug: phu_luc_v_img_44
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_44)
+  image_relpath: figures/images/phu_luc_v_img_44.jpg
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 148
+  pdf_page_end: 148
+- figure_id: MEDIA_phu_luc_v_img_45
+  tag: phu_luc_v_img_45
+  slug: phu_luc_v_img_45
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_45)
+  image_relpath: figures/images/phu_luc_v_img_45.jpg
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 149
+  pdf_page_end: 149
+- figure_id: MEDIA_phu_luc_v_img_46
+  tag: phu_luc_v_img_46
+  slug: phu_luc_v_img_46
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_46)
+  image_relpath: figures/images/phu_luc_v_img_46.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 149
+  pdf_page_end: 149
+- figure_id: MEDIA_phu_luc_v_img_47
+  tag: phu_luc_v_img_47
+  slug: phu_luc_v_img_47
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_47)
+  image_relpath: figures/images/phu_luc_v_img_47.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 149
+  pdf_page_end: 149
+- figure_id: MEDIA_phu_luc_v_img_48
+  tag: phu_luc_v_img_48
+  slug: phu_luc_v_img_48
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_48)
+  image_relpath: figures/images/phu_luc_v_img_48.jpg
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 150
+  pdf_page_end: 150
+- figure_id: MEDIA_phu_luc_v_img_49
+  tag: phu_luc_v_img_49
+  slug: phu_luc_v_img_49
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_49)
+  image_relpath: figures/images/phu_luc_v_img_49.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 150
+  pdf_page_end: 150
+- figure_id: MEDIA_phu_luc_v_img_50
+  tag: phu_luc_v_img_50
+  slug: phu_luc_v_img_50
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_50)
+  image_relpath: figures/images/phu_luc_v_img_50.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 150
+  pdf_page_end: 150
+- figure_id: MEDIA_phu_luc_v_img_51
+  tag: phu_luc_v_img_51
+  slug: phu_luc_v_img_51
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_51)
+  image_relpath: figures/images/phu_luc_v_img_51.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 150
+  pdf_page_end: 150
+- figure_id: MEDIA_phu_luc_v_img_52
+  tag: phu_luc_v_img_52
+  slug: phu_luc_v_img_52
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_52)
+  image_relpath: figures/images/phu_luc_v_img_52.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 151
+  pdf_page_end: 151
+- figure_id: MEDIA_phu_luc_v_img_53
+  tag: phu_luc_v_img_53
+  slug: phu_luc_v_img_53
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_53)
+  image_relpath: figures/images/phu_luc_v_img_53.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 152
+  pdf_page_end: 152
+- figure_id: MEDIA_phu_luc_v_img_54
+  tag: phu_luc_v_img_54
+  slug: phu_luc_v_img_54
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_54)
+  image_relpath: figures/images/phu_luc_v_img_54.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 152
+  pdf_page_end: 152
+- figure_id: MEDIA_phu_luc_v_img_55
+  tag: phu_luc_v_img_55
+  slug: phu_luc_v_img_55
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_55)
+  image_relpath: figures/images/phu_luc_v_img_55.jpg
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 152
+  pdf_page_end: 152
+- figure_id: MEDIA_phu_luc_v_img_56
+  tag: phu_luc_v_img_56
+  slug: phu_luc_v_img_56
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_56)
+  image_relpath: figures/images/phu_luc_v_img_56.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 152
+  pdf_page_end: 152
+- figure_id: MEDIA_phu_luc_v_img_57
+  tag: phu_luc_v_img_57
+  slug: phu_luc_v_img_57
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_57)
+  image_relpath: figures/images/phu_luc_v_img_57.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 152
+  pdf_page_end: 152
+- figure_id: MEDIA_phu_luc_v_img_58
+  tag: phu_luc_v_img_58
+  slug: phu_luc_v_img_58
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_img_58)
+  image_relpath: figures/images/phu_luc_v_img_58.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md
+  pdf_page_start: 152
+  pdf_page_end: 152
+- figure_id: MEDIA_phu_luc_vi_img_59
+  tag: phu_luc_vi_img_59
+  slug: phu_luc_vi_img_59
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_vi_img_59)
+  image_relpath: figures/images/phu_luc_vi_img_59.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md
+  pdf_page_start: 163
+  pdf_page_end: 163
+- figure_id: MEDIA_phu_luc_vi_img_60
+  tag: phu_luc_vi_img_60
+  slug: phu_luc_vi_img_60
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_vi_img_60)
+  image_relpath: figures/images/phu_luc_vi_img_60.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md
+  pdf_page_start: 163
+  pdf_page_end: 163
+- figure_id: MEDIA_phu_luc_vi_img_61
+  tag: phu_luc_vi_img_61
+  slug: phu_luc_vi_img_61
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_vi_img_61)
+  image_relpath: figures/images/phu_luc_vi_img_61.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md
+  pdf_page_start: 166
+  pdf_page_end: 166
+- figure_id: MEDIA_phu_luc_vi_img_62
+  tag: phu_luc_vi_img_62
+  slug: phu_luc_vi_img_62
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_vi_img_62)
+  image_relpath: figures/images/phu_luc_vi_img_62.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md
+  pdf_page_start: 167
+  pdf_page_end: 167
+- figure_id: MEDIA_phu_luc_vi_img_63
+  tag: phu_luc_vi_img_63
+  slug: phu_luc_vi_img_63
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_vi_img_63)
+  image_relpath: figures/images/phu_luc_vi_img_63.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md
+  pdf_page_start: 170
+  pdf_page_end: 170
+- figure_id: MEDIA_phu_luc_vi_img_64
+  tag: phu_luc_vi_img_64
+  slug: phu_luc_vi_img_64
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_vi_img_64)
+  image_relpath: figures/images/phu_luc_vi_img_64.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md
+  pdf_page_start: 171
+  pdf_page_end: 171

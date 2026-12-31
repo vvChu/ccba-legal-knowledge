@@ -55,5 +55,6 @@ n. …………………………………………………………………�
 
 *(Tên tổ chức xã hội nghề nghiệp)* chịu trách nhiệm về tính chính xác của các nội dung kê khai nêu trên và cam kết tuân thủ các quy định của pháp luật về cấp chứng chỉ hành nghề hoạt động xây dựng.
 
-|  | ĐẠI DIỆN TỔ CHỨC XÃ HỘI<br>NGHỀ NGHIỆP<br>(Ký, họ và tên, đóng dấu) |
+| Cột 1 | Cột 2 |
 | --- | --- |
+|  | ĐẠI DIỆN TỔ CHỨC XÃ HỘI<br>NGHỀ NGHIỆP<br>(Ký, họ và tên, đóng dấu) |

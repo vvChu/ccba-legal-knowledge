@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_2_1",
   "table_number": "2.1",
+  "part_id": null,
   "title": "BẢNG 2.1. TỔNG HỢP DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 12,
+  "unit": null,
+  "rows_count": 11,
   "columns_count": 6,
   "headers": [
     "TT",
@@ -14,7 +17,7 @@
     "Giá trị sau thuế",
     "Ký hiệu"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "[1]",
       "Nội dung chi phí": "[2]",

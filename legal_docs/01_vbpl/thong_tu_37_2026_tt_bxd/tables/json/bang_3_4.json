@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_4",
   "table_number": "3.4",
+  "part_id": null,
   "title": "BẢNG 3.4 — PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA",
   "title_source": "banner_row",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 13,
+  "unit": null,
+  "rows_count": 12,
   "columns_count": 4,
   "headers": [
     "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:",
@@ -12,64 +15,76 @@
     "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:",
     "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01"
   ],
-  "records": [
+  "rows": [
     {
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Đơn vị công tác:",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Đơn vị công tác:",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "Khu vực công bố:",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Số năm kinh nghiệm:",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Số năm kinh nghiệm:",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "Vùng (theo phân vùng Chính phủ):",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Lĩnh vực công tác:",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Lĩnh vực công tác:",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Địa điểm khảo sát ĐGNCXD:",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Địa điểm khảo sát ĐGNCXD:",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Thời gian khảo sát:",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Thời gian khảo sát:",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Đơn vị khảo sát:",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Đơn vị khảo sát:",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
-      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Tên công tác",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "STT",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Tên công tác",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "ĐGNCXD bình quân (đ/ngc)",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": "Ghi chú"
     },
     {
-      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "[2]",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "[1]",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "[2]",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "[3]",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": "[4]"
     },
     {
-      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Gia công, lắp dựng cốt thép",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "1",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Gia công, lắp dựng cốt thép",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
-      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Đổ bê tông",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "2",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Đổ bê tông",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
+    },
+    {
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "...",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     },
     {
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "",
-      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "",
-      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
-    },
-    {
-      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:": "Giá nhân công xây dựng bình quân (đ/ngc)",
+      "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:_2": "Giá nhân công xây dựng bình quân (đ/ngc)",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát:": "GiXD",
       "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01": ""
     }

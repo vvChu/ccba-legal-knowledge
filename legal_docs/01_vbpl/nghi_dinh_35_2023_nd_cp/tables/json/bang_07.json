@@ -1,11 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
   "table_number": "07",
+  "part_id": null,
   "title": "Bảng 07 (PHỤ LỤC VII)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 2,
-  "columns_count": 8,
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 7,
   "headers": [
     "STT",
     "Lĩnh vực hoạt động xây dựng",
@@ -13,10 +16,9 @@
     "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II",
     "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
     "Phạm vi hoạt động xây dựng của chứng chỉ năng lực",
-    "Ghi chú",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "5.5",
       "Lĩnh vực hoạt động xây dựng": "Thi công công tác xây dựng công trình công nghiệp năng lượng (không bao gồm các nội dung về công nghệ thuộc chuyên ngành điện), gồm:\n5.5.1. Nhiệt điện, điện địa nhiệt\n5.5.2. Điện hạt nhân\n5.5.3. Thủy điện\n5.5.4. Điện gió, điện mặt trời, điện thủy triều\n5.5.5. Điện sinh khối, điện rác, điện khí biogas\n5.5.6. Đường dây và trạm biến áp",

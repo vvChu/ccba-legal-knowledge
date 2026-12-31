@@ -407,8 +407,9 @@ Vật liệu:.………………….......................
 
 Ghi chú: Vật liệu cần ghi đầy đủ các thông tin chủng, loại.
 
-| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |
+| Cột 1 | Cột 2 | Cột 3 | Cột 4 |
 | --- | --- | --- | --- |
+| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |
 
 **PHIẾU KHẢO SÁT SỐ LIỆU NHÂN CÔNG TẠI CÔNG TRÌNH**
 
@@ -424,10 +425,8 @@ Thời gian khảo sát:………………………………………… Điều
 
 Tổ đội nhân công:..……………………..……………………………...
 
-| Stt | Nội dung công việc thực hiện | Thời gian | Thời gian | Thời gian | Thành phần nhân công — Nhân công thứ 1 (số lượng…) | Thành phần nhân công — Nhân công thứ 1 (số lượng…) | Thành phần nhân công — Nhân công thứ 2 (số lượng…) | Thành phần nhân công — Nhân công thứ 2 (số lượng…) | Thành phần nhân công — Nhân công thứ 3 (số lượng…) | Thành phần nhân công — Nhân công thứ 3 (số lượng…) | Thành phần nhân công — Nhân công thứ … (số lượng…) | Thành phần nhân công — Nhân công thứ … (số lượng…) | Ghi chú |
+| Stt | Nội dung công việc thực hiện | Thời gian — b.đầu — (h:ph) | Thời gian — k.thúc — (h:ph) | Thời gian — (∆ t) — (h:ph) | Thành phần nhân công — Nhân công thứ 1 (số lượng…) — b.đầu — (h:ph) | Thành phần nhân công — Nhân công thứ 1 (số lượng…) — k.thúc — (h:ph) | Thành phần nhân công — Nhân công thứ 2 (số lượng…) — b.đầu — (h:ph) | Thành phần nhân công — Nhân công thứ 2 (số lượng…) — k.thúc — (h:ph) | Thành phần nhân công — Nhân công thứ 3 (số lượng…) — b.đầu — (h:ph) | Thành phần nhân công — Nhân công thứ 3 (số lượng…) — k.thúc — (h:ph) | Thành phần nhân công — Nhân công thứ … (số lượng…) — b.đầu — (h:ph) | Thành phần nhân công — Nhân công thứ … (số lượng…) — k.thúc — (h:ph) | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Stt | Nội dung công việc thực hiện | b.đầu | k.thúc | (∆ t) | b.đầu | k.thúc | b.đầu | k.thúc | b.đầu | k.thúc | b.đầu | k.thúc | Ghi chú |
-| Stt | Nội dung công việc thực hiện | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | Ghi chú |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) | (…) | (….) | (…) |
 | 1 | Công đoạn/bước công việc thứ 1 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2 | Công đoạn/bước công việc thứ 2 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -441,8 +440,9 @@ Ghi chú:
 
 - Đính kèm danh sách thông tin của nhân công do chủ đầu tư, nhà thầu cung cấp.
 
-| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |
+| Cột 1 | Cột 2 | Cột 3 | Cột 4 |
 | --- | --- | --- | --- |
+| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |
 
 **PHIẾU KHẢO SÁT SỐ LIỆU MÁY THI CÔNG TẠI CÔNG TRÌNH**
 
@@ -458,10 +458,8 @@ Thời gian khảo sát:…………………………………………… Đi�
 
 Máy thi công (MTC): ………………………..……………………………...
 
-| Stt | Nội dung công việc thực hiện | Thời gian | Thời gian | Thời gian | Thành phần máy thi công — MTC thứ 1 | Thành phần máy thi công — MTC thứ 1 | Thành phần máy thi công — MTC thứ 2 | Thành phần máy thi công — MTC thứ 2 | Thành phần máy thi công — MTC thứ 3 | Thành phần máy thi công — MTC thứ 3 | Thành phần máy thi công — MTC thứ … (số lượng…) | Thành phần máy thi công — MTC thứ … (số lượng…) | Ghi chú |
+| Stt | Nội dung công việc thực hiện | Thời gian — b.đầu | Thời gian — k.thúc | Thời gian — (∆ t) | Thành phần máy thi công — MTC thứ 1 — (số lượng…) — b.đầu | Thành phần máy thi công — MTC thứ 1 — (số lượng…) — k.thúc | Thành phần máy thi công — MTC thứ 2 — (số lượng…) — b.đầu | Thành phần máy thi công — MTC thứ 2 — (số lượng…) — k.thúc | Thành phần máy thi công — MTC thứ 3 — (số lượng…) — b.đầu | Thành phần máy thi công — MTC thứ 3 — (số lượng…) — k.thúc | Thành phần máy thi công — MTC thứ … (số lượng…) — b.đầu | Thành phần máy thi công — MTC thứ … (số lượng…) — k.thúc | Ghi chú |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Stt | Nội dung công việc thực hiện | Thời gian | Thời gian | Thời gian | (số lượng…) | (số lượng…) | (số lượng…) | (số lượng…) | (số lượng…) | (số lượng…) | MTC thứ … (số lượng…) | MTC thứ … (số lượng…) | Ghi chú |
-| Stt | Nội dung công việc thực hiện | b.đầu | k.thúc | (∆ t) | b.đầu | k.thúc | b.đầu | k.thúc | b.đầu | k.thúc | b.đầu | k.thúc | Ghi chú |
 | Stt | Nội dung công việc thực hiện | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | (h:ph) | Ghi chú |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11) | (…) | (…) | (…) |
 | 1 | Công đoạn/bước công việc thứ 1 |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -474,5 +472,6 @@ Ghi chú:
 
 - Đính kèm danh sách máy với đầy đủ các thông tin sau: Tên, chủng loại, xuất xứ máy; thông số kỹ thuật của máy (như: công suất, trọng tải, trọng lượng, dung tích,...) do chủ đầu tư, nhà thầu cung cấp.
 
-| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |
+| Cột 1 | Cột 2 | Cột 3 | Cột 4 |
 | --- | --- | --- | --- |
+| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |

@@ -1,83 +1,84 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_19",
   "table_number": "19",
+  "part_id": null,
   "title": "Bảng 19 (PHỤ LỤC III)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 9,
-  "columns_count": 6,
+  "columns_count": 5,
   "headers": [
     "STT",
     "NỘI DUNG CHI PHÍ",
-    "GIÁ TRỊ TRƯỚC THUẾ",
-    "THUẾ GTGT",
-    "GIÁ TRỊ SAU THUẾ",
+    "CÁCH TÍNH",
+    "GIÁ TRỊ",
     "KÝ HIỆU"
   ],
-  "records": [
+  "rows": [
     {
-      "STT": "",
-      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GXD"
+      "STT": "I",
+      "NỘI DUNG CHI PHÍ": "Chi phí trực tiếp",
+      "CÁCH TÍNH": "",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "T"
+    },
+    {
+      "STT": "II",
+      "NỘI DUNG CHI PHÍ": "Chi phí gián tiếp",
+      "CÁCH TÍNH": "C + TT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GT"
     },
     {
       "STT": "1",
-      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng của công trình thuộc dự án",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": ""
+      "NỘI DUNG CHI PHÍ": "Chi phí chung",
+      "CÁCH TÍNH": "T × Tỷ lệ × 50%",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "C"
     },
     {
       "STT": "2",
-      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng công trình, hạng mục công trình tạm, phụ trợ phục vụ thi công thuộc công trình:",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
+      "NỘI DUNG CHI PHÍ": "Chi phí một số công việc không xác định được khối lượng từ thiết kế",
+      "CÁCH TÍNH": "T × Tỷ lệ × 50%",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "TT"
+    },
+    {
+      "STT": "III",
+      "NỘI DUNG CHI PHÍ": "Thu nhập chịu thuế tính trước",
+      "CÁCH TÍNH": "(T + GT) × Tỷ lệ × 50%",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "TL"
+    },
+    {
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng trước thuế",
+      "CÁCH TÍNH": "(T + GT + TL)",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GXDTT"
+    },
+    {
+      "STT": "IV",
+      "NỘI DUNG CHI PHÍ": "Thuế giá trị gia tăng",
+      "CÁCH TÍNH": "GXDTT x TGTGT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "GTGT"
+    },
+    {
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "CHI PHÍ XÂY DỰNG SAU THUẾ",
+      "CÁCH TÍNH": "GXDTT + GTGT",
+      "GIÁ TRỊ": "",
       "KÝ HIỆU": ""
     },
     {
-      "STT": "2.1",
-      "NỘI DUNG CHI PHÍ": "Kho bãi chứa vật liệu (nếu có)",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": ""
-    },
-    {
-      "STT": "2.2",
-      "NỘI DUNG CHI PHÍ": "Nhà bao che cho máy (nếu có)",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": ""
-    },
-    {
-      "STT": "…",
-      "NỘI DUNG CHI PHÍ": "…..",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": ""
-    },
-    {
-      "STT": "3",
+      "STT": "V",
       "NỘI DUNG CHI PHÍ": "Chi phí nhà tạm để ở và điều hành thi công",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": ""
-    },
-    {
-      "STT": "4",
-      "NỘI DUNG CHI PHÍ": "Chi phí phá dỡ (nếu có)",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": ""
+      "CÁCH TÍNH": "GXDTT x Tỷ lệ x TGTGT",
+      "GIÁ TRỊ": "",
+      "KÝ HIỆU": "LT"
     }
   ],
   "footnotes": []

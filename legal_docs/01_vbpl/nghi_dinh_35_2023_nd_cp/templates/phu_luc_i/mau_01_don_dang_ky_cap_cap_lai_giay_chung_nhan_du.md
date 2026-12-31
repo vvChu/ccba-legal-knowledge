@@ -47,5 +47,6 @@ Mã số thuế: ………………………………………………………
 
 (***Ghi chú:*** Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng chịu trách nhiệm về tính chính xác, hợp pháp của hồ sơ và nội dung kê khai trong đơn; cam kết hành nghề hoạt động thí nghiệm chuyên ngành xây dựng theo đúng nội dung ghi trong Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng được cấp và tuân thủ các quy định của pháp luật có liên quan).
 
-|  | ĐẠI DIỆN<br>TỔ CHỨC HOẠT ĐỘNG<br>THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG<br>(Ký tên, đóng dấu) |
+| Cột 1 | Cột 2 |
 | --- | --- |
+|  | ĐẠI DIỆN<br>TỔ CHỨC HOẠT ĐỘNG<br>THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG<br>(Ký tên, đóng dấu) |

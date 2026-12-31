@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_3",
   "table_number": "3.3",
+  "part_id": null,
   "title": "BẢNG 3.3 — PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH",
   "title_source": "banner_row",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 14,
+  "unit": null,
+  "rows_count": 13,
   "columns_count": 7,
   "headers": [
     "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:",
@@ -15,82 +18,121 @@
     "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:",
     "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01"
   ],
-  "records": [
+  "rows": [
     {
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Tên công trình:",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Tên công trình:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "Khu vực công bố:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Loại công trình:",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Loại công trình:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "Vùng (phân vùng Chính phủ):",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Tên chủ đầu tư:",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Tên chủ đầu tư:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "Nguồn vốn dự án:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Tên nhà thầu xây dựng:",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Tên nhà thầu xây dựng:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Địa điểm xây dựng công trình:",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Địa điểm xây dựng công trình:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Thời gian khảo sát:",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Thời gian khảo sát:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Đơn vị khảo sát:",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Đơn vị khảo sát:",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Tên công tác xây dựng",
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "Định mức hao phí lao động thực hiện công tác xây dựng tại cột (3) (trong hồ sơ khảo sát)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "STT",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Tên công tác xây dựng",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "ĐVT",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "Chi phí nhân công để thực hiện 1 đơn vị công tác xây dựng (trong hồ sơ khảo sát)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "Định mức hao phí lao động thực hiện công tác xây dựng tại cột (3) (trong hồ sơ khảo sát)",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "Giá nhân công xây dựng được khảo sát",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": "Ghi chú"
     },
     {
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "(2)",
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "(4)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "(1)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "(2)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "(3)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "(4)",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "(5)=(3)/(4)",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": "(6)"
     },
     {
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "SX, LD cốt thép BT tại chỗ, cốt thép lanh tô, giằng tường đk<10mm, chiều cao <=50m",
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "1",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "SX, LD cốt thép BT tại chỗ, cốt thép lanh tô, giằng tường đk<10mm, chiều cao <=50m",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "tấn",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Sản xuất lắp dựng, tháo dỡ ván khuôn lanh tô, giằng tường bằng ván ép phủ phim",
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "2",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Sản xuất lắp dựng, tháo dỡ ván khuôn lanh tô, giằng tường bằng ván ép phủ phim",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "m2",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "...",
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "..",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "...",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "...",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     },
     {
-      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "Giá nhân công xây dựng bình quân nhóm (đ/ngc)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:": "",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:_2": "Giá nhân công xây dựng bình quân nhóm (đ/ngc)",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH": "Giá nhân công xây dựng bình quân nhóm (đ/ngc)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_2": "Giá nhân công xây dựng bình quân nhóm (đ/ngc)",
+      "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH_3": "Giá nhân công xây dựng bình quân nhóm (đ/ngc)",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát:": "",
       "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01": ""
     }

@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
   "table_number": "08",
+  "part_id": null,
   "title": "Bảng 08 (PHỤ LỤC VII)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 2,
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,7 +17,7 @@
     "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "5.6",
       "Lĩnh vực hoạt động xây dựng": "5.6.1. Đường bộ",

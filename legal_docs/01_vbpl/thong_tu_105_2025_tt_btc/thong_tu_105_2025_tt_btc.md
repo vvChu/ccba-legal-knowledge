@@ -83,7 +83,6 @@ d) Chứng chỉ nghiệp vụ chuyên môn về đấu thầu hết hiệu lự
 
 **2.** Thông tin của cá nhân bị thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu trong cơ sở dữ liệu trên Hệ thống thể hiện trạng thái *“chứng chỉ bị thu hồi”.”*
 
-<a id="dieu-1-khoan-6"></a>
 **6.** Sửa đổi, bổ sung một số điểm, khoản của Điều 14 như sau:
 
 a) Sửa đổi, bổ sung điểm a khoản 1 như sau:

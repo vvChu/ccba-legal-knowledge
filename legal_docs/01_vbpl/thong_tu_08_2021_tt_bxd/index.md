@@ -20,11 +20,11 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng](./thong_tu_08_2021_tt_bxd.md#dieu-1) `[L28–L29]`
-- [Điều 2. Phương pháp xác định chi phí lập và tổ chức thực hiện quy chế quản lý kiến trúc](./thong_tu_08_2021_tt_bxd.md#dieu-2) `[L38–L39]`
-- [Điều 3. Xác định chi phí lập, thẩm định và tổ chức thực hiện quy chế quản lý kiến trúc](./thong_tu_08_2021_tt_bxd.md#dieu-3) `[L90–L91]`
-- [Điều 4. Quy định chuyển tiếp](./thong_tu_08_2021_tt_bxd.md#dieu-4) `[L118–L119]`
-- [Điều 5. Hiệu lực thi hành](./thong_tu_08_2021_tt_bxd.md#dieu-5) `[L128–L133]`
+- [Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng](./thong_tu_08_2021_tt_bxd.md#dieu-1) `[L27–L28]`
+- [Điều 2. Phương pháp xác định chi phí lập và tổ chức thực hiện quy chế quản lý kiến trúc](./thong_tu_08_2021_tt_bxd.md#dieu-2) `[L37–L38]`
+- [Điều 3. Xác định chi phí lập, thẩm định và tổ chức thực hiện quy chế quản lý kiến trúc](./thong_tu_08_2021_tt_bxd.md#dieu-3) `[L89–L90]`
+- [Điều 4. Quy định chuyển tiếp](./thong_tu_08_2021_tt_bxd.md#dieu-4) `[L117–L118]`
+- [Điều 5. Hiệu lực thi hành](./thong_tu_08_2021_tt_bxd.md#dieu-5) `[L127–L132]`
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 

@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 01 (PHỤ LỤC I)",
       "title_source": "section_context",
-      "rows_count": 3,
+      "rows_count": 2,
       "columns_count": 4,
       "headers": [
         "Nội dung",
@@ -24,8 +24,8 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 9,
+      "pdf_page_end": 11,
       "referenced_by_clauses": []
     },
     {
@@ -36,7 +36,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 02 (PHỤ LỤC I)",
       "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 6,
       "headers": [
         "Stt",
@@ -52,8 +52,8 @@
       "footnotes": [
         "Ghi chú: Vật liệu cần ghi đầy đủ các thông tin chủng, loại."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 16,
+      "pdf_page_end": 18,
       "referenced_by_clauses": []
     },
     {
@@ -67,17 +67,17 @@
       "rows_count": 1,
       "columns_count": 4,
       "headers": [
-        "Đại diện chủ đầu tư\n(ký, ghi rõ họ tên)",
-        "Đơn vị tư vấn giám sát (nếu có)\n(ký, ghi rõ họ tên)",
-        "Nhà thầu thi công xây dựng\n(ký, ghi rõ họ tên)",
-        "Đơn vị thực hiện khảo sát\n(ký, ghi rõ họ tên)"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3",
+        "Cột 4"
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 16,
+      "pdf_page_end": 18,
       "referenced_by_clauses": []
     },
     {
@@ -88,22 +88,22 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 04 (PHỤ LỤC I)",
       "title_source": "section_context",
-      "rows_count": 7,
+      "rows_count": 4,
       "columns_count": 14,
       "headers": [
         "Stt",
         "Nội dung công việc thực hiện",
-        "Thời gian",
-        "Thời gian",
-        "Thời gian",
-        "Thành phần nhân công — Nhân công thứ 1 (số lượng…)",
-        "Thành phần nhân công — Nhân công thứ 1 (số lượng…)",
-        "Thành phần nhân công — Nhân công thứ 2 (số lượng…)",
-        "Thành phần nhân công — Nhân công thứ 2 (số lượng…)",
-        "Thành phần nhân công — Nhân công thứ 3 (số lượng…)",
-        "Thành phần nhân công — Nhân công thứ 3 (số lượng…)",
-        "Thành phần nhân công — Nhân công thứ … (số lượng…)",
-        "Thành phần nhân công — Nhân công thứ … (số lượng…)",
+        "Thời gian — b.đầu — (h:ph)",
+        "Thời gian — k.thúc — (h:ph)",
+        "Thời gian — (∆ t) — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ 1 (số lượng…) — b.đầu — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ 1 (số lượng…) — k.thúc — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ 2 (số lượng…) — b.đầu — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ 2 (số lượng…) — k.thúc — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ 3 (số lượng…) — b.đầu — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ 3 (số lượng…) — k.thúc — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ … (số lượng…) — b.đầu — (h:ph)",
+        "Thành phần nhân công — Nhân công thứ … (số lượng…) — k.thúc — (h:ph)",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_04.csv",
@@ -115,8 +115,8 @@
         "- Nhân công thứ 1, nhân công thứ 2, nhân công thứ 3, nhân công thứ…tương ứng với công đoạn/bước công việc thứ 1, công đoạn/bước công việc thứ 2, công đoạn/bước công việc thứ 3, công đoạn/bước công việc thứ…",
         "- Đính kèm danh sách thông tin của nhân công do chủ đầu tư, nhà thầu cung cấp."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 17,
+      "pdf_page_end": 18,
       "referenced_by_clauses": []
     },
     {
@@ -130,17 +130,17 @@
       "rows_count": 1,
       "columns_count": 4,
       "headers": [
-        "Đại diện chủ đầu tư\n(ký, ghi rõ họ tên)",
-        "Đơn vị tư vấn giám sát (nếu có)\n(ký, ghi rõ họ tên)",
-        "Nhà thầu thi công xây dựng\n(ký, ghi rõ họ tên)",
-        "Đơn vị thực hiện khảo sát\n(ký, ghi rõ họ tên)"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3",
+        "Cột 4"
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 16,
+      "pdf_page_end": 18,
       "referenced_by_clauses": []
     },
     {
@@ -151,22 +151,22 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 06 (PHỤ LỤC I)",
       "title_source": "section_context",
-      "rows_count": 8,
+      "rows_count": 5,
       "columns_count": 14,
       "headers": [
         "Stt",
         "Nội dung công việc thực hiện",
-        "Thời gian",
-        "Thời gian",
-        "Thời gian",
-        "Thành phần máy thi công — MTC thứ 1",
-        "Thành phần máy thi công — MTC thứ 1",
-        "Thành phần máy thi công — MTC thứ 2",
-        "Thành phần máy thi công — MTC thứ 2",
-        "Thành phần máy thi công — MTC thứ 3",
-        "Thành phần máy thi công — MTC thứ 3",
-        "Thành phần máy thi công — MTC thứ … (số lượng…)",
-        "Thành phần máy thi công — MTC thứ … (số lượng…)",
+        "Thời gian — b.đầu",
+        "Thời gian — k.thúc",
+        "Thời gian — (∆ t)",
+        "Thành phần máy thi công — MTC thứ 1 — (số lượng…) — b.đầu",
+        "Thành phần máy thi công — MTC thứ 1 — (số lượng…) — k.thúc",
+        "Thành phần máy thi công — MTC thứ 2 — (số lượng…) — b.đầu",
+        "Thành phần máy thi công — MTC thứ 2 — (số lượng…) — k.thúc",
+        "Thành phần máy thi công — MTC thứ 3 — (số lượng…) — b.đầu",
+        "Thành phần máy thi công — MTC thứ 3 — (số lượng…) — k.thúc",
+        "Thành phần máy thi công — MTC thứ … (số lượng…) — b.đầu",
+        "Thành phần máy thi công — MTC thứ … (số lượng…) — k.thúc",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_06.csv",
@@ -177,8 +177,8 @@
         "- Cột (3), (4) thời gian bắt đầu và kết thúc cho từng công đoạn/bước công việc của công tác xây dựng. Trường hợp xuất hiện thời gian ngừng thi công cần ghi chép đầy đủ thời gian bắt đầu, kết thúc khi ngừng thi công, lý do ngừng thi công được ghi vào cột ghi chú.",
         "- Đính kèm danh sách máy với đầy đủ các thông tin sau: Tên, chủng loại, xuất xứ máy; thông số kỹ thuật của máy (như: công suất, trọng tải, trọng lượng, dung tích,...) do chủ đầu tư, nhà thầu cung cấp."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 18,
+      "pdf_page_end": 18,
       "referenced_by_clauses": []
     },
     {
@@ -192,17 +192,17 @@
       "rows_count": 1,
       "columns_count": 4,
       "headers": [
-        "Đại diện chủ đầu tư\n(ký, ghi rõ họ tên)",
-        "Đơn vị tư vấn giám sát (nếu có)\n(ký, ghi rõ họ tên)",
-        "Nhà thầu thi công xây dựng\n(ký, ghi rõ họ tên)",
-        "Đơn vị thực hiện khảo sát\n(ký, ghi rõ họ tên)"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3",
+        "Cột 4"
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 16,
+      "pdf_page_end": 18,
       "referenced_by_clauses": []
     },
     {
@@ -213,7 +213,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 08 (PHỤ LỤC III)",
       "title_source": "section_context",
-      "rows_count": 7,
+      "rows_count": 6,
       "columns_count": 5,
       "headers": [
         "TT",
@@ -226,8 +226,8 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
       "referenced_by_clauses": []
     },
     {
@@ -238,7 +238,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 09 (PHỤ LỤC III)",
       "title_source": "section_context",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 5,
       "headers": [
         "TT",
@@ -251,8 +251,8 @@
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
       "referenced_by_clauses": []
     },
     {
@@ -260,10 +260,10 @@
       "file_stem": "bang_10",
       "table_number": "10",
       "part_id": null,
-      "archetype": "FLAT_MATRIX",
+      "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 10 (PHỤ LỤC III)",
       "title_source": "section_context",
-      "rows_count": 17,
+      "rows_count": 13,
       "columns_count": 5,
       "headers": [
         "TT",
@@ -276,8 +276,8 @@
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
       "referenced_by_clauses": []
     },
     {
@@ -288,7 +288,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "BẢNG 3.1 — DANH MỤC NHÓM NHÂN CÔNG",
       "title_source": "caption",
-      "rows_count": 18,
+      "rows_count": 17,
       "columns_count": 3,
       "headers": [
         "Stt",
@@ -301,8 +301,8 @@
       "footnotes": [
         "Ghi chú: đối với các công tác xây dựng thuộc một số các công trình chuyên ngành, đặc thù thì thực hiện theo hướng dẫn, quy định của ngành (nếu có)"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 32,
+      "pdf_page_end": 32,
       "referenced_by_clauses": [
         "dieu-2-khoan-3",
         "phu-luc-iii"
@@ -316,7 +316,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "BẢNG 3.2 — PHIẾU KHẢO SÁT TỔ ĐỘI, THU THẬP GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÔNG TRÌNH",
       "title_source": "banner_row",
-      "rows_count": 20,
+      "rows_count": 19,
       "columns_count": 4,
       "headers": [
         "PHIẾU KHẢO SÁT TỔ ĐỘI, THU THẬP GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÔNG TRÌNH — Tên dự án:",
@@ -328,8 +328,8 @@
       "json_path": "tables/json/bang_3_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 33,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -345,16 +345,16 @@
       "rows_count": 1,
       "columns_count": 3,
       "headers": [
-        "Đơn vị khảo sát",
-        "Đại diện nhà thầu",
-        "Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3"
       ],
       "csv_path": "tables/csv/bang_13.csv",
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 33,
+      "pdf_page_end": 33,
       "referenced_by_clauses": []
     },
     {
@@ -365,7 +365,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "BẢNG 3.3 — PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH",
       "title_source": "banner_row",
-      "rows_count": 14,
+      "rows_count": 13,
       "columns_count": 7,
       "headers": [
         "PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án:",
@@ -380,8 +380,8 @@
       "json_path": "tables/json/bang_3_3.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 34,
+      "pdf_page_end": 34,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -397,16 +397,16 @@
       "rows_count": 1,
       "columns_count": 3,
       "headers": [
-        "Đơn vị khảo sát",
-        "Chủ đầu tư",
-        "Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3"
       ],
       "csv_path": "tables/csv/bang_15.csv",
       "json_path": "tables/json/bang_15.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 34,
+      "pdf_page_end": 34,
       "referenced_by_clauses": []
     },
     {
@@ -417,7 +417,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "BẢNG 3.4 — PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA",
       "title_source": "banner_row",
-      "rows_count": 13,
+      "rows_count": 12,
       "columns_count": 4,
       "headers": [
         "PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia:",
@@ -429,8 +429,8 @@
       "json_path": "tables/json/bang_3_4.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -446,16 +446,16 @@
       "rows_count": 1,
       "columns_count": 3,
       "headers": [
-        "Đơn vị khảo sát",
-        "Chuyên gia",
-        "Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3"
       ],
       "csv_path": "tables/csv/bang_17.csv",
       "json_path": "tables/json/bang_17.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 35,
+      "pdf_page_end": 35,
       "referenced_by_clauses": []
     },
     {
@@ -466,7 +466,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "BẢNG 3.5 — BẢNG TỔNG HỢP GIÁ NHÂN CÔNG XÂY DỰNG TỪNG KHU VỰC CỦA ĐỊA PHƯƠNG",
       "title_source": "caption",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 14,
       "headers": [
         "Thời gian tiến hành khảo sát:",
@@ -488,8 +488,8 @@
       "json_path": "tables/json/bang_3_5.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 36,
+      "pdf_page_end": 36,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -505,15 +505,15 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "ĐƠN VỊ KHẢO SÁT",
-        "ĐẠI DIỆN CƠ QUAN ĐƯỢC PHÂN CÔNG THỰC HIỆN NHIỆM VỤ XÂY DỰNG"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_19.csv",
       "json_path": "tables/json/bang_19.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 36,
+      "pdf_page_end": 36,
       "referenced_by_clauses": []
     },
     {
@@ -524,7 +524,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "BẢNG 3.6 — PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÁC DOANH NGHIỆP/ TỔ CHỨC/… NƠI THỰC HIỆN DỰ ÁN",
       "title_source": "banner_row",
-      "rows_count": 15,
+      "rows_count": 14,
       "columns_count": 4,
       "headers": [
         "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÁC DOANH NGHIỆP/ TỔ CHỨC/… NƠI THỰC HIỆN DỰ ÁN — Tên dự án/công trình:",
@@ -536,8 +536,8 @@
       "json_path": "tables/json/bang_3_6.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -553,16 +553,16 @@
       "rows_count": 1,
       "columns_count": 3,
       "headers": [
-        "Đơn vị khảo sát",
-        "Đại diện doanh nghiệp được khảo sát",
-        "Đại diện đơn vị Tổ chức khảo sát"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3"
       ],
       "csv_path": "tables/csv/bang_21.csv",
       "json_path": "tables/json/bang_21.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
       "referenced_by_clauses": []
     },
     {
@@ -573,7 +573,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "BẢNG 3.7 — PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP",
       "title_source": "banner_row",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 5,
       "headers": [
         "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát",
@@ -586,8 +586,8 @@
       "json_path": "tables/json/bang_3_7.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -603,15 +603,15 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "Đơn vị khảo sát",
-        "Đại diện đơn vị Tổ chức khảo sát"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_23.csv",
       "json_path": "tables/json/bang_23.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
       "referenced_by_clauses": []
     },
     {
@@ -622,7 +622,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 24 (CHƯƠNG I: MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG)",
       "title_source": "section_context",
-      "rows_count": 663,
+      "rows_count": 662,
       "columns_count": 9,
       "headers": [
         "Mã hiệu",
@@ -639,8 +639,8 @@
       "json_path": "tables/json/bang_24.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 51,
+      "pdf_page_end": 143,
       "referenced_by_clauses": []
     },
     {
@@ -651,7 +651,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 25 (CHƯƠNG II: MÁY VÀ THIẾT BỊ CHUYÊN DÙNG KHẢO SÁT, THÍ NGHIỆM)",
       "title_source": "section_context",
-      "rows_count": 277,
+      "rows_count": 276,
       "columns_count": 7,
       "headers": [
         "Mã hiệu",
@@ -668,8 +668,8 @@
       "footnotes": [
         "Ghi chú: Một số loại máy và thiết bị thi công không có thông tin nguyên giá tham khảo, việc xác định nguyên giá của máy và thiết bị thi công theo hướng dẫn nêu tại điểm c, khoản 1 Mục III Phụ lục này."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 118,
+      "pdf_page_end": 142,
       "referenced_by_clauses": []
     },
     {
@@ -677,24 +677,24 @@
       "file_stem": "bang_26",
       "table_number": "26",
       "part_id": null,
-      "archetype": "FLAT_MATRIX",
+      "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 26 (PHỤ LỤC V)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 5,
       "headers": [
-        "Giá trị chỉ số giá kỳ công bố theo năm gốc mới",
-        "=",
-        "Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc cũ",
-        "x",
-        "Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc mới"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3",
+        "Cột 4",
+        "Cột 5"
       ],
       "csv_path": "tables/csv/bang_26.csv",
       "json_path": "tables/json/bang_26.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 153,
+      "pdf_page_end": 155,
       "referenced_by_clauses": []
     },
     {
@@ -702,24 +702,24 @@
       "file_stem": "bang_27",
       "table_number": "27",
       "part_id": null,
-      "archetype": "FLAT_MATRIX",
+      "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 27 (PHỤ LỤC V)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 5,
       "headers": [
-        "Giá trị chỉ số giá kỳ công bố theo năm gốc cũ",
-        "=",
-        "Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc mới",
-        "x",
-        "Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc cũ"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3",
+        "Cột 4",
+        "Cột 5"
       ],
       "csv_path": "tables/csv/bang_27.csv",
       "json_path": "tables/json/bang_27.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 153,
+      "pdf_page_end": 155,
       "referenced_by_clauses": []
     },
     {
@@ -730,7 +730,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 28 (PHỤ LỤC V)",
       "title_source": "section_context",
-      "rows_count": 40,
+      "rows_count": 39,
       "columns_count": 2,
       "headers": [
         "STT",
@@ -744,8 +744,8 @@
         "- Căn cứ vào những công trình được xây dựng phổ biến trên địa bàn địa phương để lựa chọn danh mục công trình để công bố chỉ số giá xây dựng cho phù hợp.",
         "- Trong danh mục loại công trình cần thể hiện chi tiết về đặc điểm chung để phân biệt về mặt kỹ thuật của loại công trình (ví dụ loại công trình cầu (cầu bê tông, cầu thép); loại công trình đường (đường bê tông xi măng, đường bê tông nhựa)."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 154,
+      "pdf_page_end": 155,
       "referenced_by_clauses": []
     },
     {
@@ -756,12 +756,11 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 5.1: CHỈ SỐ GIÁ XÂY DỰNG CÔNG TRÌNH THÁNG/QUÝ..... NĂM TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ...",
       "title_source": "caption",
-      "rows_count": 21,
-      "columns_count": 4,
+      "rows_count": 20,
+      "columns_count": 3,
       "headers": [
         "STT",
         "Loại công trình",
-        "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)",
         "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)"
       ],
       "csv_path": "tables/csv/bang_5_1.csv",
@@ -769,7 +768,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 156,
-      "pdf_page_end": 157,
+      "pdf_page_end": 156,
       "referenced_by_clauses": [
         "phu-luc-v"
       ]
@@ -782,7 +781,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 5.2: CHỈ SỐ GIÁ PHẦN XÂY DỰNG THÁNG/QUÝ..... NĂM TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ...",
       "title_source": "caption",
-      "rows_count": 21,
+      "rows_count": 20,
       "columns_count": 4,
       "headers": [
         "STT",
@@ -795,7 +794,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 157,
-      "pdf_page_end": 158,
+      "pdf_page_end": 157,
       "referenced_by_clauses": [
         "phu-luc-v"
       ]
@@ -808,7 +807,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 5.3: CHỈ SỐ GIÁ VẬT LIỆU, NHÂN CÔNG, MÁY THI CÔNG THÁNG/QUÝ..... NĂM....TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ...",
       "title_source": "caption",
-      "rows_count": 21,
+      "rows_count": 20,
       "columns_count": 8,
       "headers": [
         "STT",
@@ -825,7 +824,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 158,
-      "pdf_page_end": 159,
+      "pdf_page_end": 158,
       "referenced_by_clauses": [
         "phu-luc-v"
       ]
@@ -838,7 +837,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 5.4: CHỈ SỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ..... NĂM.... TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ...",
       "title_source": "caption",
-      "rows_count": 18,
+      "rows_count": 17,
       "columns_count": 4,
       "headers": [
         "STT",
@@ -851,7 +850,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 159,
-      "pdf_page_end": 172,
+      "pdf_page_end": 159,
       "referenced_by_clauses": [
         "phu-luc-v"
       ]
@@ -864,7 +863,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 33 (PHỤ LỤC VI)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 5,
       "headers": [
         "Mã hiệu",
@@ -879,8 +878,8 @@
       "footnotes": [
         "Ghi chú (nếu có):"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 169,
+      "pdf_page_end": 171,
       "referenced_by_clauses": []
     },
     {
@@ -891,7 +890,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 34 (PHỤ LỤC VI)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 4,
       "headers": [
         "Mã hiệu",
@@ -905,8 +904,8 @@
       "footnotes": [
         "Ghi chú (nếu có):"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 169,
+      "pdf_page_end": 171,
       "referenced_by_clauses": []
     }
   ]

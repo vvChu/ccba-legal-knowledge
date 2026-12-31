@@ -1,7 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
+  "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02",
-  "rows_count": 3,
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
   "columns_count": 4,
   "headers": [
     "Stt",
@@ -9,7 +15,7 @@
     "Số lượng",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Stt": "1",
       "Nội dung": "Số lượng cá nhân cấp lại chứng chỉ nghiệp vụ chuyên môn về đấu thầu",

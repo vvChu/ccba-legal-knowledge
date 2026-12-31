@@ -12,7 +12,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Phụ lục I — CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 27,
+      "rows_count": 26,
       "columns_count": 5,
       "headers": [
         "STT",
@@ -27,8 +27,8 @@
       "footnotes": [
         "* Ghi chú: - Đối với văn bằng đào tạo không thuộc hệ thống giáo dục Việt Nam, hội đồng xét cấp chứng chỉ hành nghề căn cứ bảng điểm/phụ lục văn bằng để đánh giá tương đương. - Khi xét chuyên môn đào tạo phù hợp, hội đồng xét cấp chứng chỉ hành nghề căn cứ bảng điểm hoặc phụ lục văn bằng để đánh giá nội dung đào tạo tương đương với đồ án môn học, đồ án tốt nghiệp. - Cụm từ “các chuyên ngành kỹ thuật có liên quan” tại Phụ lục này được hiểu là các chuyên ngành đào tạo thuộc cùng nhóm kỹ thuật, có nội dung đào tạo, môn học, đồ án môn học, đồ án tốt nghiệp hoặc nội dung đào tạo tương đương phù hợp trực tiếp với lĩnh vực, nội dung hành nghề đề nghị cấp chứng chỉ hành nghề. Việc xác định chuyên ngành kỹ thuật có liên quan phải căn cứ vào văn bằng, bảng điểm, phụ lục văn bằng và nội dung đào tạo thực tế của cá nhân."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 25,
+      "pdf_page_end": 31,
       "referenced_by_clauses": []
     },
     {
@@ -39,7 +39,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Phụ lục II — LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 24,
+      "rows_count": 23,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -55,8 +55,8 @@
       "footnotes": [
         "Ghi chú: Đối với các chứng chỉ hành nghề đã được cấp trước thời điểm Nghị định này có hiệu lực: Phạm vi hoạt động của Chứng chỉ hành nghề đối với lĩnh vực Giám sát công tác xây dựng công trình dân dụng - công nghiệp và hạ tầng kỹ thuật, giám sát công tác xây dựng công trình giao thông, giám sát công tác xây dựng công trình phục vụ nông nghiệp và phát triển nông thôn (thủy lợi, đê điều) thực hiện theo phạm vi và lĩnh vực hoạt động của Chứng chỉ giám sát công tác xây dựng công trình tại mục 4.1 Phụ lục này."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 27,
+      "pdf_page_end": 33,
       "referenced_by_clauses": []
     },
     {
@@ -67,7 +67,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục IV — KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 18,
+      "rows_count": 17,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -81,8 +81,8 @@
       "json_path": "tables/json/bang_pl_iv.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 42,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     }
   ]

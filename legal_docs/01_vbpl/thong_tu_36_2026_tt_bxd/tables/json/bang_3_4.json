@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_4",
   "table_number": "3.4",
+  "part_id": null,
   "title": "Bảng 3.4: ĐỊNH MỨC CHI PHÍ CHUNG TÍNH TRÊN CHI PHÍ NHÂN CÔNG",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 5,
+  "unit": null,
+  "rows_count": 4,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,7 +17,7 @@
     "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100",
     "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "[1]",
       "Nội dung": "[2]",

@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
+  "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "TỜ KHAI DUY TRÌ, GIA HẠN HIỆU LỰC VĂN BẰNG BẢO HỘ ĐỐI TƯỢNG SỞ HỮU CÔNG NGHIỆP Kính gửi: Cục Sở hữu trí tuệ Người nộp đơn dưới đây yêu cầu duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp1",
-    "Mã hồ sơ thủ tục hành chính: Số đơn: Ngày nộp đơn:"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "TỜ KHAI DUY TRÌ, GIA HẠN HIỆU LỰC VĂN BẰNG BẢO HỘ ĐỐI TƯỢNG SỞ HỮU CÔNG NGHIỆP Kính gửi: Cục Sở hữu trí tuệ Người nộp đơn dưới đây yêu cầu duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp1",
+      "Cột 2": "Mã hồ sơ thủ tục hành chính: Số đơn: Ngày nộp đơn:"
+    }
+  ],
   "footnotes": []
 }

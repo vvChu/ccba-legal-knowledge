@@ -10,13 +10,14 @@
       "title": "Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_01_don_dang_ky_cap_cap_lai_giay_chung_nhan_du.md",
-      "sha256": "ed625c53a626f72a16d2de9ef36c523522383e0b3182fe8260f1d51f1b0e188c",
+      "sha256": "2d4e82b92a5f7c482fbace74917c2e6a4eb118763548cdb2cf511facc40e143b",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
         "dieu-12-khoan-38",
         "dieu-12-khoan-4",
         "dieu-12-khoan-7",
+        "dieu-8-khoan-5",
         "dieu-8-khoan-8"
       ]
     },
@@ -26,7 +27,7 @@
       "title": "Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_02_don_dang_ky_bo_sung_sua_doi_giay_chung.md",
-      "sha256": "18546f3526ac6de3ab766fb90f869cc37ab5db6549603c852b58e39a94b786b0",
+      "sha256": "8f1dfd6c0c00a2a19d3ed494f7d627148f879050af1653ca3c6ff875d798e4d1",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
@@ -34,6 +35,7 @@
         "dieu-12-khoan-38",
         "dieu-12-khoan-4",
         "dieu-12-khoan-7",
+        "dieu-8-khoan-5",
         "dieu-8-khoan-8"
       ]
     },
@@ -48,6 +50,7 @@
       "pdf_page_end": null,
       "referenced_by_clauses": [
         "dieu-12-khoan-39",
+        "dieu-8-khoan-5",
         "dieu-8-khoan-9"
       ]
     },
@@ -62,7 +65,8 @@
       "pdf_page_end": null,
       "referenced_by_clauses": [
         "dieu-11-khoan-9",
-        "dieu-8-khoan-11"
+        "dieu-8-khoan-11",
+        "dieu-8-khoan-4"
       ]
     },
     {
@@ -76,7 +80,8 @@
       "pdf_page_end": null,
       "referenced_by_clauses": [
         "dieu-12-khoan-24",
-        "dieu-12-khoan-38"
+        "dieu-12-khoan-38",
+        "dieu-8-khoan-5"
       ]
     },
     {

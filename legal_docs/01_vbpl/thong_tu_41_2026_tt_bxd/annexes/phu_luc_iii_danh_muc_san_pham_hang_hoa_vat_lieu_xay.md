@@ -17,8 +17,6 @@ DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI
 
 | TT | Tên sản phẩm, hàng hóa vật liệu xây dựng | Mã HS | Phương thức đánh giá hợp quy* | col_5 |
 | --- | --- | --- | --- | --- |
-| TT | Tên sản phẩm, hàng hóa vật liệu xây dựng | Mã HS | Phương thức đánh giá hợp quy* |  |
-| TT | Tên sản phẩm, hàng hóa vật liệu xây dựng | Mã HS | Phương thức đánh giá hợp quy* |  |
 | 1 | Xi măng:<br>- Xi măng poóc lăng;<br>- Xi măng poóc lăng hỗn hợp;<br>- Xi măng poóc lăng bền sun phát. | 2523.29.10;<br>2523.29.90 | PT2, PT5, PT7 |  |
 | 2 | Sơn tường- dạng nhũ tương | 3209.10.90 | PT2. PT 5, PT 7 |  |
 | 3 | Ống và phụ tùng (phụ kiện ghép nối):<br>- Bằng PE dùng cho hệ thống cấp nước, thoát nước trong điều kiện có áp suất;<br>- Bằng PP dùng cho hệ thống cấp nước, thoát nước trong điều kiện có áp suất;<br>- Bằng PVC dùng cho hệ thống cấp nước thoát nước trong điều kiện có áp suất;<br>- Bằng nhựa nhiệt rắn gia cường bằng sợi thủy tinh (GRP) trên cơ sở nhựa polyeste không no (UP);<br>- Bằng gang dẻo dùng cho các công trình dẫn nước. | 3917.21.00; 3917.22.00; 3917.23.00; 3917.29.25; 3917.40.00; 7303.00.11; 7303.00.19; 7307.19.00 | PT2, PT 5, PT 7 |  |

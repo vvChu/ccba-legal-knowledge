@@ -13,6 +13,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -34,6 +37,9 @@
       "templates": [
         "phu_luc_i_dinh_muc_du_toan_khao_sat_xay_dung"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -55,6 +61,9 @@
       "templates": [
         "phu_luc_ii_dinh_muc_du_toan_xay_dung_cong_trinh"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -76,6 +85,9 @@
       "templates": [
         "phu_luc_iii_dinh_muc_du_toan_lap_dat_he_thong_ky_thuat"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -97,6 +109,9 @@
       "templates": [
         "phu_luc_iv_dinh_muc_du_toan_lap_dat_may_va_thiet_bi_cong_nghe"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -118,6 +133,9 @@
       "templates": [
         "phu_luc_v_dinh_muc_du_toan_thi_nghiem_chuyen_nganh_xay_dung"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -139,6 +157,9 @@
       "templates": [
         "phu_luc_vi_dinh_muc_du_toan_sua_chua_va_bao_duong_cong_trinh"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -160,6 +181,9 @@
       "templates": [
         "phu_luc_vii_dinh_muc_su_dung_vat_lieu_xay_dung"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -181,6 +205,9 @@
       "templates": [
         "phu_luc_viii_dinh_muc_chi_phi_quan_ly_du_an_va_tu_van_xay_dung"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -200,6 +227,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -215,10 +245,13 @@
     "line_start": 84,
     "line_end": 85,
     "pdf_page_start": 1,
-    "pdf_page_end": 2,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -234,10 +267,13 @@
     "line_start": 87,
     "line_end": 90,
     "pdf_page_start": 2,
-    "pdf_page_end": 1893,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "08/2025/TT-BXD",

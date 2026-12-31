@@ -12,13 +12,13 @@
 
 - [Toàn văn Quy phạm](./thong_tu_105_2025_tt_btc.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `22` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `22` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `21` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `21` cặp đối soát.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 02/2024/TT-BKHĐT](./thong_tu_105_2025_tt_btc.md#dieu-1) `[L32–L33]`
-- [Điều 2. Điều khoản thi hành](./thong_tu_105_2025_tt_btc.md#dieu-2) `[L245–L246]`
+- [Điều 2. Điều khoản thi hành](./thong_tu_105_2025_tt_btc.md#dieu-2) `[L244–L245]`
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

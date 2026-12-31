@@ -12,18 +12,18 @@
 
 - [Toàn văn Quy phạm](./thong_tu_79_2025_tt_btc.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `162` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `162` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `165` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `165` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `10` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Kho Biểu Mẫu Nguyên Tử](./templates/) — `5` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- `thong_tu_79_2025_tt_btc.md` `[L34–L417]`: **Chương I**
-- `thong_tu_79_2025_tt_btc.md` `[L418–L431]`: **5. Tổ chức, cá nhân thực hiện việc thanh tra, kiểm tra, kiểm toán và giải ngân không được yêu cầu cung cấp văn**
-- `thong_tu_79_2025_tt_btc.md` `[L432–L743]`: **Chương II**
-- `thong_tu_79_2025_tt_btc.md` `[L744–L895]`: **Chương III**
-- `thong_tu_79_2025_tt_btc.md` `[L896–L1002]`: **Chương IV**
+- `thong_tu_79_2025_tt_btc.md` `[L34–L401]`: **Chương I**
+- `thong_tu_79_2025_tt_btc.md` `[L402–L415]`: **5. Tổ chức, cá nhân thực hiện việc thanh tra, kiểm tra, kiểm toán và giải ngân không được yêu cầu cung cấp văn…**
+- `thong_tu_79_2025_tt_btc.md` `[L416–L727]`: **Chương II**
+- `thong_tu_79_2025_tt_btc.md` `[L728–L879]`: **Chương III**
+- `thong_tu_79_2025_tt_btc.md` `[L880–L981]`: **Chương IV**
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`10` bảng)
 
@@ -36,7 +36,7 @@
 - [`bang_04`](./tables/csv/bang_04.csv): Bảng số 4 (Phần kinh phí không dùng để mua sắm;)
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng số 5 (Phần kinh phí không dùng để mua sắm;)
 - [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (Phần kinh phí không dùng để mua sắm;)
-- [`bang_10`](./tables/csv/bang_10.csv): Bảng 10 (Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký. [Người đứng đầu cơ quan chủ
+- [`bang_10`](./tables/csv/bang_10.csv): Bảng 10 (Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký. [Người đứng đầu cơ quan chủ…
 
 ## 4. Biểu Mẫu Hành Chính (`5` mẫu)
 

@@ -93,21 +93,21 @@ Nghị định này áp dụng đối với cơ quan, tổ chức, cá nhân có
 __QUY ĐỊNH CỤ THỂ__
 
 
-<a id="dieu-4"></a>
+<a id="quy-dinh-dieu-4"></a>
 ### Điều 4. Vốn đầu tư được quyết toán
 
 Vốn đầu tư được quyết toán là toàn bộ chi phí hợp pháp đã thực hiện (bao gồm cả các chi phí thanh toán hợp đồng bảo hiểm, phí, lệ phí, chi phí thẩm tra, phê duyệt quyết toán) trong quá trình đầu tư để đưa dự án vào khai thác, sử dụng hoặc dừng thực hiện theo văn bản cho phép dừng thực hiện của người có thẩm quyền quyết định đầu tư. Chi phí đầu tư được quyết toán phải nằm trong giới hạn tổng mức đầu tư được duyệt hoặc được điều chỉnh, bổ sung theo quy định của pháp luật.
 
 
-<a id="dieu-5"></a>
+<a id="quy-dinh-dieu-5"></a>
 ### Điều 5. Quyết toán vốn đầu tư dự án thành phần, tiểu dự án, công trình, hạng mục công trình độc lập
 
-<a id="dieu-5-khoan-1"></a>
+<a id="quy-dinh-dieu-5-khoan-1"></a>
 **1.** Trường hợp tại văn bản phê duyệt chủ trương đầu tư dự án có phân chia dự án thành phần, tiểu dự án độc lập (có thể vận hành độc lập, khai thác sử dụng độc lập hoặc được phân kỳ đầu tư) và có quyết định đầu tư dự án riêng biệt: mỗi dự án thành phần hoặc tiểu dự án độc lập thực hiện báo cáo quyết toán, thẩm tra và phê duyệt quyết toán như một dự án đầu tư độc lập. Dự án thành phần hoặc tiểu dự án đã được thẩm tra và phê duyệt quyết toán theo quy định không phải thẩm tra và phê duyệt quyết toán lại, trừ trường hợp người có thẩm quyền quyết định phê duyệt quyết toán vốn đầu tư toàn bộ dự án yêu cầu.
 
 Các bộ, cơ quan trung ương, tập đoàn, tổng công ty nhà nước, Ủy ban nhân dân cấp tỉnh được giao quản lý dự án thành phần chính hoặc làm đầu mối tổng hợp dự án chịu trách nhiệm báo cáo kết quả phê duyệt tổng quyết toán vốn đầu tư dự án quan trọng quốc gia gửi Thủ tướng Chính phủ, Bộ Tài chính.
 
-<a id="dieu-5-khoan-2"></a>
+<a id="quy-dinh-dieu-5-khoan-2"></a>
 **2.** Đối với dự án chuẩn bị đầu tư, chuẩn bị dự án (sau đây gọi chung là dự án chuẩn bị đầu tư):
 
 a) Trường hợp dự án chuẩn bị đầu tư được bố trí vốn chuẩn bị đầu tư trong chi phí của dự án đầu tư được duyệt để triển khai thực hiện dự án, việc quyết toán riêng dự án chuẩn bị đầu tư hoặc quyết toán chung với dự án đầu tư do người có thẩm quyền đầu tư dự án quyết định.
@@ -116,7 +116,7 @@ b) Trường hợp dự án chuẩn bị đầu tư được bố trí vốn ri�
 
 c) Trường hợp dự án chuẩn bị đầu tư không được cấp có thẩm quyền quyết định chủ trương đầu tư, quyết định đầu tư, thì các khoản chi phí đã thực hiện của dự án chuẩn bị đầu tư được quyết toán như dự án dừng thực hiện.
 
-<a id="dieu-5-khoan-3"></a>
+<a id="quy-dinh-dieu-5-khoan-3"></a>
 **3.** Đối với bồi thường, hỗ trợ, tái định cư:
 
 a) Trường hợp trong chủ trương đầu tư dự án nội dung bồi thường, hỗ trợ, tái định cư, giải phóng mặt bằng được tách thành dự án độc lập: việc lập báo cáo quyết toán và thẩm tra, phê duyệt quyết toán được thực hiện như một dự án độc lập.
@@ -129,20 +129,20 @@ d) Cơ quan chủ trì thẩm tra quyết toán toàn bộ dự án không phả
 
 Người có thẩm quyền phê duyệt quyết toán chi phí bồi thường, hỗ trợ, tái định cư giao đơn vị chuyên môn thuộc quyền quản lý hoặc công chức chuyên môn thuộc quyền quản lý (đối với cấp xã không tổ chức phòng) chủ trì thẩm tra quyết toán và quy định cụ thể thời gian lập, thẩm tra, phê duyệt quyết toán chi phí bồi thường, hỗ trợ, tái định cư, bảo đảm không được làm ảnh hưởng đến chủ đầu tư dự án khi lập hồ sơ quyết toán vốn đầu tư dự án.
 
-<a id="dieu-5-khoan-4"></a>
+<a id="quy-dinh-dieu-5-khoan-4"></a>
 **4.** Đối với công trình, hạng mục công trình độc lập (có thể vận hành độc lập, khai thác sử dụng độc lập) hoàn thành đưa vào sử dụng của dự án: trường hợp cần thiết phải thẩm tra, phê duyệt quyết toán thì chủ đầu tư báo cáo người có thẩm quyền quyết định phê duyệt dự án đầu tư xem xét, quyết định cho phép quyết toán. Giá trị quyết toán của công trình, hạng mục công trình bao gồm: chi phí xây dựng, chi phí thiết bị, các khoản chi phí tư vấn và chi khác có liên quan trực tiếp đến công trình, hạng mục công trình đó. Sau khi dự án hoàn thành toàn bộ hoặc dừng thực hiện, chủ đầu tư tổng hợp giá trị quyết toán được duyệt của công trình, hạng mục công trình vào báo cáo quyết toán vốn đầu tư dự án trình người có thẩm quyền phê duyệt quyết toán vốn đầu tư dự án.
 
-<a id="dieu-5-khoan-5"></a>
+<a id="quy-dinh-dieu-5-khoan-5"></a>
 **5.** Đối với dự án có toàn bộ dự án thành phần, tiểu dự án, công trình hoặc hạng mục xây dựng và thiết bị đã hoàn thành bàn giao đưa vào khai thác sử dụng nhưng chi phí bồi thường, hỗ trợ, tái định cư chưa hoàn thành: chủ đầu tư báo cáo người có thẩm quyền quyết định đầu tư dự án cho phép thực hiện báo cáo quyết toán chi phí đã thực hiện dự án để gửi cơ quan chủ trì thẩm tra quyết toán thẩm tra; chi phí bồi thường, hỗ trợ, tái định cư được quyết toán là giá trị hợp pháp đã thực hiện. Trường hợp chi phí bồi thường, hỗ trợ, tái định cư tiếp tục thực hiện bổ sung, việc quyết toán chi phí bổ sung thực hiện theo quy định tại điểm b, điểm c, điểm d khoản 3 Điều này.
 
-<a id="dieu-5-khoan-6"></a>
+<a id="quy-dinh-dieu-5-khoan-6"></a>
 **6.** Các nội dung liên quan đến lập báo cáo quyết toán, thẩm tra, phê duyệt quyết toán vốn đầu tư thực hiện theo quy định tại Nghị định này.
 
 
-<a id="dieu-6"></a>
+<a id="quy-dinh-dieu-6"></a>
 ### Điều 6. Báo cáo quyết toán
 
-<a id="dieu-6-khoan-1"></a>
+<a id="quy-dinh-dieu-6-khoan-1"></a>
 **1.** Báo cáo phải xác định đầy đủ, chính xác các nội dung sau:
 
 a) Chi tiết vốn thực hiện đầu tư dự án.
@@ -155,16 +155,16 @@ d) Chi phí được phép không tính vào giá trị tài sản.
 
 đ) Giá trị tài sản hình thành.
 
-<a id="dieu-6-khoan-2"></a>
+<a id="quy-dinh-dieu-6-khoan-2"></a>
 **2.** Bộ trưởng Bộ Tài chính ban hành hệ thống mẫu biểu sử dụng trong công tác quyết toán vốn đầu tư dự án và hướng dẫn các nội dung liên quan.
 
 
-<a id="dieu-7"></a>
+<a id="quy-dinh-dieu-7"></a>
 ### Điều 7. Hồ sơ trình thẩm tra phê duyệt quyết toán
 
 Chủ đầu tư gửi 01 bộ hồ sơ đến người có thẩm quyền quyết định phê duyệt quyết toán và 01 bộ hồ sơ đến cơ quan chủ trì thẩm tra quyết toán vốn đầu tư dự án (hồ sơ gửi trực tiếp hoặc qua dịch vụ bưu chính công ích theo quy định của Thủ tướng Chính phủ, qua thuê dịch vụ của doanh nghiệp, cá nhân hoặc qua ủy quyền theo quy định của pháp luật hoặc chương trình quản lý văn bản và điều hành theo quy định). Trường hợp người có thẩm quyền quyết định phê duyệt quyết toán cũng là thủ trưởng của cơ quan chủ trì thẩm tra phê duyệt quyết toán thì chủ đầu tư chỉ gửi 01 bộ hồ sơ đến cơ quan chủ trì thẩm tra quyết toán. Hồ sơ là bản chính hoặc do chủ đầu tư sao y bản chính hoặc bản được công chứng, chứng thực theo quy định của pháp luật hoặc văn bản điện tử theo quy định của pháp luật, bao gồm các tài liệu sau:
 
-<a id="dieu-7-khoan-1"></a>
+<a id="quy-dinh-dieu-7-khoan-1"></a>
 **1.** Đối với dự án đầu tư hoàn thành, công trình, hạng mục công trình hoàn thành, dự án đầu tư dừng thực hiện có khối lượng thi công xây dựng, lắp đặt thiết bị:
 
 a) Tờ trình đề nghị phê duyệt quyết toán vốn đầu tư dự án của chủ đầu tư. Trường hợp kiểm toán độc lập thực hiện kiểm toán, tờ trình phải nêu rõ những nội dung thống nhất, nội dung không thống nhất và lý do không thống nhất giữa chủ đầu tư và kiểm toán độc lập. Trường hợp các cơ quan thực hiện chức năng thanh tra (sau đây gọi là thanh tra), kiểm tra, Kiểm toán nhà nước, cơ quan pháp luật đã thực hiện thanh tra, kiểm tra, kiểm toán, điều tra dự án, trong tờ trình chủ đầu tư phải nêu rõ việc chấp hành các kiến nghị, kết luận của các cơ quan trên.
@@ -183,7 +183,7 @@ g) Báo cáo kiểm toán của đơn vị kiểm toán độc lập trong trư�
 
 h) Báo cáo kiểm toán hoặc thông báo kết quả kiểm toán (sau đây gọi chung là báo cáo kiểm toán), kết luận thanh tra, biên bản kiểm tra, quyết định xử lý vi phạm của các cơ quan Kiểm toán nhà nước, thanh tra, kiểm tra trong trường hợp các cơ quan này thực hiện kiểm toán, thanh tra, kiểm tra dự án; kết quả điều tra, bản án có hiệu lực của các cơ quan pháp luật trong trường hợp dự án có vi phạm pháp luật bị cơ quan pháp luật điều tra, xét xử. Báo cáo của chủ đầu tư kèm các tài liệu liên quan về tình hình chấp hành các kiến nghị của các cơ quan nêu trên.
 
-<a id="dieu-7-khoan-2"></a>
+<a id="quy-dinh-dieu-7-khoan-2"></a>
 **2.** Đối với dự án quy hoạch, dự án chuẩn bị đầu tư, dự án dừng thực hiện chưa có khối lượng thi công xây dựng, lắp đặt thiết bị:
 
 a) Tờ trình đề nghị phê duyệt quyết toán vốn đầu tư dự án của chủ đầu tư. Trường hợp kiểm toán độc lập thực hiện kiểm toán, văn bản phải nêu rõ những nội dung thống nhất, nội dung không thống nhất và lý do không thống nhất giữa chủ đầu tư và kiểm toán độc lập. Trường hợp các cơ quan thực hiện chức năng thanh tra, kiểm tra, Kiểm toán nhà nước, cơ quan pháp luật đã thực hiện thanh tra, kiểm tra, kiểm toán, điều tra dự án, trong văn bản chủ đầu tư phải nêu rõ việc chấp hành các kiến nghị, kết luận của các cơ quan trên.
@@ -198,22 +198,22 @@ d) Hồ sơ quyết toán chi phí của toàn bộ dự án; trong đó, hồ s
 
 e) Báo cáo kiểm toán, kết luận thanh tra, biên bản kiểm tra, quyết định xử lý vi phạm của các cơ quan Kiểm toán nhà nước, thanh tra, kiểm tra trong trường hợp các cơ quan này thực hiện kiểm toán, thanh tra, kiểm tra dự án; kết quả điều tra, bản án có hiệu lực của các cơ quan pháp luật trong trường hợp dự án có vi phạm pháp luật bị cơ quan pháp luật điều tra, xét xử. Báo cáo của chủ đầu tư kèm các tài liệu liên quan về tình hình chấp hành các kiến nghị của các cơ quan nêu trên.
 
-<a id="dieu-7-khoan-3"></a>
+<a id="quy-dinh-dieu-7-khoan-3"></a>
 **3.** Chủ đầu tư có trách nhiệm xuất trình các tài liệu của dự án để phục vụ công tác thẩm tra quyết toán khi cơ quan chủ trì thẩm tra quyết toán đề nghị bằng văn bản.
 
-<a id="dieu-7-khoan-4"></a>
+<a id="quy-dinh-dieu-7-khoan-4"></a>
 **4.** Đối với dự án đầu tư, dự án quy hoạch, dự án chuẩn bị đầu tư dừng thực hiện:
 
 Người có thẩm quyền quyết định phê duyệt dự án ban hành văn bản cho phép dừng thực hiện dự án sau khi có văn bản cho phép dừng chủ trương đầu tư dự án của cấp thẩm quyền quyết định chủ trương đầu tư dự án (trừ dự án không phải quyết định chủ trương đầu tư). Trên cơ sở hồ sơ, tài liệu, khối lượng, số liệu thanh toán tại ngày có hiệu lực của văn bản cho phép dừng thực hiện dự án, chủ đầu tư thực hiện lập quyết toán chi phí đã thực hiện của dự án để gửi thẩm tra, phê duyệt quyết toán theo quy định tại Nghị định này.
 
-<a id="dieu-7-khoan-5"></a>
+<a id="quy-dinh-dieu-7-khoan-5"></a>
 **5.** Trường hợp nhà thầu không thực hiện quyết toán hợp đồng theo quy định, căn cứ hợp đồng chủ đầu tư có văn bản (theo Mẫu số 02/QTDA ban hành kèm theo Nghị định này) đề nghị nhà thầu thực hiện quyết toán hợp đồng hoặc bổ sung hoàn thiện hồ sơ, tài liệu quyết toán hợp đồng hoặc hoàn thành các nội dung công việc để quyết toán hợp đồng kèm theo thời hạn thực hiện. Sau khi chủ đầu tư đã gửi văn bản lần thứ 03 (mỗi văn bản cách nhau tối thiểu 10 ngày) đến nhà thầu và sau thời gian 15 ngày kể từ khi gửi văn bản lần thứ 03 nhưng nhà thầu vẫn không thực hiện các nội dung theo đề nghị, chủ đầu tư được căn cứ hồ sơ thực tế đã thực hiện (không cần chữ ký và dấu của nhà thầu trong quyết toán A-B) để lập hồ sơ quyết toán và xác định giá trị đề nghị quyết toán trình thẩm tra, phê duyệt quyết toán vốn đầu tư dự án. Chủ đầu tư ghi rõ nội dung nhà thầu không hợp tác để quyết toán trong Tờ trình đề nghị phê duyệt quyết toán. Nhà thầu không thực hiện quyết toán theo đề nghị của chủ đầu tư chịu hoàn toàn các tổn thất, thiệt hại (nếu có) và có trách nhiệm chấp hành quyết định phê duyệt quyết toán vốn đầu tư dự án.
 
 
-<a id="dieu-8"></a>
+<a id="quy-dinh-dieu-8"></a>
 ### Điều 8. Thẩm quyền phê duyệt, cơ quan chủ trì thẩm tra quyết toán
 
-<a id="dieu-8-khoan-1"></a>
+<a id="quy-dinh-dieu-8-khoan-1"></a>
 **1.** Thẩm quyền phê duyệt quyết toán:
 
 a) Đối với dự án quan trọng quốc gia do Thủ tướng Chính phủ quyết định đầu tư:
@@ -232,7 +232,7 @@ Trường hợp dự án thuộc thẩm quyền đầu tư dự án của Chủ 
 
 d) Người có thẩm quyền quyết định phê duyệt quyết toán quy định tại điểm b, điểm c khoản 1 Điều này, được phân cấp hoặc ủy quyền phê duyệt quyết toán vốn đầu tư dự án theo quy định của pháp luật về xây dựng, pháp luật về tổ chức chính phủ, pháp luật về tổ chức chính quyền địa phương và pháp luật khác có liên quan.
 
-<a id="dieu-8-khoan-2"></a>
+<a id="quy-dinh-dieu-8-khoan-2"></a>
 **2.** Cơ quan chủ trì thẩm tra quyết toán:
 
 a) Đối với các dự án sử dụng vốn đầu tư công, dự án sử dụng chi thường xuyên từ ngân sách nhà nước, vốn ngân sách nhà nước khác không thuộc phạm vi điều chỉnh của pháp luật về đầu tư công thuộc thẩm quyền quyết định đầu tư của Chủ tịch Ủy ban nhân dân cấp tỉnh: Sở Tài chính chủ trì tổ chức thẩm tra.
@@ -246,18 +246,18 @@ d) Trường hợp cần thiết, tổ chức, cá nhân được giao nhiệm v
 đ) Riêng đối với các nhiệm vụ, dự án đầu tư các nền tảng số, hệ thống thông tin quy mô quốc gia, quy mô vùng sử dụng vốn đầu tư công nguồn ngân sách nhà nước quy định tại khoản 1 Điều 10 Nghị quyết số 193/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội về thí điểm một số cơ chế, chính sách đặc biệt tạo đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia: trường hợp Kiểm toán nhà nước, cơ quan thanh tra thực hiện kiểm toán, thanh tra và phát hành báo cáo kiểm toán, kết luận thanh tra có đủ nội dung quy định tại Điều 11 Nghị định này, chủ đầu tư căn cứ báo cáo kiểm toán, kết luận thanh tra lập báo cáo quyết toán vốn đầu tư dự án, trình người có thẩm quyền quyết định phê duyệt quyết toán vốn đầu tư dự án; không yêu cầu thẩm tra trước khi phê duyệt quyết toán.
 
 
-<a id="dieu-9"></a>
+<a id="quy-dinh-dieu-9"></a>
 ### Điều 9. Kiểm toán báo cáo quyết toán
 
-<a id="dieu-9-khoan-1"></a>
+<a id="quy-dinh-dieu-9-khoan-1"></a>
 **1.** Các dự án quan trọng quốc gia, dự án nhóm A (trừ dự án thuộc danh mục bí mật nhà nước) sử dụng vốn đầu tư công, dự án sử dụng chi thường xuyên từ ngân sách nhà nước, vốn ngân sách nhà nước khác không thuộc phạm vi điều chỉnh của pháp luật về đầu tư công phải kiểm toán báo cáo quyết toán trước khi trình cấp có thẩm quyền thẩm tra, phê duyệt quyết toán.
 
 Chủ đầu tư tổ chức đấu thầu kiểm toán theo đúng quy định của pháp luật về đấu thầu và giao kết hợp đồng kiểm toán theo đúng quy định của pháp luật về hợp đồng. Chủ đầu tư, nhà thầu kiểm toán độc lập và các đơn vị có liên quan thực hiện theo quy định tại khoản 2, khoản 3 Điều này.
 
-<a id="dieu-9-khoan-2"></a>
+<a id="quy-dinh-dieu-9-khoan-2"></a>
 **2.** Nhà thầu kiểm toán độc lập là các doanh nghiệp kiểm toán độc lập được thành lập và hoạt động theo quy định của pháp luật về thành lập và hoạt động doanh nghiệp tại Việt Nam, tuân thủ các quy định của pháp luật về kiểm toán độc lập và các chuẩn mực kiểm toán hiện hành.
 
-<a id="dieu-9-khoan-3"></a>
+<a id="quy-dinh-dieu-9-khoan-3"></a>
 **3.** Đối với các dự án được cơ quan Kiểm toán nhà nước, cơ quan thanh tra thực hiện kiểm toán, thanh tra:
 
 a) Trường hợp Kiểm toán nhà nước, cơ quan thanh tra thực hiện kiểm toán, thanh tra và phát hành báo cáo kiểm toán, kết luận thanh tra có đủ nội dung quy định tại Điều 11 Nghị định này, cơ quan chủ trì thẩm tra quyết toán dự án sử dụng kết quả báo cáo kiểm toán của Kiểm toán nhà nước, kết luận thanh tra của cơ quan thanh tra làm căn cứ để thẩm tra; không phải thuê kiểm toán độc lập để kiểm toán.
@@ -267,10 +267,10 @@ b) Trường hợp Kiểm toán nhà nước, cơ quan thanh tra thực hiện k
 c) Trường hợp Kiểm toán nhà nước, cơ quan thanh tra có quyết định kiểm toán, thanh tra dự án khi nhà thầu kiểm toán độc lập đang thực hiện hợp đồng kiểm toán thì nhà thầu kiểm toán độc lập thực hiện hợp đồng kiểm toán theo đúng nội dung của hợp đồng đã giao kết.
 
 
-<a id="dieu-10"></a>
+<a id="quy-dinh-dieu-10"></a>
 ### Điều 10. Thẩm tra quyết toán đối với dự án, dự án thành phần, tiểu dự án, công trình, hạng mục công trình đã thực hiện kiểm toán, thanh tra
 
-<a id="dieu-10-khoan-1"></a>
+<a id="quy-dinh-dieu-10-khoan-1"></a>
 **1.** Trường hợp nhà thầu kiểm toán độc lập thực hiện kiểm toán báo cáo quyết toán, cơ quan chủ trì thẩm tra quyết toán thực hiện thẩm tra các nội dung sau:
 
 a) Kiểm tra tính pháp lý của hợp đồng kiểm toán độc lập, phạm vi kiểm toán, thời gian và thể thức thực hiện kiểm toán đối với dự án.
@@ -283,44 +283,44 @@ d) Xem xét những kiến nghị của kiểm toán mà chủ đầu tư không
 
 đ) Kiểm tra việc thực hiện của chủ đầu tư và các đơn vị có liên quan đối với ý kiến kết luận của các cơ quan thanh tra, kiểm tra, Kiểm toán nhà nước, kết quả điều tra của các cơ quan pháp luật trong trường hợp các cơ quan này thực hiện thanh tra, kiểm tra, kiểm toán, điều tra dự án.
 
-<a id="dieu-10-khoan-2"></a>
+<a id="quy-dinh-dieu-10-khoan-2"></a>
 **2.** Trường hợp cơ quan kiểm toán nhà nước, cơ quan thanh tra kết luận có đủ các nội dung quy định tại Điều 11 Nghị định này:
 
 a) Đối chiếu nội dung báo cáo kiểm toán của Kiểm toán nhà nước, kết luận của cơ quan thanh tra với báo cáo quyết toán của chủ đầu tư để xác định việc tuân thủ các quy định pháp luật của chủ đầu tư và các đơn vị có liên quan; số liệu đề nghị quyết toán của chủ đầu tư với kết quả kiểm toán, thanh tra làm cơ sở để trình người có thẩm quyền xem xét khi phê duyệt quyết toán.
 
 b) Kiểm tra việc chấp hành của chủ đầu tư và các đơn vị có liên quan đối với ý kiến kết luận của các cơ quan thanh tra, kiểm tra, Kiểm toán nhà nước, kết quả điều tra của các cơ quan pháp luật.
 
-<a id="dieu-10-khoan-3"></a>
+<a id="quy-dinh-dieu-10-khoan-3"></a>
 **3.** Trường hợp kết quả thẩm tra quyết toán vốn đầu tư không thống nhất với báo cáo kiểm toán, kết luận thanh tra, biên bản kiểm tra, quyết định xử lý vi phạm của các cơ quan Kiểm toán nhà nước, thanh tra, kiểm tra, điều tra, cơ quan chủ trì thẩm tra quyết toán báo cáo người có thẩm quyền phê duyệt quyết toán có văn bản lấy ý kiến của các cơ quan nêu trên về những nội dung chưa thống nhất (trong văn bản ghi rõ thời hạn trả lời). Trường hợp quá thời hạn lấy ý kiến mà cơ quan được lấy ý kiến chưa có ý kiến trả lời thì cơ quan chủ trì thẩm tra quyết toán căn cứ quy định tại pháp luật về kiểm toán nhà nước, pháp luật về thanh tra và các pháp luật khác có liên quan để báo cáo người có thẩm quyền phê duyệt quyết toán quyết định.
 
 
-<a id="dieu-11"></a>
+<a id="quy-dinh-dieu-11"></a>
 ### Điều 11. Thẩm tra quyết toán đối với dự án, dự án thành phần, tiểu dự án, công trình, hạng mục công trình không kiểm toán, thanh tra
 
 Cơ quan chủ trì thẩm tra quyết toán thực hiện thẩm tra theo quy định tại các Điều 12, 13, 14, 15, 16, 17 Nghị định này và lập báo cáo kết quả thẩm tra quyết toán vốn đầu tư dự án gồm những nội dung như sau:
 
-<a id="dieu-11-khoan-1"></a>
+<a id="quy-dinh-dieu-11-khoan-1"></a>
 **1.** Hồ sơ pháp lý.
 
-<a id="dieu-11-khoan-2"></a>
+<a id="quy-dinh-dieu-11-khoan-2"></a>
 **2.** Vốn thực hiện đầu tư dự án.
 
-<a id="dieu-11-khoan-3"></a>
+<a id="quy-dinh-dieu-11-khoan-3"></a>
 **3.** Chi phí đầu tư.
 
-<a id="dieu-11-khoan-4"></a>
+<a id="quy-dinh-dieu-11-khoan-4"></a>
 **4.** Chi phí đầu tư không tính vào giá trị tài sản.
 
-<a id="dieu-11-khoan-5"></a>
+<a id="quy-dinh-dieu-11-khoan-5"></a>
 **5.** Giá trị tài sản hình thành.
 
-<a id="dieu-11-khoan-6"></a>
+<a id="quy-dinh-dieu-11-khoan-6"></a>
 **6.** Tình hình công nợ, vật tư, thiết bị tồn đọng.
 
-<a id="dieu-11-khoan-7"></a>
+<a id="quy-dinh-dieu-11-khoan-7"></a>
 **7.** Việc chấp hành của chủ đầu tư và các đơn vị có liên quan đối với ý kiến kết luận, kết quả điều tra của cơ quan pháp luật và cơ quan khác (nếu có).
 
-<a id="dieu-11-khoan-8"></a>
+<a id="quy-dinh-dieu-11-khoan-8"></a>
 **8.** Nhận xét, đánh giá, kiến nghị:
 
 a) Nhận xét đánh giá việc chấp hành các quy định của Nhà nước về quản lý ngân sách nhà nước, đầu tư công, xây dựng, đấu thầu và các quy định pháp luật khác có liên quan; công tác quản lý và sử dụng vốn đầu tư; công tác quản lý chi phí đầu tư, quản lý tài sản của chủ đầu tư; trách nhiệm của từng cấp đối với công tác quản lý vốn đầu tư dự án.
@@ -328,58 +328,58 @@ a) Nhận xét đánh giá việc chấp hành các quy định của Nhà nư�
 b) Xác định giá trị đề nghị phê duyệt quyết toán vốn đầu tư dự án và xử lý các vấn đề có liên quan.
 
 
-<a id="dieu-12"></a>
+<a id="quy-dinh-dieu-12"></a>
 ### Điều 12. Thẩm tra hồ sơ pháp lý
 
 Cơ quan chủ trì thẩm tra quyết toán căn cứ báo cáo, các văn bản pháp lý liên quan của dự án, đối chiếu các quy định của pháp luật có liên quan để có nhận xét về:
 
-<a id="dieu-12-khoan-1"></a>
+<a id="quy-dinh-dieu-12-khoan-1"></a>
 **1.** Trình tự lập và duyệt văn bản, thẩm quyền phê duyệt văn bản.
 
-<a id="dieu-12-khoan-2"></a>
+<a id="quy-dinh-dieu-12-khoan-2"></a>
 **2.** Việc chấp hành trình tự đầu tư theo quy định của pháp luật về ngân sách nhà nước, đầu tư công, xây dựng và các quy định pháp luật khác có liên quan.
 
-<a id="dieu-12-khoan-3"></a>
+<a id="quy-dinh-dieu-12-khoan-3"></a>
 **3.** Việc chấp hành trình tự lựa chọn nhà thầu theo quy định của pháp luật về đấu thầu.
 
-<a id="dieu-12-khoan-4"></a>
+<a id="quy-dinh-dieu-12-khoan-4"></a>
 **4.** Việc tuân thủ quy định của pháp luật về hợp đồng trong giao kết hợp đồng giữa chủ đầu tư với nhà thầu.
 
 
-<a id="dieu-13"></a>
+<a id="quy-dinh-dieu-13"></a>
 ### Điều 13. Thẩm tra vốn thực hiện đầu tư dự án
 
-<a id="dieu-13-khoan-1"></a>
+<a id="quy-dinh-dieu-13-khoan-1"></a>
 **1.** So sánh cơ cấu vốn thực hiện đầu tư dự án với cơ cấu vốn được xác định trong tổng mức đầu tư được duyệt.
 
-<a id="dieu-13-khoan-2"></a>
+<a id="quy-dinh-dieu-13-khoan-2"></a>
 **2.** Đối chiếu số liệu vốn giải ngân hàng năm của chủ đầu tư và cơ quan thanh toán.
 
-<a id="dieu-13-khoan-3"></a>
+<a id="quy-dinh-dieu-13-khoan-3"></a>
 **3.** Kiểm tra việc thực hiện điều chỉnh tăng, giảm vốn thực hiện đầu tư dự án đã được cấp có thẩm quyền cho phép theo quy định.
 
-<a id="dieu-13-khoan-4"></a>
+<a id="quy-dinh-dieu-13-khoan-4"></a>
 **4.** Nhận xét, đánh giá việc chấp hành các quy định về việc quản lý, thanh toán; việc quản lý và sử dụng các loại vốn thực hiện đầu tư dự án.
 
 
-<a id="dieu-14"></a>
+<a id="quy-dinh-dieu-14"></a>
 ### Điều 14. Thẩm tra chi phí đầu tư
 
-<a id="dieu-14-khoan-1"></a>
+<a id="quy-dinh-dieu-14-khoan-1"></a>
 **1.** Nguyên tắc thẩm tra:
 
 a) Thẩm tra tính tuân thủ các quy định về hợp đồng và quyết định phê duyệt kết quả lựa chọn nhà thầu của cấp có thẩm quyền; loại hợp đồng (không phân biệt hình thức lựa chọn nhà thầu). Kiểm tra số liệu tổng hợp chi phí và các khoản mục do chủ đầu tư lập trong báo cáo quyết toán.
 
 b) Trường hợp cần thiết, cơ quan chủ trì thẩm tra quyết toán kiểm tra hồ sơ hoàn công để xác định khối lượng công việc hoàn thành đã nghiệm thu theo quy định.
 
-<a id="dieu-14-khoan-2"></a>
+<a id="quy-dinh-dieu-14-khoan-2"></a>
 **2.** Thẩm tra chi phí bồi thường, hỗ trợ, tái định cư:
 
 a) Chi phí bồi thường, hỗ trợ, tái định cư do chủ đầu tư hoặc đơn vị, tổ chức thực hiện nhiệm vụ bồi thường, hỗ trợ, tái định cư thực hiện: đối chiếu giá trị đề nghị quyết toán của chủ đầu tư hoặc đơn vị, tổ chức làm nhiệm vụ bồi thường, hỗ trợ, tái định cư với phương án bồi thường, hỗ trợ, tái định cư được duyệt, dự toán chi phí bảo đảm cho việc tổ chức thực hiện bồi thường, hỗ trợ, tái định cư, cưỡng chế kiểm đếm, cưỡng chế thu hồi đất được duyệt, danh sách chi trả cho các tổ chức, cá nhân nhận tiền bồi thường, hỗ trợ, tái định cư đã có chữ ký xác nhận hoặc chứng từ chứng minh tổ chức, cá nhân có đất bị thu hồi đã nhận đủ tiền vào tài khoản của mình (trong trường hợp chuyển khoản) theo quy định để xác định giá trị quyết toán. Việc lập, phê duyệt dự toán, sử dụng và thanh, quyết toán chi phí bảo đảm cho việc tổ chức thực hiện bồi thường, hỗ trợ, tái định cư, cưỡng chế kiểm đếm, cưỡng chế thu hồi đất thực hiện theo quy định của pháp luật về đất đai.
 
 b) Giá trị công trình xây dựng đã có quyết định phê duyệt quyết toán của người có thẩm quyền: căn cứ quyết định phê duyệt quyết toán của người có thẩm quyền, văn bản yêu cầu thanh toán của chủ đầu tư hoặc đơn vị, tổ chức làm nhiệm vụ bồi thường, giải phóng mặt bằng các công trình xây dựng và chứng từ thanh toán để xác định giá trị chi phí đã đầu tư. Trường hợp người có thẩm quyền phê duyệt quyết toán đầu tư dự án yêu cầu thẩm tra thì việc thẩm tra thực hiện theo quy định tại khoản 3 Điều này.
 
-<a id="dieu-14-khoan-3"></a>
+<a id="quy-dinh-dieu-14-khoan-3"></a>
 **3.** Thẩm tra chi phí:
 
 a) Đối với chi phí thực hiện thông qua hợp đồng:
@@ -396,7 +396,7 @@ b) Đối với chi phí thực hiện không thông qua hợp đồng:
 
 Đối với các khoản chi phí tính theo dự toán chi tiết được duyệt: kiểm tra, đối chiếu giá trị đề nghị quyết toán với dự toán được duyệt để đánh giá mức độ hợp lý, hợp lệ, hợp pháp của các khoản chi phí.
 
-<a id="dieu-14-khoan-4"></a>
+<a id="quy-dinh-dieu-14-khoan-4"></a>
 **4.** Thẩm tra chi phí quản lý dự án:
 
 a) Thực hiện theo quy định của Bộ Tài chính về thu, chi của chủ đầu tư, ban quản lý dự án có dự án sử dụng vốn ngân sách nhà nước.
@@ -404,41 +404,41 @@ a) Thực hiện theo quy định của Bộ Tài chính về thu, chi của ch�
 b) Việc xử lý tài sản của chủ đầu tư, ban quản lý dự án khi dự án kết thúc thực hiện theo quy định của pháp luật về quản lý, sử dụng tài sản công, pháp luật có liên quan.
 
 
-<a id="dieu-15"></a>
+<a id="quy-dinh-dieu-15"></a>
 ### Điều 15. Thẩm tra chi phí đầu tư không tính vào giá trị tài sản
 
-<a id="dieu-15-khoan-1"></a>
+<a id="quy-dinh-dieu-15-khoan-1"></a>
 **1.** Thẩm tra các chi phí thiệt hại do các nguyên nhân bất khả kháng được phép không tính vào giá trị tài sản theo các nội dung:
 
 a) Xác định đúng theo các nguyên tắc, thủ tục quy định của Nhà nước về chi phí thiệt hại.
 
 b) Giá trị thiệt hại theo Biên bản xác định phải được chủ đầu tư, đơn vị nhận thầu, tư vấn giám sát, nhà thầu bảo hiểm kiểm tra, xác nhận và kiến nghị xử lý.
 
-<a id="dieu-15-khoan-2"></a>
+<a id="quy-dinh-dieu-15-khoan-2"></a>
 **2.** Thẩm tra các khoản chi phí không hình thành tài sản như: chi phí đào tạo, tăng cường và nâng cao năng lực cho cơ quan quản lý hoặc cộng đồng; chi phí các ban quản lý dự án không liên quan trực tiếp đến tài sản được hình thành và bàn giao ở các địa phương; chi phí đầu tư thiệt hại do nguyên nhân chủ quan như khối lượng đầu tư bị hủy bỏ theo quyết định của cấp có thẩm quyền; chi phí đã thực hiện, không xảy ra thiệt hại, có tạo ra sản phẩm nhưng sản phẩm đó không được sử dụng cho dự án như kết quả khảo sát, thiết kế đã hoàn thành, đạt chất lượng nhưng không được sử dụng do chủ đầu tư thay đổi thiết kế; chi phí đầu tư dở dang (dự án dừng thực hiện) không hình thành tài sản; chi phí sửa chữa, chi phí khắc phục hậu quả thiên tai không được hạch toán tăng giá trị tài sản theo quy định của pháp luật về kế toán và quản lý sử dụng tài sản công.
 
 
-<a id="dieu-16"></a>
+<a id="quy-dinh-dieu-16"></a>
 ### Điều 16. Thẩm tra giá trị tài sản hình thành
 
-<a id="dieu-16-khoan-1"></a>
+<a id="quy-dinh-dieu-16-khoan-1"></a>
 **1.** Xác định giá trị tài sản là kết quả của quá trình thực hiện dự án, công trình hoặc hạng mục công trình độc lập.
 
-<a id="dieu-16-khoan-2"></a>
+<a id="quy-dinh-dieu-16-khoan-2"></a>
 **2.** Tiêu chuẩn tài sản, phân loại tài sản, phân bổ giá trị, nguyên giá tài sản và xử lý tài sản là kết quả của quá trình thực hiện dự án được thực hiện theo quy định của pháp luật về quản lý, sử dụng tài sản công và pháp luật khác có liên quan.
 
 
-<a id="dieu-17"></a>
+<a id="quy-dinh-dieu-17"></a>
 ### Điều 17. Thẩm tra tình hình công nợ, vật tư, vật liệu, thiết bị tồn đọng
 
-<a id="dieu-17-khoan-1"></a>
+<a id="quy-dinh-dieu-17-khoan-1"></a>
 **1.** Thẩm tra xác định công nợ:
 
 a) Căn cứ kết quả thẩm tra chi phí đầu tư, số tiền đã thanh toán cho từng tổ chức, cá nhân của chủ đầu tư để xác định rõ từng khoản phải thu, phải trả theo đúng đối tượng.
 
 b) Xem xét kiến nghị phương án xử lý đối với các khoản thu phải nộp ngân sách nhà nước nhưng chưa nộp, số dư tiền gửi, tiền mặt tại quỹ để kiến nghị biện pháp xử lý.
 
-<a id="dieu-17-khoan-2"></a>
+<a id="quy-dinh-dieu-17-khoan-2"></a>
 **2.** Kiểm tra xác định giá trị vật tư, vật liệu, thiết bị tồn đọng:
 
 a) Kiểm tra giá trị vật tư, vật liệu, thiết bị tồn đọng theo sổ kế toán, đối chiếu với số liệu kiểm kê thực tế.
@@ -448,38 +448,38 @@ b) Xem xét, kiến nghị phương án xử lý của chủ đầu tư đối v
 c) Việc xử lý vật tư, vật liệu thu hồi trong quá trình thực hiện dự án thực hiện theo quy định của pháp luật về quản lý, sử dụng tài sản công, pháp luật có liên quan.
 
 
-<a id="dieu-18"></a>
+<a id="quy-dinh-dieu-18"></a>
 ### Điều 18. Thẩm tra quyết toán đối với dự án quy hoạch, dự án chuẩn bị đầu tư, dự án dừng thực hiện chưa có khối lượng thi công xây dựng, lắp đặt thiết bị được nghiệm thu
 
-<a id="dieu-18-khoan-1"></a>
+<a id="quy-dinh-dieu-18-khoan-1"></a>
 **1.** Thẩm tra hồ sơ pháp lý của dự án.
 
-<a id="dieu-18-khoan-2"></a>
+<a id="quy-dinh-dieu-18-khoan-2"></a>
 **2.** Thẩm tra vốn thực hiện đầu tư dự án.
 
-<a id="dieu-18-khoan-3"></a>
+<a id="quy-dinh-dieu-18-khoan-3"></a>
 **3.** Thẩm tra chi phí đầu tư.
 
-<a id="dieu-18-khoan-4"></a>
+<a id="quy-dinh-dieu-18-khoan-4"></a>
 **4.** Thẩm tra chi phí đầu tư không tính vào giá trị tài sản.
 
-<a id="dieu-18-khoan-5"></a>
+<a id="quy-dinh-dieu-18-khoan-5"></a>
 **5.** Thẩm tra giá trị tài sản hình thành (nếu có).
 
-<a id="dieu-18-khoan-6"></a>
+<a id="quy-dinh-dieu-18-khoan-6"></a>
 **6.** Thẩm tra công nợ của dự án.
 
-<a id="dieu-18-khoan-7"></a>
+<a id="quy-dinh-dieu-18-khoan-7"></a>
 **7.** Việc chấp hành của chủ đầu tư và các đơn vị liên quan đối với kết luận, kiến nghị của các cơ quan thanh tra, kiểm tra, Kiểm toán nhà nước, điều tra (nếu có).
 
-<a id="dieu-18-khoan-8"></a>
+<a id="quy-dinh-dieu-18-khoan-8"></a>
 **8.** Nhận xét, đánh giá, kiến nghị.
 
 
-<a id="dieu-19"></a>
+<a id="quy-dinh-dieu-19"></a>
 ### Điều 19. Hồ sơ trình phê duyệt quyết toán
 
-<a id="dieu-19-khoan-1"></a>
+<a id="quy-dinh-dieu-19-khoan-1"></a>
 **1.** Cơ quan chủ trì thẩm tra quyết toán lập hồ sơ trình duyệt quyết toán vốn đầu tư dự án để trình người có thẩm quyền phê duyệt quyết toán sau khi đã thẩm tra xong quyết toán (hồ sơ gửi trực tiếp hoặc qua dịch vụ bưu chính công ích theo quy định của Thủ tướng Chính phủ, qua thuê dịch vụ của doanh nghiệp, cá nhân hoặc qua ủy quyền theo quy định của pháp luật hoặc chương trình quản lý văn bản và điều hành theo quy định). Hồ sơ trình phê duyệt quyết toán gồm:
 
 a) Báo cáo kết quả thẩm tra quyết toán.
@@ -488,7 +488,7 @@ b) Dự thảo quyết định phê duyệt quyết toán (dự án, dự án th
 
 c) Hồ sơ thẩm tra quyết toán của cơ quan chủ trì thẩm tra khi người có thẩm quyền phê duyệt quyết toán yêu cầu.
 
-<a id="dieu-19-khoan-2"></a>
+<a id="quy-dinh-dieu-19-khoan-2"></a>
 **2.** Báo cáo kết quả thẩm tra quyết toán gồm các nội dung chính sau:
 
 a) Khái quát toàn bộ dự án, những vấn đề đã được cấp có thẩm quyền quyết định trong quá trình đầu tư thực hiện dự án.
@@ -499,16 +499,16 @@ c) Kiến nghị giá trị phê duyệt quyết toán vốn đầu tư dự án
 
 d) Kiến nghị giải quyết các tồn tại về vốn đầu tư, tài sản và công nợ, vật tư, vật liệu, thiết bị tồn đọng sau khi quyết toán vốn đầu tư dự án.
 
-<a id="dieu-19-khoan-3"></a>
+<a id="quy-dinh-dieu-19-khoan-3"></a>
 **3.** Quyết định phê duyệt quyết toán được gửi cho các cơ quan, đơn vị: chủ đầu tư, cơ quan quản lý cấp trên của chủ đầu tư, cơ quan thanh toán (hoặc cơ quan được ủy quyền kiểm soát, thanh toán đối với dự án đầu tư bí mật nhà nước của Bộ Quốc phòng, Bộ Công an), người có thẩm quyền quyết định phê duyệt đầu tư dự án, cơ quan chủ trì thẩm tra quyết toán và gửi Thủ tướng Chính phủ, Bộ Tài chính (đối với dự án quan trọng quốc gia, dự án do Thủ tướng Chính phủ quyết định đầu tư).
 
 
-<a id="dieu-20"></a>
+<a id="quy-dinh-dieu-20"></a>
 ### Điều 20. Chi phí kiểm toán độc lập và chi phí thẩm tra, phê duyệt quyết toán
 
 Chi phí kiểm toán độc lập, chi phí thẩm tra, phê duyệt quyết toán là chi phí thuộc nội dung chi phí khác trong tổng mức đầu tư được duyệt (hoặc điều chỉnh) của dự án, giá trị quyết toán vốn đầu tư dự án.
 
-<a id="dieu-20-khoan-1"></a>
+<a id="quy-dinh-dieu-20-khoan-1"></a>
 **1.** Chi phí kiểm toán độc lập, chi phí thẩm tra, phê duyệt quyết toán:
 
 a) Trường hợp dự án, dự án thành phần, tiểu dự án, công trình, hạng mục công trình độc lập có giá trị nằm trong khoảng giá trị nêu tại điểm b, điểm c khoản 1 Điều này thì tỷ lệ định mức chi phí kiểm toán độc lập, tỷ lệ định mức chi phí thẩm tra, phê duyệt quyết toán được xác định theo công thức sau:
@@ -605,7 +605,7 @@ d) Chi phí thiết bị chiếm tỷ trọng ≥ 50% trong giá trị cần thu
 
 e) Dự án, dự án thành phần, tiểu dự án, công trình, hạng mục công trình độc lập đã được nhà thầu kiểm toán độc lập thực hiện kiểm toán báo cáo quyết toán hoặc cơ quan Kiểm toán nhà nước, cơ quan thanh tra thực hiện kiểm toán, thanh tra đầy đủ các nội dung theo quy định tại Điều 11 của Nghị định này: chi phí thẩm tra, phê duyệt quyết toán được xác định bằng 50% mức tính theo quy định tại khoản 1 Điều này.
 
-<a id="dieu-20-khoan-2"></a>
+<a id="quy-dinh-dieu-20-khoan-2"></a>
 **2.** Quản lý, sử dụng chi phí thẩm tra, phê duyệt quyết toán:
 
 a) Cơ quan chủ trì thẩm tra quyết toán căn cứ quy định tại khoản 1 Điều này và hồ sơ trình thẩm tra, phê duyệt quyết toán của chủ đầu tư gửi tới, có trách nhiệm xác định cụ thể chi phí thẩm tra, phê duyệt quyết toán, trên cơ sở đó gửi văn bản đề nghị chủ đầu tư thanh toán chi phí thẩm tra, phê duyệt quyết toán.
@@ -630,14 +630,14 @@ d) Nguồn thu từ chi phí thẩm tra, phê duyệt quyết toán không phả
 
 Trên cơ sở nguồn thu và nội dung chi quy định tại khoản 2 Điều này, cơ quan chủ trì thẩm tra quyết toán lập ủy nhiệm chi (Mẫu số 05.b/TT ban hành kèm theo Nghị định số 254/2025/NĐ-CP ngày 26 tháng 9 năm 2025 của Chính phủ quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công) để đề nghị thanh toán chi phí thẩm tra, phê duyệt quyết toán theo các nội dung chi quy định tại điểm b khoản 2 Điều này gửi cơ quan thanh toán để thanh toán. Cơ quan chủ trì thẩm tra quyết toán không phải gửi chứng từ chi, hợp đồng, hóa đơn mua sắm đến cơ quan thanh toán. Căn cứ đề nghị của cơ quan chủ trì thẩm tra quyết toán, cơ quan thanh toán thực hiện thanh toán chi phí thẩm tra, phê duyệt quyết toán cho cơ quan chủ trì thẩm tra quyết toán.
 
-<a id="dieu-20-khoan-3"></a>
+<a id="quy-dinh-dieu-20-khoan-3"></a>
 **3.** Trường hợp chủ đầu tư đã cung cấp đầy đủ hồ sơ, tài liệu theo hợp đồng kiểm toán nhưng nhà thầu kiểm toán độc lập vẫn không thực hiện một số nội dung công việc, chủ đầu tư căn cứ điều kiện hợp đồng và khối lượng công việc nhà thầu kiểm toán không thực hiện để điều chỉnh giảm chi phí kiểm toán độc lập theo tỷ lệ tương ứng với khối lượng công việc nhà thầu kiểm toán không thực hiện.
 
-<a id="dieu-20-khoan-4"></a>
+<a id="quy-dinh-dieu-20-khoan-4"></a>
 **4.** Trường hợp bất khả kháng và thay đổi phạm vi công việc của hợp đồng đã ký, chủ đầu tư và nhà thầu kiểm toán độc lập căn cứ các quy định của pháp luật về hợp đồng để điều chỉnh bổ sung hoặc loại trừ những nội dung công việc của hợp đồng đã ký.
 
 
-<a id="dieu-21"></a>
+<a id="quy-dinh-dieu-21"></a>
 ### Điều 21. Thời gian lập hồ sơ, thẩm tra, phê duyệt quyết toán vốn đầu tư dự án
 
 Thời gian tối đa quy định cụ thể như sau:
@@ -682,26 +682,26 @@ Thời gian phê duyệt quyết toán
 
 07 ngày
 
-<a id="dieu-21-khoan-1"></a>
+<a id="quy-dinh-dieu-21-khoan-1"></a>
 **1.** Thời gian chủ đầu tư lập hồ sơ quyết toán trình phê duyệt được tính từ ngày dự án, công trình hoàn thành được bàn giao đưa vào khai thác, sử dụng theo quy định của pháp luật hoặc ngày có hiệu lực của văn bản cho phép dừng thực hiện dự án đến ngày chủ đầu tư nộp đầy đủ hồ sơ đến cơ quan chủ trì thẩm tra quyết toán.
 
-<a id="dieu-21-khoan-2"></a>
+<a id="quy-dinh-dieu-21-khoan-2"></a>
 **2.** Thời gian thẩm tra quyết toán được tính từ ngày cơ quan chủ trì thẩm tra quyết toán nhận đủ hồ sơ quyết toán (theo quy định tại Điều 7 Nghị định này) đến ngày trình người có thẩm quyền phê duyệt quyết toán.
 
-<a id="dieu-21-khoan-3"></a>
+<a id="quy-dinh-dieu-21-khoan-3"></a>
 **3.** Thời gian phê duyệt quyết toán được tính từ ngày người có thẩm quyền phê duyệt quyết toán (theo quy định tại khoản 1 Điều 8 Nghị định này) nhận đủ hồ sơ trình duyệt quyết toán (theo quy định tại khoản 1 Điều 19 Nghị định này) đến ngày ban hành quyết định phê duyệt quyết toán.
 
 
-<a id="dieu-22"></a>
+<a id="quy-dinh-dieu-22"></a>
 ### Điều 22. Báo cáo tình hình quyết toán dự án sử dụng vốn đầu tư công trong năm
 
-<a id="dieu-22-khoan-1"></a>
+<a id="quy-dinh-dieu-22-khoan-1"></a>
 **1.** Số liệu báo cáo năm được tổng hợp từ ngày 01 tháng 01 đến hết ngày 31 tháng 12 năm dương lịch.
 
-<a id="dieu-22-khoan-2"></a>
+<a id="quy-dinh-dieu-22-khoan-2"></a>
 **2.** Trước ngày 20 tháng 01 hằng năm, cơ quan chủ trì thẩm tra quyết toán (là cấp dưới của các bộ, cơ quan trung ương, tập đoàn, tổng công ty nhà nước, Ủy ban nhân dân cấp tỉnh) và Ủy ban nhân dân cấp xã gửi báo cáo tình hình quyết toán dự án sử dụng vốn đầu tư công năm báo cáo đến cơ quan được các bộ, cơ quan trung ương, tập đoàn, tổng công ty nhà nước, Ủy ban nhân dân cấp tỉnh giao nhiệm vụ chủ trì tổng hợp báo cáo. Chậm nhất đến hết ngày 28 tháng 02 hằng năm, các bộ, cơ quan trung ương, tập đoàn, tổng công ty nhà nước, Ủy ban nhân dân cấp tỉnh gửi báo cáo tình hình quyết toán của dự án sử dụng vốn đầu tư công trong năm do đơn vị mình quản lý đến Bộ Tài chính để tổng hợp công khai tình hình quyết toán của dự án sử dụng vốn đầu tư công trong năm của cả nước.
 
-<a id="dieu-22-khoan-3"></a>
+<a id="quy-dinh-dieu-22-khoan-3"></a>
 **3.** Phương thức gửi, nhận báo cáo: bằng bản giấy hoặc bản điện tử theo quy định hiện hành.
 
 ## Chương III. 
@@ -709,23 +709,23 @@ Thời gian phê duyệt quyết toán
 __KIỂM TRA, XỬ LÝ VI PHẠM__
 
 
-<a id="dieu-23"></a>
+<a id="quy-dinh-dieu-23"></a>
 ### Điều 23. Kiểm tra tình hình quyết toán vốn đầu tư dự án
 
-<a id="dieu-23-khoan-1"></a>
+<a id="quy-dinh-dieu-23-khoan-1"></a>
 **1.** Cơ quan chủ quản, cơ quan cấp trên của chủ đầu tư, cơ quan tài chính các cấp định kỳ hoặc đột xuất kiểm tra tình hình thực hiện công tác quyết toán vốn đầu tư dự án của các đơn vị thuộc phạm vi quản lý. Trường hợp trong quá trình kiểm tra phát hiện có sai sót, vi phạm, cơ quan kiểm tra xử lý theo thẩm quyền, đồng thời tổng hợp, báo cáo Bộ Tài chính để phối hợp xử lý theo thẩm quyền hoặc kiến nghị cơ quan có thẩm quyền xử lý theo quy định của pháp luật hiện hành.
 
-<a id="dieu-23-khoan-2"></a>
+<a id="quy-dinh-dieu-23-khoan-2"></a>
 **2.** Bộ Tài chính định kỳ hoặc đột xuất kiểm tra tình hình thực hiện công tác quyết toán vốn đầu tư dự án của các bộ, cơ quan trung ương và địa phương trong cả nước. Trường hợp phát hiện có sai sót, vi phạm, Bộ Tài chính có ý kiến yêu cầu các bộ, cơ quan trung ương và địa phương xử lý theo thẩm quyền hoặc tổng hợp, kiến nghị cơ quan có thẩm quyền xử lý theo quy định của pháp luật hiện hành.
 
 
-<a id="dieu-24"></a>
+<a id="quy-dinh-dieu-24"></a>
 ### Điều 24. Xử lý vi phạm
 
-<a id="dieu-24-khoan-1"></a>
+<a id="quy-dinh-dieu-24-khoan-1"></a>
 **1.** Cơ quan, tổ chức, cá nhân có hành vi trong quyết toán vốn đầu tư dự án sai quy định tại Nghị định này bị xử phạt theo quy định của pháp luật.
 
-<a id="dieu-24-khoan-2"></a>
+<a id="quy-dinh-dieu-24-khoan-2"></a>
 **2.** Tùy theo mức độ vi phạm, cơ quan, tổ chức, cá nhân có hành vi vi phạm bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc truy cứu trách nhiệm hình sự theo quy định pháp luật.
 
 ## Chương IV. 
@@ -733,17 +733,17 @@ __KIỂM TRA, XỬ LÝ VI PHẠM__
 __NHIỆM VỤ CỦA CÁC CƠ QUAN LIÊN QUAN__
 
 
-<a id="dieu-25"></a>
+<a id="quy-dinh-dieu-25"></a>
 ### Điều 25. Nhiệm vụ của cơ quan tài chính các cấp, cơ quan chủ trì thẩm tra quyết toán
 
-<a id="dieu-25-khoan-1"></a>
+<a id="quy-dinh-dieu-25-khoan-1"></a>
 **1.** Nhiệm vụ của cơ quan tài chính các cấp
 
 a) Bộ Tài chính giúp Chính phủ thống nhất quản lý nhà nước về quyết toán vốn đầu tư dự án. Quy định về hệ thống mẫu biểu sử dụng trong công tác quyết toán vốn đầu tư dự án và hướng dẫn các nội dung liên quan. Chủ trì, phối hợp với các bộ, cơ quan liên quan chịu trách nhiệm hướng dẫn và tổ chức thực hiện Nghị định này.
 
 b) Cơ quan tài chính các cấp hướng dẫn, kiểm tra việc thực hiện các quy định của pháp luật về quyết toán vốn đầu tư dự án thuộc phạm vi quản lý của mình và các đơn vị cấp dưới. Trường hợp phát hiện có sai sót, vi phạm, yêu cầu đơn vị thuộc đối tượng kiểm tra điều chỉnh lại cho đúng, xử lý theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền xử lý theo quy định của pháp luật hiện hành.
 
-<a id="dieu-25-khoan-2"></a>
+<a id="quy-dinh-dieu-25-khoan-2"></a>
 **2.** Nhiệm vụ của cơ quan chủ trì thẩm tra quyết toán
 
 a) Hướng dẫn, kiểm tra chủ đầu tư thực hiện công tác quyết toán vốn đầu tư dự án kịp thời, đầy đủ theo quy định tại Nghị định này.
@@ -759,36 +759,36 @@ d) Chịu trách nhiệm toàn diện về tính chính xác, hợp pháp của 
 e) Yêu cầu cơ quan thanh toán, cơ quan chủ quản, chủ đầu tư cung cấp các tài liệu, thông tin cần thiết để phục vụ cho công tác quyết toán vốn đầu tư dự án theo quy định của pháp luật và Nghị định này.
 
 
-<a id="dieu-26"></a>
+<a id="quy-dinh-dieu-26"></a>
 ### Điều 26. Nhiệm vụ của cơ quan thanh toán
 
-<a id="dieu-26-khoan-1"></a>
+<a id="quy-dinh-dieu-26-khoan-1"></a>
 **1.** Xác nhận, đối chiếu số liệu giải ngân để phục vụ công tác quyết toán vốn đầu tư dự án theo đề nghị của chủ đầu tư.
 
-<a id="dieu-26-khoan-2"></a>
+<a id="quy-dinh-dieu-26-khoan-2"></a>
 **2.** Thực hiện thanh toán chi phí thẩm tra, phê duyệt quyết toán theo đề nghị của chủ đầu tư, cơ quan chủ trì thẩm tra quyết toán theo đúng quy định tại khoản 2 Điều 20 Nghị định này.
 
 
-<a id="dieu-27"></a>
+<a id="quy-dinh-dieu-27"></a>
 ### Điều 27. Nhiệm vụ của bộ, cơ quan trung ương và Ủy ban nhân dân cấp tỉnh, cấp xã, cơ quan cấp trên của chủ đầu tư, các cơ quan, tổ chức khác có liên quan
 
-<a id="dieu-27-khoan-1"></a>
+<a id="quy-dinh-dieu-27-khoan-1"></a>
 **1.** Hướng dẫn, kiểm tra, đôn đốc các chủ đầu tư, các đơn vị thuộc phạm vi quản lý thực hiện công tác quyết toán vốn đầu tư dự án theo quy định.
 
-<a id="dieu-27-khoan-2"></a>
+<a id="quy-dinh-dieu-27-khoan-2"></a>
 **2.** Phê duyệt quyết toán vốn đầu tư dự án theo đúng thẩm quyền và thời gian quy định.
 
-<a id="dieu-27-khoan-3"></a>
+<a id="quy-dinh-dieu-27-khoan-3"></a>
 **3.** Công khai danh sách các dự án do các chủ đầu tư vi phạm thời gian lập báo cáo quyết toán; xử lý nghiêm những tập thể, cá nhân vi phạm theo quy định.
 
-<a id="dieu-27-khoan-4"></a>
+<a id="quy-dinh-dieu-27-khoan-4"></a>
 **4.** Chỉ đạo các đơn vị chức năng thuộc quyền quản lý phối hợp với chủ đầu tư xử lý các nội dung còn tồn tại của dự án (nếu có) và hoàn thành giải quyết công nợ, tất toán tài khoản của dự án trong thời gian 6 tháng kể từ ngày ban hành quyết định phê duyệt quyết toán vốn đầu tư dự án.
 
 
-<a id="dieu-28"></a>
+<a id="quy-dinh-dieu-28"></a>
 ### Điều 28. Nhiệm vụ của chủ đầu tư, ban quản lý dự án, nhà thầu
 
-<a id="dieu-28-khoan-1"></a>
+<a id="quy-dinh-dieu-28-khoan-1"></a>
 **1.** Chủ đầu tư, ban quản lý dự án:
 
 a) Đôn đốc, yêu cầu nhà thầu thực hiện quyết toán hợp đồng theo quy định.
@@ -799,7 +799,7 @@ c) Chịu trách nhiệm trước pháp luật, cơ quan chủ trì thẩm tra q
 
 d) Thu hồi nộp về ngân sách nhà nước số vốn đã thanh toán thừa khi dự án được phê duyệt quyết toán vốn đầu tư có số vốn được quyết toán thấp hơn số vốn đã thanh toán cho dự án, thu hồi số vốn đã tạm ứng theo quy định và chịu trách nhiệm về những khoản tạm ứng quá hạn chưa thu hồi. Thanh toán tiếp cho nhà thầu hoặc nhà cung cấp theo giá trị quyết toán được phê duyệt khi có kế hoạch vốn trong trường hợp số vốn được quyết toán cao hơn số vốn đã thanh toán cho dự án.
 
-<a id="dieu-28-khoan-2"></a>
+<a id="quy-dinh-dieu-28-khoan-2"></a>
 **2.** Nhà thầu:
 
 a) Lập hồ sơ quyết toán hợp đồng, quyết toán giá trị thực hiện hợp đồng đã ký kết với chủ đầu tư theo quy định của pháp luật về hợp đồng khi hoàn thành nội dung công việc trong hợp đồng; chịu trách nhiệm về số liệu và tính pháp lý đối với các tài liệu có liên quan trong hồ sơ quyết toán hợp đồng theo quy định.
@@ -808,7 +808,7 @@ b) Phối hợp với chủ đầu tư xử lý dứt điểm các vấn đề c
 
 c) Chấp hành quyết định phê duyệt quyết toán vốn đầu tư dự án của người có thẩm quyền.
 
-<a id="dieu-28-khoan-3"></a>
+<a id="quy-dinh-dieu-28-khoan-3"></a>
 **3.** Nhà thầu kiểm toán độc lập, kiểm toán viên khi thực hiện kiểm toán báo cáo quyết toán phải chấp hành nguyên tắc hoạt động kiểm toán độc lập, có quyền hạn, nghĩa vụ và chịu trách nhiệm theo quy định của pháp luật về kiểm toán độc lập.
 
 ## Chương V. 
@@ -816,38 +816,38 @@ c) Chấp hành quyết định phê duyệt quyết toán vốn đầu tư dự
 __ĐIỀU KHOẢN THI HÀNH__
 
 
-<a id="dieu-29"></a>
+<a id="quy-dinh-dieu-29"></a>
 ### Điều 29. Xử lý chuyển tiếp
 
-<a id="dieu-29-khoan-1"></a>
+<a id="quy-dinh-dieu-29-khoan-1"></a>
 **1.** Dự án, dự án thành phần, tiểu dự án, công trình, hạng mục công trình độc lập đã nộp hồ sơ quyết toán về cơ quan chủ trì thẩm tra quyết toán và các hợp đồng kiểm toán độc lập đã ký trước thời điểm Nghị định này có hiệu lực: thực hiện theo quy định tại Nghị định số 254/2025/NĐ-CP ngày 26 tháng 9 năm 2025 của Chính phủ quy định về quản lý, thanh toán, quyết toán dự án sử dụng vốn đầu tư công.
 
-<a id="dieu-29-khoan-2"></a>
+<a id="quy-dinh-dieu-29-khoan-2"></a>
 **2.** Quyết toán A - B đã được chủ đầu tư và nhà thầu ký trước ngày Nghị định này có hiệu lực thì không phải lập lại và ký lại theo quy định tại Nghị định này.
 
 
-<a id="dieu-30"></a>
+<a id="quy-dinh-dieu-30"></a>
 ### Điều 30. Tổ chức thực hiện
 
 Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố, Thủ trưởng các tổ chức chính trị, chính trị - xã hội, tổ chức chính trị - xã hội nghề nghiệp và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.
 
 
-<a id="dieu-31"></a>
+<a id="quy-dinh-dieu-31"></a>
 ### Điều 31. Hiệu lực thi hành
 
-<a id="dieu-31-khoan-1"></a>
+<a id="quy-dinh-dieu-31-khoan-1"></a>
 **1.** Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.
 
-<a id="dieu-31-khoan-2"></a>
+<a id="quy-dinh-dieu-31-khoan-2"></a>
 **2.** Bãi bỏ cụm từ “quyết toán dự án hoàn thành” tại điểm a và các quy định tại điểm b, điểm c khoản 5 Điều 13 Nghị định số 88/2025/NĐ-CP ngày 13 tháng 4 năm 2025 của Chính phủ quy định chi tiết và hướng dẫn một số điều của Nghị quyết số 193/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội về thí điểm một số cơ chế, chính sách đặc biệt tạo đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia.
 
-<a id="dieu-31-khoan-3"></a>
+<a id="quy-dinh-dieu-31-khoan-3"></a>
 **3.** Bãi bỏ Điều 58 Nghị định số 358/2025/NĐ-CP ngày 31 tháng 12 năm 2025 của Chính phủ quy định cơ chế quản lý, tổ chức thực hiện các chương trình mục tiêu quốc gia.
 
-<a id="dieu-31-khoan-4"></a>
+<a id="quy-dinh-dieu-31-khoan-4"></a>
 **4.** Thay thế cụm từ “quyết toán vốn đầu tư dự án hoàn thành” tại điểm d khoản 3 Điều 9; điểm b khoản 1 Điều 10 Nghị định số 254/2025/NĐ-CP thành “quyết toán vốn đầu tư dự án”.
 
-<a id="dieu-31-khoan-5"></a>
+<a id="quy-dinh-dieu-31-khoan-5"></a>
 **5.** Bãi bỏ một số nội dung quy định tại Nghị định số 254/2025/NĐ-CP, như sau:
 
 a) Khoản 3 Điều 1; khoản 7 Điều 50; khoản 2 Điều 52; điểm e, g, h khoản 1 Điều 53; điểm a, c khoản 2 Điều 53; khoản 4 Điều 53.
@@ -860,7 +860,7 @@ d) Cụm từ “quyết toán vốn đầu tư công dự án hoàn thành” t
 
 đ) Bãi bỏ Mẫu số 03.c/QT tại Phụ lục Hệ thống biểu mẫu.
 
-<a id="dieu-31-khoan-6"></a>
+<a id="quy-dinh-dieu-31-khoan-6"></a>
 **6.** Trường hợp các văn bản quy phạm pháp luật dẫn chiếu trong Nghị định này được thay thế hoặc sửa đổi, bổ sung thì thực hiện theo văn bản thay thế hoặc sửa đổi, bổ sung đó./.
 
 ---

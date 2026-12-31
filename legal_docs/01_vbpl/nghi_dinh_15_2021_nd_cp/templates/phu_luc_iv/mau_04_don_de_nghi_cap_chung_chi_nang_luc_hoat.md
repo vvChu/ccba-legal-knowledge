@@ -100,8 +100,9 @@ Lý do đề nghị cấp lại chứng chỉ:..................................
 
 *(Tên tổ chức)* chịu trách nhiệm về tính chính xác, hợp pháp của hồ sơ và các nội dung kê khai trong đơn và cam kết hoạt động xây dựng theo đúng nội dung ghi trong chứng chỉ được cấp và tuân thủ các quy định của pháp luật có liên quan.
 
-|  | ĐẠI DIỆN THEO PHÁP LUẬT<br>CỦA TỔ CHỨC<br>(Ký, họ và tên, đóng dấu) |
+| Cột 1 | Cột 2 |
 | --- | --- |
+|  | ĐẠI DIỆN THEO PHÁP LUẬT<br>CỦA TỔ CHỨC<br>(Ký, họ và tên, đóng dấu) |
 
 ***Ghi chú:***
 

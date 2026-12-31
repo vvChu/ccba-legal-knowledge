@@ -1,12 +1,14 @@
 ---
-title: Mẫu số 05/QTDA - Mẫu số 05/QTDA — Chi tiết giá trị tài sản hình thành
+title: 'Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số
+  05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu
+  số 05/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 05/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 05/QTDA — Mẫu số 05/QTDA — Chi tiết giá trị tài sản hình thành
+# Mẫu số 05/QTDA — Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 
 ## CHI TIẾT GIÁ TRỊ TÀI SẢN HÌNH THÀNH
 
 > [!NOTE]

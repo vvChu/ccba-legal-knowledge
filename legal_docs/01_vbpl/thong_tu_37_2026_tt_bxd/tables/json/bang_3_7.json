@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_7",
   "table_number": "3.7",
+  "part_id": null,
   "title": "BẢNG 3.7 — PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP",
   "title_source": "banner_row",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 8,
+  "unit": null,
+  "rows_count": 7,
   "columns_count": 5,
   "headers": [
     "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát",
@@ -13,40 +16,54 @@
     "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng",
     "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I"
   ],
-  "records": [
+  "rows": [
     {
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "Khu vực khảo sát",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát_2": "Khu vực khảo sát",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "Số thứ tự phiếu khảo sát",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng_2": "Số thứ tự phiếu khảo sát",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": "LĐIV.01"
     },
     {
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "Đơn vị khảo sát",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát_2": "Đơn vị khảo sát",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng_2": "",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": ""
     },
     {
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "Họ và tên",
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "Công tác xây dựng đảm nhiệm",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "STT",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát_2": "Họ và tên",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "Giá nhân công xây dựng thực nhận (đ/ngc)",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng_2": "Công tác xây dựng đảm nhiệm",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": "Ghi chú"
     },
     {
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "(2)",
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "(4)",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "(1)",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát_2": "(2)",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "(3)",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng_2": "(4)",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": "(5)"
     },
     {
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "Nguyễn Văn A",
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "Đổ bê tông sàn mái",
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": "..."
-    },
-    {
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "...",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "1",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát_2": "Nguyễn Văn A",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "...",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng_2": "Đổ bê tông sàn mái",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": "..."
     },
     {
-      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "Giá nhân công xây dựng bình quân (đ/ngc)",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "2",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát_2": "...",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "...",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng_2": "...",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": "..."
+    },
+    {
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát": "",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát_2": "Giá nhân công xây dựng bình quân (đ/ngc)",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng": "",
+      "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng_2": "",
       "PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I": ""
     }
   ],

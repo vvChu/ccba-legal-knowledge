@@ -309,7 +309,7 @@ _GHI CHÚ CHỈ SỐ PHỤ:_
 
 “Cửa hai cánh nếu có yêu cầu về giới hạn chịu lửa thì phải được lắp cơ cấu tự đóng sao cho các cánh được đóng lần lượt.”.
 
-#### <a id="sd1-muc-3-2-9" name="sd1-muc-3-2-9"></a>Sửa đổi đoạn cuối [điểm 3.2.9](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-3-2-9) như sau:
+#### <a id="sd1-muc-3-2-9-dup2" name="sd1-muc-3-2-9"></a>Sửa đổi đoạn cuối [điểm 3.2.9](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-3-2-9) như sau:
 
 “Các cửa trên đường thoát nạn nếu có yêu cầu về giới hạn chịu lửa thì phải được lắp cơ cấu tự đóng.”.
 
@@ -409,7 +409,7 @@ b) các kết cấu bao che của chúng phải là bộ phận ngăn cháy có 
 
 - Thay cụm từ “vách ngăn cháy loại 1 và (hoặc) sàn ngăn cháy loại 3” bằng cụm từ: “bộ phận ngăn cháy có giới hạn chịu lửa tối thiểu El 45 đối với nhà có bậc chịu lửa I đến III; tối thiểu El 15 đối với nhà có bậc chịu lửa IV; hoặc giải pháp ngăn cháy tương đương khác”.
 
-#### <a id="sd1-muc-4-5" name="sd1-muc-4-5"></a>Bổ sung các đoạn văn vào trước CHÚ THÍCH của [điểm 4.5](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-4-5) như sau:
+#### <a id="sd1-muc-4-5-dup2" name="sd1-muc-4-5"></a>Bổ sung các đoạn văn vào trước CHÚ THÍCH của [điểm 4.5](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-4-5) như sau:
 
 “Trong các nhà nhóm F1, F2, F3, F4, không yêu cầu ngăn cháy với các công năng khác đối với các gian phòng sau (trừ các trường hợp riêng được quy định trong quy chuẩn này hoặc tiêu chuẩn chuyên ngành): các gian phòng nhóm F5 hạng C4, E; các gian phòng kỹ thuật nước; các gian phòng ẩm ướt hoặc có nguy cơ cháy thấp; phòng kho diện tích tối đa 10 m2 không chứa các chất khí dễ cháy và chất lỏng dễ cháy; các gian phòng không có yêu cầu trang bị chữa cháy tự động hoặc báo cháy tự động theo tài liệu chuẩn; các khu vực chỉ phục vụ ăn uống (không có bếp nấu và kho lưu trữ thực phẩm); các phòng họp nội bộ; và các trường hợp tương tự khác.
 
@@ -653,9 +653,9 @@ Diện tích xây dựng được xác định theo chu vi ngoài của nhà ở
 
 #### <a id="sd1-muc-a-1-3-12" name="sd1-muc-a-1-3-12"></a>Bãi bỏ điểm A.1.3.12.
 
-#### <a id="sd1-muc-a-2-3" name="sd1-muc-a-2-3"></a>Bổ sung sau cụm từ “khoang cháy” của [điểm A.2.3](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-a-2-3) cụm từ sau: “(hoặc phân khoang cháy)”.
+#### <a id="sd1-muc-a-2-3" name="sd1-muc-a-2-3"></a>Bổ sung sau cụm từ “khoang cháy” của [điểm A.2.3](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_a_quy_dinh_bo_sung_nhom_nha_cu_the.md#muc-a-2-3) cụm từ sau: “(hoặc phân khoang cháy)”.
 
-#### <a id="sd1-muc-a-2-4" name="sd1-muc-a-2-4"></a>Bổ sung câu văn vào cuối [điểm A.2.4](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-a-2-4) như sau:
+#### <a id="sd1-muc-a-2-4" name="sd1-muc-a-2-4"></a>Bổ sung câu văn vào cuối [điểm A.2.4](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_a_quy_dinh_bo_sung_nhom_nha_cu_the.md#muc-a-2-4) như sau:
 
 “Cho phép bố trí các gian phòng tập trung đông người ở chiều cao PCCC cao hơn quy định trên khi có tính toán thoát nạn cho người theo tài liệu chuẩn (ví dụ [5]) bảo đảm nguyên tắc người thoát nạn an toàn ra ngoài nhà trước khi bị các yếu tố nguy hiểm cháy tác động.”.
 
@@ -697,7 +697,7 @@ Số lượng thang máy chữa cháy cho mỗi khoang cháy phải được tí
 
 #### <a id="sd1-muc-a-3-1-16" name="sd1-muc-a-3-1-16"></a>Bãi bỏ đoạn e) điểm A.3.1.16.
 
-#### <a id="sd1-muc-a-3-2-1" name="sd1-muc-a-3-2-1"></a>Sửa đổi đoạn thứ nhất và đoạn a) của [điểm A.3.2.1](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-a-3-2-1) như sau:
+#### <a id="sd1-muc-a-3-2-1" name="sd1-muc-a-3-2-1"></a>Sửa đổi đoạn thứ nhất và đoạn a) của [điểm A.3.2.1](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_a_quy_dinh_bo_sung_nhom_nha_cu_the.md#muc-A-3-2-1) như sau:
 
 “A.3.2.1 Đối với nhà có chiều cao PCCC từ trên 100 m (trên 120 m nếu được trang bị báo cháy tự động và chữa cháy tự động) đến 150 m, ngoài việc tuân thủ các quy định tại A.3.1, phải bố trí các khu vực lánh nạn tạm thời theo A.3.2.1 hoặc A.3.2.2, hoặc kết hợp hai phương án. Giải pháp thiết kế phải bảo đảm thoát nạn kịp thời và thông suốt cho mọi người ra ngoài hoặc vào những khu vực lánh nạn tạm thời (bao gồm vùng an toàn bố trí tại các tầng và/hoặc gian lánh nạn thuộc tầng lánh nạn) phù hợp với phương án tổ chức thoát nạn cho nhà khi có cháy.
 
@@ -735,7 +735,7 @@ e) Nếu vùng an toàn là gian phòng riêng thì được sử dụng các c�
 
 f) Mỗi vùng an toàn phải được lắp đặt chiếu sáng sự cố, hệ thống truyền thanh chỉ dẫn thoát nạn và tương tự, có thiết bị liên lạc hai chiều với phòng trực điều khiển chống cháy, hoặc phòng trực có người trực 24/24 của nhà.".
 
-#### <a id="sd1-phu-luc-a" name="sd1-phu-luc-a"></a>Bãi bỏ A.4 của [Phụ lục A](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#phu-luc-a).
+#### <a id="sd1-phu-luc-a-dup2" name="sd1-phu-luc-a"></a>Bãi bỏ A.4 của [Phụ lục A](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_a_quy_dinh_bo_sung_nhom_nha_cu_the.md#phu-luc-a).
 
 ### <a id="sd1-phu-luc-c" name="sd1-phu-luc-c"></a>PHỤ LỤC C
 
@@ -749,11 +749,11 @@ HẠNG NGUY HIỂM CHÁY VÀ CHÁY NỔ CỦA NHÀ, CÔNG TRÌNH VÀ CÁC GIAN P
 
 Các thông số của chất cháy trong nhà và gian phòng có thể tham khảo các tải liệu chuẩn [3, 4, 5, 6, 8, 9] hoặc các tài liệu chuẩn khác.".
 
-#### <a id="sd1-muc-c-3-2" name="sd1-muc-c-3-2"></a>Sửa đổi đoạn thứ nhất của [điểm C.3.2](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-c-3-2) như sau:
+#### <a id="sd1-muc-c-3-2" name="sd1-muc-c-3-2"></a>Sửa đổi đoạn thứ nhất của [điểm C.3.2](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_c_hang_nguy_hiem_chay_va_chay_no.md#muc-c-3-2) như sau:
 
 “C.3.2 Khi không có các tính toán cụ thể để phân hạng nguy hiểm cháy và cháy nổ theo tiêu chuẩn, có thể tham khảo hạng nguy hiểm cháy và cháy nổ của một số nhà và gian phòng thuộc các phân xưởng, nhà kho, bộ phận sản xuất như sau:".
 
-#### <a id="sd1-muc-c-3-2-2" name="sd1-muc-c-3-2-2"></a>Bổ sung vào gạch đầu dòng thứ hai của [điểm C.3.2.2](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-c-3-2-2) như sau:
+#### <a id="sd1-muc-c-3-2-2" name="sd1-muc-c-3-2-2"></a>Bổ sung vào gạch đầu dòng thứ hai của [điểm C.3.2.2](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_c_hang_nguy_hiem_chay_va_chay_no.md#muc-c-3-2-2) như sau:
 
 - Bổ sung cụm từ "có tạo ra các bụi cháy được và có khả năng tạo thành các hỗn hợp nguy hiểm nổ (theo Bảng C.1) khi có sự cố" vào sau cụm từ “chất rắn”.
 
@@ -763,7 +763,7 @@ Các thông số của chất cháy trong nhà và gian phòng có thể tham kh
 
 BẢO VỆ CHỐNG KHÓI
 
-#### <a id="sd1-muc-d-1-1" name="sd1-muc-d-1-1"></a>Bổ sung vào cuối [điểm D.1.1](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-d-1-1) như sau:
+#### <a id="sd1-muc-d-1-1" name="sd1-muc-d-1-1"></a>Bổ sung vào cuối [điểm D.1.1](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_d_bao_ve_chong_khoi.md#muc-d-1-1) như sau:
 
 “Nếu không có các quy định cụ thể về thời gian tiếp cận công trình của lực lượng chữa cháy và thời gian mà lực lượng chữa cháy sẽ hoạt động trong công trình để chữa cháy, và không có yêu cầu về bảo vệ tài sản khi xảy ra cháy, thì việc thiết kế bảo vệ chống khói của nhà cần bảo đảm mục tiêu tối thiểu là an toàn cho người thoát nạn ra ngoài.”.
 
@@ -771,11 +771,11 @@ BẢO VỆ CHỐNG KHÓI
 
 - Bổ sung cụm từ “(hoặc lấy theo giá trị quy định trong tài liệu chuẩn áp dụng)” vào sau cụm từ "không thấp hơn 2 m".
 
-#### <a id="sd1-muc-d-1-3" name="sd1-muc-d-1-3"></a>Sửa đổi đoạn thứ nhất của [điểm D.1.3](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-d-1-3) như sau:
+#### <a id="sd1-muc-d-1-3" name="sd1-muc-d-1-3"></a>Sửa đổi đoạn thứ nhất của [điểm D.1.3](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_d_bao_ve_chong_khoi.md#muc-d-1-3) như sau:
 
 “D.1.3 Các thiết bị của hệ thống hút xá khói và cấp không khí chống khói, không phụ thuộc vào cơ chế hoạt động (tự nhiên hoặc cưỡng bức), phải luôn bảo đảm hoạt động đúng thiết kế khi có cháy.”.
 
-#### <a id="sd1-muc-d-1-5" name="sd1-muc-d-1-5"></a>Sửa đổi đoạn thứ nhất của [điểm D.1.5](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-d-1-5) như sau:
+#### <a id="sd1-muc-d-1-5" name="sd1-muc-d-1-5"></a>Sửa đổi đoạn thứ nhất của [điểm D.1.5](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_d_bao_ve_chong_khoi.md#muc-d-1-5) như sau:
 
 - Bổ sung cụm từ “hoạt động” trước cụm từ “độc lập”.
 
@@ -783,7 +783,7 @@ BẢO VỆ CHỐNG KHÓI
 
 “D.1.7 Cho phép thay đổi các yêu cầu trong Phụ lục D này trên cơ sở có thiết kế bảo vệ chống khói phù hợp với tiêu chuẩn được phép áp dụng và thỏa mãn yêu cầu tại D.1.1”.
 
-#### <a id="sd1-muc-d-1-8" name="sd1-muc-d-1-8"></a>Sửa đổi CHÚ THÍCH của [điểm D.1.8](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-d-1-8) như sau:
+#### <a id="sd1-muc-d-1-8" name="sd1-muc-d-1-8"></a>Sửa đổi CHÚ THÍCH của [điểm D.1.8](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_d_bao_ve_chong_khoi.md#muc-d-1-8) như sau:
 
 - Thay cụm từ “ISO 14644” bằng cụm từ "TCVN 8664 (ISO 14644)".
 
@@ -803,15 +803,15 @@ BẢO VỆ CHỐNG KHÓI
 
 “CHÚ THÍCH 4: Để thông gió tự nhiên khi có cháy cho các gian phòng hoặc hành lang, cũng có thể bố trí (phân bố tương đối đều) các ô cửa mở trên kết cấu bao che ngoài của gian phòng, hành lang ở độ cao khống nhỏ hơn 2,2 m từ mặt sàn đến mép dưới của ô cửa và với tổng diện tích hữu hiệu không nhỏ hơn 2,5 % diện tích sàn của gian phòng, hành lang.”.
 
-#### <a id="sd1-muc-d-8" name="sd1-muc-d-8"></a>Sửa đổi đoạn thứ nhất và đoạn thứ hai của [điểm D.8](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-d-8) như sau:
+#### <a id="sd1-muc-d-8" name="sd1-muc-d-8"></a>Sửa đổi đoạn thứ nhất và đoạn thứ hai của [điểm D.8](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_d_bao_ve_chong_khoi.md#muc-D-8) như sau:
 
 “D.8 Để thoát khỏi trực tiếp cho các gian phòng và hành lang của nhà một tầng có thể áp dụng hệ thống hút xả khói theo cơ chế tự nhiên (giải pháp thoát khói tự nhiên), hoặc theo cơ chế cưỡng bức. Trong các nhà nhiều tầng cần sử dụng hệ thống hút xả khói theo cơ chế cưỡng bức, hoặc có thể sử dụng giải pháp thoát khói tự nhiên nếu tính toán thoát khói cho phép, nhưng phải thỏa mãn yêu cầu tại D.1.1. Cho phép sử dụng giải pháp thoát khói tự nhiên đối với tầng trên cùng của nhà nhiều tầng, thông qua van khói, cửa nắp hút khói, hoặc các cửa trời mở, cửa chớp mở và không đón gió vào.”.
 
-#### <a id="sd1-muc-d-9" name="sd1-muc-d-9"></a>Sửa đổi đoạn b) của [điểm D.9](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-d-9) như sau:
+#### <a id="sd1-muc-d-9" name="sd1-muc-d-9"></a>Sửa đổi đoạn b) của [điểm D.9](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_d_bao_ve_chong_khoi.md#muc-d-9) như sau:
 
 “b) Các đường ống và kênh dẫn nếu có yêu cầu về giới hạn chịu lửa thì phải được chế tạo từ vật liệu không cháy (bao gồm cả các lớp bọc phủ cách nhiệt và bảo vệ chịu lửa của ống), với giới hạn chịu lửa không thấp hơn:”.
 
-#### <a id="sd1-muc-3" name="sd1-muc-3"></a>Bổ sung CHÚ THÍCH 3 và CHÚ THÍCH 4 vào sau CHÚ THÍCH 2 của đoạn b) [điểm D.9](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-d-9) như sau:
+#### <a id="sd1-muc-3-dup2" name="sd1-muc-3"></a>Bổ sung CHÚ THÍCH 3 và CHÚ THÍCH 4 vào sau CHÚ THÍCH 2 của đoạn b) [điểm D.9](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_d_bao_ve_chong_khoi.md#muc-d-9) như sau:
 
 "CHÚ THÍCH 3: Không yêu cầu chỉ tiêu I đối với các đường ống và kênh dẫn khói và ống cấp không khí vào trong phạm vi một khoang cháy nếu thỏa mãn đồng thời các điều kiện sau: 1) việc dẫn khói và không khí trong các ống này không gây chảy các hệ thống kỹ thuật khác hoặc gây cháy tại các khu vực mà đường ống và kênh dẫn đi qua; 2) không làm tăng nhiệt độ không khí ở khu vực trên đường thoát nạn quá 65 °C.".
 
@@ -837,7 +837,7 @@ Chú thích này được áp dụng cho tất cả các quy định khác của
 
 KHOẢNG CÁCH PHÒNG CHÁY CHỐNG CHÁY
 
-#### <a id="sd1-bang-e-1" name="sd1-bang-e-1"></a>Sửa đổi, bổ sung CHÚ THÍCH 6 của [Bảng E.1](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#bang-e-1) như sau:
+#### <a id="sd1-bang-e-1" name="sd1-bang-e-1"></a>Sửa đổi, bổ sung CHÚ THÍCH 6 của [Bảng E.1](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_e_khoang_cach_pccc.md#bang-e-1) như sau:
 
 “CHÚ THÍCH 6: Không quy định khoảng cách giữa các nhà và công trình công cộng khi tổng diện tích đất xây dựng (gồm cả diện tích đất không xây dựng giữa chúng) không vượt quá diện tích tầng cho phép lớn nhất trong phạm vi của một khoang cháy (xem Phụ lục H). Trong trường hợp nhà thuộc nhóm F1.1, F4.1 thì không được bố trí các phòng kho, bếp ăn tại khu vực tiếp giáp giữa hai nhà.
 
@@ -861,7 +861,7 @@ Chú thích này không áp dụng cho các cơ sở kinh doanh khí đốt, ch�
 
 - Thay cụm từ “đo theo phương ngang vuông góc 90° từ tường ngoài nhà” bằng cụm từ "đo vuông góc theo phương ngang từ mặt ngoài tường ngoài nhà (hoặc từ mép ngoài của bộ phận cháy được gần nhất trong nhà, bao gồm cả nội thất)".
 
-#### <a id="sd1-muc-e-3-3" name="sd1-muc-e-3-3"></a>Bổ sung vào sau câu thứ hai của [điểm E.3.3](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-e-3-3) như sau:
+#### <a id="sd1-muc-e-3-3" name="sd1-muc-e-3-3"></a>Bổ sung vào sau câu thứ hai của [điểm E.3.3](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_e_khoang_cach_pccc.md#muc-e-3-3) như sau:
 
 “Khi tường ngoài có yêu cầu về giới hạn chịu lửa theo Bảng E.3 thì tổng diện tích các lỗ mở không được bảo vệ chống cháy không được vượt quá các giá trị cho phép tại Bảng E.4a hoặc Bảng E.4b. Khi tường ngoài không có yêu cầu về giới hạn chịu lửa theo Bảng E.3 thì diện tích các lỗ mở không cần tuân thủ Bảng E.4a hoặc Bảng E.4b.
 
@@ -889,7 +889,7 @@ KHOẢNG CÁCH ĐẾN CÁC LỐI RA THOÁT NẠN VÀ CHIỀU RỘNG LỐI RA THO
 
 BẬC CHỊU LỬA VÀ CÁC YÊU CẦU BẢO ĐẢM AN TOÀN CHÁY CHO NHÀ, CÔNG TRÌNH, KHOANG CHÁY
 
-#### <a id="sd1-muc-h-2-1" name="sd1-muc-h-2-1"></a>Sửa đổi đoạn thứ nhất của [điểm H.2.1](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-h-2-1) như sau:
+#### <a id="sd1-muc-h-2-1" name="sd1-muc-h-2-1"></a>Sửa đổi đoạn thứ nhất của [điểm H.2.1](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#muc-h-2-1) như sau:
 
 - Thay cụm từ “và khách sạn kiểu căn hộ như nhà ở” bằng cụm từ “dạng căn hộ”.
 
@@ -897,7 +897,7 @@ BẬC CHỊU LỬA VÀ CÁC YÊU CẦU BẢO ĐẢM AN TOÀN CHÁY CHO NHÀ, CÔ
 
 “H.2.4.4 Trên tầng 3 của nhà trẻ, mẫu giáo, mầm non cho phép bố trí các phòng dành cho lớp lớn, phòng học nhạc và thể chất, phòng chơi, phòng phục vụ. Khi đó các phòng có diện tích lớn hơn 50 m2 thì phải có một trong các lối ra thoát nạn dẫn trực tiếp vào thang bộ thoát nạn hoặc đi qua hành lang thoát nạn vào thang bộ thoát nạn.”.
 
-#### <a id="sd1-bang-h-6" name="sd1-bang-h-6"></a>Sửa đổi CHÚ THÍCH của [Bảng H.6](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#bang-h-6) như sau:
+#### <a id="sd1-bang-h-6" name="sd1-bang-h-6"></a>Sửa đổi CHÚ THÍCH của [Bảng H.6](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#bang-h-6) như sau:
 
 “CHÚ THÍCH: Số tầng nhà được xác định bằng số các tầng trên mặt đất, không tính tầng kỹ thuật trên cùng. Đối với trường trung học cơ sở và trung học phổ thông hoặc tương đương, chiều cao PCCC lớn nhất cho phép của nhà được lấy đến 25 m (7 tầng) nếu nhà có tối thiểu hai thang thoát nạn bảo đảm yêu cầu của quy chuẩn này.”.
 
@@ -951,7 +951,7 @@ Trường hợp bố trí các công năng đa khoa ngoại trú (nhóm F3.4) v�
 
 - Bổ sung cụm từ “ (hoặc 9 tầng). Trường hợp cao quá 28 m (hoặc quá 9 tầng) phải tuân thủ các yêu cầu bổ sung như quy định tại H.2.9.1” vào sau cụm từ “28 m”.
 
-#### <a id="sd1-muc-h-2-12-4" name="sd1-muc-h-2-12-4"></a>Bổ sung vào cuối [điểm H.2.12.4](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-h-2-12-4) như sau:
+#### <a id="sd1-muc-h-2-12-4" name="sd1-muc-h-2-12-4"></a>Bổ sung vào cuối [điểm H.2.12.4](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#muc-h-2-12-4) như sau:
 
 “Không yêu cầu giới hạn chịu lửa của mái hiên, mái che phần phụ, mái che hành lang, sảnh ngoài nhà như quy định tại H.2.12.1 và H.2.12.4 nếu mái không khai thác sử dụng, hoặc không có nguy cơ cháy lan từ các khu vực dưới mái lên khối nhà chính.”.
 
@@ -959,7 +959,7 @@ Trường hợp bố trí các công năng đa khoa ngoại trú (nhóm F3.4) v�
 
 “H.2.12.10 Chiều cao PCCC lớn nhất cho phép của nhà tại các bảng H.5, H.6 và H.7 có thể xác định không theo giá trị mét, mà theo số tầng trên mặt đất không kể tầng kỹ thuật trên cùng (giá trị trong ngoặc đơn tại cột 4 của các bảng, nếu có) khi nhà được trang bị hệ thống báo cháy tự động hoặc hệ thống chữa cháy tự động, và chiều cao PCCC của nhà không quá 28 m.”.
 
-#### <a id="sd1-bang-h-8" name="sd1-bang-h-8"></a>Bổ sung vào cuối CHÚ THÍCH 2 của [Bảng H.8](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#bang-h-8) như sau:
+#### <a id="sd1-bang-h-8" name="sd1-bang-h-8"></a>Bổ sung vào cuối CHÚ THÍCH 2 của [Bảng H.8](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#bang-h-8) như sau:
 
 “Trường hợp nhà được trang bị hệ thống báo cháy tự động hoặc hệ thống chữa cháy tự động, hoặc nếu nhà có tối thiểu hai cầu thang thoát nạn thỏa mãn yêu cầu của quy chuẩn này thì chiều cao bố trí các gian phòng trên tuân thủ Bảng H.8."
 
@@ -967,7 +967,7 @@ Trường hợp bố trí các công năng đa khoa ngoại trú (nhóm F3.4) v�
 
 - Thay cụm từ “theo A.2.1” tại đoạn thứ hai bằng cụm từ “theo A.1.2".
 
-#### <a id="sd1-bang-h-9" name="sd1-bang-h-9"></a>Sửa đổi, bổ sung [Bảng H.9](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#bang-h-9) như sau:
+#### <a id="sd1-bang-h-9" name="sd1-bang-h-9"></a>Sửa đổi, bổ sung [Bảng H.9](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#bang-h-9) như sau:
 
 - Sửa đổi ô tại cột 5, hạng C, bậc III, cấp S0, S1 thành:
 
@@ -987,7 +987,7 @@ Trường hợp bố trí các công năng đa khoa ngoại trú (nhóm F3.4) v�
 
 "CHÚ THÍCH: Những chỗ có ký hiệu “-” thì cho phép áp dụng tài liệu chuẩn NFPA 5000 [1] hoặc tiêu chuẩn tương đương khác để xác định chiều cao và diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy tương ứng với giới hạn chịu lửa của các kết cấu, cấu kiện nhà và các điều kiện khác.".
 
-#### <a id="sd1-bang-h-10" name="sd1-bang-h-10"></a>Sửa đổi, bổ sung [Bảng H.10](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#bang-h-10) như sau:
+#### <a id="sd1-bang-h-10" name="sd1-bang-h-10"></a>Sửa đổi, bổ sung [Bảng H.10](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#bang-h-10) như sau:
 
 - Sửa đổi ký hiệu “-” ở cột 7, hạng C, bậc IV, cấp S0, S1 thành “1 400 2)”; ở cột 7, hạng C, bậc IV, cấp S2, S3 thành “1 100 2)”.
 
@@ -1001,7 +1001,7 @@ Trường hợp bố trí các công năng đa khoa ngoại trú (nhóm F3.4) v�
 
 CHÚ THÍCH 2: Nhà hạng D bậc V lấy tương đương như nhà hạng E bậc V.”.
 
-#### <a id="sd1-bang-h-11" name="sd1-bang-h-11"></a>Sửa đổi, bổ sung [Bảng H.11](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#bang-h-11) như sau:
+#### <a id="sd1-bang-h-11" name="sd1-bang-h-11"></a>Sửa đổi, bổ sung [Bảng H.11](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#bang-h-11) như sau:
 
 - Sửa đổi ký hiệu ở cột 6, hạng C, bậc IV, cấp S0, S1 thành “1 600”; ở cột 7, hạng C bậc IV, cấp S0, S1 thành “1600 3)”.
 
@@ -1030,7 +1030,7 @@ _GHI CHÚ CHỈ SỐ PHỤ:_
 
 - Thay cụm từ “Bảng H.10” bằng cụm từ “Bảng H.11”.
 
-#### <a id="sd1-muc-h-6-2" name="sd1-muc-h-6-2"></a>Sửa đổi gạch đầu dòng cuối cùng của đoạn thứ hai [điểm H.6.2](../../../02_qcvn/qcvn_06_2022_bxd/qcvn_06_2022_bxd.md#muc-h-6-2) như sau:
+#### <a id="sd1-muc-h-6-2" name="sd1-muc-h-6-2"></a>Sửa đổi gạch đầu dòng cuối cùng của đoạn thứ hai [điểm H.6.2](../../../02_qcvn/qcvn_06_2022_bxd/annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#muc-h-6-2) như sau:
 
 “- Trong các nhà thuộc nhóm nguy hiểm cháy theo công năng F1.1, F1.2, F2 đến F4 với các gian thông tầng để bố trí cầu thang hở, thang cuốn, sảnh thông tầng và các công năng khác, diện tích một sàn trong phạm vi một khoang cháy là tổng diện tích của tầng dưới cùng của gian thông tầng và của các hành lang, lối đi bộ và các gian phòng của tất cả các tầng phía trên của gian thông tầng trong phạm vi không gian được ngăn cách như quy định tại đoạn b) điểm 4.35. Trường hợp không ngăn cách như quy định tại đoạn b) điểm 4.35 thì diện tích một tầng trong phạm vi một khoang cháy là tổng diện tích của các tầng tương ứng.”.
 

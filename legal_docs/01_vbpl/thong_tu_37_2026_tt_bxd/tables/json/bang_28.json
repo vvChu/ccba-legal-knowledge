@@ -1,16 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_28",
   "table_number": "28",
+  "part_id": null,
   "title": "Bảng 28 (PHỤ LỤC V)",
   "title_source": "section_context",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 40,
+  "unit": null,
+  "rows_count": 39,
   "columns_count": 2,
   "headers": [
     "STT",
     "DANH MỤC CÔNG TRÌNH"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "I",
       "DANH MỤC CÔNG TRÌNH": "Công trình dân dụng"

@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA — Quyết định phê duyệt dự toán thu, chi
-  năm
+title: 'Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA
+  - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA
+  - Mẫu số 01/QĐ-QLDA - '
 document_number: 79/2026/TT-BTC
 form_number: Mẫu số 01/QĐ-QLDA
 type: form_template
 document: 79/2026/TT-BTC
 ---
 
-# Mẫu số 01/QĐ-QLDA — Mẫu số 01/QĐ-QLDA — Quyết định phê duyệt dự toán thu, chi năm
+# Mẫu số 01/QĐ-QLDA — Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - Mẫu số 01/QĐ-QLDA - 
 ## QUYẾT ĐỊNH PHÊ DUYỆT DỰ TOÁN THU, CHI NĂM
 
 > [!NOTE]

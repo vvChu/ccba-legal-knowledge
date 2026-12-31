@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_4",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng số 01 — TIÊU CHUẨN ĐÁNH GIÁ VỀ NĂNG LỰC, KINH NGHIỆM",
   "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 12,
+  "unit": null,
+  "rows_count": 11,
   "columns_count": 7,
   "headers": [
     "TT",
@@ -15,15 +18,15 @@
     "Yêu cầu để đạt mức điểm yêu cầu tối thiểu",
     "Tài liệu cần nộp"
   ],
-  "records": [
+  "rows": [
     {
-      "TT": "I. Năng lực tài chính, khả năng thu xếp vốn",
-      "Tiêu chuẩn đánh giá": "I. Năng lực tài chính, khả năng thu xếp vốn",
-      "Điểm tối đa": "I. Năng lực tài chính, khả năng thu xếp vốn",
-      "Thang điểm chi tiết(1)": "I. Năng lực tài chính, khả năng thu xếp vốn",
-      "Điểm yêu cầu tối thiểu": "I. Năng lực tài chính, khả năng thu xếp vốn",
-      "Yêu cầu để đạt mức điểm yêu cầu tối thiểu": "I. Năng lực tài chính, khả năng thu xếp vốn",
-      "Tài liệu cần nộp": "I. Năng lực tài chính, khả năng thu xếp vốn"
+      "TT": "**I. Năng lực tài chính, khả năng thu xếp vốn**",
+      "Tiêu chuẩn đánh giá": "",
+      "Điểm tối đa": "",
+      "Thang điểm chi tiết(1)": "",
+      "Điểm yêu cầu tối thiểu": "",
+      "Yêu cầu để đạt mức điểm yêu cầu tối thiểu": "",
+      "Tài liệu cần nộp": ""
     },
     {
       "TT": "1.1",
@@ -53,13 +56,13 @@
       "Tài liệu cần nộp": ""
     },
     {
-      "TT": "II. Kinh nghiệm thực hiện các dự án tương tự(4)",
-      "Tiêu chuẩn đánh giá": "II. Kinh nghiệm thực hiện các dự án tương tự(4)",
-      "Điểm tối đa": "II. Kinh nghiệm thực hiện các dự án tương tự(4)",
-      "Thang điểm chi tiết(1)": "II. Kinh nghiệm thực hiện các dự án tương tự(4)",
-      "Điểm yêu cầu tối thiểu": "II. Kinh nghiệm thực hiện các dự án tương tự(4)",
-      "Yêu cầu để đạt mức điểm yêu cầu tối thiểu": "II. Kinh nghiệm thực hiện các dự án tương tự(4)",
-      "Tài liệu cần nộp": "II. Kinh nghiệm thực hiện các dự án tương tự(4)"
+      "TT": "**II. Kinh nghiệm thực hiện các dự án tương tự(4)**",
+      "Tiêu chuẩn đánh giá": "",
+      "Điểm tối đa": "",
+      "Thang điểm chi tiết(1)": "",
+      "Điểm yêu cầu tối thiểu": "",
+      "Yêu cầu để đạt mức điểm yêu cầu tối thiểu": "",
+      "Tài liệu cần nộp": ""
     },
     {
       "TT": "2.1",

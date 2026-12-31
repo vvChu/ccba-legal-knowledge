@@ -1,19 +1,22 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01 (Điều 61. Lập hồ sơ mời thầu)",
   "title_source": "section_context",
-  "archetype": "FLAT_MATRIX",
-  "rows_count": 2,
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "Điểm giáđang xét =",
-    "Gthấp nhất x (thang điểm kỹ thuật)"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [
+  "rows": [
     {
-      "Điểm giáđang xét =": "Điểm giáđang xét =",
-      "Gthấp nhất x (thang điểm kỹ thuật)": "Gđang xét"
+      "Cột 1": "Điểm giáđang xét =",
+      "Cột 2": "Gthấp nhất x (thang điểm kỹ thuật) — Gđang xét"
     }
   ],
   "footnotes": []

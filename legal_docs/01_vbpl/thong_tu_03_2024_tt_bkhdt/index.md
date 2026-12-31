@@ -14,28 +14,28 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `11` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `11` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `19` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `16` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Kho Biểu Mẫu Nguyên Tử](./templates/) — `41` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Phạm vi điều chỉnh](./thong_tu_03_2024_tt_bkhdt.md#dieu-1) `[L28–L31]` *(tr. 1)*
-- [Điều 2. Lập hồ sơ mời quan tâm, hồ sơ mời thầu và nguyên tắc áp dụng mẫu](./thong_tu_03_2024_tt_bkhdt.md#dieu-2) `[L43–L44]` *(tr. 2)*
-- [Điều 3. Trách nhiệm thi hành](./thong_tu_03_2024_tt_bkhdt.md#dieu-3) `[L62–L63]` *(tr. 2)*
+- [Điều 1. Phạm vi điều chỉnh](./thong_tu_03_2024_tt_bkhdt.md#dieu-1) `[L27–L30]` *(tr. 1)*
+- [Điều 2. Lập hồ sơ mời quan tâm, hồ sơ mời thầu và nguyên tắc áp dụng mẫu](./thong_tu_03_2024_tt_bkhdt.md#dieu-2) `[L42–L43]` *(tr. 2)*
+- [Điều 3. Trách nhiệm thi hành](./thong_tu_03_2024_tt_bkhdt.md#dieu-3) `[L61–L62]` *(tr. 2)*
 
-## 3. Bảng Tra Cứu Trọng Tâm (`19` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`16` bảng)
 
 - [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Phụ lục này bao gồm:)
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (Phụ lục này bao gồm:)
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (Phụ lục này bao gồm:)
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (PHẦN 2. YÊU CẦU THỰC HIỆN DỰ ÁN)
+- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHẦN 2. YÊU CẦU THỰC HIỆN DỰ ÁN)
 - [`bang_01_2`](./tables/csv/bang_01_2.csv): Bảng số 01 — YÊU CẦU SƠ BỘ VỀ NĂNG LỰC, KINH NGHIỆM
-- [`bang_06`](./tables/csv/bang_06.csv): Bảng 06 (Phụ lục II)
-- [`bang_07`](./tables/csv/bang_07.csv): Bảng 07 — [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện…
-- [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (Phụ lục II)
-- [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (Phần này gồm các nội dung của dự thảo hợp đồng và biểu mẫu mà sau khi được hoàn chỉnh…
-- [`bang_10`](./tables/csv/bang_10.csv): Bảng 10 (CHƯƠNG I. CHỈ DẪN NHÀ ĐẦU TƯ)
-- *(Xem đầy đủ `19` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
+- [`bang_05`](./tables/csv/bang_05.csv): Bảng 05 (Phụ lục II)
+- [`bang_06`](./tables/csv/bang_06.csv): Bảng 06 — [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện…
+- [`bang_07`](./tables/csv/bang_07.csv): Bảng 07 (Phần này gồm các nội dung của dự thảo hợp đồng và biểu mẫu mà sau khi được hoàn chỉnh…
+- [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (CHƯƠNG I. CHỈ DẪN NHÀ ĐẦU TƯ)
+- [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (CHƯƠNG II. BẢNG DỮ LIỆU)
+- [`bang_01_3`](./tables/csv/bang_01_3.csv): Bảng số 01 — TIÊU CHUẨN ĐÁNH GIÁ VỀ NĂNG LỰC, KINH NGHIỆM
+- *(Xem đầy đủ `16` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
 
 ## 4. Biểu Mẫu Hành Chính (`41` mẫu)
 

@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02 (PHỤ LỤC II)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 34,
+  "unit": null,
+  "rows_count": 33,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,7 +17,7 @@
     "Tiêu chuẩn mức độ 2",
     "Chú thích"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Các hạng mục công trình": "Khối phòng học tập",

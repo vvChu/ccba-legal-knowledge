@@ -1,15 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03 (Điều 17. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "",
-    "Mẫu số: 01(i)/DT-QLDA\n(Lập riêng cho từng dự án)"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "",
+      "Cột 2": "Mẫu số: 01(i)/DT-QLDA\n(Lập riêng cho từng dự án)"
+    }
+  ],
   "footnotes": []
 }

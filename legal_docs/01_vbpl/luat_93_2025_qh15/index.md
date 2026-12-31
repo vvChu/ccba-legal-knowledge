@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./luat_93_2025_qh15.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `409` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `409` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `390` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `390` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
@@ -31,7 +31,7 @@
 - `luat_93_2025_qh15.md` `[L1414–L1461]`: **Mục 3. HẠ TẦNG CHO KHOA HỌC, CÔNG NGHỆ VÀ ĐỔI MỚI SÁNG TẠO**
 - `luat_93_2025_qh15.md` `[L1462–L1675]`: **Mục 4**
 - `luat_93_2025_qh15.md` `[L1676–L1739]`: **Chương VI**
-- `luat_93_2025_qh15.md` `[L1740–L1940]`: **Chương VII**
+- `luat_93_2025_qh15.md` `[L1740–L1918]`: **Chương VII**
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 

@@ -20,8 +20,9 @@ Phụ lục II
 
 **HỒ SƠ MỜI THẦU**
 
-| Tên dự án: | ______________________________ |
+| Cột 1 | Cột 2 |
 | --- | --- |
+| Tên dự án: | ______________________________ |
 
 | [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày: | [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________ |
 | --- | --- |
@@ -29,8 +30,13 @@ Phụ lục II
 | Ban hành kèm theo Quyết định: | ______________________________ |
 | [ghi số và ngày quyết định phê duyệt hồ sơ mời thầu] | [ghi số và ngày quyết định phê duyệt hồ sơ mời thầu] |
 
-| Tư vấn lập hồ sơ mời thầu (nếu có)<br>[ghi tên, ký tên, đóng dấu (nếu có)] | Bên mời thầu<br>[ghi tên, ký tên, đóng dấu] |
-| --- | --- |
+**Tư vấn lập hồ sơ mời thầu (nếu có)**
+
+*[ghi tên, ký tên, đóng dấu (nếu có)]*
+
+**Bên mời thầu**
+
+*[ghi tên, ký tên, đóng dấu]*
 
 MỤC LỤC
 
@@ -95,8 +101,9 @@ PHẦN 1. THỦ TỤC LỰA CHỌN NHÀ ĐẦU TƯ
 
 CHƯƠNG I. CHỈ DẪN NHÀ ĐẦU TƯ
 
-| 1. Nội dung lựa chọn nhà đầu tư | 1.1. Bên mời thầu với tên và địa chỉ quy định tại BDL mời nhà đầu tư quan tâm nộp HSDT đối với dự án được mô tả trong Phần 2 - Yêu cầu thực hiện dự án. 1.2. Tổng vốn đầu tư dự án được quy định tại BDL. 1.3. Yêu cầu về vốn chủ sở hữu và vốn vay của nhà đầu tư được quy định tại BDL. 1.4. Các thông tin cơ bản về dự án được quy định tại BDL. |
+| Mục | Nội dung quy định |
 | --- | --- |
+| 1. Nội dung lựa chọn nhà đầu tư | 1.1. Bên mời thầu với tên và địa chỉ quy định tại BDL mời nhà đầu tư quan tâm nộp HSDT đối với dự án được mô tả trong Phần 2 - Yêu cầu thực hiện dự án.<br>1.2. Tổng vốn đầu tư dự án được quy định tại BDL.<br>1.3. Yêu cầu về vốn chủ sở hữu và vốn vay của nhà đầu tư được quy định tại BDL.<br>1.4. Các thông tin cơ bản về dự án được quy định tại BDL. |
 | 2. Hành vi bị cấm trong đấu thầu | Hành vi bị cấm trong đấu thầu gồm các hành vi theo quy định tại Điều 16 Luật Đấu thầu. |
 | 3. Tư cách hợp lệ của nhà đầu tư | Nhà đầu tư độc lập hoặc từng thành viên liên danh có tư cách hợp lệ khi đáp ứng đủ các điều kiện sau đây:<br>3.1. Đối với nhà đầu tư trong nước: là doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác, đơn vị sự nghiệp công lập, tổ chức kinh tế có vốn đầu tư nước ngoài đăng ký thành lập, hoạt động theo quy định của pháp luật Việt Nam. Đối với nhà đầu tư nước ngoài: có đăng ký thành lập, hoạt động theo pháp luật nước ngoài;<br>3.2. Hạch toán tài chính độc lập;<br>3.3. Không đang trong quá trình thực hiện thủ tục giải thể hoặc bị thu hồi giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đăng ký hợp tác xã, liên hiệp hợp tác xã, tổ hợp tác; không thuộc trường hợp mất khả năng thanh toán theo quy định của pháp luật về phá sản;<br>3.4. Có tên trên Hệ thống trước khi phê duyệt kết quả lựa chọn nhà đầu tư;<br>3.5. Bảo đảm cạnh tranh trong lựa chọn nhà đầu tư theo quy định tại khoản 5 Điều 6 của Luật Đấu thầu và Điều 4 Nghị định số 23/2024/NĐ-CP, thông tin về các nhà thầu tư vấn theo BDL;<br>3.6. Không đang trong thời gian bị cấm tham dự thầu theo quyết định của người có thẩm quyền, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở Trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh quy định tại khoản 3 Điều 87 của Luật Đấu thầu;<br>3.7. Không đang bị truy cứu trách nhiệm hình sự;<br>3.8. Có tên trong danh sách ngắn đối với trường hợp dự án áp dụng hình thức đấu thầu hạn chế. |
 | 4. Nội dung HSMT | 4.1. HSMT gồm có Phần 1, Phần 2, Phần 3 và các tài liệu sửa đổi, bổ sung HSMT theo quy định tại Mục 7 CDNĐT (nếu có), trong đó gồm các nội dung sau đây:<br>a) Phần 1. Thủ tục lựa chọn nhà đầu tư<br>- Chương I. Chỉ dẫn nhà đầu tư<br>- Chương II. Bảng dữ liệu<br>- Chương III. Đánh giá HSDT<br>- Chương IV. Biểu mẫu dự thầu<br>b) Phần 2. Yêu cầu thực hiện dự án<br>c) Phần 3. Dự thảo hợp đồng và biểu mẫu hợp đồng<br>4.2. Thông báo mời thầu do bên mời thầu đăng tải chỉ có tính chất thông báo, không phải là một phần của HSMT.<br>4.3. Bên mời thầu không chịu trách nhiệm về tính không chính xác, không hoàn chỉnh của HSMT, tài liệu giải thích làm rõ HSMT, biên bản hội nghị tiền đấu thầu (nếu có) hay các tài liệu sửa đổi HSMT không do bên mời thầu cung cấp.<br>4.4. Nhà đầu tư phải nghiên cứu tất cả thông tin chỉ dẫn, BDL, biểu mẫu, yêu cầu về thực hiện dự án và các yêu cầu khác trong HSMT để chuẩn bị HSDT. |

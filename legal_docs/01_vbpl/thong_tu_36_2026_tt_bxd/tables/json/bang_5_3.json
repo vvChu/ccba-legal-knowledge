@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_5_3",
   "table_number": "5.3",
+  "part_id": null,
   "title": "Bảng 5.3: ĐỊNH MỨC CHI PHÍ LẬP PHƯƠNG ÁN KỸ THUẬT KHẢO SÁT, LẬP BÁO CÁO KẾT QUẢ KHẢO SÁT XÂY DỰNG",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 3,
+  "unit": null,
+  "rows_count": 2,
   "columns_count": 3,
   "headers": [
     "Tổng chi phí trực tiếp (T), chi phí gián tiếp (GT), thu nhập chịu thuế tính trước (TL) (tỷ đồng)",
     "≤ 2",
     "> 2"
   ],
-  "records": [
+  "rows": [
     {
       "Tổng chi phí trực tiếp (T), chi phí gián tiếp (GT), thu nhập chịu thuế tính trước (TL) (tỷ đồng)": "Lập phương án kỹ thuật khảo sát xây dựng (%)",
       "≤ 2": "2",

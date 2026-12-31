@@ -2469,14 +2469,13 @@ b) Riêng đối với dự án đầu tư xây dựng thuộc địa bàn thàn
 
 - 📄 **[Phụ lục I - Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ ÁN ĐƯỢC PHÊ DUYỆT](./templates/phu_luc_i/quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban.md)**
 - 📄 **[Phụ lục I - Mẫu số 01: Tờ trình thẩm định Báo cáo nghiên cứu khả thi](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md)**
+- 📄 **[Phụ lục I - Mẫu số 02: Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên cứu khả thi](./templates/phu_luc_i/mau_02_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
 - 📄 **[Phụ lục I - Mẫu số 03: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng](./templates/phu_luc_i/mau_03_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
 - 📄 **[Phụ lục I - Mẫu số 04: Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật](./templates/phu_luc_i/mau_04_van_ban_de_nghi_tham_dinh_bao_cao_kinh_te.md)**
 - 📄 **[Phụ lục I - Mẫu số 05: Văn bản đề nghị thẩm định Báo cáo nghiên cứu khả thi](./templates/phu_luc_i/mau_05_van_ban_de_nghi_tham_dinh_bao_cao_nghien.md)**
 - 📄 **[Phụ lục I - Mẫu số 06: Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)](./templates/phu_luc_i/mau_06_thong_bao_ket_qua_tham_dinh_bao_cao_kinh.md)**
 - 📄 **[Phụ lục I - Mẫu số 07: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)](./templates/phu_luc_i/mau_07_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
 - 📄 **[Phụ lục I - Mẫu số 08: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định đồng thời là cơ quan chuyên môn về xây dựn](./templates/phu_luc_i/mau_08_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
-- 📄 **[Phụ lục I - Mẫu số 09: Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi](./templates/phu_luc_i/mau_09_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md)**
-- 📄 **[Phụ lục I - Mẫu số 10: Quyết định phê duyệt dự án đối với dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật](./templates/phu_luc_i/mau_10_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md)**
 - 📄 **[Phụ lục I - Mẫu số 11: Báo cáo kết quả thẩm tra thiết kế xây dựng triển khai sau khi dự án được phê duyệt](./templates/phu_luc_i/mau_11_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
 - 📄 **[Phụ lục I - Mẫu số 12: Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi dự án được phê duyệt](./templates/phu_luc_i/mau_12_thong_bao_ket_qua_tham_dinh_thiet_ke_xay.md)**
 - 📄 **[Phụ lục I - Mẫu số 13: Quyết định phê duyệt thiết kế xây dựng triển khai sau khi dự án được phê duyệt](./templates/phu_luc_i/mau_13_quyet_dinh_phe_duyet_thiet_ke_xay_dung.md)**

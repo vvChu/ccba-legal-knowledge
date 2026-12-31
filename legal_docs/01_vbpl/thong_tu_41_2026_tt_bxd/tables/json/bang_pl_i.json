@@ -1,16 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_pl_i",
   "table_number": "pl_i",
+  "part_id": null,
   "title": "Phụ lục I — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 217,
+  "unit": null,
+  "rows_count": 216,
   "columns_count": 2,
   "headers": [
     "TT",
     "Danh mục các loại sản phẩm, hàng hóa vật liệu xây dựng"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "1",
       "Danh mục các loại sản phẩm, hàng hóa vật liệu xây dựng": "VẬT LIỆU XÂY DỰNG CHỦ YẾU"

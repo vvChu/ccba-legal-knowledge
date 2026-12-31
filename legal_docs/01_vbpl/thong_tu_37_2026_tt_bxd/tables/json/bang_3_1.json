@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_1",
   "table_number": "3.1",
+  "part_id": null,
   "title": "BẢNG 3.1 — DANH MỤC NHÓM NHÂN CÔNG",
   "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 18,
+  "unit": null,
+  "rows_count": 17,
   "columns_count": 3,
   "headers": [
     "Stt",
     "Nhân công xây dựng",
     "Loại công tác xây dựng"
   ],
-  "records": [
+  "rows": [
     {
       "Stt": "I",
       "Nhân công xây dựng": "Nhóm nhân công xây dựng",

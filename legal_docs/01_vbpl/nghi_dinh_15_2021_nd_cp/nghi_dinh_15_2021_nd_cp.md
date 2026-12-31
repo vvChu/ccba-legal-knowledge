@@ -45,7 +45,7 @@ Nghị định này quy định chi tiết thi hành một số nội dung của
 **1.** Nghị định này áp dụng đối với cơ quan, tổ chức, cá nhân trong nước; tổ chức, cá nhân nước ngoài hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam.
 
 <a id="dieu-2-khoan-2"></a>
-**2.** Các tổ chức, cá nhân trong nước hoạt động đầu tư xây dựng tại nước ngoài thực hiện theo quy định riêng tại Mục 2 Chương V Nghị định này và các quy định pháp luật có liên quan.
+**2.** Các tổ chức, cá nhân trong nước hoạt động đầu tư xây dựng tại nước ngoài thực hiện theo quy định riêng tại Mục 2 Chương V Nghị định này và các quy định pháp luật có liên quan.
 
 <a id="dieu-2-khoan-3"></a>
 **3.** Đối với dự án sử dụng vốn hỗ trợ phát triển chính thức (ODA), vốn vay ưu đãi của nhà tài trợ nước ngoài thực hiện theo quy định của Nghị định này và pháp luật về quản lý sử dụng vốn ODA và vốn vay ưu đãi của các nhà tài trợ nước ngoài; trường hợp quy định của điều ước quốc tế về vốn ODA đã được ký kết có quy định khác quy định của Nghị định này thì áp dụng theo Điều ước quốc tế.
@@ -213,7 +213,7 @@ b) Việc công bố các tiêu chuẩn cơ sở phải tuân thủ chặt chẽ
 
 # __Chương II__
 
-__    LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN, QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG__
+__    LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN, QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG__
 
 ## __Mục 1. LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN ĐẦU TƯ XÂY DỰNG__
 

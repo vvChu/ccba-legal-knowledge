@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 2: Định mức chi phí lập quy chế quản lý kiến trúc điểm dân cư nông thôn",
   "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 2,
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 6,
   "headers": [
     "Quy mô (ha)",
@@ -14,7 +17,7 @@
     "50",
     "100"
   ],
-  "records": [
+  "rows": [
     {
       "Quy mô (ha)": "Định mức chi phí lập quy chế quản lý kiến trúc điểm dân cư nông thôn",
       "≤10": "4,425",

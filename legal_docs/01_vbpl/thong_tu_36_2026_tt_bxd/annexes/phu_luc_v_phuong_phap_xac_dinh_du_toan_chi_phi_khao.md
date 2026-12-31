@@ -149,8 +149,11 @@ Công trình:...................................................................
 | VII | CHI PHÍ DỰ PHÒNG | (G + GTGT) x Tỷ lệ |  | Cdp |
 |  | Chi phí khảo sát xây dựng | G + GTGT +LT+ Cdp |  | Gks |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 **II. MỘT SỐ KHOẢN CHI PHÍ TƯ VẤN CÓ LIÊN QUAN ĐẾN CÔNG TÁC KHẢO SÁT XÂY DỰNG**
 

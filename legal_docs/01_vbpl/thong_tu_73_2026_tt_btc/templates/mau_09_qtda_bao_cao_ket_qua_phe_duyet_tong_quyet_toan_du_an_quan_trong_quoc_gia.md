@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 09/QTDA - Mẫu số 09/QTDA — Báo cáo kết quả phê duyệt tổng quyết toán
-  vốn đầu tư dự án quan trọng quốc gia
+title: 'Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số
+  09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu
+  số 09/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 09/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 09/QTDA — Mẫu số 09/QTDA — Báo cáo kết quả phê duyệt tổng quyết toán vốn đầu tư dự án quan trọng quốc gia
+# Mẫu số 09/QTDA — Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 
 ## BÁO CÁO KẾT QUẢ PHÊ DUYỆT TỔNG QUYẾT TOÁN VỐN ĐẦU TƯ DỰ ÁN QUAN TRỌNG QUỐC GIA
 
 > [!NOTE]

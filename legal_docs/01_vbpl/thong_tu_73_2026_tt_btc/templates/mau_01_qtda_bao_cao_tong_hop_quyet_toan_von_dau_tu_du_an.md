@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 01/QTDA - Mẫu số 01/QTDA — Báo cáo tổng hợp quyết toán vốn đầu tư dự
-  án
+title: 'Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số
+  01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu
+  số 01/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 01/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 01/QTDA — Mẫu số 01/QTDA — Báo cáo tổng hợp quyết toán vốn đầu tư dự án
+# Mẫu số 01/QTDA — Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 
 ## BÁO CÁO TỔNG HỢP QUYẾT TOÁN VỐN ĐẦU TƯ DỰ ÁN
 
 > [!NOTE]

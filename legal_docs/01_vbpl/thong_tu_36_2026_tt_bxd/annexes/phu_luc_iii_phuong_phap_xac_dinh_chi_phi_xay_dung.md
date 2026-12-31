@@ -39,8 +39,11 @@ Công trình:...................................................................
 | 3 | Chi phí nhà tạm để ở và điều hành thi công |  |  |  |  |
 | 4 | Chi phí phá dỡ (nếu có) |  |  |  |  |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 **2. Chi phí trực tiếp:**
 
@@ -250,8 +253,11 @@ Công trình:...................................................................
 |  | CHI PHÍ XÂY DỰNG SAU THUẾ | GXDTT + GTGT |  |  |
 | V | Chi phí nhà tạm để ở và điều hành thi công | GXDTT x Tỷ lệ x TGTGT |  | LT |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ**
+*(Ký, họ tên)*
 
 Trong đó:
 
@@ -315,8 +321,11 @@ Công trình:...................................................................
 |  | CHI PHÍ XÂY DỰNG SAU THUẾ | GXDTT + GTGT |  |  |
 | V | Chi phí nhà tạm để ở và điều hành thi công | GXDTT x Tỷ lệ x TGTGT |  | LT |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 Trong đó:
 

@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01 (PHỤ LỤC I)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 3,
+  "unit": null,
+  "rows_count": 2,
   "columns_count": 4,
   "headers": [
     "Nội dung",
@@ -12,7 +15,7 @@
     "Theo số liệu thống kê của công trình đã thực hiện",
     "Tổ chức khảo sát, thu thập số liệu từ thi công thực tế"
   ],
-  "records": [
+  "rows": [
     {
       "Nội dung": "Hao phí nhân công",
       "Tính toán theo hồ sơ thiết kế, quy chuẩn, tiêu chuẩn xây dựng": "≤ 1,2",

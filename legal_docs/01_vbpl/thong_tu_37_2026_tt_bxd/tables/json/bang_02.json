@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02 (PHỤ LỤC I)",
   "title_source": "section_context",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 6,
+  "unit": null,
+  "rows_count": 5,
   "columns_count": 6,
   "headers": [
     "Stt",
@@ -14,7 +17,7 @@
     "Khối lượng thực tế thi công",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Stt": "(1)",
       "Loại vật liệu": "(2)",

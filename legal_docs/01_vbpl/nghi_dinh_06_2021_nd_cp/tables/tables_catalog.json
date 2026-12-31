@@ -12,14 +12,13 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục VIII — DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
       "title_source": "caption",
-      "rows_count": 12,
-      "columns_count": 5,
+      "rows_count": 11,
+      "columns_count": 4,
       "headers": [
         "STT",
         "Loại công trình",
         "Tiêu chí phân cấp",
-        "Quy mô",
-        "col_5"
+        "Quy mô"
       ],
       "csv_path": "tables/csv/bang_pl_viii.csv",
       "json_path": "tables/json/bang_pl_viii.json",

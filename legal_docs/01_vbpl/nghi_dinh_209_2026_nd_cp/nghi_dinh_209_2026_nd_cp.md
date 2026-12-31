@@ -361,5 +361,3 @@ e) Tổ chức thanh tra, kiểm tra và xử lý vi phạm trong lĩnh vực v�
 
 <a id="dieu-19-khoan-2"></a>
 **2.** Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.
-
-

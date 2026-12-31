@@ -23,11 +23,11 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng](./thong_tu_06_2021_tt_bxd.md#dieu-1) `[L30–L31]`
-- [Điều 2. Nguyên tắc xác định cấp công trình](./thong_tu_06_2021_tt_bxd.md#dieu-2) `[L44–L45]`
-- [Điều 3. Áp dụng cấp công trình trong quản lý các hoạt động đầu tư xây dựng](./thong_tu_06_2021_tt_bxd.md#dieu-3) `[L72–L73]`
-- [Điều 4. Quy định về chuyển tiếp](./thong_tu_06_2021_tt_bxd.md#dieu-4) `[L127–L128]`
-- [Điều 5. Hiệu lực thi hành](./thong_tu_06_2021_tt_bxd.md#dieu-5) `[L141–L142]`
+- [Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng](./thong_tu_06_2021_tt_bxd.md#dieu-1) `[L29–L30]`
+- [Điều 2. Nguyên tắc xác định cấp công trình](./thong_tu_06_2021_tt_bxd.md#dieu-2) `[L43–L44]`
+- [Điều 3. Áp dụng cấp công trình trong quản lý các hoạt động đầu tư xây dựng](./thong_tu_06_2021_tt_bxd.md#dieu-3) `[L71–L72]`
+- [Điều 4. Quy định về chuyển tiếp](./thong_tu_06_2021_tt_bxd.md#dieu-4) `[L126–L127]`
+- [Điều 5. Hiệu lực thi hành](./thong_tu_06_2021_tt_bxd.md#dieu-5) `[L140–L141]`
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`6` bảng)
 

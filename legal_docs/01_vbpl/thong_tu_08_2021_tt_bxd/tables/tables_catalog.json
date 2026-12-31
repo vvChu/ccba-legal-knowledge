@@ -12,7 +12,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 1 : Định mức chi phí lập quy chế quản lý kiến trúc đô thị",
       "title_source": "caption",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 12,
       "headers": [
         "Quy mô (ha)",
@@ -48,7 +48,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 2: Định mức chi phí lập quy chế quản lý kiến trúc điểm dân cư nông thôn",
       "title_source": "caption",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 6,
       "headers": [
         "Quy mô (ha)",
@@ -78,7 +78,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 3: Định mức chi phí lập danh mục công trình kiến trúc có giá trị",
       "title_source": "caption",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 6,
       "headers": [
         "Số lượng công trình kiến trúc có giá trị",
@@ -106,7 +106,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 04 (PHỤ LỤC II)",
       "title_source": "section_context",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 5,
       "headers": [
         "TT",

@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "14_vbhn_bgddt",
+  "total_annexes": 4,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_dinh_muc_dien_tich_san_xay_dung_cac_hang",
+      "code": "Phụ lục I",
+      "title": "ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG MẦM NON",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_dinh_muc_dien_tich_san_xay_dung_cac_hang.md",
+      "sha256": "de6c0066405f8cd7bfcdb9fbb444f76a10699237e51f075ad2a44cf2e875b349",
+      "clauses_count": 1,
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": [
+        "phu-luc-i",
+        "quy-dinh-dieu-5-khoan-4"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_dinh_muc_dien_tich_san_xay_dung_cac_hang",
+      "code": "Phụ lục II",
+      "title": "ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TIỂU HỌC",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_dinh_muc_dien_tich_san_xay_dung_cac_hang.md",
+      "sha256": "081eb40c820fb1484fa19c0dd4032d02809fe6719a99de652d66745511512b0c",
+      "clauses_count": 1,
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": [
+        "phu-luc-ii",
+        "quy-dinh-dieu-9-khoan-4"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_dinh_muc_dien_tich_san_xay_dung_cac_hang",
+      "code": "Phụ lục III",
+      "title": "ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TRUNG HỌC CƠ SỞ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_dinh_muc_dien_tich_san_xay_dung_cac_hang.md",
+      "sha256": "24856e69bf293c3f71a7b114c78f4ac4a1cf54de3a4042f5a0603cdcc6e34196",
+      "clauses_count": 1,
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": [
+        "phu-luc-iii",
+        "quy-dinh-dieu-13-khoan-4"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iv_dinh_muc_dien_tich_san_xay_dung_cac_hang",
+      "code": "Phụ lục IV",
+      "title": "ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TRUNG HỌC PHỔ THÔNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iv_dinh_muc_dien_tich_san_xay_dung_cac_hang.md",
+      "sha256": "ad9fe599a04f0303729761fee8d3ac5a2cf84356dfa25ead9f609b4ece176532",
+      "clauses_count": 1,
+      "pdf_page_start": 12,
+      "pdf_page_end": 50,
+      "referenced_by_clauses": [
+        "phu-luc-iv",
+        "quy-dinh-dieu-17-khoan-4"
+      ]
+    }
+  ]
+}

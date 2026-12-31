@@ -65,5 +65,6 @@ c) Thay đổi địa chỉ, tên, thông tin của tổ chức hoạt động t
 
 (***Ghi chú:*** Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng chịu trách nhiệm về tính chính xác, hợp pháp của hồ sơ và nội dung kê khai trong đơn).
 
-|  | ĐẠI DIỆN<br>TỔ CHỨC HOẠT ĐỘNG<br>THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG<br>(Ký tên, đóng dấu) |
+| Cột 1 | Cột 2 |
 | --- | --- |
+|  | ĐẠI DIỆN<br>TỔ CHỨC HOẠT ĐỘNG<br>THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG<br>(Ký tên, đóng dấu) |

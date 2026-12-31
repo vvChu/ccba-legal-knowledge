@@ -2,29 +2,98 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_02_2024_tt_bkhdt",
-  "total_templates": 2,
+  "total_templates": 7,
   "templates": [
     {
-      "template_id": "phu_luc_1",
-      "code": "phu_luc_1",
-      "title": "CHƯƠNG TRÌNH KHUNG ĐÀO TẠO, BỒI DƯỠNG NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_1.md",
-      "sha256": "8688f73cfa3d60ba2257c8e666da4d198ede284a2b4abaa5fa45f1640db76683",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "template_id": "phu_luc_2_mau_chung_chi_nghiep_vu_chuyen_mon_ve_dau",
+      "code": "Phụ lục 2",
+      "title": "Mẫu chứng chỉ nghiệp vụ chuyên môn về đấu thầu",
+      "appendix_id": "phu_luc_2",
+      "rel_path": "templates/phu_luc_2_mau_chung_chi_nghiep_vu_chuyen_mon_ve_dau.md",
+      "sha256": "dea6bbb73c795db2f9b4b86113ecec0690acce5cc7dabcf1a4db7aafbfea1095",
+      "pdf_page_start": 32,
+      "pdf_page_end": 34,
+      "referenced_by_clauses": [
+        "dieu-8-khoan-2"
+      ]
     },
     {
-      "template_id": "phu_luc_2",
-      "code": "phu_luc_2",
-      "title": "CHỨNG CHỈ NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU ĐỐI VỚI [CƠ QUAN CẤP CHỨNG CHỈ]",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_2.md",
-      "sha256": "2447096a0ecd7dd430c56ab28060174bf46e01f50dbe7e427200b84962a1eca3",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "template_id": "phu_luc_3_mau_01_webform_tren_he_thong",
+      "code": "Mẫu số 01",
+      "title": "(webform trên Hệ thống)",
+      "appendix_id": "phu_luc_3",
+      "rel_path": "templates/phu_luc_3/mau_01_webform_tren_he_thong.md",
+      "sha256": "0f2814255163136526c6f86b420ed278ecbc9496305651f7271af7b6abdacaee",
+      "pdf_page_start": 34,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_3_mau_02_webform_tren_he_thong",
+      "code": "Mẫu số 02",
+      "title": "(webform trên Hệ thống)",
+      "appendix_id": "phu_luc_3",
+      "rel_path": "templates/phu_luc_3/mau_02_webform_tren_he_thong.md",
+      "sha256": "6f16c2b9e4e87dd49bc7f01e6309e1aaa0e2971cbececb5f39c29e7859bbe9e0",
+      "pdf_page_start": 36,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-1"
+      ]
+    },
+    {
+      "template_id": "phu_luc_3_mau_03_webform_tren_he_thong",
+      "code": "Mẫu số 03",
+      "title": "(webform trên Hệ thống)",
+      "appendix_id": "phu_luc_3",
+      "rel_path": "templates/phu_luc_3/mau_03_webform_tren_he_thong.md",
+      "sha256": "268299a76a1339c54c6c374f74facba04671454db5b890081502b9ede6f2011a",
+      "pdf_page_start": 38,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": [
+        "dieu-17-khoan-3"
+      ]
+    },
+    {
+      "template_id": "phu_luc_3_mau_04_webform_tren_he_thong",
+      "code": "Mẫu số 04",
+      "title": "(webform trên Hệ thống)",
+      "appendix_id": "phu_luc_3",
+      "rel_path": "templates/phu_luc_3/mau_04_webform_tren_he_thong.md",
+      "sha256": "b23afabacdb0731d754665af1eb2de0872489ff739414b7d4f5e3080dc3cf06b",
+      "pdf_page_start": 39,
+      "pdf_page_end": 39,
+      "referenced_by_clauses": [
+        "dieu-17-khoan-4"
+      ]
+    },
+    {
+      "template_id": "phu_luc_3_mau_05_webform_tren_he_thong",
+      "code": "Mẫu số 05",
+      "title": "(webform trên Hệ thống)",
+      "appendix_id": "phu_luc_3",
+      "rel_path": "templates/phu_luc_3/mau_05_webform_tren_he_thong.md",
+      "sha256": "2544456dda89e0ed09130c0a32d7990e4e3ead049c380b7ede5bbaefe2f2c276",
+      "pdf_page_start": 40,
+      "pdf_page_end": 40,
+      "referenced_by_clauses": [
+        "dieu-17-khoan-5"
+      ]
+    },
+    {
+      "template_id": "phu_luc_3_mau_06_webform_tren_he_thong",
+      "code": "Mẫu số 06",
+      "title": "(webform trên Hệ thống)",
+      "appendix_id": "phu_luc_3",
+      "rel_path": "templates/phu_luc_3/mau_06_webform_tren_he_thong.md",
+      "sha256": "dfb1a6aeee5d94fe41b9b596c262020f5b01c182df51ff19a32556a87b72fda3",
+      "pdf_page_start": 41,
+      "pdf_page_end": 42,
+      "referenced_by_clauses": [
+        "dieu-34-khoan-2"
+      ]
     }
   ]
 }

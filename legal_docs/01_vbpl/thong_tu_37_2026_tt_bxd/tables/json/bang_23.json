@@ -1,15 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_23",
   "table_number": "23",
+  "part_id": null,
   "title": "Bảng 23 (PHỤ LỤC III)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "Đơn vị khảo sát",
-    "Đại diện đơn vị Tổ chức khảo sát"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "Đơn vị khảo sát",
+      "Cột 2": "Đại diện đơn vị Tổ chức khảo sát"
+    }
+  ],
   "footnotes": []
 }

@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục IX — DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP",
       "title_source": "caption",
-      "rows_count": 7,
+      "rows_count": 6,
       "columns_count": 4,
       "headers": [
         "STT",
@@ -24,8 +24,8 @@
       "json_path": "tables/json/bang_pl_ix.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 85,
+      "pdf_page_end": 85,
       "referenced_by_clauses": []
     }
   ]

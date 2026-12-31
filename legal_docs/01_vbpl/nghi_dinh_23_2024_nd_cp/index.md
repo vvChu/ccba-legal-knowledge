@@ -14,6 +14,7 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `332` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `332` cặp đối soát.
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `2` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -34,6 +35,11 @@
 - `nghi_dinh_23_2024_nd_cp.md` `[L1615–L1729]`: **Chương VIII**
 - `nghi_dinh_23_2024_nd_cp.md` `[L1730–L1885]`: **Chương IX**
 - `nghi_dinh_23_2024_nd_cp.md` `[L1886–L1961]`: **Chương X**
+
+## 4. Biểu Mẫu Hành Chính (`2` mẫu)
+
+- [Phụ lục](./templates/phu_luc_01_bang_theo_doi_tien_do.md): BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo Nghị định số 23/202…
+- [Phụ lục](./templates/phu_luc_02_hop_dong_du_an.md): HƯỚNG DẪN LẬP HỢP ĐỒNG DỰ ÁN ĐẦU TƯ KINH DOANH (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 thá…
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

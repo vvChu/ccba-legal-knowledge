@@ -62,5 +62,6 @@ Mã định danh công trình xây dựng (theo quy định của Chính phủ v
 
 2. Thời gian có hiệu lực của giấy phép: ..........................................................................
 
-|  | ..., ngày... tháng... năm ...<br>CƠ QUAN CẤP GIẤY PHÉP XÂY DỰNG<br>(Ký tên, đóng dấu) |
+| Cột 1 | Cột 2 |
 | --- | --- |
+|  | ..., ngày... tháng... năm ...<br>CƠ QUAN CẤP GIẤY PHÉP XÂY DỰNG<br>(Ký tên, đóng dấu) |

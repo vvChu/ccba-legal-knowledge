@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục I — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 217,
+      "rows_count": 216,
       "columns_count": 2,
       "headers": [
         "TT",
@@ -22,8 +22,8 @@
       "json_path": "tables/json/bang_pl_i.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 12,
+      "pdf_page_end": 15,
       "referenced_by_clauses": []
     },
     {
@@ -34,7 +34,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục II — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO",
       "title_source": "caption",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 4,
       "headers": [
         "TT",
@@ -46,8 +46,8 @@
       "json_path": "tables/json/bang_pl_ii.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 20,
+      "pdf_page_end": 23,
       "referenced_by_clauses": []
     },
     {
@@ -55,24 +55,23 @@
       "file_stem": "bang_pl_iii",
       "table_number": "pl_iii",
       "part_id": null,
-      "archetype": "FLAT_MATRIX",
+      "archetype": "HIERARCHICAL_GRID",
       "title": "Phụ lục III — DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH",
       "title_source": "caption",
-      "rows_count": 14,
-      "columns_count": 5,
+      "rows_count": 11,
+      "columns_count": 4,
       "headers": [
         "TT",
         "Tên sản phẩm, hàng hóa vật liệu xây dựng",
         "Mã HS",
-        "Phương thức đánh giá hợp quy*",
-        "col_5"
+        "Phương thức đánh giá hợp quy*"
       ],
       "csv_path": "tables/csv/bang_pl_iii.csv",
       "json_path": "tables/json/bang_pl_iii.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 21,
+      "pdf_page_end": 24,
       "referenced_by_clauses": []
     }
   ]

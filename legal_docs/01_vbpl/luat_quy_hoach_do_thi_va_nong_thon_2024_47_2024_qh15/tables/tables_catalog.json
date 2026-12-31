@@ -15,16 +15,16 @@
       "rows_count": 1,
       "columns_count": 3,
       "headers": [
-        "3.2",
-        "Phí thẩm định quy hoạch đô thị và nông thôn",
-        "Bộ Tài chính"
+        "Mã / STT",
+        "Nội dung",
+        "Ghi chú / Tham chiếu"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 48,
+      "pdf_page_end": 50,
       "referenced_by_clauses": []
     },
     {
@@ -38,15 +38,15 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "CHỦ TỊCH QUỐC HỘI\n(Đã ký)\nTrần Thanh Mẫn"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 50,
+      "pdf_page_end": 50,
       "referenced_by_clauses": []
     }
   ]

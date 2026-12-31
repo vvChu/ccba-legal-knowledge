@@ -1,48 +1,36 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
   "table_number": "07",
+  "part_id": null,
   "title": "Bảng 07 (Điều 17. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 27,
-  "columns_count": 11,
+  "unit": null,
+  "rows_count": 25,
+  "columns_count": 9,
   "headers": [
     "Số TT",
     "Danh mục dự án",
     "Tổng nguồn thu theo dự án",
     "Lũy kế nguồn đã thu các năm trước",
     "Nguồn thu năm kế hoạch — Tổng số",
-    "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm",
-    "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm",
+    "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền",
+    "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)",
     "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng",
-    "Nguồn còn lại thu các năm sau",
-    "col_10",
-    "col_11"
+    "Nguồn còn lại thu các năm sau"
   ],
-  "records": [
-    {
-      "Số TT": "Số TT",
-      "Danh mục dự án": "Danh mục dự án",
-      "Tổng nguồn thu theo dự án": "Tổng nguồn thu theo dự án",
-      "Lũy kế nguồn đã thu các năm trước": "Lũy kế nguồn đã thu các năm trước",
-      "Nguồn thu năm kế hoạch — Tổng số": "Tổng số",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "Tỷ lệ (%)",
-      "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "Nguồn thu chuyển sang năm sau tiếp tục sử dụng",
-      "Nguồn còn lại thu các năm sau": "Nguồn còn lại thu các năm sau",
-      "col_10": "",
-      "col_11": ""
-    },
+  "rows": [
     {
       "Số TT": "1",
       "Danh mục dự án": "2",
       "Tổng nguồn thu theo dự án": "3",
       "Lũy kế nguồn đã thu các năm trước": "4",
       "Nguồn thu năm kế hoạch — Tổng số": "5",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "7",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "6",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "7",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "8= 5-6",
-      "Nguồn còn lại thu các năm sau": "9=3-4-5",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": "9=3-4-5"
     },
     {
       "Số TT": "A",
@@ -50,11 +38,10 @@
       "Tổng nguồn thu theo dự án": "Tổng nguồn thu\n(A= I+II+III+IV+V)",
       "Lũy kế nguồn đã thu các năm trước": "Tổng nguồn thu\n(A= I+II+III+IV+V)",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "100",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "100",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "I",
@@ -62,11 +49,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn thu năm trước chuyển sang",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn thu năm trước chuyển sang",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "1",
@@ -74,11 +60,10 @@
       "Tổng nguồn thu theo dự án": "Từ dự án được giao quản lý",
       "Lũy kế nguồn đã thu các năm trước": "Từ dự án được giao quản lý",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "2",
@@ -86,11 +71,10 @@
       "Tổng nguồn thu theo dự án": "Từ nguồn hợp pháp khác của đơn vị",
       "Lũy kế nguồn đã thu các năm trước": "Từ nguồn hợp pháp khác của đơn vị",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "II",
@@ -98,11 +82,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn thu từ chi phí của dự án được giao quản lý1",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn thu từ chi phí của dự án được giao quản lý1",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "1",
@@ -110,11 +93,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn trích chi phí quản lý dự án",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn trích chi phí quản lý dự án",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "1.1",
@@ -122,11 +104,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "1.2",
@@ -134,11 +115,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "...",
@@ -146,11 +126,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "2",
@@ -158,11 +137,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn thu khác từ dự án được giao quản lý",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn thu khác từ dự án được giao quản lý",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "2.1",
@@ -170,11 +148,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn thu từ chi phí quản lý dự án",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn thu từ chi phí quản lý dự án",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "(1)",
@@ -182,11 +159,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "(2)",
@@ -194,11 +170,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "...",
@@ -206,11 +181,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "2.2",
@@ -218,11 +192,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn thu khác từ dự án (nếu có)",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn thu khác từ dự án (nếu có)",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "(1)",
@@ -230,11 +203,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "(2)",
@@ -242,11 +214,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "...",
@@ -254,11 +225,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "III",
@@ -266,11 +236,10 @@
       "Tổng nguồn thu theo dự án": "Dự án điều chỉnh, bổ sung trong năm",
       "Lũy kế nguồn đã thu các năm trước": "Dự án điều chỉnh, bổ sung trong năm",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "IV",
@@ -278,11 +247,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn thu hợp pháp khác của đơn vị (nếu có)2",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn thu hợp pháp khác của đơn vị (nếu có)2",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "1",
@@ -290,11 +258,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "2",
@@ -302,11 +269,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "...",
@@ -314,11 +280,10 @@
       "Tổng nguồn thu theo dự án": "",
       "Lũy kế nguồn đã thu các năm trước": "",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     },
     {
       "Số TT": "V",
@@ -326,11 +291,10 @@
       "Tổng nguồn thu theo dự án": "Nguồn NSNN cấp (nếu có)3",
       "Lũy kế nguồn đã thu các năm trước": "Nguồn NSNN cấp (nếu có)3",
       "Nguồn thu năm kế hoạch — Tổng số": "",
-      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền": "",
+      "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)": "",
       "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng": "",
-      "Nguồn còn lại thu các năm sau": "",
-      "col_10": "",
-      "col_11": ""
+      "Nguồn còn lại thu các năm sau": ""
     }
   ],
   "footnotes": []

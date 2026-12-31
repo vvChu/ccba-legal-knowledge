@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 01 (Điều kiện, hồ sơ, trình tự, thủ tục cấp Giấy chứng nhận đăng ký đầu tư thực hiện theo quy định Chính phủ.”.)",
       "title_source": "section_context",
-      "rows_count": 3,
+      "rows_count": 2,
       "columns_count": 2,
       "headers": [
         "STT",
@@ -37,8 +37,8 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "CHỦ TỊCH QUỐC HỘI\nTrần Thanh Mẫn"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",

@@ -33,7 +33,6 @@ pdf_anchor:
 __SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA NGHỊ ĐỊNH SỐ 214/2025/NĐ-CP NGÀY 04 THÁNG 8 NĂM 2025 CỦA CHÍNH PHỦ QUY ĐỊNH CHI TIẾT MỘT SỐ ĐIỀU VÀ BIỆN PHÁP THI HÀNH LUẬT ĐẤU THẦU VỀ LỰA CHỌN NHÀ THẦU (ĐƯỢC SỬA ĐỔI, BỔ SUNG BỞI NGHỊ ĐỊNH SỐ 165/2026/NĐ-CP NGÀY 15 THÁNG 5 NĂM 2026  CỦA CHÍNH PHỦ VÀ NGHỊ ĐỊNH SỐ 170/2026/NĐ-CP NGÀY 15 THÁNG 5 NĂM 2026 CỦA CHÍNH PHỦ)__
 
 
-<a id="dieu-1"></a>
 ### Điều 1. Sửa đổi, bổ sung điểm d khoản 2 Điều 18
 
 “d) Tối thiểu 01 báo giá của hàng hóa, dịch vụ; khuyến khích thu thập nhiều hơn 01 báo giá. Chủ đầu tư phải đăng tải yêu cầu báo giá trên Hệ thống mạng đấu thầu quốc gia, đơn vị quan tâm phải gửi báo giá trên Hệ thống mạng đấu thầu quốc gia trong thời hạn tối thiểu 03 ngày làm việc kể từ ngày đăng tải yêu cầu báo giá. Trường hợp có nhiều hơn 01 báo giá thì được lấy giá trung bình của các báo giá; khi xác định giá trung bình, trường hợp có báo giá hoặc hạng mục trong báo giá có giá cao hoặc thấp hơn 30% giá trung bình, chủ đầu tư có quyền loại trừ các báo giá này để xác định giá trung bình.
@@ -323,7 +322,6 @@ a) Tổ chức đặt hàng công khai thông tin về kết quả thực hiện
 
 b) Tổ chức đặt hàng công khai thông tin về chất lượng hàng hóa đã được sử dụng theo hợp đồng trên Hệ thống mạng đấu thầu quốc gia theo quy định tại khoản 5 Điều 20 của Nghị định này. Thời gian công khai là sau thời gian thực hiện hợp đồng nhưng không muộn hơn 30 ngày kể từ ngày kết thúc thời gian thực hiện hợp đồng đặt hàng.
 
-<a id="dieu-11-khoan-7"></a>
 **7.** Việc đặt hàng quy định tại các điểm a, b, c, d và e khoản 2 Điều 106 của Nghị định này không phải lập, phê duyệt kế hoạch lựa chọn nhà thầu.”.
 
 
@@ -386,7 +384,6 @@ d) Căn cứ kết quả giám sát, trường hợp xác định có tồn tạ
 
 đ) Cơ quan giám sát thường xuyên công khai trên Hệ thống mạng đấu thầu quốc gia các thông tin về kết quả giám sát và việc thực hiện kết quả giám sát, bao gồm: yêu cầu khắc phục, chấn chỉnh; kết quả thực hiện yêu cầu khắc phục, chấn chỉnh của chủ đầu tư; nội dung kiến nghị hoặc yêu cầu cơ quan, người có thẩm quyền xử lý tổ chức, cá nhân vi phạm; các thông tin khác theo quy định của pháp luật.
 
-<a id="dieu-14-khoan-5"></a>
 **5.** Trình tự, thủ tục giám sát thường xuyên hoạt động đấu thầu đối với trường hợp quy định tại điểm b khoản 2 Điều này như sau:
 
 a) Định kỳ hằng quý, các đơn vị cập nhật thông tin về hoạt động lựa chọn nhà thầu theo quy định tại điểm d khoản 7 Điều 3 của Luật Đấu thầu theo mẫu trên Hệ thống mạng đấu thầu quốc gia cho cơ quan giám sát thường xuyên;

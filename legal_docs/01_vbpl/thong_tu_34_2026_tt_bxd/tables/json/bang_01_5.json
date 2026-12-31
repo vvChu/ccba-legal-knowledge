@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_5",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 1.5 Phân cấp công trình phục vụ nông nghiệp và môi trường (công trình nông nghiệp và môi trường)",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 23,
+  "unit": null,
+  "rows_count": 22,
   "columns_count": 9,
   "headers": [
     "STT",
@@ -17,7 +20,7 @@
     "Cấp công trình — IV",
     "Cấp công trình — IV"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1.5.1",
       "Loại công trình": "Công trình thủy lợi",
@@ -26,7 +29,8 @@
       "Cấp công trình — I": "Công trình thủy lợi",
       "Cấp công trình — II": "Công trình thủy lợi",
       "Cấp công trình — III": "Công trình thủy lợi",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "Công trình thủy lợi",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -36,7 +40,8 @@
       "Cấp công trình — I": ">50",
       "Cấp công trình — II": ">10 ÷ 50",
       "Cấp công trình — III": ">2 ÷ 10",
-      "Cấp công trình — IV": "≤2"
+      "Cấp công trình — IV": "≤2",
+      "Cấp công trình — IV_2": "≤2"
     },
     {
       "STT": "1.5.1",
@@ -46,7 +51,8 @@
       "Cấp công trình — I": ">200 ÷ 1.000",
       "Cấp công trình — II": ">20 ÷ 200",
       "Cấp công trình — III": "≥3 ÷ 20",
-      "Cấp công trình — IV": "<3"
+      "Cấp công trình — IV": "<3",
+      "Cấp công trình — IV_2": "<3"
     },
     {
       "STT": "1.5.1",
@@ -56,7 +62,8 @@
       "Cấp công trình — I": ">10 ÷ 20",
       "Cấp công trình — II": ">2 ÷ 10",
       "Cấp công trình — III": "≤2",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -66,7 +73,8 @@
       "Cấp công trình — I": "1.5.1.4 Trạm bơm",
       "Cấp công trình — II": "1.5.1.4 Trạm bơm",
       "Cấp công trình — III": "1.5.1.4 Trạm bơm",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.4 Trạm bơm",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -76,7 +84,8 @@
       "Cấp công trình — I": "180 ÷ <360",
       "Cấp công trình — II": "72 ÷ <180",
       "Cấp công trình — III": "3,6 ÷ <72",
-      "Cấp công trình — IV": "<3,6"
+      "Cấp công trình — IV": "<3,6",
+      "Cấp công trình — IV_2": "<3,6"
     },
     {
       "STT": "1.5.1",
@@ -86,7 +95,8 @@
       "Cấp công trình — I": "",
       "Cấp công trình — II": "≥12",
       "Cấp công trình — III": "2 ÷ <12",
-      "Cấp công trình — IV": "<2"
+      "Cấp công trình — IV": "<2",
+      "Cấp công trình — IV_2": "<2"
     },
     {
       "STT": "1.5.1",
@@ -96,7 +106,8 @@
       "Cấp công trình — I": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng.",
       "Cấp công trình — II": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng.",
       "Cấp công trình — III": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng.",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng.",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -106,7 +117,8 @@
       "Cấp công trình — I": ">30",
       "Cấp công trình — II": "20 ÷ 30",
       "Cấp công trình — III": "3 ÷ <20",
-      "Cấp công trình — IV": "<3"
+      "Cấp công trình — IV": "<3",
+      "Cấp công trình — IV_2": "<3"
     },
     {
       "STT": "1.5.1",
@@ -116,7 +128,8 @@
       "Cấp công trình — I": ">20",
       "Cấp công trình — II": "10 ÷ 20",
       "Cấp công trình — III": "1,5 ÷ <10",
-      "Cấp công trình — IV": "<1,5"
+      "Cấp công trình — IV": "<1,5",
+      "Cấp công trình — IV_2": "<1,5"
     },
     {
       "STT": "1.5.1",
@@ -126,7 +139,8 @@
       "Cấp công trình — I": "1.5.1.6 Hệ thống dẫn, chuyển nước",
       "Cấp công trình — II": "1.5.1.6 Hệ thống dẫn, chuyển nước",
       "Cấp công trình — III": "1.5.1.6 Hệ thống dẫn, chuyển nước",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6 Hệ thống dẫn, chuyển nước",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -136,7 +150,8 @@
       "Cấp công trình — I": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)",
       "Cấp công trình — II": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)",
       "Cấp công trình — III": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -146,7 +161,8 @@
       "Cấp công trình — I": "≥100",
       "Cấp công trình — II": "50 ÷ <100",
       "Cấp công trình — III": "3 ÷ <50",
-      "Cấp công trình — IV": "<3"
+      "Cấp công trình — IV": "<3",
+      "Cấp công trình — IV_2": "<3"
     },
     {
       "STT": "1.5.1",
@@ -156,7 +172,8 @@
       "Cấp công trình — I": "≥50",
       "Cấp công trình — II": "20 ÷ <50",
       "Cấp công trình — III": "1,5 ÷ <20",
-      "Cấp công trình — IV": "<1,5"
+      "Cấp công trình — IV": "<1,5",
+      "Cấp công trình — IV_2": "<1,5"
     },
     {
       "STT": "1.5.1",
@@ -166,7 +183,8 @@
       "Cấp công trình — I": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)",
       "Cấp công trình — II": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)",
       "Cấp công trình — III": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -176,7 +194,8 @@
       "Cấp công trình — I": "≥40",
       "Cấp công trình — II": "20 ÷ <40",
       "Cấp công trình — III": "1 ÷ <20",
-      "Cấp công trình — IV": "<1"
+      "Cấp công trình — IV": "<1",
+      "Cấp công trình — IV_2": "<1"
     },
     {
       "STT": "1.5.1",
@@ -186,7 +205,8 @@
       "Cấp công trình — I": "≥20",
       "Cấp công trình — II": "10 ÷ <20",
       "Cấp công trình — III": "0,5 ÷ <10",
-      "Cấp công trình — IV": "<0,5"
+      "Cấp công trình — IV": "<0,5",
+      "Cấp công trình — IV_2": "<0,5"
     },
     {
       "STT": "1.5.1",
@@ -196,7 +216,8 @@
       "Cấp công trình — I": "1.5.1.6.3 Tuynel",
       "Cấp công trình — II": "1.5.1.6.3 Tuynel",
       "Cấp công trình — III": "1.5.1.6.3 Tuynel",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6.3 Tuynel",
+      "Cấp công trình — IV_2": ""
     },
     {
       "STT": "1.5.1",
@@ -206,7 +227,8 @@
       "Cấp công trình — I": "≥100",
       "Cấp công trình — II": "50 ÷ <100",
       "Cấp công trình — III": "3 ÷ <50",
-      "Cấp công trình — IV": "<3"
+      "Cấp công trình — IV": "<3",
+      "Cấp công trình — IV_2": "<3"
     },
     {
       "STT": "1.5.1",
@@ -216,7 +238,8 @@
       "Cấp công trình — I": "≥50",
       "Cấp công trình — II": "20 ÷ <50",
       "Cấp công trình — III": "1,5 ÷ <20",
-      "Cấp công trình — IV": "<1,5"
+      "Cấp công trình — IV": "<1,5",
+      "Cấp công trình — IV_2": "<1,5"
     },
     {
       "STT": "1.5.1",
@@ -226,7 +249,8 @@
       "Cấp công trình — I": "",
       "Cấp công trình — II": "≥10",
       "Cấp công trình — III": "0,5 ÷ <10",
-      "Cấp công trình — IV": "<0,5"
+      "Cấp công trình — IV": "<0,5",
+      "Cấp công trình — IV_2": "<0,5"
     },
     {
       "STT": "1.5.2",
@@ -236,7 +260,8 @@
       "Cấp công trình — I": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai.",
       "Cấp công trình — II": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai.",
       "Cấp công trình — III": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai.",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai.",
+      "Cấp công trình — IV_2": ""
     }
   ],
   "footnotes": [

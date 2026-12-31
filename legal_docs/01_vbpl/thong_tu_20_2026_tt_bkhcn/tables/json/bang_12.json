@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_12",
-  "title": "Bảng 12",
+  "table_number": "12",
+  "part_id": null,
+  "title": "Bảng 12 — [THỦ TRƯỞNGCƠ QUAN CẤP GIẤY CHỨNG NHẬN]",
+  "title_source": "banner_row",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "",
-    "[THỦ TRƯỞNGCƠ QUAN CẤP GIẤY CHỨNG NHẬN]"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "",
+      "Cột 2": "[THỦ TRƯỞNGCƠ QUAN CẤP GIẤY CHỨNG NHẬN]"
+    }
+  ],
   "footnotes": []
 }

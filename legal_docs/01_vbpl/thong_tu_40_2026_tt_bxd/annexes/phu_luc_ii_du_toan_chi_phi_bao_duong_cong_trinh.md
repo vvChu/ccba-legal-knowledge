@@ -38,8 +38,11 @@ BẢNG 2.1. TỔNG HỢP DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH
 | 3 | Chi phí dự phòng (nếu có) |  |  |  |  |
 |  | TỔNG CỘNG (1+2+3) |  |  |  | GBD |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+NGƯỜI LẬP
+*(Ký, họ tên)*
+
+NGƯỜI CHỦ TRÌ
+*(Ký, họ tên)*
 
 **II. DỰ TOÁN CHI PHÍ THỰC HIỆN BẢO DƯỠNG**
 

@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
   "table_number": "10",
+  "part_id": null,
   "title": "Bảng 10 (PHỤ LỤC III)",
   "title_source": "section_context",
-  "archetype": "FLAT_MATRIX",
-  "rows_count": 17,
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 13,
   "columns_count": 5,
   "headers": [
     "TT",
@@ -13,28 +16,7 @@
     "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)",
     "Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công)"
   ],
-  "records": [
-    {
-      "TT": "TT",
-      "Loại máy và thiết bị": "Loại máy và thiết bị",
-      "Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026": "Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026",
-      "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)": "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)",
-      "Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công)": "Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công)"
-    },
-    {
-      "TT": "TT",
-      "Loại máy và thiết bị": "Loại máy và thiết bị",
-      "Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026": "Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026",
-      "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)": "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)",
-      "Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công)": "Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công)"
-    },
-    {
-      "TT": "TT",
-      "Loại máy và thiết bị": "Loại máy và thiết bị",
-      "Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026": "Nhân công điều khiển máy theo bảng giá ca máy ban hành trước ngày 1/7/2026",
-      "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)": "Đơn giá nhân công theo công bố của địa phương (đồng/ngày công)",
-      "Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công)": "Giá nhân công quy đổi sang Nhóm lái xe (đồng/ngày công)"
-    },
+  "rows": [
     {
       "TT": "TT",
       "Loại máy và thiết bị": "Loại máy và thiết bị",

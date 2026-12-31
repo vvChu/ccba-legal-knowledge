@@ -15,15 +15,15 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "CHỦ TỊCH QUỐC HỘI\nNguyễn Thị Kim Ngân"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 23,
+      "pdf_page_end": 23,
       "referenced_by_clauses": []
     }
   ]

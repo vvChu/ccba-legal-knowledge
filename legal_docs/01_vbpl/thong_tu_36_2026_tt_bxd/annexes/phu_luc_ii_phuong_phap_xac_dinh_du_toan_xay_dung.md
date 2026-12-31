@@ -61,8 +61,11 @@ Công trình:...................................................................
 | 6.2 | Chi phí dự phòng cho yếu tố trượt giá |  |  |  |  |
 |  | TỔNG CỘNG ( 1+2+3+4+5+6) |  |  |  | GXDCT |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 **1. Xác định chi phí xây dựng (GXD)**
 
@@ -125,8 +128,11 @@ Công trình:...................................................................
 | 10 | Chi phí khác có liên quan (nếu có) |  |  |  | GK |
 |  | TỔNG CỘNG<br>(1+2+3+4+5+6+7+8+9+10) |  |  |  | GTB |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 *2.1.1. Chi phí mua sắm thiết bị:*
 
@@ -215,8 +221,11 @@ Công trình:...................................................................
 | ... | Chi phí tư vấn khác có liên quan đến công trình (nếu có) |  |  |  | GTVK |
 |  | TỔNG CỘNG |  |  |  | GTV |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 **5. Xác định chi phí khác (GK)**
 
@@ -256,8 +265,11 @@ Công trình:...................................................................
 | ... | Các loại chi phí khác có liên quan |  |  |  |  |
 |  | TỔNG CỘNG |  |  |  | GK |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 **6. Xác định chi phí dự phòng (GDP)**
 
@@ -417,8 +429,11 @@ Công trình:...................................................................
 | 5.2 | Chi phí dự phòng cho yếu tố trượt giá |  |  |  | GDP2 |
 |  | TỔNG CỘNG ( 1+2+3+4+5) |  |  |  | GGT |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*
 
 **MỤC 3**
 
@@ -470,5 +485,8 @@ Công việc:...................................................................
 | 5 | Chi phí dự phòng | (Ctt + Ck + TL + T) x Tỷ lệ |  | Cdp |
 |  | TỔNG CỘNG | Ctt + Ck + TL + T + Cdp |  | CCVXD |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+**NGƯỜI LẬP
+***(Ký, họ tên)*
+
+**NGƯỜI CHỦ TRÌ
+***(Ký, họ tên)*

@@ -1,12 +1,14 @@
 ---
-title: Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA — Dự toán thu, chi quản lý dự án năm
+title: 'Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA
+  - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA
+  - Mẫu số 03/DT-QLDA - '
 document_number: 79/2026/TT-BTC
 form_number: Mẫu số 03/DT-QLDA
 type: form_template
 document: 79/2026/TT-BTC
 ---
 
-# Mẫu số 03/DT-QLDA — Mẫu số 03/DT-QLDA — Dự toán thu, chi quản lý dự án năm
+# Mẫu số 03/DT-QLDA — Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - Mẫu số 03/DT-QLDA - 
 ## DỰ TOÁN THU, CHI QUẢN LÝ DỰ ÁN NĂM
 
 > [!NOTE]

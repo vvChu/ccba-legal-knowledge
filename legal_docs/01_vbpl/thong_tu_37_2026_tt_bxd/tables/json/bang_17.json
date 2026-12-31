@@ -1,16 +1,25 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_17",
   "table_number": "17",
+  "part_id": null,
   "title": "Bảng 17 (PHỤ LỤC III)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 3,
   "headers": [
-    "Đơn vị khảo sát",
-    "Chuyên gia",
-    "Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng"
+    "Cột 1",
+    "Cột 2",
+    "Cột 3"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "Đơn vị khảo sát",
+      "Cột 2": "Chuyên gia",
+      "Cột 3": "Đại diện cơ quan được phân công thực hiện nhiệm vụ xây dựng"
+    }
+  ],
   "footnotes": []
 }

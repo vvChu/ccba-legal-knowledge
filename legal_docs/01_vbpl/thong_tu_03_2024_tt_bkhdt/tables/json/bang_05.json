@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_05",
+  "table_number": "05",
+  "part_id": null,
+  "title": "Bảng 05 (Phụ lục II)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
+  "headers": [
+    "Cột 1",
+    "Cột 2"
+  ],
+  "rows": [
+    {
+      "Cột 1": "Tên dự án:",
+      "Cột 2": "______________________________"
+    }
+  ],
+  "footnotes": []
+}

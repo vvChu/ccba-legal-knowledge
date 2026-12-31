@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **Văn bản:** Nghị định 339/2026/NĐ-CP về xử phạt vi phạm hành chính trong lĩnh vực xây dựng
-> **Người ký:** Phạm Gia Túc.
+> **Cơ quan ban hành:** Chính phủ (Người ký: Phạm Gia Túc).
 > **Hiệu lực:** 2026-08-26 (`status: active`).
 > **Mỏ neo PDF Công báo Scan (`gazette_scan_pdf`):** [nghi_dinh_339_2026_nd_cp.pdf](./sources/nghi_dinh_339_2026_nd_cp.pdf) *(SHA-256: `24842822059419ff9dc97b08bb35a0a118e89cd72201f4719e07a526011feb0b`)*. 
 

@@ -2912,7 +2912,7 @@ c) Trường hợp pháp luật không có quy định hoặc không có tư v�
 
 
 <a id="dieu-82"></a>
-### Điều 82. Hồ sơ, quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt đối với trường hợp quy định tại các __điểm a, b, c và i khoản 1 Điều 29 của Luật Đấu thầu__
+### Điều 82. Hồ sơ, quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt đối với trường hợp quy định tại các __điểm a, b, c và i khoản 1 Điều 29 của Luật Đấu thầu
 
 <a id="dieu-82-khoan-1"></a>
 **1.** Đối với trường hợp quy định tại điểm a và điểm b khoản 1 Điều 29 của Luật Đấu thầu:
@@ -2951,7 +2951,7 @@ c) Căn cứ đề nghị của Thủ trưởng cơ quan trung ương, Chủ t�
 
 
 <a id="dieu-83"></a>
-### Điều 83. Hồ sơ, quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt đối với trường hợp quy định tại các __điểm d, đ, e, g và h khoản 1 Điều 29 của Luật Đấu thầu__
+### Điều 83. Hồ sơ, quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt đối với trường hợp quy định tại các __điểm d, đ, e, g và h khoản 1 Điều 29 của Luật Đấu thầu
 
 <a id="dieu-83-khoan-1"></a>
 **1.** Thủ trưởng cơ quan trung ương, Ủy ban nhân dân cấp tỉnh xem xét, quyết định áp dụng hình thức lựa chọn nhà thầu trong trường hợp đặc biệt đối với một hoặc một số trường hợp quy định tại các điểm d, đ, e, g và h khoản 1 Điều 29 của Luật Đấu thầu và quy trình lựa chọn tương ứng theo quy định tại các khoản 3,4 và 5 Điều này để áp dụng chung cho các gói thầu thuộc phạm vi quản lý.
@@ -4814,5 +4814,3 @@ d) Nghiên cứu, hướng dẫn về phân nhóm thiết bị y tế theo tiêu
 
 <a id="dieu-135-khoan-4"></a>
 **4.** Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương trong phạm vi chức năng, nhiệm vụ của mình chịu trách nhiệm hướng dẫn và thi hành Nghị định này./.
-
-

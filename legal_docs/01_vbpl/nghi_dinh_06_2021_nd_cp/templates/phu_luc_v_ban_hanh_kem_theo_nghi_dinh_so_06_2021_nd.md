@@ -27,8 +27,9 @@ Số: ……./……
 
 **THÔNG BÁO KHỞI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG**
 
-| Kính gửi: | …………..(2)…………<br>…………..(3)………… |
+| Cột 1 | Cột 2 |
 | --- | --- |
+| Kính gửi: | …………..(2)…………<br>…………..(3)………… |
 
 ……(1)…… báo cáo về việc khởi công xây dựng hạng mục công trình, công trình xây dựng như sau:
 

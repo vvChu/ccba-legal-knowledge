@@ -1765,19 +1765,14 @@ g) Sửa đổi, bổ sung khoản 13 Điều 31 như sau:
 
 “Điều 26. Bộ Công Thương
 
-<a id="dieu-44-khoan-1"></a>
 **1.** Quản lý danh mục hàng hóa nguy hiểm đối với loại 1, loại 2, loại 3, loại 4, loại 5, loại 8, loại 9, các loại xăng dầu, khí đốt và các hóa chất nguy hiểm, các hóa chất độc nguy hiểm còn lại theo quy định tại khoản 1 Điều 4 của Nghị định này.
 
-<a id="dieu-44-khoan-2"></a>
 **2.** Quản lý hoạt động vận chuyển hàng hóa nguy hiểm và tổ chức thực hiện việc cấp Giấy phép vận chuyển hàng hóa nguy hiểm trong phạm vi quản lý theo quy định tại khoản 3 Điều 17 của Nghị định này.
 
-<a id="dieu-44-khoan-3"></a>
 **3.** Chủ trì, phối hợp với Bộ Xây dựng, Bộ Khoa học và Công nghệ và các bộ, ngành có liên quan tham mưu Chính phủ sửa đổi, bổ sung danh mục hàng hóa nguy hiểm loại 1, loại 2, loại 3, loại 4, loại 5, loại 8, loại 9, các loại xăng dầu, khí đốt và các hóa chất nguy hiểm, các hóa chất độc nguy hiểm còn lại theo quy định tại khoản 1 Điều 4 của Nghị định này.
 
-<a id="dieu-44-khoan-4"></a>
 **4.** Quy định loại hàng hóa nguy hiểm thuộc loại 1, loại 2, loại 3, loại 4, loại 5, loại 8, loại 9 khi vận chuyển bắt buộc phải có người áp tải.
 
-<a id="dieu-44-khoan-5"></a>
 **5.** Chủ trì, phối hợp với các bộ, ngành có liên quan trong công tác quản lý, thanh tra, kiểm tra và xử lý vi phạm đối với hoạt động vận chuyển hàng hóa nguy hiểm theo thẩm quyền. Thanh tra, kiểm tra và xử lý vi phạm đối với hoạt động huấn luyện an toàn hàng hóa nguy hiểm theo thẩm quyền.”.
 
 <a id="dieu-44-khoan-5"></a>

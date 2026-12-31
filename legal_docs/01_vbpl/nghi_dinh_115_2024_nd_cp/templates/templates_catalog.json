@@ -11,8 +11,8 @@
       "appendix_id": null,
       "rel_path": "templates/phu_luc_02_bang_theo_doi_tien_do.md",
       "sha256": "f31813eefa79904dca01287f788c48333c940012c6b53d02307aff56547a43e9",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 121,
+      "pdf_page_end": 121,
       "referenced_by_clauses": []
     },
     {
@@ -21,9 +21,9 @@
       "title": "okf_version: \"2.4\" type: atomic_form_template",
       "appendix_id": null,
       "rel_path": "templates/phu_luc_03_hop_dong_du_an.md",
-      "sha256": "a0faacc1641858da9baec7971b019787a5bf40353238b3a03a3dc92af6cbb553",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "sha256": "a8b2edb930b0b38e4d9b2c46e7bbcf77ece3454874c854bb26cfd7c6ef07bc27",
+      "pdf_page_start": 122,
+      "pdf_page_end": 128,
       "referenced_by_clauses": []
     }
   ]

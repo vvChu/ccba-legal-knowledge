@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_5_3",
   "table_number": "5.3",
+  "part_id": null,
   "title": "Bảng 5.3: CHỈ SỐ GIÁ VẬT LIỆU, NHÂN CÔNG, MÁY THI CÔNG THÁNG/QUÝ..... NĂM....TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ...",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 21,
+  "unit": null,
+  "rows_count": 20,
   "columns_count": 8,
   "headers": [
     "STT",
@@ -16,7 +19,7 @@
     "So với năm gốc 202..... Vùng/Khu vực (các phường/xã còn lại...,. ) — Nhân công",
     "So với năm gốc 202..... Vùng/Khu vực (các phường/xã còn lại...,. ) — Máy TC"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "I",
       "Loại công trình": "Công trình dân dụng",

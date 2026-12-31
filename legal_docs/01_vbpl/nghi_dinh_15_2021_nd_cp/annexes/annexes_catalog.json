@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_15_2021_nd_cp",
+  "total_annexes": 5,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_vi_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua",
+      "code": "Phụ lục VI",
+      "title": "LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_vi_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md",
+      "sha256": "7f4a144394d57fda5239b48812e96aca6d6562553e2004ef75ecd182a403d15b",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-62-khoan-1",
+        "phu-luc-vi"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_vii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua",
+      "code": "Phụ lục VII",
+      "title": "LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_vii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md",
+      "sha256": "fe0fc4e87e4387d318c138cb057d2343c0be974febbd9cb065d02a489b13d843",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-83-khoan-2",
+        "phu-luc-vii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_viii_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat",
+      "code": "Phụ lục VIII",
+      "title": "KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG, CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_viii_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat.md",
+      "sha256": "33ebf945387d5719958b492beeea315d4c64711ff1e9490117a437a5307fcb6b",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-62-khoan-7",
+        "dieu-83-khoan-7",
+        "phu-luc-viii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ix_phan_loai_du_an_dau_tu_xay_dung_theo_cong",
+      "code": "Phụ lục IX",
+      "title": "PHÂN LOẠI DỰ ÁN ĐẦU TƯ XÂY DỰNG THEO CÔNG NĂNG PHỤC VỤ VÀ TÍNH CHẤT CHUYÊN NGÀNH CỦA CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ix_phan_loai_du_an_dau_tu_xay_dung_theo_cong.md",
+      "sha256": "7101e271cfb96790d69e07612f2f61eb6a4c95d5009d9f085484273b69345630",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-111-khoan-1",
+        "dieu-21-khoan-3",
+        "dieu-5-khoan-1",
+        "phu-luc-ix"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_x_danh_muc_cong_trinh_anh_huong_lon_den_an",
+      "code": "Phụ lục X",
+      "title": "DANH MỤC CÔNG TRÌNH ẢNH HƯỞNG LỚN ĐẾN AN TOÀN, LỢI ÍCH CỘNG ĐỒNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_x_danh_muc_cong_trinh_anh_huong_lon_den_an.md",
+      "sha256": "fd7637b55c31aaff63db5b7fbfb374126d70d56226f346bb30937c80f7825615",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-2",
+        "phu-luc-x"
+      ]
+    }
+  ]
+}

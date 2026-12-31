@@ -39,8 +39,11 @@ Bảng 3.1. TỔNG HỢP DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH
 | 3 | Chi phí dự phòng (nếu có) |  |  |  |  |
 |  | TỔNG CỘNG (1+2+3) |  |  |  | GSC |
 
-| NGƯỜI LẬP<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
-| --- | --- |
+NGƯỜI LẬP
+*(Ký, họ tên)*
+
+NGƯỜI CHỦ TRÌ
+*(Ký, họ tên)*
 
 **II. DỰ TOÁN CHI PHÍ THỰC HIỆN SỬA CHỮA CÔNG TRÌNH**
 

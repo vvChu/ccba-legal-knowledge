@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_25",
   "table_number": "25",
+  "part_id": null,
   "title": "Bảng 25 (CHƯƠNG II: MÁY VÀ THIẾT BỊ CHUYÊN DÙNG KHẢO SÁT, THÍ NGHIỆM)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 277,
+  "unit": null,
+  "rows_count": 276,
   "columns_count": 7,
   "headers": [
     "Mã hiệu",
@@ -15,7 +18,7 @@
     "Định mức (%) — Chi phí khác",
     "Nguyên giá tham khảo (1000 VND)"
   ],
-  "records": [
+  "rows": [
     {
       "Mã hiệu": "1",
       "Loại máy và thiết bị": "2",

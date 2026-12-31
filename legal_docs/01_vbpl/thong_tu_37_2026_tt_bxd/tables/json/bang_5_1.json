@@ -1,18 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_5_1",
   "table_number": "5.1",
+  "part_id": null,
   "title": "Bảng 5.1: CHỈ SỐ GIÁ XÂY DỰNG CÔNG TRÌNH THÁNG/QUÝ..... NĂM TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ...",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 21,
-  "columns_count": 4,
+  "unit": null,
+  "rows_count": 20,
+  "columns_count": 3,
   "headers": [
     "STT",
     "Loại công trình",
-    "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)",
     "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "I",
       "Loại công trình": "Công trình dân dụng",

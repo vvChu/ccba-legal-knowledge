@@ -126,8 +126,9 @@ Hồ sơ tổng mức đầu tư xây dựng dự án (*tên dự án*) đủ đ
 
 ***7.2. Kiến nghị (nếu có)***
 
-| NGƯỜI THẨM TRA<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
+| Cột 1 | Cột 2 |
 | --- | --- |
+| NGƯỜI THẨM TRA<br>(Ký, họ tên) | NGƯỜI CHỦ TRÌ<br>(Ký, họ tên) |
 
 **
 Nơi nhận:*****

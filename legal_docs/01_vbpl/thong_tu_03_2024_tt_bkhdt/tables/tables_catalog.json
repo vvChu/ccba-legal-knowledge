@@ -2,7 +2,7 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_03_2024_tt_bkhdt",
-  "total_tables": 19,
+  "total_tables": 16,
   "tables": [
     {
       "table_id": "bang_01",
@@ -15,15 +15,15 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "Đại diện của Bên mời quan tâm\n[ghi tên, chức danh, ký tên và đóng dấu]"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 5,
+      "pdf_page_end": 6,
       "referenced_by_clauses": []
     },
     {
@@ -34,7 +34,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 02 (Phụ lục này bao gồm:)",
       "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 2,
       "headers": [
         "Tên dự án:",
@@ -44,8 +44,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
       "referenced_by_clauses": []
     },
     {
@@ -54,42 +54,20 @@
       "table_number": "03",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 03 (Phụ lục này bao gồm:)",
+      "title": "Bảng 03 (PHẦN 2. YÊU CẦU THỰC HIỆN DỰ ÁN)",
       "title_source": "section_context",
-      "rows_count": 1,
-      "columns_count": 2,
-      "headers": [
-        "Tư vấn lập hồ sơ mời quan tâm (nếu có)\n[ghi tên, ký tên, đóng dấu (nếu có)]",
-        "Bên mời quan tâm\n[ghi tên, ký tên, đóng dấu (nếu có)]"
-      ],
-      "csv_path": "tables/csv/bang_03.csv",
-      "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_04",
-      "file_stem": "bang_04",
-      "table_number": "04",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 04 (PHẦN 2. YÊU CẦU THỰC HIỆN DỰ ÁN)",
-      "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 2,
       "headers": [
         "CDNĐT",
         "Chỉ dẫn nhà đầu tư"
       ],
-      "csv_path": "tables/csv/bang_04.csv",
-      "json_path": "tables/json/bang_04.json",
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 9,
+      "pdf_page_end": 12,
       "referenced_by_clauses": []
     },
     {
@@ -100,7 +78,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng số 01 — YÊU CẦU SƠ BỘ VỀ NĂNG LỰC, KINH NGHIỆM",
       "title_source": "caption",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 3,
       "headers": [
         "TT",
@@ -113,8 +91,30 @@
       "footnotes": [
         "Ghi chú:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 26,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_05",
+      "file_stem": "bang_05",
+      "table_number": "05",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 05 (Phụ lục II)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Cột 1",
+        "Cột 2"
+      ],
+      "csv_path": "tables/csv/bang_05.csv",
+      "json_path": "tables/json/bang_05.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": []
     },
     {
@@ -122,21 +122,21 @@
       "file_stem": "bang_06",
       "table_number": "06",
       "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 06 (Phụ lục II)",
-      "title_source": "section_context",
-      "rows_count": 1,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 06 — [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thô",
+      "title_source": "banner_row",
+      "rows_count": 3,
       "columns_count": 2,
       "headers": [
-        "Tên dự án:",
-        "______________________________"
+        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:",
+        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________"
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 10,
+      "pdf_page_end": 12,
       "referenced_by_clauses": []
     },
     {
@@ -144,21 +144,21 @@
       "file_stem": "bang_07",
       "table_number": "07",
       "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 07 — [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thô",
-      "title_source": "banner_row",
-      "rows_count": 4,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 07 (Phần này gồm các nội dung của dự thảo hợp đồng và biểu mẫu mà sau khi được hoàn chỉnh sẽ trở thành một bộ phận cấu thành)",
+      "title_source": "section_context",
+      "rows_count": 6,
       "columns_count": 2,
       "headers": [
-        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:",
-        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________"
+        "BDL",
+        "Bảng dữ liệu"
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 54,
+      "pdf_page_end": 57,
       "referenced_by_clauses": []
     },
     {
@@ -167,20 +167,20 @@
       "table_number": "08",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 08 (Phụ lục II)",
+      "title": "Bảng 08 (CHƯƠNG I. CHỈ DẪN NHÀ ĐẦU TƯ)",
       "title_source": "section_context",
-      "rows_count": 1,
+      "rows_count": 41,
       "columns_count": 2,
       "headers": [
-        "Tư vấn lập hồ sơ mời thầu (nếu có)\n[ghi tên, ký tên, đóng dấu (nếu có)]",
-        "Bên mời thầu\n[ghi tên, ký tên, đóng dấu]"
+        "Mục",
+        "Nội dung quy định"
       ],
       "csv_path": "tables/csv/bang_08.csv",
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 55,
+      "pdf_page_end": 64,
       "referenced_by_clauses": []
     },
     {
@@ -189,64 +189,20 @@
       "table_number": "09",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 09 (Phần này gồm các nội dung của dự thảo hợp đồng và biểu mẫu mà sau khi được hoàn chỉnh sẽ trở thành một bộ phận cấu thành)",
+      "title": "Bảng 09 (CHƯƠNG II. BẢNG DỮ LIỆU)",
       "title_source": "section_context",
-      "rows_count": 7,
-      "columns_count": 2,
-      "headers": [
-        "BDL",
-        "Bảng dữ liệu"
-      ],
-      "csv_path": "tables/csv/bang_09.csv",
-      "json_path": "tables/json/bang_09.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_10",
-      "file_stem": "bang_10",
-      "table_number": "10",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 10 (CHƯƠNG I. CHỈ DẪN NHÀ ĐẦU TƯ)",
-      "title_source": "section_context",
-      "rows_count": 41,
-      "columns_count": 2,
-      "headers": [
-        "1. Nội dung lựa chọn nhà đầu tư",
-        "1.1. Bên mời thầu với tên và địa chỉ quy định tại BDL mời nhà đầu tư quan tâm nộp HSDT đối với dự án được mô tả trong Phần 2 - Yêu cầu thực hiện dự án. 1.2. Tổng vốn đầu tư dự án được quy định tại BDL. 1.3. Yêu cầu về vốn chủ sở hữu và vốn vay của nhà đầu tư được quy định tại BDL. 1.4. Các thông tin cơ bản về dự án được quy định tại BDL."
-      ],
-      "csv_path": "tables/csv/bang_10.csv",
-      "json_path": "tables/json/bang_10.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_11",
-      "file_stem": "bang_11",
-      "table_number": "11",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 11 (CHƯƠNG II. BẢNG DỮ LIỆU)",
-      "title_source": "section_context",
-      "rows_count": 35,
+      "rows_count": 34,
       "columns_count": 2,
       "headers": [
         "CDNĐT 1.1",
         "Tên và địa chỉ của bên mời thầu: - Tên bên mời thầu:___ [ghi tên bên mời thầu] - Đại diện:___ [ghi tên đầy đủ của người đại diện] - Số nhà/số tầng/số phòng:__ [ghi số nhà, số tầng, số phòng (nếu có)] - Tên đường, phố:___ [ghi tên đường phố] - Thành phố:___ [ghi tên thành phố hoặc thị trấn] - Số điện thoại:___ [ghi số điện thoại, gồm mã nước và mã thành phố] - Số fax:___ [ghi số fax, gồm mã nước và mã thành phố] - Địa chỉ e-mail:___ [ghi địa chỉ email (nếu có)]"
       ],
-      "csv_path": "tables/csv/bang_11.csv",
-      "json_path": "tables/json/bang_11.json",
+      "csv_path": "tables/csv/bang_09.csv",
+      "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 83,
+      "pdf_page_end": 90,
       "referenced_by_clauses": []
     },
     {
@@ -257,7 +213,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng số 01 — TIÊU CHUẨN ĐÁNH GIÁ VỀ NĂNG LỰC, KINH NGHIỆM",
       "title_source": "caption",
-      "rows_count": 12,
+      "rows_count": 11,
       "columns_count": 7,
       "headers": [
         "TT",
@@ -274,8 +230,52 @@
       "footnotes": [
         "Ghi chú:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 100,
+      "pdf_page_end": 104,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_11",
+      "file_stem": "bang_11",
+      "table_number": "11",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 11 (Phụ lục III)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Cột 1",
+        "Cột 2"
+      ],
+      "csv_path": "tables/csv/bang_11.csv",
+      "json_path": "tables/json/bang_11.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_12",
+      "file_stem": "bang_12",
+      "table_number": "12",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 12 — [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thô",
+      "title_source": "banner_row",
+      "rows_count": 3,
+      "columns_count": 2,
+      "headers": [
+        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:",
+        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________"
+      ],
+      "csv_path": "tables/csv/bang_12.csv",
+      "json_path": "tables/json/bang_12.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 12,
       "referenced_by_clauses": []
     },
     {
@@ -284,20 +284,20 @@
       "table_number": "13",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 13 (Phụ lục III)",
+      "title": "Bảng 13 (Phần này gồm các nội dung của dự thảo hợp đồng và biểu mẫu mà sau khi được hoàn chỉnh sẽ trở thành một bộ phận cấu thành)",
       "title_source": "section_context",
-      "rows_count": 1,
+      "rows_count": 8,
       "columns_count": 2,
       "headers": [
-        "Tên dự án:",
-        "______________________________"
+        "BDL",
+        "Bảng dữ liệu"
       ],
       "csv_path": "tables/csv/bang_13.csv",
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 159,
+      "pdf_page_end": 161,
       "referenced_by_clauses": []
     },
     {
@@ -305,21 +305,21 @@
       "file_stem": "bang_14",
       "table_number": "14",
       "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 14 — [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thô",
-      "title_source": "banner_row",
-      "rows_count": 4,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 14 (CHƯƠNG I. CHỈ DẪN NHÀ ĐẦU TƯ)",
+      "title_source": "section_context",
+      "rows_count": 43,
       "columns_count": 2,
       "headers": [
-        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:",
-        "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________"
+        "Mục",
+        "Nội dung quy định"
       ],
       "csv_path": "tables/csv/bang_14.csv",
       "json_path": "tables/json/bang_14.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 55,
+      "pdf_page_end": 64,
       "referenced_by_clauses": []
     },
     {
@@ -328,86 +328,20 @@
       "table_number": "15",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 15 (Phụ lục III)",
+      "title": "Bảng 15 (CHƯƠNG II. BẢNG DỮ LIỆU)",
       "title_source": "section_context",
-      "rows_count": 1,
-      "columns_count": 2,
-      "headers": [
-        "Tư vấn lập hồ sơ mời thầu (nếu có)\n[ghi tên, ký tên, đóng dấu (nếu có)]",
-        "Bên mời thầu\n[ghi tên, ký tên, đóng dấu]"
-      ],
-      "csv_path": "tables/csv/bang_15.csv",
-      "json_path": "tables/json/bang_15.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_16",
-      "file_stem": "bang_16",
-      "table_number": "16",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 16 (Phần này gồm các nội dung của dự thảo hợp đồng và biểu mẫu mà sau khi được hoàn chỉnh sẽ trở thành một bộ phận cấu thành)",
-      "title_source": "section_context",
-      "rows_count": 9,
-      "columns_count": 2,
-      "headers": [
-        "BDL",
-        "Bảng dữ liệu"
-      ],
-      "csv_path": "tables/csv/bang_16.csv",
-      "json_path": "tables/json/bang_16.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_17",
-      "file_stem": "bang_17",
-      "table_number": "17",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 17 (CHƯƠNG I. CHỈ DẪN NHÀ ĐẦU TƯ)",
-      "title_source": "section_context",
-      "rows_count": 43,
-      "columns_count": 2,
-      "headers": [
-        "1. Nội dung lựa chọn nhà đầu tư",
-        "1.1. Bên mời thầu với tên và địa chỉ quy định tại BDL mời nhà đầu tư quan tâm nộp HSDT đối với dự án được mô tả trong Phần 2 - Yêu cầu thực hiện dự án. 1.2. Tổng vốn đầu tư dự án được quy định tại BDL. 1.3. Yêu cầu về vốn chủ sở hữu và vốn vay của nhà đầu tư được quy định tại BDL. 1.4. Các thông tin cơ bản về dự án được quy định tại BDL."
-      ],
-      "csv_path": "tables/csv/bang_17.csv",
-      "json_path": "tables/json/bang_17.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_18",
-      "file_stem": "bang_18",
-      "table_number": "18",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 18 (CHƯƠNG II. BẢNG DỮ LIỆU)",
-      "title_source": "section_context",
-      "rows_count": 35,
+      "rows_count": 34,
       "columns_count": 2,
       "headers": [
         "CDNĐT 1.1",
         "Tên và địa chỉ của bên mời thầu: - Tên bên mời thầu:___ [ghi tên bên mời thầu]; - Đại diện:___ [ghi tên đầy đủ của người đại diện]; - Số nhà/số tầng/số phòng:__ [ghi số nhà, số tầng, số phòng (nếu có)]; - Tên đường, phố:___ [ghi tên đường phố]; - Thành phố:___ [ghi tên thành phố hoặc thị trấn]; - Mã bưu điện:___ [ghi mã bưu điện (nếu có)]; - Số điện thoại:___ [ghi số điện thoại, gồm mã nước và mã thành phố]; - Số fax:___ [ghi số fax, gồm mã nước và mã thành phố]; - Địa chỉ e-mail:___ [ghi địa chỉ email (nếu có)]."
       ],
-      "csv_path": "tables/csv/bang_18.csv",
-      "json_path": "tables/json/bang_18.json",
+      "csv_path": "tables/csv/bang_15.csv",
+      "json_path": "tables/json/bang_15.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 83,
+      "pdf_page_end": 90,
       "referenced_by_clauses": []
     },
     {
@@ -418,7 +352,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng số 01 — TIÊU CHUẨN ĐÁNH GIÁ VỀ NĂNG LỰC, KINH NGHIỆM",
       "title_source": "caption",
-      "rows_count": 12,
+      "rows_count": 11,
       "columns_count": 7,
       "headers": [
         "TT",
@@ -435,8 +369,8 @@
       "footnotes": [
         "Ghi chú:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 100,
+      "pdf_page_end": 104,
       "referenced_by_clauses": []
     }
   ]

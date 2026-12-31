@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_36_2026_tt_bxd",
+  "total_annexes": 6,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_phuong_phap_xac_dinh_so_bo_tong_muc_dau_tu",
+      "code": "Phụ lục I",
+      "title": "PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_phuong_phap_xac_dinh_so_bo_tong_muc_dau_tu.md",
+      "sha256": "a6be754c1804eb35b3ceaee8946735da63d449fd75ab3d86c564fc729e79d289",
+      "clauses_count": 1,
+      "pdf_page_start": 16,
+      "pdf_page_end": 30,
+      "referenced_by_clauses": [
+        "dieu-3",
+        "dieu-4-khoan-7",
+        "dieu-9-khoan-1",
+        "phu-luc-i",
+        "phu-luc-ii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_phuong_phap_xac_dinh_du_toan_xay_dung",
+      "code": "Phụ lục II",
+      "title": "PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_phuong_phap_xac_dinh_du_toan_xay_dung.md",
+      "sha256": "b34819b6656ffdee8948c4a6325cc3a3133a75e53a3a2bebc88045debe7d6d56",
+      "clauses_count": 1,
+      "pdf_page_start": 30,
+      "pdf_page_end": 45,
+      "referenced_by_clauses": [
+        "dieu-6-khoan-1",
+        "dieu-6-khoan-3",
+        "dieu-6-khoan-4",
+        "dieu-7-khoan-2",
+        "dieu-7-khoan-3",
+        "dieu-8-khoan-1",
+        "dieu-9-khoan-3",
+        "phu-luc-i",
+        "phu-luc-ii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_phuong_phap_xac_dinh_chi_phi_xay_dung",
+      "code": "Phụ lục III",
+      "title": "PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_phuong_phap_xac_dinh_chi_phi_xay_dung.md",
+      "sha256": "cf1d6c05f864048d709b1cc55efc3147cc8684ee33f1e65cc4d0fdda1767f27a",
+      "clauses_count": 1,
+      "pdf_page_start": 45,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "dieu-16-khoan-2",
+        "dieu-6-khoan-2",
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iv_phuong_phap_xac_dinh_gia_cong_tac_xay_dung",
+      "code": "Phụ lục IV",
+      "title": "PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CÔNG TÁC XÂY DỰNG VÀ GIÁ NHÓM CÔNG TÁC XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_cong_tac_xay_dung.md",
+      "sha256": "0ba1a7ecb7ec35d64e44c2884fd8c7d508a25c5e72375c9ec708a082cffc42d0",
+      "clauses_count": 1,
+      "pdf_page_start": 57,
+      "pdf_page_end": 64,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-3",
+        "phu-luc-i",
+        "phu-luc-iv",
+        "phu-luc-v"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_v_phuong_phap_xac_dinh_du_toan_chi_phi_khao",
+      "code": "Phụ lục V",
+      "title": "PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_v_phuong_phap_xac_dinh_du_toan_chi_phi_khao.md",
+      "sha256": "1f6e69b8e64cbdd2ff2721c3d7a700280474417896c43216675cceb2c7b2f0ca",
+      "clauses_count": 1,
+      "pdf_page_start": 64,
+      "pdf_page_end": 69,
+      "referenced_by_clauses": [
+        "dieu-14-khoan-1",
+        "dieu-16-khoan-2",
+        "phu-luc-ii",
+        "phu-luc-v"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_vi_phuong_phap_xac_dinh_du_toan_chi_phi_tu_van",
+      "code": "Phụ lục VI",
+      "title": "PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ TƯ VẤN",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_vi_phuong_phap_xac_dinh_du_toan_chi_phi_tu_van.md",
+      "sha256": "4dd539d3f0f7a4ba5ae6b530b06f875d08ffd4baaf99ff91af9de4bab110cedb",
+      "clauses_count": 1,
+      "pdf_page_start": 69,
+      "pdf_page_end": 93,
+      "referenced_by_clauses": [
+        "dieu-14-khoan-1",
+        "dieu-14-khoan-2",
+        "phu-luc-ii",
+        "phu-luc-vi"
+      ]
+    }
+  ]
+}

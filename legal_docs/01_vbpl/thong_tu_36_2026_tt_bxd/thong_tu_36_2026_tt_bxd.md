@@ -381,5 +381,7 @@ c) Việc quản lý, sử dụng chi phí dự phòng;
 - 📄 **[Phụ lục VIII - Mẫu số 01: Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng](./templates/phu_luc_viii/mau_01_bao_cao_ket_qua_tham_tra_tong_muc_dau_tu.md)**
 - 📄 **[Phụ lục VIII - Mẫu số 02: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng](./templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md)**
 - 📄 **[Phụ lục VIII - Mẫu số 03: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định](./templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md)**
+- 📄 **[Phụ lục VIII - Mẫu số 04: Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo ](./templates/phu_luc_viii/mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu.md)**
 - 📄 **[Phụ lục VIII - Mẫu số 05: Báo cáo kết quả thẩm tra dự toán xây dựng công trình](./templates/phu_luc_viii/mau_05_bao_cao_ket_qua_tham_tra_du_toan_xay_dung.md)**
+- 📄 **[Phụ lục VIII - Mẫu số 06: Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc hạng mục sử dụn](./templates/phu_luc_viii/mau_06_thong_bao_ket_qua_tham_dinh_du_toan_xay.md)**
 - 📄 **[Phụ lục VIII - Mẫu số 07: Báo cáo kết quả thẩm định dự toán xây dựng công trình](./templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_xay_dung.md)**

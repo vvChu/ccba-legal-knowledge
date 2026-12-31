@@ -113,5 +113,6 @@ CẤP GIẤY PHÉP XÂY DỰNG
 
 2. Thời gian có hiệu lực của giấy phép:................................................................
 
-|  | ........, ngày........ tháng.......... năm..........<br>THỦ TRƯỞNG CƠ QUAN<br>CẤP GIẤY PHÉP XÂY DỰNG<br>(Ký tên, đóng dấu) |
+| Cột 1 | Cột 2 |
 | --- | --- |
+|  | ........, ngày........ tháng.......... năm..........<br>THỦ TRƯỞNG CƠ QUAN<br>CẤP GIẤY PHÉP XÂY DỰNG<br>(Ký tên, đóng dấu) |

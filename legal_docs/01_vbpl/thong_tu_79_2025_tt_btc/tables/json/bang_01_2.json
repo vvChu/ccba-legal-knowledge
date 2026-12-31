@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_2",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng số 1 (Phần kinh phí không dùng để mua sắm;)",
   "title_source": "section_context",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 5,
+  "unit": null,
+  "rows_count": 4,
   "columns_count": 5,
   "headers": [
     "STT",
@@ -13,7 +16,7 @@
     "Giá trị(4)",
     "Văn bản phê duyệt(5)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Nội dung công việc hoặc tên gói thầu(2)": "",

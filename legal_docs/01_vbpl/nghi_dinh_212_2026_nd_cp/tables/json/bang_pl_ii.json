@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_pl_ii",
   "table_number": "pl_ii",
+  "part_id": null,
   "title": "Phụ lục II — LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 24,
+  "unit": null,
+  "rows_count": 23,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,7 +17,7 @@
     "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II",
     "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Lĩnh vực cấp chứng chỉ hành nghề — Lĩnh vực cấp": "Lĩnh vực khảo sát xây dựng",

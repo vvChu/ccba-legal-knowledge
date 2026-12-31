@@ -378,15 +378,13 @@ Chuyển đổi giá trị của chỉ số giá xây dựng theo loại công t
 
 1. Chuyển đổi giá trị chỉ số giá xây dựng kỳ công bố theo giá năm gốc cũ về giá năm gốc mới:
 
-| Giá trị chỉ số giá kỳ công bố theo năm gốc mới | = | Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc cũ | x | Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc mới |
+| Giá trị chỉ số giá kỳ công bố theo năm gốc mới | = | Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc cũ | x | Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc mới — Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc cũ |
 | --- | --- | --- | --- | --- |
-| Giá trị chỉ số giá kỳ công bố theo năm gốc mới | = | Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc cũ | x | Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc cũ |
 
 2. Chuyển đổi giá trị chỉ số giá xây dựng kỳ công bố theo giá năm gốc mới về giá năm gốc cũ:
 
-| Giá trị chỉ số giá kỳ công bố theo năm gốc cũ | = | Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc mới | x | Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc cũ |
+| Giá trị chỉ số giá kỳ công bố theo năm gốc cũ | = | Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc mới | x | Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc cũ — Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc mới” |
 | --- | --- | --- | --- | --- |
-| Giá trị chỉ số giá kỳ công bố theo năm gốc cũ | = | Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc mới | x | Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc mới” |
 
 **IV. DANH MỤC LOẠI CÔNG TRÌNH CÔNG BỐ CHỈ SỐ GIÁ XÂY DỰNG**
 

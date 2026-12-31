@@ -33,8 +33,9 @@ Người được ủy quyền nêu trên chỉ thực hiện các công việc 
 
 Giấy ủy quyền có hiệu lực kể từ ngày____ đến ngày____(1). Giấy ủy quyền này được lập thành____ bản có giá trị pháp lý như nhau. Người ủy quyền giữ____ bản. Người được ủy quyền giữ____ bản. Đính kèm theo bản gốc của hồ sơ đề xuất về kỹ thuật một (01) bản gốc.
 
-| Người được ủy quyền<br>[Ghi tên, chức danh, ký tên và đóng dấu (nếu có)(2)] | Người ủy quyền<br>[Ghi tên người đại diện theo pháp luật của nhà đầu tư, chức danh, ký tên và đóng dấu (nếu có)(3)] |
+| Cột 1 | Cột 2 |
 | --- | --- |
+| Người được ủy quyền<br>[Ghi tên, chức danh, ký tên và đóng dấu (nếu có)(2)] | Người ủy quyền<br>[Ghi tên người đại diện theo pháp luật của nhà đầu tư, chức danh, ký tên và đóng dấu (nếu có)(3)] |
 
 ***Ghi chú:***
 

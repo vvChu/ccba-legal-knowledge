@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_11",
   "table_number": "11",
+  "part_id": null,
   "title": "Bảng 11 (Điều 2: Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi tiết các tên)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 29,
+  "unit": null,
+  "rows_count": 28,
   "columns_count": 11,
   "headers": [
     "Số TT",
@@ -19,7 +22,7 @@
     "Đề nghị quyết toán — Dự án được giao quản lý",
     "Đề nghị quyết toán — Nguồn thu hợp pháp khác của đơn vị"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Nội dung": "2",

@@ -1,12 +1,14 @@
 ---
-title: Mẫu số 02/QTDA - Mẫu số 02/QTDA — Danh mục văn bản
+title: 'Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số
+  02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu
+  số 02/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 02/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 02/QTDA — Mẫu số 02/QTDA — Danh mục văn bản
+# Mẫu số 02/QTDA — Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 
 ## DANH MỤC VĂN BẢN
 
 > [!NOTE]

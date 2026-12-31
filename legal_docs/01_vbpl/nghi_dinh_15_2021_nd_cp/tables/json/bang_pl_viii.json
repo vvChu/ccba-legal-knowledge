@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_pl_viii",
   "table_number": "pl_viii",
+  "part_id": null,
   "title": "Phụ lục VIII — KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG, CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 36,
+  "unit": null,
+  "rows_count": 35,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,181 +17,286 @@
     "Nơi cấp",
     "Ký hiệu"
   ],
-  "records": [
+  "rows": [
     {
-      "STT": "Đối với chứng chỉ do cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp",
+      "STT": "I",
       "Nơi cấp": "Đối với chứng chỉ do cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp",
-      "Ký hiệu": "Đối với chứng chỉ do cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp"
+      "Ký hiệu": "Đối với chứng chỉ do cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp",
+      "STT_2": "Đối với chứng chỉ do cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp",
+      "Nơi cấp_2": "Đối với chứng chỉ do cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp",
+      "Ký hiệu_2": "Đối với chứng chỉ do cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp"
     },
     {
-      "STT": "",
-      "Nơi cấp": "",
-      "Ký hiệu": ""
+      "STT": "1",
+      "Nơi cấp": "Cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng",
+      "Ký hiệu": "BXD",
+      "STT_2": "",
+      "Nơi cấp_2": "",
+      "Ký hiệu_2": ""
     },
     {
-      "STT": "Đối với chứng chỉ hạng II, hạng III do Sở Xây dựng và tổ chức xã hội - nghề nghiệp được công nhận cấp",
+      "STT": "II",
       "Nơi cấp": "Đối với chứng chỉ hạng II, hạng III do Sở Xây dựng và tổ chức xã hội - nghề nghiệp được công nhận cấp",
-      "Ký hiệu": "Đối với chứng chỉ hạng II, hạng III do Sở Xây dựng và tổ chức xã hội - nghề nghiệp được công nhận cấp"
+      "Ký hiệu": "Đối với chứng chỉ hạng II, hạng III do Sở Xây dựng và tổ chức xã hội - nghề nghiệp được công nhận cấp",
+      "STT_2": "Đối với chứng chỉ hạng II, hạng III do Sở Xây dựng và tổ chức xã hội - nghề nghiệp được công nhận cấp",
+      "Nơi cấp_2": "Đối với chứng chỉ hạng II, hạng III do Sở Xây dựng và tổ chức xã hội - nghề nghiệp được công nhận cấp",
+      "Ký hiệu_2": "Đối với chứng chỉ hạng II, hạng III do Sở Xây dựng và tổ chức xã hội - nghề nghiệp được công nhận cấp"
     },
     {
-      "STT": "33",
-      "Nơi cấp": "Kon Tum",
-      "Ký hiệu": "KOT"
+      "STT": "1",
+      "Nơi cấp": "An Giang",
+      "Ký hiệu": "ANG",
+      "STT_2": "33",
+      "Nơi cấp_2": "Kon Tum",
+      "Ký hiệu_2": "KOT"
     },
     {
-      "STT": "34",
-      "Nơi cấp": "Lai Châu",
-      "Ký hiệu": "LAC"
+      "STT": "2",
+      "Nơi cấp": "Bà Rịa - Vũng Tàu",
+      "Ký hiệu": "BRV",
+      "STT_2": "34",
+      "Nơi cấp_2": "Lai Châu",
+      "Ký hiệu_2": "LAC"
     },
     {
-      "STT": "35",
-      "Nơi cấp": "Lâm Đồng",
-      "Ký hiệu": "LAD"
+      "STT": "3",
+      "Nơi cấp": "Bắc Giang",
+      "Ký hiệu": "BAG",
+      "STT_2": "35",
+      "Nơi cấp_2": "Lâm Đồng",
+      "Ký hiệu_2": "LAD"
     },
     {
-      "STT": "36",
-      "Nơi cấp": "Lạng Sơn",
-      "Ký hiệu": "LAS"
+      "STT": "4",
+      "Nơi cấp": "Bắc Kạn",
+      "Ký hiệu": "BAK",
+      "STT_2": "36",
+      "Nơi cấp_2": "Lạng Sơn",
+      "Ký hiệu_2": "LAS"
     },
     {
-      "STT": "37",
-      "Nơi cấp": "Lào Cai",
-      "Ký hiệu": "LCA"
+      "STT": "5",
+      "Nơi cấp": "Bạc Liêu",
+      "Ký hiệu": "BAL",
+      "STT_2": "37",
+      "Nơi cấp_2": "Lào Cai",
+      "Ký hiệu_2": "LCA"
     },
     {
-      "STT": "38",
-      "Nơi cấp": "Long An",
-      "Ký hiệu": "LOA"
+      "STT": "6",
+      "Nơi cấp": "Bắc Ninh",
+      "Ký hiệu": "BAN",
+      "STT_2": "38",
+      "Nơi cấp_2": "Long An",
+      "Ký hiệu_2": "LOA"
     },
     {
-      "STT": "39",
-      "Nơi cấp": "Nam Định",
-      "Ký hiệu": "NAD"
+      "STT": "7",
+      "Nơi cấp": "Bến Tre",
+      "Ký hiệu": "BET",
+      "STT_2": "39",
+      "Nơi cấp_2": "Nam Định",
+      "Ký hiệu_2": "NAD"
     },
     {
-      "STT": "40",
-      "Nơi cấp": "Nghệ An",
-      "Ký hiệu": "NGA"
+      "STT": "8",
+      "Nơi cấp": "Bình Định",
+      "Ký hiệu": "BID",
+      "STT_2": "40",
+      "Nơi cấp_2": "Nghệ An",
+      "Ký hiệu_2": "NGA"
     },
     {
-      "STT": "41",
-      "Nơi cấp": "Ninh Bình",
-      "Ký hiệu": "NIB"
+      "STT": "9",
+      "Nơi cấp": "Bình Dương",
+      "Ký hiệu": "BDG",
+      "STT_2": "41",
+      "Nơi cấp_2": "Ninh Bình",
+      "Ký hiệu_2": "NIB"
     },
     {
-      "STT": "42",
-      "Nơi cấp": "Ninh Thuân",
-      "Ký hiệu": "NIT"
+      "STT": "10",
+      "Nơi cấp": "Bình Phước",
+      "Ký hiệu": "BIP",
+      "STT_2": "42",
+      "Nơi cấp_2": "Ninh Thuân",
+      "Ký hiệu_2": "NIT"
     },
     {
-      "STT": "43",
-      "Nơi cấp": "Phú Thọ",
-      "Ký hiệu": "PHT"
+      "STT": "11",
+      "Nơi cấp": "Bình Thuận",
+      "Ký hiệu": "BIT",
+      "STT_2": "43",
+      "Nơi cấp_2": "Phú Thọ",
+      "Ký hiệu_2": "PHT"
     },
     {
-      "STT": "44",
-      "Nơi cấp": "Phú Yên",
-      "Ký hiệu": "PHY"
+      "STT": "12",
+      "Nơi cấp": "Cà Mau",
+      "Ký hiệu": "CAM",
+      "STT_2": "44",
+      "Nơi cấp_2": "Phú Yên",
+      "Ký hiệu_2": "PHY"
     },
     {
-      "STT": "45",
-      "Nơi cấp": "Quảng Bình",
-      "Ký hiệu": "QUB"
+      "STT": "13",
+      "Nơi cấp": "Cao Bằng",
+      "Ký hiệu": "CAB",
+      "STT_2": "45",
+      "Nơi cấp_2": "Quảng Bình",
+      "Ký hiệu_2": "QUB"
     },
     {
-      "STT": "46",
-      "Nơi cấp": "Quảng Nam",
-      "Ký hiệu": "QUN"
+      "STT": "14",
+      "Nơi cấp": "Cần Thơ",
+      "Ký hiệu": "CAT",
+      "STT_2": "46",
+      "Nơi cấp_2": "Quảng Nam",
+      "Ký hiệu_2": "QUN"
     },
     {
-      "STT": "47",
-      "Nơi cấp": "Quảng Ngãi",
-      "Ký hiệu": "QNG"
+      "STT": "15",
+      "Nơi cấp": "Đà Nẵng",
+      "Ký hiệu": "DNA",
+      "STT_2": "47",
+      "Nơi cấp_2": "Quảng Ngãi",
+      "Ký hiệu_2": "QNG"
     },
     {
-      "STT": "48",
-      "Nơi cấp": "Quảng Ninh",
-      "Ký hiệu": "QNI"
+      "STT": "16",
+      "Nơi cấp": "Đắk Lắk",
+      "Ký hiệu": "DAL",
+      "STT_2": "48",
+      "Nơi cấp_2": "Quảng Ninh",
+      "Ký hiệu_2": "QNI"
     },
     {
-      "STT": "49",
-      "Nơi cấp": "Quảng Trị",
-      "Ký hiệu": "QTR"
+      "STT": "17",
+      "Nơi cấp": "Đắk Nông",
+      "Ký hiệu": "DAN",
+      "STT_2": "49",
+      "Nơi cấp_2": "Quảng Trị",
+      "Ký hiệu_2": "QTR"
     },
     {
-      "STT": "50",
-      "Nơi cấp": "Sóc Trăng",
-      "Ký hiệu": "SOT"
+      "STT": "18",
+      "Nơi cấp": "Điện Biên",
+      "Ký hiệu": "DIB",
+      "STT_2": "50",
+      "Nơi cấp_2": "Sóc Trăng",
+      "Ký hiệu_2": "SOT"
     },
     {
-      "STT": "51",
-      "Nơi cấp": "Sơn La",
-      "Ký hiệu": "SOL"
+      "STT": "19",
+      "Nơi cấp": "Đồng Nai",
+      "Ký hiệu": "DON",
+      "STT_2": "51",
+      "Nơi cấp_2": "Sơn La",
+      "Ký hiệu_2": "SOL"
     },
     {
-      "STT": "52",
-      "Nơi cấp": "Tây Ninh",
-      "Ký hiệu": "TAN"
+      "STT": "20",
+      "Nơi cấp": "Đồng Tháp",
+      "Ký hiệu": "DOT",
+      "STT_2": "52",
+      "Nơi cấp_2": "Tây Ninh",
+      "Ký hiệu_2": "TAN"
     },
     {
-      "STT": "53",
-      "Nơi cấp": "Thái Bình",
-      "Ký hiệu": "THB"
+      "STT": "21",
+      "Nơi cấp": "Gia Lai",
+      "Ký hiệu": "GIL",
+      "STT_2": "53",
+      "Nơi cấp_2": "Thái Bình",
+      "Ký hiệu_2": "THB"
     },
     {
-      "STT": "54",
-      "Nơi cấp": "Thái Nguyên",
-      "Ký hiệu": "THN"
+      "STT": "22",
+      "Nơi cấp": "Hà Giang",
+      "Ký hiệu": "HAG",
+      "STT_2": "54",
+      "Nơi cấp_2": "Thái Nguyên",
+      "Ký hiệu_2": "THN"
     },
     {
-      "STT": "55",
-      "Nơi cấp": "Thanh Hóa",
-      "Ký hiệu": "THH"
+      "STT": "23",
+      "Nơi cấp": "Hà Nam",
+      "Ký hiệu": "HNA",
+      "STT_2": "55",
+      "Nơi cấp_2": "Thanh Hóa",
+      "Ký hiệu_2": "THH"
     },
     {
-      "STT": "56",
-      "Nơi cấp": "Thừa Thiên Huế",
-      "Ký hiệu": "TTH"
+      "STT": "24",
+      "Nơi cấp": "Hà Nội",
+      "Ký hiệu": "HAN",
+      "STT_2": "56",
+      "Nơi cấp_2": "Thừa Thiên Huế",
+      "Ký hiệu_2": "TTH"
     },
     {
-      "STT": "57",
-      "Nơi cấp": "Tiền Giang",
-      "Ký hiệu": "TIG"
+      "STT": "25",
+      "Nơi cấp": "Hà Tĩnh",
+      "Ký hiệu": "HAT",
+      "STT_2": "57",
+      "Nơi cấp_2": "Tiền Giang",
+      "Ký hiệu_2": "TIG"
     },
     {
-      "STT": "58",
-      "Nơi cấp": "TP. Hồ Chí Minh",
-      "Ký hiệu": "HCM"
+      "STT": "26",
+      "Nơi cấp": "Hải Dương",
+      "Ký hiệu": "HAD",
+      "STT_2": "58",
+      "Nơi cấp_2": "TP. Hồ Chí Minh",
+      "Ký hiệu_2": "HCM"
     },
     {
-      "STT": "59",
-      "Nơi cấp": "Trà Vinh",
-      "Ký hiệu": "TRV"
+      "STT": "27",
+      "Nơi cấp": "Hải Phòng",
+      "Ký hiệu": "HAP",
+      "STT_2": "59",
+      "Nơi cấp_2": "Trà Vinh",
+      "Ký hiệu_2": "TRV"
     },
     {
-      "STT": "60",
-      "Nơi cấp": "Tuyên Quang",
-      "Ký hiệu": "TUQ"
+      "STT": "28",
+      "Nơi cấp": "Hậu Giang",
+      "Ký hiệu": "HGI",
+      "STT_2": "60",
+      "Nơi cấp_2": "Tuyên Quang",
+      "Ký hiệu_2": "TUQ"
     },
     {
-      "STT": "61",
-      "Nơi cấp": "Vĩnh Long",
-      "Ký hiệu": "VIL"
+      "STT": "29",
+      "Nơi cấp": "Hòa Bình",
+      "Ký hiệu": "HOB",
+      "STT_2": "61",
+      "Nơi cấp_2": "Vĩnh Long",
+      "Ký hiệu_2": "VIL"
     },
     {
-      "STT": "62",
-      "Nơi cấp": "Vĩnh Phúc",
-      "Ký hiệu": "VIP"
+      "STT": "30",
+      "Nơi cấp": "Hưng Yên",
+      "Ký hiệu": "HUY",
+      "STT_2": "62",
+      "Nơi cấp_2": "Vĩnh Phúc",
+      "Ký hiệu_2": "VIP"
     },
     {
-      "STT": "63",
-      "Nơi cấp": "Yên Bái",
-      "Ký hiệu": "YEB"
+      "STT": "31",
+      "Nơi cấp": "Khánh Hòa",
+      "Ký hiệu": "KHH",
+      "STT_2": "63",
+      "Nơi cấp_2": "Yên Bái",
+      "Ký hiệu_2": "YEB"
     },
     {
-      "STT": "64",
-      "Nơi cấp": "Chứng chỉ do tổ chức xã hội - nghề nghiệp được công nhận cấp",
-      "Ký hiệu": "Bộ Xây dựng quy định cụ thể trong Quyết định công nhận tổ chức xã hội - nghề nghiệp đủ điều kiện cấp chứng chỉ hành nghề hoạt động xây dựng, chứng chỉ năng lực hoạt động xây dựng"
+      "STT": "32",
+      "Nơi cấp": "Kiên Giang",
+      "Ký hiệu": "KIG",
+      "STT_2": "64",
+      "Nơi cấp_2": "Chứng chỉ do tổ chức xã hội - nghề nghiệp được công nhận cấp",
+      "Ký hiệu_2": "Bộ Xây dựng quy định cụ thể trong Quyết định công nhận tổ chức xã hội - nghề nghiệp đủ điều kiện cấp chứng chỉ hành nghề hoạt động xây dựng, chứng chỉ năng lực hoạt động xây dựng"
     }
   ],
   "footnotes": []

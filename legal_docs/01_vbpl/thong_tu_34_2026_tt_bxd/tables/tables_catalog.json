@@ -12,7 +12,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 1.1 Phân cấp công trình sử dụng cho mục đích dân dụng (công trình dân dụng)",
       "title_source": "caption",
-      "rows_count": 22,
+      "rows_count": 21,
       "columns_count": 9,
       "headers": [
         "STT",
@@ -34,7 +34,7 @@
         "- Tham khảo các ví dụ xác định cấp công trình dân dụng trong Phụ lục III."
       ],
       "pdf_page_start": 7,
-      "pdf_page_end": 10,
+      "pdf_page_end": 9,
       "referenced_by_clauses": []
     },
     {
@@ -45,7 +45,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 1.2 Phân cấp công trình sử dụng cho mục đích sản xuất công nghiệp (công trình công nghiệp)",
       "title_source": "caption",
-      "rows_count": 144,
+      "rows_count": 143,
       "columns_count": 8,
       "headers": [
         "STT",
@@ -66,8 +66,8 @@
         "- Các chữ viết tắt trong Bảng 1.2: QTC là quy tiêu chuẩn; TCS là Tổng công suất, TSL là Tổng sản lượng, Tổng công suất (hoặc Tổng sản lượng) được tính cho toàn bộ các dây chuyền công nghệ thuộc dự án.",
         "- Tham khảo các ví dụ xác định cấp công trình công nghiệp trong Phụ lục III."
       ],
-      "pdf_page_start": 10,
-      "pdf_page_end": 22,
+      "pdf_page_start": 7,
+      "pdf_page_end": 21,
       "referenced_by_clauses": []
     },
     {
@@ -78,8 +78,8 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 1.3 Phân cấp công trình cung cấp cơ sở, tiện ích hạ tầng kỹ thuật (công trình hạ tầng kỹ thuật)",
       "title_source": "caption",
-      "rows_count": 25,
-      "columns_count": 10,
+      "rows_count": 24,
+      "columns_count": 9,
       "headers": [
         "STT",
         "Loại công trình",
@@ -89,7 +89,6 @@
         "Cấp công trình — II",
         "Cấp công trình — III",
         "Cấp công trình — III",
-        "Cấp công trình — IV",
         "Cấp công trình — IV"
       ],
       "csv_path": "tables/csv/bang_01_3.csv",
@@ -103,7 +102,7 @@
         "- Tham khảo các ví dụ xác định cấp công trình hạ tầng kỹ thuật trong Phụ lục III."
       ],
       "pdf_page_start": 22,
-      "pdf_page_end": 24,
+      "pdf_page_end": 23,
       "referenced_by_clauses": []
     },
     {
@@ -114,7 +113,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 1.4 Phân cấp công trình phục vụ giao thông vận tải (công trình giao thông)",
       "title_source": "caption",
-      "rows_count": 45,
+      "rows_count": 44,
       "columns_count": 9,
       "headers": [
         "STT",
@@ -136,7 +135,7 @@
         "- Tham khảo các ví dụ xác định cấp công trình giao thông trong Phụ lục III."
       ],
       "pdf_page_start": 24,
-      "pdf_page_end": 29,
+      "pdf_page_end": 28,
       "referenced_by_clauses": []
     },
     {
@@ -147,7 +146,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 1.5 Phân cấp công trình phục vụ nông nghiệp và môi trường (công trình nông nghiệp và môi trường)",
       "title_source": "caption",
-      "rows_count": 23,
+      "rows_count": 22,
       "columns_count": 9,
       "headers": [
         "STT",
@@ -169,7 +168,7 @@
         "- Tham khảo các ví dụ xác định cấp công trình nông nghiệp và môi trường trong Phụ lục III."
       ],
       "pdf_page_start": 29,
-      "pdf_page_end": 31,
+      "pdf_page_end": 34,
       "referenced_by_clauses": []
     },
     {
@@ -180,7 +179,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 2. Phân cấp công trình xây dựng theo quy mô kết cấu",
       "title_source": "caption",
-      "rows_count": 65,
+      "rows_count": 64,
       "columns_count": 9,
       "headers": [
         "STT",
@@ -195,13 +194,34 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 2,
+      "footnotes_count": 23,
       "footnotes": [
         "Ghi chú: 1. Đối với các nhà thuộc nhóm nguy hiểm cháy theo công năng F1.2, F1.3, F4.2, F4.3 và nhà hỗn hợp quy định tại mục 1.1.3 QCVN 06:2022/BXD: H* = 150 m; với H* là chiều cao phòng cháy chữa cháy quy định tại QCVN 06:2022/BXD. 2. Đối với các trường hợp khác mục 1 của ghi chú này: H* = 200 m; với H* là chiều cao của công trình/kết cấu được xác định theo điểm a mục 3 phần Ghi chú của Bảng 2.",
-        "Ghi chú:"
+        "Ghi chú:",
+        "CHÚ THÍCH: 1. Đối với các nhà thuộc nhóm nguy hiểm cháy theo công năng F1.2, F1.3, F4.2, F4.3 và nhà hỗn hợp quy định tại mục 1.1.3 QCVN 06:2022/BXD: H* = 150 m; với H* là chiều cao phòng cháy chữa cháy quy định tại QCVN 06:2022/BXD.",
+        "2. Đối với các trường hợp khác mục 1 của ghi chú này: H* = 200 m; với H* là chiều cao của công trình/kết cấu được xác định theo điểm a mục 3 phần Ghi chú của Bảng 2.",
+        "CHÚ THÍCH: 1. Xác định cấp công trình theo loại và quy mô kết cấu được thực hiện theo trình tự sau:",
+        "a) Trên cơ sở đặc điểm của công trình, xác định loại kết cấu theo các mục trong Bảng 2;",
+        "b) Xác định cấp công trình theo tất cả các tiêu chí phân cấp quy định cho loại kết cấu đã xác định tại điểm a (nêu trên). Lấy cấp cao nhất xác định được làm cấp công trình.",
+        "2. Một số thuật ngữ sử dụng trong tiêu chí phân cấp của Bảng 2 được hiểu như sau:",
+        "a) *Nhà,* *Kết cấu dạng nhà*: Công trình xây dựng dạng hình khối, có phần nổi trên mặt đất, được cấu tạo từ kết cấu chịu lực, bao che (có thể có hoặc không) và mái.",
+        "b) *Cao* *độ mặt đất hoặc cao* *độ mặt đất đặt công* *trình*: Cao độ lấy theo quy hoạch được duyệt (tại những khu vực chưa có quy hoạch, lấy theo cao độ thiết kế hoặc cao độ mặt đất hiện trạng với công trình hiện hữu).",
+        "c) *Tầng trên* *mặt đất*: Tầng mà cao độ mặt sàn của nó cao hơn hoặc bằng cao độ mặt đất đặt công trình.",
+        "d) *Tầng hầm (hoặc tầng ngầm)*: Tầng mà hơn một nửa chiều cao của nó nằm dưới cao độ mặt đất đặt công trình.",
+        "đ) *Tầng nửa/bán hầm (hoặc tầng nửa/bán ngầm)*: Tầng mà một nửa chiều cao của nó nằm trên hoặc bằng cao độ mặt đất đặt công trình.",
+        "e) *Tầng lửng*: Tầng trung gian giữa các tầng mà sàn của nó (sàn lửng) nằm giữa sàn của hai tầng có công năng sử dụng chính hoặc nằm giữa mái công trình và sàn tầng có công năng sử dụng chính ngay bên dưới; tầng lửng có diện tích sàn nhỏ hơn diện tích sàn xây dựng tầng có công năng sử dụng chính ngay bên dưới.",
+        "g) *Tầng áp* *mái*: Tầng nằm bên trong không gian của mái dốc mà toàn bộ hoặc một phần mặt đứng của nó được tạo bởi bề mặt mái nghiêng hoặc mái gấp, trong đó tường đứng (nếu có) không cao quá mặt sàn 1,5 m.",
+        "h) *Tầng tum* *hoặc tầng mái* *tum*: Tầng trên cùng của tòa nhà sử dụng cho các mục đích bao che lồng cầu thang, giếng thang máy, các thiết bị công trình (nếu có) và phục vụ mục đích lên sàn mái và cứu nạn cứu hộ.",
+        "i) *Tầng kỹ thuật*: Tầng sử dụng để bố trí các thiết bị kỹ thuật của tòa nhà (có thể kết hợp bố trí gian lánh nạn trong tầng kỹ thuật).",
+        "k) *Độ sâu* *ngầm*: Chiều sâu tính từ cốt mặt đất đặt công trình tới mặt trên của sàn tầng hầm sâu nhất.",
+        "l) *Nhịp kết cấu lớn nhất của nhà/công* *trình*: Khoảng cách lớn nhất giữa tim của các trụ (cột, tường) liền kề, được dùng để đỡ kết cấu nằm ngang (dầm, sàn không dầm, giàn mái, giàn cầu, cáp treo…). Riêng đối với kết cấu công xôn, lấy giá trị nhịp bằng 50% giá trị quy định trong Bảng 2.",
+        "m) *Tổng diện tích* *sàn* *của nhà/công* *trình*: Tổng diện tích sàn của tất cả các tầng, bao gồm cả các tầng hầm, tầng nửa hầm, tầng lửng, tầng kỹ thuật, tầng áp mái và tầng tum. Diện tích sàn của một tầng là diện tích sàn xây dựng của tầng đó, gồm cả tường bao (hoặc phần tường chung thuộc về nhà) và diện tích mặt bằng của lôgia, ban công, cầu thang, giếng thang máy, hộp kỹ thuật, ống khói.",
+        "3. Cách xác định *Chiều cao* của công trình/kết cấu:",
+        "a) Đối với công trình/kết cấu thuộc mục 2.1: Chiều cao được tính từ cao độ mặt đất đặt công trình tới điểm cao nhất của công trình (kể cả tầng tum hoặc mái dốc). Đối với công trình/kết cấu đặt trên mặt đất có các cao độ mặt đất khác nhau thì chiều cao tính từ cao độ mặt đất thấp nhất. Nếu trên đỉnh công trình có các thiết bị kỹ thuật như cột ăng ten, cột thu sét, thiết bị sử dụng năng lượng mặt trời, bể nước kim loại,… thì chiều cao của các thiết bị này không tính vào chiều cao công trình.",
+        "b) Đối với kết cấu thuộc mục 2.2: *Chiều cao* *của kết cấu* được tính từ cao độ mặt đất tới điểm cao nhất của công trình. Đối với công trình có cao độ mặt đất khác nhau thì chiều cao tính từ cao độ mặt đất thấp nhất."
       ],
       "pdf_page_start": 31,
-      "pdf_page_end": 59,
+      "pdf_page_end": 43,
       "referenced_by_clauses": [
         "phu-luc-i",
         "phu-luc-ii",

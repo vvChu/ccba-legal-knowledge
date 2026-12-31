@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
   "table_number": "10",
+  "part_id": null,
   "title": "Bảng 10 (Điều 5. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 14,
+  "unit": null,
+  "rows_count": 13,
   "columns_count": 5,
   "headers": [
     "Số TT",
@@ -13,7 +16,7 @@
     "Số vốn được giao",
     "Số vốn đã giải ngân"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "",
       "Nội dung": "Tổng cộng (1+2+3+4)",

@@ -34,14 +34,14 @@ II. NỘI DUNG CƠ BẢN CỦA HỢP ĐỒNG DỰ ÁN
 
 Các nội dung dưới đây được sắp xếp, trình bày trong hợp đồng dự án căn cứ tính chất, đặc điểm của từng ngành, lĩnh vực của dự án. 
 
-<a id="dieu-74-khoan-1"></a>
+<a id="dieu-74-khoan-1-dup2"></a>
 **1.** Giải thích từ ngữ:
 
 a) Định nghĩa và các từ viết tắt về các khái niệm, từ ngữ được sử dụng trong hợp đồng dự án, phù hợp với quy định của pháp luật hiện hành và bối cảnh cụ thể của hợp đồng dự án;
 
 b) Nguyên tắc giải thích các từ số ít, số nhiều, giới tính và các vấn đề đặc thù khác trong trường hợp hợp đồng dự án được ký kết với một bên là nhà đầu tư nước ngoài. 
 
-<a id="dieu-74-khoan-2"></a>
+<a id="dieu-74-khoan-2-dup2"></a>
 **2.** Mục tiêu, phạm vi và quy mô của dự án:
 
 a) Mục tiêu chung, mục tiêu cụ thể của dự án;
@@ -50,12 +50,12 @@ b) Quy mô, công suất của dự án;
 
 c) Tổng vốn đầu tư.
 
-<a id="dieu-74-khoan-3"></a>
+<a id="dieu-74-khoan-3-dup2"></a>
 **3.** Địa điểm thực hiện dự án:
 
 Điều này quy định địa điểm thực hiện dự án, bao gồm cụ thể địa danh, vị trí, diện tích sử dụng đất trong phạm vi dự án và các công trình có liên quan (nếu có).
 
-<a id="dieu-74-khoan-4"></a>
+<a id="dieu-74-khoan-4-dup2"></a>
 **4.** Thời hạn hợp đồng và tiến độ thực hiện dự án:
 
 a) Thời hạn hợp đồng dự án căn cứ vào thời điểm hợp đồng dự án có hiệu lực cho đến khi nhà đầu tư hoàn thành nghĩa vụ thực hiện các cam kết đã đề xuất trong hồ sơ dự thầu và các nghĩa vụ khác theo thỏa thuận của các bên trong hợp đồng dự án;

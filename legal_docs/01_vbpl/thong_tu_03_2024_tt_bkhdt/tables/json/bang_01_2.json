@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_2",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng số 01 — YÊU CẦU SƠ BỘ VỀ NĂNG LỰC, KINH NGHIỆM",
   "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 6,
+  "unit": null,
+  "rows_count": 5,
   "columns_count": 3,
   "headers": [
     "TT",
     "Nội dung",
     "Yêu cầu"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "1",
       "Nội dung": "Yêu cầu về vốn chủ sở hữu",

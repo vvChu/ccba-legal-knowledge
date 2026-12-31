@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_7",
   "table_number": "3.7",
+  "part_id": null,
   "title": "Bảng 3.7: ĐỊNH MỨC CHI PHÍ NHÀ TẠM ĐỂ Ở VÀ ĐIỀU HÀNH THI CÔNG",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 4,
+  "unit": null,
+  "rows_count": 3,
   "columns_count": 7,
   "headers": [
     "STT",
@@ -15,7 +18,7 @@
     "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000",
     "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "[1]",
       "Loại công trình": "[2]",

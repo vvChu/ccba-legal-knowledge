@@ -14,8 +14,8 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `71` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `71` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `41` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `8` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `28` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `10` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `6` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -38,21 +38,21 @@
 - [Điều 15. Kiểm tra việc quản lý chi phí đầu tư xây dựng](./thong_tu_36_2026_tt_bxd.md#dieu-15) `[L338–L339]` *(tr. 13)*
 - [Điều 16. Hiệu lực thi hành](./thong_tu_36_2026_tt_bxd.md#dieu-16) `[L354–L355]` *(tr. 14)*
 
-## 3. Bảng Tra Cứu Trọng Tâm (`41` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`28` bảng)
 
 - [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 16. Hiệu lực thi hành)
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (PHỤ LỤC I)
 - [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHỤ LỤC I)
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (PHỤ LỤC I)
-- [`bang_05`](./tables/csv/bang_05.csv): Bảng 05 (PHỤ LỤC I)
-- [`bang_06`](./tables/csv/bang_06.csv): Bảng 06 (MỤC 1)
+- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (MỤC 1)
+- [`bang_05`](./tables/csv/bang_05.csv): Bảng 05 (MỤC 1)
+- [`bang_2_3`](./tables/csv/bang_2_3.csv): Bảng 2.3: CHI PHÍ QUẢN LÝ MUA SẮM THIẾT BỊ
 - [`bang_07`](./tables/csv/bang_07.csv): Bảng 07 (MỤC 1)
 - [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (MỤC 1)
-- [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (MỤC 1)
-- [`bang_2_3`](./tables/csv/bang_2_3.csv): Bảng 2.3: CHI PHÍ QUẢN LÝ MUA SẮM THIẾT BỊ
-- *(Xem đầy đủ `41` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
+- [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (MỤC 2)
+- [`bang_10`](./tables/csv/bang_10.csv): Bảng 10 (MỤC 3)
+- *(Xem đầy đủ `28` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
 
-## 4. Biểu Mẫu Hành Chính (`8` mẫu)
+## 4. Biểu Mẫu Hành Chính (`10` mẫu)
 
 - [Mẫu số 01](./templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung_thang_quy.md): CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
 - [Mẫu số 02](./templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung_nam_tren.md): CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
@@ -60,7 +60,9 @@
 - [Mẫu số 01](./templates/phu_luc_viii/mau_01_bao_cao_ket_qua_tham_tra_tong_muc_dau_tu.md): Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng
 - [Mẫu số 02](./templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md): Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng
 - [Mẫu số 03](./templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md): Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư g…
+- [Mẫu số 04](./templates/phu_luc_viii/mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu.md): Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ…
 - [Mẫu số 05](./templates/phu_luc_viii/mau_05_bao_cao_ket_qua_tham_tra_du_toan_xay_dung.md): Báo cáo kết quả thẩm tra dự toán xây dựng công trình
+- [Mẫu số 06](./templates/phu_luc_viii/mau_06_thong_bao_ket_qua_tham_dinh_du_toan_xay.md): Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối…
 - [Mẫu số 07](./templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_xay_dung.md): Báo cáo kết quả thẩm định dự toán xây dựng công trình
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop

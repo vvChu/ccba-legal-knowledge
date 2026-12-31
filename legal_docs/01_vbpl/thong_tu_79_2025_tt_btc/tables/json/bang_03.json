@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03 (Phần này giới thiệu khái quát thông tin về dự án như sau:)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 6,
+  "unit": null,
+  "rows_count": 5,
   "columns_count": 3,
   "headers": [
     "STT",
     "Nội dung",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Nội dung": "Quyết định chủ trương đầu tư chương trình, dự án",

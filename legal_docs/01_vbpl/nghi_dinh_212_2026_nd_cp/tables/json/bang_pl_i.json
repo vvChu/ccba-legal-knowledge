@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_pl_i",
   "table_number": "pl_i",
+  "part_id": null,
   "title": "Phụ lục I — CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 27,
+  "unit": null,
+  "rows_count": 26,
   "columns_count": 5,
   "headers": [
     "STT",
@@ -13,7 +16,7 @@
     "Chuyên môn — Chuyên ngành đào tạo theo văn bằng",
     "Chuyên môn — Chuyên môn đào tạo phù hợp thể hiện tại bảng điểm hoặc phụ lục văn bằng trong trường hợp văn bằng không ghi rõ chuyên ngành đào tạo"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Lĩnh vực cấp chứng chỉ hành nghề — Lĩnh vực cấp": "Lĩnh vực khảo sát xây dựng",
