@@ -805,6 +805,8 @@ def _build_figures_tab(
         slug = str(fig.get("slug") or "")
         img_rel = str(fig.get("image_relpath") or "")
         card_p = bundle_dir / "figures" / "cards" / f"hinh_{slug}.md"
+        if not card_p.is_file() and img_rel:
+            card_p = bundle_dir / "figures" / "cards" / f"{Path(img_rel).stem}.md"
 
         if card_p.is_file():
             raw_md = card_p.read_text(encoding="utf-8")
@@ -1249,7 +1251,12 @@ def build_single_bundle_portal_page(
                 ex_obj = json.loads(ex_raw[e0:e1])
                 ex_p = ex_obj.get("pdf_primary") or {}
                 ex_s = ex_obj.get("pdf_raw_scan") or {}
-                if len(ex_p) == len(primary_ctx[0]) and len(ex_s) == len(scan_ctx[0]):
+                if (
+                    len(ex_p) == len(primary_ctx[0])
+                    and len(ex_s) == len(scan_ctx[0])
+                    and sum(len(str(v)) for v in ex_p.values()) <= primary_budget
+                    and sum(len(str(v)) for v in ex_s.values()) <= scan_budget
+                ):
                     pdf_primary_map = ex_p
                     pdf_scan_map = ex_s
                     primary_dpi_info = str(
