@@ -19,3 +19,4 @@
 5. Cực nối đất được bọc bê tông
 6. Cực nối đất mạch vòng liên kết các cực nối đất
 **CHÚ THÍCH:** Các kim loại liên tục hoặc nối đất cần nối với cực nối đất mạch vòng
+7. Cột thu sét (xem Hình 19)

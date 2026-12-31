@@ -21,9 +21,8 @@ type: form_template
 
 (Chỉ chọn một trong các loại văn bằng bảo hộ)
 
-| Cột 1 | Cột 2 |
+| [ ] Bằng độc quyền sáng chế [ ] Bằng độc quyền giải pháp hữu ích | Số Bằng độc quyền: Số điểm yêu cầu bảo hộ độc lập: Năm duy trì hiệu lực: |
 | --- | --- |
-| [ ] Bằng độc quyền sáng chế<br>[ ] Bằng độc quyền giải pháp hữu ích | Số Bằng độc quyền:<br>Số điểm yêu cầu bảo hộ độc lập:<br>Năm duy trì hiệu lực: |
 
 **(II) VĂN BẰNG BẢO HỘ YÊU CẦU GIA HẠN HIỆU LỰC**
 
@@ -99,17 +98,17 @@ Loại hình: [ ] Cá nhân/ [ ] Doanh nghiệp/ [ ] Viện nghiên cứu / [ ] 
 | [ ] Phí sử dụng văn bằng bảo hộ | phương án của từng sản phẩm |  |  |  |  |
 | [ ] Phí đăng bạ quyết định duy trì, gia hạn hiệu lực văn bằng bảo hộ | văn bằng bảo hộ |  |  |  |  |
 | [ ] Phí công bố quyết định duy trì, gia hạn hiệu lực văn bằng bảo hộ | quyết định |  |  |  |  |
-| Tổng số phí, lệ phí nộp theo đơn là: | Tổng số phí, lệ phí nộp theo đơn là: | Tổng số phí, lệ phí nộp theo đơn là: | Tổng số phí, lệ phí nộp theo đơn là: | Tổng số phí, lệ phí nộp theo đơn là: |  |
-| (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) | (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) | (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) | (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) | (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) |  |
-| (VII) DANH MỤC CÁC TÀI LIỆU CÓ TRONG ĐƠN | (VII) DANH MỤC CÁC TÀI LIỆU CÓ TRONG ĐƠN | (VII) DANH MỤC CÁC TÀI LIỆU CÓ TRONG ĐƠN | KIỂM TRA DANH MỤC | KIỂM TRA DANH MỤC | KIỂM TRA DANH MỤC |
-| [ ] Tờ khai, gồm …….trang | [ ] Tờ khai, gồm …….trang | [ ] Tờ khai, gồm …….trang | [ ] | [ ] | [ ] |
-| [ ] Bản gốc văn bằng bảo hộ (trường hợp bản gốc văn bằng bảo hộ được cấp dưới dạng giấy và có yêu cầu ghi nhận việc gia hạn vào văn bằng bảo hộ) | [ ] Bản gốc văn bằng bảo hộ (trường hợp bản gốc văn bằng bảo hộ được cấp dưới dạng giấy và có yêu cầu ghi nhận việc gia hạn vào văn bằng bảo hộ) | [ ] Bản gốc văn bằng bảo hộ (trường hợp bản gốc văn bằng bảo hộ được cấp dưới dạng giấy và có yêu cầu ghi nhận việc gia hạn vào văn bằng bảo hộ) | [ ] | [ ] | [ ] |
-| ([ ] bản gốc đã nộp theo đơn số:………………..) | ([ ] bản gốc đã nộp theo đơn số:………………..) | ([ ] bản gốc đã nộp theo đơn số:………………..) | [ ] | [ ] | [ ] |
-| [ ] Bản gốc văn bản uỷ quyền bằng tiếng ............, | [ ] Bản gốc văn bản uỷ quyền bằng tiếng ............, | [ ] Bản gốc văn bản uỷ quyền bằng tiếng ............, | [ ] | [ ] | [ ] |
-| [ ] Bản dịch tiếng Việt văn bản uỷ quyền, gồm ............ trang | [ ] Bản dịch tiếng Việt văn bản uỷ quyền, gồm ............ trang | [ ] Bản dịch tiếng Việt văn bản uỷ quyền, gồm ............ trang | [ ] | [ ] | [ ] |
-| [ ] Bản sao văn bản uỷ quyền ([ ] Bản gốc nộp sau; [ ] Bản gốc nộp theo đơn số:............) | [ ] Bản sao văn bản uỷ quyền ([ ] Bản gốc nộp sau; [ ] Bản gốc nộp theo đơn số:............) | [ ] Bản sao văn bản uỷ quyền ([ ] Bản gốc nộp sau; [ ] Bản gốc nộp theo đơn số:............) | [ ] | [ ] | [ ] |
-| [ ] Tài liệu khác, cụ thể: | [ ] Tài liệu khác, cụ thể: | [ ] Tài liệu khác, cụ thể: | [ ] | [ ] | [ ] |
-|  |  |  | Cán bộ nhận đơn: | Cán bộ nhận đơn: | Cán bộ nhận đơn: |
+| Tổng số phí, lệ phí nộp theo đơn là: |  |  |  |  |  |
+| (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) |  |  |  |  |  |
+| (VII) DANH MỤC CÁC TÀI LIỆU CÓ TRONG ĐƠN |  |  | KIỂM TRA DANH MỤC |  |  |
+| [ ] Tờ khai, gồm …….trang |  |  | [ ] |  |  |
+| [ ] Bản gốc văn bằng bảo hộ (trường hợp bản gốc văn bằng bảo hộ được cấp dưới dạng giấy và có yêu cầu ghi nhận việc gia hạn vào văn bằng bảo hộ) |  |  | [ ] |  |  |
+| ([ ] bản gốc đã nộp theo đơn số:………………..) |  |  | [ ] |  |  |
+| [ ] Bản gốc văn bản uỷ quyền bằng tiếng ............, |  |  | [ ] |  |  |
+| [ ] Bản dịch tiếng Việt văn bản uỷ quyền, gồm ............ trang |  |  | [ ] |  |  |
+| [ ] Bản sao văn bản uỷ quyền ([ ] Bản gốc nộp sau; [ ] Bản gốc nộp theo đơn số:............) |  |  | [ ] |  |  |
+| [ ] Tài liệu khác, cụ thể: |  |  | [ ] |  |  |
+|  |  |  | Cán bộ nhận đơn: |  |  |
 
 **(VIII) CAM KẾT CỦA NGƯỜI NỘP ĐƠN/ĐẠI DIỆN CỦA NGƯỜI NỘP ĐƠN**
 

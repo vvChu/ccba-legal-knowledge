@@ -200,8 +200,8 @@ Loại hình: [ ] Cá nhân/ [ ] Doanh nghiệp/ [ ] Viện nghiên cứu / [ ] 
 | [ ] Phí công bố quyết định sửa đổi văn bằng bảo hộ | quyết định |  |  |  |
 | [ ] nếu có trên 1 hình (từ hình thứ 2 trở đi) | hình |  |  |  |
 | [ ] bản mô tả có trên 6 trang (từ trang thứ 7 trở đi) | trang |  |  |  |
-| Tổng số phí, lệ phí nộp theo đơn là: | Tổng số phí, lệ phí nộp theo đơn là: | Tổng số phí, lệ phí nộp theo đơn là: | Tổng số phí, lệ phí nộp theo đơn là: |  |
-| (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) | (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) | (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) | (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) |  |
+| Tổng số phí, lệ phí nộp theo đơn là: |  |  |  |  |
+| (Nộp kèm theo Bản sao chụp chứng từ/bằng chứng về việc nộp phí, lệ phí theo quy định) |  |  |  |  |
 
 | (VII) DANH MỤC CÁC TÀI LIỆU CÓ TRONG ĐƠN | KIỂM TRA DANH MỤC |
 | --- | --- |

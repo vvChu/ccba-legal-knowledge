@@ -13,23 +13,11 @@
       "sha256": "0371d1c35900966c984635ba6abe03dbb6991e6a1b6f7ce66157df86d0b036bd",
       "clauses_count": 1,
       "pdf_page_start": 12,
-      "pdf_page_end": 12,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "dieu-3-khoan-1",
         "phu-luc-i"
       ]
-    },
-    {
-      "annex_id": "phu_luc_ban_hanh_kem_theo_thong_tu_so_41_2026_tt",
-      "code": "Phụ lục BAN",
-      "title": "Phụ lục — (Ban hành kèm theo Thông tư số 41/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)",
-      "normative_status": "quy_dinh",
-      "rel_path": "annexes/phu_luc_ban_hanh_kem_theo_thong_tu_so_41_2026_tt.md",
-      "sha256": "3da2ca99eabc7963afd9412adbba95171a72d85c5f50af9e6d46afb5ec10d12e",
-      "clauses_count": 1,
-      "pdf_page_start": 12,
-      "pdf_page_end": 12,
-      "referenced_by_clauses": []
     },
     {
       "annex_id": "phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay",
@@ -59,7 +47,7 @@
       "sha256": "bee78d2d1d9df762680be4d8b94213efad916f7bf633d0be4a7d0f68481fa5af",
       "clauses_count": 1,
       "pdf_page_start": 21,
-      "pdf_page_end": 24,
+      "pdf_page_end": 22,
       "referenced_by_clauses": [
         "dieu-12-khoan-1",
         "dieu-17-khoan-3",
@@ -68,6 +56,18 @@
         "dieu-3-khoan-2",
         "phu-luc-iii"
       ]
+    },
+    {
+      "annex_id": "phu_luc_ban_hanh_kem_theo_thong_tu_so_41_2026_tt",
+      "code": "Phụ lục BAN",
+      "title": "Phụ lục — (Ban hành kèm theo Thông tư số 41/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ban_hanh_kem_theo_thong_tu_so_41_2026_tt.md",
+      "sha256": "3da2ca99eabc7963afd9412adbba95171a72d85c5f50af9e6d46afb5ec10d12e",
+      "clauses_count": 1,
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": []
     }
   ]
 }

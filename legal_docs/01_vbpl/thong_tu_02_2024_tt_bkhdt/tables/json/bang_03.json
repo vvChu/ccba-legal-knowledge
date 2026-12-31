@@ -8,13 +8,12 @@
   "archetype": "FLAT_MATRIX",
   "unit": null,
   "rows_count": 3,
-  "columns_count": 7,
+  "columns_count": 6,
   "headers": [
     "Stt",
     "Tên kỳ cấp gia hạn",
     "Số lượng thí sinh đã được cấp chứng chỉ lần đầu",
     "Số lượng thí sinh được cấp gia hạn chứng chỉ",
-    "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
     "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ",
     "Ghi chú"
   ],
@@ -25,7 +24,6 @@
       "Số lượng thí sinh đã được cấp chứng chỉ lần đầu": "",
       "Số lượng thí sinh được cấp gia hạn chứng chỉ": "",
       "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ": "",
-      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ_2": "",
       "Ghi chú": ""
     },
     {
@@ -34,7 +32,6 @@
       "Số lượng thí sinh đã được cấp chứng chỉ lần đầu": "",
       "Số lượng thí sinh được cấp gia hạn chứng chỉ": "",
       "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ": "",
-      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ_2": "",
       "Ghi chú": ""
     },
     {
@@ -43,7 +40,6 @@
       "Số lượng thí sinh đã được cấp chứng chỉ lần đầu": "Tổng cộng",
       "Số lượng thí sinh được cấp gia hạn chứng chỉ": "Tổng cộng",
       "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ": "Tổng cộng",
-      "Tỷ lệ % thí sinh cấp gia hạn chứng chỉ_2": "",
       "Ghi chú": ""
     }
   ],

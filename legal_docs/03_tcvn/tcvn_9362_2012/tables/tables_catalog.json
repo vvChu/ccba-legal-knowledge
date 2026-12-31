@@ -49,7 +49,7 @@
         "CHÚ THÍCH: Để định tên đất theo Bảng 2 phải cộng dần phần trăm hàm lượng hạt của đất nghiên cứu: Bắt đầu từ các hạt lớn hơn 200 mm, sau đó là các hạt lớn hơn 10 mm, tiếp đến là các hạt lớn hơn 2 mm ... Tên đất lấy theo chỉ tiêu đầu tiên được thỏa mãn trong thứ tự tên gọi ở Bảng 2."
       ],
       "pdf_page_start": 3,
-      "pdf_page_end": 5,
+      "pdf_page_end": 3,
       "referenced_by_clauses": [
         "muc-3-21",
         "muc-3-4",
@@ -76,7 +76,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 3,
-      "pdf_page_end": 5,
+      "pdf_page_end": 3,
       "referenced_by_clauses": [
         "muc-3-5"
       ]
@@ -100,7 +100,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 3,
-      "pdf_page_end": 5,
+      "pdf_page_end": 3,
       "referenced_by_clauses": [
         "muc-3-6"
       ]
@@ -129,7 +129,7 @@
         "CHÚ THÍCH 2: Khi xuyên đất, dùng hình nón có góc ở đỉnh là 60° và đường kính là 36 mm để xuyên tĩnh và 74 mm để xuyên động."
       ],
       "pdf_page_start": 4,
-      "pdf_page_end": 5,
+      "pdf_page_end": 4,
       "referenced_by_clauses": [
         "muc-3-7",
         "muc-7-10"
@@ -183,7 +183,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 5,
-      "pdf_page_end": 6,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
         "muc-3-9"
       ]
@@ -257,7 +257,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 6,
-      "pdf_page_end": 7,
+      "pdf_page_end": 6,
       "referenced_by_clauses": [
         "muc-3-13"
       ]
@@ -445,8 +445,7 @@
       "json_path": "tables/json/bang_17.json",
       "footnotes_count": 4,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- 1 - Bảng 17 cho phép sử dụng khi: a) Đất gồm nhiều lớp nằm ngang trong nền nhà và công trình (độ nghiêng không quá 0,1) thuộc những loại đất liệt kê ở bảng này; &nbsp;&nbsp;\\- b) Nếu bề rộng các móng băng riêng biệt nằm dưới các kết cấu chịu lực hoặc diện tích của các móng trụ không chênh nhau quá 2 lần; &nbsp;&nbsp;\\- c) Đối với nhà và công trình có chức năng khác với chức năng nêu ở bảng nhưng giống nhau về kết cấu tải trọng và đất có tính nén không vượt quá tính nén của đất nêu trong bảng; 2 - Bảng 17 không áp dụng cho các nhà sản xuất có tải trọng trên sàn lớn hơn 2 MPa.",
-        "&nbsp;&nbsp;\\- 1 - Bảng 17 cho phép sử dụng khi: a) Đất gồm nhiều lớp nằm ngang trong nền nhà và công trình (độ nghiêng không quá 0,1) thuộc những loại đất liệt kê ở bảng này;",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- 1 - Bảng 17 cho phép sử dụng khi: a) Đất gồm nhiều lớp nằm ngang trong nền nhà và công trình (độ nghiêng không quá 0,1) thuộc những loại đất liệt kê ở bảng này;",
         "&nbsp;&nbsp;\\- b) Nếu bề rộng các móng băng riêng biệt nằm dưới các kết cấu chịu lực hoặc diện tích của các móng trụ không chênh nhau quá 2 lần;",
         "&nbsp;&nbsp;\\- c) Đối với nhà và công trình có chức năng khác với chức năng nêu ở bảng nhưng giống nhau về kết cấu tải trọng và đất có tính nén không vượt quá tính nén của đất nêu trong bảng; 2 - Bảng 17 không áp dụng cho các nhà sản xuất có tải trọng trên sàn lớn hơn 2 MPa."
       ],
@@ -506,7 +505,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 35,
-      "pdf_page_end": 36,
+      "pdf_page_end": 35,
       "referenced_by_clauses": [
         "muc-14-2"
       ]
@@ -533,7 +532,7 @@
         "CHÚ THÍCH: Tử số là trị khối lượng thể tích của đất sét còn mẫu số là khối lượng thể tích của đất cát."
       ],
       "pdf_page_start": 35,
-      "pdf_page_end": 36,
+      "pdf_page_end": 35,
       "referenced_by_clauses": [
         "muc-14-3"
       ]
@@ -564,7 +563,7 @@
         "CHÚ THÍCH 2: Với những trị trung gian về độ chôn sâu tương đối h/d thì R xác định bằng nội suy."
       ],
       "pdf_page_start": 36,
-      "pdf_page_end": 38,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "muc-14-5",
         "muc-14-6"
@@ -593,7 +592,7 @@
         "CHÚ THÍCH: B là khoảng cách giữa các trục móng theo hướng tác dụng của lực ngang. Ở các trụ có dây chằng, B là khoảng cách giữa trục móng chịu nén và neo làm việc do nhổ."
       ],
       "pdf_page_start": 37,
-      "pdf_page_end": 38,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "muc-14-8"
       ]
@@ -641,8 +640,7 @@
       "json_path": "tables/json/bang_24.json",
       "footnotes_count": 2,
       "footnotes": [
-        "CHÚ THÍCH: Hệ số đối với cát bụi ẩm, sét và á sét ở chỉ số sệt 0,5 < $I_{s}$ ≤ 0,75 và á cát với 0,5 < $I_{s}$ ≤ 1 lần phải giảm đi 15 %.",
-        "CHÚ THÍCH: Hệ số  đối với cát bụi ẩm, sét và á sét ở chỉ số sệt 0,5 < $I_{s}$ ≤ 0,75 và á cát với 0,5 < $I_{s}$ ≤ 1 lần phải giảm đi 15 %."
+        "CHÚ THÍCH: Hệ số đối với cát bụi ẩm, sét và á sét ở chỉ số sệt 0,5 < $I_{s}$ ≤ 0,75 và á cát với 0,5 < $I_{s}$ ≤ 1 lần phải giảm đi 15 %."
       ],
       "pdf_page_start": 39,
       "pdf_page_end": 39,
@@ -701,7 +699,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 43,
-      "pdf_page_end": 44,
+      "pdf_page_end": 43,
       "referenced_by_clauses": [
         "muc-b-1",
         "muc-b-2",
@@ -809,8 +807,7 @@
       "json_path": "tables/json/bang_c_1.json",
       "footnotes_count": 2,
       "footnotes": [
-        "CHÚ THÍCH: Đối với những giá trị trung gian của m và n, đại lượng số được xác định bằng cách nội suy.",
-        "CHÚ THÍCH: Đối với những giá trị trung gian của m và n, đại lượng số  được xác định bằng cách nội suy."
+        "CHÚ THÍCH: Đối với những giá trị trung gian của m và n, đại lượng số được xác định bằng cách nội suy."
       ],
       "pdf_page_start": 46,
       "pdf_page_end": 46,
@@ -869,7 +866,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 48,
-      "pdf_page_end": 50,
+      "pdf_page_end": 49,
       "referenced_by_clauses": [
         "muc-c-1-8",
         "muc-c-1-9"
@@ -1014,7 +1011,7 @@
         "CHÚ THÍCH: Đối với đất sét có các giá trị trung gian e và $I_{s}$ cho phép xác định trị số $R_{0}$ bằng cách nội suy lúc đầu theo e đối với các giá trị $I_{s}$ = 0 và $I_{s}$ = 1, sau đó theo $I_{s}$ giữa các giá trị $R_{0}$ đã tìm đối với $I_{s}$ = 0 và $I_{s}$ = 1."
       ],
       "pdf_page_start": 56,
-      "pdf_page_end": 57,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "muc-d-1",
         "muc-d-2"

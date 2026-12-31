@@ -12,18 +12,18 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 01 (Điều 16. Hiệu lực thi hành)",
       "title_source": "section_context",
-      "rows_count": 7,
+      "rows_count": 8,
       "columns_count": 2,
       "headers": [
-        "Phụ lục I",
-        "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng"
+        "Phụ lục",
+        "Nội dung"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 1,
-      "pdf_page_end": 4,
+      "pdf_page_start": 8,
+      "pdf_page_end": 11,
       "referenced_by_clauses": []
     },
     {
@@ -49,7 +49,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 28,
-      "pdf_page_end": 31,
+      "pdf_page_end": 29,
       "referenced_by_clauses": []
     },
     {
@@ -75,7 +75,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 28,
-      "pdf_page_end": 31,
+      "pdf_page_end": 29,
       "referenced_by_clauses": []
     },
     {
@@ -127,7 +127,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 32,
-      "pdf_page_end": 36,
+      "pdf_page_end": 33,
       "referenced_by_clauses": []
     },
     {
@@ -180,7 +180,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 35,
-      "pdf_page_end": 38,
+      "pdf_page_end": 35,
       "referenced_by_clauses": []
     },
     {
@@ -232,7 +232,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 41,
-      "pdf_page_end": 44,
+      "pdf_page_end": 43,
       "referenced_by_clauses": []
     },
     {
@@ -257,7 +257,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 44,
-      "pdf_page_end": 47,
+      "pdf_page_end": 44,
       "referenced_by_clauses": []
     },
     {
@@ -283,7 +283,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 45,
-      "pdf_page_end": 47,
+      "pdf_page_end": 46,
       "referenced_by_clauses": []
     },
     {
@@ -306,7 +306,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 47,
-      "pdf_page_end": 50,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -338,7 +338,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 48,
-      "pdf_page_end": 51,
+      "pdf_page_end": 49,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -365,8 +365,8 @@
       "json_path": "tables/json/bang_3_4.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 49,
-      "pdf_page_end": 51,
+      "pdf_page_start": 50,
+      "pdf_page_end": 50,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -390,7 +390,7 @@
       "json_path": "tables/json/bang_3_5.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 50,
+      "pdf_page_start": 52,
       "pdf_page_end": 52,
       "referenced_by_clauses": [
         "phu-luc-iii"
@@ -415,8 +415,8 @@
       "json_path": "tables/json/bang_3_6.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 51,
-      "pdf_page_end": 52,
+      "pdf_page_start": 65,
+      "pdf_page_end": 65,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -444,8 +444,8 @@
       "json_path": "tables/json/bang_3_7.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 52,
-      "pdf_page_end": 52,
+      "pdf_page_start": 66,
+      "pdf_page_end": 68,
       "referenced_by_clauses": [
         "phu-luc-iii"
       ]
@@ -472,7 +472,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 53,
-      "pdf_page_end": 57,
+      "pdf_page_end": 54,
       "referenced_by_clauses": []
     },
     {
@@ -497,7 +497,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 55,
-      "pdf_page_end": 57,
+      "pdf_page_end": 56,
       "referenced_by_clauses": []
     },
     {
@@ -556,7 +556,7 @@
         "Ghi chú: Đối với các giá công tác xây dựng xác định trên cơ sở định mức dự toán xây dựng trong hệ thống định mức xây dựng do cơ quan có thẩm quyền ban hành, thì mã hiệu đơn giá được thể hiện phải đảm bảo đồng bộ, thống nhất với mã hiệu định mức trong hệ thống định mức xây dựng được ban hành."
       ],
       "pdf_page_start": 60,
-      "pdf_page_end": 62,
+      "pdf_page_end": 61,
       "referenced_by_clauses": []
     },
     {
@@ -568,11 +568,10 @@
       "title": "Bảng 22 (PHỤ LỤC IV)",
       "title_source": "section_context",
       "rows_count": 6,
-      "columns_count": 12,
+      "columns_count": 11,
       "headers": [
         "TÊN NHÓM CÔNG TÁC XÂY DỰNG",
         "MÃ HIỆU GIÁ CÔNG TÁC XÂY DỰNG",
-        "TÊN CÔNG TÁC",
         "TÊN CÔNG TÁC",
         "ĐƠN VỊ TÍNH",
         "KHỐI LƯỢNG",
@@ -588,7 +587,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 62,
-      "pdf_page_end": 64,
+      "pdf_page_end": 63,
       "referenced_by_clauses": []
     },
     {
@@ -612,7 +611,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 65,
-      "pdf_page_end": 67,
+      "pdf_page_end": 65,
       "referenced_by_clauses": [
         "phu-luc-v"
       ]
@@ -637,8 +636,8 @@
       "json_path": "tables/json/bang_5_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 65,
-      "pdf_page_end": 67,
+      "pdf_page_start": 67,
+      "pdf_page_end": 68,
       "referenced_by_clauses": [
         "phu-luc-v"
       ]
@@ -662,8 +661,8 @@
       "json_path": "tables/json/bang_5_3.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 66,
-      "pdf_page_end": 68,
+      "pdf_page_start": 69,
+      "pdf_page_end": 69,
       "referenced_by_clauses": [
         "phu-luc-v"
       ]
@@ -690,7 +689,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 67,
-      "pdf_page_end": 72,
+      "pdf_page_end": 68,
       "referenced_by_clauses": []
     },
     {

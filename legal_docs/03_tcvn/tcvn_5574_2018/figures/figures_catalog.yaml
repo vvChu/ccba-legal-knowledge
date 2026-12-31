@@ -3,7 +3,7 @@ okf_spec: v2.5 Universal
 doc_id: tcvn_5574_2018
 standard: TCVN 5574 2018
 total_figures: 40
-total_supporting_media: 7
+total_supporting_media: 8
 figures:
 - figure_id: FIG_1
   tag: '1'
@@ -664,6 +664,18 @@ figures:
   role: table_cell_sketch
   title: Hình phác họa ô bảng (tbl_l_1_da8aa9eb42)
   image_relpath: figures/images/tbl_l_1_da8aa9eb42.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_l_1_9c5089cb7f
+  tag: tbl_l_1_9c5089cb7f
+  slug: tbl_l_1_9c5089cb7f
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_9c5089cb7f)
+  image_relpath: figures/images/tbl_l_1_9c5089cb7f.png
   has_image: true
   parent_table_id: bang_l_1
   referenced_in:

@@ -17,8 +17,8 @@ figures:
   type: diagram
   source_clause: H.1.5.4
   role: standalone_figure
-  pdf_page_start: 40
-  pdf_page_end: 40
+  pdf_page_start: 47
+  pdf_page_end: 47
 - figure_id: FIG_QCVN10_H_2
   tag: H.2
   slug: hinh_h_2
@@ -31,5 +31,5 @@ figures:
   type: diagram
   source_clause: H.1.5.9
   role: standalone_figure
-  pdf_page_start: 41
-  pdf_page_end: 41
+  pdf_page_start: 47
+  pdf_page_end: 47

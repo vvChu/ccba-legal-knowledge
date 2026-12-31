@@ -15,7 +15,7 @@ Mẫu số 1:
 
 | TÊN NHÀ THẦU THI CÔNG XÂY DỰNG | TÊN NHÀ THẦU THI CÔNG XÂY DỰNG | TÊN NHÀ THẦU THI CÔNG XÂY DỰNG |
 | --- | --- | --- |
-| BẢN VẼ HOÀN CÔNG<br>Ngày ..... tháng ..... năm ..... | BẢN VẼ HOÀN CÔNG<br>Ngày ..... tháng ..... năm ..... | BẢN VẼ HOÀN CÔNG<br>Ngày ..... tháng ..... năm ..... |
+| BẢN VẼ HOÀN CÔNG<br>Ngày ..... tháng ..... năm ..... |  |  |
 | Người lập<br>(Ghi rõ họ tên,<br>chức vụ, chữ ký) | Chỉ huy trưởng công trình<br>hoặc giám đốc dự án<br>(Ghi rõ họ tên, chữ ký) | Tư vấn giám sát trưởng<br>(Ghi rõ họ tên, chức vụ, chữ ký) |
 
 ***Ghi chú:*** không áp dụng cho hình thức hợp đồng thầu chính, thầu phụ, hợp đồng EPC, hợp đồng chìa khóa trao tay. Kích thước dấu tùy thuộc kích cỡ chữ.

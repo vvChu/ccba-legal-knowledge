@@ -12,3 +12,6 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+A  cốt thép gia cường cho tường tại vị trí dầm thép chôn trong bê tông
+B  dầm thép liên kết
+C  sườn thép tăng cường

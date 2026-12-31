@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+1 - Cột; 		3 - Tháp chọc thủng;

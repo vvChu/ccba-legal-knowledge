@@ -12,3 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+C  đinh chống cắt cứng
+D  cốt đai hở

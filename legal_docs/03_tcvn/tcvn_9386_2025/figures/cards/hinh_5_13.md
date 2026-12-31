@@ -12,3 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+A - Bản neo
+B - Cốt thép đai bao quanh cốt thép cột

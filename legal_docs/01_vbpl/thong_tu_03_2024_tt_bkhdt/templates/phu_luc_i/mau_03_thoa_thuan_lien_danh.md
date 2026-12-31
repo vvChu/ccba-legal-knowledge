@@ -73,7 +73,7 @@ Các thành viên thống nhất phân công trách nhiệm để thực hiện 
 | 2 | Thành viên 2 |  |  | [tối thiểu 15%] |
 | 3 | Thành viên 3 |  |  | [tối thiểu 15%] |
 | ..... |  |  |  |  |
-| Tổng | Tổng | Tổng | .... | 100% |
+| Tổng |  |  | .... | 100% |
 
 **Điều 3. Hiệu lực của thỏa thuận liên danh**
 

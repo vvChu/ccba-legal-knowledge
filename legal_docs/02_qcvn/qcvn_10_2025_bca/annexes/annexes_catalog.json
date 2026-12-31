@@ -12,8 +12,8 @@
       "rel_path": "annexes/phu_luc_a_quy_dinh_ve_trang_bi_he_thong_bao_chay_tu_don.md",
       "sha256": "849a7663a7126980f12b31d84ef5901de0f625ebd26d14346d9d7f2981d58bb8",
       "clauses_count": 1,
-      "pdf_page_start": 16,
-      "pdf_page_end": 27,
+      "pdf_page_start": 30,
+      "pdf_page_end": 45,
       "referenced_by_clauses": []
     },
     {
@@ -24,8 +24,8 @@
       "rel_path": "annexes/phu_luc_b_quy_dinh_ve_trang_bi_he_thong_hong_nuoc_chua.md",
       "sha256": "51174e1ada939d0d4a7b70b4029f5295b9acba3fd7e3e6745efaedc3cbcf01dd",
       "clauses_count": 1,
-      "pdf_page_start": 27,
-      "pdf_page_end": 29,
+      "pdf_page_start": 45,
+      "pdf_page_end": 47,
       "referenced_by_clauses": []
     },
     {
@@ -36,8 +36,8 @@
       "rel_path": "annexes/phu_luc_c_quy_dinh_ve_trang_bi_he_thong_cap_nuoc_chua_c.md",
       "sha256": "0cc04b2e7d3a474310220d945917021a3c6d2e27d2688c9dddac1db2270a8e9f",
       "clauses_count": 1,
-      "pdf_page_start": 29,
-      "pdf_page_end": 30,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
         "muc-2-3-1",
         "muc-h-1-4-7",
@@ -52,8 +52,8 @@
       "rel_path": "annexes/phu_luc_d_quy_dinh_ve_trang_bi_phuong_tien_chua_chay_co.md",
       "sha256": "8bb74948d6d6cb561289c7d5e005716d2151762f1a586f8238c39beff5c0fc67",
       "clauses_count": 1,
-      "pdf_page_start": 30,
-      "pdf_page_end": 32,
+      "pdf_page_start": 49,
+      "pdf_page_end": 49,
       "referenced_by_clauses": [
         "muc-2-8-1",
         "phu-luc-d"
@@ -67,8 +67,8 @@
       "rel_path": "annexes/phu_luc_e_quy_dinh_ve_trang_bi_dung_cu_pha_do_tho_so.md",
       "sha256": "8ef6d6af4f78e4f0a034cf6f93fef440e3aef857b105fd2f928c137e54364a42",
       "clauses_count": 1,
-      "pdf_page_start": 32,
-      "pdf_page_end": 33,
+      "pdf_page_start": 49,
+      "pdf_page_end": 49,
       "referenced_by_clauses": []
     },
     {
@@ -79,8 +79,8 @@
       "rel_path": "annexes/phu_luc_f_quy_dinh_ve_trang_bi_mat_na_loc_doc_va_mat_na.md",
       "sha256": "1d1c1a0060a94c315f40d29f135a4ab9dbce8b3d530f24df7b4d988df1d20e08",
       "clauses_count": 1,
-      "pdf_page_start": 33,
-      "pdf_page_end": 34,
+      "pdf_page_start": 49,
+      "pdf_page_end": 49,
       "referenced_by_clauses": []
     },
     {
@@ -91,8 +91,8 @@
       "rel_path": "annexes/phu_luc_g_quy_dinh_ve_trang_bi_he_thong_loa_thong_bao_v.md",
       "sha256": "8a5f3989e17fe8f4cdbd04e2c0de755a0a7792d3ff591f29b7b918ed41fc30c7",
       "clauses_count": 1,
-      "pdf_page_start": 34,
-      "pdf_page_end": 35,
+      "pdf_page_start": 49,
+      "pdf_page_end": 49,
       "referenced_by_clauses": []
     },
     {
@@ -103,8 +103,8 @@
       "rel_path": "annexes/phu_luc_h_yeu_cau_ve_thiet_ke_lap_dat_he_thong_cap_nuoc_chua_chay.md",
       "sha256": "6b657e261fce86025320fc1526111a019d782503b2e1894b3e4b0f947eb9762f",
       "clauses_count": 50,
-      "pdf_page_start": 35,
-      "pdf_page_end": 48,
+      "pdf_page_start": 49,
+      "pdf_page_end": 49,
       "referenced_by_clauses": []
     }
   ]

@@ -20,7 +20,7 @@ Công trình ảnh hưởng lớn đến an toàn, lợi ích cộng đồng là
 
 | Mã số | Loại công trình | Loại công trình | Cấp công trình |
 | --- | --- | --- | --- |
-| I | CÔNG TRÌNH DÂN DỤNG | CÔNG TRÌNH DÂN DỤNG |  |
+| I | CÔNG TRÌNH DÂN DỤNG |  |  |
 | I.1 | Nhà ở | Các tòa nhà chung cư, nhà ở tập thể khác | Cấp III trở lên |
 | I.2 | Công trình công cộng |  |  |
 | I.2.1 | Công trình giáo dục, đào tạo, nghiên cứu |  | Cấp III trở lên |

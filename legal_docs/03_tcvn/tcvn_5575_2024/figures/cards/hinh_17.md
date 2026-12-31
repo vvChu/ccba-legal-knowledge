@@ -8,3 +8,10 @@
 </p>
 
 <p align="center"><strong>Hình 17 — Các sơ đồ kết cấu không gian rỗng</strong></p>
+
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**
+- 1 Thanh cánh
+- 2 Thanh xiên
+- 3 Thanh ngang

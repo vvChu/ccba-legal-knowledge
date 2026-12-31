@@ -21,7 +21,7 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | STT | Loại công trình | Tiêu chí phân cấp | Cấp công trình — Đặc biệt | Cấp công trình — I | Cấp công trình — II | Cấp công trình — III | Cấp công trình — IV | Cấp công trình |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **1.1.1** | **Công trình giáo dục, đào tạo** |  |  |  |  |  |  |  |
-| 1.1.1 | 1.1.1.1 Nhà trẻ, trường mẫu giáo, trường mầm non | Mức độ quan trọng | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô |
+| 1.1.1 | 1.1.1.1 Nhà trẻ, trường mẫu giáo, trường mầm non | Mức độ quan trọng | Cấp III với mọi quy mô |  |  |  |  |  |
 | 1.1.1 | 1.1.1.2 Trường tiểu học | Tổng số học sinh toàn trường |  |  | ≥700 | <700 |  |  |
 | 1.1.1 | 1.1.1.3 Trường trung học cơ sở, trường trung học phổ thông, trường phổ thông có nhiều cấp học | Tổng số học sinh toàn trường |  |  | ≥1.350 | <1.350 |  |  |
 | 1.1.1 | 1.1.1.4 Cơ sở giáo dục đại học; trường cao đẳng, trường trung cấp, trường trung học nghề; trung tâm giáo dục nghề nghiệp, trung tâm giáo dục thường xuyên | Tổng số sinh viên toàn trường |  | >8.000 | 5.000 ÷ 8.000 | <5.000 |  |  |
@@ -38,7 +38,7 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | 1.1.4 | 1.1.4.2 Nhà hát, rạp chiếu phim, rạp xiếc | Tổng sức chứa khán giả (nghìn người) | >3 | >1,2 ÷ 3 | >0,3 ÷ 1,2 | ≤0,3 |  |  |
 | 1.1.4 | 1.1.4.3 Bảo tàng, thư viện, triển lãm, nhà trưng bày | Mức độ quan trọng |  | Quốc gia | Tỉnh, Ngành | Các trường hợp còn lại |  |  |
 | 1.1.5 | Chợ | Số điểm kinh doanh |  |  |  | >400 | ≤400 |  |
-| 1.1.6 | Công trình tôn giáo | Mức độ quan trọng | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô |
+| 1.1.6 | Công trình tôn giáo | Mức độ quan trọng | Cấp III với mọi quy mô |  |  |  |  |  |
 | 1.1.7 | Trụ sở cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội | Mức độ quan trọng | Nhà Quốc hội, Phủ Chủ tịch, Trụ sở Chính phủ, Trụ sở Trung ương Đảng; các công trình đặc biệt quan trọng khác | Trụ sở làm việc của: Tỉnh ủy; HĐND, UBND cấp tỉnh; Bộ; Tòa án nhân dân, Viện kiểm sát nhân dân tối cao | Trụ sở làm việc: cấp Cục, cấp Sở và cấp tương đương; Tòa án nhân dân, Viện kiểm sát nhân dân cấp tỉnh, khu vực | Trụ sở làm việc của: Đảng ủy, HĐND, UBND cấp xã và cấp tương đương |  |  |
 | 1.1.8 | Cơ sở vận hành lò phản ứng hạt nhân nghiên cứu | Công suất nhiệt thiết kế (MWt) | ≥20 | 2 ÷ <20 | <2 |  |  |  |
 
@@ -54,7 +54,7 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **1.2.1** | **Công trình sản xuất vật liệu xây dựng, sản phẩm xây dựng** |  |  |  |  |  |  |
 | **1.2.1** | **1.2.1.1 Khai thác mỏ khoáng sản làm vật liệu xây dựng (đá vôi xi măng, đất sét xi măng, phụ gia xi măng, cao lanh, fenspat, đất sét chịu lửa, đất sét trắng, cát trắng, đôlômit, đá làm ốp lát, đá vôi làm vôi, đá xây dựng, các loại khoáng sản làm vật liệu xây dựng khác)** |  |  |  |  |  |  |
-| 1.2.1 | a) Công trình có sử dụng vật liệu nổ | Mức độ quan trọng | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô |
+| 1.2.1 | a) Công trình có sử dụng vật liệu nổ | Mức độ quan trọng | Cấp II với mọi quy mô |  |  |  |  |
 | 1.2.1 | b) Công trình không sử dụng vật liệu nổ | TCS (triệu m3 sản phẩm/năm) |  |  | ≥1 | <1 |  |
 | 1.2.1 | 1.2.1.2 Nhà máy sản xuất clinker, xi măng; trạm nghiền, trạm phân phối xi măng | TCS (triệu tấn/năm) |  | ≥2 | <2 |  |  |
 | 1.2.1 | 1.2.1.3 Nhà máy sản xuất sản phẩm, cấu kiện bê tông thông thường; nhà máy sản xuất gạch bê tông | TCS (nghìn m3 thành phẩm/năm) |  |  | >150 | ≤150 |  |
@@ -99,9 +99,9 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | 1.2.3 | 1.2.3.4 Mỏ quặng lộ thiên | TSL (triệu tấn quặng/năm) |  |  | ≥2 | <2 |  |
 | 1.2.3 | 1.2.3.5 Nhà máy sàng tuyển than | TSL (triệu tấn/năm) |  | >5 | 2 ÷ 5 | <2 |  |
 | 1.2.3 | 1.2.3.6 Nhà máy tuyển/làm giàu quặng (bao gồm cả tuyển quặng bô xít) | TSL (triệu tấn/năm) |  | >7 | 3 ÷ 7 | <3 |  |
-| 1.2.3 | 1.2.3.7 Công trình sản xuất alumin | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.2.3 | 1.2.3.7 Công trình sản xuất alumin | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |
 | **1.2.4** | **Công trình dầu khí** |  |  |  |  |  |  |
-| 1.2.4 | 1.2.4.1 Công trình khai thác trên biển (giàn khai thác) | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.2.4 | 1.2.4.1 Công trình khai thác trên biển (giàn khai thác) | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |
 | 1.2.4 | 1.2.4.2 Công trình lọc, hóa dầu (không bao gồm các công trình quy định tại điểm b mục 1.2.6.2 của Bảng này) | TCS (triệu tấn/năm) | ≥5 | <5 |  |  |  |
 | 1.2.4 | 1.2.4.3 Công trình chế biến khí | TCS (triệu m3 khí/ngày) | ≥10 | <10 |  |  |  |
 | 1.2.4 | 1.2.4.4 Công trình sản xuất nhiên liệu sinh học | TCS (nghìn tấn sản phẩm/năm) | >500 | 200 ÷ 500 | <200 |  |  |
@@ -112,7 +112,7 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | **1.2.5** | **1.2.5.1 Công trình nhiệt điện** |  |  |  |  |  |  |
 | 1.2.5 | a) Công trình nhiệt điện đốt than | Công suất tổ máy (MW) | ≥600 | 300 ÷ <600 | 50 ÷ <300 | <50 |  |
 | 1.2.5 | b) Công trình nhiệt điện đốt khí | Công suất tổ máy (MW) | ≥750 | 450 ÷ <750 | 50 ÷ <450 | <50 |  |
-| 1.2.5 | 1.2.5.2 Nhà máy điện hạt nhân | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô |
+| 1.2.5 | 1.2.5.2 Nhà máy điện hạt nhân | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô |  |  |  |  |
 | **1.2.5** | **1.2.5.3 Công trình thủy điện** |  |  |  |  |  |  |
 | 1.2.5 | a) Nhà máy | Tổng công suất lắp máy (MW) | >1.000 | >50 ÷ 1.000 | >30 ÷ 50 | ≤30 |  |
 | 1.2.5 | b) Hồ chứa | Dung tích hồ chứa nước ứng với mực nước dâng bình thường (triệu m3) | >1.000 | >200 ÷ 1.000 | >20 ÷ 200 | ≥3 ÷ 20 | <3 |
@@ -133,7 +133,7 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | 1.2.5 | 1.2.5.9 Công trình điện sinh khối | TCS (MW) |  | >30 | 10 ÷ 30 | <10 |  |
 | 1.2.5 | 1.2.5.10 Công trình điện khí biogas | TCS (MW) |  | >15 | 5 ÷ 15 | <5 |  |
 | 1.2.5 | 1.2.5.11 Đường dây và trạm biến áp | Điện áp (kV) | ≥500 | 220 | 110 | >35 ÷ <110 | ≤35 |
-| 1.2.5 | 1.2.5.12 Cửa hàng/Trạm bán lẻ xăng, dầu, khí hóa lỏng; trạm cấp/sạc điện, pin điện. | Mức độ quan trọng | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô |
+| 1.2.5 | 1.2.5.12 Cửa hàng/Trạm bán lẻ xăng, dầu, khí hóa lỏng; trạm cấp/sạc điện, pin điện. | Mức độ quan trọng | Cấp III với mọi quy mô |  |  |  |  |
 | **1.2.6** | **Công trình hóa chất** |  |  |  |  |  |  |
 | **1.2.6** | **1.2.6.1 Công trình sản xuất sản phẩm phân bón và hóa chất bảo vệ thực vật** |  |  |  |  |  |  |
 | 1.2.6 | a) Công trình sản xuất phân bón đơn, phức hợp (có phản ứng hóa học, bao gồm: Urê, DAP, MAP, SA, NPK phức hợp, supe lân,…) | TSL (nghìn tấn sản phẩm/năm) |  | ≥50 | 10 ÷ <50 | <10 |  |
@@ -142,7 +142,7 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | **1.2.6** | **1.2.6.2 Công trình sản xuất sản phẩm hóa chất cơ bản, hóa dầu, hóa dược, hóa mỹ phẩm và hóa chất khác** |  |  |  |  |  |  |
 | 1.2.6 | a) Công trình sản xuất hóa chất cơ bản (axít, kiềm, clo…), hóa chất nguy hiểm, hóa chất vô cơ, hữu cơ, hóa chất công nghiệp khác (bao gồm hóa chất tinh khiết, muối, thuốc tuyển quặng apatit…) | TSL (nghìn tấn sản phẩm/năm) |  | ≥10 | <10 |  |  |
 | 1.2.6 | b) Công trình sản xuất, kho trạm chiết nạp sản phẩm hóa dầu (nguyên liệu nhựa PP, PE, PVC, PS, ABS, PET, SV, sợi, DOP, SM, VCM, Polystyren, PTA, MEG, BTX, cao su tổng hợp và các sản phẩm khác) | TSL (nghìn tấn sản phẩm/năm) |  | ≥50 | <50 |  |  |
-| 1.2.6 | c) Công trình sản xuất sản phẩm hóa dược (chiết xuất, tinh chế hoạt chất thiên nhiên và tổng hợp từ hóa chất)<br>Ghi chú:<br>- Không bao gồm công trình sản xuất thuốc và vật tư y tế; sơ chế, bào chế, sản xuất thuốc đông y.<br>- Công trình sản xuất sản phẩm tinh dầu chiết xuất từ thực vật chỉ xác định cấp công trình theo quy mô kết cấu quy định tại Phụ lục II Thông tư này. | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.2.6 | c) Công trình sản xuất sản phẩm hóa dược (chiết xuất, tinh chế hoạt chất thiên nhiên và tổng hợp từ hóa chất)<br>Ghi chú:<br>- Không bao gồm công trình sản xuất thuốc và vật tư y tế; sơ chế, bào chế, sản xuất thuốc đông y.<br>- Công trình sản xuất sản phẩm tinh dầu chiết xuất từ thực vật chỉ xác định cấp công trình theo quy mô kết cấu quy định tại Phụ lục II Thông tư này. | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |
 | 1.2.6 | d) Công trình sản xuất các sản phẩm tẩy rửa, hóa mỹ phẩm (kem giặt, bột giặt, nước cọ rửa, xà phòng giặt; dầu gội đầu, sữa tắm, kem đánh răng, xà phòng tắm,…) | TSL (nghìn tấn sản phẩm/năm) |  | ≥15 | 10 ÷ <15 | <10 |  |
 | **1.2.6** | **1.2.6.3 Công trình sản xuất sản phẩm nguồn điện hóa học** |  |  |  |  |  |  |
 | 1.2.6 | a) Công trình sản xuất pin hóa học | TSL (triệu viên/năm) |  | >250 | 150 ÷ 250 | <150 |  |
@@ -161,15 +161,15 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | 1.2.6 | b) Công trình sản xuất mực in | TSL (nghìn tấn sản phẩm/năm) |  |  | >20 | 5 ÷ 20 | <5 |
 | 1.2.6 | 1.2.6.7 Công trình tuyển quặng apatit | TSL (nghìn tấn sản phẩm/năm) |  | ≥100 | <100 |  |  |
 | **1.2.6** | **1.2.6.8 Công trình sản xuất, chứa vật liệu nổ, tiền chất thuốc nổ** |  |  |  |  |  |  |
-| 1.2.6 | a) Công trình sản xuất vật liệu nổ công nghiệp, tiền chất thuốc nổ | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô |
+| 1.2.6 | a) Công trình sản xuất vật liệu nổ công nghiệp, tiền chất thuốc nổ | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô |  |  |  |  |
 | 1.2.6 | b) Kho chứa vật liệu nổ công nghiệp |  |  |  |  |  |  |
-| 1.2.6 | Kho hầm lò, kho ngầm | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.2.6 | Kho hầm lò, kho ngầm | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |
 | 1.2.6 | Kho cố định nổi và nửa ngầm | Sức chứa (tấn) |  | >10 | ≤10 |  |  |
-| 1.2.6 | Kho lưu động | Mức độ quan trọng | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô |
+| 1.2.6 | Kho lưu động | Mức độ quan trọng | Cấp II với mọi quy mô |  |  |  |  |
 | 1.2.6 | c) Kho chứa tiền chất thuốc nổ |  |  |  |  |  |  |
-| 1.2.6 | Kho hầm lò, kho ngầm | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.2.6 | Kho hầm lò, kho ngầm | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |
 | 1.2.6 | Kho cố định nổi và nửa ngầm | Sức chứa (tấn) |  | >50 | ≤50 |  |  |
-| 1.2.6 | Kho lưu động | Mức độ quan trọng | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô |
+| 1.2.6 | Kho lưu động | Mức độ quan trọng | Cấp II với mọi quy mô |  |  |  |  |
 | 1.2.6 | 1.2.6.9 Kho chứa hóa chất nguy hiểm (không bao gồm kho chứa vật liệu nổ công nghiệp, tiền chất thuốc nổ) | Sức chứa lớn nhất (tấn) |  | ≥1.000 | 500 ÷ <1.000 | 100 ÷ <500 | <100 |
 | **1.2.7** | **Công trình công nghiệp nhẹ** |  |  |  |  |  |  |
 | **1.2.7** | **1.2.7.1 Công nghiệp thực phẩm** |  |  |  |  |  |  |
@@ -189,12 +189,12 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | 1.2.7 | i) Nhà máy sản xuất thuốc lá | TSL (triệu bao thuốc lá/năm) |  | >200 | 50 ÷ 200 | <50 |  |
 | 1.2.7 | k) Nhà máy sản xuất /lắp ráp điện tử (ti vi, máy tính và sản phẩm tương đương), điện lạnh (điều hòa, tủ lạnh và sản phẩm tương đương) | TSL (nghìn sản phẩm/năm) |  | >300 | 100 ÷ 300 | <100 |  |
 | 1.2.7 | l) Nhà máy chế tạo linh kiện, phụ tùng thông tin và điện tử (mạch in điện tử, IC và sản phẩm tương đương) | TSL (triệu sản phẩm/năm) |  | >400 | 300 ÷ 400 | <300 |  |
-| 1.2.7 | m) Nhà máy in tiền | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô |
+| 1.2.7 | m) Nhà máy in tiền | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô |  |  |  |  |
 | **1.2.7** | **1.2.7.3 Công nghiệp chế biến nông, thủy và hải sản** |  |  |  |  |  |  |
 | 1.2.7 | a) Nhà máy chế biến thủy, hải sản | TSL (tấn nguyên liệu/ngày) |  | >300 | 100 ÷ 300 | <100 |  |
 | 1.2.7 | b) Nhà máy chế biến đồ hộp | TSL (tấn nguyên liệu/ngày) |  |  | ≥100 | <100 |  |
 | 1.2.7 | c) Nhà máy xay xát, lau bóng gạo | TSL (nghìn tấn sản phẩm/năm) |  | >200 | 100 ÷ 200 | 1 ÷ <100 | <1 |
-| 1.2.8 | Cơ sở chuyển hoá, làm giàu urani; cơ sở chế tạo, tái chế nhiên liệu hạt nhân; cơ sở lưu giữ, xử lý, chôn cất nhiên liệu hạt nhân đã qua sử dụng | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô |
+| 1.2.8 | Cơ sở chuyển hoá, làm giàu urani; cơ sở chế tạo, tái chế nhiên liệu hạt nhân; cơ sở lưu giữ, xử lý, chôn cất nhiên liệu hạt nhân đã qua sử dụng | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô |  |  |  |  |
 
 **Ghi chú:**
 
@@ -209,29 +209,29 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | STT | Loại công trình | Tiêu chí phân cấp | Cấp công trình — Đặc biệt | Cấp công trình — I | Cấp công trình — II | Cấp công trình — III | Cấp công trình — III | Cấp công trình — IV | Cấp công trình — IV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **1.3.1** | **Công trình cấp nước** |  |  |  |  |  |  |  |  |
-| 1.3.1 | 1.3.1.1 Nhà máy nước, công trình xử lý nước sạch (bao gồm cả công trình xử lý bùn cặn) | TCS (nghìn m3/ngày đêm) | ≥150 | 30 ÷ <150 | 10 ÷ <30 | <10 | <10 |  |  |
-| 1.3.1 | 1.3.1.2 Trạm bơm nước thô, nước sạch hoặc tăng áp (bao gồm cả bể chứa nước nếu có) | TCS (nghìn m3/ngày đêm) | ≥180 | 40 ÷ <180 | 12 ÷ <40 | <12 | <12 |  |  |
+| 1.3.1 | 1.3.1.1 Nhà máy nước, công trình xử lý nước sạch (bao gồm cả công trình xử lý bùn cặn) | TCS (nghìn m3/ngày đêm) | ≥150 | 30 ÷ <150 | 10 ÷ <30 | <10 |  |  |  |
+| 1.3.1 | 1.3.1.2 Trạm bơm nước thô, nước sạch hoặc tăng áp (bao gồm cả bể chứa nước nếu có) | TCS (nghìn m3/ngày đêm) | ≥180 | 40 ÷ <180 | 12 ÷ <40 | <12 |  |  |  |
 | **1.3.2** | **Công trình thoát nước** |  |  |  |  |  |  |  |  |
-| 1.3.2 | 1.3.2.1 Hồ điều hòa | Diện tích (ha) |  | ≥20 | 15 ÷ <20 | 1 ÷ <15 | 1 ÷ <15 | <1 | <1 |
-| 1.3.2 | 1.3.2.2 Trạm bơm nước mưa (bao gồm cả bể chứa nước nếu có) | TCS (m3/s) |  | ≥25 | 10 ÷ <25 | <10 | <10 |  |  |
-| 1.3.2 | 1.3.2.3 Công trình, nhà máy xử lý nước thải (bao gồm các công trình trong cùng hệ thống xử lý nước thải) | TCS (nghìn m3/ngày đêm) | ≥100 | 20 ÷ <100 | 10 ÷ <20 | <10 | <10 |  |  |
-| 1.3.2 | 1.3.2.4 Trạm bơm nước thải (bao gồm cả bể chứa nước nếu có) | TCS (m3/h) | ≥4.000 | 1.200 ÷ <4.000 | 700 ÷ <1.200 | <700 | <700 |  |  |
-| 1.3.2 | 1.3.2.5 Công trình xử lý bùn | TCS (m3/ngày đêm) |  | ≥1.000 | 200 ÷ <1.000 | <200 | <200 |  |  |
+| 1.3.2 | 1.3.2.1 Hồ điều hòa | Diện tích (ha) |  | ≥20 | 15 ÷ <20 | 1 ÷ <15 |  | <1 |  |
+| 1.3.2 | 1.3.2.2 Trạm bơm nước mưa (bao gồm cả bể chứa nước nếu có) | TCS (m3/s) |  | ≥25 | 10 ÷ <25 | <10 |  |  |  |
+| 1.3.2 | 1.3.2.3 Công trình, nhà máy xử lý nước thải (bao gồm các công trình trong cùng hệ thống xử lý nước thải) | TCS (nghìn m3/ngày đêm) | ≥100 | 20 ÷ <100 | 10 ÷ <20 | <10 |  |  |  |
+| 1.3.2 | 1.3.2.4 Trạm bơm nước thải (bao gồm cả bể chứa nước nếu có) | TCS (m3/h) | ≥4.000 | 1.200 ÷ <4.000 | 700 ÷ <1.200 | <700 |  |  |  |
+| 1.3.2 | 1.3.2.5 Công trình xử lý bùn | TCS (m3/ngày đêm) |  | ≥1.000 | 200 ÷ <1.000 | <200 |  |  |  |
 | **1.3.3** | **Công trình xử lý chất thải rắn (CTR)** |  |  |  |  |  |  |  |  |
 | 1.3.3 | 1.3.3.1 Cơ sở xử lý CTR thông thường |  |  |  |  |  |  |  |  |
-| 1.3.3 | a) Trạm trung chuyển | TCS (tấn/ngày đêm) |  | ≥500 | 200 ÷ <500 | 100 ÷ <200 | 100 ÷ <200 | <100 | <100 |
-| 1.3.3 | b) Cơ sở xử lý CTR | TCS (tấn/ngày đêm) | ≥500 | 200 ÷ <500 | 50 ÷ <200 | <50 | <50 |  |  |
-| 1.3.3 | 1.3.3.2 Cơ sở xử lý CTR nguy hại | TCS (tấn/ngày đêm) |  | >100 | 20 ÷ 100 | <20 | <20 |  |  |
-| 1.3.4 | Công viên | Diện tích (ha) |  | >20 | 10 ÷ 20 | 5 ÷ <10 | 5 ÷ <10 | <5 | <5 |
-| 1.3.5 | Nghĩa trang Nghĩa trang Quốc gia: Cấp I với mọi quy mô. | Diện tích (ha) |  | >60 | 30 ÷ 60 | 10 ÷ <30 | 10 ÷ <30 | <10 | <10 |
-| 1.3.6 | Nhà tang lễ | Mức độ quan trọng | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II |
-| 1.3.7 | Cơ sở hỏa táng | Mức độ quan trọng | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô | Cấp II với mọi quy mô |
-| 1.3.8 | Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị | Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị | Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị | Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị | Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị | Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị |  |  |  |
-| 1.3.8 | 1.3.8.1 Nhà để xe ô tô ngầm* | Số chỗ để xe ô tô |  | ≥500 | 300 ÷ <500 | <300 | <300 |  |  |
-| 1.3.8 | 1.3.8.2 Nhà để xe ô tô nổi* | Số chỗ để xe ô tô |  | ≥1.000 | 500 ÷ <1.000 | 100 ÷ <500 | 100 ÷ <500 | <100 | <100 |
-| 1.3.8 | 1.3.8.3 Sân bãi để xe, máy móc, thiết bị (không có mái che) | Tổng diện tích (ha) |  |  |  | >2,5 | >2,5 | ≤2,5 | ≤2,5 |
+| 1.3.3 | a) Trạm trung chuyển | TCS (tấn/ngày đêm) |  | ≥500 | 200 ÷ <500 | 100 ÷ <200 |  | <100 |  |
+| 1.3.3 | b) Cơ sở xử lý CTR | TCS (tấn/ngày đêm) | ≥500 | 200 ÷ <500 | 50 ÷ <200 | <50 |  |  |  |
+| 1.3.3 | 1.3.3.2 Cơ sở xử lý CTR nguy hại | TCS (tấn/ngày đêm) |  | >100 | 20 ÷ 100 | <20 |  |  |  |
+| 1.3.4 | Công viên | Diện tích (ha) |  | >20 | 10 ÷ 20 | 5 ÷ <10 |  | <5 |  |
+| 1.3.5 | Nghĩa trang Nghĩa trang Quốc gia: Cấp I với mọi quy mô. | Diện tích (ha) |  | >60 | 30 ÷ 60 | 10 ÷ <30 |  | <10 |  |
+| 1.3.6 | Nhà tang lễ | Mức độ quan trọng | Nhà tang lễ Quốc gia: Cấp I; các trường hợp khác: Cấp II |  |  |  |  |  |  |
+| 1.3.7 | Cơ sở hỏa táng | Mức độ quan trọng | Cấp II với mọi quy mô |  |  |  |  |  |  |
+| 1.3.8 | Nhà để xe ô tô; sân bãi để xe, máy móc, thiết bị |  |  |  |  |  |  |  |  |
+| 1.3.8 | 1.3.8.1 Nhà để xe ô tô ngầm* | Số chỗ để xe ô tô |  | ≥500 | 300 ÷ <500 | <300 |  |  |  |
+| 1.3.8 | 1.3.8.2 Nhà để xe ô tô nổi* | Số chỗ để xe ô tô |  | ≥1.000 | 500 ÷ <1.000 | 100 ÷ <500 |  | <100 |  |
+| 1.3.8 | 1.3.8.3 Sân bãi để xe, máy móc, thiết bị (không có mái che) | Tổng diện tích (ha) |  |  |  | >2,5 |  | ≤2,5 |  |
 | 1.3.9 | Đường cáp truyền tín hiệu viễn thông | Mức độ quan trọng | Liên quốc gia | Liên tỉnh | Nội tỉnh |  |  |  |  |
-| 1.3.10 | Công trình lấn biển | Diện tích (ha) |  |  | ≥300 | <300 | <300 |  |  |
+| 1.3.10 | Công trình lấn biển | Diện tích (ha) |  |  | ≥300 | <300 |  |  |  |
 
 **Ghi chú:**
 
@@ -255,13 +255,13 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | 1.4.1 | 1.4.1.4 Các loại đường khác (không bao gồm mục 1.4.1.1 và 1.4.1.2):<br>a) Đường nông thôn<br>b) Đường chuyên dùng để phục vụ vận chuyển, đi lại của một hoặc một số tổ chức, cá nhân (ví dụ: đường lâm nghiệp, đường khai thác mỏ, đường tạm phục vụ thi công, đường trong khu vui chơi, nghỉ dưỡng,…)<br>Ghi chú: Đường thử nghiệm xe ô tô xác định cấp theo mục 1.4.1.1.<br>c) Đường xe đạp; đường đi bộ | Mức độ quan trọng |  |  |  |  | Mọi quy mô |  |
 | **1.4.2** | **Công trình đường sắt** |  |  |  |  |  |  |  |
 | **1.4.2** | **1.4.2.1 Đường sắt đô thị** |  |  |  |  |  |  |  |
-| 1.4.2 | a) Đường tàu điện ngầm | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô | Cấp đặc biệt với mọi quy mô |
-| 1.4.2 | b) Đường tàu điện đi trên mặt đất, đường tàu điện trên cao, đường sắt một ray tự động dẫn hướng và đường xe điện bánh sắt | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.4.2 | a) Đường tàu điện ngầm | Mức độ quan trọng | Cấp đặc biệt với mọi quy mô |  |  |  |  |  |
+| 1.4.2 | b) Đường tàu điện đi trên mặt đất, đường tàu điện trên cao, đường sắt một ray tự động dẫn hướng và đường xe điện bánh sắt | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |  |
 | 1.4.2 | 1.4.2.2 Đường sắt quốc gia, đường sắt địa phương (không bao gồm mục 1.4.2.1), khổ đường 1.435 mm | Tốc độ thiết kế (km/h) | ≥200 | 120 ÷ <200 | 80 ÷ <120 | <80 |  |  |
 | 1.4.2 | 1.4.2.3 Đường sắt quốc gia, đường sắt địa phương (không bao gồm mục 1.4.2.1), khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm | Tốc độ thiết kế (km/h) |  | 100 ÷ 120 | 60 ÷ <100 | <60 |  |  |
 | **1.4.2** | **1.4.2.4 Đường sắt chuyên dùng** |  |  |  |  |  |  |  |
-| 1.4.2 | a) Có nối ray với đường sắt quốc gia hoặc đường sắt địa phương | Tốc độ thiết kế (km/h) | - Trường hợp nối ray với đường sắt khổ đường 1.435 mm: Xác định cấp theo mục 1.4.2.2<br>- Trường hợp nối ray với đường sắt khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm: Xác định cấp theo mục 1.4.2.3 | - Trường hợp nối ray với đường sắt khổ đường 1.435 mm: Xác định cấp theo mục 1.4.2.2<br>- Trường hợp nối ray với đường sắt khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm: Xác định cấp theo mục 1.4.2.3 | - Trường hợp nối ray với đường sắt khổ đường 1.435 mm: Xác định cấp theo mục 1.4.2.2<br>- Trường hợp nối ray với đường sắt khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm: Xác định cấp theo mục 1.4.2.3 | - Trường hợp nối ray với đường sắt khổ đường 1.435 mm: Xác định cấp theo mục 1.4.2.2<br>- Trường hợp nối ray với đường sắt khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm: Xác định cấp theo mục 1.4.2.3 | - Trường hợp nối ray với đường sắt khổ đường 1.435 mm: Xác định cấp theo mục 1.4.2.2<br>- Trường hợp nối ray với đường sắt khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm: Xác định cấp theo mục 1.4.2.3 | - Trường hợp nối ray với đường sắt khổ đường 1.435 mm: Xác định cấp theo mục 1.4.2.2<br>- Trường hợp nối ray với đường sắt khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm: Xác định cấp theo mục 1.4.2.3 |
-| 1.4.2 | b) Không nối ray với đường sắt quốc gia hoặc đường sắt địa phương | Mức độ quan trọng | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô | Cấp III với mọi quy mô |
+| 1.4.2 | a) Có nối ray với đường sắt quốc gia hoặc đường sắt địa phương | Tốc độ thiết kế (km/h) | - Trường hợp nối ray với đường sắt khổ đường 1.435 mm: Xác định cấp theo mục 1.4.2.2<br>- Trường hợp nối ray với đường sắt khổ đường 1.000 mm; đường lồng, khổ đường (1.435 - 1.000) mm: Xác định cấp theo mục 1.4.2.3 |  |  |  |  |  |
+| 1.4.2 | b) Không nối ray với đường sắt quốc gia hoặc đường sắt địa phương | Mức độ quan trọng | Cấp III với mọi quy mô |  |  |  |  |  |
 | **1.4.3** | **Công trình cầu** |  |  |  |  |  |  |  |
 | 1.4.3 | 1.4.3.1 Cầu phao | Lưu lượng quy đổi (xe/ngày đêm) |  | >3.000 | 1.000 ÷ 3.000 | 700 ÷ <1.000 | 500 ÷ <700 |  |
 | **1.4.4** | **Công trình đường thủy nội địa** |  |  |  |  |  |  |  |
@@ -288,9 +288,9 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 | 1.4.6 | 1.4.6.1 Nhà ga hàng không (Nhà ga chính) | Lượt hành khách (triệu khách/năm) | ≥10 | <10 |  |  |  |  |
 | 1.4.6 | 1.4.6.2 Đường cất hạ cánh, đường lăn, sân đỗ tàu bay và các công trình tại khu vực phục vụ cho tàu bay cất, hạ cánh và lăn đến sân đỗ | Cấp sân bay theo quy định của Tổ chức hàng không dân dụng quốc tế (ICAO) | Sân bay cấp từ 4E trở lên | Sân bay cấp thấp hơn 4E |  |  |  |  |
 | **1.4.6** | **1.4.6.3 Các công trình bảo đảm hoạt động bay** |  |  |  |  |  |  |  |
-| 1.4.6 | a) Trung tâm kiểm soát không lưu/ Trung tâm kiểm soát đường dài | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.4.6 | a) Trung tâm kiểm soát không lưu/ Trung tâm kiểm soát đường dài | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |  |
 | 1.4.6 | b) Đài kiểm soát không lưu | Mức độ quan trọng | Cảng hàng không quốc tế | Cảng hàng không, sân bay nội địa |  |  |  |  |
-| 1.4.6 | 1.4.6.4 Hăng ga máy bay | Mức độ quan trọng | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô | Cấp I với mọi quy mô |
+| 1.4.6 | 1.4.6.4 Hăng ga máy bay | Mức độ quan trọng | Cấp I với mọi quy mô |  |  |  |  |  |
 
 **Ghi chú:**
 
@@ -302,28 +302,28 @@ PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY M�
 
 | STT | Loại công trình | Tiêu chí phân cấp | Cấp công trình — Đặc biệt | Cấp công trình — I | Cấp công trình — II | Cấp công trình — III | Cấp công trình — IV | Cấp công trình — IV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1.5.1 | Công trình thủy lợi | Công trình thủy lợi | Công trình thủy lợi | Công trình thủy lợi | Công trình thủy lợi | Công trình thủy lợi | Công trình thủy lợi |  |
-| 1.5.1 | 1.5.1.1 Công trình cấp nước (cho diện tích được tưới) hoặc tiêu thoát (cho diện tích tự nhiên khu tiêu) | Diện tích (nghìn ha) |  | >50 | >10 ÷ 50 | >2 ÷ 10 | ≤2 | ≤2 |
-| 1.5.1 | 1.5.1.2 Hồ chứa nước ứng với mực nước dâng bình thường | Dung tích (triệu m3) | >1.000 | >200 ÷ 1.000 | >20 ÷ 200 | ≥3 ÷ 20 | <3 | <3 |
+| 1.5.1 | Công trình thủy lợi |  |  |  |  |  |  |  |
+| 1.5.1 | 1.5.1.1 Công trình cấp nước (cho diện tích được tưới) hoặc tiêu thoát (cho diện tích tự nhiên khu tiêu) | Diện tích (nghìn ha) |  | >50 | >10 ÷ 50 | >2 ÷ 10 | ≤2 |  |
+| 1.5.1 | 1.5.1.2 Hồ chứa nước ứng với mực nước dâng bình thường | Dung tích (triệu m3) | >1.000 | >200 ÷ 1.000 | >20 ÷ 200 | ≥3 ÷ 20 | <3 |  |
 | 1.5.1 | 1.5.1.3 Công trình cấp nguồn nước chưa xử lý cho các ngành sử dụng nước khác | Lưu lượng (m3/s) | >20 | >10 ÷ 20 | >2 ÷ 10 | ≤2 |  |  |
-| 1.5.1 | 1.5.1.4 Trạm bơm | 1.5.1.4 Trạm bơm | 1.5.1.4 Trạm bơm | 1.5.1.4 Trạm bơm | 1.5.1.4 Trạm bơm | 1.5.1.4 Trạm bơm | 1.5.1.4 Trạm bơm |  |
-| 1.5.1 | a) Trạm bơm tiêu, trạm bơm tưới tiêu kết hợp | Tổng lưu lượng (nghìn m3/h) | ≥360 | 180 ÷ <360 | 72 ÷ <180 | 3,6 ÷ <72 | <3,6 | <3,6 |
-| 1.5.1 | b) Trạm bơm tưới | Tổng lưu lượng (nghìn m3/h) |  |  | ≥12 | 2 ÷ <12 | <2 | <2 |
-| 1.5.1 | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. |  |
-| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Chiều rộng thông nước (m) |  | >30 | 20 ÷ 30 | 3 ÷ <20 | <3 | <3 |
-| 1.5.1 | b) Đối với các vùng còn lại | Chiều rộng thông nước (m) |  | >20 | 10 ÷ 20 | 1,5 ÷ <10 | <1,5 | <1,5 |
-| 1.5.1 | 1.5.1.6 Hệ thống dẫn, chuyển nước | 1.5.1.6 Hệ thống dẫn, chuyển nước | 1.5.1.6 Hệ thống dẫn, chuyển nước | 1.5.1.6 Hệ thống dẫn, chuyển nước | 1.5.1.6 Hệ thống dẫn, chuyển nước | 1.5.1.6 Hệ thống dẫn, chuyển nước | 1.5.1.6 Hệ thống dẫn, chuyển nước |  |
-| 1.5.1 | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) |  |
-| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Lưu lượng (m3/s) |  | ≥100 | 50 ÷ <100 | 3 ÷ <50 | <3 | <3 |
-| 1.5.1 | b) Đối với các vùng còn lại | Lưu lượng (m3/s) |  | ≥50 | 20 ÷ <50 | 1,5 ÷ <20 | <1,5 | <1,5 |
-| 1.5.1 | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) |  |
-| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Lưu lượng (m3/s) |  | ≥40 | 20 ÷ <40 | 1 ÷ <20 | <1 | <1 |
-| 1.5.1 | b) Đối với các vùng còn lại | Lưu lượng (m3/s) |  | ≥20 | 10 ÷ <20 | 0,5 ÷ <10 | <0,5 | <0,5 |
-| 1.5.1 | 1.5.1.6.3 Tuynel | 1.5.1.6.3 Tuynel | 1.5.1.6.3 Tuynel | 1.5.1.6.3 Tuynel | 1.5.1.6.3 Tuynel | 1.5.1.6.3 Tuynel | 1.5.1.6.3 Tuynel |  |
-| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Lưu lượng (m3/s) |  | ≥100 | 50 ÷ <100 | 3 ÷ <50 | <3 | <3 |
-| 1.5.1 | b) Đối với các vùng còn lại | Lưu lượng (m3/s) |  | ≥50 | 20 ÷ <50 | 1,5 ÷ <20 | <1,5 | <1,5 |
-| 1.5.1 | 1.5.1.7 Bờ bao | Diện tích khu vực bảo vệ (nghìn ha) |  |  | ≥10 | 0,5 ÷ <10 | <0,5 | <0,5 |
-| 1.5.2 | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. |  |
+| 1.5.1 | 1.5.1.4 Trạm bơm |  |  |  |  |  |  |  |
+| 1.5.1 | a) Trạm bơm tiêu, trạm bơm tưới tiêu kết hợp | Tổng lưu lượng (nghìn m3/h) | ≥360 | 180 ÷ <360 | 72 ÷ <180 | 3,6 ÷ <72 | <3,6 |  |
+| 1.5.1 | b) Trạm bơm tưới | Tổng lưu lượng (nghìn m3/h) |  |  | ≥12 | 2 ÷ <12 | <2 |  |
+| 1.5.1 | 1.5.1.5 Cống đồng bằng<br>Đối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng. |  |  |  |  |  |  |  |
+| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Chiều rộng thông nước (m) |  | >30 | 20 ÷ 30 | 3 ÷ <20 | <3 |  |
+| 1.5.1 | b) Đối với các vùng còn lại | Chiều rộng thông nước (m) |  | >20 | 10 ÷ 20 | 1,5 ÷ <10 | <1,5 |  |
+| 1.5.1 | 1.5.1.6 Hệ thống dẫn, chuyển nước |  |  |  |  |  |  |  |
+| 1.5.1 | 1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng) |  |  |  |  |  |  |  |
+| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Lưu lượng (m3/s) |  | ≥100 | 50 ÷ <100 | 3 ÷ <50 | <3 |  |
+| 1.5.1 | b) Đối với các vùng còn lại | Lưu lượng (m3/s) |  | ≥50 | 20 ÷ <50 | 1,5 ÷ <20 | <1,5 |  |
+| 1.5.1 | 1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng) |  |  |  |  |  |  |  |
+| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Lưu lượng (m3/s) |  | ≥40 | 20 ÷ <40 | 1 ÷ <20 | <1 |  |
+| 1.5.1 | b) Đối với các vùng còn lại | Lưu lượng (m3/s) |  | ≥20 | 10 ÷ <20 | 0,5 ÷ <10 | <0,5 |  |
+| 1.5.1 | 1.5.1.6.3 Tuynel |  |  |  |  |  |  |  |
+| 1.5.1 | a) Đối với vùng đồng bằng Sông Cửu Long | Lưu lượng (m3/s) |  | ≥100 | 50 ÷ <100 | 3 ÷ <50 | <3 |  |
+| 1.5.1 | b) Đối với các vùng còn lại | Lưu lượng (m3/s) |  | ≥50 | 20 ÷ <50 | 1,5 ÷ <20 | <1,5 |  |
+| 1.5.1 | 1.5.1.7 Bờ bao | Diện tích khu vực bảo vệ (nghìn ha) |  |  | ≥10 | 0,5 ÷ <10 | <0,5 |  |
+| 1.5.2 | Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai. |  |  |  |  |  |  |  |
 
 **Ghi chú:**
 

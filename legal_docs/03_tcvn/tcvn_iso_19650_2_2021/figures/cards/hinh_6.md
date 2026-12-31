@@ -19,3 +19,6 @@
 - 3.5 Thiết lập kế hoạch huy động của nhóm chuyển giao
 - 3.6 Thiết lập danh mục rủi ro của nhóm chuyển giao
 - 3.7 Tổng hợp hồ sơ đề xuất của nhóm chuyển giao
+A  Tiến trình mô hình thông tin của nhóm chuyển giao tiếp theo cho mỗi thỏa thuận.
+**CHÚ THÍCH 1:** Hoạt động 3.3 được hiển thị nhiều lần nhằm nhấn mạnh rằng mỗi nhóm triển khai đều phải thực hiện mục này.
+**CHÚ THÍCH 2:** Các hoạt động được hiển thị song song nhằm nhấn mạnh rằng các hoạt động này có thể được thực hiện đồng thời.

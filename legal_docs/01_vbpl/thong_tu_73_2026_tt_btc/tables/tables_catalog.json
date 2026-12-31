@@ -50,8 +50,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 6,
-      "pdf_page_end": 7,
+      "pdf_page_start": 18,
+      "pdf_page_end": 19,
       "referenced_by_clauses": []
     },
     {
@@ -75,8 +75,8 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 8,
-      "pdf_page_end": 9,
+      "pdf_page_start": 30,
+      "pdf_page_end": 31,
       "referenced_by_clauses": []
     },
     {
@@ -88,7 +88,7 @@
       "title": "Bảng 04 (Điều 5. Hiệu lực thi hành)",
       "title_source": "section_context",
       "rows_count": 17,
-      "columns_count": 16,
+      "columns_count": 15,
       "headers": [
         "Số TT",
         "Nội dung",
@@ -104,7 +104,6 @@
         "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng",
         "Chênh lệch — Tạm ứng",
         "Chênh lệch",
-        "Ghi chú",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_04.csv",
@@ -372,8 +371,8 @@
       "json_path": "tables/json/bang_14.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 23,
-      "pdf_page_end": 25,
+      "pdf_page_start": 30,
+      "pdf_page_end": 30,
       "referenced_by_clauses": []
     },
     {
@@ -409,7 +408,7 @@
       "title": "Bảng 16 (Điều 4: Trách nhiệm thi hành)",
       "title_source": "section_context",
       "rows_count": 26,
-      "columns_count": 32,
+      "columns_count": 28,
       "headers": [
         "Số TT",
         "Nội dung",
@@ -420,8 +419,6 @@
         "Trong thời gian quyết toán theo quy định — Giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Trong đó: ngân sách trung ương",
         "Trong thời gian quyết toán theo quy định — Giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
         "Trong thời gian quyết toán theo quy định — Giá trị quyết toán được duyệt (nếu có)",
-        "Trong thời gian quyết toán theo quy định — Giá trị quyết toán được duyệt (nếu có)",
-        "Trong thời gian quyết toán theo quy định — Vốn đã giải ngân",
         "Trong thời gian quyết toán theo quy định — Vốn đã giải ngân",
         "Trong thời gian quyết toán theo quy định — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
         "Trong thời gian quyết toán theo quy định — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Tổng số",
@@ -435,8 +432,6 @@
         "Vi phạm quy định về thời gian quyết toán — Giá trị chủ đầu tư đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Trong đó: ngân sách trung ương",
         "Vi phạm quy định về thời gian quyết toán — Giá trị chủ đầu tư đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
         "Vi phạm quy định về thời gian quyết toán — Giá trị quyết toán được duyệt (nếu có)",
-        "Vi phạm quy định về thời gian quyết toán — Giá trị quyết toán được duyệt (nếu có)",
-        "Vi phạm quy định về thời gian quyết toán — Vốn đã giải ngân",
         "Vi phạm quy định về thời gian quyết toán — Vốn đã giải ngân",
         "Vi phạm quy định về thời gian quyết toán — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu",
         "Vi phạm quy định về thời gian quyết toán — Vốn đầu tư công còn lại phải bố trí đến thời điểm báo cáo so với giá trị quyết toán được duyệt hoặc giá trị đề nghị quyết toán hoặc giá trị khối lượng hoàn thành được nghiệm thu — Tổng số",
@@ -446,9 +441,8 @@
       ],
       "csv_path": "tables/csv/bang_16.csv",
       "json_path": "tables/json/bang_16.json",
-      "footnotes_count": 5,
+      "footnotes_count": 4,
       "footnotes": [
-        "Ghi chú:",
         "- Số liệu báo cáo của đơn vị được tổng hợp từ tất cả các dự án đầu tư công (gồm nhiệm vụ, dự án, dự án thành phần, tiểu dự án có quyết định phê duyệt riêng) hoàn thành và dừng thực hiện do đơn vị mình quản lý. Không tổng hợp báo cáo công trình, hạng mục công trình độc lập hoàn thành.",
         "- Ở địa phương, báo cáo gồm tất cả các dự án đầu tư công hoàn thành và dừng thực hiện thuộc thẩm quyền quản lý của cấp tỉnh (gồm cả dự án nhận bàn giao từ cấp huyện) và cấp xã (gồm cả dự án nhận bàn giao từ cấp huyện). UBND cấp xã tổng hợp toàn bộ dự án đầu tư công hoàn thành và dừng thực hiện do mình quản lý gửi cơ quan giao chủ trì tổng hợp báo cáo do Ủy ban nhân dân cấp tỉnh phân công.",
         "- Cột 10 và cột 18: Chỉ báo cáo vốn đầu tư công còn lại chưa được bố trí.",

@@ -2,7 +2,7 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "tcvn_5575_2024",
-  "total_tables": 107,
+  "total_tables": 106,
   "tables": [
     {
       "table_id": "bang_01",
@@ -56,8 +56,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 16,
-      "pdf_page_end": 16,
+      "pdf_page_start": 105,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "muc-6-1",
         "muc-6-2",
@@ -109,11 +109,10 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 2,
       "footnotes": [
-        "CHÚ THÍCH: Hệ số $\\gamma_{wm}$ lấy bằng 1,25 khi $f_{wun}$ ≤ 490 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa.",
-        "CHÚ THÍCH: Hệ số $\\gamma_{wm}$ lấy bằng 1,25 khi $f_{wun}$  ≤ 490 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa."
+        "CHÚ THÍCH: Hệ số $\\gamma_{wm}$ lấy bằng 1,25 khi $f_{wun}$ ≤ 490 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa."
       ],
-      "pdf_page_start": 16,
-      "pdf_page_end": 16,
+      "pdf_page_start": 110,
+      "pdf_page_end": 110,
       "referenced_by_clauses": [
         "muc-6-3",
         "muc-6-5",
@@ -146,8 +145,8 @@
       "footnotes": [
         "<sup>1)</sup> $f_{cb}$ áp dụng cho các cấu kiện được liên kết làm bằng thép có giới hạn chảy đến 540 MPa."
       ],
-      "pdf_page_start": 17,
-      "pdf_page_end": 18,
+      "pdf_page_start": 110,
+      "pdf_page_end": 111,
       "referenced_by_clauses": [
         "muc-6-4",
         "muc-6-5",
@@ -199,8 +198,8 @@
       "headers": [
         "Ký hiệu",
         "Hình dạng",
-        "Giá trị",
-        "Giá trị"
+        "Giá trị — α",
+        "Giá trị — β"
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
@@ -210,7 +209,7 @@
         "CHÚ THÍCH 2: Trên các hình trong bảng này, các trục x-x và y-y được ký hiệu tại các tiết diện mà vuông góc với chúng là mặt phẳng tính toán để xác định φ theo công thức (7); trong các tiết diện còn lại, các hệ số không phụ thuộc vào mặt phẳng tính toán."
       ],
       "pdf_page_start": 19,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "muc-18-3-16",
         "muc-7-1-2-1",
@@ -242,7 +241,7 @@
         "CHÚ THÍCH: Cũng cần xếp vào loại 1 các tiết diện sử dụng thay vì chữ C lá chữ I, ống và các định hình khác cho một hoặc hai nhánh; khi đó các trục y-y và 1-1 phải đi qua các trọng tâm tương ứng của tiết diện toàn cấu kiện và từng nhánh riêng còn các giá trị n và $\\lambda_{b1}$ trong công thức (11) phải đảm bảo cho giá trị lớn nhất của $\\lambda_{ef}$ ."
       ],
       "pdf_page_start": 21,
-      "pdf_page_end": 24,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
         "muc-16-10",
         "muc-16-11",
@@ -470,7 +469,7 @@
         "CHÚ THÍCH: Với các giá trị trung gian của ρ và a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) thì giá trị $c_{1}$ được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 37,
-      "pdf_page_end": 38,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "muc-8-5-12",
         "muc-8-5-5"
@@ -504,7 +503,7 @@
         "CHÚ THÍCH: Với các giá trị trung gian của δ và a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) thì giá trị $c_{2}$ được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 37,
-      "pdf_page_end": 38,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "muc-8-5-12",
         "muc-8-5-5"
@@ -661,7 +660,7 @@
         "Các ký hiệu trong Bảng 21: $M_{max}$ là mô men uốn lớn nhất trong phạm vi chiều dài cấu kiện; $M_{1}$ là mô men uốn lớn nhất trong khoảng 1/3 ở giữa chiều dài cấu kiện, nhưng lấy không nhỏ hơn 0,5$M_{max}$; $M_{2}$ là mô men uốn lớn nhất lấy bằng M ứng với $m_{max}$ ≤ 3 và $\\bar{\\lambda}$ < 4, nhưng lấy không nhỏ hơn 0,5$M_{max}$."
       ],
       "pdf_page_start": 45,
-      "pdf_page_end": 47,
+      "pdf_page_end": 45,
       "referenced_by_clauses": [
         "muc-9-2-3"
       ]
@@ -784,8 +783,7 @@
       "json_path": "tables/json/bang_25.json",
       "footnotes_count": 2,
       "footnotes": [
-        "Các ký hiệu trong Bảng 25 (xem Hình 15): L là chiều dài hình học của thanh (khoảng cách giữa tâm các nút gần nhau) trong mặt phẳng giàn; $L_{1}$ là khoảng cách giữa các nút có liên kết chặn chuyển vị ngoài mặt phẳng giàn (bởi các thanh cánh gián, các thanh giằng đặc biệt, các tấm mái cứng được hàn hoặc bắt bu lông chặt với cánh giàn và tương tự).",
-        "Các ký hiệu trong Bảng 25 (xem Hình 15): L  là chiều dài hình học của thanh (khoảng cách giữa tâm các nút gần nhau) trong mặt phẳng giàn; $L_{1}$  là khoảng cách giữa các nút có liên kết chặn chuyển vị ngoài mặt phẳng giàn (bởi các thanh cánh gián, các thanh giằng đặc biệt, các tấm mái cứng được hàn hoặc bắt bu lông chặt với cánh giàn và tương tự)."
+        "Các ký hiệu trong Bảng 25 (xem Hình 15): L là chiều dài hình học của thanh (khoảng cách giữa tâm các nút gần nhau) trong mặt phẳng giàn; $L_{1}$ là khoảng cách giữa các nút có liên kết chặn chuyển vị ngoài mặt phẳng giàn (bởi các thanh cánh gián, các thanh giằng đặc biệt, các tấm mái cứng được hàn hoặc bắt bu lông chặt với cánh giàn và tương tự)."
       ],
       "pdf_page_start": 52,
       "pdf_page_end": 55,
@@ -814,11 +812,10 @@
       "json_path": "tables/json/bang_26.json",
       "footnotes_count": 2,
       "footnotes": [
-        "Các ký hiệu trong Bảng 26 (xem Hình 15e): L là khoảng cách từ tâm nút giàn (giằng) đến điểm giao các thanh; $L_{1}$ là tổng chiều dài hình học của thanh.",
-        "Các ký hiệu trong Bảng 26 (xem Hình 15e): L  là khoảng cách từ tâm nút giàn (giằng) đến điểm giao các thanh; $L_{1}$ là tổng chiều dài hình học của thanh."
+        "Các ký hiệu trong Bảng 26 (xem Hình 15e): L là khoảng cách từ tâm nút giàn (giằng) đến điểm giao các thanh; $L_{1}$ là tổng chiều dài hình học của thanh."
       ],
       "pdf_page_start": 54,
-      "pdf_page_end": 56,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
         "muc-10-1-3",
         "muc-10-1-4",
@@ -844,7 +841,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 54,
-      "pdf_page_end": 57,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "muc-10-2-1"
       ]
@@ -998,7 +995,7 @@
         "CHÚ THÍCH: Đối với cột biên của khung tự do nhiều nhịp thì hệ số µ được xác định với các giá trị p và n như đối với cột của khung một nhịp."
       ],
       "pdf_page_start": 57,
-      "pdf_page_end": 61,
+      "pdf_page_end": 60,
       "referenced_by_clauses": [
         "muc-10-3-4"
       ]
@@ -1081,7 +1078,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 62,
-      "pdf_page_end": 63,
+      "pdf_page_end": 62,
       "referenced_by_clauses": [
         "muc-11-1-1"
       ]
@@ -1140,8 +1137,8 @@
       "json_path": "tables/json/bang_37.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 67,
-      "pdf_page_end": 67,
+      "pdf_page_start": 135,
+      "pdf_page_end": 135,
       "referenced_by_clauses": [
         "muc-12-1-2",
         "phu-luc-h"
@@ -1210,9 +1207,8 @@
       "title": "Bảng 40 - Độ thắt tương đối",
       "title_source": "caption",
       "rows_count": 30,
-      "columns_count": 3,
+      "columns_count": 2,
       "headers": [
-        "Yếu tố ảnh hưởng",
         "Yếu tố ảnh hưởng",
         "Độ thắt tương đối, %"
       ],
@@ -1221,7 +1217,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 70,
-      "pdf_page_end": 73,
+      "pdf_page_end": 71,
       "referenced_by_clauses": [
         "muc-13-5"
       ]
@@ -1310,14 +1306,13 @@
       "footnotes_count": 6,
       "footnotes": [
         "Các ký hiệu trong Bảng 43: d là đường kính lỗ bu lông; t là chiều dày cấu kiện bên ngoài mỏng nhất; u là khoảng cách đo ngang phương lực tác dụng giữa các hàng lỗ bu lông.",
-        "Các ký hiệu trong Bảng 43: d  là đường kính lỗ bu lông; t  là chiều dày cấu kiện bên ngoài mỏng nhất; u  là khoảng cách đo ngang phương lực tác dụng giữa các hàng lỗ bu lông.",
         "CHÚ THÍCH 1: Đường kính lỗ bu lông lấy bằng d = $d_{b}$ đối với bu lông cấp chính xác A; bằng d = $d_{b}$+ 1 mm đối với bu lông cấp chính xác B trong kết cấu cột đường dây tải điện trên không, cột thiết bị phân phối điện ngoài trời; bằng $d_{b}$ + (1; 2 hoặc 3 mm) trong các trường hợp khác, trong đó $d_{b}$ là đường kính bu lông.",
         "CHÚ THÍCH 2: Trong liên kết một bu lông của các thanh bụng (thanh xiên và thanh ngang), trừ các thanh chịu kéo, khi chiều dày thanh đến 6 mm làm bằng thép có giới hạn chảy đến 375 MPa, thì khoảng cách từ mép cấu kiện đến tâm lỗ bu lông dọc theo phương lực tác dụng lấy bằng 1,35d (không kể sai số giảm khi chế tạo cấu kiện, sai số này cần phải được ghi trong hồ sơ thiết kế).",
         "CHÚ THÍCH 3: Khi bố trí bu lông so le với khoảng cách không nhỏ hơn giá trị nêu ở điểm 3, tiết diện cấu kiện $A_{n}$ cần được xác định có kể đến sự giảm yếu bởi lỗ bu lông nằm trong một tiết diện vuông góc với phương lực tác dụng (không theo đường dích dắc).",
         "CHÚ THÍCH 4: Trong các cấu kiện được liên kết làm bằng thép có giới hạn chảy đến 540 MPa cho phép giảm khoảng cách dọc theo lực tác dụng tính từ tâm bu lông đến mép cấu kiện và giảm khoảng cách giữa tâm các bu lông trong trường hợp tính toán có kể đến các hệ số điều kiện làm việc tương ứng của liên kết theo các yêu cầu nêu trong 14.2.9."
       ],
       "pdf_page_start": 76,
-      "pdf_page_end": 78,
+      "pdf_page_end": 77,
       "referenced_by_clauses": [
         "muc-14-2-2",
         "muc-14-2-8",
@@ -1345,7 +1340,6 @@
       "footnotes_count": 4,
       "footnotes": [
         "Các ký hiệu trong Bảng 44: a là khoảng cách dọc theo lực tác dụng tính từ mép cấu kiện đến tâm lỗ bu lông gần nhất; d là đường kính lỗ bu lông; s là khoảng cách giữa tâm các lồ bu lông dọc theo lực tác dụng.",
-        "Các ký hiệu trong Bảng 44: a  là khoảng cách dọc theo lực tác dụng tính từ mép cấu kiện đến tâm lỗ bu lông gần nhất; d  là đường kính lỗ bu lông; s  là khoảng cách giữa tâm các lồ bu lông dọc theo lực tác dụng.",
         "CHÚ THÍCH 1: Các hệ số quy định tại điểm 1 và 2 cần được lấy đồng thời.",
         "CHÚ THÍCH 2: Với giá trị của các khoảng cách a và s nằm trong khoảng trung gian giữa các giá trị nêu tại điểm 2 và trong Bàng 43, hệ số $\\gamma_{b}$ được xác định bằng nội suy tuyến tính."
       ],
@@ -1380,7 +1374,7 @@
         "CHÚ THÍCH 2: Việc sử dụng lớp bảo vệ bề mặt - ma sát phải được chứng minh bằng thử nghiệm."
       ],
       "pdf_page_start": 79,
-      "pdf_page_end": 80,
+      "pdf_page_end": 79,
       "referenced_by_clauses": [
         "muc-14-3-3"
       ]
@@ -1404,8 +1398,7 @@
       "json_path": "tables/json/bang_46.json",
       "footnotes_count": 2,
       "footnotes": [
-        "Các ký hiệu trong Bảng 46: T = VS/I là lực trượt của cánh trên một đơn vị chiều dài do lực cắt V gây ra, trong đó S là mô men tĩnh của tiết diện nguyên của cánh dầm đối với trục trung tâm; n là số đường hàn góc: khi hàn hai bên n = 2, khi hàn một bên n = 1; $V_{vb}$, $n_{f}$ là các đại lượng, được xác định theo 14.3.3 và 14.3.4; p = $\\gamma_{t}\\gamma_{f1}F_{n}$/$L_{ef}$ là áp lực do tải trọng tập trung tiêu chuẩn $F_{n}$ trên một đơn vị chiều dài, được xác định có kể đến các yêu cầu trong 8.2.2 và 8.3.3 (đối với tải trọng tập trung cố định $\\gamma_{f1}$=1), với $\\gamma_{f}$ và $\\gamma_{f1}$ là các hệ số độ tin cậy về tải trọng, lấy theo TCVN 2737:2023; s là bước bu lông của bản cánh; α là hệ số, lấy bằng: 0,4 - khi tải trọng đặt ở cánh trên mà bản bụng tì sát cánh trên; 1,0 - khi bản bụng không tì sát cánh trên hoặc khi tải trọng đặt ở cánh dưới. Khi không có các sườn cứng ngang để truyền các tải trọng tập trung cố định đặt lên cánh trên, cũng như khi tải trọng tập trung cố định đặt lên cánh dưới không phụ thuộc vào sự có mặt của sườn cứng tại các vị trí đặt tải trọng, thì liên kết cánh với bụng cần được tính toán như đối với tải trọng di động. Đường hàn thấu suốt chiều dày bản bụng được coi là có độ bền tương đương với độ bền của bản bụng.",
-        "Các ký hiệu trong Bảng 46: T = VS/I là lực trượt của cánh trên một đơn vị chiều dài do lực cắt V gây ra, trong đó S là mô men tĩnh của tiết diện nguyên của cánh dầm đối với trục trung tâm; n  là số đường hàn góc: khi hàn hai bên n = 2, khi hàn một bên n = 1; $V_{vb}$, $n_{f}$  là các đại lượng, được xác định theo 14.3.3 và 14.3.4; p = $\\gamma_{t}\\gamma_{f1}F_{n}$/$L_{ef}$ là áp lực do tải trọng tập trung tiêu chuẩn $F_{n}$ trên một đơn vị chiều dài, được xác định có kể đến các yêu cầu trong 8.2.2 và 8.3.3 (đối với tải trọng tập trung cố định $\\gamma_{f1}$=1), với $\\gamma_{f}$ và $\\gamma_{f1}$ là các hệ số độ tin cậy về tải trọng, lấy theo TCVN 2737:2023; s  là bước bu lông của bản cánh; α  là hệ số, lấy bằng: 0,4 - khi tải trọng đặt ở cánh trên mà bản bụng tì sát cánh trên; 1,0 - khi bản bụng không tì sát cánh trên hoặc khi tải trọng đặt ở cánh dưới. Khi không có các sườn cứng ngang để truyền các tải trọng tập trung cố định đặt lên cánh trên, cũng như khi tải trọng tập trung cố định đặt lên cánh dưới không phụ thuộc vào sự có mặt của sườn cứng tại các vị trí đặt tải trọng, thì liên kết cánh với bụng cần được tính toán như đối với tải trọng di động. Đường hàn thấu suốt chiều dày bản bụng được coi là có độ bền tương đương với độ bền của bản bụng."
+        "Các ký hiệu trong Bảng 46: T = VS/I là lực trượt của cánh trên một đơn vị chiều dài do lực cắt V gây ra, trong đó S là mô men tĩnh của tiết diện nguyên của cánh dầm đối với trục trung tâm; n là số đường hàn góc: khi hàn hai bên n = 2, khi hàn một bên n = 1; $V_{vb}$, $n_{f}$ là các đại lượng, được xác định theo 14.3.3 và 14.3.4; p = $\\gamma_{t}\\gamma_{f1}F_{n}$/$L_{ef}$ là áp lực do tải trọng tập trung tiêu chuẩn $F_{n}$ trên một đơn vị chiều dài, được xác định có kể đến các yêu cầu trong 8.2.2 và 8.3.3 (đối với tải trọng tập trung cố định $\\gamma_{f1}$=1), với $\\gamma_{f}$ và $\\gamma_{f1}$ là các hệ số độ tin cậy về tải trọng, lấy theo TCVN 2737:2023; s là bước bu lông của bản cánh; α là hệ số, lấy bằng: 0,4 - khi tải trọng đặt ở cánh trên mà bản bụng tì sát cánh trên; 1,0 - khi bản bụng không tì sát cánh trên hoặc khi tải trọng đặt ở cánh dưới. Khi không có các sườn cứng ngang để truyền các tải trọng tập trung cố định đặt lên cánh trên, cũng như khi tải trọng tập trung cố định đặt lên cánh dưới không phụ thuộc vào sự có mặt của sườn cứng tại các vị trí đặt tải trọng, thì liên kết cánh với bụng cần được tính toán như đối với tải trọng di động. Đường hàn thấu suốt chiều dày bản bụng được coi là có độ bền tương đương với độ bền của bản bụng."
       ],
       "pdf_page_start": 80,
       "pdf_page_end": 82,
@@ -1423,10 +1416,9 @@
       "title": "Bảng 47 - Khoảng cách lớn nhất $L_{u}$ giữa các khe nhiệt của các khung thép nhà một tầng và công trình",
       "title_source": "caption",
       "rows_count": 5,
-      "columns_count": 5,
+      "columns_count": 4,
       "headers": [
         "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi",
-        "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
         "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
         "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
         "Giá trị $L_{u}$ — 230 — 150 — 90"
@@ -1466,7 +1458,7 @@
         "CHÚ THÍCH 2: Các chế độ làm việc bình thường và sự cố xem trong tiêu chuẩn hoặc tài liệu chuyên ngành điện."
       ],
       "pdf_page_start": 90,
-      "pdf_page_end": 93,
+      "pdf_page_end": 91,
       "referenced_by_clauses": [
         "muc-16-4",
         "muc-4-3-2"
@@ -1481,14 +1473,13 @@
       "title": "Bảng 49 - Độ lệch đỉnh cột và độ võng của xà ngang",
       "title_source": "caption",
       "rows_count": 8,
-      "columns_count": 7,
+      "columns_count": 6,
       "headers": [
         "Kết cấu và phương lệch",
         "Độ lệch tương đối của đỉnh cột (so với chiều cao)",
         "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp",
         "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn",
         "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp",
-        "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn",
         "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn"
       ],
       "csv_path": "tables/csv/bang_49.csv",
@@ -1589,7 +1580,7 @@
         "CHÚ THÍCH 2: Để có thông tin đầy đủ, xem các tiêu chuẩn sản phẩm đối với cáp thép."
       ],
       "pdf_page_start": 104,
-      "pdf_page_end": 106,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "muc-5-1-1",
         "phu-luc-b"
@@ -1620,8 +1611,8 @@
       "footnotes": [
         "<sup>1)</sup> Cho chiều dày > 6 mm và ≤ 40 mm; <sup>2)</sup> Cho chiều dày ≥ 6 mm và < 12 mm; <sup>3)</sup> Cho chiều dày ≥ 12 mm và ≤ 40 mm; <sup>4)</sup> Cho chiều dày ≥ 16 mm và ≤ 40 mm; <sup>5)</sup> Cho chiều dày > 16 mm và ≤ 40 mm."
       ],
-      "pdf_page_start": 107,
-      "pdf_page_end": 108,
+      "pdf_page_start": 106,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1651,8 +1642,8 @@
       "footnotes": [
         "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 11228-1:2015 (ISO 12633-1:2011)."
       ],
-      "pdf_page_start": 108,
-      "pdf_page_end": 108,
+      "pdf_page_start": 106,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1681,8 +1672,8 @@
       "footnotes": [
         "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 11228-1:2015 (ISO 12633-1:2011)."
       ],
-      "pdf_page_start": 108,
-      "pdf_page_end": 108,
+      "pdf_page_start": 106,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1709,8 +1700,8 @@
       "footnotes": [
         "CHÚ THÍCH: Giá trị các cường độ tính toán trong Bảng B.13 (đã được làm tròn) được tính theo các công thức nêu trong Bảng 2 với $\\gamma_{m}$ = 1,05 (ở tử số) và với $\\gamma_{m}$ = 1,1 (ở mẫu số)."
       ],
-      "pdf_page_start": 108,
-      "pdf_page_end": 109,
+      "pdf_page_start": 105,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "muc-6-1",
         "phu-luc-b"
@@ -1744,7 +1735,7 @@
         "<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán. <sup>2)</sup> Chỉ áp dụng cho sản phẩm dài."
       ],
       "pdf_page_start": 105,
-      "pdf_page_end": 107,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1774,7 +1765,7 @@
         "<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán. <sup>2)</sup> Chỉ áp dụng cho sản phẩm dài."
       ],
       "pdf_page_start": 105,
-      "pdf_page_end": 108,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1802,7 +1793,7 @@
         "<sup>1)</sup> Đối với chiều dày danh nghĩa nhỏ hơn 12 mm, xem TCVN 9986-2:2013 (ISO 630-2:2011). <sup>2)</sup> Đối với thép hình có chiều dày danh nghĩa lớn hơn 100 mm, các giá trị này phải được thỏa thuận. <sup>3)</sup> Chỉ áp dụng cho sản phẩm dài."
       ],
       "pdf_page_start": 105,
-      "pdf_page_end": 107,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1837,7 +1828,7 @@
         "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 9986-3:2014 (ISO 630-3:2012)."
       ],
       "pdf_page_start": 106,
-      "pdf_page_end": 108,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1866,7 +1857,7 @@
         "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 6522:2018 (ISO 4995:2014)."
       ],
       "pdf_page_start": 106,
-      "pdf_page_end": 108,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1895,7 +1886,7 @@
         "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 6523:2018 (ISO 4996:2014)."
       ],
       "pdf_page_start": 106,
-      "pdf_page_end": 108,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1925,8 +1916,8 @@
       "footnotes": [
         "CHÚ THÍCH: Các ký hiệu “A”, “US”, “IS’, “HS” biểu thị lần lượt là thép góc, chữ U (hoặc C), chữ I và chữ H. Ký hiệu “GS” biểu thị “kết cấu công dụng chung”."
       ],
-      "pdf_page_start": 107,
-      "pdf_page_end": 108,
+      "pdf_page_start": 105,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -1956,8 +1947,8 @@
       "footnotes": [
         "<sup>1)</sup> Cho chiều dày ≤ 16 mm; <sup>2)</sup> Cho chiều dày > 16 mm và ≤ 20 mm; <sup>3)</sup> Cho chiều dày > 20 mm."
       ],
-      "pdf_page_start": 107,
-      "pdf_page_end": 108,
+      "pdf_page_start": 106,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "phu-luc-b"
       ]
@@ -2041,7 +2032,7 @@
         "CHÚ THÍCH: Có thể sử dụng thép tương đương theo tiêu chuẩn phù hợp."
       ],
       "pdf_page_start": 110,
-      "pdf_page_end": 111,
+      "pdf_page_end": 110,
       "referenced_by_clauses": [
         "muc-5-2-2-3",
         "phu-luc-c"
@@ -2072,7 +2063,7 @@
         "CHÚ THÍCH 2: Các công thức tính $f_{vb}$ và $f_{tb}$ nêu trong Bảng 5."
       ],
       "pdf_page_start": 110,
-      "pdf_page_end": 111,
+      "pdf_page_end": 110,
       "referenced_by_clauses": [
         "muc-6-4",
         "phu-luc-c"
@@ -2168,7 +2159,7 @@
       "footnotes": [
         "CHÚ THÍCH: Giá trị hệ số $\\varphi_{e}$ lấy không lớn hơn giá trị φ."
       ],
-      "pdf_page_start": 114,
+      "pdf_page_start": 111,
       "pdf_page_end": 115,
       "referenced_by_clauses": [
         "muc-d-3"
@@ -2197,7 +2188,7 @@
         "CHÚ THÍCH: Công thức tính φ xem trong 7.1.2.1."
       ],
       "pdf_page_start": 111,
-      "pdf_page_end": 115,
+      "pdf_page_end": 112,
       "referenced_by_clauses": [
         "muc-7-1-2-1",
         "muc-d-1"
@@ -2212,14 +2203,13 @@
       "title": "Bảng D.2 - Hệ số ảnh hưởng của hình dạng tiết diện η",
       "title_source": "caption",
       "rows_count": 21,
-      "columns_count": 8,
+      "columns_count": 7,
       "headers": [
         "Loại tiết diện",
         "Sơ đồ tiết diện và độ lệch tâm",
         "$\\frac{A_f}{A_w}$",
         "Giá trị η khi — 0 ≤ $\\bar{\\lambda}$ ≤ 5 — 0,1 ≤ m ≤ 5",
         "Giá trị η khi — 0 ≤ $\\bar{\\lambda}$ ≤ 5 — 5 < m ≤ 20",
-        "Giá trị η khi — $\\bar{\\lambda}$ > 5 — 0,1 ≤ m ≤ 5",
         "Giá trị η khi — $\\bar{\\lambda}$ > 5 — 0,1 ≤ m ≤ 5",
         "Giá trị η khi — $\\bar{\\lambda}$ > 5 — 5 < m ≤ 20"
       ],
@@ -2365,11 +2355,10 @@
       "json_path": "tables/json/bang_d_6.json",
       "footnotes_count": 2,
       "footnotes": [
-        "Các ký hiệu trong Bảng D.6: $I_{1}$ và $I_{2}$ là các mô men quán tính của bản cánh lớn và bản cánh nhỏ đối với trục đối xứng của tiết diện y-y; η = $bt_{w}$/($ht_{f}$); $\\eta_{1}$ = $b_{tf}$/($ht_{w}$), trong đó $t_{w}$ là chiều dày bản bụng; $t_{f}$ là chiều dày bản cánh.",
-        "Các ký hiệu trong Bảng D.6: $I_{1}$ và $I_{2}$ là các mô men quán tính của bản cánh lớn và bản cánh nhỏ đối với trục đối xứng của tiết diện y-y; $\\eta = b t_w / (h t_f)$; $\\eta_{1} = b t_f / (h t_w)$, trong đó $t_{w}$ là chiều dày bản bụng; $t_{f}$ là chiều dày bản cánh."
+        "Các ký hiệu trong Bảng D.6: $I_{1}$ và $I_{2}$ là các mô men quán tính của bản cánh lớn và bản cánh nhỏ đối với trục đối xứng của tiết diện y-y; η = $bt_{w}$/($ht_{f}$); $\\eta_{1}$ = $b_{tf}$/($ht_{w}$), trong đó $t_{w}$ là chiều dày bản bụng; $t_{f}$ là chiều dày bản cánh."
       ],
       "pdf_page_start": 118,
-      "pdf_page_end": 121,
+      "pdf_page_end": 118,
       "referenced_by_clauses": [
         "muc-d-6-1",
         "muc-d-6-2",
@@ -2632,7 +2621,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 125,
-      "pdf_page_end": 128,
+      "pdf_page_end": 125,
       "referenced_by_clauses": [
         "muc-g-1-1",
         "muc-g-1-2",
@@ -2678,7 +2667,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 126,
-      "pdf_page_end": 128,
+      "pdf_page_end": 127,
       "referenced_by_clauses": [
         "muc-g-1-1",
         "muc-g-1-2",
@@ -2719,7 +2708,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 126,
-      "pdf_page_end": 128,
+      "pdf_page_end": 127,
       "referenced_by_clauses": [
         "muc-g-1-1",
         "muc-g-1-2",
@@ -2760,7 +2749,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 126,
-      "pdf_page_end": 128,
+      "pdf_page_end": 127,
       "referenced_by_clauses": [
         "muc-g-1-1",
         "muc-g-1-2",
@@ -2846,7 +2835,7 @@
         "Các ký hiệu trong Bảng G.7: $n = \\frac{C_m L}{EI}$ $n_1 = \\frac{C_n L^3}{EI};$ $C_{m}$ là hệ số độ cứng của liên kết đàn hồi, bằng giá trị của mô men phản lực tại tiết diện gối tựa khi nó bị xoay một góc bằng 1,0; $C_{n}$ là hệ số độ cứng của gối tựa đàn hồi, bằng giá trị của phản lực tại tiết diện gối tựa khi nó bị xê dịch 1,0 đơn vị."
       ],
       "pdf_page_start": 129,
-      "pdf_page_end": 131,
+      "pdf_page_end": 130,
       "referenced_by_clauses": [
         "muc-10-3-3",
         "muc-g-4"
@@ -2894,41 +2883,14 @@
       ],
       "csv_path": "tables/csv/bang_g_9.csv",
       "json_path": "tables/json/bang_g_9.json",
-      "footnotes_count": 1,
+      "footnotes_count": 2,
       "footnotes": [
-        "Các ký hiệu trong Bảng G.9:** $m = \\frac{L_2}{L}; \\ n_2 = \\frac{I_2 L^2}{I L_2^2}; \\ \\alpha_2 = \\frac{N_2}{N};$ N là lực tác dụng vào thanh đang xét; $N_{2}$ là lực tác dụng vào thanh giao với thanh đang xét."
+        "Các ký hiệu trong Bảng G.9: $m = \\frac{L_2}{L}; \\ n_2 = \\frac{I_2 L^2}{I L_2^2}; \\ \\alpha_2 = \\frac{N_2}{N};$ N là lực tác dụng vào thanh đang xét; $N_{2}$ là lực tác dụng vào thanh giao với thanh đang xét."
       ],
       "pdf_page_start": 131,
       "pdf_page_end": 132,
       "referenced_by_clauses": [
         "muc-g-5"
-      ]
-    },
-    {
-      "table_id": "bang_h",
-      "file_stem": "bang_h",
-      "table_number": "H",
-      "part_id": null,
-      "archetype": "FOOTNOTE_RICH",
-      "title": "Bảng H - 1 (tiếp theo)",
-      "title_source": "caption",
-      "rows_count": 25,
-      "columns_count": 3,
-      "headers": [
-        "Sơ đồ cấu kiện và vị trí của tiết diện tính toán",
-        "Đặc điểm của cấu kiện",
-        "Nhóm cấu kiện"
-      ],
-      "csv_path": "tables/csv/bang_h.csv",
-      "json_path": "tables/json/bang_h.json",
-      "footnotes_count": 1,
-      "footnotes": [
-        "CHÚ THÍCH: Nhóm cấu kiện xem Bảng 37."
-      ],
-      "pdf_page_start": 132,
-      "pdf_page_end": 134,
-      "referenced_by_clauses": [
-        "phu-luc-h"
       ]
     },
     {
@@ -2948,8 +2910,10 @@
       ],
       "csv_path": "tables/csv/bang_h_1.csv",
       "json_path": "tables/json/bang_h_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Nhóm cấu kiện xem Bảng 37."
+      ],
       "pdf_page_start": 132,
       "pdf_page_end": 134,
       "referenced_by_clauses": [

@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+a  Biểu đồ mô men theo phân tích;

@@ -8,7 +8,7 @@
   "archetype": "HIERARCHICAL_GRID",
   "unit": null,
   "rows_count": 17,
-  "columns_count": 16,
+  "columns_count": 15,
   "headers": [
     "Số TT",
     "Nội dung",
@@ -24,7 +24,6 @@
     "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng",
     "Chênh lệch — Tạm ứng",
     "Chênh lệch",
-    "Ghi chú",
     "Ghi chú"
   ],
   "rows": [
@@ -43,8 +42,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "10",
       "Chênh lệch — Tạm ứng": "10",
       "Chênh lệch": "11=8-4",
-      "Ghi chú": "11=8-4",
-      "Ghi chú_2": "12"
+      "Ghi chú": "11=8-4"
     },
     {
       "Số TT": "1",
@@ -61,8 +59,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -79,8 +76,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -97,8 +93,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -115,8 +110,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -133,8 +127,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "2",
@@ -151,8 +144,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "2.1",
@@ -169,8 +161,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -187,8 +178,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -205,8 +195,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -223,8 +212,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -241,8 +229,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "2.2",
@@ -259,8 +246,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -277,8 +263,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -295,8 +280,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -313,8 +297,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "",
@@ -331,8 +314,7 @@
       "Số liệu của cơ quan thanh toán — Số vốn đã giải ngân — Tạm ứng": "",
       "Chênh lệch — Tạm ứng": "",
       "Chênh lệch": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     }
   ],
   "footnotes": []

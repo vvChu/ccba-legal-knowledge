@@ -3,7 +3,7 @@ okf_spec: v2.5 Universal
 doc_id: tcvn_2737_2023
 standard: TCVN 2737:2023
 total_figures: 44
-total_supporting_media: 7
+total_supporting_media: 8
 figures:
 - figure_id: FIG_TCVN2737_C_1A
   tag: C.1a
@@ -793,6 +793,18 @@ figures:
   role: table_cell_sketch
   title: Hình phác họa ô bảng (tbl_f_15_485308e4c3)
   image_relpath: figures/images/tbl_f_15_485308e4c3.png
+  has_image: true
+  parent_table_id: bang_f_15
+  referenced_in:
+  - annexes/phu_luc_f_he_so_khi_dong.md
+  pdf_page_start: 48
+  pdf_page_end: 48
+- figure_id: MEDIA_tbl_f_15_38a2109212
+  tag: tbl_f_15_38a2109212
+  slug: tbl_f_15_38a2109212
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_15_38a2109212)
+  image_relpath: figures/images/tbl_f_15_38a2109212.png
   has_image: true
   parent_table_id: bang_f_15
   referenced_in:

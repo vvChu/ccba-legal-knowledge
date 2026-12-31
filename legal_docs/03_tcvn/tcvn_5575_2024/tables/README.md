@@ -99,7 +99,7 @@
 | bang_g_8 | Bảng G.8 - Các hệ số $C_{m}$ và $C_{n}$ của cột khung | [CSV](csv/bang_g_8.csv) | [JSON](json/bang_g_8.json) |
 | bang_g_9 | Bảng G.9 - Các hệ số chiều dài tính toán μ và $\mu_{2}$ của các thanh giao nhau | [CSV](csv/bang_g_9.csv) | [JSON](json/bang_g_9.json) |
 | bang_h_1 | Bảng H.1 - Nhóm cấu kiện và liên kết kết cấu khi tính toán chịu mỏi | [CSV](csv/bang_h_1.csv) | [JSON](json/bang_h_1.json) |
-| bang_h | Bảng H - 1 (tiếp theo) | [CSV](csv/bang_h.csv) | [JSON](json/bang_h.json) |
+| bang_h | Bảng H - 1 (tiếp theo) | [CSV](csv/bang_h_1.csv) | [JSON](json/bang_h_1.json) |
 | bang_i_1 | Bảng I.1 - Các thông số đường hàn ở “mũi” các thanh bụng | [CSV](csv/bang_i_1.csv) | [JSON](json/bang_i_1.json) |
 | bang_i_2 | Bảng I.2 - Chiều dài tính toán $L_{ef}$ của các thanh làm bằng thép ống trong kết cấu rỗng | [CSV](csv/bang_i_2.csv) | [JSON](json/bang_i_2.json) |
 | bang_i_3 | Bảng I.3 - Hệ số $\epsilon_{ij}$ | [CSV](csv/bang_i_3.csv) | [JSON](json/bang_i_3.json) |

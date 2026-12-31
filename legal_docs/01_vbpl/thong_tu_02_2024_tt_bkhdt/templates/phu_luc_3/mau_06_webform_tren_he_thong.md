@@ -52,7 +52,7 @@ I. THÔNG TIN VỀ CÁC KỲ THI ĐÃ TỔ CHỨC NĂM...
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 |  |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |  |
-| Tổng cộng | Tổng cộng | Tổng cộng | Tổng cộng |  |  |  |  |
+| Tổng cộng |  |  |  |  |  |  |  |
 
 II. THÔNG TIN VỀ VIỆC CẤP LẠI, THU HỒI CHỨNG CHỈ NĂM...
 
@@ -67,12 +67,11 @@ III. THÔNG TIN VỀ CÁC KỲ CẤP GIA HẠN NĂM...
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 |  |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |  |
-| Tổng cộng | Tổng cộng | Tổng cộng | Tổng cộng | Tổng cộng |  |  |  |
+| Tổng cộng |  |  |  |  |  |  |  |
 
 - Các thông tin, ý kiến khác:________________________________________
 
 - Đề xuất, kiến nghị:_______________________________________________
 
-| Cột 1 | Cột 2 |
+| col_1 | Đại diện hợp pháp của cơ quan, đơn vị [Ghi tên, chức danh, ký tên và đóng dấu] |
 | --- | --- |
-|  | Đại diện hợp pháp của cơ quan, đơn vị<br>[Ghi tên, chức danh, ký tên và đóng dấu] |

@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+$I_{E}$ dòng điện ngắn mạch chạm đất trong hệ thống điện cao áp chạy qua hệ thống nối đất của trạm biến áp phân phối (BAPP);

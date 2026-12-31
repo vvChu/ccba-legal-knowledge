@@ -12,3 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+A  các thanh được hàn vào cột
+B  cốt thép ngang

@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+1 - Trọng tâm diện diện truyền tải;

@@ -12,3 +12,9 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+A  dầm chính
+B  bản
+C  cột biên
+D  dầm thép theo phương dọc (phương vuông góc với mặt phẳng khung)
+E  dải biên công xôn bê tông
+F  tấm gia cường

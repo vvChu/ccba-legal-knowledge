@@ -12,3 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+A  dầm chính
+B  bản
+C  cột giữa
+D  dầm dọc

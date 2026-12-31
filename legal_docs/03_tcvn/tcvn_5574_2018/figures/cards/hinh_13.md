@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+1 - Cấu kiện có tải trọng cục bộ tác dụng;

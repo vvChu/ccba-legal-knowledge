@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH:**
+Mái đón là mái che của cổng, gắn vào tường ngoài nhà và đua ra tới cổng vào nhà và hoặc che một phần đường đi từ hè, đường vào nhà;

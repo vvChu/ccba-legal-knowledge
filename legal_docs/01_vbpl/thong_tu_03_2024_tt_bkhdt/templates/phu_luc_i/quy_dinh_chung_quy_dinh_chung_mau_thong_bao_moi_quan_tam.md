@@ -66,9 +66,8 @@ _________ *[ghi tên Bên mời quan tâm]* mời các nhà đầu tư quan tâm
 
 10. Nhà đầu tư quan tâm, có nhu cầu đăng ký thực hiện dự án phải thực hiện các thủ tục để được cấp chứng thư số và nộp hồ sơ đăng ký thực hiện dự án trên Hệ thống mạng đấu thầu quốc gia.
 
-| Cột 1 | Cột 2 |
+| col_1 | Đại diện của Bên mời quan tâm [ghi tên, chức danh, ký tên và đóng dấu] |
 | --- | --- |
-|  | Đại diện của Bên mời quan tâm<br>[ghi tên, chức danh, ký tên và đóng dấu] |
 
 2. Mẫu Hồ sơ mời quan tâm
 
@@ -76,11 +75,11 @@ _________ *[ghi tên Bên mời quan tâm]* mời các nhà đầu tư quan tâm
 
 | Tên dự án: | ______________________________ |
 | --- | --- |
-| [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt dự án đầu tư đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] | [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt dự án đầu tư đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] |
+| [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt dự án đầu tư đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] |  |
 | Phát hành ngày: | ______________________________ |
-| [ghi ngày bắt đầu phát hành hồ sơ mời quan tâm cho nhà đầu tư] | [ghi ngày bắt đầu phát hành hồ sơ mời quan tâm cho nhà đầu tư] |
+| [ghi ngày bắt đầu phát hành hồ sơ mời quan tâm cho nhà đầu tư] |  |
 | Ban hành kèm theo Quyết định: | ______________________________ |
-| [ghi số và ngày quyết định phê duyệt hồ sơ mời quan tâm] | [ghi số và ngày quyết định phê duyệt hồ sơ mời quan tâm] |
+| [ghi số và ngày quyết định phê duyệt hồ sơ mời quan tâm] |  |
 
 **Tư vấn lập hồ sơ mời quan tâm (nếu có)**
 

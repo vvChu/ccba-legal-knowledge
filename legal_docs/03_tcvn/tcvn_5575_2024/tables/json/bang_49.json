@@ -8,14 +8,13 @@
   "archetype": "FOOTNOTE_RICH",
   "unit": null,
   "rows_count": 8,
-  "columns_count": 7,
+  "columns_count": 6,
   "headers": [
     "Kết cấu và phương lệch",
     "Độ lệch tương đối của đỉnh cột (so với chiều cao)",
     "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp",
     "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn",
     "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp",
-    "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn",
     "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn"
   ],
   "rows": [
@@ -25,8 +24,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "1/200",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "1/70",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "Không hạn chế"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế"
     },
     {
       "Kết cấu và phương lệch": "2.Cột neo của tuyến dây, có chiều cao đến 60 m, dọc dây dẫn",
@@ -34,8 +32,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "1/200",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "1/70",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "Không hạn chế"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế"
     },
     {
       "Kết cấu và phương lệch": "3. Cột trung gian của tuyến dây (trừ cột<br>vượt), dọc và ngang dây dẫn",
@@ -43,8 +40,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "1/150",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "1/50",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "Không hạn chế"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế"
     },
     {
       "Kết cấu và phương lệch": "4. Cột vượt của tuyến dây, có chiều cao trên 60 m, dọc dây dẫn",
@@ -52,8 +48,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "1/200",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "1/70",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "Không hạn chế"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế"
     },
     {
       "Kết cấu và phương lệch": "5. Cột đỡ thiết bị phân phối điện, dọc dây dẫn",
@@ -61,8 +56,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "1/200",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "1/70",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "1/200",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "1/200",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "1/70"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "1/200"
     },
     {
       "Kết cấu và phương lệch": "6. Cột đỡ thiết bị phân phối điện, ngang dây dẫn",
@@ -70,8 +64,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "Không hạn chế",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "Không hạn chế",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "Không hạn chế"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "Không hạn chế"
     },
     {
       "Kết cấu và phương lệch": "7. Cột đỡ thiết bị",
@@ -79,8 +72,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "-",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "-",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "-",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "-",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "-"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "-"
     },
     {
       "Kết cấu và phương lệch": "8. Dầm đỡ thiết bị",
@@ -88,8 +80,7 @@
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trong nhịp": "1/300",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương đứng — trên công xôn": "1/250",
       "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trong nhịp": "-",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "-",
-      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn_2": "-"
+      "Độ võng tương đối của xà ngang (so với nhịp hoặc chiều dài công xôn) — phương ngang — trên công xôn": "-"
     }
   ],
   "footnotes": [

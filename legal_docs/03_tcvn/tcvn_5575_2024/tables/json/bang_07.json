@@ -12,27 +12,27 @@
   "headers": [
     "Ký hiệu",
     "Hình dạng",
-    "Giá trị",
-    "Giá trị"
+    "Giá trị — α",
+    "Giá trị — β"
   ],
   "rows": [
     {
       "Ký hiệu": "a",
       "Hình dạng": "[Sơ đồ: figures/images/tbl_07_50ee262fe5.png]",
-      "Giá trị": "α",
-      "Giá trị_2": "β"
+      "Giá trị — α": "",
+      "Giá trị — β": ""
     },
     {
       "Ký hiệu": "b",
       "Hình dạng": "[Sơ đồ: figures/images/tbl_07_cb8b671a15.png]",
-      "Giá trị": "0,04",
-      "Giá trị_2": "0,09"
+      "Giá trị — α": "0,04",
+      "Giá trị — β": "0,09"
     },
     {
       "Ký hiệu": "c",
       "Hình dạng": "[Sơ đồ: figures/images/tbl_07_d811b7b0af.png]",
-      "Giá trị": "0,04",
-      "Giá trị_2": "0,14"
+      "Giá trị — α": "0,04",
+      "Giá trị — β": "0,14"
     }
   ],
   "footnotes": [

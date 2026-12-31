@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình E.1f — Mặt bằng công trình hình chữ Z</strong></p>
 
+## Chú dẫn & Chú thích
+
+_CHÚ THÍCH:_ $d = \frac{d_1 + d_2}{2}$.

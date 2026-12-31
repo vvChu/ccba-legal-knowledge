@@ -8,7 +8,7 @@
   "archetype": "FLAT_MATRIX",
   "unit": null,
   "rows_count": 176,
-  "columns_count": 9,
+  "columns_count": 8,
   "headers": [
     "TT",
     "Tên trường kỹ thuật",
@@ -17,7 +17,6 @@
     "Ngữ cảnh sử dụng",
     "Căn cứ pháp lý",
     "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)",
-    "Ghi chú",
     "Ghi chú"
   ],
   "rows": [
@@ -29,8 +28,7 @@
       "Ngữ cảnh sử dụng": "Lĩnh vực quy hoạch đô thị và nông thôn",
       "Căn cứ pháp lý": "Lĩnh vực quy hoạch đô thị và nông thôn",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Lĩnh vực quy hoạch đô thị và nông thôn",
-      "Ghi chú": "Lĩnh vực quy hoạch đô thị và nông thôn",
-      "Ghi chú_2": ""
+      "Ghi chú": "Lĩnh vực quy hoạch đô thị và nông thôn"
     },
     {
       "TT": "1",
@@ -40,8 +38,7 @@
       "Ngữ cảnh sử dụng": "Mã số 012611088888 là thông tin Quy hoạch chung đô thị Hà Nội được lập mới và trình phê duyệt vào năm 2026, số ngẫu nhiên 88888.",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String- 12",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "2",
@@ -51,8 +48,7 @@
       "Ngữ cảnh sử dụng": "Quy hoạch phân khu khu đô thị sinh thái và dịch vụ điểm đến chân núi Mẫu Sơn, tỷ lệ 1/2.000",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String-500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "3",
@@ -62,8 +58,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4,5",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\n1- Quy hoạch đô thị\n2- Quy hoạch nông thôn\n3- Quy hoạch khu chức năng\n4- Quy hoạch HTKT đối với thành phố trực thuộc TW\n5- Quy hoạch không gian ngầm đối với thành phố trực thuộc TW",
-      "Ghi chú_2": "Danh mục:\n1- Quy hoạch đô thị\n2- Quy hoạch nông thôn\n3- Quy hoạch khu chức năng\n4- Quy hoạch HTKT đối với thành phố trực thuộc TW\n5- Quy hoạch không gian ngầm đối với thành phố trực thuộc TW"
+      "Ghi chú": "Danh mục:\n1- Quy hoạch đô thị\n2- Quy hoạch nông thôn\n3- Quy hoạch khu chức năng\n4- Quy hoạch HTKT đối với thành phố trực thuộc TW\n5- Quy hoạch không gian ngầm đối với thành phố trực thuộc TW"
     },
     {
       "TT": "4",
@@ -73,8 +68,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\n1- Quy hoạch chung\n2- Quy hoạch phân khu\n3- Quy hoạch chi tiết\n4- Quy hoạch chi tiết được lập theo quy trình rút gọn (quy hoạch tổng mặt bằng)",
-      "Ghi chú_2": "Danh mục:\n1- Quy hoạch chung\n2- Quy hoạch phân khu\n3- Quy hoạch chi tiết\n4- Quy hoạch chi tiết được lập theo quy trình rút gọn (quy hoạch tổng mặt bằng)"
+      "Ghi chú": "Danh mục:\n1- Quy hoạch chung\n2- Quy hoạch phân khu\n3- Quy hoạch chi tiết\n4- Quy hoạch chi tiết được lập theo quy trình rút gọn (quy hoạch tổng mặt bằng)"
     },
     {
       "TT": "5",
@@ -84,8 +78,7 @@
       "Ngữ cảnh sử dụng": "0,1,2",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\n0- Lập lần đầu/lập mới\n1- Điều chỉnh tổng thể quy hoạch\n2- Điều chỉnh cục bộ quy hoạch",
-      "Ghi chú_2": "Danh mục:\n0- Lập lần đầu/lập mới\n1- Điều chỉnh tổng thể quy hoạch\n2- Điều chỉnh cục bộ quy hoạch"
+      "Ghi chú": "Danh mục:\n0- Lập lần đầu/lập mới\n1- Điều chỉnh tổng thể quy hoạch\n2- Điều chỉnh cục bộ quy hoạch"
     },
     {
       "TT": "6",
@@ -95,8 +88,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.1",
@@ -106,8 +98,7 @@
       "Ngữ cảnh sử dụng": "01",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 2",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.2",
@@ -117,8 +108,7 @@
       "Ngữ cảnh sử dụng": "30985",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 5",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7",
@@ -128,8 +118,7 @@
       "Ngữ cảnh sử dụng": "25.6",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Float - 25",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8",
@@ -139,8 +128,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8.1",
@@ -150,8 +138,7 @@
       "Ngữ cảnh sử dụng": "1569/QĐ-TTg",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8.2",
@@ -161,8 +148,7 @@
       "Ngữ cảnh sử dụng": "01-01-2015",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8.3",
@@ -172,8 +158,7 @@
       "Ngữ cảnh sử dụng": "Ủy ban Nhân dân",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9",
@@ -183,8 +168,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9.1",
@@ -194,8 +178,7 @@
       "Ngữ cảnh sử dụng": "Công ty Cổ phần Tư vấn Quy hoạch và Thiết kế Xây dựng ABC",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9.2",
@@ -205,8 +188,7 @@
       "Ngữ cảnh sử dụng": "0312345678",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 35",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10",
@@ -216,8 +198,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10.1",
@@ -227,8 +208,7 @@
       "Ngữ cảnh sử dụng": "Công ty Cổ phần Tư vấn Quy hoạch và Thiết kế Xây dựng ABC",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10.2",
@@ -238,8 +218,7 @@
       "Ngữ cảnh sử dụng": "0312345678",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 35",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11",
@@ -249,8 +228,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11.1",
@@ -260,8 +238,7 @@
       "Ngữ cảnh sử dụng": "Sở Xây dựng Thành phố Hồ Chí Minh",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11.2",
@@ -271,8 +248,7 @@
       "Ngữ cảnh sử dụng": "0312345678",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 35",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12",
@@ -282,8 +258,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12.1",
@@ -293,8 +268,7 @@
       "Ngữ cảnh sử dụng": "Ủy ban nhân dân Thành phố Hồ Chí Minh",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12.2",
@@ -304,8 +278,7 @@
       "Ngữ cảnh sử dụng": "0301234567",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 35",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "13",
@@ -315,8 +288,7 @@
       "Ngữ cảnh sử dụng": "20000",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Int - 10",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "14",
@@ -326,8 +298,7 @@
       "Ngữ cảnh sử dụng": "2026",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "15",
@@ -337,8 +308,7 @@
       "Ngữ cảnh sử dụng": "Quy định quản lý theo Đồ án Quy hoạch chung khu chức năng ABC (kèm Quyết định số 856/QĐ- UBND ngày 10/02/2026)",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "16",
@@ -348,8 +318,7 @@
       "Ngữ cảnh sử dụng": "Quy chế quản lý kiến trúc đô thị ABC, ban hành kèm Quyết định số 412/QĐ- UBND ngày 05/03/2026",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "17",
@@ -359,8 +328,7 @@
       "Ngữ cảnh sử dụng": "Kế hoạch số 128/KH-UBND ngày 20/04/2026 về thực hiện Quy hoạch chung khu chức năng ABC giai đoạn 2026- 2030",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "18",
@@ -370,8 +338,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 856/QĐ-UBND ngày 10/02/2026 của Ủy ban nhân dân Thành phố Hồ Chí Minh về việc phê duyệt quy hoạch chung xây dựng khu chức năng ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "19",
@@ -381,8 +348,7 @@
       "Ngữ cảnh sử dụng": "Tenfile_pdf",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "20",
@@ -392,8 +358,7 @@
       "Ngữ cảnh sử dụng": "Tenfile_pdf",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Cơ sở dữ liệu số cơ bản\n2- Cơ sở dữ liệu số pháp lý\n3- Cơ sở dữ liệu địa lý (GIS)",
-      "Ghi chú_2": "1- Cơ sở dữ liệu số cơ bản\n2- Cơ sở dữ liệu số pháp lý\n3- Cơ sở dữ liệu địa lý (GIS)"
+      "Ghi chú": "1- Cơ sở dữ liệu số cơ bản\n2- Cơ sở dữ liệu số pháp lý\n3- Cơ sở dữ liệu địa lý (GIS)"
     },
     {
       "TT": "21",
@@ -403,8 +368,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình",
-      "Ghi chú_2": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
+      "Ghi chú": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
     },
     {
       "TT": "II",
@@ -414,8 +378,7 @@
       "Ngữ cảnh sử dụng": "Lĩnh vực hoạt động xây dựng",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "A",
@@ -425,8 +388,7 @@
       "Ngữ cảnh sử dụng": "Dự án đầu tư xây dựng",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "1",
@@ -436,8 +398,7 @@
       "Ngữ cảnh sử dụng": "H29.18-260120- 170089",
       "Căn cứ pháp lý": "Nghị định 118/2025/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "2",
@@ -447,8 +408,7 @@
       "Ngữ cảnh sử dụng": "7925110001201 (79: Thành phố Hồ Chí Minh; 25: năm 2025; 1: Dân dụng; 1: Thẩm định tại cơ quan chuyên môn về xây dựng; 00012: dãy số hệ thống tự sinh)",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 50",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "3",
@@ -458,8 +418,7 @@
       "Ngữ cảnh sử dụng": "Dự án thành phần 3: Bồi thường, hỗ trợ, tái định cư phục vụ dự án đường sắt tốc độ cao trên trục Bắc - Nam.",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 255",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "4",
@@ -469,8 +428,7 @@
       "Ngữ cảnh sử dụng": "A, B, C",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\nA- Nhóm A\nB- Nhóm B\nC- Nhóm C",
-      "Ghi chú_2": "Danh mục:\nA- Nhóm A\nB- Nhóm B\nC- Nhóm C"
+      "Ghi chú": "Danh mục:\nA- Nhóm A\nB- Nhóm B\nC- Nhóm C"
     },
     {
       "TT": "5",
@@ -480,8 +438,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4,5",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\n1- Dân dụng\n2- Công nghiệp\n3- Hạ tầng giao thông\n4- Giao thông\n5- Nông nghiệp phát triển nông thôn\n6- Hỗn hợp",
-      "Ghi chú_2": "Danh mục:\n1- Dân dụng\n2- Công nghiệp\n3- Hạ tầng giao thông\n4- Giao thông\n5- Nông nghiệp phát triển nông thôn\n6- Hỗn hợp"
+      "Ghi chú": "Danh mục:\n1- Dân dụng\n2- Công nghiệp\n3- Hạ tầng giao thông\n4- Giao thông\n5- Nông nghiệp phát triển nông thôn\n6- Hỗn hợp"
     },
     {
       "TT": "6",
@@ -491,8 +448,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.1",
@@ -502,8 +458,7 @@
       "Ngữ cảnh sử dụng": "01",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 2",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.2",
@@ -513,8 +468,7 @@
       "Ngữ cảnh sử dụng": "30985",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 5",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7",
@@ -524,8 +478,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.1",
@@ -535,8 +488,7 @@
       "Ngữ cảnh sử dụng": "012345678911",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 12",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.2",
@@ -546,8 +498,7 @@
       "Ngữ cảnh sử dụng": "Nguyễn Văn A",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8",
@@ -557,8 +508,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8.1",
@@ -568,8 +518,7 @@
       "Ngữ cảnh sử dụng": "012345678912",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 12",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8.2",
@@ -579,8 +528,7 @@
       "Ngữ cảnh sử dụng": "Nguyễn Văn B",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8.3",
@@ -590,8 +538,7 @@
       "Ngữ cảnh sử dụng": "Công ty TNHH Đầu tư ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8.4",
@@ -601,8 +548,7 @@
       "Ngữ cảnh sử dụng": "3101149971",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 13",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9",
@@ -612,8 +558,7 @@
       "Ngữ cảnh sử dụng": "Đầu tư xây dựng khu nhà ở thương mại ABC nhằm đáp ứng nhu cầu nhà ở cho khoảng 5.000 dân, hoàn thiện hạ tầng kỹ thuật, hạ tầng xã hội đồng bộ, góp phần chỉnh trang đô thị khu vực",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10",
@@ -623,8 +568,7 @@
       "Ngữ cảnh sử dụng": "Diện tích đất khoảng 12,5 ha; xây dựng 05 tòa chung cư cao 25 tầng (tổng 2.400 căn hộ), 120 căn nhà liên kế, trường mầm non, công viên cây xanh và hệ thống hạ tầng kỹ thuật đồng bộ",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 255",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11",
@@ -634,8 +578,7 @@
       "Ngữ cảnh sử dụng": "Thông báo số 245/TB-SXD ngày 18/01/2026 của Sở Xây dựng Thành phố Hồ Chí Minh về kết quả thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng Khu nhà ở thương mại ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12",
@@ -645,8 +588,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 1032/QĐ-UBND ngày 25/02/2026 của Ủy ban nhân dân Thành phố Hồ Chí Minh về việc phê duyệt dự án đầu tư xây dựng Khu nhà ở thương mại ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "13",
@@ -656,8 +598,7 @@
       "Ngữ cảnh sử dụng": "15",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Double",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "14",
@@ -667,8 +608,7 @@
       "Ngữ cảnh sử dụng": "10.000.000.000",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Double",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "15",
@@ -678,8 +618,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "15.1",
@@ -689,8 +628,7 @@
       "Ngữ cảnh sử dụng": "45.000.000.000",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Double",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "15.2",
@@ -700,8 +638,7 @@
       "Ngữ cảnh sử dụng": "850.000.000.000",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Double",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "16",
@@ -711,8 +648,7 @@
       "Ngữ cảnh sử dụng": "KHAC, HONHOP",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\nKHAC- Vốn khác\nHONHOP- Vốn hỗn hợp\nPPP- Vốn PPP\nVONDAUTUCONG- Vốn đầu tư công\nVONNHANUOC- Vốn nhà nước ngoài đầu tư công",
-      "Ghi chú_2": "Danh mục:\nKHAC- Vốn khác\nHONHOP- Vốn hỗn hợp\nPPP- Vốn PPP\nVONDAUTUCONG- Vốn đầu tư công\nVONNHANUOC- Vốn nhà nước ngoài đầu tư công"
+      "Ghi chú": "Danh mục:\nKHAC- Vốn khác\nHONHOP- Vốn hỗn hợp\nPPP- Vốn PPP\nVONDAUTUCONG- Vốn đầu tư công\nVONNHANUOC- Vốn nhà nước ngoài đầu tư công"
     },
     {
       "TT": "17",
@@ -722,8 +658,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "17.1",
@@ -733,8 +668,7 @@
       "Ngữ cảnh sử dụng": "01/01/2025",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date - YYYY- MM-DD",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "17.2",
@@ -744,8 +678,7 @@
       "Ngữ cảnh sử dụng": "01/01/2027",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date - YYYY- MM-DD",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "18",
@@ -755,8 +688,7 @@
       "Ngữ cảnh sử dụng": "Giai đoạn 1 (2026-2027): xây dựng hạ tầng kỹ thuật và 02 tòa chung cư; Giai đoạn 2 (2028- 2029): xây dựng 03 tòa chung cư còn lại, nhà liên kế và công viên",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "19",
@@ -766,8 +698,7 @@
       "Ngữ cảnh sử dụng": "0,1",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "0: Không công khai\n1: Công khai",
-      "Ghi chú_2": "0: Không công khai\n1: Công khai"
+      "Ghi chú": "0: Không công khai\n1: Công khai"
     },
     {
       "TT": "20",
@@ -777,8 +708,7 @@
       "Ngữ cảnh sử dụng": "Tenfile_pdf",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "21",
@@ -788,8 +718,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "21.1",
@@ -799,8 +728,7 @@
       "Ngữ cảnh sử dụng": "Quyết định",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "21.2",
@@ -810,8 +738,7 @@
       "Ngữ cảnh sử dụng": "1032/QĐ-UBND",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "21.3",
@@ -821,8 +748,7 @@
       "Ngữ cảnh sử dụng": "25/02/2026",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "21.4",
@@ -832,8 +758,7 @@
       "Ngữ cảnh sử dụng": "Ủy ban nhân dân Thành phố Hồ Chí Minh",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "B",
@@ -843,8 +768,7 @@
       "Ngữ cảnh sử dụng": "Công trình xây dựng yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng",
       "Căn cứ pháp lý": "Công trình xây dựng yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Công trình xây dựng yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng",
-      "Ghi chú": "Công trình xây dựng yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng",
-      "Ghi chú_2": ""
+      "Ghi chú": "Công trình xây dựng yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng"
     },
     {
       "TT": "1",
@@ -854,8 +778,7 @@
       "Ngữ cảnh sử dụng": "H17.18-260206- 170050",
       "Căn cứ pháp lý": "Nghị định 118/2025/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "2",
@@ -865,8 +788,7 @@
       "Ngữ cảnh sử dụng": "7926110001200 (79: Thành phố Hồ Chí Minh; 26: năm 2026; 1: Dân dụng; 1: Thẩm định tại cơ quan chuyên môn; 00012: dãy số ngẫu nhiên phân biệt; 00: chưa điều chỉnh thiết kế)",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "3",
@@ -876,8 +798,7 @@
       "Ngữ cảnh sử dụng": "Tuyến cống thoát nước số 2 thuộc Tuyến cống thoát nước Khe Cạn (dưới đường Hoàng Thị Loan ra hồ Trung Nghĩa)",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "4",
@@ -887,8 +808,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4,5",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn\"",
-      "Ghi chú_2": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn\""
+      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn\""
     },
     {
       "TT": "5",
@@ -898,8 +818,7 @@
       "Ngữ cảnh sử dụng": "I, II, III, IV",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt",
-      "Ghi chú_2": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt"
+      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt"
     },
     {
       "TT": "6",
@@ -909,8 +828,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.1",
@@ -920,8 +838,7 @@
       "Ngữ cảnh sử dụng": "01",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 2",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.2",
@@ -931,8 +848,7 @@
       "Ngữ cảnh sử dụng": "30985",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 5",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7",
@@ -942,8 +858,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.1",
@@ -953,8 +868,7 @@
       "Ngữ cảnh sử dụng": "030065013978",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 12",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.2",
@@ -964,8 +878,7 @@
       "Ngữ cảnh sử dụng": "Nguyễn Văn A",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.3",
@@ -975,8 +888,7 @@
       "Ngữ cảnh sử dụng": "Công ty TNHH Đầu tư ABC",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.4",
@@ -986,8 +898,7 @@
       "Ngữ cảnh sử dụng": "3101149971",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 13",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8",
@@ -997,8 +908,7 @@
       "Ngữ cảnh sử dụng": "Diện tích đất khoảng 12,5 ha; xây dựng 05 tòa chung cư cao 25 tầng (tổng 2.400 căn hộ), 120 căn nhà liên kế, trường mầm non, công viên cây xanh và hệ thống hạ tầng kỹ thuật đồng bộ",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Double",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9",
@@ -1008,8 +918,7 @@
       "Ngữ cảnh sử dụng": "Tenfile_pdf",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10",
@@ -1019,8 +928,7 @@
       "Ngữ cảnh sử dụng": "Tenfile_pdf",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11",
@@ -1030,8 +938,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 1032/QĐ-UBND ngày 25/02/2026 của Ủy ban nhân dân Thành phố Hồ Chí Minh về việc phê duyệt dự án đầu tư xây dựng Khu nhà ở thương mại ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12",
@@ -1041,8 +948,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 215/QĐ-CĐT ngày 20/03/2026 của Công ty Cổ phần Đầu tư ABC về việc phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở Khu nhà ở thương mại ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "13",
@@ -1052,8 +958,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "13.1",
@@ -1063,8 +968,7 @@
       "Ngữ cảnh sử dụng": "512/TD-PCCC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "13.2",
@@ -1074,8 +978,7 @@
       "Ngữ cảnh sử dụng": "05/03/2026",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "13.3",
@@ -1085,8 +988,7 @@
       "Ngữ cảnh sử dụng": "Phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn cứu hộ, Công an Thành phố Hồ Chí Minh",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "14",
@@ -1096,8 +998,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "14.1",
@@ -1107,8 +1008,7 @@
       "Ngữ cảnh sử dụng": "78/GPMT-UBND",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "14.2",
@@ -1118,8 +1018,7 @@
       "Ngữ cảnh sử dụng": "10/03/2026",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "14.3",
@@ -1129,8 +1028,7 @@
       "Ngữ cảnh sử dụng": "Ủy ban nhân dân Thành phố Hồ Chí Minh",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "C",
@@ -1140,8 +1038,7 @@
       "Ngữ cảnh sử dụng": "Công trình xây dựng không yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
       "Căn cứ pháp lý": "Công trình xây dựng không yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Công trình xây dựng không yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
-      "Ghi chú": "Công trình xây dựng không yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
-      "Ghi chú_2": ""
+      "Ghi chú": "Công trình xây dựng không yêu cầu thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở tại cơ quan chuyên môn về xây dựng, chỉ yêu cầu cấp giấy phép xây dựng"
     },
     {
       "TT": "1",
@@ -1151,8 +1048,7 @@
       "Ngữ cảnh sử dụng": "H17.18-260206- 170050",
       "Căn cứ pháp lý": "Nghị định 118/2025/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "2",
@@ -1162,8 +1058,7 @@
       "Ngữ cảnh sử dụng": "7926110001200 (79: Thành phố Hồ Chí Minh; 26: năm 2026; 1: Dân dụng; 1: Thẩm định tại cơ quan chuyên môn; 00012: dãy số ngẫu nhiên phân biệt; 00: chưa điều chỉnh thiết kế)",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "3",
@@ -1173,8 +1068,7 @@
       "Ngữ cảnh sử dụng": "Tuyến cống thoát nước số 2 thuộc Tuyến cống thoát nước Khe Cạn (dưới đường Hoàng Thị Loan ra hồ Trung Nghĩa)",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "4",
@@ -1184,8 +1078,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4,5",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn",
-      "Ghi chú_2": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn"
+      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn"
     },
     {
       "TT": "5",
@@ -1195,8 +1088,7 @@
       "Ngữ cảnh sử dụng": "I, II, III, IV",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET - Cấp đặc biệt",
-      "Ghi chú_2": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET - Cấp đặc biệt"
+      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET - Cấp đặc biệt"
     },
     {
       "TT": "6",
@@ -1206,8 +1098,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.1",
@@ -1217,8 +1108,7 @@
       "Ngữ cảnh sử dụng": "01",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 2",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.2",
@@ -1228,8 +1118,7 @@
       "Ngữ cảnh sử dụng": "30985",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 5",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7",
@@ -1239,8 +1128,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.1",
@@ -1250,8 +1138,7 @@
       "Ngữ cảnh sử dụng": "030065013966",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 12",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.2",
@@ -1261,8 +1148,7 @@
       "Ngữ cảnh sử dụng": "Nguyễn Văn A",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.3",
@@ -1272,8 +1158,7 @@
       "Ngữ cảnh sử dụng": "Công ty TNHH Đầu tư ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.4",
@@ -1283,8 +1168,7 @@
       "Ngữ cảnh sử dụng": "3101149971",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 13",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8",
@@ -1294,8 +1178,7 @@
       "Ngữ cảnh sử dụng": "Diện tích đất khoảng 12,5 ha; xây dựng 05 tòa chung cư cao 25 tầng (tổng 2.400 căn hộ), 120 căn nhà liên kế, trường mầm non, công viên cây xanh và hệ thống hạ tầng kỹ thuật đồng bộ",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Double",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9",
@@ -1305,8 +1188,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9.1",
@@ -1316,8 +1198,7 @@
       "Ngữ cảnh sử dụng": "01/01/2025",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date - yyyy- mm-dd",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9.2",
@@ -1327,8 +1208,7 @@
       "Ngữ cảnh sử dụng": "Ủy ban Nhân dân thành phố",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10",
@@ -1338,8 +1218,7 @@
       "Ngữ cảnh sử dụng": "Thông báo số 15/TB-CĐT ngày 01/04/2026 của Công ty Cổ phần Đầu tư ABC về việc khởi công xây dựng công trình Khu nhà ở thương mại ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11",
@@ -1349,8 +1228,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình",
-      "Ghi chú_2": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
+      "Ghi chú": "1- Chủ nhiệm lập quy hoạch;\n2- Chủ trì bộ môn thiết kế;\n3- Chủ nhiệm khảo sát xây dựng;\n4- Chủ nhiệm thiết kế;\n5- Chủ trì bộ môn thiết kế (thiết kế xây dựng);\n6- Chủ nhiệm thẩm tra thiết kế;\n7- Chủ trì thẩm tra các bộ môn thiết kế;\n8- Giám sát trưởng của đơn vị giám sát;\n9- Chỉ huy trưởng của nhà thầu thi công xây dựng công trình"
     },
     {
       "TT": "11.1",
@@ -1360,8 +1238,7 @@
       "Ngữ cảnh sử dụng": "Nguyễn Văn A",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String -500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11.2",
@@ -1371,8 +1248,7 @@
       "Ngữ cảnh sử dụng": "012345678911",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12",
@@ -1382,8 +1258,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12.1",
@@ -1393,8 +1268,7 @@
       "Ngữ cảnh sử dụng": "126/QĐ- XPVPHC",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12.2",
@@ -1404,8 +1278,7 @@
       "Ngữ cảnh sử dụng": "15/05/2026",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date - yyyy- mm-dd",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "12.3",
@@ -1415,8 +1288,7 @@
       "Ngữ cảnh sử dụng": "Sở Xây dựng Thành phố Hồ Chí Minh",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "13",
@@ -1426,8 +1298,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 1032/QĐ-UBND ngày 25/02/2026 của Ủy ban nhân dân Thành phố Hồ Chí Minh về việc phê duyệt dự án đầu tư xây dựng Khu nhà ở thương mại ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "14",
@@ -1437,8 +1308,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 87/QĐ-UBND ngày 12/03/2026 của Ủy ban nhân dân Phường Bến Nghé về việc phê duyệt Báo cáo kinh tế - kỹ thuật đầu tư xây dựng công trình Trường mầm non ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "D",
@@ -1448,8 +1318,7 @@
       "Ngữ cảnh sử dụng": "Công trình xây dựng không yêu cầu lập dự án đầu tư xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
       "Căn cứ pháp lý": "Công trình xây dựng không yêu cầu lập dự án đầu tư xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Công trình xây dựng không yêu cầu lập dự án đầu tư xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
-      "Ghi chú": "Công trình xây dựng không yêu cầu lập dự án đầu tư xây dựng, chỉ yêu cầu cấp giấy phép xây dựng",
-      "Ghi chú_2": ""
+      "Ghi chú": "Công trình xây dựng không yêu cầu lập dự án đầu tư xây dựng, chỉ yêu cầu cấp giấy phép xây dựng"
     },
     {
       "TT": "1",
@@ -1459,8 +1328,7 @@
       "Ngữ cảnh sử dụng": "H17.18-260206- 170050",
       "Căn cứ pháp lý": "Nghị định 118/2025/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "2",
@@ -1470,8 +1338,7 @@
       "Ngữ cảnh sử dụng": "7926110001200 (79: Thành phố Hồ Chí Minh; 26: năm 2026; 1: Dân dụng; 1: Thẩm định tại cơ quan chuyên môn; 00012: dãy số ngẫu nhiên phân biệt; 00: chưa điều chỉnh thiết kế)",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "3",
@@ -1481,8 +1348,7 @@
       "Ngữ cảnh sử dụng": "Tuyến cống thoát nước số 2 thuộc Tuyến cống thoát nước Khe Cạn (dưới đường Hoàng Thị Loan ra hồ Trung Nghĩa)",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "4",
@@ -1492,8 +1358,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4,5",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn",
-      "Ghi chú_2": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn"
+      "Ghi chú": "1- Công trình dân dụng\n2- Công trình công nghiệp\n3- Công trình hạ tầng kỹ thuật\n4- Công trình giao thông\n5- Công trình nông nghiệp phát triển nông thôn"
     },
     {
       "TT": "5",
@@ -1503,8 +1368,7 @@
       "Ngữ cảnh sử dụng": "I, II, III, IV",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt",
-      "Ghi chú_2": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt"
+      "Ghi chú": "Danh mục:\nI- Cấp I\nII- Cấp II\nIII- Cấp III\nIV- Cấp IV\nDACBIET- Cấp đặc biệt"
     },
     {
       "TT": "6",
@@ -1514,8 +1378,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.1",
@@ -1525,8 +1388,7 @@
       "Ngữ cảnh sử dụng": "01",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 2",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6.2",
@@ -1536,8 +1398,7 @@
       "Ngữ cảnh sử dụng": "30985",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 5",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7",
@@ -1547,8 +1408,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.1",
@@ -1558,8 +1418,7 @@
       "Ngữ cảnh sử dụng": "030065013966",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 12",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.2",
@@ -1569,8 +1428,7 @@
       "Ngữ cảnh sử dụng": "Nguyễn Văn A",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.3",
@@ -1580,8 +1438,7 @@
       "Ngữ cảnh sử dụng": "Công ty TNHH Đầu tư ABC",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 150",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7.4",
@@ -1591,8 +1448,7 @@
       "Ngữ cảnh sử dụng": "3101149971",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 13",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8",
@@ -1602,8 +1458,7 @@
       "Ngữ cảnh sử dụng": "Diện tích đất khoảng 12,5 ha; xây dựng 05 tòa chung cư cao 25 tầng (tổng 2.400 căn hộ), 120 căn nhà liên kế, trường mầm non, công viên cây xanh và hệ thống hạ tầng kỹ thuật đồng bộ",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Double",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9",
@@ -1613,8 +1468,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9.1",
@@ -1624,8 +1478,7 @@
       "Ngữ cảnh sử dụng": "01/01/2025",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date - yyyy- mm-dd",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9.2",
@@ -1635,8 +1488,7 @@
       "Ngữ cảnh sử dụng": "Ủy ban Nhân dân thành phố",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10",
@@ -1646,8 +1498,7 @@
       "Ngữ cảnh sử dụng": "",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10.1",
@@ -1657,8 +1508,7 @@
       "Ngữ cảnh sử dụng": "01/01/2019",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date - yyyy- mm-dd",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10.2",
@@ -1668,8 +1518,7 @@
       "Ngữ cảnh sử dụng": "01/01/2025",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date - yyyy- mm-dd",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "11",
@@ -1679,8 +1528,7 @@
       "Ngữ cảnh sử dụng": "Tenfile_pdf",
       "Căn cứ pháp lý": "Thông tư 39/2026/ TT-BXD",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String -500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "E",
@@ -1690,8 +1538,7 @@
       "Ngữ cảnh sử dụng": "Cấp chứng chỉ hành nghề hoạt động xây dựng",
       "Căn cứ pháp lý": "Cấp chứng chỉ hành nghề hoạt động xây dựng",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Cấp chứng chỉ hành nghề hoạt động xây dựng",
-      "Ghi chú": "Cấp chứng chỉ hành nghề hoạt động xây dựng",
-      "Ghi chú_2": ""
+      "Ghi chú": "Cấp chứng chỉ hành nghề hoạt động xây dựng"
     },
     {
       "TT": "1",
@@ -1701,8 +1548,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Khảo sát xây dựng\n2- Lập quy hoạch đô thị và nông thôn\n3- Thiết kế xây dựng\n4- Giám sát thi công xây dựng",
-      "Ghi chú_2": "1- Khảo sát xây dựng\n2- Lập quy hoạch đô thị và nông thôn\n3- Thiết kế xây dựng\n4- Giám sát thi công xây dựng"
+      "Ghi chú": "1- Khảo sát xây dựng\n2- Lập quy hoạch đô thị và nông thôn\n3- Thiết kế xây dựng\n4- Giám sát thi công xây dựng"
     },
     {
       "TT": "2",
@@ -1712,8 +1558,7 @@
       "Ngữ cảnh sử dụng": "1,2,3",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Hạng I\n2- Hạng II\n3- Hạng III",
-      "Ghi chú_2": "1- Hạng I\n2- Hạng II\n3- Hạng III"
+      "Ghi chú": "1- Hạng I\n2- Hạng II\n3- Hạng III"
     },
     {
       "TT": "3",
@@ -1723,8 +1568,7 @@
       "Ngữ cảnh sử dụng": "01/08/2028",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Date",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "4",
@@ -1734,8 +1578,7 @@
       "Ngữ cảnh sử dụng": "Trường Đại học Bách khoa - Đại học Quốc gia Thành phố Hồ Chí Minh",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "5",
@@ -1745,8 +1588,7 @@
       "Ngữ cảnh sử dụng": "Đại học",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6",
@@ -1756,8 +1598,7 @@
       "Ngữ cảnh sử dụng": "0,1,2",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "0- Chờ công bố\n1- Đã công bố\n2- Thu hồi",
-      "Ghi chú_2": "0- Chờ công bố\n1- Đã công bố\n2- Thu hồi"
+      "Ghi chú": "0- Chờ công bố\n1- Đã công bố\n2- Thu hồi"
     },
     {
       "TT": "7",
@@ -1767,8 +1608,7 @@
       "Ngữ cảnh sử dụng": "GCN-12345-2030",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8",
@@ -1778,8 +1618,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 312/QĐ-SXD ngày 10/03/2026 của Sở Xây dựng Thành phố Hồ Chí Minh về việc cấp chứng chỉ hành nghề hoạt động xây dựng cho ông Nguyễn Văn An",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "9",
@@ -1789,8 +1628,7 @@
       "Ngữ cảnh sử dụng": "Quyết định số 587/QĐ-SXD ngày 22/06/2026 của Sở Xây dựng Thành phố Hồ Chí Minh về việc cấp lại chứng chỉ hành nghề hoạt động xây dựng cho ông Nguyễn Văn An (do chứng chỉ bị mất)",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "10",
@@ -1800,8 +1638,7 @@
       "Ngữ cảnh sử dụng": "DV01",
       "Căn cứ pháp lý": "",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "G",
@@ -1811,8 +1648,7 @@
       "Ngữ cảnh sử dụng": "Năng lực hoạt động xây dựng của tổ chức",
       "Căn cứ pháp lý": "Năng lực hoạt động xây dựng của tổ chức",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Năng lực hoạt động xây dựng của tổ chức",
-      "Ghi chú": "Năng lực hoạt động xây dựng của tổ chức",
-      "Ghi chú_2": ""
+      "Ghi chú": "Năng lực hoạt động xây dựng của tổ chức"
     },
     {
       "TT": "1",
@@ -1822,8 +1658,7 @@
       "Ngữ cảnh sử dụng": "CÔNG TY TNHH TƯ VẤN VÀ XÂY DỰNG ABC",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "2",
@@ -1833,8 +1668,7 @@
       "Ngữ cảnh sử dụng": "3101149971",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "3",
@@ -1844,8 +1678,7 @@
       "Ngữ cảnh sử dụng": "1, 2, 3",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng",
-      "Ghi chú_2": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng"
+      "Ghi chú": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng"
     },
     {
       "TT": "H",
@@ -1855,8 +1688,7 @@
       "Ngữ cảnh sử dụng": "Năng lực hoạt động xây dựng của cá nhân",
       "Căn cứ pháp lý": "Năng lực hoạt động xây dựng của cá nhân",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Năng lực hoạt động xây dựng của cá nhân",
-      "Ghi chú": "Năng lực hoạt động xây dựng của cá nhân",
-      "Ghi chú_2": ""
+      "Ghi chú": "Năng lực hoạt động xây dựng của cá nhân"
     },
     {
       "TT": "1",
@@ -1866,8 +1698,7 @@
       "Ngữ cảnh sử dụng": "Nguyễn Văn A",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "2",
@@ -1877,8 +1708,7 @@
       "Ngữ cảnh sử dụng": "078514528965",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "3",
@@ -1888,8 +1718,7 @@
       "Ngữ cảnh sử dụng": "VN",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "4",
@@ -1899,8 +1728,7 @@
       "Ngữ cảnh sử dụng": "C1234567",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "5",
@@ -1910,8 +1738,7 @@
       "Ngữ cảnh sử dụng": "Cục Quản lý xuất nhập cảnh, Bộ Công an",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "6",
@@ -1921,8 +1748,7 @@
       "Ngữ cảnh sử dụng": "Trình độ chuyên môn",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "7",
@@ -1932,8 +1758,7 @@
       "Ngữ cảnh sử dụng": "GCN-12345-2030",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "String - 500",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "TT": "8",
@@ -1943,8 +1768,7 @@
       "Ngữ cảnh sử dụng": "1,2,3",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng",
-      "Ghi chú_2": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng"
+      "Ghi chú": "1- Quy hoạch đô thị và nông thôn\n2- Dự án đầu tư xây dựng\n3- Công trình xây dựng"
     },
     {
       "TT": "9",
@@ -1954,8 +1778,7 @@
       "Ngữ cảnh sử dụng": "1,2,3,4,5,6",
       "Căn cứ pháp lý": "Nghị định 212/2026/ NĐ-CP",
       "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)": "Object",
-      "Ghi chú": "1- Khảo sát xây dựng\n2- Tư vấn thiết kế\n3- Thẩm tra thiết kế\n4- Thẩm tra an toàn GT\n5- Tư vấn quản lý dự án đầu tư xây dựng\n6- Thi công xây dựng công trình\n7- Tư vấn giám sát thi công XDCT\n8- Kiểm định công trình được cấp GPXD",
-      "Ghi chú_2": "1- Khảo sát xây dựng\n2- Tư vấn thiết kế\n3- Thẩm tra thiết kế\n4- Thẩm tra an toàn GT\n5- Tư vấn quản lý dự án đầu tư xây dựng\n6- Thi công xây dựng công trình\n7- Tư vấn giám sát thi công XDCT\n8- Kiểm định công trình được cấp GPXD"
+      "Ghi chú": "1- Khảo sát xây dựng\n2- Tư vấn thiết kế\n3- Thẩm tra thiết kế\n4- Thẩm tra an toàn GT\n5- Tư vấn quản lý dự án đầu tư xây dựng\n6- Thi công xây dựng công trình\n7- Tư vấn giám sát thi công XDCT\n8- Kiểm định công trình được cấp GPXD"
     }
   ],
   "footnotes": []

@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+1 - Mức trọng tâm tiết diện ngang quy đổi không kể đến vùng chịu kéo của bê tông.

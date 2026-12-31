@@ -25,10 +25,8 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 1,
-      "footnotes": [
-        "CHÚ THÍCH:"
-      ],
+      "footnotes_count": 0,
+      "footnotes": [],
       "pdf_page_start": 10,
       "pdf_page_end": 15,
       "referenced_by_clauses": [
@@ -61,8 +59,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 10,
-      "pdf_page_end": 12,
+      "pdf_page_start": 20,
+      "pdf_page_end": 20,
       "referenced_by_clauses": []
     },
     {
@@ -88,7 +86,7 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 20,
+      "pdf_page_start": 23,
       "pdf_page_end": 23,
       "referenced_by_clauses": []
     },
@@ -115,8 +113,8 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 23,
-      "pdf_page_end": 41,
+      "pdf_page_start": 39,
+      "pdf_page_end": 40,
       "referenced_by_clauses": []
     },
     {
@@ -142,8 +140,8 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 39,
-      "pdf_page_end": 41,
+      "pdf_page_start": 43,
+      "pdf_page_end": 47,
       "referenced_by_clauses": []
     },
     {
@@ -169,7 +167,7 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 43,
+      "pdf_page_start": 50,
       "pdf_page_end": 50,
       "referenced_by_clauses": []
     },
@@ -194,12 +192,10 @@
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 1,
-      "footnotes": [
-        "GHI CHÚ:"
-      ],
-      "pdf_page_start": 50,
-      "pdf_page_end": 51,
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 57,
+      "pdf_page_end": 57,
       "referenced_by_clauses": []
     }
   ]

@@ -19,3 +19,6 @@
 - 4.5 Thiết lập kế hoạch chuyển giao thông tin tổng thể
 - 4.6 Hoàn thiện các hồ sơ thỏa thuận bên thực hiện chính
 - 4.7 Hoàn thiện các hồ sơ thỏa thuận bên thực hiện
+A  Mô hình thông tin được tiến hành bởi các nhóm chuyển giao dự án cho từng thỏa thuận
+**CHÚ THÍCH 1:** Các hoạt động được hiển thị song song nhằm nhấn mạnh rằng các hoạt động này có thể được thực hiện đồng thời.
+**CHÚ THÍCH 2:** Hoạt động 4.4 được hiển thị nhiều lần để nhấn mạnh rằng mỗi nhóm triển khai cần thực hiện hoạt động

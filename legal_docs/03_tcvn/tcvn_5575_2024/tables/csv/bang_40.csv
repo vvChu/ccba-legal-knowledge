@@ -1,31 +1,31 @@
-﻿Yếu tố ảnh hưởng,Yếu tố ảnh hưởng,"Độ thắt tương đối, %"
-"**1. Hình dạng liên kết và vị trí đường hàn, ψ<sub>z</sub><sub>a</sub>**",,
-Đặc điểm liên kết hàn:,Đặc điểm liên kết hàn:,
-a) Liên kết không có ứng suất theo phương Z,a) Liên kết không có ứng suất theo phương Z,-25
-[Sơ đồ: figures/images/tbl_40_c00a3bb889.png],[Sơ đồ: figures/images/tbl_40_c00a3bb889.png],-25
-b) Liên kết góc dùng đường hàn đối xứng,b) Liên kết góc dùng đường hàn đối xứng,-10
-[Sơ đồ: figures/images/tbl_40_25aba3ace6.png],[Sơ đồ: figures/images/tbl_40_25aba3ace6.png],-10
-c) Liên kết dùng lớp nóng chảy trung gian,c) Liên kết dùng lớp nóng chảy trung gian,-5
-[Sơ đồ: figures/images/tbl_40_591df258fc.png],[Sơ đồ: figures/images/tbl_40_591df258fc.png],-5
-d) Liên kết chữ T thông thường dùng đường hàn góc,d) Liên kết chữ T thông thường dùng đường hàn góc,0
-[Sơ đồ: figures/images/tbl_40_2f4d01ab51.png],[Sơ đồ: figures/images/tbl_40_2f4d01ab51.png],0
-e) Liên kết chữ T dùng đường hàn góc thấu hoàn toàn hoặc một phần,e) Liên kết chữ T dùng đường hàn góc thấu hoàn toàn hoặc một phần,+ 3
-[Sơ đồ: figures/images/tbl_40_f1cb799acd.png],[Sơ đồ: figures/images/tbl_40_f1cb799acd.png],+ 3
-f) Liên kết dùng đường hàn góc nằm gần mép tự do của tấm,f) Liên kết dùng đường hàn góc nằm gần mép tự do của tấm,+ 5
-[Sơ đồ: figures/images/tbl_40_52e1d3a1f9.png],[Sơ đồ: figures/images/tbl_40_52e1d3a1f9.png],+ 5
-g) Liên kết góc dùng đường hàn thấu hoàn toàn,g) Liên kết góc dùng đường hàn thấu hoàn toàn,+ 8
-[Sơ đồ: figures/images/tbl_40_399c456d8a.png],[Sơ đồ: figures/images/tbl_40_399c456d8a.png],+ 8
-"**2. Chiều dày tấm s, mm, làm việc theo phương Z, ψ<sub>zb</sub>**",,"0,2s"
-"**3. Chiều cao đường hàn góc, a, mm, ψ<sub>zc</sub>**",,
-[Sơ đồ: figures/images/tbl_40_3c205b7088.png],[Sơ đồ: figures/images/tbl_40_3c205b7088.png],"0,3a"
-"**4. Mức độ độ cứng của liên kết, ψ<sub>zd</sub>**",,
-a) Thấp - có thể co tự do,a) Thấp - có thể co tự do,0
-b) Trung bình - có thể đường hàn co một phần và biến dạng kết cấu một phần,b) Trung bình - có thể đường hàn co một phần và biến dạng kết cấu một phần,+ 3
-c) Cao - liên kết cứng không co đường hàn,c) Cao - liên kết cứng không co đường hàn,+ 5
-"**5. Công nghệ hàn, ψ<sub>ze</sub>**",,
-Số lượt hàn,Một,0
-Số lượt hàn,Nhiều,-2
-Trình tự hàn,Lần lượt hàn từ đầu này rồi lại từ đầu kia đường hàn,-2
-Trình tự hàn,"Đầu tiên hàn hết đầu này, sau đó mới hàn đầu kia",0
-Nung nóng,Không nung nóng,0
-Nung nóng,Có nung nóng,-8
+﻿Yếu tố ảnh hưởng,"Độ thắt tương đối, %"
+"**1. Hình dạng liên kết và vị trí đường hàn, ψ<sub>z</sub><sub>a</sub>**",
+Đặc điểm liên kết hàn:,
+a) Liên kết không có ứng suất theo phương Z,-25
+[Sơ đồ: figures/images/tbl_40_c00a3bb889.png],-25
+b) Liên kết góc dùng đường hàn đối xứng,-10
+[Sơ đồ: figures/images/tbl_40_25aba3ace6.png],-10
+c) Liên kết dùng lớp nóng chảy trung gian,-5
+[Sơ đồ: figures/images/tbl_40_591df258fc.png],-5
+d) Liên kết chữ T thông thường dùng đường hàn góc,0
+[Sơ đồ: figures/images/tbl_40_2f4d01ab51.png],0
+e) Liên kết chữ T dùng đường hàn góc thấu hoàn toàn hoặc một phần,+ 3
+[Sơ đồ: figures/images/tbl_40_f1cb799acd.png],+ 3
+f) Liên kết dùng đường hàn góc nằm gần mép tự do của tấm,+ 5
+[Sơ đồ: figures/images/tbl_40_52e1d3a1f9.png],+ 5
+g) Liên kết góc dùng đường hàn thấu hoàn toàn,+ 8
+[Sơ đồ: figures/images/tbl_40_399c456d8a.png],+ 8
+"**2. Chiều dày tấm s, mm, làm việc theo phương Z, ψ<sub>zb</sub>**","0,2s"
+"**3. Chiều cao đường hàn góc, a, mm, ψ<sub>zc</sub>**",
+[Sơ đồ: figures/images/tbl_40_3c205b7088.png],"0,3a"
+"**4. Mức độ độ cứng của liên kết, ψ<sub>zd</sub>**",
+a) Thấp - có thể co tự do,0
+b) Trung bình - có thể đường hàn co một phần và biến dạng kết cấu một phần,+ 3
+c) Cao - liên kết cứng không co đường hàn,+ 5
+"**5. Công nghệ hàn, ψ<sub>ze</sub>**",
+Số lượt hàn,0
+Số lượt hàn,-2
+Trình tự hàn,-2
+Trình tự hàn,0
+Nung nóng,0
+Nung nóng,-8

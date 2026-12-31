@@ -13,7 +13,7 @@
       "title": "Bảng 01 (Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xây dựng, Giám đốc Trung tâm Công ng)",
       "title_source": "section_context",
       "rows_count": 176,
-      "columns_count": 9,
+      "columns_count": 8,
       "headers": [
         "TT",
         "Tên trường kỹ thuật",
@@ -22,7 +22,6 @@
         "Ngữ cảnh sử dụng",
         "Căn cứ pháp lý",
         "Đặc tả kỹ thuật (Kiểu dữ liệu - độ dài)",
-        "Ghi chú",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_01.csv",

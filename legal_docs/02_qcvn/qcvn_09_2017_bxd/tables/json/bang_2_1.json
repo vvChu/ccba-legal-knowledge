@@ -72,8 +72,7 @@
     }
   ],
   "footnotes": [
-    "CHÚ THÍCH: &nbsp;&nbsp;\\- WWR tính cho từng mặt đứng, sau đó tính trung bình cho toàn bộ công trình; &nbsp;&nbsp;\\- Khi WWR nằm giữa các trị số nêu trong bảng, cho phép nội suy tuyến tính SHGC; &nbsp;&nbsp;\\- Giá trị SHGC của từng mặt đứng hoặc của toàn bộ công trình có thể xác định bằng giá trị trung bình theo tỷ trọng diện tích (Area-Weighted Average) của các phần xuyên sáng trên mặt đứng của công trình: $SHGC = \\frac{\\sum_{i = 1}^{n} \\left(SHGC_{i} \\times A_{i}\\right)}{A_{1} + A_{2} + ... + A_{n}}$ &nbsp;&nbsp;\\- trong đó: $SHGC_{i}$, $A_{i}$ là giá trị SHGC và diện tích của phần xuyên sáng thứ i (i=1, n).",
-    "&nbsp;&nbsp;\\- WWR tính cho từng mặt đứng, sau đó tính trung bình cho toàn bộ công trình;",
+    "CHÚ THÍCH: &nbsp;&nbsp;\\- WWR tính cho từng mặt đứng, sau đó tính trung bình cho toàn bộ công trình;",
     "&nbsp;&nbsp;\\- Khi WWR nằm giữa các trị số nêu trong bảng, cho phép nội suy tuyến tính SHGC;",
     "&nbsp;&nbsp;\\- Giá trị SHGC của từng mặt đứng hoặc của toàn bộ công trình có thể xác định bằng giá trị trung bình theo tỷ trọng diện tích (Area-Weighted Average) của các phần xuyên sáng trên mặt đứng của công trình: $SHGC = \\frac{\\sum_{i = 1}^{n} \\left(SHGC_{i} \\times A_{i}\\right)}{A_{1} + A_{2} + ... + A_{n}}$",
     "&nbsp;&nbsp;\\- trong đó: $SHGC_{i}$, $A_{i}$ là giá trị SHGC và diện tích của phần xuyên sáng thứ i (i=1, n)."

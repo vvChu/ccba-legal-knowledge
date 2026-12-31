@@ -407,9 +407,8 @@ Vật liệu:.………………….......................
 
 Ghi chú: Vật liệu cần ghi đầy đủ các thông tin chủng, loại.
 
-| Cột 1 | Cột 2 | Cột 3 | Cột 4 |
+| Đại diện chủ đầu tư (ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có) (ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng (ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát (ký, ghi rõ họ tên) |
 | --- | --- | --- | --- |
-| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |
 
 **PHIẾU KHẢO SÁT SỐ LIỆU NHÂN CÔNG TẠI CÔNG TRÌNH**
 
@@ -440,9 +439,8 @@ Ghi chú:
 
 - Đính kèm danh sách thông tin của nhân công do chủ đầu tư, nhà thầu cung cấp.
 
-| Cột 1 | Cột 2 | Cột 3 | Cột 4 |
+| Đại diện chủ đầu tư (ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có) (ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng (ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát (ký, ghi rõ họ tên) |
 | --- | --- | --- | --- |
-| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |
 
 **PHIẾU KHẢO SÁT SỐ LIỆU MÁY THI CÔNG TẠI CÔNG TRÌNH**
 
@@ -472,6 +470,5 @@ Ghi chú:
 
 - Đính kèm danh sách máy với đầy đủ các thông tin sau: Tên, chủng loại, xuất xứ máy; thông số kỹ thuật của máy (như: công suất, trọng tải, trọng lượng, dung tích,...) do chủ đầu tư, nhà thầu cung cấp.
 
-| Cột 1 | Cột 2 | Cột 3 | Cột 4 |
+| Đại diện chủ đầu tư (ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có) (ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng (ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát (ký, ghi rõ họ tên) |
 | --- | --- | --- | --- |
-| Đại diện chủ đầu tư<br>(ký, ghi rõ họ tên) | Đơn vị tư vấn giám sát (nếu có)<br>(ký, ghi rõ họ tên) | Nhà thầu thi công xây dựng<br>(ký, ghi rõ họ tên) | Đơn vị thực hiện khảo sát<br>(ký, ghi rõ họ tên) |

@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+1 - Kết cấu vì kèo; 			3 - Cần trục treo;

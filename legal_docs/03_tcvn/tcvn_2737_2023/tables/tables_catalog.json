@@ -108,7 +108,7 @@
         "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và L2."
       ],
       "pdf_page_start": 9,
-      "pdf_page_end": 16,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
         "muc-6-7",
         "muc-6-8",
@@ -206,7 +206,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 17,
-      "pdf_page_end": 18,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
         "muc-10-2-3",
         "muc-g-2-5-3-1"
@@ -233,8 +233,8 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 17,
-      "pdf_page_end": 18,
+      "pdf_page_start": 25,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
         "muc-10-2-5",
         "muc-3-1",
@@ -264,8 +264,8 @@
         "CHÚ THÍCH 1: Đối với các độ cao tương đương $z_{e}$ trung gian cho phép xác định giá trị $k(z_{e})$ bằng cách nội suy tuyến tính.",
         "CHÚ THÍCH 2: Khi xác định tải trọng gió cho một công trình, các dạng địa hình có thể khác nhau theo hướng gió khác nhau."
       ],
-      "pdf_page_start": 18,
-      "pdf_page_end": 20,
+      "pdf_page_start": 24,
+      "pdf_page_end": 24,
       "referenced_by_clauses": [
         "muc-10-2-5",
         "phu-luc-d"
@@ -347,7 +347,7 @@
         "CHÚ THÍCH: Nhóm chế độ làm việc của cần trục (cầu trục và cần trục treo) lấy theo TCVN 8590-1:2010 (ISO 4301-1:1986)."
       ],
       "pdf_page_start": 22,
-      "pdf_page_end": 23,
+      "pdf_page_end": 22,
       "referenced_by_clauses": [
         "muc-9-1",
         "muc-b-1",
@@ -428,9 +428,8 @@
       ],
       "csv_path": "tables/csv/bang_f_10.csv",
       "json_path": "tables/json/bang_f_10.json",
-      "footnotes_count": 6,
+      "footnotes_count": 5,
       "footnotes": [
-        "Các ký hiệu trong Bảng F.10: $\\beta_{min}$ là vị trí có giá trị áp lực gió nhỏ nhất; $c_{min}$ là giá trị hệ số khí động áp lực gió nhỏ nhất; $\\beta_{b}$ là vị trí dòng gió tách nhánh; $c_{b}$ là giá trị hệ số khí động áp lực gió nền.",
         "*Ký hiệu:*",
         "\\- $\\beta_{min}$ là vị trí có giá trị áp lực gió nhỏ nhất;",
         "\\- $c_{min}$ là giá trị hệ số khí động áp lực gió nhỏ nhất;",
@@ -570,8 +569,7 @@
       "json_path": "tables/json/bang_f_15.json",
       "footnotes_count": 2,
       "footnotes": [
-        "Các ký hiệu trong Bảng F.15: L, b tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió.",
-        "Các ký hiệu trong Bảng F.15:** $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió; $\\lambda = L/b$."
+        "Các ký hiệu trong Bảng F.15: $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió; $\\lambda = L/b$."
       ],
       "pdf_page_start": 48,
       "pdf_page_end": 48,
@@ -598,7 +596,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 48,
-      "pdf_page_end": 49,
+      "pdf_page_end": 48,
       "referenced_by_clauses": [
         "muc-f-17-5"
       ],
@@ -634,7 +632,7 @@
         "CHÚ THÍCH 6: Đối với mái có cạnh vát góc với kích thước nằm ngang nhỏ hơn $e/10$ thì sử dụng giá trị $c_e$ cho mái có cạnh sắc. $e$ được xác định như trên [Hình F.3](#hinh-f_3)."
       ],
       "pdf_page_start": 29,
-      "pdf_page_end": 32,
+      "pdf_page_end": 31,
       "referenced_by_clauses": [
         "muc-f-2-4",
         "muc-f-8-4"
@@ -725,7 +723,7 @@
         "CHÚ THÍCH: Sử dụng nội suy tuyến tính cho các giá trị trung gian của tỷ lệ $h/d$."
       ],
       "pdf_page_start": 32,
-      "pdf_page_end": 34,
+      "pdf_page_end": 32,
       "referenced_by_clauses": [
         "muc-f-10-3",
         "muc-f-11-1",
@@ -823,7 +821,7 @@
         "CHÚ THÍCH 2: Sử dụng phương pháp nội suy tuyến tính cho các góc dốc trung gian nằm giữa các giá trị cùng dấu. Các giá trị bằng 0,0 dùng để nội suy tuyến tính."
       ],
       "pdf_page_start": 35,
-      "pdf_page_end": 37,
+      "pdf_page_end": 36,
       "referenced_by_clauses": [
         "muc-f-5-3"
       ]
@@ -909,7 +907,7 @@
         "CHÚ THÍCH 3: Đối với mái che nằm ngang, phải xét hai phương án chất tải ứng với các sơ đồ III và IV với $\\alpha = 10^\\circ$."
       ],
       "pdf_page_start": 40,
-      "pdf_page_end": 42,
+      "pdf_page_end": 41,
       "referenced_by_clauses": [
         "muc-f-12-3"
       ]
@@ -946,7 +944,7 @@
         "\\- $a$ là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
       ],
       "pdf_page_start": 50,
-      "pdf_page_end": 54,
+      "pdf_page_end": 52,
       "referenced_by_clauses": [
         "muc-g-1-7",
         "muc-g-1-8",
@@ -1007,16 +1005,15 @@
       ],
       "csv_path": "tables/csv/bang_g_3.csv",
       "json_path": "tables/json/bang_g_3.json",
-      "footnotes_count": 5,
+      "footnotes_count": 4,
       "footnotes": [
-        "Ký hiệu: h là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng); L là nhịp tính toán của cấu kiện (dầm).",
         "CHÚ THÍCH: Nhóm chế độ làm việc của cầu trục lấy theo Bảng B.1, Phụ lục B.",
         "*Ký hiệu:*",
         "\\- $h$ là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng);",
         "\\- $L$ là nhịp tính toán của cấu kiện (dầm)."
       ],
       "pdf_page_start": 52,
-      "pdf_page_end": 54,
+      "pdf_page_end": 53,
       "referenced_by_clauses": [
         "muc-g-2-3",
         "muc-g-2-5-4"

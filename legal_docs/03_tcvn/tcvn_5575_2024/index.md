@@ -14,7 +14,7 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `581` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `581` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `107` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `106` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `12` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -38,7 +38,7 @@
 - [4.2.1  Kết cấu thép và việc tính toán theo các trạng thái giới hạn phải thỏa mãn các yêu cầu về độ tin cậ…](./tcvn_5575_2024.md#muc-4-2-1) `[L507–L512]` *(tr. 10)*
 - *(… và 403 điều/mục khác trong `clauses.json`)*
 
-## 3. Bảng Tra Cứu Trọng Tâm (`107` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`106` bảng)
 
 - [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Hệ số điều kiện làm việc $\gamma_{c}$
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 2 - Cường độ tính toán của thép cán, thép uốn định hình và thép ống
@@ -50,7 +50,7 @@
 - [`bang_08`](./tables/csv/bang_08.csv): Bảng 8 - Độ mảnh quy đổi của cấu kiện tiết diện rỗng $\lambda_{ef}$
 - [`bang_09`](./tables/csv/bang_09.csv): Bảng 9 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén đúng tâm có tiết diện đặc $\bar{\lambda}_{uw}$
 - [`bang_10`](./tables/csv/bang_10.csv): Bảng 10 - Độ mảnh quy ước giới hạn của phần vươn cánh cấu kiện chịu nén đúng tâm có tiết diện đ…
-- *(Xem đầy đủ `107` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
+- *(Xem đầy đủ `106` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

@@ -47,7 +47,7 @@ type: form_template
 |  | ... |  |  |  |  |  |  |
 | D | GIÁ TRỊ ĐIỀU CHỈNH GIÁ (Đối với các HĐ theo đơn giá điều chỉnh) |  |  |  |  |  |  |
 |  | TỔNG CỘNG (A+B+C+D) |  |  |  |  |  |  |
-| TỔNG CỘNG (LÀM TRÒN) | TỔNG CỘNG (LÀM TRÒN) |  |  |  |  |  |  |
+| TỔNG CỘNG (LÀM TRÒN) |  |  |  |  |  |  |  |
 
 **Giá trị quyết toán:**
 

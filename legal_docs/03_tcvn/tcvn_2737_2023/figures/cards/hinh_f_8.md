@@ -19,3 +19,7 @@
 > &nbsp;&nbsp;+ Vùng C (chân vòm khuất gió)
 > \- **Bảng tra liên kết:** [F.7a](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-7), [F.7b](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-7)
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH 1:** Khi $0 < h_1/d < 0{,}5$ thì $c_{e1}$ có thể được xác định bằng nội suy tuyến tính.
+**CHÚ THÍCH 2:** Khi $0{,}2 < f/d \le 0{,}3$ và $h_1/d \ge 0{,}5$ thì phải xét hai giá trị của hệ số khí động $c_e$ cho vùng A.

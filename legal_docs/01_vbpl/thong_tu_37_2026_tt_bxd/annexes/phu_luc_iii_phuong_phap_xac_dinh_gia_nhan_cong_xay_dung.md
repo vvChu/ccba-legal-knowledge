@@ -285,23 +285,23 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 
 | Stt | Nhân công xây dựng | Loại công tác xây dựng |
 | --- | --- | --- |
-| I | Nhóm nhân công xây dựng | Nhóm nhân công xây dựng |
+| I | Nhóm nhân công xây dựng |  |
 | 1 | Nhóm 1 | Chuẩn bị mặt bằng, phá dỡ - tháo dỡ, vệ sinh; công tác phục vụ thi công (bốc xếp, vận chuyển, đóng bao, giàn giáo); công tác đất, đá, cát (đào, đắp, bơm, nạo vét, xói hút, vận chuyển và không gồm phá đá bằng nổ mìn). |
 | 2 | Nhóm 2 | Thi công cọc, gia cố, khoan tạo lỗ, khoan giảm áp, khớp nối, phá đá bằng khoan nổ mìn, bê tông xi măng, lắp đặt cấu kiện bê tông, ván khuôn, cốt thép, bê tông nhựa, xây gạch, đá và các công tác khác chưa được quy định tại nhóm 1, 3 và 4 bảng này. |
 | 3 | Nhóm 3 | Lắp đặt hệ thống kỹ thuật công trình; đường ray, gia công lắp dựng kết cấu gỗ, kết cấu sắt thép; cáp thép; trát, ốp, lát, láng, làm trần, mái, sơn, bả; khảo sát xây dựng. |
 | 4 | Nhóm 4 | Lắp đặt, tháo dỡ đường dây tải điện và trạm biến áp, thiết bị công nghệ, thông tin, tín hiệu, đo lường, điều khiển, thí nghiệm. |
-| II | Nhóm nhân công vận hành, điều khiển máy | Nhóm nhân công vận hành, điều khiển máy |
-| 1 | Nhân công vận hành máy, điều khiển máy | Nhân công vận hành máy, điều khiển máy |
-| 2 | Lái xe | Lái xe |
-| 3 | Thủy thủ, thợ máy, thợ điện. | Thủy thủ, thợ máy, thợ điện. |
-| 4 | Máy trưởng, máy I, máy II, điện trưởng, kỹ thuật viên cuốc I, kỹ thuật viên cuốc II. | Máy trưởng, máy I, máy II, điện trưởng, kỹ thuật viên cuốc I, kỹ thuật viên cuốc II. |
-| 5 | Thuyền trưởng, thuyền phó | Thuyền trưởng, thuyền phó |
-| III | Nhóm nhân công thực hiện các công tác khác | Nhóm nhân công thực hiện các công tác khác |
-| 1 | Kỹ sư thực hiện khảo sát, thí nghiệm | Kỹ sư thực hiện khảo sát, thí nghiệm |
-| 2 | Thợ lặn | Thợ lặn |
-| 3 | Nghệ nhân | Nghệ nhân |
-| 4 | Nhân công xây dựng và vận hành máy, thiết bị trong hầm lò | Nhân công xây dựng và vận hành máy, thiết bị trong hầm lò |
-| 5 | Nhân công cơ điện mỏ hầm lò | Nhân công cơ điện mỏ hầm lò |
+| II | Nhóm nhân công vận hành, điều khiển máy |  |
+| 1 | Nhân công vận hành máy, điều khiển máy |  |
+| 2 | Lái xe |  |
+| 3 | Thủy thủ, thợ máy, thợ điện. |  |
+| 4 | Máy trưởng, máy I, máy II, điện trưởng, kỹ thuật viên cuốc I, kỹ thuật viên cuốc II. |  |
+| 5 | Thuyền trưởng, thuyền phó |  |
+| III | Nhóm nhân công thực hiện các công tác khác |  |
+| 1 | Kỹ sư thực hiện khảo sát, thí nghiệm |  |
+| 2 | Thợ lặn |  |
+| 3 | Nghệ nhân |  |
+| 4 | Nhân công xây dựng và vận hành máy, thiết bị trong hầm lò |  |
+| 5 | Nhân công cơ điện mỏ hầm lò |  |
 
 *Ghi chú: đối với các công tác xây dựng thuộc một số các công trình chuyên ngành, đặc thù thì thực hiện theo hướng dẫn, quy định của ngành (nếu có)*
 
@@ -309,16 +309,16 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 
 | PHIẾU KHẢO SÁT TỔ ĐỘI, THU THẬP GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÔNG TRÌNH — Tên dự án: | PHIẾU KHẢO SÁT TỔ ĐỘI, THU THẬP GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÔNG TRÌNH — Tên dự án: | PHIẾU KHẢO SÁT TỔ ĐỘI, THU THẬP GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÔNG TRÌNH — Số thứ tự phiếu khảo sát: | PHIẾU KHẢO SÁT TỔ ĐỘI, THU THẬP GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÔNG TRÌNH — CT.01 |
 | --- | --- | --- | --- |
-| Tên công trình: | Tên công trình: | Khu vực công bố: |  |
-| Loại công trình: | Loại công trình: | Vùng (theo phân vùng CP): |  |
-| Tên chủ đầu tư: | Tên chủ đầu tư: | Nguồn vốn dự án: |  |
-| Tên nhà thầu xây dựng: | Tên nhà thầu xây dựng: |  |  |
-| Địa điểm XDCT: | Địa điểm XDCT: |  |  |
-| Thời gian khảo sát: | Thời gian khảo sát: |  |  |
-| Đơn vị khảo sát: | Đơn vị khảo sát: |  |  |
+| Tên công trình: |  | Khu vực công bố: |  |
+| Loại công trình: |  | Vùng (theo phân vùng CP): |  |
+| Tên chủ đầu tư: |  | Nguồn vốn dự án: |  |
+| Tên nhà thầu xây dựng: |  |  |  |
+| Địa điểm XDCT: |  |  |  |
+| Thời gian khảo sát: |  |  |  |
+| Đơn vị khảo sát: |  |  |  |
 | STT | Họ và tên | Giá nhân công xây dựng thực nhận (đ/ngc) | Ghi chú |
 | [1] | [2] | (3) | (4) |
-| 1 | Nhóm 1 | Nhóm 1 | Thời gian làm việc/ca, điều kiện làm việc, … |
+| 1 | Nhóm 1 |  | Thời gian làm việc/ca, điều kiện làm việc, … |
 |  | Nguyễn Văn A |  | Thời gian làm việc/ca, điều kiện làm việc, … |
 |  | Nguyễn Văn B |  | Thời gian làm việc/ca, điều kiện làm việc, … |
 |  | …. |  | Thời gian làm việc/ca, điều kiện làm việc, … |
@@ -337,19 +337,19 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 
 | PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án: | PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Tên dự án: | PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH | PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH | PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH | PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — Số thứ tự phiếu khảo sát: | PHIẾU THỐNG KÊ GIÁ NHÂN CÔNG XÂY DỰNG TỪ KẾT QUẢ TRÚNG THẦU/SỐ LIỆU QUYẾT TOÁN CÔNG TRÌNH HOÀN THÀNH — QT.01 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Tên công trình: | Tên công trình: |  |  |  | Khu vực công bố: |  |
-| Loại công trình: | Loại công trình: |  |  |  | Vùng (phân vùng Chính phủ): |  |
-| Tên chủ đầu tư: | Tên chủ đầu tư: |  |  |  | Nguồn vốn dự án: |  |
-| Tên nhà thầu xây dựng: | Tên nhà thầu xây dựng: |  |  |  |  |  |
-| Địa điểm xây dựng công trình: | Địa điểm xây dựng công trình: |  |  |  |  |  |
-| Thời gian khảo sát: | Thời gian khảo sát: |  |  |  |  |  |
-| Đơn vị khảo sát: | Đơn vị khảo sát: |  |  |  |  |  |
+| Tên công trình: |  |  |  |  | Khu vực công bố: |  |
+| Loại công trình: |  |  |  |  | Vùng (phân vùng Chính phủ): |  |
+| Tên chủ đầu tư: |  |  |  |  | Nguồn vốn dự án: |  |
+| Tên nhà thầu xây dựng: |  |  |  |  |  |  |
+| Địa điểm xây dựng công trình: |  |  |  |  |  |  |
+| Thời gian khảo sát: |  |  |  |  |  |  |
+| Đơn vị khảo sát: |  |  |  |  |  |  |
 | STT | Tên công tác xây dựng | ĐVT | Chi phí nhân công để thực hiện 1 đơn vị công tác xây dựng (trong hồ sơ khảo sát) | Định mức hao phí lao động thực hiện công tác xây dựng tại cột (3) (trong hồ sơ khảo sát) | Giá nhân công xây dựng được khảo sát | Ghi chú |
 | (1) | (2) |  | (3) | (4) | (5)=(3)/(4) | (6) |
 | 1 | SX, LD cốt thép BT tại chỗ, cốt thép lanh tô, giằng tường đk<10mm, chiều cao <=50m | tấn |  |  |  |  |
 | 2 | Sản xuất lắp dựng, tháo dỡ ván khuôn lanh tô, giằng tường bằng ván ép phủ phim | m2 |  |  |  |  |
 | .. | ... | ... |  |  |  |  |
-|  | Giá nhân công xây dựng bình quân nhóm (đ/ngc) | Giá nhân công xây dựng bình quân nhóm (đ/ngc) | Giá nhân công xây dựng bình quân nhóm (đ/ngc) | Giá nhân công xây dựng bình quân nhóm (đ/ngc) |  |  |
+|  | Giá nhân công xây dựng bình quân nhóm (đ/ngc) |  |  |  |  |  |
 
 | Cột 1 | Cột 2 | Cột 3 |
 | --- | --- | --- |
@@ -359,12 +359,12 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 
 | PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia: | PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Tên chuyên gia: | PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — Số thứ tự phiếu khảo sát: | PHIẾU KHẢO SÁT THU THẬP THÔNG TIN TỪ CHUYÊN GIA — CG.01 |
 | --- | --- | --- | --- |
-| Đơn vị công tác: | Đơn vị công tác: | Khu vực công bố: |  |
-| Số năm kinh nghiệm: | Số năm kinh nghiệm: | Vùng (theo phân vùng Chính phủ): |  |
-| Lĩnh vực công tác: | Lĩnh vực công tác: |  |  |
-| Địa điểm khảo sát ĐGNCXD: | Địa điểm khảo sát ĐGNCXD: |  |  |
-| Thời gian khảo sát: | Thời gian khảo sát: |  |  |
-| Đơn vị khảo sát: | Đơn vị khảo sát: |  |  |
+| Đơn vị công tác: |  | Khu vực công bố: |  |
+| Số năm kinh nghiệm: |  | Vùng (theo phân vùng Chính phủ): |  |
+| Lĩnh vực công tác: |  |  |  |
+| Địa điểm khảo sát ĐGNCXD: |  |  |  |
+| Thời gian khảo sát: |  |  |  |
+| Đơn vị khảo sát: |  |  |  |
 | STT | Tên công tác | ĐGNCXD bình quân (đ/ngc) | Ghi chú |
 | [1] | [2] | [3] | [4] |
 | 1 | Gia công, lắp dựng cốt thép |  |  |
@@ -382,28 +382,27 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 
 | Thời gian tiến hành khảo sát: | Thời gian tiến hành khảo sát: | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Từ ngày... đến ngày.... | Mã khu vực: | I |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Khu vực 1 gồm các địa bàn: | Khu vực 1 gồm các địa bàn: | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | Tổng số phiếu khảo sát: |  |
-| STT | Loại công tác xây dựng | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đồng/ ngày) | Giá nhân công xây dựng bình quân (đ/ngc) | Giá nhân công xây dựng bình quân (đ/ngc) |
-| STT | Số thứ tự mẫu phiếu khảo sát | CT.01 | CT.02 | .... | CG.01 | CG.02 | .... | QT.01 | QT.02 | .... |  | Giá nhân công xây dựng bình quân (đ/ngc) | Giá nhân công xây dựng bình quân (đ/ngc) |
-| [1] | [2] | [3] | [4] | [5] | [6] | [7] |  | [8] | [9] | … | [n] | GXDi = [(3)+(4)+(5)+...]/n | GXDi = [(3)+(4)+(5)+...]/n |
+| Khu vực 1 gồm các địa bàn: |  | ... |  |  |  |  |  |  |  |  |  | Tổng số phiếu khảo sát: |  |
+| STT | Loại công tác xây dựng | Giá nhân công xây dựng bình quân (đồng/ ngày) |  |  |  |  |  |  |  |  |  | Giá nhân công xây dựng bình quân (đ/ngc) |  |
+| STT | Số thứ tự mẫu phiếu khảo sát | CT.01 | CT.02 | .... | CG.01 | CG.02 | .... | QT.01 | QT.02 | .... |  | Giá nhân công xây dựng bình quân (đ/ngc) |  |
+| [1] | [2] | [3] | [4] | [5] | [6] | [7] |  | [8] | [9] | … | [n] | GXDi = [(3)+(4)+(5)+...]/n |  |
 | 1 | Nhóm 1: |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2 | Nhóm 2: |  |  |  |  |  |  |  |  |  |  |  |  |
 | ... | ... |  |  |  |  |  |  |  |  |  |  |  |  |
 
-| Cột 1 | Cột 2 |
-| --- | --- |
 | ĐƠN VỊ KHẢO SÁT | ĐẠI DIỆN CƠ QUAN ĐƯỢC PHÂN CÔNG THỰC HIỆN NHIỆM VỤ XÂY DỰNG |
+| --- | --- |
 
 **BẢNG 3.6**
 
 | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÁC DOANH NGHIỆP/ TỔ CHỨC/… NƠI THỰC HIỆN DỰ ÁN — Tên dự án/công trình: | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÁC DOANH NGHIỆP/ TỔ CHỨC/… NƠI THỰC HIỆN DỰ ÁN — Tên dự án/công trình: | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÁC DOANH NGHIỆP/ TỔ CHỨC/… NƠI THỰC HIỆN DỰ ÁN — Số thứ tự phiếu khảo sát: | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG TẠI CÁC DOANH NGHIỆP/ TỔ CHỨC/… NƠI THỰC HIỆN DỰ ÁN — DN.01 |
 | --- | --- | --- | --- |
-| Loại công trình: | Loại công trình: | Khu vực khảo sát: |  |
-| Tên chủ đầu tư: | Tên chủ đầu tư: | Khu vực khảo sát: |  |
-| Tên nhà thầu xây dựng: | Tên nhà thầu xây dựng: | Nguồn vốn dự án: |  |
-| Địa điểm XDCT: | Địa điểm XDCT: |  |  |
-| Thời gian khảo sát: | Thời gian khảo sát: |  |  |
-| Đơn vị khảo sát: | Đơn vị khảo sát: |  |  |
+| Loại công trình: |  | Khu vực khảo sát: |  |
+| Tên chủ đầu tư: |  | Khu vực khảo sát: |  |
+| Tên nhà thầu xây dựng: |  | Nguồn vốn dự án: |  |
+| Địa điểm XDCT: |  |  |  |
+| Thời gian khảo sát: |  |  |  |
+| Đơn vị khảo sát: |  |  |  |
 | STT | Họ và tên | Giá nhân công xây dựng thực nhận (đ/ngc) | Ghi chú |
 | [1] | [2] | (3) | (4) |
 | **1** | **Phá dỡ tường cũ** |  |  |
@@ -413,22 +412,20 @@ b) Phương pháp xác định nhân công xây dựng như quy định tại kh
 | **....** | **....** |  |  |
 | ... | ... | ... | ... |
 
-| Cột 1 | Cột 2 | Cột 3 |
-| --- | --- | --- |
 | Đơn vị khảo sát | Đại diện doanh nghiệp được khảo sát | Đại diện đơn vị Tổ chức khảo sát |
+| --- | --- | --- |
 
 **BẢNG 3.7**
 
 | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Thời gian khảo sát | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại công tác xây dựng | PHIẾU KHẢO SÁT GIÁ NHÂN CÔNG XÂY DỰNG NGƯỜI LAO ĐỘNG TRỰC TIẾP — Loại I |
 | --- | --- | --- | --- | --- |
-| Khu vực khảo sát | Khu vực khảo sát | Số thứ tự phiếu khảo sát | Số thứ tự phiếu khảo sát | LĐIV.01 |
-| Đơn vị khảo sát | Đơn vị khảo sát |  |  |  |
+| Khu vực khảo sát |  | Số thứ tự phiếu khảo sát |  | LĐIV.01 |
+| Đơn vị khảo sát |  |  |  |  |
 | STT | Họ và tên | Giá nhân công xây dựng thực nhận (đ/ngc) | Công tác xây dựng đảm nhiệm | Ghi chú |
 | (1) | (2) | (3) | (4) | (5) |
 | 1 | Nguyễn Văn A | ... | Đổ bê tông sàn mái | ... |
 | 2 | ... | ... | ... | ... |
 |  | Giá nhân công xây dựng bình quân (đ/ngc) |  |  |  |
 
-| Cột 1 | Cột 2 |
-| --- | --- |
 | Đơn vị khảo sát | Đại diện đơn vị Tổ chức khảo sát |
+| --- | --- |

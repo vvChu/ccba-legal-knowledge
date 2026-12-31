@@ -24,8 +24,7 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 5,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- Cấp độ kín A áp dụng cho các loại thiết bị thông gió. &nbsp;&nbsp;\\- Cấp độ kín B áp dụng cho đường ống gió. &nbsp;&nbsp;\\- Cấp độ kín C áp dụng cho đường ống gió áp suất cao. &nbsp;&nbsp;\\- Cấp độ kín D áp dụng cho đường ống gió có mục đích đặc biệt, dành cho tiêu chuẩn vệ sinh và hiệu quả năng lượng cao hơn.",
-        "&nbsp;&nbsp;\\- Cấp độ kín A áp dụng cho các loại thiết bị thông gió.",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Cấp độ kín A áp dụng cho các loại thiết bị thông gió.",
         "&nbsp;&nbsp;\\- Cấp độ kín B áp dụng cho đường ống gió.",
         "&nbsp;&nbsp;\\- Cấp độ kín C áp dụng cho đường ống gió áp suất cao.",
         "&nbsp;&nbsp;\\- Cấp độ kín D áp dụng cho đường ống gió có mục đích đặc biệt, dành cho tiêu chuẩn vệ sinh và hiệu quả năng lượng cao hơn."
@@ -60,7 +59,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 19,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "muc-a-1",
         "phu-luc-a"
@@ -89,7 +88,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 20,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "muc-a-1",
         "phu-luc-a"
@@ -119,7 +118,6 @@
       "footnotes_count": 3,
       "footnotes": [
         "Các ký hiệu trong Bảng B.1: m là số giờ cho phép không bảo đảm chế độ nhiệt ẩm bên trong nhà; $P_{e}$ là xác suất đảm bảo điều kiện tiện nghi nhiệt trong nhà; I là Entanpy của không khí; t là nhiệt độ khô của không khí; $t_{u}$ là nhiệt độ ướt của không khí; φ là độ ẩm tương đối của không khí; $P_{kq}$ là áp suất khí quyển.",
-        "Các ký hiệu trong Bảng B.1: m  là số giờ cho phép không bảo đảm chế độ nhiệt ẩm bên trong nhà; $P_{e}$ là xác suất đảm bảo điều kiện tiện nghi nhiệt trong nhà; I  là Entanpy của không khí; t  là nhiệt độ khô của không khí; $t_{u}$  là nhiệt độ ướt của không khí; φ  là độ ẩm tương đối của không khí; $P_{kq}$  là áp suất khí quyển.",
         "CHÚ THÍCH: Trong Bảng B.1 hiện chỉ có số liệu cho 15 địa phương đại diện cho tất cả 7 vùng khí hậu. Các số liệu cho các địa phương khác sẽ được cập nhật bổ sung. Đối với các địa phương chưa có trong Bảng B.1 tạm thời có thể tham khảo số liệu cho địa phương lân cận; có thể nội suy theo khoảng cách giữa hai địa phương nằm liền kề hai bên hoặc chọn theo vùng khí hậu nêu trong [2]."
       ],
       "pdf_page_start": 21,
@@ -153,8 +151,7 @@
       "json_path": "tables/json/bang_c_1.json",
       "footnotes_count": 8,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- Trong Bảng C.1 hiện chỉ có số liệu cho 15 địa phương đại diện cho tất cả 7 vùng khí hậu. Các số liệu cho các địa phương khác sẽ được cập nhật bổ sung. Đối với các địa phương chưa có trong Bảng C.1 tạm thời có thể tham khảo số liệu cho ở địa phương lân cận; có thể nội suy theo khoảng cách giữa hai địa phương nằm liền kề hai bên hoặc chọn theo vùng khí hậu nêu trong [2]. &nbsp;&nbsp;\\- Thông số không khí bên ngoài cho điều hoà không khí chọn theo tần suất tích lũy xuất hiện hàng năm của nhiệt độ khô và nhiệt độ ướt theo [17]. &nbsp;&nbsp;\\- Trị số nhiệt độ chọn theo tần suất tích lũy xuất hiện hàng năm $P_{c}$ là trị số mà số lần hoặc thời gian xuất hiện các giá trị nhiệt độ bằng hoặc lớn hơn (mùa nóng cũng như mùa lạnh) trị số đã chọn chiếm bằng $P_{c}$ (%) của tổng số lần hoặc tổng thời gian cả năm. &nbsp;&nbsp;\\- Mối quan hệ giữa tần suất tích lũy xuất hiện hàng năm $P_{c}$ và xác suất bảo đảm $P_{e}$ được thể hiện bằng biểu thức: $P_{c}$ = (1 - $P_{e}$) × 100 % - về mùa nóng hoặc $P_{c}$ = $P_{e}$ × 100 % - về mùa lạnh. &nbsp;&nbsp;\\- Về mùa nóng trị số nhiệt độ tính toán chọn càng cao thì giá trị $P_{c}$ càng nhỏ, ngược lại về mùa lạnh trị số nhiệt độ tính toán chọn càng thấp thì giá trị $P_{c}$ càng lớn. Như vậy hai trị số tần suất tích lũy xuất hiện hàng năm $P_{c}$ mùa nóng và mùa lạnh cùng dòng trong Bảng C.1 là tương ứng với cùng một xác suất bảo đảm $P_{e}$. &nbsp;&nbsp;\\- Tần suất tích lũy xuất hiện hàng năm $P_{c}$ được xử lý đối với nhiệt độ khô và nhiệt độ ướt một cách riêng rẽ, xem như hai thông số đó độc lập với nhau. Tuy nhiên, để kể đến yếu tố đồng thời của các thông số không khí, ASHRAE có đưa ra khái niệm \"nhiệt độ ướt trùng hợp\" (“The coincident wet-bulb temperature”) - là giá trị trung bình của tất cả các trị số nhiệt độ ướt xuất hiện trùng hợp với trị số nhiệt độ khô đã chọn (định nghĩa của ASHRAE: \"The coincident wet-bulb temperature listed with each design dry-bulb temperature is the mean of all wet-bulb temperatures occurring at the specific dry-bulb temperature\"). &nbsp;&nbsp;\\- Theo ASHRAE, hệ thống điều hoà không khí về mùa nóng được tính toán với các tần suất tích lũy xuất hiện hàng năm $P_{c}$ (xem như 3 cấp) của nhiệt độ khô và nhiệt độ ướt là 0,4 % ; 1 % và 2 % tương ứng với số giờ không bảo đảm lần lượt là 35 h/năm; 88 h/năm và 175 h/năm hoặc với $P_{e}$ lần lượt là 0,996; 0,990 và 0,980, còn về mùa lạnh chỉ lấy 2 tần suất tích lũy xuất hiện hàng năm $P_{c}$ (xem như 2 cấp) của nhiệt độ khô dùng để tính toán sưởi ấm là 99,6 % và 99 % tương ứng với số giờ không bảo đảm lần lượt là 35 h/năm và 88 h/năm hoặc với $P_{e}$ lần lượt là 0,996 và 0,990.",
-        "&nbsp;&nbsp;\\- Trong Bảng C.1 hiện chỉ có số liệu cho 15 địa phương đại diện cho tất cả 7 vùng khí hậu. Các số liệu cho các địa phương khác sẽ được cập nhật bổ sung. Đối với các địa phương chưa có trong Bảng C.1 tạm thời có thể tham khảo số liệu cho ở địa phương lân cận; có thể nội suy theo khoảng cách giữa hai địa phương nằm liền kề hai bên hoặc chọn theo vùng khí hậu nêu trong [2].",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Trong Bảng C.1 hiện chỉ có số liệu cho 15 địa phương đại diện cho tất cả 7 vùng khí hậu. Các số liệu cho các địa phương khác sẽ được cập nhật bổ sung. Đối với các địa phương chưa có trong Bảng C.1 tạm thời có thể tham khảo số liệu cho ở địa phương lân cận; có thể nội suy theo khoảng cách giữa hai địa phương nằm liền kề hai bên hoặc chọn theo vùng khí hậu nêu trong [2].",
         "&nbsp;&nbsp;\\- Thông số không khí bên ngoài cho điều hoà không khí chọn theo tần suất tích lũy xuất hiện hàng năm của nhiệt độ khô và nhiệt độ ướt theo [17].",
         "&nbsp;&nbsp;\\- Trị số nhiệt độ chọn theo tần suất tích lũy xuất hiện hàng năm $P_{c}$ là trị số mà số lần hoặc thời gian xuất hiện các giá trị nhiệt độ bằng hoặc lớn hơn (mùa nóng cũng như mùa lạnh) trị số đã chọn chiếm bằng $P_{c}$ (%) của tổng số lần hoặc tổng thời gian cả năm.",
         "&nbsp;&nbsp;\\- Mối quan hệ giữa tần suất tích lũy xuất hiện hàng năm $P_{c}$ và xác suất bảo đảm $P_{e}$ được thể hiện bằng biểu thức: $P_{c}$ = (1 - $P_{e}$) × 100 % - về mùa nóng hoặc $P_{c}$ = $P_{e}$ × 100 % - về mùa lạnh.",
@@ -194,7 +191,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 35,
-      "pdf_page_end": 38,
+      "pdf_page_end": 36,
       "referenced_by_clauses": [
         "phu-luc-d"
       ],
@@ -219,7 +216,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 38,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "phu-luc-d"
       ],
@@ -244,7 +241,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 38,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "phu-luc-d"
       ],
@@ -352,7 +349,7 @@
         "<sup>1)</sup> Diện tích này là diện tích thực tế dành cho vị trí chiếm chỗ của người trong phòng."
       ],
       "pdf_page_start": 38,
-      "pdf_page_end": 42,
+      "pdf_page_end": 39,
       "referenced_by_clauses": [
         "phu-luc-e"
       ]
@@ -478,7 +475,7 @@
         "CHÚ THÍCH 12: g) Các tiêu chí cho loại 5 nhằm mục đích cho phép xác định các chất có nguy cơ độc tính cấp tính tương đối thấp nhưng trong một số trường hợp nhất định có thể gây nguy hiểm cho các quần thể dễ bị tổn thương. Những chất này được dự đoán là có LD 50 qua đường miệng hoặc qua da trong khoảng 2 000-5 000 mg/kg trọng lượng cơ thể và liều lượng tương đương khi hít phải. Các tiêu chí cụ thể cho loại 5 là:"
       ],
       "pdf_page_start": 46,
-      "pdf_page_end": 49,
+      "pdf_page_end": 48,
       "referenced_by_clauses": [
         "muc-j-2-1",
         "muc-j-2-4",

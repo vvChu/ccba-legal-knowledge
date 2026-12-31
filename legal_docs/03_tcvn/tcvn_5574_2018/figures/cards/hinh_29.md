@@ -12,3 +12,4 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+1 - Cốt thép đai kín; 2 - cốt thép đai uốn chữ U.

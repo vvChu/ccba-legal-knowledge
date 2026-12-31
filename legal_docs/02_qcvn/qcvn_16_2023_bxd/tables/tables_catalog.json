@@ -13,12 +13,11 @@
       "title": "Bảng 1 - Danh mục sản phẩm, hàng hóa vật liệu xây dựng",
       "title_source": "caption",
       "rows_count": 10,
-      "columns_count": 8,
+      "columns_count": 7,
       "headers": [
         "TT",
         "Tên sản phẩm",
         "Chỉ tiêu kỹ thuật",
-        "Mức yêu cầu",
         "Mức yêu cầu",
         "Phương pháp thử",
         "Quy cách mẫu",
@@ -28,8 +27,8 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 15,
-      "pdf_page_end": 18,
+      "pdf_page_start": 57,
+      "pdf_page_end": 60,
       "referenced_by_clauses": [
         "muc-1-1-1",
         "muc-1-4-2",
@@ -131,7 +130,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 57,
-      "pdf_page_end": 58,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
         "phu-luc-g"
       ]
@@ -239,22 +238,16 @@
       ],
       "csv_path": "tables/csv/bang_k_2.csv",
       "json_path": "tables/json/bang_k_2.json",
-      "footnotes_count": 11,
+      "footnotes_count": 10,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- <sup>(1)</sup> Bọt là các khuyết tật dạng túi chứa khí bên trong. Dị vật là các khuyết tật dạng hạt không chứa khí; &nbsp;&nbsp;\\- <sup>(2)</sup> D là đường kính bọt hoặc dị vật. Kích thước bọt và dị vật lấy theo giá trị kích thước ngoài lớn nhất; &nbsp;&nbsp;\\- <sup>(3)</sup> S là diện tích tấm kính có đơn vị đo là 1 mét vuông ($m^{2}$), được làm tròn đến hàng thập phân thứ hai; &nbsp;&nbsp;\\- <sup>(4)</sup> Giới hạn số bọt và dị vật cho phép là một số nguyên (sau khi bỏ đi phần thập phân) của phép nhân giữa S và hệ số; &nbsp;&nbsp;\\- <sup>(5)</sup> Khuyết tật dạng vùng, dạng đường, vết dài là khuyết tật xuất hiện liên tiếp dưới bề mặt hoặc trên bề mặt tấm kính như: vết sẹo, vết rạn nứt, vết xước, vùng không đồng nhất.",
-        "&nbsp;&nbsp;\\- <sup>(1)</sup> Bọt là các khuyết tật dạng túi chứa khí bên trong. Dị vật là các khuyết tật dạng hạt không chứa khí;",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- <sup>(1)</sup> Bọt là các khuyết tật dạng túi chứa khí bên trong. Dị vật là các khuyết tật dạng hạt không chứa khí;",
         "&nbsp;&nbsp;\\- <sup>(2)</sup> D là đường kính bọt hoặc dị vật. Kích thước bọt và dị vật lấy theo giá trị kích thước ngoài lớn nhất;",
         "&nbsp;&nbsp;\\- <sup>(3)</sup> S là diện tích tấm kính có đơn vị đo là 1 mét vuông ($m^{2}$), được làm tròn đến hàng thập phân thứ hai;",
         "&nbsp;&nbsp;\\- <sup>(4)</sup> Giới hạn số bọt và dị vật cho phép là một số nguyên (sau khi bỏ đi phần thập phân) của phép nhân giữa S và hệ số;",
-        "&nbsp;&nbsp;\\- <sup>(5)</sup> Khuyết tật dạng vùng, dạng đường, vết dài là khuyết tật xuất hiện liên tiếp dưới bề mặt hoặc trên bề mặt tấm kính như: vết sẹo, vết rạn nứt, vết xước, vùng không đồng nhất.",
-        "&nbsp;&nbsp;\\- <sup>(1)</sup> Bọt là các khuyết tật dạng túi chứa khí bên trong. Dị vật là các khuyết tật dạng hạt không chứa khí;",
-        "&nbsp;&nbsp;\\- <sup>(2)</sup> D là đường kính bọt hoặc dị vật. Kích thước bọt và dị vật lấy theo giá trị kích thước ngoài lớn nhất;",
-        "&nbsp;&nbsp;\\- <sup>(3)</sup> S là diện tích tấm kính có đơn vị đo là 1 mét vuông ($m^{2}$), được làm tròn đến hàng thập phân thứ hai;",
-        "&nbsp;&nbsp;\\- <sup>(4)</sup> Giới hạn số bọt và dị vật cho phép là một số nguyên (sau khi bỏ đi phần thập phân) của phép nhân giữa S và hệ số;",
-        "&nbsp;&nbsp;\\- <sup>(5)</sup> Khuyết tật dạng vùng, dạng đường, vết dài là khuyết tật xuất hiện liên tiếp dưới bề mặt hoặc trên bề mặt tấm kính như: vết sẹo, vết rạn nứt, vết xước, vùng không đồng nhất."
+        "&nbsp;&nbsp;\\- <sup>(5)</sup> Khuyết tật dạng vùng, dạng đường, vết dài là khuyết tật xuất hiện liên tiếp dưới bề mặt hoặc trên bề mặt tấm kính như: vết sẹo, vết rạn nứt, vết xước, vùng không đồng nhất."
       ],
       "pdf_page_start": 61,
-      "pdf_page_end": 62,
+      "pdf_page_end": 61,
       "referenced_by_clauses": [
         "phu-luc-k"
       ]
@@ -346,11 +339,9 @@
       "json_path": "tables/json/bang_phu_luc_a_2.json",
       "footnotes_count": 5,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- <sup>(1)</sup> Hàm lượng $SO_{3}$ trong xi măng được phép vượt quá giá trị theo mức yêu cầu trên, khi xi măng được kiểm tra giá trị độ nở thanh vữa theo TCVN 12003:2018 không vượt quá 0,02% ở tuổi 14 ngày, giá trị độ nở phải được cung cấp; &nbsp;&nbsp;\\- <sup>(2)</sup> Thành phần khoáng xi măng poóc lăng bền sun phát được tính theo công thức: Tri canxi aluminat ($C_{3}$ A) = (2,650 x %$Al_{2}O_{3}$) - (1,692 x %$Fe_{2}O_{3}$). &nbsp;&nbsp;\\- Tetra canxi fero aluminat ($C_{4}$ AF) = (3,043 x %$Fe_{2}O_{3}$).",
-        "&nbsp;&nbsp;\\- <sup>(1)</sup> Hàm lượng $SO_{3}$ trong xi măng được phép vượt quá giá trị theo mức yêu cầu trên, khi xi măng được kiểm tra giá trị độ nở thanh vữa theo TCVN 12003:2018 không vượt quá 0,02% ở tuổi 14 ngày, giá trị độ nở phải được cung cấp;",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- <sup>(1)</sup> Hàm lượng $SO_{3}$ trong xi măng được phép vượt quá giá trị theo mức yêu cầu trên, khi xi măng được kiểm tra giá trị độ nở thanh vữa theo TCVN 12003:2018 không vượt quá 0,02% ở tuổi 14 ngày, giá trị độ nở phải được cung cấp;",
         "&nbsp;&nbsp;\\- <sup>(2)</sup> Thành phần khoáng xi măng poóc lăng bền sun phát được tính theo công thức: Tri canxi aluminat ($C_{3}$ A) = (2,650 x %$Al_{2}O_{3}$) - (1,692 x %$Fe_{2}O_{3}$).",
-        "&nbsp;&nbsp;\\- Tetra canxi fero aluminat ($C_{4}$ AF) = (3,043 x %$Fe_{2}O_{3}$).",
-        "&nbsp;&nbsp;\\- <sup>(2)</sup> Thành phần khoáng xi măng poóc lăng bền sun phát được tính theo công thức: Tri canxi aluminat ($C_{3}$ A) = (2,650 x %$Al_{2}O_{3}$) - (1,692 x %$Fe_{2}O_{3}$)."
+        "&nbsp;&nbsp;\\- Tetra canxi fero aluminat ($C_{4}$ AF) = (3,043 x %$Fe_{2}O_{3}$)."
       ],
       "pdf_page_start": 46,
       "pdf_page_end": 49,
@@ -562,11 +553,10 @@
       ],
       "csv_path": "tables/csv/bang_phu_luc_d.csv",
       "json_path": "tables/json/bang_phu_luc_d.json",
-      "footnotes_count": 3,
+      "footnotes_count": 4,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- (*) Chỉ áp dụng đối với các loại đá có bề mặt phẳng &nbsp;&nbsp;\\- (**) Đối với đá phiến, có thể sử dụng trong môi trường chứa axit. Loại I được dùng cho ngoại thất, loại II được dùng cho nội thất.",
-        "&nbsp;&nbsp;\\- (*) Chỉ áp dụng đối với các loại đá có bề mặt phẳng",
-        "&nbsp;&nbsp;\\- (**) Đối với đá phiến, có thể sử dụng trong môi trường chứa axit. Loại I được dùng cho ngoại thất, loại II được dùng cho nội thất."
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- (*) Chỉ áp dụng đối với các loại đá có bề mặt phẳng",
+        "&nbsp;&nbsp;\\- () Đối với đá phiến, có thể sử dụng trong môi trường chứa axit. Loại I được dùng cho ngoại thất, loại II được dùng cho nội thất."
       ],
       "pdf_page_start": 54,
       "pdf_page_end": 56,

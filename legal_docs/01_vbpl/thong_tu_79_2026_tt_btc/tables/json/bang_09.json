@@ -8,7 +8,7 @@
   "archetype": "HIERARCHICAL_GRID",
   "unit": null,
   "rows_count": 28,
-  "columns_count": 8,
+  "columns_count": 7,
   "headers": [
     "Số TT",
     "Nội dung",
@@ -16,7 +16,6 @@
     "Trong đó — Dự án được giao quản lý",
     "Trong đó — Thu hợp pháp khác của đơn vị",
     "Trong đó",
-    "Ghi chú",
     "Ghi chú"
   ],
   "rows": [
@@ -27,8 +26,7 @@
       "Trong đó — Dự án được giao quản lý": "4",
       "Trong đó — Thu hợp pháp khác của đơn vị": "5",
       "Trong đó": "6",
-      "Ghi chú": "6",
-      "Ghi chú_2": ""
+      "Ghi chú": "6"
     },
     {
       "Số TT": "A",
@@ -37,8 +35,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "I",
@@ -47,8 +44,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "1",
@@ -57,8 +53,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "2",
@@ -67,8 +62,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "3",
@@ -77,8 +71,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "4",
@@ -87,8 +80,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "5",
@@ -97,8 +89,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "B",
@@ -107,8 +98,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "I",
@@ -117,8 +107,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "1",
@@ -127,8 +116,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "2",
@@ -137,8 +125,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "3",
@@ -147,8 +134,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "4",
@@ -157,8 +143,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "5",
@@ -167,8 +152,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "6",
@@ -177,8 +161,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "7",
@@ -187,8 +170,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "8",
@@ -197,8 +179,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "9",
@@ -207,8 +188,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "10",
@@ -217,8 +197,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "11",
@@ -227,8 +206,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "12",
@@ -237,8 +215,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "13",
@@ -247,8 +224,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "14",
@@ -257,8 +233,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "15",
@@ -267,8 +242,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "16",
@@ -277,8 +251,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "17",
@@ -287,8 +260,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     },
     {
       "Số TT": "18",
@@ -297,8 +269,7 @@
       "Trong đó — Dự án được giao quản lý": "",
       "Trong đó — Thu hợp pháp khác của đơn vị": "",
       "Trong đó": "",
-      "Ghi chú": "",
-      "Ghi chú_2": ""
+      "Ghi chú": ""
     }
   ],
   "footnotes": []

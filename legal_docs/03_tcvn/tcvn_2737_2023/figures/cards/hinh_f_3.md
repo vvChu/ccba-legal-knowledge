@@ -20,3 +20,6 @@
 > &nbsp;&nbsp;+ Vùng I (phần diện tích còn lại)
 > \- **Bảng tra liên kết:** [F.3a](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-3a), [F.3b](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-3b)
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH: Hệ số khí động áp lực $c_e$ cho tường chắn mái được xác định theo F.1.1.**

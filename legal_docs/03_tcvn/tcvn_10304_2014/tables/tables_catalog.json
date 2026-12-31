@@ -116,7 +116,7 @@
         "CHÚ THÍCH 6: Trong tính toán, chỉ số sệt của đất lấy theo giá trị dự báo ở giai đoạn sử dụng của công trình."
       ],
       "pdf_page_start": 13,
-      "pdf_page_end": 17,
+      "pdf_page_end": 15,
       "referenced_by_clauses": [
         "muc-10-2",
         "muc-10-5",
@@ -151,7 +151,7 @@
         "CHÚ THÍCH: Ở điểm 4 đối với đất dính khi chỉ số sệt 0 < $I_{L}$< 0,5 , hệ số $_{cq}$, $_{cf}$ được xác định bằng nội suy."
       ],
       "pdf_page_start": 14,
-      "pdf_page_end": 17,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
         "muc-10-2",
         "muc-7-2-2-1",
@@ -183,7 +183,7 @@
         "CHÚ THÍCH: Đối với cọc khoan nhồi đường kính lớn và barette sức chịu tải của cọc phụ thuộc nhiều vào loại đất, chất lượng thi công. Hệ số điều kiện làm việc $_{cf}$ trong Bảng 5 có thể không phù hợp cho mọi trường hợp. Khi có đủ cơ sở kinh nghiệm thực tế có thể tăng hệ số này lên 0,8 đến 1,0. Giá trị sức chịu tải của cọc phải được kiểm chứng bằng thí nghiệm thử tải tĩnh cọc tại hiện trường."
       ],
       "pdf_page_start": 16,
-      "pdf_page_end": 18,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
         "muc-10-2",
         "muc-7-2-3-1",
@@ -216,11 +216,10 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 2,
       "footnotes": [
-        "CHÚ THÍCH: Giá trị tính toán của góc ma sát trong cần lấy = $_{I}$; đối với các giá trị trung gian $_{I}$, h/d và d, giá trị các hệ số $_{1}$, $_{2}$ , $_{3}$ và $_{4}$ xác định bằng phương pháp nội suy.",
-        "CHÚ THÍCH: Giá trị tính toán của góc ma sát trong cần lấy  = $_{I}$; đối với các giá trị trung gian $_{I}$, h/d và d, giá trị các hệ số $_{1}$, $_{2}$ , $_{3}$ và $_{4}$ xác định bằng phương pháp nội suy."
+        "CHÚ THÍCH: Giá trị tính toán của góc ma sát trong cần lấy = $_{I}$; đối với các giá trị trung gian $_{I}$, h/d và d, giá trị các hệ số $_{1}$, $_{2}$ , $_{3}$ và $_{4}$ xác định bằng phương pháp nội suy."
       ],
       "pdf_page_start": 17,
-      "pdf_page_end": 19,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
         "muc-7-2-3-2",
         "muc-7-2-3-3"
@@ -415,7 +414,7 @@
         "CHÚ THÍCH: Khi đóng cọc qua tầng đất sẽ bị đào đi để tạo hố móng hay đóng qua lớp đất có thể bị xói dưới đáy hố nước, độ chối tính toán phải được xác định theo sức chịu tải của cọc đã trừ đi các lớp đất đó, còn những nơi có thể xuất hiện lực ma sát âm - phải kể đến ma sát âm này."
       ],
       "pdf_page_start": 22,
-      "pdf_page_end": 25,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
         "muc-7-3-4"
       ]
@@ -580,7 +579,7 @@
         "CHÚ THÍCH 3: Khi xác định sức chịu tải của cọc chống trên nền đá và đất hòn vụn thô không tính các hệ số $_{eq1}$, và $_{eq2}$."
       ],
       "pdf_page_start": 40,
-      "pdf_page_end": 43,
+      "pdf_page_end": 41,
       "referenced_by_clauses": [
         "muc-12-12",
         "muc-12-3"
@@ -607,8 +606,7 @@
       "json_path": "tables/json/bang_19.json",
       "footnotes_count": 4,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- d là đường kính cọc tròn, cạnh cọc vuông hay cạnh dài của cọc có tiết diện chữ nhật; &nbsp;&nbsp;\\- H là lực ngang tính toán; N là lực đứng tính toán. &nbsp;&nbsp;\\- Khi hạ cọc đơn nghiêng về phía tác dụng lực ngang, góc nghiêng so với phương thẳng đứng lớn hơn 10° hệ số bổ sung điều kiện làm việc phải lấy như đối với cọc đứng chịu tải trọng trong nhóm cọc (theo điểm 1b hoặc 2b).",
-        "&nbsp;&nbsp;\\- d là đường kính cọc tròn, cạnh cọc vuông hay cạnh dài của cọc có tiết diện chữ nhật;",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- d là đường kính cọc tròn, cạnh cọc vuông hay cạnh dài của cọc có tiết diện chữ nhật;",
         "&nbsp;&nbsp;\\- H là lực ngang tính toán; N là lực đứng tính toán.",
         "&nbsp;&nbsp;\\- Khi hạ cọc đơn nghiêng về phía tác dụng lực ngang, góc nghiêng so với phương thẳng đứng lớn hơn 10° hệ số bổ sung điều kiện làm việc phải lấy như đối với cọc đứng chịu tải trọng trong nhóm cọc (theo điểm 1b hoặc 2b)."
       ],
@@ -662,8 +660,8 @@
       "json_path": "tables/json/bang_d_1.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 48,
-      "pdf_page_end": 48,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "muc-d-3"
       ]
@@ -701,8 +699,8 @@
         "CHÚ THÍCH 3: &nbsp;&nbsp;\\- Đối với cọc đóng có tác dụng làm chặt đất.",
         "CHÚ THÍCH 3: Giá trị sức kháng của đất ở mũi xuyên trong bảng ứng với mũi côn đơn giản."
       ],
-      "pdf_page_start": 54,
-      "pdf_page_end": 54,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "muc-g-4"
       ]
@@ -732,8 +730,8 @@
       "footnotes": [
         "CHÚ THÍCH: Đối với cọc Barrette, d là đường kính quy đổi từ tiết diện chữ nhật của barrette sang tiết diện tròn có cùng diện tích."
       ],
-      "pdf_page_start": 52,
-      "pdf_page_end": 53,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "muc-g-2-1",
         "muc-g-2-2"
@@ -786,8 +784,8 @@
         "CHÚ THÍCH 1: Trị giới hạn độ lún $s_{gh}$ dùng cho các công trình xây dựng trên các móng riêng lẻ trên nền tự nhiên (nhân tạo) hoặc trên móng cọc có các đài cọc riêng lẻ (băng cọc hoặc móng cọc dưới cột …).",
         "CHÚ THÍCH 2: Trị giới hạn độ lún trung bình $s_{gh}$ dùng cho các công trình xây dựng trên móng toàn khối BTCTcho kết cấu liên tục (băng giao nhau hoặc móng bè trên nền tự nhiên hoặc nền nhân tạo, móng cọc có đài dạng bè liên tục, móng bè - cọc …)."
       ],
-      "pdf_page_start": 49,
-      "pdf_page_end": 50,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "phu-luc-e"
       ]
@@ -810,8 +808,8 @@
       "json_path": "tables/json/bang_phu_luc_g.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 53,
-      "pdf_page_end": 53,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "muc-g-3-2"
       ]

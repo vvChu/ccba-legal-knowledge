@@ -37,6 +37,5 @@ Văn bản này là một phần không tách rời của hồ sơ hợp đồng
 
 Nếu đến ngày___ *[ghi ngày cụ thể, trong thời hạn 30 ngày kể từ ngày phát hành văn bản thông báo chấp thuận hồ sơ dự thầu và trao hợp đồng]* mà Nhà đầu tư không tiến hành đàm phán, hoàn thiện, ký kết hợp đồng hoặc không thực hiện biện pháp bảo đảm thực hiện hợp đồng theo các yêu cầu nêu trên thì Nhà đầu tư sẽ bị loại và không được nhận lại bảo đảm dự thầu.
 
-| Cột 1 |
+| Đại diện hợp pháp của bên mời thầu [ghi tên, chức danh, ký tên và đóng dấu (nếu có)] |
 | --- |
-| Đại diện hợp pháp của bên mời thầu<br>[ghi tên, chức danh, ký tên và đóng dấu (nếu có)] |

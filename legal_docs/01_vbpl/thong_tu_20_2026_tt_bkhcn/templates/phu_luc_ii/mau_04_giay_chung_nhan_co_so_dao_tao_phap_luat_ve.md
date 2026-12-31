@@ -54,6 +54,5 @@ Giấy chứng nhận này được cấp/cấp lại theo Quyết định số�
 
 [Thủ trưởng cơ quan ban hành Quyết định].
 
-| Cột 1 | Cột 2 |
+| col_1 | [THỦ TRƯỞNG CƠ QUAN CẤP GIẤY CHỨNG NHẬN] |
 | --- | --- |
-|  | [THỦ TRƯỞNG<br>CƠ QUAN CẤP GIẤY CHỨNG NHẬN] |

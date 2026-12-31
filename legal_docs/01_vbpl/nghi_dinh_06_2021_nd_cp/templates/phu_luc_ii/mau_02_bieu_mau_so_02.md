@@ -15,7 +15,7 @@ Mẫu số 2:
 
 | TÊN NHÀ THẦU THI CÔNG XÂY DỰNG | TÊN NHÀ THẦU THI CÔNG XÂY DỰNG | TÊN NHÀ THẦU THI CÔNG XÂY DỰNG | TÊN NHÀ THẦU THI CÔNG XÂY DỰNG |
 | --- | --- | --- | --- |
-| BẢN VẼ HOÀN CÔNG<br>Ngày……tháng…..năm….. | BẢN VẼ HOÀN CÔNG<br>Ngày……tháng…..năm….. | BẢN VẼ HOÀN CÔNG<br>Ngày……tháng…..năm….. | BẢN VẼ HOÀN CÔNG<br>Ngày……tháng…..năm….. |
+| BẢN VẼ HOÀN CÔNG<br>Ngày……tháng…..năm….. |  |  |  |
 | Người lập<br>(Ghi rõ họ tên, chức vụ, chữ ký) | Chỉ huy trưởng hoặc giám đốc dự án của nhà thầu phụ<br>(Ghi rõ họ tên, chữ ký) | Chỉ huy trưởng hoặc giám đốc dự án của tổng thầu<br>(Ghi rõ họ tên, chữ ký) | Tư vấn giám sát trưởng<br>(Ghi rõ họ tên, chức vụ, chữ ký) |
 
 ***Ghi chú:*** áp dụng hình thức hợp đồng tổng thầu xây dựng thi công xây dựng. Kích thước dấu tùy thuộc kích cỡ chữ.

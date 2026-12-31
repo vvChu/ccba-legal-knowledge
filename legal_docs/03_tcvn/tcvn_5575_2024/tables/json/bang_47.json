@@ -8,10 +8,9 @@
   "archetype": "FOOTNOTE_RICH",
   "unit": "Đơn vị tính bằng mét (m)",
   "rows_count": 5,
-  "columns_count": 5,
+  "columns_count": 4,
   "headers": [
     "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi",
-    "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
     "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
     "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
     "Giá trị $L_{u}$ — 230 — 150 — 90"
@@ -20,35 +19,30 @@
     {
       "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi": "2. Nhà không sưởi và xưởng nóng",
       "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Giữa các khe nhiệt",
-      "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất_2": "Dọc khối nhiệt độ (theo chiều dài nhà)",
       "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Dọc khối nhiệt độ (theo chiều dài nhà)",
       "Giá trị $L_{u}$ — 230 — 150 — 90": "200"
     },
     {
       "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi": "2. Nhà không sưởi và xưởng nóng",
       "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Giữa các khe nhiệt",
-      "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất_2": "Theo chiều rộng khối nhiệt độ",
       "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Theo chiều rộng khối nhiệt độ",
       "Giá trị $L_{u}$ — 230 — 150 — 90": "120"
     },
     {
       "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi": "2. Nhà không sưởi và xưởng nóng",
       "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
-      "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất_2": "Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
       "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
       "Giá trị $L_{u}$ — 230 — 150 — 90": "75"
     },
     {
       "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi": "3. Cầu cạn lộ thiên",
       "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Giữa các khe nhiệt dọc khối nhiệt độ",
-      "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất_2": "Giữa các khe nhiệt dọc khối nhiệt độ",
       "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Giữa các khe nhiệt dọc khối nhiệt độ",
       "Giá trị $L_{u}$ — 230 — 150 — 90": "130"
     },
     {
       "Đặc điểm của — nhà và công trình — 1. Nhà có sưởi": "3. Cầu cạn lộ thiên",
       "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
-      "Đặc điểm của — phương — Giữa các khe nhiệt — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất_2": "Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
       "Đặc điểm của — phương — Dọc khối nhiệt độ (theo chiều dài nhà) — Theo chiều rộng khối nhiệt độ — Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất": "Từ khe nhiệt hoặc đầu nhà đến trục hệ giằng đứng gần nhất",
       "Giá trị $L_{u}$ — 230 — 150 — 90": "50"
     }

@@ -203,11 +203,11 @@ Công trình:...................................................................
 
 | TÊN NHÓM CÔNG TÁC XÂY DỰNG | MÃ HIỆU GIÁ CÔNG TÁC XÂY DỰNG | TÊN CÔNG TÁC | TÊN CÔNG TÁC | ĐƠN VỊ TÍNH | KHỐI LƯỢNG | GIÁ YẾU TỐ CHI PHÍ — VẬT LIỆU | GIÁ YẾU TỐ CHI PHÍ — NHÂN CÔNG | GIÁ YẾU TỐ CHI PHÍ — MÁY THI CÔNG | THÀNH TIỀN — VẬT LIỆU | THÀNH TIỀN — NHÂ N CÔNG | THÀNH TIỀN — MÁY THI CÔNG |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [1] | [2] | [3] | [3] | [4] | [5] | [6] | [7] | [8] | [9] | [10] | [11] |
+| [1] | [2] | [3] |  | [4] | [5] | [6] | [7] | [8] | [9] | [10] | [11] |
 | Giá nhóm công tác xây dựng 1 | DG.1 |  |  |  |  |  |  |  |  |  |  |
 | Giá nhóm công tác xây dựng 1 | DG.2 |  |  |  |  |  |  |  |  |  |  |
 | Giá nhóm công tác xây dựng 1 | ... |  |  |  |  |  |  |  |  |  |  |
-| Giá nhóm công tác xây dựng 1 | TỔNG CỘNG | TỔNG CỘNG | TỔNG CỘNG |  |  |  |  |  | VL | NC | M |
-| Giá nhóm công tác xây dựng 2 | … | … |  |  |  |  |  |  |  |  |  |
+| Giá nhóm công tác xây dựng 1 | TỔNG CỘNG |  |  |  |  |  |  |  | VL | NC | M |
+| Giá nhóm công tác xây dựng 2 | … |  |  |  |  |  |  |  |  |  |  |
 
 3.3. Trường hợp sử dụng giá nhóm công tác xây dựng để xác định giá bộ phận, đơn vị kết cấu công trình, cần thực hiện quy đổi giá các công tác xây dựng, giá nhóm công tác xây dựng liên quan đến bộ phận, đơn vị kết cấu công trình theo đơn vị tính giá bộ phận, đơn vị kết cấu công trình.

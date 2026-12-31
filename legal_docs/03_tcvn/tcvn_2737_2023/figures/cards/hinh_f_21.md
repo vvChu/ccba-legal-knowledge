@@ -9,3 +9,7 @@
 
 <p align="center"><strong>Hình F.21 — Cấu kiện nằm nghiêng</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**
+1 - Cấu kiện;

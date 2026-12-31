@@ -46,9 +46,8 @@ Kết quả như sau:
 
 Phạm vi cung cấp thông tin……[3]
 
-| Cột 1 | Cột 2 |
+| col_1 | …….., ngày……..tháng………năm….. CƠ QUAN/ĐƠN VỊ CUNG CẤP THÔNG TIN (Ký tên, đóng dấu hoặc ký số) |
 | --- | --- |
-|  | …….., ngày……..tháng………năm…..<br>CƠ QUAN/ĐƠN VỊ CUNG CẤP THÔNG TIN<br>(Ký tên, đóng dấu hoặc ký số) |
 
 ***Ghi chú:***
 

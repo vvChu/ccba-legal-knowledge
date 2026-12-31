@@ -24,8 +24,7 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 9,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: - 3 %. &nbsp;&nbsp;\\- $^{b}$ Nhúng nóng hoặc phủ điện, chiều dày lớp phủ tối thiểu là 1 micron. &nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns. &nbsp;&nbsp;\\- $^{d}$ Chromium 16 %, Nickel 8 %; Carbon 0,07 %. &nbsp;&nbsp;\\- $^{e}$ 50 $mm^{2}$ (đường kính 8 mm) có thể giảm xuống 28 $mm^{2}$ (đường kính 6 mm) trong một số trường hợp không yêu cầu sức bền cơ học cao. Trong trường hợp đó cần lưu ý giảm khoảng cách giữa các điểm cố định. &nbsp;&nbsp;\\- $^{f}$ Chỉ áp dụng cho kim thu sét. Trường hợp ứng suất phát sinh do tải trọng như gió gây ra không lớn thì có thể sử dụng kim thu sét dài tối đa tới 1m đường kính 10 mm &nbsp;&nbsp;\\- $^{g}$ Chỉ áp dụng cho thanh cắm xuống đất. &nbsp;&nbsp;\\- $^{h}$ Nếu phải quan tâm đặc biệt tới vấn đề cơ và nhiệt thì các giá trị trên cần tăng lên 78 $mm^{2}$ (đường kính 10 mm) đối với dây tròn đặc và 75 $mm^{2}$ (dày tối thiểu 3 mm) đối với thanh dẹt đặc.",
-        "&nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: - 3 %.",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: - 3 %.",
         "&nbsp;&nbsp;\\- $^{b}$ Nhúng nóng hoặc phủ điện, chiều dày lớp phủ tối thiểu là 1 micron.",
         "&nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns.",
         "&nbsp;&nbsp;\\- $^{d}$ Chromium 16 %, Nickel 8 %; Carbon 0,07 %.",
@@ -62,8 +61,7 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 8,
       "footnotes": [
-        "CHÚ THÍCH: &nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: -3 %. &nbsp;&nbsp;\\- $^{b}$ Có thể phủ bằng thiếc. &nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns đối với vật liệu tròn và 70 microns đối với vật liệu dẹt. &nbsp;&nbsp;\\- $^{d}$ Chân ống cần được tiện trước khi mạ kẽm. &nbsp;&nbsp;\\- $^{e}$ Đồng cần được liên kết với lõi thép. &nbsp;&nbsp;\\- $^{f}$ Chỉ cho phép khi hoàn toàn chôn trong Bê tông. &nbsp;&nbsp;\\- $^{g}$ Chỉ cho phép khi được liên kết tốt tại các điểm cách nhau không quá 5m với cốt thép ở những bộ phận móng có tiếp xúc với đất.",
-        "&nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: -3 %.",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: -3 %.",
         "&nbsp;&nbsp;\\- $^{b}$ Có thể phủ bằng thiếc.",
         "&nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns đối với vật liệu tròn và 70 microns đối với vật liệu dẹt.",
         "&nbsp;&nbsp;\\- $^{d}$ Chân ống cần được tiện trước khi mạ kẽm.",
@@ -223,7 +221,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 62,
-      "pdf_page_end": 63,
+      "pdf_page_end": 62,
       "referenced_by_clauses": [
         "muc-16-1",
         "phu-luc-c"
@@ -374,8 +372,8 @@
       "json_path": "tables/json/bang_c_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 79,
-      "pdf_page_end": 79,
+      "pdf_page_start": 61,
+      "pdf_page_end": 61,
       "referenced_by_clauses": [
         "phu-luc-c"
       ]
@@ -429,8 +427,8 @@
       "footnotes": [
         "CHÚ THÍCH: Các dạng sóng 1,2/50 s và 8/20 s được định nghĩa trong BS 923-2 và minh họa ở Hình C.19 và C.20. Nhiều khuyến cáo gần đây lại dựa trên định nghĩa về dạng sóng theo BS 5698-1 như thể hiện trên Bảng C.12. Cả hai định nghĩa trên đều áp dụng được đối với tiêu chuẩn này và đều tham chiếu đến máy phát sóng đơn."
       ],
-      "pdf_page_start": 81,
-      "pdf_page_end": 81,
+      "pdf_page_start": 62,
+      "pdf_page_end": 62,
       "referenced_by_clauses": [
         "phu-luc-c"
       ]
@@ -481,7 +479,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 62,
-      "pdf_page_end": 63,
+      "pdf_page_end": 62,
       "referenced_by_clauses": [
         "phu-luc-c"
       ]
@@ -610,8 +608,8 @@
       "json_path": "tables/json/bang_c_8.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 79,
-      "pdf_page_end": 79,
+      "pdf_page_start": 61,
+      "pdf_page_end": 61,
       "referenced_by_clauses": [
         "phu-luc-c"
       ]
@@ -635,8 +633,8 @@
       "json_path": "tables/json/bang_c_9.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 79,
-      "pdf_page_end": 79,
+      "pdf_page_start": 61,
+      "pdf_page_end": 61,
       "referenced_by_clauses": [
         "phu-luc-c"
       ]

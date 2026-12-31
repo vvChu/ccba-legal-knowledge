@@ -775,8 +775,8 @@ figures:
   source_rids:
   - rId128
   role: standalone_figure
-  pdf_page_start: 61
-  pdf_page_end: 61
+  pdf_page_start: 67
+  pdf_page_end: 67
 - figure_id: FIG_C_6
   slug: c_6
   tag: C.6
@@ -790,8 +790,8 @@ figures:
   source_rids:
   - rId129
   role: standalone_figure
-  pdf_page_start: 59
-  pdf_page_end: 59
+  pdf_page_start: 67
+  pdf_page_end: 67
 - figure_id: FIG_C_7
   slug: c_7
   tag: C.7
@@ -900,8 +900,8 @@ figures:
   source_rids:
   - rId138
   role: standalone_figure
-  pdf_page_start: 59
-  pdf_page_end: 59
+  pdf_page_start: 67
+  pdf_page_end: 67
 - figure_id: FIG_C_14
   slug: c_14
   tag: C.14

@@ -13,7 +13,7 @@
       "sha256": "5bb57f04cdfca9838a1b4329de9ffc90d48b1803c4085087328543ccfcc5aae2",
       "clauses_count": 13,
       "pdf_page_start": 9,
-      "pdf_page_end": 9,
+      "pdf_page_end": 16,
       "referenced_by_clauses": []
     },
     {
@@ -24,8 +24,8 @@
       "rel_path": "annexes/phu_luc_a_tieu_de_bang_phan_loai_va_vi_du.md",
       "sha256": "c8c20bdabbd678915725c4cbb5955d30289d0b8e780c4f141876ae1603ca5020",
       "clauses_count": 2,
-      "pdf_page_start": 9,
-      "pdf_page_end": 9,
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
       "referenced_by_clauses": []
     },
     {
@@ -36,7 +36,7 @@
       "rel_path": "annexes/phu_luc_b_cac_khai_niem_ve_phan_loai.md",
       "sha256": "48e7956aaba3fcaa1979177cab00ef076f9a4614d96022493f2e6224549e3452",
       "clauses_count": 21,
-      "pdf_page_start": 15,
+      "pdf_page_start": 16,
       "pdf_page_end": 17,
       "referenced_by_clauses": []
     }
