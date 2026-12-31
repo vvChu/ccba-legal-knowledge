@@ -4568,6 +4568,24 @@ class LegalSpokeValidator:
                                         f"Sub-Gate 13.9 Zero-Row Table [{rel_j}]: "
                                         "2D data table has 0 body rows (headerless data or unwrapped signature block)."
                                     )
+                                else:
+                                    fn_vals = [
+                                        str(f).strip()
+                                        for f in j_obj["footnotes"]
+                                        if str(f).strip()
+                                    ]
+                                    if fn_vals and all(
+                                        re.match(
+                                            r"^(?:\*\*)?(?:ghi\s+chú|chú\s+thích|chú\s+dẫn)\s*:?(?:\*\*)?$",
+                                            f,
+                                            re.IGNORECASE,
+                                        )
+                                        for f in fn_vals
+                                    ):
+                                        self._record_v25_visual_issue(
+                                            f"Sub-Gate 13.9b Bare-Label Footnote [{rel_j}]: "
+                                            f"Footnotes contain only bare heading label {fn_vals} with truncated body items."
+                                        )
                         except (OSError, ValueError, json.JSONDecodeError):
                             continue
 

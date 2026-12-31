@@ -1480,3 +1480,40 @@ def test_subgates_58_85_139_visual_remediation_regression_locks(tmp_path: Path) 
     )
     v139.validate_v25_visual_fidelity_subgates()
     assert any("Sub-Gate 13.9 Zero-Row Table" in e for e in v139.errors)
+
+    # 4. Sub-Gate 13.9b: bare-label-only footnote fails; complete footnotes pass
+    (b_dir / "tables" / "json" / "bang_02.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "title": "Bảng 02",
+                "headers": ["A", "B"],
+                "rows": [{"A": "1", "B": "2"}],
+                "rows_count": 1,
+                "footnotes": ["Ghi chú:"],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (b_dir / "tables" / "json" / "bang_03.json").write_text(
+        json.dumps(
+            {
+                "schema_version": "2.5",
+                "title": "Bảng 03",
+                "headers": ["A", "B"],
+                "rows": [{"A": "1", "B": "2"}],
+                "rows_count": 1,
+                "footnotes": ["Ghi chú:", "(1) Áp dụng cho gói thầu xây lắp."],
+            }
+        ),
+        encoding="utf-8",
+    )
+    v139b = mod.LegalSpokeValidator(
+        tmp_path, target_bundle="doc_reg_test", no_cache=True
+    )
+    v139b.validate_v25_visual_fidelity_subgates()
+    assert any(
+        "Sub-Gate 13.9b Bare-Label Footnote" in e and "bang_02.json" in e
+        for e in v139b.errors
+    )
+    assert not any("bang_03.json" in e for e in v139b.errors)

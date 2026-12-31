@@ -1745,13 +1745,15 @@ def _fix_figure_cards_relative_paths(bundle_dir: Path) -> int:
 
 
 def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
-    """Repair 0-row tables, signature blocks, trailing `col_N`, and duplicate footnotes in-place."""
+    """Repair 0-row tables, signature blocks, trailing `col_N`, dup continuations, and bare footnotes."""
     import csv as _csv
 
     from ccba_legal.converters._openxml_sym_decoder import is_signature_block_table_v25
     from ccba_legal.converters._table_headerless_guard_v25 import (
         build_synthetic_headers_v25,
         dedupe_footnote_entries_v25,
+        fold_near_duplicate_headers_and_subheaders_v25,
+        merge_duplicate_continuation_tables_v25,
         prune_trailing_orphan_columns_v25,
     )
 
@@ -1761,6 +1763,8 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
     cat_path = tables_dir / "tables_catalog.json"
     if not tables_dir.is_dir():
         return 0
+
+    repaired = merge_duplicate_continuation_tables_v25(bundle_dir)
 
     cat_obj: dict[str, Any] | None = None
     if cat_path.is_file():
@@ -1773,7 +1777,12 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
 
     pruned_stems: set[str] = set()
     updated_dims: dict[str, tuple[list[str], int]] = {}
-    repaired = 0
+    bare_fn_re = re.compile(
+        r"^(?:\*\*)?(?:ghi\s+chú|chú\s+thích|chú\s+dẫn)\s*:?(?:\*\*)?$",
+        re.IGNORECASE,
+    )
+    bare_fn_stems: set[str] = set()
+    empty_fn_stems: set[str] = set()
 
     if csv_dir.is_dir():
         for cp in sorted(csv_dir.glob("*.csv")):
@@ -1813,6 +1822,13 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                 headers, data_rows = new_h, new_rows
                 changed = True
 
+            fold_h, fold_rows = fold_near_duplicate_headers_and_subheaders_v25(
+                headers, data_rows
+            )
+            if fold_h != headers or fold_rows != data_rows:
+                headers, data_rows = fold_h, fold_rows
+                changed = True
+
             if changed:
                 with open(cp, "w", encoding="utf-8-sig", newline="") as fh:
                     w = _csv.writer(fh)
@@ -1836,6 +1852,7 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                         j_obj["headers"] = headers
                         j_obj["rows"] = build_table_rows_dicts(headers, data_rows)
                         j_obj["rows_count"] = len(j_obj["rows"])
+                        j_obj["columns_count"] = len(headers)
                         j_dirty = True
                     fns = j_obj.get("footnotes")
                     if isinstance(fns, list) and fns:
@@ -1843,12 +1860,136 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                         if deduped != fns:
                             j_obj["footnotes"] = deduped
                             j_dirty = True
+                        ne_fns = [
+                            str(f).strip() for f in j_obj["footnotes"] if str(f).strip()
+                        ]
+                        if not ne_fns:
+                            empty_fn_stems.add(stem)
+                        elif all(bare_fn_re.match(f) for f in ne_fns):
+                            bare_fn_stems.add(stem)
+                    else:
+                        empty_fn_stems.add(stem)
                     if j_dirty:
                         jp.write_text(
                             json.dumps(j_obj, ensure_ascii=False, indent=2) + "\n",
                             encoding="utf-8",
                         )
                         repaired += 1
+
+    # Hydrate bare-label footnotes (`["Ghi chú:"]`) from sanitized DOCX via `classify_and_extract_tables`
+    rehydrated_fns: dict[str, list[str]] = {}
+    if bare_fn_stems:
+        src_dir = bundle_dir / "sources"
+        docx_cand = (
+            next(
+                (
+                    p
+                    for p in sorted(src_dir.glob("*.docx"))
+                    if not p.name.startswith("~$")
+                ),
+                None,
+            )
+            if src_dir.is_dir()
+            else None
+        )
+        if docx_cand and docx_cand.is_file():
+            try:
+                import tempfile as _tf
+
+                from ccba_legal import (
+                    DocxCanonicalSanitizer,
+                    classify_and_extract_tables,
+                )
+
+                san_stream = DocxCanonicalSanitizer().sanitize(docx_cand)
+                with _tf.TemporaryDirectory(prefix="ccba_fn_rehyd_") as tmp_s:
+                    ext_list = classify_and_extract_tables(san_stream, Path(tmp_s))
+                    for ext_t in ext_list or []:
+                        estem = str(
+                            ext_t.get("file_stem") or ext_t.get("table_id") or ""
+                        )
+                        efns = dedupe_footnote_entries_v25(
+                            [
+                                str(x)
+                                for x in (ext_t.get("footnotes") or [])
+                                if str(x).strip()
+                            ]
+                        )
+                        if (
+                            estem in bare_fn_stems
+                            and efns
+                            and not all(bare_fn_re.match(x) for x in efns)
+                        ):
+                            rehydrated_fns[estem] = efns
+            except Exception:
+                pass
+    if bare_fn_stems or empty_fn_stems:
+        for bstem in bare_fn_stems | empty_fn_stems:
+            if bstem not in rehydrated_fns:
+                # Fallback: harvest post-table `Ghi chú:` / `CHÚ THÍCH:` prose directly from bundle Markdown
+                anc_re = re.compile(
+                    rf'id="[^"]*\b{re.escape(bstem.replace("_", "-"))}"',
+                    re.IGNORECASE,
+                )
+                for md_cand in sorted(bundle_dir.rglob("*.md")):
+                    if "sources" in md_cand.relative_to(bundle_dir).parts:
+                        continue
+                    md_lns = md_cand.read_text(
+                        encoding="utf-8", errors="ignore"
+                    ).splitlines()
+                    hit_i = next(
+                        (i for i, l in enumerate(md_lns) if anc_re.search(l)), -1
+                    )
+                    if hit_i < 0:
+                        continue
+                    in_tbl = False
+                    md_fns: list[str] = []
+                    for l_raw in md_lns[hit_i + 1 : hit_i + 160]:
+                        ls = l_raw.strip()
+                        if ls.startswith("|"):
+                            in_tbl = True
+                            continue
+                        if not in_tbl:
+                            continue
+                        if not ls:
+                            continue
+                        if ls.startswith(("<a ", "#", "---")):
+                            break
+                        if re.match(
+                            r"^(?:>?\s*\*{0,2})(?:ghi\s+chú|chú\s+thích|chú\s+dẫn)\b",
+                            ls,
+                            re.I,
+                        ):
+                            md_fns.append(ls)
+                        elif md_fns and len(md_fns) < 20:
+                            md_fns[-1] = f"{md_fns[-1]} {ls}".strip()
+                        else:
+                            break
+                    if md_fns and not all(bare_fn_re.match(x) for x in md_fns):
+                        rehydrated_fns[bstem] = md_fns
+                        break
+            if bstem not in rehydrated_fns and bstem not in bare_fn_stems:
+                continue
+            jp = json_dir / f"{bstem}.json"
+            if not jp.is_file():
+                continue
+            try:
+                j_obj = json.loads(jp.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                continue
+            if not isinstance(j_obj, dict):
+                continue
+            if bstem in rehydrated_fns:
+                j_obj["footnotes"] = rehydrated_fns[bstem]
+            else:
+                # No genuine post-table notes exist under bare label -> clear empty label stub
+                j_obj["footnotes"] = []
+                rehydrated_fns[bstem] = []
+            jp.write_text(
+                json.dumps(j_obj, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            repaired += 1
 
     if cat_obj is not None:
         cat_dirty = False
@@ -1866,12 +2007,16 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                 te["rows_count"] = u_rc
                 te["columns_count"] = len(u_h)
                 cat_dirty = True
-            fns_c = te.get("footnotes")
-            if isinstance(fns_c, list) and fns_c:
-                ded_c = dedupe_footnote_entries_v25(fns_c)
-                if ded_c != fns_c:
-                    te["footnotes"] = ded_c
-                    cat_dirty = True
+            if st in rehydrated_fns:
+                te["footnotes"] = rehydrated_fns[st]
+                cat_dirty = True
+            else:
+                fns_c = te.get("footnotes")
+                if isinstance(fns_c, list) and fns_c:
+                    ded_c = dedupe_footnote_entries_v25(fns_c)
+                    if ded_c != fns_c:
+                        te["footnotes"] = ded_c
+                        cat_dirty = True
             kept_entries.append(te)
         if cat_dirty:
             if not kept_entries:
@@ -2463,6 +2608,9 @@ def _upgrade_single_bundle_v25(
             ):
                 clauses_path.write_text(rendered_clauses, encoding="utf-8")
             write_annexes_catalog_v25(bundle_dir, clauses=old_clauses)
+
+        if (bundle_dir / "tables").is_dir():
+            _repair_tables_compartment_v25(bundle_dir)
 
         index_md = build_agent_index_md(
             bundle_dir, new_meta, spec_version=CURRENT_OKF_SPEC
