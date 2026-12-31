@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 5.13 — Biện pháp neo bổ sung trong nút dầm-cột biên</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

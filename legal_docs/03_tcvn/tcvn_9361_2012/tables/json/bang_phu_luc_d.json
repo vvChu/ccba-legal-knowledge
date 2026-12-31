@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_d",
   "table_number": "PLD",
-  "table_title": "Bảng Phụ lục D",
+  "part_id": null,
+  "title": "Bảng Phụ lục D",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 9,
   "headers": [
     "Ngày tháng/ca kíp, giờ",
     "Thời tiết (mưa, nhiệt độ không khí",
@@ -16,7 +22,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ngày tháng/ca kíp, giờ": "1",
       "Thời tiết (mưa, nhiệt độ không khí": "2",
       "$N^{o}$ của các giếng, các ống đo áp": "3",

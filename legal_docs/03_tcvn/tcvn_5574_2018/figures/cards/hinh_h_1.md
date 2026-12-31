@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình H.1 — Sơ đồ tính toán công xôn ngắn chịu tác dụng của lực cắt</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

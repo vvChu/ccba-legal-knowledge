@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_40",
   "table_number": "40",
-  "table_title": "Bảng 40 - Độ thắt tương đối",
+  "part_id": null,
+  "title": "Bảng 40 - Độ thắt tương đối",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 30,
+  "columns_count": 3,
   "headers": [
     "Yếu tố ảnh hưởng",
     "Yếu tố ảnh hưởng",
@@ -10,183 +16,153 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Yếu tố ảnh hưởng": "1. Hình dạng liên kết và vị trí đường hàn, ψ z  a",
-      "Yếu tố ảnh hưởng (2)": "1. Hình dạng liên kết và vị trí đường hàn, ψ z  a",
-      "Độ thắt tương đối, %": "1. Hình dạng liên kết và vị trí đường hàn, ψ z  a"
-    },
-    {
-      "_row_id": 2,
-      "Yếu tố ảnh hưởng": "Đặc điểm liên kết hàn:",
-      "Yếu tố ảnh hưởng (2)": "Đặc điểm liên kết hàn:",
+      "Yếu tố ảnh hưởng": "**1. Hình dạng liên kết và vị trí đường hàn, ψ<sub>z</sub><sub>a</sub>**",
+      "Yếu tố ảnh hưởng_2": "",
       "Độ thắt tương đối, %": ""
     },
     {
-      "_row_id": 3,
+      "Yếu tố ảnh hưởng": "Đặc điểm liên kết hàn:",
+      "Yếu tố ảnh hưởng_2": "Đặc điểm liên kết hàn:",
+      "Độ thắt tương đối, %": ""
+    },
+    {
       "Yếu tố ảnh hưởng": "a) Liên kết không có ứng suất theo phương Z",
-      "Yếu tố ảnh hưởng (2)": "a) Liên kết không có ứng suất theo phương Z",
+      "Yếu tố ảnh hưởng_2": "a) Liên kết không có ứng suất theo phương Z",
       "Độ thắt tương đối, %": "-25"
     },
     {
-      "_row_id": 4,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_c00a3bb889.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_c00a3bb889.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_c00a3bb889.png]",
       "Độ thắt tương đối, %": "-25"
     },
     {
-      "_row_id": 5,
       "Yếu tố ảnh hưởng": "b) Liên kết góc dùng đường hàn đối xứng",
-      "Yếu tố ảnh hưởng (2)": "b) Liên kết góc dùng đường hàn đối xứng",
+      "Yếu tố ảnh hưởng_2": "b) Liên kết góc dùng đường hàn đối xứng",
       "Độ thắt tương đối, %": "-10"
     },
     {
-      "_row_id": 6,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_25aba3ace6.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_25aba3ace6.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_25aba3ace6.png]",
       "Độ thắt tương đối, %": "-10"
     },
     {
-      "_row_id": 7,
       "Yếu tố ảnh hưởng": "c) Liên kết dùng lớp nóng chảy trung gian",
-      "Yếu tố ảnh hưởng (2)": "c) Liên kết dùng lớp nóng chảy trung gian",
+      "Yếu tố ảnh hưởng_2": "c) Liên kết dùng lớp nóng chảy trung gian",
       "Độ thắt tương đối, %": "-5"
     },
     {
-      "_row_id": 8,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_591df258fc.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_591df258fc.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_591df258fc.png]",
       "Độ thắt tương đối, %": "-5"
     },
     {
-      "_row_id": 9,
       "Yếu tố ảnh hưởng": "d) Liên kết chữ T thông thường dùng đường hàn góc",
-      "Yếu tố ảnh hưởng (2)": "d) Liên kết chữ T thông thường dùng đường hàn góc",
+      "Yếu tố ảnh hưởng_2": "d) Liên kết chữ T thông thường dùng đường hàn góc",
       "Độ thắt tương đối, %": "0"
     },
     {
-      "_row_id": 10,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_2f4d01ab51.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_2f4d01ab51.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_2f4d01ab51.png]",
       "Độ thắt tương đối, %": "0"
     },
     {
-      "_row_id": 11,
       "Yếu tố ảnh hưởng": "e) Liên kết chữ T dùng đường hàn góc thấu hoàn toàn hoặc một phần",
-      "Yếu tố ảnh hưởng (2)": "e) Liên kết chữ T dùng đường hàn góc thấu hoàn toàn hoặc một phần",
+      "Yếu tố ảnh hưởng_2": "e) Liên kết chữ T dùng đường hàn góc thấu hoàn toàn hoặc một phần",
       "Độ thắt tương đối, %": "+ 3"
     },
     {
-      "_row_id": 12,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_f1cb799acd.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_f1cb799acd.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_f1cb799acd.png]",
       "Độ thắt tương đối, %": "+ 3"
     },
     {
-      "_row_id": 13,
       "Yếu tố ảnh hưởng": "f) Liên kết dùng đường hàn góc nằm gần mép tự do của tấm",
-      "Yếu tố ảnh hưởng (2)": "f) Liên kết dùng đường hàn góc nằm gần mép tự do của tấm",
+      "Yếu tố ảnh hưởng_2": "f) Liên kết dùng đường hàn góc nằm gần mép tự do của tấm",
       "Độ thắt tương đối, %": "+ 5"
     },
     {
-      "_row_id": 14,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_52e1d3a1f9.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_52e1d3a1f9.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_52e1d3a1f9.png]",
       "Độ thắt tương đối, %": "+ 5"
     },
     {
-      "_row_id": 15,
       "Yếu tố ảnh hưởng": "g) Liên kết góc dùng đường hàn thấu hoàn toàn",
-      "Yếu tố ảnh hưởng (2)": "g) Liên kết góc dùng đường hàn thấu hoàn toàn",
+      "Yếu tố ảnh hưởng_2": "g) Liên kết góc dùng đường hàn thấu hoàn toàn",
       "Độ thắt tương đối, %": "+ 8"
     },
     {
-      "_row_id": 16,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_399c456d8a.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_399c456d8a.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_399c456d8a.png]",
       "Độ thắt tương đối, %": "+ 8"
     },
     {
-      "_row_id": 17,
-      "Yếu tố ảnh hưởng": "2. Chiều dày tấm s, mm, làm việc theo phương Z, ψ zb",
-      "Yếu tố ảnh hưởng (2)": "2. Chiều dày tấm s, mm, làm việc theo phương Z, ψ zb",
+      "Yếu tố ảnh hưởng": "**2. Chiều dày tấm s, mm, làm việc theo phương Z, ψ<sub>zb</sub>**",
+      "Yếu tố ảnh hưởng_2": "",
       "Độ thắt tương đối, %": "0,2s"
     },
     {
-      "_row_id": 18,
-      "Yếu tố ảnh hưởng": "3. Chiều cao đường hàn góc, a, mm, ψ zc",
-      "Yếu tố ảnh hưởng (2)": "3. Chiều cao đường hàn góc, a, mm, ψ zc",
+      "Yếu tố ảnh hưởng": "**3. Chiều cao đường hàn góc, a, mm, ψ<sub>zc</sub>**",
+      "Yếu tố ảnh hưởng_2": "",
       "Độ thắt tương đối, %": ""
     },
     {
-      "_row_id": 19,
       "Yếu tố ảnh hưởng": "[Sơ đồ: figures/images/tbl_40_3c205b7088.png]",
-      "Yếu tố ảnh hưởng (2)": "[Sơ đồ: figures/images/tbl_40_3c205b7088.png]",
+      "Yếu tố ảnh hưởng_2": "[Sơ đồ: figures/images/tbl_40_3c205b7088.png]",
       "Độ thắt tương đối, %": "0,3a"
     },
     {
-      "_row_id": 20,
-      "Yếu tố ảnh hưởng": "4. Mức độ độ cứng của liên kết, ψ zd",
-      "Yếu tố ảnh hưởng (2)": "4. Mức độ độ cứng của liên kết, ψ zd",
+      "Yếu tố ảnh hưởng": "**4. Mức độ độ cứng của liên kết, ψ<sub>zd</sub>**",
+      "Yếu tố ảnh hưởng_2": "",
       "Độ thắt tương đối, %": ""
     },
     {
-      "_row_id": 21,
       "Yếu tố ảnh hưởng": "a) Thấp - có thể co tự do",
-      "Yếu tố ảnh hưởng (2)": "a) Thấp - có thể co tự do",
+      "Yếu tố ảnh hưởng_2": "a) Thấp - có thể co tự do",
       "Độ thắt tương đối, %": "0"
     },
     {
-      "_row_id": 22,
       "Yếu tố ảnh hưởng": "b) Trung bình - có thể đường hàn co một phần và biến dạng kết cấu một phần",
-      "Yếu tố ảnh hưởng (2)": "b) Trung bình - có thể đường hàn co một phần và biến dạng kết cấu một phần",
+      "Yếu tố ảnh hưởng_2": "b) Trung bình - có thể đường hàn co một phần và biến dạng kết cấu một phần",
       "Độ thắt tương đối, %": "+ 3"
     },
     {
-      "_row_id": 23,
       "Yếu tố ảnh hưởng": "c) Cao - liên kết cứng không co đường hàn",
-      "Yếu tố ảnh hưởng (2)": "c) Cao - liên kết cứng không co đường hàn",
+      "Yếu tố ảnh hưởng_2": "c) Cao - liên kết cứng không co đường hàn",
       "Độ thắt tương đối, %": "+ 5"
     },
     {
-      "_row_id": 24,
-      "Yếu tố ảnh hưởng": "5. Công nghệ hàn, ψ ze",
-      "Yếu tố ảnh hưởng (2)": "5. Công nghệ hàn, ψ ze",
+      "Yếu tố ảnh hưởng": "**5. Công nghệ hàn, ψ<sub>ze</sub>**",
+      "Yếu tố ảnh hưởng_2": "",
       "Độ thắt tương đối, %": ""
     },
     {
-      "_row_id": 25,
       "Yếu tố ảnh hưởng": "Số lượt hàn",
-      "Yếu tố ảnh hưởng (2)": "Một",
+      "Yếu tố ảnh hưởng_2": "Một",
       "Độ thắt tương đối, %": "0"
     },
     {
-      "_row_id": 26,
       "Yếu tố ảnh hưởng": "Số lượt hàn",
-      "Yếu tố ảnh hưởng (2)": "Nhiều",
+      "Yếu tố ảnh hưởng_2": "Nhiều",
       "Độ thắt tương đối, %": "-2"
     },
     {
-      "_row_id": 27,
       "Yếu tố ảnh hưởng": "Trình tự hàn",
-      "Yếu tố ảnh hưởng (2)": "Lần lượt hàn từ đầu này rồi lại từ đầu kia đường hàn",
+      "Yếu tố ảnh hưởng_2": "Lần lượt hàn từ đầu này rồi lại từ đầu kia đường hàn",
       "Độ thắt tương đối, %": "-2"
     },
     {
-      "_row_id": 28,
       "Yếu tố ảnh hưởng": "Trình tự hàn",
-      "Yếu tố ảnh hưởng (2)": "Đầu tiên hàn hết đầu này, sau đó mới hàn đầu kia",
+      "Yếu tố ảnh hưởng_2": "Đầu tiên hàn hết đầu này, sau đó mới hàn đầu kia",
       "Độ thắt tương đối, %": "0"
     },
     {
-      "_row_id": 29,
       "Yếu tố ảnh hưởng": "Nung nóng",
-      "Yếu tố ảnh hưởng (2)": "Không nung nóng",
+      "Yếu tố ảnh hưởng_2": "Không nung nóng",
       "Độ thắt tương đối, %": "0"
     },
     {
-      "_row_id": 30,
       "Yếu tố ảnh hưởng": "Nung nóng",
-      "Yếu tố ảnh hưởng (2)": "Có nung nóng",
+      "Yếu tố ảnh hưởng_2": "Có nung nóng",
       "Độ thắt tương đối, %": "-8"
     }
   ],

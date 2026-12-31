@@ -7,41 +7,21 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 113,
-    "line_end": 122,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": [
-        "TCVN 7161"
-      ]
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1 - Danh mục chất khí chữa cháy",
-    "breadcrumb": "TCVN 7161-1:2022 > Bảng 1 - Danh mục chất khí chữa cháy",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 125,
     "line_end": 147,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
+        "TCVN 7161",
         "TCVN 7161-13",
         "TCVN 7161-5",
         "TCVN 7161-9"
@@ -64,6 +44,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161-13",
@@ -90,6 +72,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161"
@@ -112,6 +96,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -132,6 +118,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -152,6 +140,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161"
@@ -174,6 +164,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -194,6 +186,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -214,6 +208,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -234,6 +230,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -254,6 +252,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -274,6 +274,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161"
@@ -296,6 +298,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -316,6 +320,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -329,101 +335,23 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 512,
-    "line_end": 515,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_02"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-02",
-    "anchor": "bang-bang-02",
-    "title": "Bảng 2 - Các phòng ngừa tối thiểu về an toàn",
-    "breadcrumb": "TCVN 7161-1:2022 > 5.2  Các phòng ngừa về an toàn > Bảng 2 - Các phòng ngừa tối thiểu về an toàn",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 518,
-    "line_end": 531,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_02"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-1",
-    "anchor": "formula-1",
-    "title": "$$P_{ATM} = 101,325(1-0,0000225577 \\times h) ^{5,25588} \\qquad (1)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 5.2  Các phòng ngừa về an toàn > $$P_{ATM} = 101,325(1-0,0000225577 \\times h) ^{5,25588} \\qquad (1)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 534,
-    "line_end": 544,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-2",
-    "anchor": "formula-2",
-    "title": "$$C_{MAX} = 476,2 x (0,21 P_{ATM} – P_{O2, LOW-LIMIT} )/ P_{ATM} \\qquad (2)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 5.2  Các phòng ngừa về an toàn > $$C_{MAX} = 476,2 x (0,21 P_{ATM} – P_{O2, LOW-LIMIT} )/ P_{ATM} \\qquad (2)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 547,
-    "line_end": 559,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_03"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-03",
-    "anchor": "bang-bang-03",
-    "title": "Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số của độ cao",
-    "breadcrumb": "TCVN 7161-1:2022 > 5.2  Các phòng ngừa về an toàn > Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số của ",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 562,
     "line_end": 581,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-02",
+        "bang-bang-03",
+        "bang_02",
         "bang_03"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-1",
+        "formula-2"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -446,6 +374,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -466,6 +396,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -486,6 +418,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -499,37 +433,18 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 636,
-    "line_end": 639,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-04",
-    "anchor": "bang-bang-04",
-    "title": "Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng thông thường",
-    "breadcrumb": "TCVN 7161-1:2022 > 5.4  Nguy hiểm về điện > Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng thôn",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 642,
     "line_end": 657,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-04",
         "bang_04"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -550,6 +465,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -570,6 +487,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -590,6 +509,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -610,6 +531,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -630,6 +553,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -650,6 +575,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -670,6 +597,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -690,6 +619,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -710,6 +641,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -730,6 +663,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161"
@@ -752,6 +687,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -772,6 +709,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -792,6 +731,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -812,6 +753,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -832,6 +775,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -852,6 +797,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -872,6 +819,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -892,6 +841,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -912,6 +863,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -932,6 +885,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -952,6 +907,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -972,6 +929,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -992,6 +951,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1012,6 +973,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1032,6 +995,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1052,6 +1017,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1072,6 +1039,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1092,6 +1061,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1112,6 +1083,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1132,6 +1105,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1152,6 +1127,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1172,6 +1149,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1192,6 +1171,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1212,6 +1193,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1232,6 +1215,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1252,6 +1237,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1272,6 +1259,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1292,6 +1281,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1312,6 +1303,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1325,37 +1318,18 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 866,
-    "line_end": 877,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_05"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-05",
-    "anchor": "bang-bang-05",
-    "title": "Bảng 5 - Khoảng cách lớn nhất giữa các giá đỡ đường ống",
-    "breadcrumb": "TCVN 7161-1:2022 > 6.3  Thiết bị phân phối > Bảng 5 - Khoảng cách lớn nhất giữa các giá đỡ đường ống",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 880,
     "line_end": 897,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-05",
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1376,6 +1350,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1396,6 +1372,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1416,6 +1394,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1436,6 +1416,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1456,6 +1438,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1478,6 +1462,8 @@
       "annexes": [
         "phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1498,6 +1484,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1518,6 +1506,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1538,6 +1528,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1558,6 +1550,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1578,6 +1572,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1598,6 +1594,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1618,6 +1616,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1638,6 +1638,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1658,6 +1660,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1678,6 +1682,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1698,6 +1704,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1718,6 +1726,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1738,6 +1748,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1758,6 +1770,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1778,6 +1792,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1798,6 +1814,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1818,6 +1836,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1838,6 +1858,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1858,6 +1880,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1878,6 +1902,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161"
@@ -1900,6 +1926,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1920,6 +1948,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161"
@@ -1942,6 +1972,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1962,6 +1994,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1982,6 +2016,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2002,6 +2038,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2015,26 +2053,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 1106,
-    "line_end": 1111,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-1",
-    "anchor": "hinh-1",
-    "title": "![Hình 1](figures/images/hinh_1.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > 7.3  Tính lưu lượng của hệ thống > ![Hình 1](figures/images/hinh_1.png)",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1114,
     "line_end": 1124,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -2042,6 +2060,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-1"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2055,26 +2077,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 1127,
-    "line_end": 1128,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-2",
-    "anchor": "hinh-2",
-    "title": "![Hình 2](figures/images/hinh_2.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > 7.3  Tính lưu lượng của hệ thống > ![Hình 2](figures/images/hinh_2.png)",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1131,
     "line_end": 1141,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -2082,6 +2084,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-2"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2102,6 +2108,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2122,6 +2130,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2142,6 +2152,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2162,6 +2174,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2182,6 +2196,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2202,6 +2218,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2222,6 +2240,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2242,6 +2262,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2262,6 +2284,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2282,6 +2306,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2302,6 +2328,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2322,6 +2350,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2342,6 +2372,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2362,6 +2394,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2382,6 +2416,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4878"
@@ -2406,6 +2442,8 @@
       "annexes": [
         "phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2428,6 +2466,8 @@
       "annexes": [
         "phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2450,6 +2490,8 @@
       "annexes": [
         "phu_luc_d_phuong_phap_danh_gia_nong_do_tro_cua_khi_chua"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2470,6 +2512,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2493,6 +2537,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7161-13",
@@ -2510,26 +2556,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 1286,
-    "line_end": 1287,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-3",
-    "anchor": "formula-3",
-    "title": "$$Q = \\left(\\frac{C}{100 - C}\\right) \\frac{V}{v} \\qquad (3)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 7.6  Tổng khối lượng khí chữa cháy > $$Q = \\left(\\frac{C}{100 - C}\\right) \\frac{V}{v} \\qquad (3)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1290,
     "line_end": 1292,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -2537,6 +2563,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-3"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2550,26 +2580,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 1293,
-    "line_end": 1294,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-4",
-    "anchor": "formula-4",
-    "title": "$$Q = \\frac{V}{v} \\ln\\left(\\frac{100}{100 - C}\\right) \\qquad (4)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 7.6  Tổng khối lượng khí chữa cháy > $$Q = \\frac{V}{v} \\ln\\left(\\frac{100}{100 - C}\\right) \\qquad (4)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1297,
     "line_end": 1328,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -2577,6 +2587,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-4"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2590,37 +2604,18 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 1331,
-    "line_end": 1334,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_06"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-06",
-    "anchor": "bang-bang-06",
-    "title": "Bảng 6 - Hệ số hiệu chỉnh",
-    "breadcrumb": "TCVN 7161-1:2022 > 7.7  Điều chỉnh theo độ cao > Bảng 6 - Hệ số hiệu chỉnh",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1337,
     "line_end": 1351,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-06",
         "bang_06"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2641,6 +2636,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2661,6 +2658,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2681,6 +2680,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2701,6 +2702,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2721,6 +2724,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2741,6 +2746,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2761,6 +2768,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2781,6 +2790,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2801,6 +2812,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2821,6 +2834,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2841,6 +2856,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2861,6 +2878,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2881,6 +2900,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2901,6 +2922,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2921,6 +2944,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2941,6 +2966,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2961,6 +2988,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2981,6 +3010,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3001,6 +3032,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3021,6 +3054,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3041,6 +3076,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3061,6 +3098,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3081,6 +3120,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3101,6 +3142,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3121,6 +3164,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3141,6 +3186,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3161,6 +3208,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3181,6 +3230,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3201,6 +3252,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3221,6 +3274,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3241,6 +3296,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3261,6 +3318,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3281,6 +3340,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3301,6 +3362,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3321,6 +3384,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3341,6 +3406,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3361,6 +3428,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3381,6 +3450,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3401,6 +3472,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3421,6 +3494,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3441,6 +3516,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3461,6 +3538,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3481,6 +3560,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3501,6 +3582,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3521,6 +3604,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3541,6 +3626,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3561,6 +3648,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3581,6 +3670,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3601,6 +3692,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3621,6 +3714,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3641,6 +3736,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3661,6 +3758,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3681,6 +3780,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3701,6 +3802,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3721,6 +3824,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3741,6 +3846,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3761,6 +3868,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3781,6 +3890,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3801,6 +3912,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3821,6 +3934,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3841,6 +3956,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3861,6 +3978,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3881,6 +4000,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3901,6 +4022,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3921,6 +4044,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3941,6 +4066,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3961,6 +4088,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3981,6 +4110,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4001,6 +4132,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4021,6 +4154,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4041,6 +4176,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4061,6 +4198,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4081,6 +4220,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4101,6 +4242,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4121,6 +4264,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4141,6 +4286,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4161,6 +4308,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4181,6 +4330,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4201,6 +4352,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4221,6 +4374,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4241,6 +4396,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4261,6 +4418,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4281,6 +4440,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4301,6 +4462,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4321,6 +4484,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4341,6 +4506,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4361,6 +4528,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4381,6 +4550,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4401,6 +4572,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4421,6 +4594,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4441,6 +4616,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4461,6 +4638,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4481,6 +4660,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4501,6 +4682,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4521,6 +4704,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4541,6 +4726,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4561,6 +4748,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4581,6 +4770,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4601,6 +4792,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4621,6 +4814,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4641,6 +4836,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4654,26 +4851,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 1846,
-    "line_end": 1849,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-d_1",
-    "anchor": "hinh-d_1",
-    "title": "![Hình D.1](figures/images/hinh_d_1.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > ![Hình D.1](figures/images/hinh_d_1.png)",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1852,
     "line_end": 1876,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -4681,6 +4858,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-d_1"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4701,6 +4882,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4721,6 +4904,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4741,6 +4926,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4761,6 +4948,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4781,6 +4970,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4801,6 +4992,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4821,6 +5014,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4841,6 +5036,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4861,6 +5058,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4881,6 +5080,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4901,6 +5102,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4921,6 +5124,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4941,6 +5146,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4961,6 +5168,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4981,6 +5190,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5001,6 +5212,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5021,6 +5234,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5041,6 +5256,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5061,6 +5278,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5081,6 +5300,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5101,6 +5322,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5121,6 +5344,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5141,6 +5366,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5161,6 +5388,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5181,6 +5410,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5201,6 +5432,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5221,6 +5454,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5241,6 +5476,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5261,6 +5498,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5281,6 +5520,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5301,6 +5542,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5321,6 +5564,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5341,6 +5586,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5361,6 +5608,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5381,6 +5630,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5401,6 +5652,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5421,6 +5674,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5441,6 +5696,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5461,6 +5718,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5481,6 +5740,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5501,6 +5762,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5521,6 +5784,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5541,6 +5806,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5561,6 +5828,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5581,6 +5850,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5601,6 +5872,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5621,6 +5894,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5641,6 +5916,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5661,6 +5938,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5681,6 +5960,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5701,6 +5982,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5721,6 +6004,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5741,6 +6026,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5761,6 +6048,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5781,6 +6070,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5801,6 +6092,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5821,6 +6114,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5841,6 +6136,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5861,6 +6158,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5881,6 +6180,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5901,6 +6202,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5921,6 +6224,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5941,6 +6246,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5961,6 +6268,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5981,6 +6290,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6001,6 +6312,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6021,6 +6334,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6041,6 +6356,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6054,37 +6371,18 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2269,
-    "line_end": 2272,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_e_1"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-e-1",
-    "anchor": "bang-bang-e-1",
-    "title": "Bảng E.1 - Các ký hiệu, đại lượng và đơn vị",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng E.1 - Các ký hiệu, đại lượng và đơn vị",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2275,
     "line_end": 2322,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-e-1",
         "bang_e_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6098,66 +6396,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2325,
-    "line_end": 2330,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_1",
-    "anchor": "formula-e_1",
-    "title": "$$| Q_{r} | = k_{o} | P_{f} | ^{n} \\qquad (E.1)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$| Q_{r} | = k_{o} | P_{f} | ^{n} \\qquad (E.1)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2333,
-    "line_end": 2351,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_2",
-    "anchor": "formula-e_2",
-    "title": "$$k_1 = k_o \\left(\\frac{P_c (T_e + 273)}{P_t (T_c + 273)}\\right)^{1/2} \\left(\\frac{T_o + 273}{T_e + 273}\\right) \\left(\\frac{P_t (20 + 273)}{1,013 (T_o + 273)}\\right)^n \\qquad (E.2)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$k_1 = k_o \\left(\\frac{P_c (T_e + 273)}{P_t (T_c + 273)}\\right)^{1/2} \\left(\\frac{T_o + 273}{T_e + ",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2354,
-    "line_end": 2357,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_3",
-    "anchor": "formula-e_3",
-    "title": "$$k_1 = k_o \\left(\\frac{P_c (T_o + 273)}{P_t (T_c + 273)}\\right)^{1/2} \\left(\\frac{T_e + 273}{T_o + 273}\\right) \\left(\\frac{P_t (20 + 273)}{1,013 (T_e + 273)}\\right)^n \\qquad (E.3)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$k_1 = k_o \\left(\\frac{P_c (T_o + 273)}{P_t (T_c + 273)}\\right)^{1/2} \\left(\\frac{T_e + 273}{T_o + ",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2360,
     "line_end": 2369,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -6165,6 +6403,12 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_1",
+        "formula-e_2",
+        "formula-e_3"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6178,177 +6422,26 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2372,
-    "line_end": 2375,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_4",
-    "anchor": "formula-e_4",
-    "title": "$$\\rho_{mi} = \\rho_e \\frac{c_i}{100} + \\rho_a \\frac{100 - c_i}{100} \\qquad (E.4)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$\\rho_{mi} = \\rho_e \\frac{c_i}{100} + \\rho_a \\frac{100 - c_i}{100} \\qquad (E.4)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2378,
-    "line_end": 2381,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_5",
-    "anchor": "formula-e_5",
-    "title": "$$\\rho_{mi} = \\rho_e \\frac{c_{\\min}}{100} + \\rho_a \\frac{100 - c_{\\min}}{100} \\qquad (E.5)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$\\rho_{mi} = \\rho_e \\frac{c_{\\min}}{100} + \\rho_a \\frac{100 - c_{\\min}}{100} \\qquad (E.5)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2384,
-    "line_end": 2387,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_6",
-    "anchor": "formula-e_6",
-    "title": "$$P_{mi} = g_n H_o |\\rho_{mi} - \\rho_a| \\qquad (E.6)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$P_{mi} = g_n H_o |\\rho_{mi} - \\rho_a| \\qquad (E.6)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2390,
-    "line_end": 2395,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_7",
-    "anchor": "formula-e_7",
-    "title": "$$H_e = H + I_t \\left(\\frac{c_{\\min}}{c_i} - I_p\\right) \\qquad (E.7)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$H_e = H + I_t \\left(\\frac{c_{\\min}}{c_i} - I_p\\right) \\qquad (E.7)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2398,
-    "line_end": 2401,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_8",
-    "anchor": "formula-e_8",
-    "title": "$$H_e = H_o - (H_o - H) \\frac{I_p \\cdot c_i}{c_{\\min}} \\qquad (E.8)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$H_e = H_o - (H_o - H) \\frac{I_p \\cdot c_i}{c_{\\min}} \\qquad (E.8)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2404,
-    "line_end": 2411,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_9",
-    "anchor": "formula-e_9",
-    "title": "$$P_{mf} = g_n H_e |\\rho_{mi} - \\rho_a| \\qquad (E.9)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$P_{mf} = g_n H_e |\\rho_{mi} - \\rho_a| \\qquad (E.9)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2414,
-    "line_end": 2417,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_10",
-    "anchor": "formula-e_10",
-    "title": "$$P_{mf} = g_n H_e |\\rho_{mf} - \\rho_a| \\qquad (E.10)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$P_{mf} = g_n H_e |\\rho_{mf} - \\rho_a| \\qquad (E.10)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2420,
-    "line_end": 2425,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_e_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-e-2",
-    "anchor": "bang-bang-e-2",
-    "title": "Bảng E.2 - Giá trị thông số độ dày ($I_{t}$) và thông số vị trí ($I_{p}$)",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng E.2 - Giá trị thông số độ dày ($I_{t}$) và thông số vị trí ($I_{p}$)",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2428,
     "line_end": 2440,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-e-2",
         "bang_e_2"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_10",
+        "formula-e_4",
+        "formula-e_5",
+        "formula-e_6",
+        "formula-e_7",
+        "formula-e_8",
+        "formula-e_9"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6362,46 +6455,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2443,
-    "line_end": 2448,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_11",
-    "anchor": "formula-e_11",
-    "title": "$$n = \\frac{\\ln Q_{lm} - \\ln Q_{lm/2}}{\\ln 2} \\qquad (E.11)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$n = \\frac{\\ln Q_{lm} - \\ln Q_{lm/2}}{\\ln 2} \\qquad (E.11)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2451,
-    "line_end": 2453,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_12",
-    "anchor": "formula-e_12",
-    "title": "$$k_1 = \\exp\\left[\\frac{(\\ln Q_{lm/2})(\\ln P_{mi} - \\ln Q_{lm})(\\ln P_{mi} - \\ln 2)}{\\ln 2}\\right] \\qquad (E.12)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$k_1 = \\exp\\left[\\frac{(\\ln Q_{lm/2})(\\ln P_{mi} - \\ln Q_{lm})(\\ln P_{mi} - \\ln 2)}{\\ln 2}\\right] \\",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2454,
     "line_end": 2463,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -6409,6 +6462,11 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_11",
+        "formula-e_12"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6422,66 +6480,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2466,
-    "line_end": 2469,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_13",
-    "anchor": "formula-e_13",
-    "title": "$$k_2 = k_1 \\left(\\frac{\\rho_a}{2}\\right)^n \\qquad (E.13)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$k_2 = k_1 \\left(\\frac{\\rho_a}{2}\\right)^n \\qquad (E.13)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2472,
-    "line_end": 2475,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_14",
-    "anchor": "formula-e_14",
-    "title": "$$k_3 = \\frac{2 g_n |\\rho_{mi} - \\rho_a|}{\\rho_{mi} + \\rho_a \\left(\\frac{F}{1 - F}\\right)^{1/n}} \\qquad (E.14)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$k_3 = \\frac{2 g_n |\\rho_{mi} - \\rho_a|}{\\rho_{mi} + \\rho_a \\left(\\frac{F}{1 - F}\\right)^{1/n}} \\qq",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2478,
-    "line_end": 2483,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_15",
-    "anchor": "formula-e_15",
-    "title": "$$k_4 = \\frac{2 P_{bh}}{\\rho_{mi} + \\rho_a \\left(\\frac{F}{1 - F}\\right)^{1/n}} \\qquad (E.15)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$k_4 = \\frac{2 P_{bh}}{\\rho_{mi} + \\rho_a \\left(\\frac{F}{1 - F}\\right)^{1/n}} \\qquad (E.15)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2486,
     "line_end": 2488,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -6489,6 +6487,12 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_13",
+        "formula-e_14",
+        "formula-e_15"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6502,26 +6506,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2489,
-    "line_end": 2498,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_16",
-    "anchor": "formula-e_16",
-    "title": "$$t = \\frac{V}{H_o} \\left(\\frac{(k_3 H_o + k_4)^{1-n} - (k_3 H_e + k_4)^{1-n}}{(1 - n) k_2 F k_3}\\right) \\qquad (E.16)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$t = \\frac{V}{H_o} \\left(\\frac{(k_3 H_o + k_4)^{1-n} - (k_3 H_e + k_4)^{1-n}}{(1 - n) k_2 F k_3}\\ri",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2501,
     "line_end": 2503,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -6529,6 +6513,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_16"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6542,46 +6530,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2504,
-    "line_end": 2509,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_17",
-    "anchor": "formula-e_17",
-    "title": "$$t = \\frac{V}{F k_2} \\int_{\\rho_{mf}}^{\\rho_{mi}} \\left(\\frac{2 g_n H_o (\\rho_m - \\rho_a)^{(n+1)/2} + 2 P_{bh} (\\rho_m - \\rho_a)^{1/n}}{\\rho_m + \\rho_a \\left(\\frac{F}{1 - F}\\right)^{1/n}}\\right)^{-n} d\\rho_m \\qquad (E.17)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$t = \\frac{V}{F k_2} \\int_{\\rho_{mf}}^{\\rho_{mi}} \\left(\\frac{2 g_n H_o (\\rho_m - \\rho_a)^{(n+1)/2}",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2512,
-    "line_end": 2515,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_18",
-    "anchor": "formula-e_18",
-    "title": "$$t = \\frac{V}{(1 - F) k_2} \\int_{\\rho_{mi}}^{\\rho_{mf}} \\left(\\frac{2 g_n H_o (\\rho_a - \\rho_m)^{1/n} + 2 P_{bh} (\\rho_a - \\rho_m)^{1/n}}{\\rho_m + \\rho_a \\left(\\frac{1 - F}{F}\\right)^{1/n}}\\right)^{-n} d\\rho_m \\qquad (E.18)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$t = \\frac{V}{(1 - F) k_2} \\int_{\\rho_{mi}}^{\\rho_{mf}} \\left(\\frac{2 g_n H_o (\\rho_a - \\rho_m)^{1/",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2518,
     "line_end": 2521,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -6589,6 +6537,11 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_17",
+        "formula-e_18"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6609,6 +6562,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6629,6 +6584,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6649,6 +6606,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6662,126 +6621,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2536,
-    "line_end": 2537,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_19",
-    "anchor": "formula-e_19",
-    "title": "$$t = \\frac{100}{c_1} \\int_{V_{ei}}^{V_{ef}} \\frac{1}{Q} dV_e \\qquad (E.19)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$t = \\frac{100}{c_1} \\int_{V_{ei}}^{V_{ef}} \\frac{1}{Q} dV_e \\qquad (E.19)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2540,
-    "line_end": 2543,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_20",
-    "anchor": "formula-e_20",
-    "title": "$$V_e = \\int_0^{H_o} \\frac{a c}{100} dh \\qquad (E.20)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$V_e = \\int_0^{H_o} \\frac{a c}{100} dh \\qquad (E.20)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2546,
-    "line_end": 2548,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_21",
-    "anchor": "formula-e_21",
-    "title": "$$dV_e = \\frac{a c}{100} dh \\qquad (E.21)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$dV_e = \\frac{a c}{100} dh \\qquad (E.21)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2549,
-    "line_end": 2552,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_22",
-    "anchor": "formula-e_22",
-    "title": "$$P_m = g_n |\\rho_e - \\rho_a| \\int_0^{H_o} \\frac{c}{100} dh \\qquad (E.22)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$P_m = g_n |\\rho_e - \\rho_a| \\int_0^{H_o} \\frac{c}{100} dh \\qquad (E.22)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2555,
-    "line_end": 2557,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_23",
-    "anchor": "formula-e_23",
-    "title": "$$Q = (1 - F) k_2 \\left(\\frac{2 P_m + 2 P_{bh}}{\\rho_{mi} + \\rho_a \\left(\\frac{1 - F}{F}\\right)^{1/n}}\\right) \\qquad (E.23)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$Q = (1 - F) k_2 \\left(\\frac{2 P_m + 2 P_{bh}}{\\rho_{mi} + \\rho_a \\left(\\frac{1 - F}{F}\\right)^{1/n",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2558,
-    "line_end": 2563,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_24",
-    "anchor": "formula-e_24",
-    "title": "$$t = 100 \\left(\\frac{V_{ei} - V_{ef}}{c_i Q}\\right) \\qquad (E.24)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$t = 100 \\left(\\frac{V_{ei} - V_{ef}}{c_i Q}\\right) \\qquad (E.24)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2566,
     "line_end": 2568,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -6789,6 +6628,15 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_19",
+        "formula-e_20",
+        "formula-e_21",
+        "formula-e_22",
+        "formula-e_23",
+        "formula-e_24"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6809,6 +6657,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6829,6 +6679,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6842,66 +6694,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2579,
-    "line_end": 2582,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_25",
-    "anchor": "formula-e_25",
-    "title": "$$A_e = Q_{ref} \\left(\\frac{\\rho_a}{2 P}\\right)^{1/2} = k_1 P_{ref}^{n - 0,5} \\left(\\frac{\\rho_a}{2}\\right)^{1/2} \\qquad (E.25)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$A_e = Q_{ref} \\left(\\frac{\\rho_a}{2 P}\\right)^{1/2} = k_1 P_{ref}^{n - 0,5} \\left(\\frac{\\rho_a}{2}",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2585,
-    "line_end": 2588,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_26",
-    "anchor": "formula-e_26",
-    "title": "$$A_e = 0,776 k_1 P_{ref}^{n - 0,5} \\qquad (E.26)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$A_e = 0,776 k_1 P_{ref}^{n - 0,5} \\qquad (E.26)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2591,
-    "line_end": 2594,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_27",
-    "anchor": "formula-e_27",
-    "title": "$$ELA = \\frac{A_e}{0,61} \\qquad (E.27)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$ELA = \\frac{A_e}{0,61} \\qquad (E.27)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2597,
     "line_end": 2600,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -6909,6 +6701,12 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_25",
+        "formula-e_26",
+        "formula-e_27"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6929,6 +6727,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6949,6 +6749,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6969,6 +6771,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6989,6 +6793,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7009,6 +6815,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7022,26 +6830,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2635,
-    "line_end": 2642,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_28",
-    "anchor": "formula-e_28",
-    "title": "$$F = \\frac{ELA_2}{ELA} \\qquad (E.28)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$F = \\frac{ELA_2}{ELA} \\qquad (E.28)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2645,
     "line_end": 2650,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -7049,6 +6837,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_28"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7062,26 +6854,6 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2653,
-    "line_end": 2658,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_29",
-    "anchor": "formula-e_29",
-    "title": "$$F = 0,5 \\frac{ELA + ELA_2 - ELA_3}{ELA} \\qquad (E.29)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > $$F = 0,5 \\frac{ELA + ELA_2 - ELA_3}{ELA} \\qquad (E.29)$$",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2661,
     "line_end": 2663,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -7089,6 +6861,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-e_29"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7109,6 +6885,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7129,6 +6907,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7149,6 +6929,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7169,6 +6951,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7189,6 +6973,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7209,6 +6995,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7229,6 +7017,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7249,6 +7039,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7269,6 +7061,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7289,6 +7083,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7311,6 +7107,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7324,35 +7122,18 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2752,
-    "line_end": 2753,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-1",
-    "anchor": "bang-bang-g-1",
-    "title": "Bảng G.1 - Thông tin về tính độc hại của các khí chữa cháy halocacbon",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng G.1 - Thông tin về tính độc hại của các khí chữa cháy halocacbon",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2756,
     "line_end": 2773,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-g-1",
         "bang_g_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7373,6 +7154,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7393,6 +7176,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7413,6 +7198,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7433,6 +7220,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7453,6 +7242,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7475,6 +7266,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7495,6 +7288,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7518,6 +7313,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7538,6 +7335,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7558,6 +7357,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7580,6 +7381,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7604,6 +7407,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7628,6 +7433,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7641,103 +7448,24 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2832,
-    "line_end": 2839,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_g_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-2",
-    "anchor": "bang-bang-g-2",
-    "title": "Bảng G.2 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC -125",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng G.2 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC -125",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2842,
-    "line_end": 2863,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_g_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-3",
-    "anchor": "bang-bang-g-3",
-    "title": "Bảng G.3 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-127ea",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng G.3 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-127ea",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2866,
-    "line_end": 2881,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_g_3"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-4",
-    "anchor": "bang-bang-g-4",
-    "title": "Bảng G.4 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-236 fa",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng G.4 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-236 fa",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2884,
-    "line_end": 2903,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_g_4"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-5",
-    "anchor": "bang-bang-g-5",
-    "title": "Bảng G.5 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của $CF_{3}$ I",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng G.5 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của $CF_{3}$ I",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2906,
     "line_end": 2921,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-g-2",
+        "bang-bang-g-3",
+        "bang-bang-g-4",
+        "bang-bang-g-5",
+        "bang_g_2",
+        "bang_g_3",
+        "bang_g_4",
         "bang_g_5"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7758,6 +7486,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7778,6 +7508,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7791,37 +7523,18 @@
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD",
     "line_start": 2932,
-    "line_end": 2933,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_g_6"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-6",
-    "anchor": "bang-bang-g-6",
-    "title": "Bảng G.6 - Ảnh hưởng sinh lý học của khí trơ chữa cháy",
-    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > Bảng G.6 - Ảnh hưởng sinh lý học của khí trơ chữa cháy",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2936,
     "line_end": 2945,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-g-6",
         "bang_g_6"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7842,6 +7555,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7862,6 +7577,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7882,6 +7599,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7902,6 +7621,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7922,6 +7643,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7942,6 +7665,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7962,6 +7687,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7984,6 +7711,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8004,6 +7733,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8024,6 +7755,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8044,6 +7777,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8064,6 +7799,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8084,6 +7821,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8104,6 +7843,30 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-h-4-1-1-dup2",
+    "anchor": "muc-h-4-1-1-dup2",
+    "title": "H.4.1.1  Phương pháp 2 - Môđun để xác định quy trình cho tính toán phần mềm",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > H.4.1.1  Phương pháp 2 - Môđun để xác định quy trình cho tính toán phần mềm",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3098,
+    "line_end": 3105,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8124,6 +7887,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8144,10 +7909,166 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4878"
       ]
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-1-dup2",
+    "anchor": "muc-1-dup2",
+    "title": "1  PHẠM VI ÁP DỤNG",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > 1  PHẠM VI ÁP DỤNG",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3176,
+    "line_end": 3177,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-2-dup2",
+    "anchor": "muc-2-dup2",
+    "title": "2  TÀI LIỆU VIỆN DẪN",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > 2  TÀI LIỆU VIỆN DẪN",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3180,
+    "line_end": 3181,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-3-dup2",
+    "anchor": "muc-3-dup2",
+    "title": "3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3184,
+    "line_end": 3185,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-4-dup2",
+    "anchor": "muc-4-dup2",
+    "title": "4  ỨNG DỤNG VÀ CÁC HẠN CHẾ",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > 4  ỨNG DỤNG VÀ CÁC HẠN CHẾ",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3188,
+    "line_end": 3189,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-5-dup2",
+    "anchor": "muc-5-dup2",
+    "title": "5  AN TOÀN",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > 5  AN TOÀN",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3192,
+    "line_end": 3193,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-6-dup2",
+    "anchor": "muc-6-dup2",
+    "title": "6  THIẾT KẾ HỆ THỐNG",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > 6  THIẾT KẾ HỆ THỐNG",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3196,
+    "line_end": 3197,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-7-dup2",
+    "anchor": "muc-7-dup2",
+    "title": "7  THIẾT KẾ HỆ THỐNG KHÍ CHỮA CHÁY",
+    "breadcrumb": "TCVN 7161-1:2022 > 9.4  Đào tạo > 7  THIẾT KẾ HỆ THỐNG KHÍ CHỮA CHÁY",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD",
+    "line_start": 3200,
+    "line_end": 3212,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
     },
     "cong_bao_number": "TCVN"
   },
@@ -8166,6 +8087,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8186,6 +8109,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8206,6 +8131,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8219,26 +8146,6 @@
     "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
     "jurisdiction": "CQXD",
     "line_start": 13,
-    "line_end": 18,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-b_1",
-    "anchor": "hinh-b_1",
-    "title": "![Hình B.1](../figures/images/hinh_b_1.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > Phụ lục (phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din) > ![Hình B.1](../figures/images/hinh_b_1.png)",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD",
-    "line_start": 21,
     "line_end": 33,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -8246,6 +8153,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-b_1"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8266,6 +8177,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8286,6 +8199,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8306,6 +8221,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8326,6 +8243,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8346,6 +8265,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8366,6 +8287,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8386,6 +8309,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8406,6 +8331,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8426,6 +8353,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8446,6 +8375,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8466,6 +8397,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8486,6 +8419,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8506,6 +8441,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8526,6 +8463,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8546,6 +8485,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8566,6 +8507,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8586,6 +8529,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8606,6 +8551,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8626,6 +8573,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8646,6 +8595,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8666,6 +8617,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8686,6 +8639,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8706,6 +8661,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8726,6 +8683,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8746,6 +8705,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8766,6 +8727,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8786,6 +8749,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8806,6 +8771,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8826,6 +8793,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8846,6 +8815,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8866,6 +8837,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8886,6 +8859,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8906,6 +8881,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8926,6 +8903,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8946,6 +8925,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8966,6 +8947,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8979,26 +8962,6 @@
     "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
     "jurisdiction": "CQXD",
     "line_start": 220,
-    "line_end": 225,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-b_1",
-    "anchor": "formula-b_1",
-    "title": "$$c_E = 100 \\left(1 - \\frac{c_O}{c_S}\\right) \\qquad (B.1)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > Phụ lục (phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din) > $$c_E = 100 \\left(1 - \\frac{c_O}{c_S}\\right) \\qquad (B.1)$$",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD",
-    "line_start": 228,
     "line_end": 237,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -9006,6 +8969,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-b_1"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9019,46 +8986,6 @@
     "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
     "jurisdiction": "CQXD",
     "line_start": 240,
-    "line_end": 243,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-b_2",
-    "anchor": "formula-b_2",
-    "title": "$$V_{1} = m_{1} / \\rho_{1} \\qquad (B.2)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > Phụ lục (phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din) > $$V_{1} = m_{1} / \\rho_{1} \\qquad (B.2)$$",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD",
-    "line_start": 246,
-    "line_end": 264,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-b_3",
-    "anchor": "formula-b_3",
-    "title": "$$c_E = 100 \\frac{q_{ext}}{q_{air} - q_{ext}} \\qquad (B.3)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > Phụ lục (phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din) > $$c_E = 100 \\frac{q_{ext}}{q_{air} - q_{ext}} \\qquad (B.3)$$",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD",
-    "line_start": 267,
     "line_end": 276,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -9066,6 +8993,11 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-b_2",
+        "formula-b_3"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9086,6 +9018,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9106,6 +9040,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9126,6 +9062,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9146,6 +9084,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9166,6 +9106,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9186,6 +9128,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9206,6 +9150,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9226,6 +9172,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9246,6 +9194,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9268,6 +9218,8 @@
       "annexes": [
         "phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9288,6 +9240,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9308,6 +9262,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9328,6 +9284,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9348,6 +9306,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9368,6 +9328,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9388,6 +9350,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9408,6 +9372,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9421,37 +9387,18 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 26,
-    "line_end": 47,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_c_1"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-1",
-    "anchor": "bang-bang-c-1",
-    "title": "Bảng C.1 - Các thử nghiệm được tiến hành",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > Bảng C.1 - Các thử nghiệm được tiến hành",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 49,
     "line_end": 60,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-c-1",
         "bang_c_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9472,6 +9419,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9492,6 +9441,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9512,6 +9463,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9532,6 +9485,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9552,6 +9507,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9572,6 +9529,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9585,47 +9544,7 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 188,
-    "line_end": 197,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-c_1",
-    "anchor": "formula-c_1",
-    "title": "$$Q = \\left(\\frac{C}{100 - C}\\right) \\frac{V}{v} \\qquad (C.1)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > $$Q = \\left(\\frac{C}{100 - C}\\right) \\frac{V}{v} \\qquad (C.1)$$",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 199,
-    "line_end": 202,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-c_2",
-    "anchor": "formula-c_2",
-    "title": "$$Q = \\frac{V}{v} \\ln\\left(\\frac{100}{100 - C}\\right) \\qquad (C.2)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > $$Q = \\frac{V}{v} \\ln\\left(\\frac{100}{100 - C}\\right) \\qquad (C.2)$$",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 204,
-    "line_end": 223,
+    "line_end": 229,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
@@ -9634,26 +9553,12 @@
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-c_3",
-    "anchor": "formula-c_3",
-    "title": "$$101,3/patm \\qquad (C.3)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > $$101,3/patm \\qquad (C.3)$$",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 225,
-    "line_end": 229,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-c_1",
+        "formula-c_2",
+        "formula-c_3"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9667,66 +9572,6 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 231,
-    "line_end": 244,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-c_4",
-    "anchor": "formula-c_4",
-    "title": "$$C_E = 100 \\frac{x}{1 + x} \\qquad (C.4)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > $$C_E = 100 \\frac{x}{1 + x} \\qquad (C.4)$$",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 246,
-    "line_end": 249,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-c_5",
-    "anchor": "formula-c_5",
-    "title": "$$C_E = 100 \\frac{e^x - 1}{e^x} \\qquad (C.5)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > $$C_E = 100 \\frac{e^x - 1}{e^x} \\qquad (C.5)$$",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 251,
-    "line_end": 282,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-c_6",
-    "anchor": "formula-c_6",
-    "title": "$$C_E = 100 \\left(1 - \\frac{C_0}{C_{start}}\\right) \\qquad (C.6)$$",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > $$C_E = 100 \\left(1 - \\frac{C_0}{C_{start}}\\right) \\qquad (C.6)$$",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 284,
     "line_end": 297,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -9734,6 +9579,12 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-c_4",
+        "formula-c_5",
+        "formula-c_6"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9754,6 +9605,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9774,6 +9627,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9794,6 +9649,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9807,46 +9664,6 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 308,
-    "line_end": 319,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_1",
-    "anchor": "hinh-c_1",
-    "title": "![Hình C.1](../figures/images/hinh_c_1.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.1](../figures/images/hinh_c_1.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 322,
-    "line_end": 342,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_2",
-    "anchor": "hinh-c_2",
-    "title": "![Hình C.2](../figures/images/hinh_c_2.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.2](../figures/images/hinh_c_2.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 345,
     "line_end": 365,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -9854,6 +9671,11 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_1",
+        "hinh-c_2"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9874,6 +9696,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9894,6 +9718,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9914,6 +9740,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9934,6 +9762,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9954,6 +9784,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9974,6 +9806,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -9994,6 +9828,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10007,46 +9843,6 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 420,
-    "line_end": 432,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_3",
-    "anchor": "hinh-c_3",
-    "title": "![Hình C.3](../figures/images/hinh_c_3.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.3](../figures/images/hinh_c_3.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 435,
-    "line_end": 448,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_4",
-    "anchor": "hinh-c_4",
-    "title": "![Hình C.4](../figures/images/hinh_c_4.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.4](../figures/images/hinh_c_4.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 451,
     "line_end": 459,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -10054,6 +9850,11 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_3",
+        "hinh-c_4"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10074,6 +9875,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10094,6 +9897,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10114,6 +9919,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10134,6 +9941,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10154,6 +9963,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10174,6 +9985,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10194,6 +10007,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10214,6 +10029,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10234,6 +10051,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10254,6 +10073,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10274,6 +10095,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10294,6 +10117,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10314,6 +10139,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10334,6 +10161,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10354,6 +10183,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10374,6 +10205,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10394,6 +10227,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10414,6 +10249,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10434,6 +10271,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10454,6 +10293,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10474,6 +10315,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10494,6 +10337,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10514,6 +10359,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10534,6 +10381,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10554,6 +10403,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10574,6 +10425,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10594,6 +10447,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10614,6 +10469,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10634,6 +10491,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10654,6 +10513,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10674,6 +10535,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10694,6 +10557,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10714,6 +10579,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10734,6 +10601,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10754,6 +10623,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10767,46 +10638,6 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 748,
-    "line_end": 749,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_5",
-    "anchor": "hinh-c_5",
-    "title": "![Hình C.5](../figures/images/hinh_c_5.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.5](../figures/images/hinh_c_5.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 752,
-    "line_end": 762,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_6",
-    "anchor": "hinh-c_6",
-    "title": "![Hình C.6](../figures/images/hinh_c_6.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.6](../figures/images/hinh_c_6.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 765,
     "line_end": 777,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -10814,6 +10645,11 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_5",
+        "hinh-c_6"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10834,6 +10670,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10847,26 +10685,6 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 784,
-    "line_end": 789,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_7",
-    "anchor": "hinh-c_7",
-    "title": "![Hình C.7](../figures/images/hinh_c_7.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.7](../figures/images/hinh_c_7.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 792,
     "line_end": 800,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -10874,6 +10692,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_7"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10894,6 +10716,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10914,6 +10738,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10934,6 +10760,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10954,6 +10782,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10974,6 +10804,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -10994,6 +10826,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11014,6 +10848,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11034,6 +10870,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11054,6 +10892,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11074,6 +10914,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11094,6 +10936,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11114,6 +10958,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11134,6 +10980,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11154,6 +11002,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11174,6 +11024,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11194,6 +11046,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11214,6 +11068,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11234,6 +11090,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11254,6 +11112,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11274,6 +11134,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11294,6 +11156,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11314,6 +11178,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11334,6 +11200,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11354,6 +11222,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11374,6 +11244,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11387,37 +11259,18 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 966,
-    "line_end": 977,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_c_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-2",
-    "anchor": "bang-bang-c-2",
-    "title": "Bảng C.2 - Các tính chất của vật liệu polime",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > Bảng C.2 - Các tính chất của vật liệu polime",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 979,
     "line_end": 986,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-c-2",
         "bang_c_2"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11438,6 +11291,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11451,46 +11306,6 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 997,
-    "line_end": 1006,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_8",
-    "anchor": "hinh-c_8",
-    "title": "![Hình C.8](../figures/images/hinh_c_8.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.8](../figures/images/hinh_c_8.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1009,
-    "line_end": 1033,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_9",
-    "anchor": "hinh-c_9",
-    "title": "![Hình C.9](../figures/images/hinh_c_9.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.9](../figures/images/hinh_c_9.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1036,
     "line_end": 1054,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -11498,6 +11313,11 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_8",
+        "hinh-c_9"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11511,26 +11331,6 @@
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD",
     "line_start": 1057,
-    "line_end": 1062,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_10",
-    "anchor": "hinh-c_10",
-    "title": "![Hình C.10](../figures/images/hinh_c_10.png)",
-    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > ![Hình C.10](../figures/images/hinh_c_10.png)",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1065,
     "line_end": 1079,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -11538,6 +11338,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_10"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11558,6 +11362,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11578,6 +11384,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11598,6 +11406,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11618,6 +11428,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11638,6 +11450,32 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-c-6-3-4-dup2",
+    "anchor": "muc-c-6-3-4-dup2",
+    "title": "C.6.3.4  Báo cáo kết quả thử nghiệm",
+    "breadcrumb": "TCVN 7161-1:2022 > PHỤ LỤC C (Qui định) — Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống  > C.6.3.4  Báo cáo kết quả thử nghiệm",
+    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
+    "jurisdiction": "CQXD",
+    "line_start": 1148,
+    "line_end": 1185,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [
+        "bang_c_2"
+      ],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11660,6 +11498,8 @@
       "annexes": [
         "phu_luc_d_phuong_phap_danh_gia_nong_do_tro_cua_khi_chua"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11680,6 +11520,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11700,6 +11542,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11720,6 +11564,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11740,6 +11586,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11760,6 +11608,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11780,6 +11630,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11800,6 +11652,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -11820,6 +11674,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

@@ -19,5 +19,5 @@
 > &nbsp;&nbsp;+ Vùng C (phần giữa)
 > &nbsp;&nbsp;+ Vùng D (mặt đón gió)
 > &nbsp;&nbsp;+ Vùng E (mặt hút gió)
-> \- **Bảng tra liên kết:** [F.1](#bang-bang-f-1)
+> \- **Bảng tra liên kết:** [F.1](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-1)
 

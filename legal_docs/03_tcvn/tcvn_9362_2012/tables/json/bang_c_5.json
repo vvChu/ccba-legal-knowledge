@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_c_5",
   "table_number": "C.5",
-  "table_title": "Bảng C.5 - Hệ số $k_{c}$",
+  "part_id": null,
+  "title": "Bảng C.5 - Hệ số $k_{c}$",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 6,
   "headers": [
     "H/r",
     "0,25",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "H/r": "$k_{c}$",
       "0,25": "0,26",
       "0,5": "0,43",

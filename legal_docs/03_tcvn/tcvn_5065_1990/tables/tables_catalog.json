@@ -25,10 +25,9 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-3-6"
       ]
     },
@@ -54,9 +53,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 2,
-      "pdf_page_end": 3,
+      "pdf_page_end": 4,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-3-9"
       ]
     },
@@ -82,9 +80,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 3,
-      "pdf_page_end": 7,
+      "pdf_page_end": 4,
       "referenced_by_clauses": [
-        "bang-bang-03"
+        "muc-3-9"
       ]
     }
   ]

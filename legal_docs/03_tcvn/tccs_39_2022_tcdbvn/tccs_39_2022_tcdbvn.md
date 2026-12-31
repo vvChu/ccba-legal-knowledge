@@ -6,7 +6,7 @@ description: TCCS 39 2022 TCDBVN — tccs_39_2022_tcdbvn
 tags:
 - tcvn
 - tieu_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: ''
 resource: legal_docs/03_tcvn/tccs_39_2022_tcdbvn/tccs_39_2022_tcdbvn.md
 id: tccs_39_2022_tcdbvn
 doc_id: tccs_39_2022_tcdbvn
@@ -2513,8 +2513,7 @@ có lớp móng trên bang cấp phối đá dam gia có xi mang
 An. Độ tin cậy yêu cầu 85 % do đó hệ số độ tin cậy % = 1,13.
 
 
-<a id="muc-2"></a>
-## 2  TẢI TRỌNG TRỤC TIÊU CHUẨN P; = 100 KN (DÉ TÍNH MỎI);
+**2.** TẢI TRỌNG TRỤC TIÊU CHUẨN P; = 100 KN (DÉ TÍNH MỎI);
 
 3. Số lần tác dụng quy đổi về trục xe tiêu chuẩn Ps = 100 kN tích lũy trên một làn xe trong thời hạn
 
@@ -2543,8 +2542,7 @@ ngày bằng 1300 MPa, hệ số Poisson sic = 0,20;
 Poisson pc = 0,35;
 
 
-<a id="muc-4"></a>
-## 4  NỀN DAT: Á SÉT NHẸ Ở ĐỘ AM TƯƠNG ĐỐI 0,6 CÓ EO = 45 MPA
+**4.** NỀN DAT: Á SÉT NHẸ Ở ĐỘ AM TƯƠNG ĐỐI 0,6 CÓ EO = 45 MPA
 
 B.2.3_ Kiểm toán kết cấu dự kiến theo chỉ dẫn ở Điều 8.4:
 
@@ -2573,8 +2571,7 @@ E 300 \`
 kì lý 45 98,70 MPa;
 
 
-<a id="muc-2"></a>
-## 2  TINH ĐỘ CỨNG TƯƠNG ĐỐI CHUNG CỦA CẢ KẾT CẤU RG
+**2.** TINH ĐỘ CỨNG TƯƠNG ĐỐI CHUNG CỦA CẢ KẾT CẤU RG
 
 E= E,h — _ 31000.0,26° _ sain
 
@@ -2645,7 +2642,7 @@ to =-_ 8 _ _ i 689;
 3r  3.0,947 > >
 
 
-<a id="muc-1"></a>
+<a id="muc-1-dup2"></a>
 ## 1  SHT.COST+CHT.SINT
 
 C, = I-C—)—————
@@ -2681,8 +2678,7 @@ ee) I> 1287 So?
 Ow = kt. Ơimax = 0,317x1,287 = 0,408 MPa
 
 
-<a id="muc-5"></a>
-## 5  KIÉM TOAN CAC DIÉU KIÉN GIDI HAN:
+**5.** KIÉM TOAN CAC DIÉU KIÉN GIDI HAN:
 
 Tuyến đường thiết kế thuộc cấp III nên lấy độ tin cậy = 1,13 từ do:
 

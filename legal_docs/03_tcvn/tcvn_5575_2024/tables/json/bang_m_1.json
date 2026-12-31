@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_m_1",
   "table_number": "M.1",
-  "table_title": "Bảng M.1 - Tính chất cơ học của thép các bon",
+  "part_id": null,
+  "title": "Bảng M.1 - Tính chất cơ học của thép các bon",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 184,
+  "columns_count": 8,
   "headers": [
     "Tiêu chuẩn",
     "Ký hiệu",
@@ -15,7 +21,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Tiêu chuẩn": "1",
       "Ký hiệu": "2",
       "Chiều dày tiết diện, mm — nhỏ nhất": "3",
@@ -26,7 +31,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 2,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S235JR S235J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "< 3",
@@ -37,7 +41,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 3,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S235JR S235J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 3; ≤ 16",
@@ -48,7 +51,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 4,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S235JR S235J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -59,7 +61,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 5,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S275JR S275J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "< 3",
@@ -70,7 +71,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 6,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S275JR S275J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 3; ≤ 16",
@@ -81,7 +81,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 7,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S275JR S275J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -92,7 +91,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 8,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S355JR S355J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "< 3",
@@ -103,7 +101,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 9,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S355JR S355J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 3; ≤ 16",
@@ -114,7 +111,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 10,
       "Tiêu chuẩn": "EN 10025-2:2004",
       "Ký hiệu": "S355JR S355J0",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -125,7 +121,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 11,
       "Tiêu chuẩn": "ASTM A36 / A36M-19",
       "Ký hiệu": "Grade 250",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 20",
@@ -136,7 +131,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 12,
       "Tiêu chuẩn": "ASTM A36 / A36M-19",
       "Ký hiệu": "Grade 250",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 20; ≤ 40",
@@ -147,7 +141,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 13,
       "Tiêu chuẩn": "ASTM A283 / A283M-13",
       "Ký hiệu": "Grade C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -158,7 +151,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 14,
       "Tiêu chuẩn": "ASTM A283 / A283M-13",
       "Ký hiệu": "Grade D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -169,7 +161,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 15,
       "Tiêu chuẩn": "ASTM A529 / A529M-14",
       "Ký hiệu": "Grade 345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 25",
@@ -180,7 +171,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 16,
       "Tiêu chuẩn": "ASTM A529 / A529M-14",
       "Ký hiệu": "Grade 380",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 25",
@@ -191,7 +181,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 17,
       "Tiêu chuẩn": "ASTM A573 / A573M-20",
       "Ký hiệu": "Grade 400",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 40",
@@ -202,7 +191,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 18,
       "Tiêu chuẩn": "ASTM A573 / A573M-20",
       "Ký hiệu": "Grade 450",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 40",
@@ -213,7 +201,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 19,
       "Tiêu chuẩn": "ASTM A573 / A573M-20",
       "Ký hiệu": "Grade 485",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 40",
@@ -224,7 +211,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 20,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 205, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -235,7 +221,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 21,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 205, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -246,7 +231,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 22,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 205, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -257,7 +241,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 23,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 230,SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -268,7 +251,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 24,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 230,SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -279,7 +261,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 25,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 230,SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -290,7 +271,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 26,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 275, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -301,7 +281,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 27,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 275, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -312,7 +291,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 28,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 275, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -323,7 +301,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 29,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 340,SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -334,7 +311,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 30,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 340,SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -345,7 +321,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 31,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 340,SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -356,7 +331,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 32,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 380, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -367,7 +341,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 33,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 380, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -378,7 +351,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 34,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 380, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -389,7 +361,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 35,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 250,Type 1, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -400,7 +371,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 36,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 250,Type 1, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -411,7 +381,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 37,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 250,Type 1, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -422,7 +391,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 38,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 250, Type 2, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -433,7 +401,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 39,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 250, Type 2, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -444,7 +411,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 40,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 250, Type 2, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -455,7 +421,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 41,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 310,Type 1, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -466,7 +431,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 42,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 310,Type 1, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -477,7 +441,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 43,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 310,Type 1, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -488,7 +451,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 44,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 310,Type 2, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 0,65; < 1,6",
@@ -499,7 +461,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 45,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 310,Type 2, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 1,6; < 2,5",
@@ -510,7 +471,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 46,
       "Tiêu chuẩn": "ASTM A1011 / A1011M-14",
       "Ký hiệu": "Grade 310,Type 2, SS",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2,5; < 6,0",
@@ -521,7 +481,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 47,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN400A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; < 16",
@@ -532,7 +491,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 48,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN400A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 16; ≤ 40",
@@ -543,7 +501,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 49,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN400B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; < 12",
@@ -554,7 +511,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 50,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN400B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 12; ≤ 16",
@@ -565,7 +521,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 51,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN400B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 16; ≤ 40",
@@ -576,7 +531,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 52,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN400C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; < 16",
@@ -587,7 +541,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 53,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN400C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 16; ≤ 40",
@@ -598,7 +551,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 54,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN490C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; < 16",
@@ -609,7 +561,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 55,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN490C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 16; ≤ 40",
@@ -620,7 +571,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 56,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN490B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; < 12",
@@ -631,7 +581,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 57,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN490B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 12; ≤ 16",
@@ -642,7 +591,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 58,
       "Tiêu chuẩn": "JIS G 3136:2012",
       "Ký hiệu": "SN490B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -653,7 +601,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 59,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS330",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -664,7 +611,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 60,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS330",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -675,7 +621,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 61,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS400",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -686,7 +631,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 62,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS400",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -697,7 +641,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 63,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS490",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -708,7 +651,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 64,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS490",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -719,7 +661,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 65,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS540",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -730,7 +671,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 66,
       "Tiêu chuẩn": "JIS G 3101:2015",
       "Ký hiệu": "SS540",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -741,7 +681,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 67,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM400A SM400B SM400C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 5",
@@ -752,7 +691,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 68,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM400A SM400B SM400C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 5; ≤ 16",
@@ -763,7 +701,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 69,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM400A SM400B SM400C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -774,7 +711,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 70,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM490A SM490B SM490C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 5",
@@ -785,7 +721,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 71,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM490A SM490B SM490C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 5; ≤ 16",
@@ -796,7 +731,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 72,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM490A SM490B SM490C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -807,7 +741,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 73,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM490A SM490B SM490C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -818,7 +751,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 74,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM490YA SM490YB",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 5",
@@ -829,7 +761,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 75,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM490YA SM490YB",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 5; ≤ 16",
@@ -840,7 +771,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 76,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM490YA SM490YB",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -851,7 +781,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 77,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM520B SM520C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 5",
@@ -862,7 +791,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 78,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM520B SM520C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 5; ≤ 16",
@@ -873,7 +801,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 79,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM520B SM520C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -884,7 +811,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 80,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM570",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -895,7 +821,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 81,
       "Tiêu chuẩn": "JIS G 3106:2008",
       "Ký hiệu": "SM570",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -906,7 +831,6 @@
       "col_8": ""
     },
     {
-      "_row_id": 82,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS235",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -917,7 +841,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 83,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS235",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -928,7 +851,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 84,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS235",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -939,7 +861,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 85,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS275",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -950,7 +871,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 86,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS275",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -961,7 +881,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 87,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS275",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -972,7 +891,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 88,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS315",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -983,7 +901,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 89,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS315",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -994,7 +911,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 90,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS315",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1005,7 +921,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 91,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS410",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1016,7 +931,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 92,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS410",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1027,7 +941,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 93,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS410",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40",
@@ -1038,7 +951,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 94,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS450",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1049,7 +961,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 95,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS450",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1060,7 +971,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 96,
       "Tiêu chuẩn": "KS D 3503:2016",
       "Ký hiệu": "SS450",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40",
@@ -1071,7 +981,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 97,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM275A SM275B SM275C SM275D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1082,7 +991,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 98,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM275A SM275B SM275C SM275D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1093,7 +1001,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 99,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM275A SM275B SM275C SM275D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 75",
@@ -1104,7 +1011,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 100,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM355A SM355B SM355C SM355D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1115,7 +1021,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 101,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM355A SM355B SM355C SM355D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1126,7 +1031,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 102,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM355A SM355B SM355C SM355D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 75",
@@ -1137,7 +1041,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 103,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM420A SM420B SM420C SM420D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1148,7 +1051,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 104,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM420A SM420B SM420C SM420D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1159,7 +1061,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 105,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM420A SM420B SM420C SM420D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 75",
@@ -1170,7 +1071,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 106,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM460B SM460C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1181,7 +1081,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 107,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM460B SM460C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1192,7 +1091,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 108,
       "Tiêu chuẩn": "KS D 3515:2014",
       "Ký hiệu": "SM460B SM460C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 75",
@@ -1203,7 +1101,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 109,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN275A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; ≤ 40",
@@ -1214,7 +1111,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 110,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN275A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1225,7 +1121,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 111,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN275B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; ≤ 40",
@@ -1236,7 +1131,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 112,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN275B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1247,7 +1141,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 113,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN275C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; ≤ 40",
@@ -1258,7 +1151,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 114,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN275C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1269,7 +1161,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 115,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN355B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; ≤ 40",
@@ -1280,7 +1171,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 116,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN355B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1291,7 +1181,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 117,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN355C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; ≤ 40",
@@ -1302,7 +1191,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 118,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN355C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1313,7 +1201,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 119,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN460B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; ≤ 40",
@@ -1324,7 +1211,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 120,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN460B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1335,7 +1221,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 121,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN460C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 6; ≤ 40",
@@ -1346,7 +1231,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 122,
       "Tiêu chuẩn": "KS D 3861:2018",
       "Ký hiệu": "SN460C",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 100",
@@ -1357,7 +1241,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 123,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q195",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1368,7 +1251,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 124,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q195",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1379,7 +1261,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 125,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q215A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1390,7 +1271,6 @@
       "col_8": "HR hoặc CtR"
     },
     {
-      "_row_id": 126,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q215A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1401,7 +1281,6 @@
       "col_8": "HR hoặc CtR"
     },
     {
-      "_row_id": 127,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q215B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1412,7 +1291,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 128,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q215B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1423,7 +1301,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 129,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q235A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1434,7 +1311,6 @@
       "col_8": "HR hoặc CtR"
     },
     {
-      "_row_id": 130,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q235A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1445,7 +1321,6 @@
       "col_8": "HR hoặc CtR"
     },
     {
-      "_row_id": 131,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q235B, Q235C, Q235D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1456,7 +1331,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 132,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q235B, Q235C, Q235D",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1467,7 +1341,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 133,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q255A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1478,7 +1351,6 @@
       "col_8": "HR hoặc CtR"
     },
     {
-      "_row_id": 134,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q255A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1489,7 +1361,6 @@
       "col_8": "HR hoặc CtR"
     },
     {
-      "_row_id": 135,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q255B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1500,7 +1371,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 136,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q255B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1511,7 +1381,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 137,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q275",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 16",
@@ -1522,7 +1391,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 138,
       "Tiêu chuẩn": "GB 700-2006",
       "Ký hiệu": "Q275",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
@@ -1533,7 +1401,6 @@
       "col_8": "HR, CtR hoặc N"
     },
     {
-      "_row_id": 139,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "08F",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1544,7 +1411,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 140,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "08",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1555,7 +1421,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 141,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "10F",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1566,7 +1431,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 142,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "10",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1577,7 +1441,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 143,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "15F",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1588,7 +1451,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 144,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "15",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1599,7 +1461,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 145,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "20F",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1610,7 +1471,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 146,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "20",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1621,7 +1481,6 @@
       "col_8": "N, A, Thoặc HR"
     },
     {
-      "_row_id": 147,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "20Mn",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1632,7 +1491,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 148,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "25",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1643,7 +1501,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 149,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "25Mn",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1654,7 +1511,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 150,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "30",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1665,7 +1521,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 151,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "30Mn",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1676,7 +1531,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 152,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "35",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1687,7 +1541,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 153,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "40",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1698,7 +1551,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 154,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "40Mn",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1709,7 +1561,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 155,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "45",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1720,7 +1571,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 156,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "50",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1731,7 +1581,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 157,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "50Mn",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1742,7 +1591,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 158,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "55",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1753,7 +1601,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 159,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "60",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1764,7 +1611,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 160,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "60Mn",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1775,7 +1621,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 161,
       "Tiêu chuẩn": "GB 711-88",
       "Ký hiệu": "65",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≤ 60",
@@ -1786,7 +1631,6 @@
       "col_8": "N, A, T hoặc HR"
     },
     {
-      "_row_id": 162,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q195",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1797,7 +1641,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 163,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q215A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1808,7 +1651,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 164,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q215B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1819,7 +1661,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 165,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q235A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1830,7 +1671,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 166,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q235B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1841,7 +1681,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 167,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q255A",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1852,7 +1691,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 168,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q255B",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1863,7 +1701,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 169,
       "Tiêu chuẩn": "GB/T 3524-92",
       "Ký hiệu": "Q275",
       "Chiều dày tiết diện, mm — nhỏ nhất": "-",
@@ -1874,7 +1711,6 @@
       "col_8": "HR"
     },
     {
-      "_row_id": 170,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "250",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 12; ≤ 20",
@@ -1885,7 +1721,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 171,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "250",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 20; ≤ 32",
@@ -1896,7 +1731,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 172,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "250",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 32; ≤ 50",
@@ -1907,7 +1741,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 173,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "300",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 12; ≤ 20",
@@ -1918,7 +1751,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 174,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "300",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 20; ≤ 32",
@@ -1929,7 +1761,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 175,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "300",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 32; ≤ 50",
@@ -1940,7 +1771,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 176,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "350",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 12; ≤ 20",
@@ -1951,7 +1781,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 177,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "350",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 20; ≤ 32",
@@ -1962,7 +1791,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 178,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "350",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 32; ≤ 50",
@@ -1973,7 +1801,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 179,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "400",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 12; ≤ 20",
@@ -1984,7 +1811,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 180,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "400",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 20; ≤ 32",
@@ -1995,7 +1821,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 181,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "400",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 32; ≤ 50",
@@ -2006,7 +1831,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 182,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "450",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 12; ≤ 20",
@@ -2017,7 +1841,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 183,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "450",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 20; ≤ 32",
@@ -2028,7 +1851,6 @@
       "col_8": "-"
     },
     {
-      "_row_id": 184,
       "Tiêu chuẩn": "AS/NZS 3678:2016",
       "Ký hiệu": "450",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 32; ≤ 50",
@@ -2040,6 +1862,6 @@
     }
   ],
   "footnotes": [
-    "Các ký hiệu trong cột (7):\nA - annealed; AR - as rolled; CtR - control rolled; HR - hot rolled; N - normalized; QHT - quench-hardened and tempered; SR - stress relieved; T - tempered; TMCP - thermo-mechanical control processed."
+    "Các ký hiệu trong cột (7): A - annealed; AR - as rolled; CtR - control rolled; HR - hot rolled; N - normalized; QHT - quench-hardened and tempered; SR - stress relieved; T - tempered; TMCP - thermo-mechanical control processed."
   ]
 }

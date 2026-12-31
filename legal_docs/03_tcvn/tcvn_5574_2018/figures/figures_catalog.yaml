@@ -1,5 +1,9 @@
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_5574_2018
 standard: TCVN 5574 2018
 total_figures: 40
+total_supporting_media: 7
 figures:
 - figure_id: FIG_1
   tag: '1'
@@ -8,6 +12,9 @@ figures:
   anchor: hinh-1
   image_relpath: figures/images/hinh_1.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 23
+  pdf_page_end: 23
 - figure_id: FIG_2
   tag: '2'
   title: Các biểu đồ biến dạng của cốt thép khi kéo
@@ -15,6 +22,9 @@ figures:
   anchor: hinh-2
   image_relpath: figures/images/hinh_2.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 29
+  pdf_page_end: 29
 - figure_id: FIG_3
   tag: '3'
   title: Sơ đồ nội lực và biểu đồ ứng suất (tại trạng thái giới hạn) trong tiết diện
@@ -28,6 +38,9 @@ figures:
   - word/media/image17.png
   source_rids:
   - rId24
+  role: standalone_figure
+  pdf_page_start: 31
+  pdf_page_end: 31
 - figure_id: FIG_4
   tag: '4'
   title: Sơ đồ nội lực và biểu đồ ứng suất (tại trạng thái giới hạn) trong tiết diện
@@ -41,6 +54,9 @@ figures:
   - word/media/image18.png
   source_rids:
   - rId25
+  role: standalone_figure
+  pdf_page_start: 32
+  pdf_page_end: 32
 - figure_id: FIG_5
   tag: '5'
   title: Sơ đồ nội lực và biểu đồ ứng suất trong tiết diện thẳng góc với trục dọc
@@ -53,6 +69,9 @@ figures:
   - word/media/image29.png
   source_rids:
   - rId39
+  role: standalone_figure
+  pdf_page_start: 35
+  pdf_page_end: 35
 - figure_id: FIG_6
   tag: '6'
   title: Vị trí biên vùng chịu nén trên tiết diện của cấu kiện bê tông cốt thép chịu
@@ -65,6 +84,9 @@ figures:
   - word/media/image34.png
   source_rids:
   - rId47
+  role: standalone_figure
+  pdf_page_start: 36
+  pdf_page_end: 36
 - figure_id: FIG_7
   tag: '7'
   title: Sơ đồ nội lực và biểu đồ ứng suất trong tiết diện thẳng góc với trục dọc
@@ -79,6 +101,9 @@ figures:
   source_rids:
   - rId66
   - rId67
+  role: standalone_figure
+  pdf_page_start: 37
+  pdf_page_end: 37
 - figure_id: FIG_8
   tag: '8'
   title: Sơ đồ nội lực và biểu đồ ứng suất trên tiết diện thẳng góc với trục dọc cấu
@@ -93,6 +118,9 @@ figures:
   source_rids:
   - rId86
   - rId87
+  role: standalone_figure
+  pdf_page_start: 40
+  pdf_page_end: 40
 - figure_id: FIG_9
   tag: '9'
   title: Sơ đồ tính toán tiết diện thẳng góc của cấu kiện bê tông cốt thép
@@ -104,6 +132,9 @@ figures:
   - word/media/image56.png
   source_rids:
   - rId88
+  role: standalone_figure
+  pdf_page_start: 41
+  pdf_page_end: 41
 - figure_id: FIG_10
   tag: '10'
   title: Sơ đồ nội lực khi tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng
@@ -116,6 +147,9 @@ figures:
   - word/media/image67.png
   source_rids:
   - rId99
+  role: standalone_figure
+  pdf_page_start: 45
+  pdf_page_end: 45
 - figure_id: FIG_11
   tag: '11'
   title: Sơ đồ nội lực khi tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng
@@ -128,6 +162,9 @@ figures:
   - word/media/image76.png
   source_rids:
   - rId114
+  role: standalone_figure
+  pdf_page_start: 47
+  pdf_page_end: 47
 - figure_id: FIG_12
   tag: '12'
   title: Sơ đồ nội lực trong tiết diện không gian khi tính toán chịu mô men xoắn
@@ -139,6 +176,9 @@ figures:
   - word/media/image78.png
   source_rids:
   - rId117
+  role: standalone_figure
+  pdf_page_start: 49
+  pdf_page_end: 49
 - figure_id: FIG_13
   tag: '13'
   title: Sơ đồ tính toán cấu kiện chịu nén cục bộ khi có tải trọng cục bộ tác dụng
@@ -150,6 +190,9 @@ figures:
   - word/media/image92.png
   source_rids:
   - rId137
+  role: standalone_figure
+  pdf_page_start: 53
+  pdf_page_end: 53
 - figure_id: FIG_14
   tag: '14'
   title: Mô hình quy ước để tính toán chọc thủng
@@ -161,6 +204,9 @@ figures:
   - word/media/image97.png
   source_rids:
   - rId142
+  role: standalone_figure
+  pdf_page_start: 54
+  pdf_page_end: 54
 - figure_id: FIG_15
   tag: '15'
   title: Sơ đồ đường bao tính toán của tiết diện ngang khi chọc thủng
@@ -174,6 +220,9 @@ figures:
   source_rids:
   - rId143
   - rId144
+  role: standalone_figure
+  pdf_page_start: 55
+  pdf_page_end: 55
 - figure_id: FIG_16
   tag: '16'
   title: Sơ đồ đường bao tính toán khi có lỗ mở trong bản
@@ -185,6 +234,9 @@ figures:
   - word/media/image100.png
   source_rids:
   - rId145
+  role: standalone_figure
+  pdf_page_start: 56
+  pdf_page_end: 56
 - figure_id: FIG_17
   tag: '17'
   title: Sơ đồ tính toán chọc thủng của cấu kiện không có cốt thép ngang
@@ -196,6 +248,9 @@ figures:
   - word/media/image101.png
   source_rids:
   - rId146
+  role: standalone_figure
+  pdf_page_start: 58
+  pdf_page_end: 58
 - figure_id: FIG_18
   tag: '18'
   title: Sơ đồ tính toán chọc thủng của bản bê tông cốt thép có cốt thép ngang đặt
@@ -208,6 +263,9 @@ figures:
   - word/media/image103.png
   source_rids:
   - rId149
+  role: standalone_figure
+  pdf_page_start: 59
+  pdf_page_end: 59
 - figure_id: FIG_19
   tag: '19'
   title: Sơ đồ nội lực tác dụng lên phần tử phẳng được tách ra với chiều rộng đơn
@@ -220,6 +278,9 @@ figures:
   - word/media/image112.png
   source_rids:
   - rId158
+  role: standalone_figure
+  pdf_page_start: 62
+  pdf_page_end: 62
 - figure_id: FIG_20
   tag: '20'
   title: Sơ đồ nội lực tác dụng trong các lớp bê tông và cốt thép của phần tử phẳng
@@ -232,6 +293,9 @@ figures:
   - word/media/image113.png
   source_rids:
   - rId159
+  role: standalone_figure
+  pdf_page_start: 62
+  pdf_page_end: 62
 - figure_id: FIG_21
   tag: '21'
   title: Sơ đồ nội lực tác dụng lên phần tử phẳng được tách ra của tường có chiều
@@ -244,6 +308,9 @@ figures:
   - word/media/image116.png
   source_rids:
   - rId162
+  role: standalone_figure
+  pdf_page_start: 63
+  pdf_page_end: 63
 - figure_id: FIG_22
   tag: '22'
   title: Sơ đồ trạng thái ứng suất - biến dạng của tiết diện cấu kiện khi kiểm tra
@@ -256,6 +323,9 @@ figures:
   - word/media/image119.png
   source_rids:
   - rId165
+  role: standalone_figure
+  pdf_page_start: 67
+  pdf_page_end: 67
 - figure_id: FIG_23
   tag: '23'
   title: Sơ đồ trạng thái ứng suất - biến dạng của cấu kiện có vết nứt
@@ -267,6 +337,9 @@ figures:
   - word/media/image128.png
   source_rids:
   - rId176
+  role: standalone_figure
+  pdf_page_start: 69
+  pdf_page_end: 69
 - figure_id: FIG_24
   tag: '24'
   title: Tiết diện ngang quy đổi và sơ đồ trạng thái ứng suất - biến dạng của cấu
@@ -279,6 +352,9 @@ figures:
   - word/media/image158.png
   source_rids:
   - rId216
+  role: standalone_figure
+  pdf_page_start: 75
+  pdf_page_end: 75
 - figure_id: FIG_25
   tag: '25'
   title: Sơ đồ nội lực và biểu đồ ứng suất trong tiết diện thẳng góc với trục dọc
@@ -291,6 +367,9 @@ figures:
   - word/media/image207.png
   source_rids:
   - rId279
+  role: standalone_figure
+  pdf_page_start: 83
+  pdf_page_end: 83
 - figure_id: FIG_26
   tag: '26'
   title: Sơ đồ tính toán tiết diện thẳng góc của cấu kiện bê tông cốt thép ứng suất
@@ -303,6 +382,9 @@ figures:
   - word/media/image218.png
   source_rids:
   - rId291
+  role: standalone_figure
+  pdf_page_start: 85
+  pdf_page_end: 85
 - figure_id: FIG_27
   tag: '27'
   title: Tiết diện ngang quy đổi và sơ đồ trạng thái ứng suất - biến dạng khi tính
@@ -315,6 +397,9 @@ figures:
   - word/media/image226.png
   source_rids:
   - rId302
+  role: standalone_figure
+  pdf_page_start: 88
+  pdf_page_end: 88
 - figure_id: FIG_28
   tag: '28'
   title: Neo bằng các thanh uốn chữ U
@@ -326,6 +411,9 @@ figures:
   - word/media/image238.png
   source_rids:
   - rId316
+  role: standalone_figure
+  pdf_page_start: 96
+  pdf_page_end: 96
 - figure_id: FIG_29
   tag: '29'
   title: Các nút giao dầm với cột
@@ -337,6 +425,9 @@ figures:
   - word/media/image239.png
   source_rids:
   - rId317
+  role: standalone_figure
+  pdf_page_start: 98
+  pdf_page_end: 98
 - figure_id: FIG_30
   tag: '30'
   title: Bố trí cốt thép gối tựa trong vùng hai dầm giao nhau
@@ -348,6 +439,9 @@ figures:
   - word/media/image240.png
   source_rids:
   - rId318
+  role: standalone_figure
+  pdf_page_start: 98
+  pdf_page_end: 98
 - figure_id: FIG_B_1
   tag: B.1
   title: Các biểu đồ biến dạng (dạng đường cong) của bê tông
@@ -359,6 +453,9 @@ figures:
   - word/media/image248.png
   source_rids:
   - rId329
+  role: standalone_figure
+  pdf_page_start: 102
+  pdf_page_end: 102
 - figure_id: FIG_D_1
   tag: D.1
   title: Sơ đồ nội lực tác dụng lên chi tiết đặt sẵn
@@ -370,6 +467,9 @@ figures:
   - word/media/image259.png
   source_rids:
   - rId342
+  role: standalone_figure
+  pdf_page_start: 108
+  pdf_page_end: 108
 - figure_id: FIG_F_1
   tag: F.1
   title: Sơ đồ tính toán tiết diện vành khuyên của cấu kiện chịu nén
@@ -381,6 +481,9 @@ figures:
   - word/media/image275.png
   source_rids:
   - rId364
+  role: standalone_figure
+  pdf_page_start: 112
+  pdf_page_end: 112
 - figure_id: FIG_G_1
   tag: G.1
   title: Sơ đồ tính toán chốt bê tông truyền lực trượt từ cấu kiện lắp ghép sang bê
@@ -393,6 +496,9 @@ figures:
   - word/media/image281.png
   source_rids:
   - rId370
+  role: standalone_figure
+  pdf_page_start: 113
+  pdf_page_end: 113
 - figure_id: FIG_H_1
   tag: H.1
   title: Sơ đồ tính toán công xôn ngắn chịu tác dụng của lực cắt
@@ -404,6 +510,9 @@ figures:
   - word/media/image286.png
   source_rids:
   - rId378
+  role: standalone_figure
+  pdf_page_start: 114
+  pdf_page_end: 114
 - figure_id: FIG_M_1
   tag: M.1
   title: Sơ đồ xác định các giá trị L (L1, L2, L3) khi có tường ngăn nằm giữa các
@@ -416,6 +525,9 @@ figures:
   - word/media/image315.png
   source_rids:
   - rId426
+  role: standalone_figure
+  pdf_page_start: 122
+  pdf_page_end: 122
 - figure_id: FIG_F_2
   tag: F.2
   title: Sơ đồ tính toán tiết diện tròn của cấu kiện chịu nén lệch tâm
@@ -427,6 +539,9 @@ figures:
   - word/media/image279.png
   source_rids:
   - rId368
+  role: standalone_figure
+  pdf_page_start: 113
+  pdf_page_end: 113
 - figure_id: FIG_H_2
   tag: H.2
   title: Sơ đồ tính toán công xôn ngắn khi dầm lắp ghép chạy dọc chiều dài vươn công
@@ -439,6 +554,9 @@ figures:
   - word/media/image287.png
   source_rids:
   - rId379
+  role: standalone_figure
+  pdf_page_start: 115
+  pdf_page_end: 115
 - figure_id: FIG_M_2
   tag: M.2
   title: Sơ đồ tính độ võng của kết cấu vì kèo khi có đường ray của cần trục treo
@@ -450,6 +568,9 @@ figures:
   - word/media/image316.png
   source_rids:
   - rId427
+  role: standalone_figure
+  pdf_page_start: 122
+  pdf_page_end: 122
 - figure_id: FIG_M_3
   tag: M.3
   title: Sơ đồ độ lệch của mảng tường thuộc phạm vi các tầng, tiếp giáp với vách cứng
@@ -462,3 +583,90 @@ figures:
   - word/media/image317.png
   source_rids:
   - rId428
+  role: standalone_figure
+  pdf_page_start: 123
+  pdf_page_end: 123
+- figure_id: MEDIA_tbl_l_1_39e7e1bd53
+  tag: tbl_l_1_39e7e1bd53
+  slug: tbl_l_1_39e7e1bd53
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_39e7e1bd53)
+  image_relpath: figures/images/tbl_l_1_39e7e1bd53.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_l_1_81ca797fe1
+  tag: tbl_l_1_81ca797fe1
+  slug: tbl_l_1_81ca797fe1
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_81ca797fe1)
+  image_relpath: figures/images/tbl_l_1_81ca797fe1.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_l_1_9bbda79e87
+  tag: tbl_l_1_9bbda79e87
+  slug: tbl_l_1_9bbda79e87
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_9bbda79e87)
+  image_relpath: figures/images/tbl_l_1_9bbda79e87.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_l_1_b073b263e3
+  tag: tbl_l_1_b073b263e3
+  slug: tbl_l_1_b073b263e3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_b073b263e3)
+  image_relpath: figures/images/tbl_l_1_b073b263e3.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_l_1_ba20b997a3
+  tag: tbl_l_1_ba20b997a3
+  slug: tbl_l_1_ba20b997a3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_ba20b997a3)
+  image_relpath: figures/images/tbl_l_1_ba20b997a3.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 120
+  pdf_page_end: 120
+- figure_id: MEDIA_tbl_l_1_d7a5c78933
+  tag: tbl_l_1_d7a5c78933
+  slug: tbl_l_1_d7a5c78933
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_d7a5c78933)
+  image_relpath: figures/images/tbl_l_1_d7a5c78933.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_l_1_da8aa9eb42
+  tag: tbl_l_1_da8aa9eb42
+  slug: tbl_l_1_da8aa9eb42
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_da8aa9eb42)
+  image_relpath: figures/images/tbl_l_1_da8aa9eb42.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md
+  pdf_page_start: 119
+  pdf_page_end: 119

@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./tcvn_9381_2012.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `147` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `147` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `145` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `145` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `4` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `4` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
@@ -36,7 +36,7 @@
 - [5.2  Đánh giá mức độ nguy hiểm của cấu kiện](./tcvn_9381_2012.md#muc-5-2) `[L228–L229]`
 - [5.2.1  Nguyên tắc chung](./tcvn_9381_2012.md#muc-5-2-1) `[L232–L233]`
 - [5.2.1.1  Cấu kiện nguy hiểm là những cấu kiện mà khả năng chịu lực, vết nứt và biến dạng không đáp ứng đư…](./tcvn_9381_2012.md#muc-5-2-1-1) `[L236–L237]`
-- *(… và 62 điều/mục khác trong `clauses.json`)*
+- *(… và 53 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 

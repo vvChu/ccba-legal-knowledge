@@ -22,13 +22,22 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 3,
-      "pdf_page_end": 4,
+      "footnotes_count": 9,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: - 3 %. &nbsp;&nbsp;\\- $^{b}$ Nhúng nóng hoặc phủ điện, chiều dày lớp phủ tối thiểu là 1 micron. &nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns. &nbsp;&nbsp;\\- $^{d}$ Chromium 16 %, Nickel 8 %; Carbon 0,07 %. &nbsp;&nbsp;\\- $^{e}$ 50 $mm^{2}$ (đường kính 8 mm) có thể giảm xuống 28 $mm^{2}$ (đường kính 6 mm) trong một số trường hợp không yêu cầu sức bền cơ học cao. Trong trường hợp đó cần lưu ý giảm khoảng cách giữa các điểm cố định. &nbsp;&nbsp;\\- $^{f}$ Chỉ áp dụng cho kim thu sét. Trường hợp ứng suất phát sinh do tải trọng như gió gây ra không lớn thì có thể sử dụng kim thu sét dài tối đa tới 1m đường kính 10 mm &nbsp;&nbsp;\\- $^{g}$ Chỉ áp dụng cho thanh cắm xuống đất. &nbsp;&nbsp;\\- $^{h}$ Nếu phải quan tâm đặc biệt tới vấn đề cơ và nhiệt thì các giá trị trên cần tăng lên 78 $mm^{2}$ (đường kính 10 mm) đối với dây tròn đặc và 75 $mm^{2}$ (dày tối thiểu 3 mm) đối với thanh dẹt đặc.",
+        "&nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: - 3 %.",
+        "&nbsp;&nbsp;\\- $^{b}$ Nhúng nóng hoặc phủ điện, chiều dày lớp phủ tối thiểu là 1 micron.",
+        "&nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns.",
+        "&nbsp;&nbsp;\\- $^{d}$ Chromium 16 %, Nickel 8 %; Carbon 0,07 %.",
+        "&nbsp;&nbsp;\\- $^{e}$ 50 $mm^{2}$ (đường kính 8 mm) có thể giảm xuống 28 $mm^{2}$ (đường kính 6 mm) trong một số trường hợp không yêu cầu sức bền cơ học cao. Trong trường hợp đó cần lưu ý giảm khoảng cách giữa các điểm cố định.",
+        "&nbsp;&nbsp;\\- $^{f}$ Chỉ áp dụng cho kim thu sét. Trường hợp ứng suất phát sinh do tải trọng như gió gây ra không lớn thì có thể sử dụng kim thu sét dài tối đa tới 1m đường kính 10 mm",
+        "&nbsp;&nbsp;\\- $^{g}$ Chỉ áp dụng cho thanh cắm xuống đất.",
+        "&nbsp;&nbsp;\\- $^{h}$ Nếu phải quan tâm đặc biệt tới vấn đề cơ và nhiệt thì các giá trị trên cần tăng lên 78 $mm^{2}$ (đường kính 10 mm) đối với dây tròn đặc và 75 $mm^{2}$ (dày tối thiểu 3 mm) đối với thanh dẹt đặc."
+      ],
+      "pdf_page_start": 40,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "formula-3"
+        "muc-16-1"
       ]
     },
     {
@@ -51,13 +60,21 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 4,
-      "pdf_page_end": 5,
+      "footnotes_count": 8,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: -3 %. &nbsp;&nbsp;\\- $^{b}$ Có thể phủ bằng thiếc. &nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns đối với vật liệu tròn và 70 microns đối với vật liệu dẹt. &nbsp;&nbsp;\\- $^{d}$ Chân ống cần được tiện trước khi mạ kẽm. &nbsp;&nbsp;\\- $^{e}$ Đồng cần được liên kết với lõi thép. &nbsp;&nbsp;\\- $^{f}$ Chỉ cho phép khi hoàn toàn chôn trong Bê tông. &nbsp;&nbsp;\\- $^{g}$ Chỉ cho phép khi được liên kết tốt tại các điểm cách nhau không quá 5m với cốt thép ở những bộ phận móng có tiếp xúc với đất.",
+        "&nbsp;&nbsp;\\- $^{a}$ Sai số cho phép: -3 %.",
+        "&nbsp;&nbsp;\\- $^{b}$ Có thể phủ bằng thiếc.",
+        "&nbsp;&nbsp;\\- $^{c}$ Lớp phủ phải nhẵn, liên tục và không có vết sần với chiều dày danh định là 50 microns đối với vật liệu tròn và 70 microns đối với vật liệu dẹt.",
+        "&nbsp;&nbsp;\\- $^{d}$ Chân ống cần được tiện trước khi mạ kẽm.",
+        "&nbsp;&nbsp;\\- $^{e}$ Đồng cần được liên kết với lõi thép.",
+        "&nbsp;&nbsp;\\- $^{f}$ Chỉ cho phép khi hoàn toàn chôn trong Bê tông.",
+        "&nbsp;&nbsp;\\- $^{g}$ Chỉ cho phép khi được liên kết tốt tại các điểm cách nhau không quá 5m với cốt thép ở những bộ phận móng có tiếp xúc với đất."
+      ],
+      "pdf_page_start": 53,
+      "pdf_page_end": 53,
       "referenced_by_clauses": [
-        "bang-bang-02",
-        "formula-3"
+        "muc-16-1"
       ]
     },
     {
@@ -76,13 +93,14 @@
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 5,
-      "pdf_page_end": 6,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Các số liệu trong bảng này là hợp lý khi mái nhà là một phần của hệ thống chống sét. Tuy nhiên vẫn có nguy cơ tấm kim loại bị đánh thủng đối với các cú sét đánh thẳng."
+      ],
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
-        "bang-bang-03",
-        "formula-3"
+        "muc-16-1"
       ]
     },
     {
@@ -104,12 +122,10 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 6,
-      "pdf_page_end": 9,
+      "pdf_page_start": 44,
+      "pdf_page_end": 44,
       "referenced_by_clauses": [
-        "bang-bang-03",
-        "bang-bang-04",
-        "hinh-28"
+        "muc-16-1"
       ]
     },
     {
@@ -130,11 +146,10 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 9,
-      "pdf_page_end": 9,
+      "pdf_page_start": 44,
+      "pdf_page_end": 44,
       "referenced_by_clauses": [
-        "bang-bang-04",
-        "bang-bang-05"
+        "muc-16-1"
       ]
     },
     {
@@ -153,12 +168,14 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 9,
-      "pdf_page_end": 10,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: x) Các kết cấu có bộ phận kim loại trên nóc mái và có tính dẫn điện liên tục xuống đất thì không cần theo bảng này"
+      ],
+      "pdf_page_start": 60,
+      "pdf_page_end": 60,
       "referenced_by_clauses": [
-        "bang-bang-06"
+        "muc-16-1"
       ]
     },
     {
@@ -177,13 +194,14 @@
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 10,
-      "pdf_page_end": 10,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: x) Dễ bị hủy hoại do cháy hoặc hậu quả của hỏa hoạn"
+      ],
+      "pdf_page_start": 51,
+      "pdf_page_end": 51,
       "referenced_by_clauses": [
-        "bang-bang-04",
-        "bang-bang-07"
+        "muc-16-1"
       ]
     },
     {
@@ -204,11 +222,11 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 10,
-      "pdf_page_end": 10,
+      "pdf_page_start": 62,
+      "pdf_page_end": 63,
       "referenced_by_clauses": [
-        "bang-bang-08",
-        "bang-bang-c-5"
+        "muc-16-1",
+        "phu-luc-c"
       ]
     },
     {
@@ -229,12 +247,11 @@
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 10,
-      "pdf_page_end": 52,
+      "pdf_page_start": 63,
+      "pdf_page_end": 63,
       "referenced_by_clauses": [
-        "bang-bang-04",
-        "bang-bang-09",
-        "bang-bang-c-4"
+        "muc-16-1",
+        "phu-luc-c"
       ]
     },
     {
@@ -253,13 +270,15 @@
       ],
       "csv_path": "tables/csv/bang_a_1.csv",
       "json_path": "tables/json/bang_a_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Bảng này không áp dụng cho các trụ đỡ là các bộ phận của công trình, các trụ đỡ kiểu đó có thể có các yêu cầu đặc biệt.",
+        "CHÚ THÍCH 2: Cần khảo sát các điều kiện môi trường và khoảng cách thực tế giữa các trụ đỡ có thể khác so với những kích thước nêu trên."
+      ],
       "pdf_page_start": 52,
-      "pdf_page_end": 54,
+      "pdf_page_end": 52,
       "referenced_by_clauses": [
-        "bang-bang-a-1",
-        "formula-a_2"
+        "phu-luc-a"
       ]
     },
     {
@@ -270,18 +289,20 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng B - 1 chỉ ra rằng trọng lượng của cọc 1,2 m, đường kính 25 mm thì nặng hơn cọc 1,2 m đường kính 13 mm tới 4 lần.",
       "title_source": "caption",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 1,
       "headers": [
-        "Các vùng gạch chéo và cột nhô cao cần được đánh giá xem có cần bộ phận thu sét hay không. Trong nhiều trường hợp dây xuống đã đảm bảo thu sét trên các cạnh công trình."
+        "Cột 1"
       ],
       "csv_path": "tables/csv/bang_b.csv",
       "json_path": "tables/json/bang_b.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 54,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "phu-luc-b"
+      ]
     },
     {
       "table_id": "bang_b_1",
@@ -302,9 +323,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 54,
-      "pdf_page_end": 62,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
-        "bang-bang-b-1",
         "phu-luc-b"
       ]
     },
@@ -324,14 +344,15 @@
       ],
       "csv_path": "tables/csv/bang_c_1.csv",
       "json_path": "tables/json/bang_c_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: D là khoảng cách lựa chọn (m) xem C.4.2.3. Việc sử dụng h thay cho D như giải thích ở C.4.2.3 không áp dụng.",
+        "CHÚ THÍCH 2: L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán."
+      ],
       "pdf_page_start": 62,
-      "pdf_page_end": 79,
+      "pdf_page_end": 62,
       "referenced_by_clauses": [
-        "bang-bang-c-1",
-        "bang-bang-c-7",
-        "hinh-c_4"
+        "phu-luc-c"
       ]
     },
     {
@@ -354,9 +375,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 79,
-      "pdf_page_end": 80,
+      "pdf_page_end": 79,
       "referenced_by_clauses": [
-        "bang-bang-c-10"
+        "phu-luc-c"
       ]
     },
     {
@@ -379,11 +400,10 @@
       "json_path": "tables/json/bang_c_11.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 80,
-      "pdf_page_end": 81,
+      "pdf_page_start": 61,
+      "pdf_page_end": 61,
       "referenced_by_clauses": [
-        "bang-bang-c-10",
-        "bang-bang-c-11"
+        "phu-luc-c"
       ]
     },
     {
@@ -405,12 +425,14 @@
       ],
       "csv_path": "tables/csv/bang_c_12.csv",
       "json_path": "tables/json/bang_c_12.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Các dạng sóng 1,2/50 s và 8/20 s được định nghĩa trong BS 923-2 và minh họa ở Hình C.19 và C.20. Nhiều khuyến cáo gần đây lại dựa trên định nghĩa về dạng sóng theo BS 5698-1 như thể hiện trên Bảng C.12. Cả hai định nghĩa trên đều áp dụng được đối với tiêu chuẩn này và đều tham chiếu đến máy phát sóng đơn."
+      ],
       "pdf_page_start": 81,
       "pdf_page_end": 81,
       "referenced_by_clauses": [
-        "bang-bang-c-12"
+        "phu-luc-c"
       ]
     },
     {
@@ -429,14 +451,15 @@
       ],
       "csv_path": "tables/csv/bang_c_2.csv",
       "json_path": "tables/json/bang_c_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: D là khoảng cách lựa chọn (m) xem C.4.2.3. Việc sử dụng h thay cho D như giải thích ở C.4.2.3 không áp dụng.",
+        "CHÚ THÍCH 2: L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán."
+      ],
       "pdf_page_start": 62,
       "pdf_page_end": 62,
       "referenced_by_clauses": [
-        "bang-bang-c-1",
-        "bang-bang-c-2",
-        "bang-bang-c-7"
+        "phu-luc-c"
       ]
     },
     {
@@ -458,10 +481,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 62,
-      "pdf_page_end": 62,
+      "pdf_page_end": 63,
       "referenced_by_clauses": [
-        "bang-bang-c-3",
-        "formula-c_1"
+        "phu-luc-c"
       ]
     },
     {
@@ -480,13 +502,14 @@
       ],
       "csv_path": "tables/csv/bang_c_4.csv",
       "json_path": "tables/json/bang_c_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Bảng C.4 có hệ số giống Bảng 9, lặp lại ở đây để tiện sử dụng"
+      ],
       "pdf_page_start": 62,
       "pdf_page_end": 63,
       "referenced_by_clauses": [
-        "bang-bang-c-4",
-        "formula-c_1"
+        "phu-luc-c"
       ]
     },
     {
@@ -505,12 +528,14 @@
       ],
       "csv_path": "tables/csv/bang_c_5.csv",
       "json_path": "tables/json/bang_c_5.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Bảng C.5 có hệ số giống Bảng 8, lặp lại ở đây để tiện sử dụng"
+      ],
       "pdf_page_start": 63,
       "pdf_page_end": 63,
       "referenced_by_clauses": [
-        "bang-bang-c-5"
+        "phu-luc-c"
       ]
     },
     {
@@ -534,9 +559,7 @@
       "pdf_page_start": 63,
       "pdf_page_end": 63,
       "referenced_by_clauses": [
-        "bang-bang-c-6",
-        "bang-bang-c-7",
-        "formula-c_2"
+        "phu-luc-c"
       ]
     },
     {
@@ -558,13 +581,14 @@
       ],
       "csv_path": "tables/csv/bang_c_7.csv",
       "json_path": "tables/json/bang_c_7.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Tiêu chí mức độ phơi trần trong bảng C.7 chỉ được dựa trên đánh giá nguy cơ sét."
+      ],
       "pdf_page_start": 63,
-      "pdf_page_end": 79,
+      "pdf_page_end": 63,
       "referenced_by_clauses": [
-        "bang-bang-c-6",
-        "bang-bang-c-7"
+        "phu-luc-c"
       ]
     },
     {
@@ -589,8 +613,7 @@
       "pdf_page_start": 79,
       "pdf_page_end": 79,
       "referenced_by_clauses": [
-        "bang-bang-c-8",
-        "hinh-c_17"
+        "phu-luc-c"
       ]
     },
     {
@@ -613,9 +636,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 79,
-      "pdf_page_end": 84,
+      "pdf_page_end": 79,
       "referenced_by_clauses": [
-        "bang-bang-c-9"
+        "phu-luc-c"
       ]
     },
     {
@@ -636,12 +659,13 @@
       ],
       "csv_path": "tables/csv/bang_e_1.csv",
       "json_path": "tables/json/bang_e_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Số liệu trong Bảng E.1 và bản đồ có thể không khớp nhau do số liệu trên bản đồ được trung bình hóa và làm trơn."
+      ],
       "pdf_page_start": 84,
       "pdf_page_end": 87,
       "referenced_by_clauses": [
-        "bang-bang-e-1",
         "phu-luc-e"
       ]
     }

@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình A.11 — Ví dụ minh họa giải pháp chiếu sáng tự nhiên cho đường thoát nạn</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

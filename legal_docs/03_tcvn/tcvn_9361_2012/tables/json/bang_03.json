@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "3",
-  "table_title": "Bảng 3 - Hệ số $K_{o}$/$Q_{B}$",
+  "part_id": null,
+  "title": "Bảng 3 - Hệ số $K_{o}$/$Q_{B}$",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 4,
   "headers": [
     "Tính chất của đất mà cọc xuyên qua",
     "Phương pháp hạ cọc",
@@ -11,26 +17,25 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Tính chất của đất mà cọc xuyên qua": "Cát no nước, bùn, sét dẻo mềm và dẻo chảy",
       "Phương pháp hạ cọc": "Không xói nước và lấy đất trong ống ra",
       "$K_{o}$/$Q_{B}$ khi độ sâu hạ cọc, m — < 15": "0,80",
       "$K_{o}$/$Q_{B}$ khi độ sâu hạ cọc, m — > 15": "1,0"
     },
     {
-      "_row_id": 2,
       "Tính chất của đất mà cọc xuyên qua": "Cát ẩm, đất sét, á sét cứng và dẻo mềm",
       "Phương pháp hạ cọc": "Xói nước tuần hoàn và lấy đất trong ống ra",
       "$K_{o}$/$Q_{B}$ khi độ sâu hạ cọc, m — < 15": "1,10",
       "$K_{o}$/$Q_{B}$ khi độ sâu hạ cọc, m — > 15": "1,30"
     },
     {
-      "_row_id": 3,
       "Tính chất của đất mà cọc xuyên qua": "Sét cứng hoặc nửa cứng, cát, sỏi sạn",
       "Phương pháp hạ cọc": "Xói nước và lấy đất dưới mép chân ống ra khỏi ống",
       "$K_{o}$/$Q_{B}$ khi độ sâu hạ cọc, m — < 15": "1,30",
       "$K_{o}$/$Q_{B}$ khi độ sâu hạ cọc, m — > 15": "1,60"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: Khi chọn loại búa rung hạ để hạ cọc ống có đường kính lớn hơn 1,2 m, tốt hơn hết là chọn các máy có lỗ thoát để đưa đất ở phía trong cọc ống ra ngoài mà không phải tháo máy hạ cọc. Trong trường hợp hạ các ống có đường kính lớn bằng máy rung hạ cọc ghép đôi đồng bộ trên toàn móng, chỗ nối các giá trị của momen lệch tâm $K_{0}$ và trọng lượng của hệ thống rung $Q_{B}$ phải là tổng cộng các chỉ tiêu tương ứng theo hai máy rung."
+  ]
 }

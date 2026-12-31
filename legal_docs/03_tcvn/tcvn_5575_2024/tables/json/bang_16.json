@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_16",
   "table_number": "16",
-  "table_title": "Bảng 16 - Hệ số $c_{2}$",
+  "part_id": null,
+  "title": "Bảng 16 - Hệ số $c_{2}$",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 6,
+  "columns_count": 9,
   "headers": [
     "δ",
     "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50",
@@ -16,7 +22,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "δ": "≤ 1",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50": "1,56",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60": "1,56",
@@ -28,7 +33,6 @@
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 1,60": "1,56"
     },
     {
-      "_row_id": 2,
       "δ": "2",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50": "1,64",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60": "1,64",
@@ -40,7 +44,6 @@
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 1,60": "1,85"
     },
     {
-      "_row_id": 3,
       "δ": "4",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50": "1,66",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60": "1,67",
@@ -52,7 +55,6 @@
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 1,60": "2,12"
     },
     {
-      "_row_id": 4,
       "δ": "6",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50": "1,67",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60": "1,68",
@@ -64,7 +66,6 @@
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 1,60": "2,26"
     },
     {
-      "_row_id": 5,
       "δ": "10",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50": "1,68",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60": "1,69",
@@ -76,7 +77,6 @@
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 1,60": "2,38"
     },
     {
-      "_row_id": 6,
       "δ": "≥ 30",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≤ 0,50": "1,68",
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — 0,60": "1,70",
@@ -88,7 +88,7 @@
       "Giá trị $c_{2}$ khi a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) bằng — ≥ 1,60": "2,52"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Với các giá trị trung gian của δ và a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) thì giá trị $c_{2}$ được xác định bằng nội suy tuyến tính."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Với các giá trị trung gian của δ và a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) thì giá trị $c_{2}$ được xác định bằng nội suy tuyến tính."
+  ]
 }

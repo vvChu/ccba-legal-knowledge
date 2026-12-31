@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_a_1",
   "table_number": "A.1",
-  "table_title": "Bảng A.1 - Các thông số hợp lý của không khí bên trong nhà trong phạm vi không gian hoạt động của nhà ở",
+  "part_id": null,
+  "title": "Bảng A.1 - Các thông số hợp lý của không khí bên trong nhà trong phạm vi không gian hoạt động của nhà ở",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 16,
+  "columns_count": 6,
   "headers": [
     "Các phòng trong nhà ở",
     "Nhiệt độ không khí, °C — Tiện nghi",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Các phòng trong nhà ở": "A. MÙA LẠNH",
       "Nhiệt độ không khí, °C — Tiện nghi": "Phòng có sưởi ấm",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "Phòng có sưởi ấm",
@@ -22,7 +27,6 @@
       "Độ ẩm tương đối, %": "Phòng có sưởi ấm"
     },
     {
-      "_row_id": 2,
       "Các phòng trong nhà ở": "1. Phòng ở trong nhà trọ, khách sạn",
       "Nhiệt độ không khí, °C — Tiện nghi": "24,5",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "22 ÷ 25",
@@ -31,7 +35,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 3,
       "Các phòng trong nhà ở": "2. Phòng ở nhà ở",
       "Nhiệt độ không khí, °C — Tiện nghi": "24,5",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "22 ÷ 25",
@@ -40,7 +43,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 4,
       "Các phòng trong nhà ở": "3. Phòng nghỉ và học tập trong nhà ở",
       "Nhiệt độ không khí, °C — Tiện nghi": "24,5",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "22 ÷ 25",
@@ -49,7 +51,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 5,
       "Các phòng trong nhà ở": "4. Phòng sinh hoạt chung, tiếp khách",
       "Nhiệt độ không khí, °C — Tiện nghi": "24,5",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "22 ÷ 25",
@@ -58,7 +59,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 6,
       "Các phòng trong nhà ở": "5. Phòng ăn",
       "Nhiệt độ không khí, °C — Tiện nghi": "24,5",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "22 ÷ 25",
@@ -67,7 +67,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 7,
       "Các phòng trong nhà ở": "6. Bếp",
       "Nhiệt độ không khí, °C — Tiện nghi": "23,5",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "21 ÷ 24",
@@ -76,7 +75,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 8,
       "Các phòng trong nhà ở": "7. Phòng vệ sinh",
       "Nhiệt độ không khí, °C — Tiện nghi": "23,5",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "21 ÷ 24",
@@ -85,7 +83,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 9,
       "Các phòng trong nhà ở": "B. MÙA NÓNG",
       "Nhiệt độ không khí, °C — Tiện nghi": "Phòng có điều hòa không khí",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "Phòng có điều hòa không khí",
@@ -94,7 +91,6 @@
       "Độ ẩm tương đối, %": "Phòng có điều hòa không khí"
     },
     {
-      "_row_id": 10,
       "Các phòng trong nhà ở": "1. Phòng ở nhà trọ, khách sạn",
       "Nhiệt độ không khí, °C — Tiện nghi": "26,2",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "25 ÷ 27",
@@ -103,7 +99,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 11,
       "Các phòng trong nhà ở": "2. Phòng ở nhà ở",
       "Nhiệt độ không khí, °C — Tiện nghi": "26,2",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "25 ÷ 27",
@@ -112,7 +107,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 12,
       "Các phòng trong nhà ở": "3. Phòng nghỉ và học tập trong nhà ở",
       "Nhiệt độ không khí, °C — Tiện nghi": "26,2",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "25 ÷ 27",
@@ -121,7 +115,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 13,
       "Các phòng trong nhà ở": "4. Phòng sinh hoạt chung, tiếp khách",
       "Nhiệt độ không khí, °C — Tiện nghi": "26,2",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "25 ÷ 27",
@@ -130,7 +123,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 14,
       "Các phòng trong nhà ở": "5. Phòng ăn",
       "Nhiệt độ không khí, °C — Tiện nghi": "26,2",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "25 ÷ 27",
@@ -139,7 +131,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 15,
       "Các phòng trong nhà ở": "6. Bếp",
       "Nhiệt độ không khí, °C — Tiện nghi": "27",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "26 ÷ 28",
@@ -148,7 +139,6 @@
       "Độ ẩm tương đối, %": "60 ÷ 70"
     },
     {
-      "_row_id": 16,
       "Các phòng trong nhà ở": "7. Phòng vệ sinh",
       "Nhiệt độ không khí, °C — Tiện nghi": "27",
       "Nhiệt độ không khí, °C — Giới hạn cho phép": "26 ÷ 28",

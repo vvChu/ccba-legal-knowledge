@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình G.1 — Sơ đồ tính toán chốt bê tông truyền lực trượt từ cấu kiện lắp ghép sang bê tông liền khối</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

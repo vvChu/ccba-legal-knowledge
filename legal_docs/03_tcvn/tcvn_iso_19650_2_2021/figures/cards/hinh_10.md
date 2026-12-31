@@ -9,3 +9,10 @@
 
 <p align="center"><strong>Hình 10 — Quá trình quản lý thông tin - Chuyển giao mô hình thông tin</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**
+- 7.1 Đệ trình mô hình thông tin để bên thực hiện chính chấp nhận
+- 7.2 Xem xét và chấp nhận mô hình thông tin
+- 7.3 Đệ trình mô hình thông tin để bên đặt hàng chấp thuận
+- 7.4 Xem xét và chấp thuận mô hình thông tin

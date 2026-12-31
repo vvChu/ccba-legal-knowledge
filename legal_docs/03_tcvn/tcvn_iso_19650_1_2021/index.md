@@ -12,31 +12,31 @@
 
 - [Toàn văn Quy phạm](./tcvn_iso_19650_1_2021.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `87` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `87` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `108` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `108` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  PHẠM VI ÁP DỤNG](./tcvn_iso_19650_1_2021.md#muc-1) `[L84–L93]`
+- [1  PHẠM VI ÁP DỤNG](./tcvn_iso_19650_1_2021.md#muc-1) `[L84–L93]` *(tr. 2)*
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_iso_19650_1_2021.md#muc-2) `[L96–L101]` *(tr. 2)*
 - [3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU](./tcvn_iso_19650_1_2021.md#muc-3) `[L104–L107]` *(tr. 2)*
-- [3.1  Thuật ngữ chung](./tcvn_iso_19650_1_2021.md#muc-3-1) `[L110–L125]`
+- [3.1  Thuật ngữ chung](./tcvn_iso_19650_1_2021.md#muc-3-1) `[L110–L125]` *(tr. 2)*
 - [3.2  Các thuật ngữ liên quan đến tài sản và dự án](./tcvn_iso_19650_1_2021.md#muc-3-2) `[L128–L241]` *(tr. 3)*
 - [3.3  Các thuật ngữ liên quan đến quản lý thông tin](./tcvn_iso_19650_1_2021.md#muc-3-3) `[L244–L375]` *(tr. 4)*
 - [4  THÔNG TIN TÀI SẢN VÀ THÔNG TIN DỰ ÁN, CÁC QUAN ĐIỂM VÀ PHỐI HỢP LÀM VIỆC](./tcvn_iso_19650_1_2021.md#muc-4) `[L378–L379]` *(tr. 6)*
-- [4.1  Nguyên tắc](./tcvn_iso_19650_1_2021.md#muc-4-1) `[L382–L393]`
-- [4.2  Quản lý thông tin theo bộ TCVN 14177](./tcvn_iso_19650_1_2021.md#muc-4-2) `[L396–L403]` *(tr. 6)*
-- [![Hình 1](figures/images/hinh_1.png)](./tcvn_iso_19650_1_2021.md#hinh-1) `[L406–L414]`
-- [4.3  Các quan điểm về quản lý thông tin](./tcvn_iso_19650_1_2021.md#muc-4-3) `[L417–L428]` *(tr. 7)*
-- [Bảng 1 - Quan điểm quản lý thông tin](./tcvn_iso_19650_1_2021.md#bang-bang-01) `[L431–L441]` *(tr. 7)*
+- [4.1  Nguyên tắc](./tcvn_iso_19650_1_2021.md#muc-4-1) `[L382–L393]` *(tr. 6)*
+- [4.2  Quản lý thông tin theo bộ TCVN 14177](./tcvn_iso_19650_1_2021.md#muc-4-2) `[L396–L414]` *(tr. 6)*
+- [4.3  Các quan điểm về quản lý thông tin](./tcvn_iso_19650_1_2021.md#muc-4-3) `[L417–L441]` *(tr. 7)*
 - [5  XÁC ĐỊNH YÊU CẦU THÔNG TIN VÀ KẾT QUẢ CỦA CÁC MÔ HÌNH THÔNG TIN](./tcvn_iso_19650_1_2021.md#muc-5) `[L444–L445]` *(tr. 8)*
-- [5.1  Nguyên tắc](./tcvn_iso_19650_1_2021.md#muc-5-1) `[L448–L485]`
-- [![Hình 2](figures/images/hinh_2.png)](./tcvn_iso_19650_1_2021.md#hinh-2) `[L488–L498]`
+- [5.1  Nguyên tắc](./tcvn_iso_19650_1_2021.md#muc-5-1) `[L448–L498]` *(tr. 8)*
 - [5.2  Yêu cầu thông tin tổ chức (OIR)](./tcvn_iso_19650_1_2021.md#muc-5-2) `[L501–L516]` *(tr. 9)*
-- *(… và 50 điều/mục khác trong `clauses.json`)*
+- [5.3  Yêu cầu thông tin tài sản (AIR)](./tcvn_iso_19650_1_2021.md#muc-5-3) `[L519–L530]` *(tr. 9)*
+- [5.4  Yêu cầu thông tin dự án (PIR)](./tcvn_iso_19650_1_2021.md#muc-5-4) `[L533–L540]` *(tr. 9)*
+- [5.5  Yêu cầu thông tin trao đổi (EIR)](./tcvn_iso_19650_1_2021.md#muc-5-5) `[L543–L552]` *(tr. 9)*
+- *(… và 38 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 

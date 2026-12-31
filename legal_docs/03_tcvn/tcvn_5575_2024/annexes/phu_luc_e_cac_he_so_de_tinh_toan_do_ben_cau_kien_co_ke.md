@@ -6,7 +6,7 @@
 <a id="bang-bang-e-1"></a>
 ### Bảng E.1 - Các hệ số $c_{x}$ , $c_{y}$ , n
 
-| Loại tiết diện | Sơ đồ tiết diện | $\frac{A_f}{A_w}$ | Giá trị lớn nhất của các hệ số — c<sub>x</sub> | Giá trị lớn nhất của các hệ số — c<sub>y</sub> | Giá trị lớn nhất của các hệ số — n khi M<sub>y</sub> = 0 <sup>1)</sup> |
+| Loại tiết diện | Sơ đồ tiết diện | $\frac{A_f}{A_w}$ — ![Sơ đồ](../figures/images/tbl_e_1_a824521746.png) | Giá trị lớn nhất của các hệ số — c<sub>x</sub> | Giá trị lớn nhất của các hệ số — c<sub>y</sub> | Giá trị lớn nhất của các hệ số — n khi M<sub>y</sub> = 0 <sup>1)</sup> |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | ![Sơ đồ](../figures/images/tbl_e_1_5ed260d913.png) | 0,25<br>0,5<br>1,0<br>2,0 | 1,19<br>1,12<br>1,07<br>1,04 | 1,47 | 1,5 |
 | 2 | ![Sơ đồ](../figures/images/tbl_e_1_f3bff4801a.png) | 0,5<br>1,0<br>2,0 | 1,40<br>1,28<br>1,18 | 1,47 | 2,0 |

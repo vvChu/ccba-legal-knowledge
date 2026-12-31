@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_5",
   "table_number": "B.5",
-  "table_title": "Bảng B.5 - Tính chất cơ học của thép kết cấu thường hóa ở nhiệt độ phòng theo TCVN 9986-3:2014 (ISO 630-3:2012)",
+  "part_id": null,
+  "title": "Bảng B.5 - Tính chất cơ học của thép kết cấu thường hóa ở nhiệt độ phòng theo TCVN 9986-3:2014 (ISO 630-3:2012)",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 11,
   "headers": [
     "Mác",
     "Chất lượng",
@@ -18,7 +24,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Mác": "S275N",
       "Chất lượng": "D, E",
       "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "275",
@@ -32,7 +37,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 80": "23"
     },
     {
-      "_row_id": 2,
       "Mác": "S355N",
       "Chất lượng": "D, E",
       "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "355",
@@ -46,7 +50,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 80": "22"
     },
     {
-      "_row_id": 3,
       "Mác": "S420N",
       "Chất lượng": "D, E",
       "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "420",
@@ -60,7 +63,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 80": "19"
     },
     {
-      "_row_id": 4,
       "Mác": "S460N",
       "Chất lượng": "D, E",
       "Giới hạn chåy trên nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "460",
@@ -74,7 +76,7 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 80": "17"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem TCVN 9986-3:2014 (ISO 630-3:2012)."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 9986-3:2014 (ISO 630-3:2012)."
+  ]
 }

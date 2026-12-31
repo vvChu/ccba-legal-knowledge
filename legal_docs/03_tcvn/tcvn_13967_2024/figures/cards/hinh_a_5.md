@@ -9,3 +9,8 @@
 
 <p align="center"><strong>Hình A.5 — Ví dụ minh họa cách xác định chiều cao PCCC cho nhà lệch tầng chỉ có đường cho xe chữa cháy tiếp cận ở một phía</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**
+- A; Mặt đường cho xe chữa cháy
+- H; Chiều cao PCCC

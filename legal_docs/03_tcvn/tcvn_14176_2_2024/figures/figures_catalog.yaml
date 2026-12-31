@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_14176_2_2024
 standard: TCVN 14176 2 2024
 total_figures: 4
+total_supporting_media: 0
 figures:
 - figure_id: FIG_1
   slug: '1'
@@ -15,6 +17,9 @@ figures:
   - word/media/image1.png
   source_rids:
   - rId4
+  role: standalone_figure
+  pdf_page_start: 6
+  pdf_page_end: 6
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -27,6 +32,9 @@ figures:
   - word/media/image2.png
   source_rids:
   - rId5
+  role: standalone_figure
+  pdf_page_start: 7
+  pdf_page_end: 7
 - figure_id: FIG_3
   slug: '3'
   tag: '3'
@@ -39,6 +47,9 @@ figures:
   - word/media/image3.png
   source_rids:
   - rId6
+  role: standalone_figure
+  pdf_page_start: 7
+  pdf_page_end: 7
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1
@@ -52,3 +63,6 @@ figures:
   - word/media/image4.png
   source_rids:
   - rId7
+  role: standalone_figure
+  pdf_page_start: 16
+  pdf_page_end: 16

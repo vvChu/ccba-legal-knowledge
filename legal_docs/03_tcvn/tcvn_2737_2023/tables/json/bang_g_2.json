@@ -1,31 +1,44 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_2",
   "table_number": "G.2",
-  "table_title": "Bảng G.2 - Các hệ số p, $p_{1}$, n, b",
+  "part_id": null,
+  "title": "Bảng G.2 - Các hệ số p, $p_{1}$, n, b",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 5,
+  "headers": [
+    "Các khu vực (theo Bảng<sup>4)</sup>",
+    "p, kN/m<sup>2</sup>",
+    "p<sub>1</sub><sub>,</sub> kN/m<sup>2</sup>",
+    "n, Hz",
+    "b"
+  ],
   "rows": [
     {
-      "_row_id": 1,
-      "Các khu vực<br>(theo Bảng 4)": "1. Các khu vực A, B (trừ phòng sinh hoạt ở khu B1); những chỗ nghỉ ngơi thuộc khu vực I2)",
-      "p,<br>kN/$m^{2}$": "0,25",
-      "$p_{1}$,<br>kN/$m^{2}$": "Lấy bằng $q_{k,qper}$ theo 8.3.3",
-      "n,<br>Hz": "1,5",
-      "b": "125 * sqrt(Q / (alpha * p * a * L))"
+      "Các khu vực (theo Bảng<sup>4)</sup>": "1. Các khu vực A, B (trừ phòng sinh hoạt ở khu B1); những chỗ nghỉ ngơi thuộc khu vực I2)",
+      "p, kN/m<sup>2</sup>": "0,25",
+      "p<sub>1</sub><sub>,</sub> kN/m<sup>2</sup>": "Lấy bằng q<sub>k,qper</sub> theo 8.3.3",
+      "n, Hz": "1,5",
+      "b": "$125 \\sqrt{\\frac{Q}{\\alpha \\cdot p \\cdot a \\cdot L}}$"
     },
     {
-      "_row_id": 2,
-      "Các khu vực<br>(theo Bảng 4)": "2. Phòng học thuộc khu vực C1.1 và phòng sinh hoạt thuộc khu vực B1;<br>Các khu vực C (trừ phòng khiêu vũ thuộc khu vực C4) và D;<br>Những chỗ tập trung đông người thuộc khu vực I1",
-      "p,<br>kN/$m^{2}$": "0,50",
-      "$p_{1}$,<br>kN/$m^{2}$": "Lấy bằng $q_{k,qper}$ theo 8.3.3",
-      "n,<br>Hz": "1,5",
-      "b": "125 * sqrt(Q / (alpha * p * a * L))"
-    },
-    {
-      "_row_id": 3,
-      "Các khu vực<br>(theo Bảng 4)": "Các ký hiệu trong bảng:<br>Q là trọng lượng của một người, lấy bằng 0,8 kN.<br>α là hệ số, lấy bằng:<br>1,0 - đối với cấu kiện tính theo sơ đồ dầm;<br>0,6 - đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê ba hoặc bốn cạnh).<br>a là bước dầm, xà; chiều rộng bản sàn (tấm), tính bằng mét (m).<br>L là nhịp tính toán của cấu kiện kết cấu, tính bằng mét (m).",
-      "p,<br>kN/$m^{2}$": "",
-      "$p_{1}$,<br>kN/$m^{2}$": "",
-      "n,<br>Hz": "",
-      "b": ""
+      "Các khu vực (theo Bảng<sup>4)</sup>": "2. Phòng học thuộc khu vực C1.1 và phòng sinh hoạt thuộc khu vực B1;<br>Các khu vực C (trừ phòng khiêu vũ thuộc khu vực C4) và D;<br>Những chỗ tập trung đông người thuộc khu vực I1",
+      "p, kN/m<sup>2</sup>": "0,50",
+      "p<sub>1</sub><sub>,</sub> kN/m<sup>2</sup>": "Lấy bằng q<sub>k,qper</sub> theo 8.3.3",
+      "n, Hz": "1,5",
+      "b": "$125 \\sqrt{\\frac{Q}{\\alpha \\cdot p \\cdot a \\cdot L}}$"
     }
+  ],
+  "footnotes": [
+    "Các ký hiệu trong bảng:",
+    "&nbsp;&nbsp;&nbsp;&nbsp;\\- $Q$ là trọng lượng của một người, lấy bằng $0{,}8\\text{ kN}$.",
+    "&nbsp;&nbsp;&nbsp;&nbsp;\\- $\\alpha$ là hệ số, lấy bằng:",
+    "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ $1{,}0$ – đối với cấu kiện tính theo sơ đồ dầm;",
+    "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ $0{,}6$ – đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê ba hoặc bốn cạnh).",
+    "&nbsp;&nbsp;&nbsp;&nbsp;\\- $a$ là bước dầm, xà; chiều rộng bản sàn (tấm), tính bằng mét (m).",
+    "&nbsp;&nbsp;&nbsp;&nbsp;\\- $L$ là nhịp tính toán của cấu kiện kết cấu, tính bằng mét (m)."
   ]
 }

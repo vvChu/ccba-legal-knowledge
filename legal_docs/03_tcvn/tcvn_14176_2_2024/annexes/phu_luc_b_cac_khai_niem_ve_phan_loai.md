@@ -90,23 +90,23 @@ Lời nói đầu
 ## 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA
 
 
-<a id="muc-3-1"></a>
+<a id="phu-luc-b-muc-3-1"></a>
 ### 3.1  Quy định chung (general)
 
 
-<a id="muc-3-2"></a>
+<a id="phu-luc-b-muc-3-2"></a>
 ### 3.2  Nguồn lực xây dựng (construction resource)
 
 
-<a id="muc-3-3"></a>
+<a id="phu-luc-b-muc-3-3"></a>
 ### 3.3  Quá trình xây dựng (construction process)
 
 
-<a id="muc-3-4"></a>
+<a id="phu-luc-b-muc-3-4"></a>
 ### 3.4  Kết quả xây dựng (construction result)
 
 
-<a id="muc-3-5"></a>
+<a id="phu-luc-b-muc-3-5"></a>
 ### 3.5  Đặc tính xây dựng (construction property)
 
 
@@ -114,27 +114,27 @@ Lời nói đầu
 ## 4  NGUYÊN TẮC CƠ BẢN
 
 
-<a id="muc-4-1"></a>
+<a id="phu-luc-b-muc-4-1"></a>
 ### 4.1  Đối tượng và mô hình quá trình
 
 
-<a id="muc-4-2"></a>
+<a id="phu-luc-b-muc-4-2"></a>
 ### 4.2  Phân loại và thành phần
 
 
-<a id="muc-4-3"></a>
+<a id="phu-luc-b-muc-4-3"></a>
 ### 4.3  Phân loại theo loại
 
 
-<a id="muc-4-4"></a>
+<a id="phu-luc-b-muc-4-4"></a>
 ### 4.4  Hệ thống và cấu trúc thành phần
 
 
-<a id="muc-4-5"></a>
+<a id="phu-luc-b-muc-4-5"></a>
 ### 4.5  Các bảng phân loại khác
 
 
-<a id="muc-4-6"></a>
+<a id="phu-luc-b-muc-4-6"></a>
 ### 4.6  Đặc tính
 
 

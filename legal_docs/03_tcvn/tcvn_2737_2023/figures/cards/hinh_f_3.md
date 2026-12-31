@@ -18,5 +18,5 @@
 > &nbsp;&nbsp;+ Vùng G (dải mép đón gió e/10)
 > &nbsp;&nbsp;+ Vùng H (dải giữa mái)
 > &nbsp;&nbsp;+ Vùng I (phần diện tích còn lại)
-> \- **Bảng tra liên kết:** [F.3a](#bang-bang-f-3a), [F.3b](#bang-bang-f-3b)
+> \- **Bảng tra liên kết:** [F.3a](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-3a), [F.3b](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-3b)
 

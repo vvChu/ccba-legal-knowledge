@@ -12,31 +12,31 @@
 
 - [Toàn văn Quy phạm](./tcvn_9386_2025.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `570` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `570` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `407` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `407` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `27` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `5` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  YÊU CẦU CHUNG](./tcvn_9386_2025.md#muc-1) `[L97–L98]`
-- [1.1  Phạm vi áp dụng](./tcvn_9386_2025.md#muc-1-1) `[L101–L108]`
-- [1.2  Tài liệu viện dẫn](./tcvn_9386_2025.md#muc-1-2) `[L111–L142]` *(tr. 1)*
-- [1.3  Giả thiết](./tcvn_9386_2025.md#muc-1-3) `[L145–L162]`
-- [1.4  Thuật ngữ và định nghĩa](./tcvn_9386_2025.md#muc-1-4) `[L165–L232]` *(tr. 1)*
-- [1.5  Ký hiệu](./tcvn_9386_2025.md#muc-1-5) `[L235–L236]`
-- [1.5.1  Yêu cầu chung](./tcvn_9386_2025.md#muc-1-5-1) `[L239–L244]`
-- [1.5.2  Ký hiệu khác trong Điều 2 và Điều 3](./tcvn_9386_2025.md#muc-1-5-2) `[L247–L277]` *(tr. 1)*
-- [1.5.3  Ký hiệu khác trong Điều 4](./tcvn_9386_2025.md#muc-1-5-3) `[L280–L310]` *(tr. 1)*
+- [1  YÊU CẦU CHUNG](./tcvn_9386_2025.md#muc-1) `[L97–L98]` *(tr. 5)*
+- [1.1  Phạm vi áp dụng](./tcvn_9386_2025.md#muc-1-1) `[L101–L108]` *(tr. 5)*
+- [1.2  Tài liệu viện dẫn](./tcvn_9386_2025.md#muc-1-2) `[L111–L142]` *(tr. 5)*
+- [1.3  Giả thiết](./tcvn_9386_2025.md#muc-1-3) `[L145–L162]` *(tr. 6)*
+- [1.4  Thuật ngữ và định nghĩa](./tcvn_9386_2025.md#muc-1-4) `[L165–L232]` *(tr. 6)*
+- [1.5  Ký hiệu](./tcvn_9386_2025.md#muc-1-5) `[L235–L236]` *(tr. 7)*
+- [1.5.1  Yêu cầu chung](./tcvn_9386_2025.md#muc-1-5-1) `[L239–L244]` *(tr. 7)*
+- [1.5.2  Ký hiệu khác trong Điều 2 và Điều 3](./tcvn_9386_2025.md#muc-1-5-2) `[L247–L277]` *(tr. 7)*
+- [1.5.3  Ký hiệu khác trong Điều 4](./tcvn_9386_2025.md#muc-1-5-3) `[L280–L310]` *(tr. 8)*
 - [1.5.4  Ký hiệu khác trong Điều 5](./tcvn_9386_2025.md#muc-1-5-4) `[L313–L407]` *(tr. 9)*
 - [1.5.5  Ký hiệu khác trong Điều 6](./tcvn_9386_2025.md#muc-1-5-5) `[L410–L446]` *(tr. 11)*
 - [1.5.6  Ký hiệu khác trong Điều 7](./tcvn_9386_2025.md#muc-1-5-6) `[L449–L490]` *(tr. 12)*
 - [1.5.7  Ký hiệu khác trong Điều 8](./tcvn_9386_2025.md#muc-1-5-7) `[L493–L503]` *(tr. 13)*
 - [1.5.8  Ký hiệu khác trong Điều 9](./tcvn_9386_2025.md#muc-1-5-8) `[L506–L527]` *(tr. 13)*
 - [1.5.9  Ký hiệu khác trong Điều 10](./tcvn_9386_2025.md#muc-1-5-9) `[L530–L550]` *(tr. 14)*
-- [1.5.10  Chữ viết tắt](./tcvn_9386_2025.md#muc-1-5-10) `[L553–L560]`
-- *(… và 509 điều/mục khác trong `clauses.json`)*
+- [1.5.10  Chữ viết tắt](./tcvn_9386_2025.md#muc-1-5-10) `[L553–L560]` *(tr. 14)*
+- *(… và 363 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`27` bảng)
 

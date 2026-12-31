@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_p",
   "table_number": "PLP",
-  "table_title": "Bảng Phụ lục P",
+  "part_id": null,
+  "title": "Bảng Phụ lục P",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 14,
   "headers": [
     "Số thứ tự",
     "Ngày, tháng hạ cọc",
@@ -21,7 +27,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Số thứ tự": "1",
       "Ngày, tháng hạ cọc": "2",
       "$N^{o}$ theo mặt bằng cọc": "3",

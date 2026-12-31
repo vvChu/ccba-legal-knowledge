@@ -9,3 +9,8 @@
 
 <p align="center"><strong>Hình 7.3 — Liên kết dầm - cột</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**
+- A  dầm thép; B  tấm đỡ ở mặt bên
+- C  cột bê tông cốt thép; D  cột liên hợp

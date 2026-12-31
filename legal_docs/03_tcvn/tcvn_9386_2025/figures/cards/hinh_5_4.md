@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 5.4 — Đường bao thiết kế của lực cắt trong các tường của hệ kết cấu hỗn hợp</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_11",
   "table_number": "B.11",
-  "table_title": "Bảng B.11 - Tính chất cơ học của thép ống, thép hộp làm bằng thép không hợp kim theo TCVN 11228-1:2015 (ISO 12633-1:2011)",
+  "part_id": null,
+  "title": "Bảng B.11 - Tính chất cơ học của thép ống, thép hộp làm bằng thép không hợp kim theo TCVN 11228-1:2015 (ISO 12633-1:2011)",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 7,
   "headers": [
     "Ký hiệu loại thép",
     "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16",
@@ -14,7 +20,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ký hiệu loại thép": "S235JRH",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "235",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40": "225",
@@ -24,7 +29,6 @@
       "Độ giãn dài tương đối nhỏ nhất, % — ngang — cho chiều dày danh nghĩa, mm — ≤ 40": "24"
     },
     {
-      "_row_id": 2,
       "Ký hiệu loại thép": "S275J0H",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "275",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40": "265",
@@ -34,7 +38,6 @@
       "Độ giãn dài tương đối nhỏ nhất, % — ngang — cho chiều dày danh nghĩa, mm — ≤ 40": "20"
     },
     {
-      "_row_id": 3,
       "Ký hiệu loại thép": "S275J2H",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "275",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40": "265",
@@ -44,7 +47,6 @@
       "Độ giãn dài tương đối nhỏ nhất, % — ngang — cho chiều dày danh nghĩa, mm — ≤ 40": "20"
     },
     {
-      "_row_id": 4,
       "Ký hiệu loại thép": "S355J0H",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "355",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40": "345",
@@ -54,7 +56,6 @@
       "Độ giãn dài tương đối nhỏ nhất, % — ngang — cho chiều dày danh nghĩa, mm — ≤ 40": "20"
     },
     {
-      "_row_id": 5,
       "Ký hiệu loại thép": "S355J2H",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — ≤ 16": "355",
       "Giới hạn chảy nhỏ nhất, MPa, cho chiều dày danh nghĩa, mm — > 16; ≤ 40": "345",
@@ -64,7 +65,7 @@
       "Độ giãn dài tương đối nhỏ nhất, % — ngang — cho chiều dày danh nghĩa, mm — ≤ 40": "20"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem TCVN 11228-1:2015 (ISO 12633-1:2011)."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 11228-1:2015 (ISO 12633-1:2011)."
+  ]
 }

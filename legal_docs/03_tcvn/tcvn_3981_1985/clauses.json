@@ -8,12 +8,14 @@
     "jurisdiction": "CQXD",
     "line_start": 50,
     "line_end": 53,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -27,37 +29,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 56,
-    "line_end": 57,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1",
-    "breadcrumb": "TCVN 3981:1985 > 1.1  Quy mô các trường đại học được tính toán theo tổng số học sinh tính thuộc hệ dài hạn, > Bảng 1",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 60,
     "line_end": 72,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -72,12 +55,14 @@
     "jurisdiction": "CQXD",
     "line_start": 75,
     "line_end": 76,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -92,12 +77,14 @@
     "jurisdiction": "CQXD",
     "line_start": 79,
     "line_end": 82,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -112,12 +99,14 @@
     "jurisdiction": "CQXD",
     "line_start": 85,
     "line_end": 94,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -132,12 +121,14 @@
     "jurisdiction": "CQXD",
     "line_start": 97,
     "line_end": 98,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -152,12 +143,14 @@
     "jurisdiction": "CQXD",
     "line_start": 101,
     "line_end": 102,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -172,12 +165,14 @@
     "jurisdiction": "CQXD",
     "line_start": 105,
     "line_end": 106,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -192,12 +187,14 @@
     "jurisdiction": "CQXD",
     "line_start": 109,
     "line_end": 110,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -212,12 +209,14 @@
     "jurisdiction": "CQXD",
     "line_start": 113,
     "line_end": 130,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -232,12 +231,14 @@
     "jurisdiction": "CQXD",
     "line_start": 133,
     "line_end": 142,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -252,14 +253,16 @@
     "jurisdiction": "CQXD",
     "line_start": 145,
     "line_end": 146,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [
         "bang_02"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -274,12 +277,14 @@
     "jurisdiction": "CQXD",
     "line_start": 149,
     "line_end": 158,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -293,35 +298,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 161,
-    "line_end": 162,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-02",
-    "anchor": "bang-bang-02",
-    "title": "Bảng 2",
-    "breadcrumb": "TCVN 3981:1985 > 2.8  Diện tích đất xây dựng khu nhà ở của học sinh được tính từ 1,2 ha đến 2,0 ha/trên 100 > Bảng 2",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 165,
     "line_end": 172,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [
+        "bang-bang-02",
         "bang_02"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -336,12 +324,14 @@
     "jurisdiction": "CQXD",
     "line_start": 175,
     "line_end": 176,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -356,12 +346,14 @@
     "jurisdiction": "CQXD",
     "line_start": 179,
     "line_end": 180,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -376,12 +368,14 @@
     "jurisdiction": "CQXD",
     "line_start": 183,
     "line_end": 186,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -396,12 +390,14 @@
     "jurisdiction": "CQXD",
     "line_start": 189,
     "line_end": 190,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -416,12 +412,14 @@
     "jurisdiction": "CQXD",
     "line_start": 193,
     "line_end": 194,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -436,12 +434,14 @@
     "jurisdiction": "CQXD",
     "line_start": 197,
     "line_end": 198,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -456,12 +456,14 @@
     "jurisdiction": "CQXD",
     "line_start": 201,
     "line_end": 202,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -476,12 +478,14 @@
     "jurisdiction": "CQXD",
     "line_start": 205,
     "line_end": 208,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -496,12 +500,14 @@
     "jurisdiction": "CQXD",
     "line_start": 211,
     "line_end": 212,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -516,12 +522,14 @@
     "jurisdiction": "CQXD",
     "line_start": 215,
     "line_end": 216,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -536,12 +544,14 @@
     "jurisdiction": "CQXD",
     "line_start": 219,
     "line_end": 220,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -556,12 +566,14 @@
     "jurisdiction": "CQXD",
     "line_start": 223,
     "line_end": 234,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -576,12 +588,14 @@
     "jurisdiction": "CQXD",
     "line_start": 237,
     "line_end": 238,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -596,12 +610,14 @@
     "jurisdiction": "CQXD",
     "line_start": 241,
     "line_end": 242,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -615,37 +631,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 245,
-    "line_end": 246,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_03"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-03",
-    "anchor": "bang-bang-03",
-    "title": "Bảng 3",
-    "breadcrumb": "TCVN 3981:1985 > 3.7  Thiết kế trường đại học cần tính toán chống ồn áp dụng theo bảng 3 > Bảng 3",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 249,
     "line_end": 255,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [
+        "bang-bang-03",
         "bang_03"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -660,12 +657,14 @@
     "jurisdiction": "CQXD",
     "line_start": 258,
     "line_end": 259,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -680,12 +679,14 @@
     "jurisdiction": "CQXD",
     "line_start": 262,
     "line_end": 263,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -700,12 +701,14 @@
     "jurisdiction": "CQXD",
     "line_start": 266,
     "line_end": 267,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -720,12 +723,14 @@
     "jurisdiction": "CQXD",
     "line_start": 270,
     "line_end": 273,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -740,12 +745,14 @@
     "jurisdiction": "CQXD",
     "line_start": 276,
     "line_end": 277,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -760,12 +767,14 @@
     "jurisdiction": "CQXD",
     "line_start": 280,
     "line_end": 281,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -780,14 +789,16 @@
     "jurisdiction": "CQXD",
     "line_start": 284,
     "line_end": 285,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [
         "bang_04"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -802,14 +813,16 @@
     "jurisdiction": "CQXD",
     "line_start": 288,
     "line_end": 289,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -824,12 +837,14 @@
     "jurisdiction": "CQXD",
     "line_start": 292,
     "line_end": 293,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -844,12 +859,14 @@
     "jurisdiction": "CQXD",
     "line_start": 296,
     "line_end": 297,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -863,57 +880,20 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 300,
-    "line_end": 301,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-04",
-    "anchor": "bang-bang-04",
-    "title": "Bảng 4",
-    "breadcrumb": "TCVN 3981:1985 > 3.18  Trong trường hợp không có hệ thống có điều hoà không khí, khối tích các phòng học ch > Bảng 4",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 304,
-    "line_end": 318,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-05",
-    "anchor": "bang-bang-05",
-    "title": "Bảng 5",
-    "breadcrumb": "TCVN 3981:1985 > 3.18  Trong trường hợp không có hệ thống có điều hoà không khí, khối tích các phòng học ch > Bảng 5",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 321,
     "line_end": 326,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [
+        "bang-bang-04",
+        "bang-bang-05",
+        "bang_04",
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -927,37 +907,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 329,
-    "line_end": 330,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_06"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-06",
-    "anchor": "bang-bang-06",
-    "title": "Bảng 6",
-    "breadcrumb": "TCVN 3981:1985 > 3.19  Khoảng cách giữa các lưng tựa của ghế trong giảng đường và lớp học phụ thuộc vào số  > Bảng 6",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 333,
     "line_end": 338,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [
+        "bang-bang-06",
         "bang_06"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -971,35 +932,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 341,
-    "line_end": 350,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-07",
-    "anchor": "bang-bang-07",
-    "title": "Bảng 7",
-    "breadcrumb": "TCVN 3981:1985 > 3.20  Khoảng cách giữa các thiết bị trong phòng học và các kích thước nhìn chính áp dụng t > Bảng 7",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 353,
     "line_end": 366,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [
+        "bang-bang-07",
         "bang_07"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1014,12 +958,14 @@
     "jurisdiction": "CQXD",
     "line_start": 369,
     "line_end": 370,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1034,12 +980,14 @@
     "jurisdiction": "CQXD",
     "line_start": 373,
     "line_end": 374,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1054,12 +1002,14 @@
     "jurisdiction": "CQXD",
     "line_start": 377,
     "line_end": 380,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 8,
+    "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1074,12 +1024,14 @@
     "jurisdiction": "CQXD",
     "line_start": 383,
     "line_end": 384,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 8,
+    "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1094,14 +1046,16 @@
     "jurisdiction": "CQXD",
     "line_start": 387,
     "line_end": 388,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 8,
+    "pdf_page_end": 8,
     "adjacency": {
       "tables": [
         "bang_08"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1116,14 +1070,16 @@
     "jurisdiction": "CQXD",
     "line_start": 391,
     "line_end": 392,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 8,
+    "pdf_page_end": 8,
     "adjacency": {
       "tables": [
         "bang_09"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1138,12 +1094,14 @@
     "jurisdiction": "CQXD",
     "line_start": 395,
     "line_end": 396,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 8,
+    "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1157,57 +1115,20 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 399,
-    "line_end": 408,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-08",
-    "anchor": "bang-bang-08",
-    "title": "Bảng 8",
-    "breadcrumb": "TCVN 3981:1985 > 3.28  Trong trường hợp đặt thiết bị trên bàn, lối đi trong phòng thí nghiệm không được nhỏ > Bảng 8",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 411,
-    "line_end": 416,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_08"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-09",
-    "anchor": "bang-bang-09",
-    "title": "Bảng 9",
-    "breadcrumb": "TCVN 3981:1985 > 3.28  Trong trường hợp đặt thiết bị trên bàn, lối đi trong phòng thí nghiệm không được nhỏ > Bảng 9",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 419,
     "line_end": 424,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 8,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
+        "bang-bang-08",
+        "bang-bang-09",
+        "bang_08",
         "bang_09"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1222,12 +1143,14 @@
     "jurisdiction": "CQXD",
     "line_start": 427,
     "line_end": 428,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1242,12 +1165,14 @@
     "jurisdiction": "CQXD",
     "line_start": 431,
     "line_end": 434,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1262,12 +1187,14 @@
     "jurisdiction": "CQXD",
     "line_start": 437,
     "line_end": 442,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1282,12 +1209,14 @@
     "jurisdiction": "CQXD",
     "line_start": 445,
     "line_end": 452,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1302,12 +1231,14 @@
     "jurisdiction": "CQXD",
     "line_start": 455,
     "line_end": 458,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1322,12 +1253,14 @@
     "jurisdiction": "CQXD",
     "line_start": 461,
     "line_end": 462,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1342,12 +1275,14 @@
     "jurisdiction": "CQXD",
     "line_start": 465,
     "line_end": 472,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1362,14 +1297,16 @@
     "jurisdiction": "CQXD",
     "line_start": 475,
     "line_end": 476,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [
         "bang_10"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1383,35 +1320,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 479,
-    "line_end": 480,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-10",
-    "anchor": "bang-bang-10",
-    "title": "Bảng 10",
-    "breadcrumb": "TCVN 3981:1985 > 3.37  Thư viện phải có các lối vào phục vụ riêng liên hệ với nhóm các phòng phục vụ của th > Bảng 10",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 483,
     "line_end": 493,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [
+        "bang-bang-10",
         "bang_10"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1425,37 +1345,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 496,
-    "line_end": 497,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_11"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-11",
-    "anchor": "bang-bang-11",
-    "title": "Bảng 11",
-    "breadcrumb": "TCVN 3981:1985 > 3.38  Diện tích các phòng trong thư viện áp dụng theo bảng 11 > Bảng 11",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 500,
     "line_end": 510,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [
+        "bang-bang-11",
         "bang_11"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1470,12 +1371,14 @@
     "jurisdiction": "CQXD",
     "line_start": 513,
     "line_end": 514,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 11,
+    "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1489,37 +1392,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 517,
-    "line_end": 518,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_12"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-12",
-    "anchor": "bang-bang-12",
-    "title": "Bảng 12",
-    "breadcrumb": "TCVN 3981:1985 > 3.40  Số chỗ trong hội trường phụ thuộc vào số lượng học sinh tính toán, lấy theo bảng 12 > Bảng 12",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 521,
     "line_end": 528,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 11,
+    "pdf_page_end": 11,
     "adjacency": {
       "tables": [
+        "bang-bang-12",
         "bang_12"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1533,37 +1417,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 531,
-    "line_end": 532,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_13"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-13",
-    "anchor": "bang-bang-13",
-    "title": "Bảng 13",
-    "breadcrumb": "TCVN 3981:1985 > 3.41  Diện tích hội trường và các phòng phụ thuộc áp dụng theo bảng 13. > Bảng 13",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 535,
     "line_end": 549,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 11,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [
+        "bang-bang-13",
         "bang_13"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1577,37 +1442,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 552,
-    "line_end": 553,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_14"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-14",
-    "anchor": "bang-bang-14",
-    "title": "Bảng 14",
-    "breadcrumb": "TCVN 3981:1985 > 3.42  Trong các trường đại học văn hóa nghệ thuật, hội trường và các giảng đưng chuyên ngà > Bảng 14",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 556,
     "line_end": 561,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [
+        "bang-bang-14",
         "bang_14"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1622,12 +1468,14 @@
     "jurisdiction": "CQXD",
     "line_start": 564,
     "line_end": 567,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1642,12 +1490,14 @@
     "jurisdiction": "CQXD",
     "line_start": 570,
     "line_end": 579,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1662,12 +1512,14 @@
     "jurisdiction": "CQXD",
     "line_start": 582,
     "line_end": 583,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1682,12 +1534,14 @@
     "jurisdiction": "CQXD",
     "line_start": 586,
     "line_end": 587,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1702,12 +1556,14 @@
     "jurisdiction": "CQXD",
     "line_start": 590,
     "line_end": 593,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1722,14 +1578,16 @@
     "jurisdiction": "CQXD",
     "line_start": 596,
     "line_end": 597,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [
         "bang_15"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1744,12 +1602,14 @@
     "jurisdiction": "CQXD",
     "line_start": 600,
     "line_end": 601,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1764,12 +1624,14 @@
     "jurisdiction": "CQXD",
     "line_start": 604,
     "line_end": 605,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1784,12 +1646,14 @@
     "jurisdiction": "CQXD",
     "line_start": 608,
     "line_end": 609,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1804,12 +1668,14 @@
     "jurisdiction": "CQXD",
     "line_start": 612,
     "line_end": 613,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1823,35 +1689,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 616,
-    "line_end": 617,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-15",
-    "anchor": "bang-bang-15",
-    "title": "Bảng 15",
-    "breadcrumb": "TCVN 3981:1985 > 3.53  Các thang máy vận chuyển hàng hóa được bố trí theo yêu cầu của dây chuyền công nghệ  > Bảng 15",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 620,
     "line_end": 634,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [
+        "bang-bang-15",
         "bang_15"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1865,37 +1714,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 637,
-    "line_end": 638,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_16"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-16",
-    "anchor": "bang-bang-16",
-    "title": "Bảng 16",
-    "breadcrumb": "TCVN 3981:1985 > 3.54  Các loại công trình, số lượng và kích thước các phòng thể dục thể thao của trường đạ > Bảng 16",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 641,
     "line_end": 653,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 14,
+    "pdf_page_end": 14,
     "adjacency": {
       "tables": [
+        "bang-bang-16",
         "bang_16"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1910,12 +1740,14 @@
     "jurisdiction": "CQXD",
     "line_start": 656,
     "line_end": 676,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 14,
+    "pdf_page_end": 14,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1930,12 +1762,14 @@
     "jurisdiction": "CQXD",
     "line_start": 679,
     "line_end": 680,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1950,12 +1784,14 @@
     "jurisdiction": "CQXD",
     "line_start": 683,
     "line_end": 686,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1970,12 +1806,14 @@
     "jurisdiction": "CQXD",
     "line_start": 689,
     "line_end": 698,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1990,12 +1828,14 @@
     "jurisdiction": "CQXD",
     "line_start": 701,
     "line_end": 702,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2010,14 +1850,16 @@
     "jurisdiction": "CQXD",
     "line_start": 705,
     "line_end": 706,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [
         "bang_18"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2032,12 +1874,14 @@
     "jurisdiction": "CQXD",
     "line_start": 709,
     "line_end": 710,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2051,59 +1895,20 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 713,
-    "line_end": 714,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_19"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-18",
-    "anchor": "bang-bang-18",
-    "title": "Bảng 18",
-    "breadcrumb": "TCVN 3981:1985 > 3.63  Khu vệ sinh trong các nhà ở học sinh áp dụng theo bảng 19. > Bảng 18",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 717,
-    "line_end": 734,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_18"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-19",
-    "anchor": "bang-bang-19",
-    "title": "Bảng 19",
-    "breadcrumb": "TCVN 3981:1985 > 3.63  Khu vệ sinh trong các nhà ở học sinh áp dụng theo bảng 19. > Bảng 19",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 737,
     "line_end": 744,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [
+        "bang-bang-18",
+        "bang-bang-19",
+        "bang_18",
         "bang_19"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2118,12 +1923,14 @@
     "jurisdiction": "CQXD",
     "line_start": 747,
     "line_end": 748,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2138,12 +1945,14 @@
     "jurisdiction": "CQXD",
     "line_start": 751,
     "line_end": 752,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2158,12 +1967,14 @@
     "jurisdiction": "CQXD",
     "line_start": 755,
     "line_end": 756,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2178,12 +1989,14 @@
     "jurisdiction": "CQXD",
     "line_start": 759,
     "line_end": 760,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2198,12 +2011,14 @@
     "jurisdiction": "CQXD",
     "line_start": 763,
     "line_end": 768,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2218,14 +2033,16 @@
     "jurisdiction": "CQXD",
     "line_start": 771,
     "line_end": 772,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [
         "bang_20"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2240,12 +2057,14 @@
     "jurisdiction": "CQXD",
     "line_start": 775,
     "line_end": 776,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2259,59 +2078,20 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 779,
-    "line_end": 780,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_21"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-20",
-    "anchor": "bang-bang-20",
-    "title": "Bảng 20",
-    "breadcrumb": "TCVN 3981:1985 > 3.71  Thành phần và diện tích các phòng của trạm y tế áp dụng theo bảng 21. > Bảng 20",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 783,
-    "line_end": 797,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_20"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-21",
-    "anchor": "bang-bang-21",
-    "title": "Bảng 21",
-    "breadcrumb": "TCVN 3981:1985 > 3.71  Thành phần và diện tích các phòng của trạm y tế áp dụng theo bảng 21. > Bảng 21",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 800,
     "line_end": 811,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [
+        "bang-bang-20",
+        "bang-bang-21",
+        "bang_20",
         "bang_21"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2325,37 +2105,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 814,
-    "line_end": 815,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_22"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-22",
-    "anchor": "bang-bang-22",
-    "title": "Bảng 22",
-    "breadcrumb": "TCVN 3981:1985 > 3.72  Đối với các trường đại học xa thành phố, điểm dân cư hoặc ở thành phố, dân cư chưa c > Bảng 22",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 818,
     "line_end": 823,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [
+        "bang-bang-22",
         "bang_22"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2370,12 +2131,14 @@
     "jurisdiction": "CQXD",
     "line_start": 826,
     "line_end": 829,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2390,12 +2153,14 @@
     "jurisdiction": "CQXD",
     "line_start": 832,
     "line_end": 835,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2410,12 +2175,14 @@
     "jurisdiction": "CQXD",
     "line_start": 838,
     "line_end": 839,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2430,12 +2197,14 @@
     "jurisdiction": "CQXD",
     "line_start": 842,
     "line_end": 843,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2450,12 +2219,14 @@
     "jurisdiction": "CQXD",
     "line_start": 846,
     "line_end": 847,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2470,12 +2241,14 @@
     "jurisdiction": "CQXD",
     "line_start": 850,
     "line_end": 851,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 2622"
@@ -2492,12 +2265,14 @@
     "jurisdiction": "CQXD",
     "line_start": 854,
     "line_end": 855,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2512,12 +2287,14 @@
     "jurisdiction": "CQXD",
     "line_start": 858,
     "line_end": 859,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2532,12 +2309,14 @@
     "jurisdiction": "CQXD",
     "line_start": 862,
     "line_end": 863,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2552,12 +2331,14 @@
     "jurisdiction": "CQXD",
     "line_start": 866,
     "line_end": 869,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2572,12 +2353,14 @@
     "jurisdiction": "CQXD",
     "line_start": 872,
     "line_end": 873,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2592,12 +2375,14 @@
     "jurisdiction": "CQXD",
     "line_start": 876,
     "line_end": 877,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2612,12 +2397,14 @@
     "jurisdiction": "CQXD",
     "line_start": 880,
     "line_end": 881,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2632,12 +2419,14 @@
     "jurisdiction": "CQXD",
     "line_start": 884,
     "line_end": 885,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2652,12 +2441,14 @@
     "jurisdiction": "CQXD",
     "line_start": 888,
     "line_end": 889,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2672,12 +2463,14 @@
     "jurisdiction": "CQXD",
     "line_start": 892,
     "line_end": 893,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2692,14 +2485,16 @@
     "jurisdiction": "CQXD",
     "line_start": 896,
     "line_end": 897,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [
         "bang_23"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2714,12 +2509,14 @@
     "jurisdiction": "CQXD",
     "line_start": 900,
     "line_end": 901,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2733,35 +2530,18 @@
     "source_file": "tcvn_3981_1985.md",
     "jurisdiction": "CQXD",
     "line_start": 904,
-    "line_end": 905,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-23",
-    "anchor": "bang-bang-23",
-    "title": "Bảng 23",
-    "breadcrumb": "TCVN 3981:1985 > 4.14  ở các tầng nhà có bố trí hội trường, giảng đường có 300 chỗ trở lên không xây dựng h > Bảng 23",
-    "source_file": "tcvn_3981_1985.md",
-    "jurisdiction": "CQXD",
-    "line_start": 908,
     "line_end": 915,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [
+        "bang-bang-23",
         "bang_23"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2776,12 +2556,14 @@
     "jurisdiction": "CQXD",
     "line_start": 918,
     "line_end": 919,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2796,12 +2578,14 @@
     "jurisdiction": "CQXD",
     "line_start": 922,
     "line_end": 935,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2816,12 +2600,14 @@
     "jurisdiction": "CQXD",
     "line_start": 938,
     "line_end": 949,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2836,12 +2622,14 @@
     "jurisdiction": "CQXD",
     "line_start": 952,
     "line_end": 953,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2856,12 +2644,14 @@
     "jurisdiction": "CQXD",
     "line_start": 956,
     "line_end": 959,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2876,12 +2666,14 @@
     "jurisdiction": "CQXD",
     "line_start": 962,
     "line_end": 969,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2896,12 +2688,14 @@
     "jurisdiction": "CQXD",
     "line_start": 972,
     "line_end": 977,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2916,12 +2710,14 @@
     "jurisdiction": "CQXD",
     "line_start": 980,
     "line_end": 981,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2936,12 +2732,14 @@
     "jurisdiction": "CQXD",
     "line_start": 984,
     "line_end": 989,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2956,12 +2754,14 @@
     "jurisdiction": "CQXD",
     "line_start": 992,
     "line_end": 1001,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2976,12 +2776,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1004,
     "line_end": 1005,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2996,12 +2798,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1008,
     "line_end": 1009,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3016,12 +2820,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1012,
     "line_end": 1015,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3036,12 +2842,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1018,
     "line_end": 1023,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3056,12 +2864,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1026,
     "line_end": 1041,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3076,12 +2886,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1044,
     "line_end": 1049,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3096,12 +2908,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1052,
     "line_end": 1055,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

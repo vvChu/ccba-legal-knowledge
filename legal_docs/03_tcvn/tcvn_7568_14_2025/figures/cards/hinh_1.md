@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 1 — Ví dụ về sự phân bố vùng phát hiện cháy cho các khu vực tiếp giáp và không</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

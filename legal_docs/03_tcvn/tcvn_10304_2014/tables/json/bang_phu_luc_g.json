@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_g",
   "table_number": "PLG",
-  "table_title": "Bảng Phụ lục G",
+  "part_id": null,
+  "title": "Bảng Phụ lục G",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
   "headers": [
-    "Sức kháng cắt/ áp lực hiệu quả thẳng đứng: $c_{u}$/’$_{v}$",
-    "Chiều sâu cọc/ đường kính cọc: L/d"
+    "Cột 1",
+    "Cột 2"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "Cột 1": "Sức kháng cắt/ áp lực hiệu quả thẳng đứng: $c_{u}$/’$_{v}$",
+      "Cột 2": "Chiều sâu cọc/ đường kính cọc: L/d"
+    }
+  ],
   "footnotes": []
 }

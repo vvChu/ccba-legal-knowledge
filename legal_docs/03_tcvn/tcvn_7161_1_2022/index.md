@@ -12,16 +12,15 @@
 
 - [Toàn văn Quy phạm](./tcvn_7161_1_2022.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `585` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `585` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `522` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `522` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `16` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `9` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  PHẠM VI ÁP DỤNG](./tcvn_7161_1_2022.md#muc-1) `[L113–L122]`
-- [Bảng 1 - Danh mục chất khí chữa cháy](./tcvn_7161_1_2022.md#bang-bang-01) `[L125–L147]`
+- [1  PHẠM VI ÁP DỤNG](./tcvn_7161_1_2022.md#muc-1) `[L113–L147]`
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_7161_1_2022.md#muc-2) `[L150–L175]`
 - [3  THUẬT NGỮ, ĐỊNH NGHĨA](./tcvn_7161_1_2022.md#muc-3) `[L178–L399]`
 - [4  ỨNG DỤNG VÀ CÁC HẠN CHẾ](./tcvn_7161_1_2022.md#muc-4) `[L402–L403]`
@@ -35,8 +34,9 @@
 - [5.1  Nguy hiểm đối với con người](./tcvn_7161_1_2022.md#muc-5-1) `[L482–L497]`
 - [5.2  Các phòng ngừa về an toàn](./tcvn_7161_1_2022.md#muc-5-2) `[L500–L501]`
 - [5.2.1  Quy định chung](./tcvn_7161_1_2022.md#muc-5-2-1) `[L504–L509]`
-- [5.2.2  Đối với các khu vực thường có người](./tcvn_7161_1_2022.md#muc-5-2-2) `[L512–L515]`
-- *(… và 386 điều/mục khác trong `clauses.json`)*
+- [5.2.2  Đối với các khu vực thường có người](./tcvn_7161_1_2022.md#muc-5-2-2) `[L512–L581]`
+- [5.2.3  Đối với các khu vực thường không có người](./tcvn_7161_1_2022.md#muc-5-2-3) `[L584–L591]`
+- *(… và 344 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`16` bảng)
 

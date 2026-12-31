@@ -8,12 +8,14 @@
     "jurisdiction": "CQXD",
     "line_start": 57,
     "line_end": 58,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -34,6 +36,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -54,6 +58,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -68,12 +74,14 @@
     "jurisdiction": "CQXD",
     "line_start": 69,
     "line_end": 82,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -94,6 +102,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -114,6 +124,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -134,6 +146,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -154,6 +168,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -174,6 +190,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -194,6 +212,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -214,6 +234,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -234,6 +256,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -254,6 +278,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -268,12 +294,14 @@
     "jurisdiction": "CQXD",
     "line_start": 129,
     "line_end": 138,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -287,37 +315,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 141,
-    "line_end": 150,
-    "pdf_page_start": 2,
-    "pdf_page_end": 2,
-    "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1 - Phân loại đá",
-    "breadcrumb": "TCVN 9362:2012 > 3.3  Đá được chia ra thành từng loại theo Bảng 1 tùy thuộc vào: > Bảng 1 - Phân loại đá",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 153,
     "line_end": 165,
     "pdf_page_start": 2,
     "pdf_page_end": 2,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -341,6 +350,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -354,59 +365,20 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 184,
-    "line_end": 185,
-    "pdf_page_start": 3,
-    "pdf_page_end": 3,
-    "adjacency": {
-      "tables": [
-        "bang_03"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-02",
-    "anchor": "bang-bang-02",
-    "title": "Bảng 2 - Phân loại đất",
-    "breadcrumb": "TCVN 9362:2012 > 3.5  Đất hòn lớn bị phong hóa trong các quá trình tự nhiên và chứa trên 10 % hạt có kích t > Bảng 2 - Phân loại đất",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 188,
-    "line_end": 197,
-    "pdf_page_start": 3,
-    "pdf_page_end": 3,
-    "adjacency": {
-      "tables": [
-        "bang_02"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-03",
-    "anchor": "bang-bang-03",
-    "title": "Bảng 3 - Phân loại đất theo mức độ phong hóa",
-    "breadcrumb": "TCVN 9362:2012 > 3.5  Đất hòn lớn bị phong hóa trong các quá trình tự nhiên và chứa trên 10 % hạt có kích t > Bảng 3 - Phân loại đất theo mức độ phong hóa",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 200,
     "line_end": 222,
     "pdf_page_start": 3,
     "pdf_page_end": 3,
     "adjacency": {
       "tables": [
+        "bang-bang-02",
+        "bang-bang-03",
+        "bang_02",
         "bang_03"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -420,37 +392,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 225,
-    "line_end": 226,
-    "pdf_page_start": 3,
-    "pdf_page_end": 3,
-    "adjacency": {
-      "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-04",
-    "anchor": "bang-bang-04",
-    "title": "Bảng 4 - Phân loại đất theo độ no nước",
-    "breadcrumb": "TCVN 9362:2012 > 3.6  Đất hòn lớn và đất cát được chia theo độ no nước G (phần nước chứa trong thể tích rỗn > Bảng 4 - Phân loại đất theo độ no nước",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 229,
     "line_end": 268,
     "pdf_page_start": 3,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [
+        "bang-bang-04",
         "bang_04"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -464,37 +417,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 271,
-    "line_end": 272,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
-    "adjacency": {
-      "tables": [
-        "bang_05"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-05",
-    "anchor": "bang-bang-05",
-    "title": "Bảng 5 - Phân loại cát",
-    "breadcrumb": "TCVN 9362:2012 > 3.7  Cát được chia theo độ chặt nêu trong Bảng 5 tùy thuộc vào hệ số rỗng e; hệ số này xác > Bảng 5 - Phân loại cát",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 275,
     "line_end": 291,
     "pdf_page_start": 4,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [
+        "bang-bang-05",
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -508,37 +442,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 294,
-    "line_end": 295,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
-    "adjacency": {
-      "tables": [
-        "bang_06"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-06",
-    "anchor": "bang-bang-06",
-    "title": "Bảng 6 - Phân loại đất sét theo chỉ số dẻo",
-    "breadcrumb": "TCVN 9362:2012 > 3.8  Đất sét được chia theo chỉ số dẻo nêu trong Bảng 6. > Bảng 6 - Phân loại đất sét theo chỉ số dẻo",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 298,
     "line_end": 309,
     "pdf_page_start": 4,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [
+        "bang-bang-06",
         "bang_06"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -552,37 +467,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 312,
-    "line_end": 313,
-    "pdf_page_start": 5,
-    "pdf_page_end": 5,
-    "adjacency": {
-      "tables": [
-        "bang_07"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-07",
-    "anchor": "bang-bang-07",
-    "title": "Bảng 7 - Phân loại đất sét theo chỉ số sệt",
-    "breadcrumb": "TCVN 9362:2012 > 3.9  Đất sét được chia theo chỉ số sệt $I_{s}$ như trong Bảng 7. > Bảng 7 - Phân loại đất sét theo chỉ số sệt",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 316,
     "line_end": 341,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [
+        "bang-bang-07",
         "bang_07"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -596,37 +492,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 344,
-    "line_end": 345,
-    "pdf_page_start": 5,
-    "pdf_page_end": 5,
-    "adjacency": {
-      "tables": [
-        "bang_08"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-08",
-    "anchor": "bang-bang-08",
-    "title": "Bảng 8 - Phân loại đất sét theo sức kháng xuyên",
-    "breadcrumb": "TCVN 9362:2012 > 3.10  Đất sét theo sức kháng xuyên đơn vị $p_{x}$ chia theo Bảng 8. > Bảng 8 - Phân loại đất sét theo sức kháng xuyên",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 348,
     "line_end": 368,
     "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [
+        "bang-bang-08",
         "bang_08"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -642,11 +519,13 @@
     "line_start": 371,
     "line_end": 372,
     "pdf_page_start": 5,
-    "pdf_page_end": 6,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -660,37 +539,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 375,
-    "line_end": 376,
-    "pdf_page_start": 6,
-    "pdf_page_end": 6,
-    "adjacency": {
-      "tables": [
-        "bang_09"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-09",
-    "anchor": "bang-bang-09",
-    "title": "Bảng 9 - Hệ số rỗng của bùn sét",
-    "breadcrumb": "TCVN 9362:2012 > 3.12  Bùn là đất sét ở giai đoạn đầu thành hình, được tạo bơi trầm tích cấu trúc trong nướ > Bảng 9 - Hệ số rỗng của bùn sét",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 379,
     "line_end": 386,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [
+        "bang-bang-09",
         "bang_09"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -704,37 +564,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 389,
-    "line_end": 392,
-    "pdf_page_start": 6,
-    "pdf_page_end": 6,
-    "adjacency": {
-      "tables": [
-        "bang_10"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-10",
-    "anchor": "bang-bang-10",
-    "title": "Bảng 10 - Giới hạn của chỉ số s cho đất lún ướt",
-    "breadcrumb": "TCVN 9362:2012 > 3.13  Đất lún ướt là đất sét mà dưới tác dụng của tải trọng ngoài hoặc trọng lượng bản thâ > Bảng 10 - Giới hạn của chỉ số s cho đất lún ướt",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 395,
     "line_end": 418,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [
+        "bang-bang-10",
         "bang_10"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -755,6 +596,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -775,6 +618,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -795,6 +640,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -808,37 +655,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 487,
-    "line_end": 490,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
-    "adjacency": {
-      "tables": [
-        "bang_11"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-11",
-    "anchor": "bang-bang-11",
-    "title": "Bảng 11 - Phân loại đất nhiễm muối",
-    "breadcrumb": "TCVN 9362:2012 > 3.17  Trong loại đá nửa cứng và đất cần chia ra các loại đất nhiễm muối. > Bảng 11 - Phân loại đất nhiễm muối",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 493,
     "line_end": 498,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [
+        "bang-bang-11",
         "bang_11"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -852,37 +680,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 501,
-    "line_end": 506,
+    "line_end": 523,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [
+        "bang-bang-12",
         "bang_12"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-12",
-    "anchor": "bang-bang-12",
-    "title": "Bảng 12 - Phân loại đất có chứa tàn tích thực vật",
-    "breadcrumb": "TCVN 9362:2012 > 3.18  Các tài liệu nghiên cứu của đất cát và đất sét phải có số liệu, các tàn tích thực vậ > Bảng 12 - Phân loại đất có chứa tàn tích thực vật",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 509,
-    "line_end": 523,
-    "pdf_page_start": 7,
-    "pdf_page_end": 8,
-    "adjacency": {
-      "tables": [
-        "bang_12"
-      ],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -897,12 +706,14 @@
     "jurisdiction": "CQXD",
     "line_start": 526,
     "line_end": 529,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -916,37 +727,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 532,
-    "line_end": 533,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
-    "adjacency": {
-      "tables": [
-        "bang_13"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-13",
-    "anchor": "bang-bang-13",
-    "title": "Bảng 13 - Phân loại đất đắp",
-    "breadcrumb": "TCVN 9362:2012 > 3.20  Đất đắp chia ra như ở Bảng 13. > Bảng 13 - Phân loại đất đắp",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 536,
     "line_end": 544,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
     "adjacency": {
       "tables": [
+        "bang-bang-13",
         "bang_13"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -961,8 +753,8 @@
     "jurisdiction": "CQXD",
     "line_start": 547,
     "line_end": 554,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 7,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [
         "bang_02",
@@ -970,6 +762,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -984,12 +778,14 @@
     "jurisdiction": "CQXD",
     "line_start": 557,
     "line_end": 558,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1004,12 +800,14 @@
     "jurisdiction": "CQXD",
     "line_start": 561,
     "line_end": 562,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1024,12 +822,14 @@
     "jurisdiction": "CQXD",
     "line_start": 565,
     "line_end": 566,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1044,12 +844,14 @@
     "jurisdiction": "CQXD",
     "line_start": 569,
     "line_end": 576,
-    "pdf_page_start": 8,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1064,12 +866,14 @@
     "jurisdiction": "CQXD",
     "line_start": 579,
     "line_end": 588,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1084,12 +888,14 @@
     "jurisdiction": "CQXD",
     "line_start": 591,
     "line_end": 604,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1104,12 +910,14 @@
     "jurisdiction": "CQXD",
     "line_start": 607,
     "line_end": 608,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1124,12 +932,14 @@
     "jurisdiction": "CQXD",
     "line_start": 611,
     "line_end": 612,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1144,12 +954,14 @@
     "jurisdiction": "CQXD",
     "line_start": 615,
     "line_end": 626,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1164,12 +976,14 @@
     "jurisdiction": "CQXD",
     "line_start": 629,
     "line_end": 634,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1184,12 +998,14 @@
     "jurisdiction": "CQXD",
     "line_start": 637,
     "line_end": 640,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1204,12 +1020,14 @@
     "jurisdiction": "CQXD",
     "line_start": 643,
     "line_end": 644,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1224,12 +1042,14 @@
     "jurisdiction": "CQXD",
     "line_start": 647,
     "line_end": 648,
-    "pdf_page_start": 9,
-    "pdf_page_end": 10,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1244,12 +1064,14 @@
     "jurisdiction": "CQXD",
     "line_start": 651,
     "line_end": 656,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1264,12 +1086,14 @@
     "jurisdiction": "CQXD",
     "line_start": 659,
     "line_end": 660,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1284,12 +1108,14 @@
     "jurisdiction": "CQXD",
     "line_start": 663,
     "line_end": 664,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1304,12 +1130,14 @@
     "jurisdiction": "CQXD",
     "line_start": 667,
     "line_end": 678,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1324,12 +1152,14 @@
     "jurisdiction": "CQXD",
     "line_start": 681,
     "line_end": 704,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1344,14 +1174,16 @@
     "jurisdiction": "CQXD",
     "line_start": 707,
     "line_end": 714,
-    "pdf_page_start": 10,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [
         "bang_02"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1366,12 +1198,14 @@
     "jurisdiction": "CQXD",
     "line_start": 717,
     "line_end": 718,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1386,12 +1220,14 @@
     "jurisdiction": "CQXD",
     "line_start": 721,
     "line_end": 722,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1406,12 +1242,14 @@
     "jurisdiction": "CQXD",
     "line_start": 725,
     "line_end": 726,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1426,12 +1264,14 @@
     "jurisdiction": "CQXD",
     "line_start": 729,
     "line_end": 740,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1446,12 +1286,14 @@
     "jurisdiction": "CQXD",
     "line_start": 743,
     "line_end": 744,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1466,12 +1308,14 @@
     "jurisdiction": "CQXD",
     "line_start": 747,
     "line_end": 748,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1486,12 +1330,14 @@
     "jurisdiction": "CQXD",
     "line_start": 751,
     "line_end": 752,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1506,12 +1352,14 @@
     "jurisdiction": "CQXD",
     "line_start": 755,
     "line_end": 756,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1526,12 +1374,14 @@
     "jurisdiction": "CQXD",
     "line_start": 759,
     "line_end": 760,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1546,12 +1396,14 @@
     "jurisdiction": "CQXD",
     "line_start": 763,
     "line_end": 764,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1566,12 +1418,14 @@
     "jurisdiction": "CQXD",
     "line_start": 767,
     "line_end": 786,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1586,12 +1440,14 @@
     "jurisdiction": "CQXD",
     "line_start": 789,
     "line_end": 790,
-    "pdf_page_start": 11,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1606,12 +1462,14 @@
     "jurisdiction": "CQXD",
     "line_start": 793,
     "line_end": 808,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1626,12 +1484,14 @@
     "jurisdiction": "CQXD",
     "line_start": 811,
     "line_end": 812,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1646,12 +1506,14 @@
     "jurisdiction": "CQXD",
     "line_start": 815,
     "line_end": 816,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1666,12 +1528,14 @@
     "jurisdiction": "CQXD",
     "line_start": 819,
     "line_end": 822,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1686,12 +1550,14 @@
     "jurisdiction": "CQXD",
     "line_start": 825,
     "line_end": 834,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1706,12 +1572,14 @@
     "jurisdiction": "CQXD",
     "line_start": 837,
     "line_end": 842,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1726,12 +1594,14 @@
     "jurisdiction": "CQXD",
     "line_start": 845,
     "line_end": 854,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1746,12 +1616,14 @@
     "jurisdiction": "CQXD",
     "line_start": 857,
     "line_end": 876,
-    "pdf_page_start": 12,
+    "pdf_page_start": 13,
     "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1765,35 +1637,19 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 879,
-    "line_end": 880,
+    "line_end": 899,
     "pdf_page_start": 13,
     "pdf_page_end": 13,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-14",
-    "anchor": "formula-14",
-    "title": "$$S \\le S_{gh} \\qquad (14)$$",
-    "breadcrumb": "TCVN 9362:2012 > 4.6  Tính toán nền theo biến dạng > $$S \\le S_{gh} \\qquad (14)$$",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 883,
-    "line_end": 899,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [
+        "formula-14"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1814,6 +1670,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1836,6 +1694,8 @@
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1849,37 +1709,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 920,
-    "line_end": 957,
-    "pdf_page_start": 13,
-    "pdf_page_end": 14,
-    "adjacency": {
-      "tables": [
-        "bang_14"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-14",
-    "anchor": "bang-bang-14",
-    "title": "Bảng 14 - Các hệ số A, B và D",
-    "breadcrumb": "TCVN 9362:2012 > 4.6  Tính toán nền theo biến dạng > Bảng 14 - Các hệ số A, B và D",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 960,
     "line_end": 998,
-    "pdf_page_start": 14,
+    "pdf_page_start": 13,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [
+        "bang-bang-14",
         "bang_14"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1893,37 +1734,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 1001,
-    "line_end": 1002,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
-    "adjacency": {
-      "tables": [
-        "bang_15"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-15",
-    "anchor": "bang-bang-15",
-    "title": "Bảng 15 - Các hệ số $m_{1}$ và $m_{2}$",
-    "breadcrumb": "TCVN 9362:2012 > 4.6  Tính toán nền theo biến dạng > Bảng 15 - Các hệ số $m_{1}$ và $m_{2}$",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1005,
     "line_end": 1024,
     "pdf_page_start": 15,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [
+        "bang-bang-15",
         "bang_15"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1944,6 +1766,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1964,6 +1788,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1986,6 +1812,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2006,6 +1834,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2026,6 +1856,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2046,6 +1878,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2066,6 +1900,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2086,6 +1922,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2106,6 +1944,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2119,35 +1959,19 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 1099,
-    "line_end": 1100,
-    "pdf_page_start": 16,
-    "pdf_page_end": 17,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-17",
-    "anchor": "formula-17",
-    "title": "$$p_{oz} + p_{dz} \\le R_{z} \\qquad (17)$$",
-    "breadcrumb": "TCVN 9362:2012 > 4.6  Tính toán nền theo biến dạng > $$p_{oz} + p_{dz} \\le R_{z} \\qquad (17)$$",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1103,
     "line_end": 1132,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [
+        "formula-17"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2168,6 +1992,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2188,6 +2014,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2208,6 +2036,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2222,12 +2052,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1155,
     "line_end": 1156,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2248,6 +2080,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2270,6 +2104,8 @@
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2283,37 +2119,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 1183,
-    "line_end": 1186,
-    "pdf_page_start": 18,
-    "pdf_page_end": 18,
-    "adjacency": {
-      "tables": [
-        "bang_16"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-16",
-    "anchor": "bang-bang-16",
-    "title": "Bảng 16 - Trị biến dạng giới hạn của nền $S_{gh}$",
-    "breadcrumb": "TCVN 9362:2012 > 4.6  Tính toán nền theo biến dạng > Bảng 16 - Trị biến dạng giới hạn của nền $S_{gh}$",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1189,
     "line_end": 1222,
     "pdf_page_start": 18,
     "pdf_page_end": 19,
     "adjacency": {
       "tables": [
+        "bang-bang-16",
         "bang_16"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2327,37 +2144,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 1225,
-    "line_end": 1232,
-    "pdf_page_start": 19,
-    "pdf_page_end": 19,
-    "adjacency": {
-      "tables": [
-        "bang_17"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-17",
-    "anchor": "bang-bang-17",
-    "title": "Bảng 17 - Các phương án điều kiện địa chất không cần tính lún",
-    "breadcrumb": "TCVN 9362:2012 > 4.6  Tính toán nền theo biến dạng > Bảng 17 - Các phương án điều kiện địa chất không cần tính lún",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1235,
     "line_end": 1249,
     "pdf_page_start": 19,
     "pdf_page_end": 20,
     "adjacency": {
       "tables": [
+        "bang-bang-17",
         "bang_17"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2378,6 +2176,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2398,6 +2198,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2418,6 +2220,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2438,6 +2242,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2458,6 +2264,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2478,6 +2286,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2498,6 +2308,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2518,6 +2330,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2538,6 +2352,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2558,6 +2374,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2578,6 +2396,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2598,6 +2418,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2618,6 +2440,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2638,6 +2462,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2653,11 +2479,13 @@
     "line_start": 1446,
     "line_end": 1455,
     "pdf_page_start": 22,
-    "pdf_page_end": 23,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2678,6 +2506,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2698,6 +2528,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2718,6 +2550,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2738,6 +2572,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2758,6 +2594,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2778,6 +2616,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2798,6 +2638,30 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "muc-5-2-dup2",
+    "anchor": "muc-5-2-dup2",
+    "title": "5.2  Biến dạng thêm của đất lún ướt được phân ra:",
+    "breadcrumb": "TCVN 9362:2012 > 5.1  Nền đất lún ướt phải thiết kế theo đặc điểm của loại đất này: ở trạng thái ứng suất c > 5.2  Biến dạng thêm của đất lún ướt được phân ra:",
+    "source_file": "tcvn_9362_2012.md",
+    "jurisdiction": "CQXD",
+    "line_start": 1554,
+    "line_end": 1561,
+    "pdf_page_start": 24,
+    "pdf_page_end": 24,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2818,6 +2682,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2838,6 +2704,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2858,6 +2726,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2878,6 +2748,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2898,6 +2770,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2918,6 +2792,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2940,6 +2816,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2960,6 +2838,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2980,6 +2860,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2995,13 +2877,15 @@
     "line_start": 1640,
     "line_end": 1647,
     "pdf_page_start": 25,
-    "pdf_page_end": 26,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3022,6 +2906,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3042,6 +2928,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3062,6 +2950,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3082,6 +2972,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3102,6 +2994,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3122,6 +3016,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3142,6 +3038,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3162,6 +3060,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3182,6 +3082,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3202,6 +3104,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3222,6 +3126,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3242,6 +3148,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3262,6 +3170,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3282,6 +3192,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3302,6 +3214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3322,6 +3236,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3344,6 +3260,8 @@
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3364,6 +3282,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3386,6 +3306,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3406,6 +3328,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3426,6 +3350,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3446,6 +3372,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3466,6 +3394,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3486,6 +3416,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3506,6 +3438,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3526,6 +3460,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3546,6 +3482,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3566,6 +3504,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3588,6 +3528,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3608,6 +3550,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3628,6 +3572,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3648,6 +3594,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3668,6 +3616,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3688,6 +3638,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3710,6 +3662,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3730,6 +3684,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3750,6 +3706,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3770,6 +3728,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3790,6 +3750,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3810,6 +3772,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3830,6 +3794,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3850,6 +3816,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3870,6 +3838,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3890,6 +3860,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3910,6 +3882,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3925,11 +3899,13 @@
     "line_start": 1954,
     "line_end": 1955,
     "pdf_page_start": 29,
-    "pdf_page_end": 30,
+    "pdf_page_end": 29,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3950,6 +3926,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3970,6 +3948,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3990,6 +3970,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4010,6 +3992,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4030,6 +4014,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4050,6 +4036,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4070,6 +4058,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4090,6 +4080,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4110,6 +4102,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4132,6 +4126,8 @@
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4152,6 +4148,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4172,6 +4170,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4192,6 +4192,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4212,6 +4214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4232,6 +4236,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4252,6 +4258,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4272,6 +4280,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4292,6 +4302,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4312,6 +4324,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4327,11 +4341,13 @@
     "line_start": 2098,
     "line_end": 2099,
     "pdf_page_start": 31,
-    "pdf_page_end": 32,
+    "pdf_page_end": 31,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4354,6 +4370,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4374,6 +4392,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4394,6 +4414,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4414,6 +4436,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4434,6 +4458,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4454,6 +4480,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4474,6 +4502,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4494,6 +4524,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4516,6 +4548,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4536,6 +4570,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4549,37 +4585,19 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 2170,
-    "line_end": 2171,
+    "line_end": 2183,
     "pdf_page_start": 32,
     "pdf_page_end": 33,
     "adjacency": {
       "tables": [
-        "bang_17"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-18",
-    "anchor": "bang-bang-18",
-    "title": "Bảng 18 - Hệ số $m_{2}$",
-    "breadcrumb": "TCVN 9362:2012 > 12.5  Không cần tính biến dạng của nền trong những trường hợp nêu ở Bảng 17 cũng như khi k > Bảng 18 - Hệ số $m_{2}$",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2174,
-    "line_end": 2183,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
+        "bang-bang-18",
+        "bang_17",
         "bang_18"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4600,6 +4618,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4620,6 +4640,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4640,6 +4662,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4660,6 +4684,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4680,6 +4706,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4695,11 +4723,13 @@
     "line_start": 2234,
     "line_end": 2237,
     "pdf_page_start": 33,
-    "pdf_page_end": 34,
+    "pdf_page_end": 33,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4720,6 +4750,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4740,6 +4772,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4760,6 +4794,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4780,6 +4816,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4800,6 +4838,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4820,6 +4860,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4840,6 +4882,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4860,6 +4904,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4873,37 +4919,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 2340,
-    "line_end": 2349,
+    "line_end": 2359,
     "pdf_page_start": 35,
     "pdf_page_end": 35,
     "adjacency": {
       "tables": [
+        "bang-bang-19",
         "bang_19"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-19",
-    "anchor": "bang-bang-19",
-    "title": "Bảng 19 - Hệ số $k_{tc}$ để xác định trị tính toán các đặc trưng của đất khi tính nền theo sức chịu tải",
-    "breadcrumb": "TCVN 9362:2012 > 14.2  Các đặc trưng của đất dùng trong tính toán nền trụ điện hoặc trạm phân phối điện ngo > Bảng 19 - Hệ số $k_{tc}$ để xác định trị tính toán các đặc trưng của đất khi tính nền theo sức chịu ",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2352,
-    "line_end": 2359,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_19"
-      ],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4917,37 +4944,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 2362,
-    "line_end": 2363,
-    "pdf_page_start": 35,
-    "pdf_page_end": 35,
-    "adjacency": {
-      "tables": [
-        "bang_20"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-20",
-    "anchor": "bang-bang-20",
-    "title": "Bảng 20 - Trị tiêu chuẩn của khối lượng thể tích đất đắp lại",
-    "breadcrumb": "TCVN 9362:2012 > 14.3  Trị tiêu chuẩn của khối Iượng thể tích đất đắp $^{tc}_{d}$ khi tính nền trụ điện chị > Bảng 20 - Trị tiêu chuẩn của khối lượng thể tích đất đắp lại",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2366,
     "line_end": 2374,
     "pdf_page_start": 35,
     "pdf_page_end": 35,
     "adjacency": {
       "tables": [
+        "bang-bang-20",
         "bang_20"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4963,11 +4971,13 @@
     "line_start": 2377,
     "line_end": 2378,
     "pdf_page_start": 35,
-    "pdf_page_end": 36,
+    "pdf_page_end": 35,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4990,6 +5000,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5003,37 +5015,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 2411,
-    "line_end": 2416,
-    "pdf_page_start": 36,
-    "pdf_page_end": 36,
-    "adjacency": {
-      "tables": [
-        "bang_21"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-21",
-    "anchor": "bang-bang-21",
-    "title": "Bảng 21 - Áp lực tính toán trên đất đắp lại",
-    "breadcrumb": "TCVN 9362:2012 > 14.6  Hệ số điều kiện làm việc m trong các công thức (37) và (38) lấy bằng m = $m_{d}xm_{0 > Bảng 21 - Áp lực tính toán trên đất đắp lại",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2419,
     "line_end": 2474,
     "pdf_page_start": 36,
     "pdf_page_end": 37,
     "adjacency": {
       "tables": [
+        "bang-bang-21",
         "bang_21"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5054,6 +5047,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5067,37 +5062,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 2483,
-    "line_end": 2484,
-    "pdf_page_start": 37,
-    "pdf_page_end": 37,
-    "adjacency": {
-      "tables": [
-        "bang_22"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-22",
-    "anchor": "bang-bang-22",
-    "title": "Bảng 22 - Biến dạng giới hạn của nền trụ tải điện",
-    "breadcrumb": "TCVN 9362:2012 > 14.8  Trị giới hạn về độ lún của các khối móng độc lập và độ nghiêng khi chịu tải trọng đú > Bảng 22 - Biến dạng giới hạn của nền trụ tải điện",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2487,
     "line_end": 2496,
     "pdf_page_start": 37,
     "pdf_page_end": 37,
     "adjacency": {
       "tables": [
+        "bang-bang-22",
         "bang_22"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5111,37 +5087,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 2499,
-    "line_end": 2526,
+    "line_end": 2537,
     "pdf_page_start": 37,
     "pdf_page_end": 38,
     "adjacency": {
       "tables": [
+        "bang-bang-23",
         "bang_23"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-23",
-    "anchor": "bang-bang-23",
-    "title": "Bảng 23 - Hệ số tin cậy",
-    "breadcrumb": "TCVN 9362:2012 > 14.9  Việc tính nền trụ điện theo sức chịu phải tiến hành > Bảng 23 - Hệ số tin cậy",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2529,
-    "line_end": 2537,
-    "pdf_page_start": 38,
-    "pdf_page_end": 39,
-    "adjacency": {
-      "tables": [
-        "bang_23"
-      ],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5155,37 +5112,18 @@
     "source_file": "tcvn_9362_2012.md",
     "jurisdiction": "CQXD",
     "line_start": 2540,
-    "line_end": 2581,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_24"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-24",
-    "anchor": "bang-bang-24",
-    "title": "Bảng 24 - Hệ số",
-    "breadcrumb": "TCVN 9362:2012 > 14.10  Sức chịu tải $N_{b}$ của nền bản neo trong công thức (40) khi chịu tác dụng lực nhổ > Bảng 24 - Hệ số",
-    "source_file": "tcvn_9362_2012.md",
-    "jurisdiction": "CQXD",
-    "line_start": 2584,
     "line_end": 2592,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 38,
+    "pdf_page_end": 39,
     "adjacency": {
       "tables": [
+        "bang-bang-24",
         "bang_24"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5206,6 +5144,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5226,6 +5166,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5246,6 +5188,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5266,6 +5210,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5286,6 +5232,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5306,6 +5254,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5326,6 +5276,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5346,6 +5298,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5366,6 +5320,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5386,6 +5342,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5406,6 +5364,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5421,11 +5381,13 @@
     "line_start": 2653,
     "line_end": 2657,
     "pdf_page_start": 39,
-    "pdf_page_end": 39,
+    "pdf_page_end": 42,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5440,12 +5402,14 @@
     "jurisdiction": "CQXD",
     "line_start": 2,
     "line_end": 3,
-    "pdf_page_start": 39,
+    "pdf_page_start": 40,
     "pdf_page_end": 40,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5460,12 +5424,14 @@
     "jurisdiction": "CQXD",
     "line_start": 6,
     "line_end": 7,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 40,
+    "pdf_page_end": 40,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5486,6 +5452,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5506,6 +5474,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5526,6 +5496,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5546,6 +5518,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5566,6 +5540,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5579,33 +5555,17 @@
     "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
     "jurisdiction": "CQXD",
     "line_start": 42,
-    "line_end": 43,
+    "line_end": 68,
     "pdf_page_start": 40,
     "pdf_page_end": 40,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-a_2",
-    "anchor": "formula-a_2",
-    "title": "$$= p.tg + c \\qquad (A.2)$$",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC A (Quy định) — Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của > $$= p.tg + c \\qquad (A.2)$$",
-    "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
-    "jurisdiction": "CQXD",
-    "line_start": 46,
-    "line_end": 68,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-a_2"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5626,6 +5586,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5639,57 +5601,20 @@
     "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
     "jurisdiction": "CQXD",
     "line_start": 83,
-    "line_end": 84,
+    "line_end": 131,
     "pdf_page_start": 41,
     "pdf_page_end": 41,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-a_7",
-    "anchor": "formula-a_7",
-    "title": "$$Đối với c và tg: = t \\times v \\qquad (A.7)$$",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC A (Quy định) — Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của > $$Đối với c và tg: = t \\times v \\qquad (A.7)$$",
-    "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
-    "jurisdiction": "CQXD",
-    "line_start": 87,
-    "line_end": 101,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
+        "bang-bang-a-1",
         "bang_a_1"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-a-1",
-    "anchor": "bang-bang-a-1",
-    "title": "Bảng A.1 - Hệ số t dùng để xác định chỉ số độ chính xác trị trung bình đặc trưng của đất",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC A (Quy định) — Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của > Bảng A.1 - Hệ số t dùng để xác định chỉ số độ chính xác trị trung bình đặc trưng của đất",
-    "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
-    "jurisdiction": "CQXD",
-    "line_start": 104,
-    "line_end": 131,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_a_1"
+      "formulas": [
+        "formula-a_7"
       ],
-      "templates": [],
-      "annexes": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5703,13 +5628,15 @@
     "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
     "jurisdiction": "CQXD",
     "line_start": 134,
-    "line_end": 164,
+    "line_end": 161,
     "pdf_page_start": 41,
-    "pdf_page_end": 42,
+    "pdf_page_end": 41,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5722,14 +5649,16 @@
     "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC A (Quy định) — Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của > A.3  Xác định trị tính toán và trị tiêu chuẩn các đặc trưng biển dạng và độ bền của đất theo kết quả",
     "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
     "jurisdiction": "CQXD",
-    "line_start": 167,
-    "line_end": 168,
+    "line_start": 164,
+    "line_end": 165,
     "pdf_page_start": 42,
     "pdf_page_end": 42,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5742,14 +5671,16 @@
     "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC A (Quy định) — Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của > A.3.1  Trị tiêu chuẩn và trị tính toán các đặc trưng biến dạng các đặc trưng biến dạng và độ bền đượ",
     "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
     "jurisdiction": "CQXD",
-    "line_start": 171,
-    "line_end": 172,
+    "line_start": 168,
+    "line_end": 169,
     "pdf_page_start": 42,
     "pdf_page_end": 42,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5762,14 +5693,16 @@
     "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC A (Quy định) — Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của > A.3.2  Để thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng độ bền và biến dạng của đất cần dù",
     "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
     "jurisdiction": "CQXD",
-    "line_start": 175,
-    "line_end": 176,
+    "line_start": 172,
+    "line_end": 173,
     "pdf_page_start": 42,
     "pdf_page_end": 42,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5782,14 +5715,16 @@
     "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC A (Quy định) — Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của > A.4  Số lượng thí nghiệm n để thiết lập trị trị tiêu chuẩn và trị tính toán các đặc trưng của đất",
     "source_file": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
     "jurisdiction": "CQXD",
-    "line_start": 179,
-    "line_end": 188,
+    "line_start": 176,
+    "line_end": 185,
     "pdf_page_start": 42,
-    "pdf_page_end": 42,
+    "pdf_page_end": 46,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5810,6 +5745,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5825,7 +5762,7 @@
     "line_start": 6,
     "line_end": 7,
     "pdf_page_start": 42,
-    "pdf_page_end": 43,
+    "pdf_page_end": 42,
     "adjacency": {
       "tables": [
         "bang_b_1",
@@ -5833,6 +5770,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5855,6 +5794,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5878,6 +5819,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5901,6 +5844,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5924,6 +5869,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5937,79 +5884,22 @@
     "source_file": "annexes/phu_luc_b_cac_bang_tri_tieu_chuan_cac_dac_trung_do_ben.md",
     "jurisdiction": "CQXD",
     "line_start": 30,
-    "line_end": 31,
-    "pdf_page_start": 43,
-    "pdf_page_end": 43,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-b-1",
-    "anchor": "bang-bang-b-1",
-    "title": "Bảng B.1 - Trị tiêu chuẩn của lực dính cho đơn vị $c^{tc}$ (kPa), góc ma sát trong $^{tc}$ (°) và mô đun biến dạng E (kPa) của đất cát (không phụ thuộc vào nguồn gốc, tuổi và độ ẩm)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC B (Tham khảo) — Các bảng trị tiêu chuẩn các đặc trưng độ bền và biến dạng của đất > Bảng B.1 - Trị tiêu chuẩn của lực dính cho đơn vị $c^{tc}$ (kPa), góc ma sát trong $^{tc}$ (°) và mô",
-    "source_file": "annexes/phu_luc_b_cac_bang_tri_tieu_chuan_cac_dac_trung_do_ben.md",
-    "jurisdiction": "CQXD",
-    "line_start": 34,
-    "line_end": 46,
-    "pdf_page_start": 43,
-    "pdf_page_end": 43,
-    "adjacency": {
-      "tables": [
-        "bang_b_1"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-b-2",
-    "anchor": "bang-bang-b-2",
-    "title": "Bảng B.2 - Trị tiêu chuẩn của lực dính cho đơn vị $c^{tc}$ (kPa) và góc ma sát trong $^{tc}$ (°) của đất sét trầm tích kỷ thứ tư",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC B (Tham khảo) — Các bảng trị tiêu chuẩn các đặc trưng độ bền và biến dạng của đất > Bảng B.2 - Trị tiêu chuẩn của lực dính cho đơn vị $c^{tc}$ (kPa) và góc ma sát trong $^{tc}$ (°) của",
-    "source_file": "annexes/phu_luc_b_cac_bang_tri_tieu_chuan_cac_dac_trung_do_ben.md",
-    "jurisdiction": "CQXD",
-    "line_start": 49,
-    "line_end": 66,
-    "pdf_page_start": 43,
-    "pdf_page_end": 44,
-    "adjacency": {
-      "tables": [
-        "bang_b_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-b-3",
-    "anchor": "bang-bang-b-3",
-    "title": "Bảng B.3 - Trị tiêu chuẩn của mô đun biến dạng của đất sét E (MPa)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC B (Tham khảo) — Các bảng trị tiêu chuẩn các đặc trưng độ bền và biến dạng của đất > Bảng B.3 - Trị tiêu chuẩn của mô đun biến dạng của đất sét E (MPa)",
-    "source_file": "annexes/phu_luc_b_cac_bang_tri_tieu_chuan_cac_dac_trung_do_ben.md",
-    "jurisdiction": "CQXD",
-    "line_start": 69,
     "line_end": 78,
-    "pdf_page_start": 44,
+    "pdf_page_start": 43,
     "pdf_page_end": 44,
     "adjacency": {
       "tables": [
+        "bang-bang-b-1",
+        "bang-bang-b-2",
+        "bang-bang-b-3",
+        "bang_b_1",
+        "bang_b_2",
         "bang_b_3"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6032,6 +5922,8 @@
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6046,12 +5938,14 @@
     "jurisdiction": "CQXD",
     "line_start": 6,
     "line_end": 7,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 44,
+    "pdf_page_end": 44,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6072,6 +5966,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6085,59 +5981,20 @@
     "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
     "jurisdiction": "CQXD",
     "line_start": 18,
-    "line_end": 39,
+    "line_end": 102,
     "pdf_page_start": 44,
     "pdf_page_end": 46,
     "adjacency": {
       "tables": [
+        "bang-bang-c-1",
         "bang_c_1"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_1",
-    "anchor": "hinh-c_1",
-    "title": "![Hình C.1](../figures/images/hinh_c_1.png)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > ![Hình C.1](../figures/images/hinh_c_1.png)",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 42,
-    "line_end": 65,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_c_1"
+      "formulas": [],
+      "figures": [
+        "hinh-c_1"
       ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-1",
-    "anchor": "bang-bang-c-1",
-    "title": "Bảng C.1 - Hệ số",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > Bảng C.1 - Hệ số",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 67,
-    "line_end": 102,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_c_1"
-      ],
-      "templates": [],
-      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6151,33 +6008,17 @@
     "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
     "jurisdiction": "CQXD",
     "line_start": 104,
-    "line_end": 110,
+    "line_end": 129,
     "pdf_page_start": 46,
     "pdf_page_end": 47,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_2",
-    "anchor": "hinh-c_2",
-    "title": "![Hình C.2](../figures/images/hinh_c_2.png)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > ![Hình C.2](../figures/images/hinh_c_2.png)",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 113,
-    "line_end": 129,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_2"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6192,12 +6033,14 @@
     "jurisdiction": "CQXD",
     "line_start": 132,
     "line_end": 139,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 47,
+    "pdf_page_end": 47,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6218,6 +6061,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6238,6 +6083,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6253,11 +6100,13 @@
     "line_start": 174,
     "line_end": 177,
     "pdf_page_start": 47,
-    "pdf_page_end": 48,
+    "pdf_page_end": 47,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6281,6 +6130,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6294,77 +6145,22 @@
     "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
     "jurisdiction": "CQXD",
     "line_start": 204,
-    "line_end": 217,
+    "line_end": 275,
     "pdf_page_start": 48,
     "pdf_page_end": 49,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-2",
-    "anchor": "bang-bang-c-2",
-    "title": "Bảng C.2 - Hệ số M",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > Bảng C.2 - Hệ số M",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 220,
-    "line_end": 229,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
-        "bang_c_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-3",
-    "anchor": "bang-bang-c-3",
-    "title": "Bảng C.3 - Hệ số $k_{1}$ và $k_{b}$",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > Bảng C.3 - Hệ số $k_{1}$ và $k_{b}$",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 232,
-    "line_end": 264,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
+        "bang-bang-c-2",
+        "bang-bang-c-3",
+        "bang_c_2",
         "bang_c_3"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_3",
-    "anchor": "hinh-c_3",
-    "title": "![Hình C.3](../figures/images/hinh_c_3.png)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > ![Hình C.3](../figures/images/hinh_c_3.png)",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 267,
-    "line_end": 275,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_3"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6385,6 +6181,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6407,6 +6205,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6420,59 +6220,20 @@
     "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
     "jurisdiction": "CQXD",
     "line_start": 314,
-    "line_end": 321,
+    "line_end": 340,
     "pdf_page_start": 50,
     "pdf_page_end": 50,
     "adjacency": {
       "tables": [
+        "bang-bang-c-4",
+        "bang-bang-c-5",
+        "bang_c_4",
         "bang_c_5"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-4",
-    "anchor": "bang-bang-c-4",
-    "title": "Bảng C.4 - Hệ số $k_{l}$ và $k_{b}$",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > Bảng C.4 - Hệ số $k_{l}$ và $k_{b}$",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 324,
-    "line_end": 332,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_c_4"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-5",
-    "anchor": "bang-bang-c-5",
-    "title": "Bảng C.5 - Hệ số $k_{c}$",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > Bảng C.5 - Hệ số $k_{c}$",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 335,
-    "line_end": 340,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_c_5"
-      ],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6493,6 +6254,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6513,6 +6276,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6533,6 +6298,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6553,6 +6320,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6566,33 +6335,17 @@
     "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
     "jurisdiction": "CQXD",
     "line_start": 429,
-    "line_end": 440,
+    "line_end": 451,
     "pdf_page_start": 51,
     "pdf_page_end": 52,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_4",
-    "anchor": "hinh-c_4",
-    "title": "![Hình C.4](../figures/images/hinh_c_4.png)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > ![Hình C.4](../figures/images/hinh_c_4.png)",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 443,
-    "line_end": 451,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_4"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6613,6 +6366,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6633,6 +6388,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6653,6 +6410,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6673,6 +6432,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6693,6 +6454,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6708,11 +6471,13 @@
     "line_start": 529,
     "line_end": 558,
     "pdf_page_start": 53,
-    "pdf_page_end": 54,
+    "pdf_page_end": 53,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6726,35 +6491,19 @@
     "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
     "jurisdiction": "CQXD",
     "line_start": 561,
-    "line_end": 582,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "line_end": 593,
+    "pdf_page_start": 53,
+    "pdf_page_end": 54,
     "adjacency": {
       "tables": [
         "bang_c_6"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_5",
-    "anchor": "hinh-c_5",
-    "title": "![Hình C.5](../figures/images/hinh_c_5.png)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > ![Hình C.5](../figures/images/hinh_c_5.png)",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 585,
-    "line_end": 593,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_5"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6768,35 +6517,18 @@
     "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
     "jurisdiction": "CQXD",
     "line_start": 596,
-    "line_end": 601,
+    "line_end": 614,
     "pdf_page_start": 54,
     "pdf_page_end": 54,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-c-6",
-    "anchor": "bang-bang-c-6",
-    "title": "Bảng C.6 - Hệ số $m_{3}$",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC C (Tham khảo) — Tính toán biến dạng của nền > Bảng C.6 - Hệ số $m_{3}$",
-    "source_file": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
-    "jurisdiction": "CQXD",
-    "line_start": 604,
-    "line_end": 614,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
+        "bang-bang-c-6",
         "bang_c_6"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6817,6 +6549,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6832,11 +6566,13 @@
     "line_start": 637,
     "line_end": 638,
     "pdf_page_start": 54,
-    "pdf_page_end": 55,
+    "pdf_page_end": 54,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6857,6 +6593,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6877,6 +6615,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6897,6 +6637,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6912,11 +6654,13 @@
     "line_start": 677,
     "line_end": 688,
     "pdf_page_start": 55,
-    "pdf_page_end": 55,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6939,6 +6683,8 @@
       "annexes": [
         "phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6952,11 +6698,12 @@
     "source_file": "annexes/phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat.md",
     "jurisdiction": "CQXD",
     "line_start": 6,
-    "line_end": 9,
+    "line_end": 31,
     "pdf_page_start": 55,
-    "pdf_page_end": 55,
+    "pdf_page_end": 56,
     "adjacency": {
       "tables": [
+        "bang-bang-d-1",
         "bang_d_1",
         "bang_d_2",
         "bang_d_3",
@@ -6964,28 +6711,8 @@
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-d-1",
-    "anchor": "bang-bang-d-1",
-    "title": "Bảng D.1 - Áp lực tính toán quy ước $R_{o}$ trên đất hòn lớn và đất cát",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC D (Tham khảo) — Áp lực tính toán quy ước trên nền đất > Bảng D.1 - Áp lực tính toán quy ước $R_{o}$ trên đất hòn lớn và đất cát",
-    "source_file": "annexes/phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 12,
-    "line_end": 31,
-    "pdf_page_start": 55,
-    "pdf_page_end": 56,
-    "adjacency": {
-      "tables": [
-        "bang_d_1"
-      ],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6999,82 +6726,23 @@
     "source_file": "annexes/phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat.md",
     "jurisdiction": "CQXD",
     "line_start": 34,
-    "line_end": 61,
-    "pdf_page_start": 56,
-    "pdf_page_end": 56,
-    "adjacency": {
-      "tables": [
-        "bang_d_1",
-        "bang_d_3"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-d-2",
-    "anchor": "bang-bang-d-2",
-    "title": "Bảng D.2 - Áp lực tính toán quy ước $R_{o}$ trên đất sét không lún ướt",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC D (Tham khảo) — Áp lực tính toán quy ước trên nền đất > Bảng D.2 - Áp lực tính toán quy ước $R_{o}$ trên đất sét không lún ướt",
-    "source_file": "annexes/phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 64,
-    "line_end": 81,
-    "pdf_page_start": 56,
-    "pdf_page_end": 56,
-    "adjacency": {
-      "tables": [
-        "bang_d_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-d-3",
-    "anchor": "bang-bang-d-3",
-    "title": "Bảng D.3 - Áp lực tính toán quy ước $R_{0}$ trên nền đất lún ướt",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC D (Tham khảo) — Áp lực tính toán quy ước trên nền đất > Bảng D.3 - Áp lực tính toán quy ước $R_{0}$ trên nền đất lún ướt",
-    "source_file": "annexes/phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 84,
-    "line_end": 96,
-    "pdf_page_start": 56,
-    "pdf_page_end": 57,
-    "adjacency": {
-      "tables": [
-        "bang_d_3"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-d-4",
-    "anchor": "bang-bang-d-4",
-    "title": "Bảng D.4 - Trị tính toán quy ước $R_{0}$ trên nền đất đắp đã ổn định",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC D (Tham khảo) — Áp lực tính toán quy ước trên nền đất > Bảng D.4 - Trị tính toán quy ước $R_{0}$ trên nền đất đắp đã ổn định",
-    "source_file": "annexes/phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 99,
     "line_end": 116,
-    "pdf_page_start": 57,
-    "pdf_page_end": 57,
+    "pdf_page_start": 56,
+    "pdf_page_end": 59,
     "adjacency": {
       "tables": [
+        "bang-bang-d-2",
+        "bang-bang-d-3",
+        "bang-bang-d-4",
+        "bang_d_1",
+        "bang_d_2",
+        "bang_d_3",
         "bang_d_4"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7088,53 +6756,18 @@
     "source_file": "annexes/phu_luc_e_cac_he_so_dung_de_tinh_toan_suc_chiu_tai_cua.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 23,
-    "pdf_page_start": 57,
-    "pdf_page_end": 59,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_1",
-    "anchor": "hinh-e_1",
-    "title": "![Hình E.1](../figures/images/hinh_e_1.png)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC E (Quy định) — Các hệ số dùng để tính toán sức chịu tải của nền > ![Hình E.1](../figures/images/hinh_e_1.png)",
-    "source_file": "annexes/phu_luc_e_cac_he_so_dung_de_tinh_toan_suc_chiu_tai_cua.md",
-    "jurisdiction": "CQXD",
-    "line_start": 26,
-    "line_end": 34,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_2",
-    "anchor": "hinh-e_2",
-    "title": "![Hình E.2](../figures/images/hinh_e_2.png)",
-    "breadcrumb": "TCVN 9362:2012 > PHỤ LỤC E (Quy định) — Các hệ số dùng để tính toán sức chịu tải của nền > ![Hình E.2](../figures/images/hinh_e_2.png)",
-    "source_file": "annexes/phu_luc_e_cac_he_so_dung_de_tinh_toan_suc_chiu_tai_cua.md",
-    "jurisdiction": "CQXD",
-    "line_start": 37,
     "line_end": 49,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_1",
+        "hinh-e_2"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7149,12 +6782,14 @@
     "jurisdiction": "CQXD",
     "line_start": 52,
     "line_end": 53,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7169,12 +6804,14 @@
     "jurisdiction": "CQXD",
     "line_start": 56,
     "line_end": 57,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7189,12 +6826,14 @@
     "jurisdiction": "CQXD",
     "line_start": 60,
     "line_end": 61,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7209,12 +6848,14 @@
     "jurisdiction": "CQXD",
     "line_start": 64,
     "line_end": 65,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7229,12 +6870,14 @@
     "jurisdiction": "CQXD",
     "line_start": 68,
     "line_end": 69,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7249,12 +6892,14 @@
     "jurisdiction": "CQXD",
     "line_start": 72,
     "line_end": 73,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7269,12 +6914,14 @@
     "jurisdiction": "CQXD",
     "line_start": 76,
     "line_end": 77,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7289,12 +6936,14 @@
     "jurisdiction": "CQXD",
     "line_start": 80,
     "line_end": 81,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7309,12 +6958,14 @@
     "jurisdiction": "CQXD",
     "line_start": 84,
     "line_end": 85,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7329,12 +6980,14 @@
     "jurisdiction": "CQXD",
     "line_start": 88,
     "line_end": 89,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7349,12 +7002,14 @@
     "jurisdiction": "CQXD",
     "line_start": 92,
     "line_end": 93,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7369,12 +7024,14 @@
     "jurisdiction": "CQXD",
     "line_start": 96,
     "line_end": 97,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7389,12 +7046,14 @@
     "jurisdiction": "CQXD",
     "line_start": 100,
     "line_end": 101,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7409,12 +7068,14 @@
     "jurisdiction": "CQXD",
     "line_start": 104,
     "line_end": 105,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7429,12 +7090,14 @@
     "jurisdiction": "CQXD",
     "line_start": 108,
     "line_end": 113,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7449,14 +7112,16 @@
     "jurisdiction": "CQXD",
     "line_start": 116,
     "line_end": 117,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [
         "phu_luc_c_tinh_toan_bien_dang_cua_nen"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7471,14 +7136,16 @@
     "jurisdiction": "CQXD",
     "line_start": 120,
     "line_end": 121,
-    "pdf_page_start": 59,
-    "pdf_page_end": 59,
+    "pdf_page_start": 57,
+    "pdf_page_end": 57,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [
         "phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7493,12 +7160,14 @@
     "jurisdiction": "CQXD",
     "line_start": 124,
     "line_end": 125,
-    "pdf_page_start": 59,
+    "pdf_page_start": 57,
     "pdf_page_end": 59,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

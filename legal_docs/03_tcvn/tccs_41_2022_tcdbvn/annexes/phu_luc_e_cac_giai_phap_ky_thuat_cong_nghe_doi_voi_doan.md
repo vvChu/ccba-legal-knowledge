@@ -589,7 +589,7 @@ Y Mô đun 5
 ## 7  MÔ ĐUN 4
 
 
-<a id="phu-luc-e-muc-7"></a>
+<a id="phu-luc-e-muc-7-dup2"></a>
 ## 7  MÔ ĐUN 3
 
 

@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_4601_2012",
+  "total_annexes": 4,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_tieu_chuan_dinh_muc_su_dung_dien_tich_lam_vie",
+      "code": "PHỤ LỤC A",
+      "title": "Tiêu chuẩn, định mức sử dụng diện tích làm việc của cán bộ, công chức trong cơ quan nhà nước",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_tieu_chuan_dinh_muc_su_dung_dien_tich_lam_vie.md",
+      "sha256": "afc1dd270f2bca8487fdffa8c50c76f5dc8bc10a9f5f421ec051c07350b49c60",
+      "clauses_count": 1,
+      "pdf_page_start": 15,
+      "pdf_page_end": 16,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_thiet_ke_phong_luu_tru_thu_vien_ki_thuat_chuy",
+      "code": "PHỤ LỤC C",
+      "title": "Thiết kế phòng lưu trữ, thư viện kĩ thuật chuyên ngành",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_thiet_ke_phong_luu_tru_thu_vien_ki_thuat_chuy.md",
+      "sha256": "7fb3b4396c9047626a84b6a0eb0e5bd0b26d3b7fc7ea2d9c483730e21731f5f5",
+      "clauses_count": 10,
+      "pdf_page_start": 16,
+      "pdf_page_end": 17,
+      "referenced_by_clauses": [
+        "muc-7-8-7-1",
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_tiet_kiem_nang_luong_trong_cong_so",
+      "code": "PHỤ LỤC D",
+      "title": "Tiết kiệm năng lượng trong công sở",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_tiet_kiem_nang_luong_trong_cong_so.md",
+      "sha256": "f59d44388918b0b09909df428714c1f12f0f824e9154a124aa9e0ff3c646f2ca",
+      "clauses_count": 16,
+      "pdf_page_start": 17,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": [
+        "muc-11-4",
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_b_thiet_ke_phong_hop_lon_phong_hoi_nghi_va_hoi",
+      "code": "PHỤ LỤC B",
+      "title": "Thiết kế phòng họp lớn (phòng hội nghị) và hội trường",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_thiet_ke_phong_hop_lon_phong_hoi_nghi_va_hoi.md",
+      "sha256": "968db1a06c5ce4fdc539ae35baeac8387cce22618d82ece87a2c330fc27c0df2",
+      "clauses_count": 5,
+      "pdf_page_start": 18,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": []
+    }
+  ]
+}

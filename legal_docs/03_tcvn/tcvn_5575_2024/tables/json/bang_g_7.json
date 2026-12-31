@@ -1,130 +1,113 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_7",
   "table_number": "G.7",
-  "table_title": "Bảng G.7 - Hệ số chiều dài tính toán của cột tiết diện không đổi với liên kết đàn hồi hai đầu",
+  "part_id": null,
+  "title": "Bảng G.7 - Hệ số chiều dài tính toán của cột tiết diện không đổi với liên kết đàn hồi hai đầu",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 11,
+  "columns_count": 6,
   "headers": [
     "Sơ đồ tính tổng quát",
     "Công thức tính hệ số µ",
     "Các trường hợp riêng",
     "Các trường hợp riêng",
     "Sơ đồ tính",
-    "Công thức tính hệ số µ",
     "Công thức tính hệ số µ"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_0c15543af3.png]",
-      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$ 0,5 ≤ μ ≤ 2,0",
-      "Các trường hợp riêng": "0 ≤ n 1  ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "n = 0",
+      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0",
+      "Các trường hợp riêng": "0 ≤ n<sub>1</sub> ≤ $\\infty$",
+      "Các trường hợp riêng_2": "n = 0",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_4782306071.png]",
-      "Công thức tính hệ số µ (2)": "$\\sqrt{\\frac{n_1 + 18}{2n_1 + 4,5}};$ (G.6) 0,7 ≤ μ ≤ 2,0",
-      "Công thức tính hệ số µ (3)": "$\\sqrt{\\frac{n_1 + 18}{2n_1 + 4,5}};$ (G.6) 0,7 ≤ μ ≤ 2,0"
+      "Công thức tính hệ số µ_2": "$\\sqrt{\\frac{n_1 + 18}{2n_1 + 4,5}};$ (G.6)<br>0,7 ≤ μ ≤ 2,0"
     },
     {
-      "_row_id": 2,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_0c15543af3.png]",
-      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$ 0,5 ≤ μ ≤ 2,0",
-      "Các trường hợp riêng": "0 ≤ n 1  ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "n = $\\infty$",
+      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0",
+      "Các trường hợp riêng": "0 ≤ n<sub>1</sub> ≤ $\\infty$",
+      "Các trường hợp riêng_2": "n = $\\infty$",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_59837f2f4e.png]",
-      "Công thức tính hệ số µ (2)": "$\\sqrt{\\frac{0,25n_1 + 5,4}{n_1 + 5,4}};$ (G.7) 0,5 ≤ μ ≤ 2,0",
-      "Công thức tính hệ số µ (3)": "$\\sqrt{\\frac{0,25n_1 + 5,4}{n_1 + 5,4}};$ (G.7) 0,5 ≤ μ ≤ 2,0"
+      "Công thức tính hệ số µ_2": "$\\sqrt{\\frac{0,25n_1 + 5,4}{n_1 + 5,4}};$ (G.7)<br>0,5 ≤ μ ≤ 2,0"
     },
     {
-      "_row_id": 3,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_0c15543af3.png]",
-      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$ 0,5 ≤ μ ≤ 2,0",
-      "Các trường hợp riêng": "0 ≤ n 1  ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "n 1  = 0",
+      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0",
+      "Các trường hợp riêng": "0 ≤ n<sub>1</sub> ≤ $\\infty$",
+      "Các trường hợp riêng_2": "n<sub>1</sub> = 0",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_502dbdf200.png]",
-      "Công thức tính hệ số µ (2)": "$\\sqrt{\\frac{n + 4}{n + 1}};$ (G.8) 1,0 ≤ μ ≤ 2,0",
-      "Công thức tính hệ số µ (3)": "$\\sqrt{\\frac{n + 4}{n + 1}};$ (G.8) 1,0 ≤ μ ≤ 2,0"
+      "Công thức tính hệ số µ_2": "$\\sqrt{\\frac{n + 4}{n + 1}};$ (G.8)<br>1,0 ≤ μ ≤ 2,0"
     },
     {
-      "_row_id": 4,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_0c15543af3.png]",
-      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$ 0,5 ≤ μ ≤ 2,0",
-      "Các trường hợp riêng": "0 ≤ n 1  ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "n 1  = $\\infty$",
+      "Công thức tính hệ số µ": "$\\sqrt{\\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0",
+      "Các trường hợp riêng": "0 ≤ n<sub>1</sub> ≤ $\\infty$",
+      "Các trường hợp riêng_2": "n<sub>1</sub> = $\\infty$",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_23704aef5e.png]",
-      "Công thức tính hệ số µ (2)": "$0,5\\sqrt{\\frac{n + 4,8}{n + 2,4}};$ (G.9) 0,5 ≤ μ ≤ 0,7",
-      "Công thức tính hệ số µ (3)": "$0,5\\sqrt{\\frac{n + 4,8}{n + 2,4}};$ (G.9) 0,5 ≤ μ ≤ 0,7"
+      "Công thức tính hệ số µ_2": "$0,5\\sqrt{\\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7"
     },
     {
-      "_row_id": 5,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_6bd1d54861.png]",
-      "Công thức tính hệ số µ": "$0,5 \\cdot \\sqrt{\\frac{(n + 4,8)(\\psi n + 4,8)}{(n + 2,4)(\\psi n + 2,4)}};$ 0,5 ≤ μ ≤ 1,0",
-      "Các trường hợp riêng": "n 1  = $\\infty$ 0,5 ≤ n ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "Ψ = $\\infty$",
+      "Công thức tính hệ số µ": "$0,5 \\cdot \\sqrt{\\frac{(n + 4,8)(\\psi n + 4,8)}{(n + 2,4)(\\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0",
+      "Các trường hợp riêng": "n<sub>1</sub> = $\\infty$<br>0,5 ≤ n ≤ $\\infty$",
+      "Các trường hợp riêng_2": "Ψ = $\\infty$",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_23704aef5e.png]",
-      "Công thức tính hệ số µ (2)": "$0,5\\sqrt{\\frac{n + 4,8}{n + 2,4}};$ (G.9) 0,5 ≤ μ ≤ 0,7",
-      "Công thức tính hệ số µ (3)": "$0,5\\sqrt{\\frac{n + 4,8}{n + 2,4}};$ (G.9) 0,5 ≤ μ ≤ 0,7"
+      "Công thức tính hệ số µ_2": "$0,5\\sqrt{\\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7"
     },
     {
-      "_row_id": 6,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_6bd1d54861.png]",
-      "Công thức tính hệ số µ": "$0,5 \\cdot \\sqrt{\\frac{(n + 4,8)(\\psi n + 4,8)}{(n + 2,4)(\\psi n + 2,4)}};$ 0,5 ≤ μ ≤ 1,0",
-      "Các trường hợp riêng": "n 1  = $\\infty$ 0,5 ≤ n ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "Ψ = 1",
+      "Công thức tính hệ số µ": "$0,5 \\cdot \\sqrt{\\frac{(n + 4,8)(\\psi n + 4,8)}{(n + 2,4)(\\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0",
+      "Các trường hợp riêng": "n<sub>1</sub> = $\\infty$<br>0,5 ≤ n ≤ $\\infty$",
+      "Các trường hợp riêng_2": "Ψ = 1",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_7ea0110907.png]",
-      "Công thức tính hệ số µ (2)": "$\\frac{n + 4,8}{2n + 4,8};$ (G.10) 0,5 ≤ μ ≤ 1,0",
-      "Công thức tính hệ số µ (3)": "$\\frac{n + 4,8}{2n + 4,8};$ (G.10) 0,5 ≤ μ ≤ 1,0"
+      "Công thức tính hệ số µ_2": "$\\frac{n + 4,8}{2n + 4,8};$ (G.10)<br>0,5 ≤ μ ≤ 1,0"
     },
     {
-      "_row_id": 7,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_6bd1d54861.png]",
-      "Công thức tính hệ số µ": "$0,5 \\cdot \\sqrt{\\frac{(n + 4,8)(\\psi n + 4,8)}{(n + 2,4)(\\psi n + 2,4)}};$ 0,5 ≤ μ ≤ 1,0",
-      "Các trường hợp riêng": "n 1  = $\\infty$ 0,5 ≤ n ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "Ψ = 0",
+      "Công thức tính hệ số µ": "$0,5 \\cdot \\sqrt{\\frac{(n + 4,8)(\\psi n + 4,8)}{(n + 2,4)(\\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0",
+      "Các trường hợp riêng": "n<sub>1</sub> = $\\infty$<br>0,5 ≤ n ≤ $\\infty$",
+      "Các trường hợp riêng_2": "Ψ = 0",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_3dac1adbb2.png]",
-      "Công thức tính hệ số µ (2)": "$\\sqrt{\\frac{n + 4,8}{2n + 4,8}};$ (G.11) 0,7 ≤ μ ≤ 1,0",
-      "Công thức tính hệ số µ (3)": "$\\sqrt{\\frac{n + 4,8}{2n + 4,8}};$ (G.11) 0,7 ≤ μ ≤ 1,0"
+      "Công thức tính hệ số µ_2": "$\\sqrt{\\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0"
     },
     {
-      "_row_id": 8,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_8426517985.png]",
-      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$ μ ≥ 1,0",
+      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0",
       "Các trường hợp riêng": "0 ≤ n ≤ $\\infty$",
-      "Các trường hợp riêng (2)": "n 1  = $\\infty$",
+      "Các trường hợp riêng_2": "n<sub>1</sub> = $\\infty$",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_3dac1adbb2.png]",
-      "Công thức tính hệ số µ (2)": "$\\sqrt{\\frac{n + 4,8}{2n + 4,8}};$ (G.11) 0,7 ≤ μ ≤ 1,0",
-      "Công thức tính hệ số µ (3)": "$\\sqrt{\\frac{n + 4,8}{2n + 4,8}};$ (G.11) 0,7 ≤ μ ≤ 1,0"
+      "Công thức tính hệ số µ_2": "$\\sqrt{\\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0"
     },
     {
-      "_row_id": 9,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_8426517985.png]",
-      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$ μ ≥ 1,0",
-      "Các trường hợp riêng": "0 ≤ n 1  ≤ π 2",
-      "Các trường hợp riêng (2)": "n = $\\infty$",
+      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0",
+      "Các trường hợp riêng": "0 ≤ n<sub>1</sub> ≤ π<sup>2</sup>",
+      "Các trường hợp riêng_2": "n = $\\infty$",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_45e8407875.png]",
-      "Công thức tính hệ số µ (2)": "$\\pi\\sqrt{\\frac{1,3}{n_1 + 3}};$ (G.12) 1,0 ≤ μ ≤ 2,0",
-      "Công thức tính hệ số µ (3)": "$\\pi\\sqrt{\\frac{1,3}{n_1 + 3}};$ (G.12) 1,0 ≤ μ ≤ 2,0"
+      "Công thức tính hệ số µ_2": "$\\pi\\sqrt{\\frac{1,3}{n_1 + 3}};$ (G.12)<br>1,0 ≤ μ ≤ 2,0"
     },
     {
-      "_row_id": 10,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_8426517985.png]",
-      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$ μ ≥ 1,0",
-      "Các trường hợp riêng": "0 ≤ n 1  ≤ π 2",
-      "Các trường hợp riêng (2)": "n = 0",
+      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0",
+      "Các trường hợp riêng": "0 ≤ n<sub>1</sub> ≤ π<sup>2</sup>",
+      "Các trường hợp riêng_2": "n = 0",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_3ef3424953.png]",
-      "Công thức tính hệ số µ (2)": "$\\frac{\\pi}{\\sqrt{n_1}}$",
-      "Công thức tính hệ số µ (3)": "(G.13)"
+      "Công thức tính hệ số µ_2": "$\\frac{\\pi}{\\sqrt{n_1}} \\qquad (G.13)$"
     },
     {
-      "_row_id": 11,
       "Sơ đồ tính tổng quát": "[Sơ đồ: figures/images/tbl_g_7_8426517985.png]",
-      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$ μ ≥ 1,0",
-      "Các trường hợp riêng": "n 1 > π 2",
-      "Các trường hợp riêng (2)": "n = 0",
+      "Công thức tính hệ số µ": "$\\pi\\sqrt{\\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0",
+      "Các trường hợp riêng": "n<sub>1</sub>> π<sup>2</sup>",
+      "Các trường hợp riêng_2": "n = 0",
       "Sơ đồ tính": "[Sơ đồ: figures/images/tbl_g_7_3ef3424953.png]",
-      "Công thức tính hệ số µ (2)": "1,0",
-      "Công thức tính hệ số µ (3)": "(G.13)"
+      "Công thức tính hệ số µ_2": "1,0 (G.13)"
     }
   ],
   "footnotes": [
-    "Các ký hiệu trong Bảng G.7:\n$n = \\frac{C_m L}{EI}$\n$n_1 = \\frac{C_n L^3}{EI};$\n$C_{m}$ là hệ số độ cứng của liên kết đàn hồi, bằng giá trị của mô men phản lực tại tiết diện gối tựa khi nó bị xoay một góc bằng 1,0;\n$C_{n}$ là hệ số độ cứng của gối tựa đàn hồi, bằng giá trị của phản lực tại tiết diện gối tựa khi nó bị xê dịch 1,0 đơn vị."
+    "Các ký hiệu trong Bảng G.7: $n = \\frac{C_m L}{EI}$ $n_1 = \\frac{C_n L^3}{EI};$ $C_{m}$ là hệ số độ cứng của liên kết đàn hồi, bằng giá trị của mô men phản lực tại tiết diện gối tựa khi nó bị xoay một góc bằng 1,0; $C_{n}$ là hệ số độ cứng của gối tựa đàn hồi, bằng giá trị của phản lực tại tiết diện gối tựa khi nó bị xê dịch 1,0 đơn vị."
   ]
 }

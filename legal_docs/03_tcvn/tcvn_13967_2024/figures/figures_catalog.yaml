@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_13967_2024
 standard: TCVN 13967 2024
 total_figures: 31
+total_supporting_media: 0
 figures:
 - figure_id: FIG_A_1
   slug: a_1
@@ -16,6 +18,9 @@ figures:
   - word/media/image2.png
   source_rids:
   - rId5
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_2
   slug: a_2
   tag: A.2
@@ -28,6 +33,9 @@ figures:
   - word/media/image3.png
   source_rids:
   - rId6
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_3
   slug: a_3
   tag: A.3
@@ -41,6 +49,9 @@ figures:
   - word/media/image4.png
   source_rids:
   - rId7
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_4
   slug: a_4
   tag: A.4
@@ -54,6 +65,9 @@ figures:
   - word/media/image5.png
   source_rids:
   - rId8
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_5
   slug: a_5
   tag: A.5
@@ -67,6 +81,9 @@ figures:
   - word/media/image6.png
   source_rids:
   - rId9
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_6
   slug: a_6
   tag: A.6
@@ -81,6 +98,9 @@ figures:
   - word/media/image7.png
   source_rids:
   - rId10
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_7
   slug: a_7
   tag: A.7
@@ -95,6 +115,9 @@ figures:
   - word/media/image8.png
   source_rids:
   - rId11
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_8
   slug: a_8
   tag: A.8
@@ -108,6 +131,9 @@ figures:
   - word/media/image9.png
   source_rids:
   - rId12
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_9
   slug: a_9
   tag: A.9
@@ -121,6 +147,9 @@ figures:
   - word/media/image10.png
   source_rids:
   - rId13
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_10
   slug: a_10
   tag: A.10
@@ -133,6 +162,9 @@ figures:
   - word/media/image11.png
   source_rids:
   - rId14
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_11
   slug: a_11
   tag: A.11
@@ -147,6 +179,9 @@ figures:
   source_rids:
   - rId15
   - rId16
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_12
   slug: a_12
   tag: A.12
@@ -160,6 +195,9 @@ figures:
   - word/media/image14.png
   source_rids:
   - rId17
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_13
   slug: a_13
   tag: A.13
@@ -173,6 +211,9 @@ figures:
   - word/media/image15.png
   source_rids:
   - rId18
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_14
   slug: a_14
   tag: A.14
@@ -185,6 +226,9 @@ figures:
   - word/media/image16.png
   source_rids:
   - rId19
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_15
   slug: a_15
   tag: A.15
@@ -200,6 +244,9 @@ figures:
   source_rids:
   - rId20
   - rId21
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_16
   slug: a_16
   tag: A.16
@@ -212,6 +259,9 @@ figures:
   - word/media/image19.png
   source_rids:
   - rId22
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_17
   slug: a_17
   tag: A.17
@@ -225,6 +275,9 @@ figures:
   - word/media/image20.png
   source_rids:
   - rId23
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_18
   slug: a_18
   tag: A.18
@@ -238,6 +291,9 @@ figures:
   - word/media/image21.png
   source_rids:
   - rId24
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_19
   slug: a_19
   tag: A.19
@@ -250,6 +306,9 @@ figures:
   - word/media/image22.png
   source_rids:
   - rId25
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_20
   slug: a_20
   tag: A.20
@@ -263,6 +322,9 @@ figures:
   - word/media/image23.png
   source_rids:
   - rId26
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_21
   slug: a_21
   tag: A.21
@@ -275,6 +337,9 @@ figures:
   - word/media/image24.png
   source_rids:
   - rId27
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_22
   slug: a_22
   tag: A.22
@@ -288,6 +353,9 @@ figures:
   - word/media/image25.png
   source_rids:
   - rId28
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_23
   slug: a_23
   tag: A.23
@@ -300,6 +368,9 @@ figures:
   - word/media/image26.png
   source_rids:
   - rId29
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_24
   slug: a_24
   tag: A.24
@@ -313,6 +384,9 @@ figures:
   - word/media/image27.png
   source_rids:
   - rId30
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_25
   slug: a_25
   tag: A.25
@@ -326,6 +400,9 @@ figures:
   - word/media/image28.png
   source_rids:
   - rId31
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_26
   slug: a_26
   tag: A.26
@@ -339,6 +416,9 @@ figures:
   - word/media/image29.png
   source_rids:
   - rId32
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_27
   slug: a_27
   tag: A.27
@@ -351,6 +431,9 @@ figures:
   - word/media/image30.png
   source_rids:
   - rId33
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_28
   slug: a_28
   tag: A.28
@@ -363,6 +446,9 @@ figures:
   - word/media/image31.png
   source_rids:
   - rId34
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_29
   slug: a_29
   tag: A.29
@@ -375,6 +461,9 @@ figures:
   - word/media/image32.png
   source_rids:
   - rId35
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_30
   slug: a_30
   tag: A.30
@@ -387,6 +476,9 @@ figures:
   - word/media/image33.png
   source_rids:
   - rId36
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_A_31
   slug: a_31
   tag: A.31
@@ -401,3 +493,6 @@ figures:
   source_rids:
   - rId37
   - rId38
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null

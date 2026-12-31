@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "3",
-  "table_title": "Bảng 3 - Cường độ sức kháng trên thân cọc đóng hoặc ép $f_{i}$",
+  "part_id": null,
+  "title": "Bảng 3 - Cường độ sức kháng trên thân cọc đóng hoặc ép $f_{i}$",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 13,
+  "columns_count": 11,
   "headers": [
     "Chiều sâu trung bình của lớp đất m",
     "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2",
@@ -13,13 +19,11 @@
     "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,6",
     "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,7",
     "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,8",
-    "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,8",
     "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,9",
     "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Chiều sâu trung bình của lớp đất m": "1",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "35",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "23",
@@ -33,7 +37,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "2"
     },
     {
-      "_row_id": 2,
       "Chiều sâu trung bình của lớp đất m": "2",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "42",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "30",
@@ -47,7 +50,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "4"
     },
     {
-      "_row_id": 3,
       "Chiều sâu trung bình của lớp đất m": "3",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "48",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "35",
@@ -61,7 +63,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "5"
     },
     {
-      "_row_id": 4,
       "Chiều sâu trung bình của lớp đất m": "4",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "53",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "38",
@@ -75,7 +76,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "5"
     },
     {
-      "_row_id": 5,
       "Chiều sâu trung bình của lớp đất m": "5",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "56",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "40",
@@ -89,7 +89,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 6,
       "Chiều sâu trung bình của lớp đất m": "6",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "58",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "42",
@@ -103,7 +102,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 7,
       "Chiều sâu trung bình của lớp đất m": "8",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "62",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "44",
@@ -117,7 +115,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 8,
       "Chiều sâu trung bình của lớp đất m": "10",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "65",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "46",
@@ -131,7 +128,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 9,
       "Chiều sâu trung bình của lớp đất m": "15",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "72",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "51",
@@ -145,7 +141,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 10,
       "Chiều sâu trung bình của lớp đất m": "20",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "79",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "56",
@@ -159,7 +154,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 11,
       "Chiều sâu trung bình của lớp đất m": "25",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "86",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "61",
@@ -173,7 +167,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 12,
       "Chiều sâu trung bình của lớp đất m": "30",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "93",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "66",
@@ -187,7 +180,6 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": "6"
     },
     {
-      "_row_id": 13,
       "Chiều sâu trung bình của lớp đất m": "≥ 35",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt to và vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — ≤ 0,2": "100",
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — hạt nhỏ — Đất dính ứng với chỉ số sệt $I_{L}$ — 0,3": "70",
@@ -201,12 +193,12 @@
       "Cường độ sức kháng trên thân cọc đặc và cọc ống có lõi đất hạ bằng phương pháp đóng hoặc ép $f_{i}$ kPa — Cát chặt vừa — Đất dính ứng với chỉ số sệt $I_{L}$ — 1,0": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH 1:** Khi xác định trị số cường độ sức kháng $f_{i}$ trên thân cọc phải chia từng lớp đất thành các lớp phân tố đất đồng nhất dày tối đa 2 m, chiều sâu trung bình của các lớp phân tố tính theo cách như ở chú thích Bảng 2. Đối với các phép tính sơ bộ có thể lấy cả chiều dày mỗi lớp đất trong phạm vi chiều dài cọc.",
-    "fn_2": "**CHÚ THÍCH 2:** Đối với những trường hợp chiều sâu lớp đất và chỉ số sệt $I_{L}$ của đất dính có giá trị trung gian, trị số cường độ sức kháng $f_{i}$ được xác định bằng nội suy.",
-    "fn_3": "**CHÚ THÍCH 3:** Cường độ sức kháng $f_{i}$ đối với cát chặt lấy tăng thêm 30 % so với trị số ghi trong bảng này.",
-    "fn_4": "**CHÚ THÍCH 4:** Cường độ sức kháng $f_{i}$ của cát pha và sét pha có hệ số rỗng e < 0,5 và của sét có hệ số rỗng e < 0,6 đều lấy tăng 15 % so với trị số trong Bảng 3 cho chỉ số sệt bất kỳ.",
-    "fn_5": "**CHÚ THÍCH 5:** Đối với đất cát pha ứng với chỉ số dẻo $I_{P}$ ≤ 4 và hệ số rỗng e < 0,8 sức kháng tính toán $q_{b}$ và $f_{i}$ được xác định như đối với cát bụi chặt vừa.",
-    "fn_6": "**CHÚ THÍCH 6:** Trong tính toán, chỉ số sệt của đất lấy theo giá trị dự báo ở giai đoạn sử dụng của công trình."
-  }
+  "footnotes": [
+    "CHÚ THÍCH 1: Khi xác định trị số cường độ sức kháng $f_{i}$ trên thân cọc phải chia từng lớp đất thành các lớp phân tố đất đồng nhất dày tối đa 2 m, chiều sâu trung bình của các lớp phân tố tính theo cách như ở chú thích Bảng 2. Đối với các phép tính sơ bộ có thể lấy cả chiều dày mỗi lớp đất trong phạm vi chiều dài cọc.",
+    "CHÚ THÍCH 2: Đối với những trường hợp chiều sâu lớp đất và chỉ số sệt $I_{L}$ của đất dính có giá trị trung gian, trị số cường độ sức kháng $f_{i}$ được xác định bằng nội suy.",
+    "CHÚ THÍCH 3: Cường độ sức kháng $f_{i}$ đối với cát chặt lấy tăng thêm 30 % so với trị số ghi trong bảng này.",
+    "CHÚ THÍCH 4: Cường độ sức kháng $f_{i}$ của cát pha và sét pha có hệ số rỗng e < 0,5 và của sét có hệ số rỗng e < 0,6 đều lấy tăng 15 % so với trị số trong Bảng 3 cho chỉ số sệt bất kỳ.",
+    "CHÚ THÍCH 5: Đối với đất cát pha ứng với chỉ số dẻo $I_{P}$ ≤ 4 và hệ số rỗng e < 0,8 sức kháng tính toán $q_{b}$ và $f_{i}$ được xác định như đối với cát bụi chặt vừa.",
+    "CHÚ THÍCH 6: Trong tính toán, chỉ số sệt của đất lấy theo giá trị dự báo ở giai đoạn sử dụng của công trình."
+  ]
 }

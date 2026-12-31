@@ -22,10 +22,9 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-1-1"
       ]
     },
@@ -47,13 +46,15 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Diện tích đất xây dựng cho các cơ sở thực tập hoặc thí nghiệm lớn như bãi nghiệm vật liệu xây dựng, trại chân nuôi, ruộng vườn thí nghiệm, bãi tập lái xe v.v... không vào tiêu chuẩn đất xây dựng."
+      ],
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
       "referenced_by_clauses": [
-        "bang-bang-02",
-        "muc-2-6"
+        "muc-2-6",
+        "muc-2-8"
       ]
     },
     {
@@ -75,10 +76,9 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-3-7"
       ]
     },
@@ -100,11 +100,11 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-04",
-        "muc-3-14"
+        "muc-3-14",
+        "muc-3-18"
       ]
     },
     {
@@ -125,11 +125,11 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-05",
-        "muc-3-15"
+        "muc-3-15",
+        "muc-3-18"
       ]
     },
     {
@@ -152,10 +152,9 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-3-19"
       ]
     },
@@ -178,10 +177,10 @@
       "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-07"
+        "muc-3-20"
       ]
     },
     {
@@ -203,11 +202,11 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-08",
-        "muc-3-25"
+        "muc-3-25",
+        "muc-3-28"
       ]
     },
     {
@@ -229,11 +228,11 @@
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 8,
+      "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-09",
-        "muc-3-26"
+        "muc-3-26",
+        "muc-3-28"
       ]
     },
     {
@@ -254,11 +253,11 @@
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-10",
-        "muc-3-36"
+        "muc-3-36",
+        "muc-3-37"
       ]
     },
     {
@@ -279,12 +278,13 @@
       ],
       "csv_path": "tables/csv/bang_11.csv",
       "json_path": "tables/json/bang_11.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với các trường có những yêu cầu đặc biệt như trường âm nhạc, nghệ thuật ngoại ngữ... Cơ cấu các phòng trong thư viện cần thay đồi và bổ sung theo luận chứng kinh tế kỹ thuật."
+      ],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-11",
         "muc-3-38"
       ]
     },
@@ -310,10 +310,9 @@
       "json_path": "tables/json/bang_12.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-12",
         "muc-3-40"
       ]
     },
@@ -336,10 +335,9 @@
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 11,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-13",
         "muc-3-41"
       ]
     },
@@ -363,10 +361,9 @@
       "json_path": "tables/json/bang_14.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-14",
         "muc-3-42"
       ]
     },
@@ -387,13 +384,16 @@
       ],
       "csv_path": "tables/csv/bang_15.csv",
       "json_path": "tables/json/bang_15.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: a) Sảnh và nơi để mũ nón áo lấy theo số lượng học sinh tính toán nhân với hệ số 1.4 (tính hệ số lượng giáo sư, cán bộ giảng dạy, nhân viên phục vụ, học viên hệ bồi dưỡng công tác khoa học).",
+        "b) Khi thiết kế trường đại học số lượng nữ để tính toán khu vệ sinh phụ thuộc vào thành phần nhân khẩu của học sinh (tỉ lệ học sinh nữ lấy khoảng 30-30% trong các trường đại học tổng hợp, kỹ thuật và nông nghiệp, 60-70% trong các trường sư phạm,kinh tế, y khoa và nghệ thuật."
+      ],
+      "pdf_page_start": 13,
+      "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-15",
-        "muc-3-48"
+        "muc-3-48",
+        "muc-3-53"
       ]
     },
     {
@@ -420,12 +420,15 @@
       ],
       "csv_path": "tables/csv/bang_16.csv",
       "json_path": "tables/json/bang_16.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: Chú thích.",
+        "a) Số lượng các công trình thể dục thể thao của trường đại học thể dục thể thao theo luận chững kinh tế kỹ thuật",
+        "b) Cho phép những trường hợp đặc biệt thiết kế bể bơi có mái che kích thước 50 x22 đối với một trường hay một cụm trường đại học có số lượng học sinh tính toán trên 10000 người và bể bơi đặt tại trường có số lượng học sinh lớn nhất"
+      ],
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "bang-bang-16",
         "muc-3-54"
       ]
     },
@@ -445,13 +448,18 @@
       ],
       "csv_path": "tables/csv/bang_18.csv",
       "json_path": "tables/json/bang_18.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH: 1) Diện tích ở bao gồm cả diện tích để học sinh tự học",
+        "2) Đối với nhà ở của học sinh cần thiết kế giường hai tầng cho cả nam và nữ với chiều cao tầng nhà 3,3m.",
+        "3) Tuỳ theo loại trường mà tổ chức không gian cho học sinh phù hợp với yêu cầu đào tạo, sinh hoạt, mỗi phòng ở không ít hơn 2 người và không quá 8 người.",
+        "4) Khu vệ sinh bố trí theo phòng ở, tránh các khu vệ sinh công cộng"
+      ],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
       "referenced_by_clauses": [
-        "bang-bang-18",
-        "muc-3-61"
+        "muc-3-61",
+        "muc-3-63"
       ]
     },
     {
@@ -477,10 +485,9 @@
       "json_path": "tables/json/bang_19.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
       "referenced_by_clauses": [
-        "bang-bang-19",
         "muc-3-63"
       ]
     },
@@ -504,13 +511,17 @@
       ],
       "csv_path": "tables/csv/bang_20.csv",
       "json_path": "tables/json/bang_20.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: a) Diện tích quầy bách hóa và công nghệ phẩm kể cả chỗ bán hàng và chứa hàng.",
+        "b) Diện tích quầy giải khát bao gồm cả chỗ ngồi, nơi bán hàng, chế biến và để cốc chén.",
+        "c) Diện tích chỗ cắt tóc, may vá tính 6m2/chỗ."
+      ],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-20",
-        "muc-3-69"
+        "muc-3-69",
+        "muc-3-71"
       ]
     },
     {
@@ -530,12 +541,14 @@
       ],
       "csv_path": "tables/csv/bang_21.csv",
       "json_path": "tables/json/bang_21.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: a) Trạm y tế trường đại học không thiết kế quá 30 giường bệnh nhân. Dành 1/6 – 1/5 giường cho bệnh nhân nặng và cách li, số giường này phân bổ thành phòng một hoặc hai giường.",
+        "b) Ngoài các quy định trên, khi thiết kế cần tham khảo, tiêu chuẩn thiết kế bệnh viện hiện hành."
+      ],
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-21",
         "muc-3-71"
       ]
     },
@@ -558,10 +571,9 @@
       "json_path": "tables/json/bang_22.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 17,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-22",
         "muc-3-72"
       ]
     },
@@ -582,13 +594,15 @@
       ],
       "csv_path": "tables/csv/bang_23.csv",
       "json_path": "tables/json/bang_23.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Khi xác định giới hạn tầng cho phép bố trí đối với hội trường giảng đường dốc độ cao của sàn tính theo độ cao của tầng ghế đầu tiên."
+      ],
+      "pdf_page_start": 18,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-23",
-        "muc-4-12"
+        "muc-4-12",
+        "muc-4-14"
       ]
     }
   ]

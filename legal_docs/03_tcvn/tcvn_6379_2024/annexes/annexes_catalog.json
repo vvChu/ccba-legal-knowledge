@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_6379_2024",
+  "total_annexes": 4,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_cau_tao_tru_nuoc_chua_chay",
+      "code": "PHỤ LỤC A",
+      "title": "Cấu tạo trụ nước chữa cháy",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_cau_tao_tru_nuoc_chua_chay.md",
+      "sha256": "dc6f25cf18f203bcf780a918a3a5cb195f1f9db27682828885e6ae777bd78aa8",
+      "clauses_count": 1,
+      "pdf_page_start": 2,
+      "pdf_page_end": 4,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_lap_dat_tru_nuoc_chua_chay_noi",
+      "code": "PHỤ LỤC B",
+      "title": "Lắp đặt trụ nước chữa cháy nổi",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_lap_dat_tru_nuoc_chua_chay_noi.md",
+      "sha256": "7ff60e407c0f626c11e0e15119b9d6a79225a0df6c1ac79c2def97a0eded1ba6",
+      "clauses_count": 1,
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_cot_lay_nuoc_chua_chay",
+      "code": "PHỤ LỤC C",
+      "title": "Cột lấy nước chữa cháy",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_c_cot_lay_nuoc_chua_chay.md",
+      "sha256": "bbfc3e70d88dd1d0b68bf3848046c31b122effa4a19a10065a528028549a5b93",
+      "clauses_count": 1,
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "referenced_by_clauses": [
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_ho_tru_nuoc_chua_chay_ngam",
+      "code": "PHỤ LỤC D",
+      "title": "Hố trụ nước chữa cháy ngầm",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_ho_tru_nuoc_chua_chay_ngam.md",
+      "sha256": "adfe024ba79b15156487c0eec27085e0ea455d3b3eaa772a342c5b6619e8605d",
+      "clauses_count": 1,
+      "pdf_page_start": 6,
+      "pdf_page_end": 6,
+      "referenced_by_clauses": [
+        "phu-luc-d"
+      ]
+    }
+  ]
+}

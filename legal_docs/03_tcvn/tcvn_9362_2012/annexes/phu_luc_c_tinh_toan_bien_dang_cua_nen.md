@@ -57,12 +57,12 @@ $$p_{oz} = \alpha \times (p - p_{\text{đ}}) = \alpha \times p_o \qquad (\text{C
 
 3) Áp lực tiêu chuẩn ở độ sâu z theo phương thẳng đứng qua điểm góc của móng chữ nhật tính theo công thức:
 
-$$p_{oz}^g = \frac{\alpha_1}{4} \times p_o \qquad (\text{C.2})$$
+$$p_{oz}^g = \frac{\alpha_1}{4} \times p_o \qquad (C.2)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID123" -->
 
 trong đó:
 
-$_{1}$ là hệ số xác định theo Bảng C.1 nhưng thay giá trị m bằng $m_{1}$ = $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$.
+$_{1}$ là hệ số xác định theo Bảng C.1 nhưng thay giá trị m bằng $m_{1}$ = $\frac{z}{b}$.
 
 <a id="bang-bang-c-1"></a>
 ### Bảng C.1 - Hệ số
@@ -104,7 +104,7 @@ $_{1}$ là hệ số xác định theo Bảng C.1 nhưng thay giá trị m bằn
 <a id="muc-c-1-3"></a>
 ### C.1.3  Sự phân bố theo độ sâu áp lực pháp tuyến tại điểm C nào đó trong hoặc ngoài phạm vi của móng có áp lực thêm ở đáy móng $p_{0}$ sẽ tìm được bằng cách dùng phương pháp điểm góc.
 
-Trong phương pháp này áp lực $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ theo phương thẳng đứng qua điểm C xác định bằng tổng đại số áp lực tại các điểm góc của bốn móng ảo (Hình C.2) chịu áp lực phân bố đều, theo công thức:
+Trong phương pháp này áp lực $p_{oz}^{c}$ theo phương thẳng đứng qua điểm C xác định bằng tổng đại số áp lực tại các điểm góc của bốn móng ảo (Hình C.2) chịu áp lực phân bố đều, theo công thức:
 
 $$p_{oz}^c = \sum_{1}^{4} p_{oz}^g \qquad (\text{C.3})$$
 <!-- formula_id: "F_TCVN_9362_2012_RID128" -->
@@ -153,7 +153,7 @@ Nếu giới hạn dưới của tầng chịu nén đã tìm được kết th�
 ### C.1.6  Độ lún nền móng theo phương pháp cộng lớp xác định (có hoặc không kể đến ảnh hưởng của các móng lân cận) theo công thức:
 
 
-$$S = \beta \times \sum_{1}^{n} \frac{p_i \times h_i}{E_i} \qquad (\text{C.5})$$
+$$S = \beta \times \sum_{1}^{n} \frac{p_i \times h_i}{E_i} \qquad (C.5)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID131" -->
 
 trong đó:

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_c",
   "table_number": "PLC",
-  "table_title": "Bảng Phụ lục C",
+  "part_id": null,
+  "title": "Bảng Phụ lục C",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 12,
   "headers": [
     "Ngày tháng/ ca kíp",
     "Số của máy bôm và động cơ $N^{0}$",
@@ -19,7 +25,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ngày tháng/ ca kíp": "1",
       "Số của máy bôm và động cơ $N^{0}$": "2",
       "Thời gian khởi động, dùng hay kiểm tra máy": "3",

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_15",
   "table_number": "15",
-  "table_title": "Bảng 15",
+  "part_id": null,
+  "title": "Bảng 15",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 3,
   "headers": [
     "Tên phòng",
     "Đơn vị tính",
@@ -10,17 +16,18 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Tên phòng": "1",
       "Đơn vị tính": "2",
       "Diện tích $m^{2}$ hoặc số lượng thiết bị": "3"
     },
     {
-      "_row_id": 2,
-      "Tên phòng": "1- Các sảnh và nơi để mũ nón\n2- Khu vệ sinh\n3- Các phòng kho trong các nhà học cho các thiết bị học tập, sinh hoạt\n4- Các kho đồ đạc khác\n&nbsp;&nbsp;\\- Các trường dưới 2000 học sinh\n&nbsp;&nbsp;\\- các trường trên 2000 học sinh",
-      "Đơn vị tính": "1 chỗ\nhọc sinh\n100 học sinh\n100 học sinh\n-",
-      "Diện tích $m^{2}$ hoặc số lượng thiết bị": "0.15\n1 xí, tiểu, 1 chậu rửa cho 40 học sinh nữ\n1 xí, tiểu, 1 chậu rửa cho 40 học sinh nam\n3\n2\n1.5"
+      "Tên phòng": "1- Các sảnh và nơi để mũ nón<br>2- Khu vệ sinh<br>3- Các phòng kho trong các nhà học cho các thiết bị học tập, sinh hoạt<br>4- Các kho đồ đạc khác<br>&nbsp;&nbsp;\\- Các trường dưới 2000 học sinh<br>&nbsp;&nbsp;\\- các trường trên 2000 học sinh",
+      "Đơn vị tính": "1 chỗ<br>học sinh<br>100 học sinh<br>100 học sinh<br>-",
+      "Diện tích $m^{2}$ hoặc số lượng thiết bị": "0.15<br>1 xí, tiểu, 1 chậu rửa cho 40 học sinh nữ<br>1 xí, tiểu, 1 chậu rửa cho 40 học sinh nam<br>3<br>2<br>1.5"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: a) Sảnh và nơi để mũ nón áo lấy theo số lượng học sinh tính toán nhân với hệ số 1.4 (tính hệ số lượng giáo sư, cán bộ giảng dạy, nhân viên phục vụ, học viên hệ bồi dưỡng công tác khoa học).",
+    "b) Khi thiết kế trường đại học số lượng nữ để tính toán khu vệ sinh phụ thuộc vào thành phần nhân khẩu của học sinh (tỉ lệ học sinh nữ lấy khoảng 30-30% trong các trường đại học tổng hợp, kỹ thuật và nông nghiệp, 60-70% trong các trường sư phạm,kinh tế, y khoa và nghệ thuật."
+  ]
 }

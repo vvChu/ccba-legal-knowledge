@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 5.3 — Đường bao thiết kế cho mô men uốn trong tường mảnh</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

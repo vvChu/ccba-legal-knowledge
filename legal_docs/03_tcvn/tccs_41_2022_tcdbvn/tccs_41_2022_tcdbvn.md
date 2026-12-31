@@ -6,7 +6,7 @@ description: Tiêu chuẩn khảo sát, thiết kế nền đường ô tô trê
 tags:
 - tcvn
 - tieu_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2022-10-01'
 resource: legal_docs/03_tcvn/tccs_41_2022_tcdbvn/tccs_41_2022_tcdbvn.md
 id: tccs_41_2022_tcdbvn
 doc_id: tccs_41_2022_tcdbvn
@@ -3196,4 +3196,4 @@ Toàn bộ 1 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

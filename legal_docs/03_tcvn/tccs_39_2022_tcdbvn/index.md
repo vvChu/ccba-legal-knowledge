@@ -26,9 +26,9 @@
 - [3  QUA ĐIỀU TRA, DỰ BÁO TRÊN ĐƯỜNG CÓ TRỤC XE NẶNG NHẤT PMAX = 150 KN THÔNG QUA](./tccs_39_2022_tcdbvn.md#muc-3) `[L2356–L2377]` *(tr. 55)*
 - [4  NỀN ĐẤT CÓ MÔ ĐUN ĐÀN HỒI BẰNG 40 MPA](./tccs_39_2022_tcdbvn.md#muc-4) `[L2380–L2413]` *(tr. 55)*
 - [6  TINH ỨNG SUẤT DO TẢI TRỌNG XE:](./tccs_39_2022_tcdbvn.md#muc-6) `[L2416–L2435]` *(tr. 56)*
-- [7  TINH ỨNG SUẤT NHIỆT THEO ĐIỀU 8.3.6:](./tccs_39_2022_tcdbvn.md#muc-7) `[L2438–L2475]` *(tr. 56)*
+- [7  TINH ỨNG SUẤT NHIỆT THEO ĐIỀU 8.3.6:](./tccs_39_2022_tcdbvn.md#muc-7) `[L2438–L2475]` *(tr. 57)*
 - [8  KIỂM TOÁN CÁC ĐIỀU KIỆN GIỚI HẠN:](./tccs_39_2022_tcdbvn.md#muc-8) `[L2478–L2499]` *(tr. 57)*
 - [B.2  Ví dụ tính toán chiều dày mặt đường BTXM thông thường trường hợp kết cấu](./tccs_39_2022_tcdbvn.md#muc-b-2) `[L2502–L2505]` *(tr. 58)*
-- [B.2.1  Số liệu xuất phát:](./tccs_39_2022_tcdbvn.md#muc-b-2-1) `[L2508–L2513]` *(tr. 58)*
-- [B.2.2  Dự kiến kết cấu mặt đường:](./tccs_39_2022_tcdbvn.md#muc-b-2-2) `[L2526–L2543]` *(tr. 58)*
-- [5  KIÉM TOAN CAC DIÉU KIÉN GIDI HAN:](./tccs_39_2022_tcdbvn.md#muc-5) `[L2684–L2723]` *(tr. 61)*
+- [B.2.1  Số liệu xuất phát:](./tccs_39_2022_tcdbvn.md#muc-b-2-1) `[L2508–L2522]` *(tr. 58)*
+- [B.2.2  Dự kiến kết cấu mặt đường:](./tccs_39_2022_tcdbvn.md#muc-b-2-2) `[L2525–L2642]` *(tr. 58)*
+- [1  SHT.COST+CHT.SINT](./tccs_39_2022_tcdbvn.md#muc-1-dup2) `[L2645–L2719]` *(tr. 61)*

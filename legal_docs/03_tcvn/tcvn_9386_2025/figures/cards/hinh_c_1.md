@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình C.1 — Liên kết dầm - cột liên hợp ở cột biên dưới tác dụng của mô men âm trong mặt phẳng vuông góc với mặt tiền</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

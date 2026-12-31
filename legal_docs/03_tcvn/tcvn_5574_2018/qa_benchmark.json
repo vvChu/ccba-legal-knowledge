@@ -259,13 +259,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$F \\le F_u \\qquad (1)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$F \\le F_u \\qquad (1)$$ (tcvn_5574_2018.md#formula-1).",
-    "anchor": "formula-1",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 5.2.2  Tính toán cấu kiện bê tông theo độ bền của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.2  Tính toán cấu kiện bê tông theo độ bền (tcvn_5574_2018.md#muc-5-2-2).",
     "anchor": "muc-5-2-2",
@@ -413,13 +406,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$F \\le F_{crc,u} \\qquad (2)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$F \\le F_{crc,u} \\qquad (2)$$ (tcvn_5574_2018.md#formula-2).",
-    "anchor": "formula-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 5.3.3  Nội lực chịu bởi cấu kiện bê tông cốt thép khi hình thành các vết nứt thẳng góc cần được xác định từ tính toán cấu kiện bê tông cốt thép như đối với vật thể đặc có kể đến các biến dạng đàn hồi trong cốt thép và biến dạng không đàn hồi trong bê tông chịu kéo và chịu nén với ứng suất pháp lớn nhất khi kéo trong bê tông bằng giá trị tính toán của cường độ chịu kéo dọc trục của bê tông $R_{bt,ser}$. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.3.3  Nội lực chịu bởi cấu kiện bê tông cốt thép khi hình thành các vết nứt thẳng góc cần được xác định từ tính toán cấu kiện bê tông cốt thép như đối với vật thể đặc có kể đến các biến dạng đàn hồi trong cốt thép và biến dạng không đàn hồi trong bê tông chịu kéo và chịu nén với ứng suất pháp lớn nhất khi kéo trong bê tông bằng giá trị tính toán của cường độ chịu kéo dọc trục của bê tông $R_{bt,ser}$. (tcvn_5574_2018.md#muc-5-3-3).",
     "anchor": "muc-5-3-3",
@@ -462,13 +448,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$a_{crc} \\le a_{crc,u} \\qquad (3)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$a_{crc} \\le a_{crc,u} \\qquad (3)$$ (tcvn_5574_2018.md#formula-3).",
-    "anchor": "formula-3",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 5.4.3  Chiều rộng vết nứt thẳng góc được xác định bằng tích của biến dạng tương đối trung bình của cốt thép trên đoạn giữa các vết nứt và chiều dài đoạn này. Biến dạng tương đối trung bình giữa các vết nứt được xác định có kể đến sự làm việc của bê tông chịu kéo giữa các vết nứt. Biến dạng tương đối của cốt thép tại vết nứt được xác định từ tính toán đàn hồi quy ước cấu kiện bê tông cốt thép có vết nứt với việc sử dụng mô đun biến dạng quy đổi của bê tông chịu nén được xác định có kể đến ảnh hưởng của biến dạng không đàn hồi của bê tông vùng chịu nén, hoặc theo mô hình biến dạng phi tuyến. Khoảng cách giữa các vết nứt được xác định theo các điều kiện mà hiệu số nội lực trong cốt thép dọc tại tiết diện có vết nứt và giữa các vết nứt cần phải được chịu bởi lực bám dính của cốt thép với bê tông trên chiều dài đoạn này. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.4.3  Chiều rộng vết nứt thẳng góc được xác định bằng tích của biến dạng tương đối trung bình của cốt thép trên đoạn giữa các vết nứt và chiều dài đoạn này. Biến dạng tương đối trung bình giữa các vết nứt được xác định có kể đến sự làm việc của bê tông chịu kéo giữa các vết nứt. Biến dạng tương đối của cốt thép tại vết nứt được xác định từ tính toán đàn hồi quy ước cấu kiện bê tông cốt thép có vết nứt với việc sử dụng mô đun biến dạng quy đổi của bê tông chịu nén được xác định có kể đến ảnh hưởng của biến dạng không đàn hồi của bê tông vùng chịu nén, hoặc theo mô hình biến dạng phi tuyến. Khoảng cách giữa các vết nứt được xác định theo các điều kiện mà hiệu số nội lực trong cốt thép dọc tại tiết diện có vết nứt và giữa các vết nứt cần phải được chịu bởi lực bám dính của cốt thép với bê tông trên chiều dài đoạn này. (tcvn_5574_2018.md#muc-5-4-3).",
     "anchor": "muc-5-4-3",
@@ -493,13 +472,6 @@
     "question": "Quy định tại 5.5.1  Tính toán cấu kiện bê tông cốt thép theo biến dạng được tiến hành theo điều kiện mà độ võng hoặc chuyển vị của kết cấu f do ngoại lực không được vượt quá giá trị giới hạn cho phép của độ võng hoặc chuyển vị $f_{u}$ (xem Phụ lục M): của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.5.1  Tính toán cấu kiện bê tông cốt thép theo biến dạng được tiến hành theo điều kiện mà độ võng hoặc chuyển vị của kết cấu f do ngoại lực không được vượt quá giá trị giới hạn cho phép của độ võng hoặc chuyển vị $f_{u}$ (xem Phụ lục M): (tcvn_5574_2018.md#muc-5-5-1).",
     "anchor": "muc-5-5-1",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$f \\le f_u \\qquad (4)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$f \\le f_u \\qquad (4)$$ (tcvn_5574_2018.md#formula-4).",
-    "anchor": "formula-4",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -595,41 +567,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng 1 - Cấp và mác bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 1 - Cấp và mác bê tông (tcvn_5574_2018.md#bang-bang-01).",
-    "anchor": "bang-bang-01",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 2 - Cấp cường độ chịu kéo dọc trục của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 2 - Cấp cường độ chịu kéo dọc trục của bê tông (tcvn_5574_2018.md#bang-bang-02).",
-    "anchor": "bang-bang-02",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 3 - Mác chống thấm nước của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 3 - Mác chống thấm nước của bê tông (tcvn_5574_2018.md#bang-bang-03).",
-    "anchor": "bang-bang-03",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 4 - Mác khối lượng thể tích trung bình của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 4 - Mác khối lượng thể tích trung bình của bê tông (tcvn_5574_2018.md#bang-bang-04).",
-    "anchor": "bang-bang-04",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 5 - Mác tự ứng suất của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 5 - Mác tự ứng suất của bê tông (tcvn_5574_2018.md#bang-bang-05).",
-    "anchor": "bang-bang-05",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 6.1.1.7  Khi không có căn cứ thực nghiệm riêng thì không cho phép sử dụng bê tông hạt nhỏ cho các kết cấu bê tông cốt thép chịu tác dụng của tải trọng lặp lại nhiều lần, cũng như cho các kết cấu ứng suất trước có nhịp lớn hơn 12 m với cốt thép bằng dây kéo nguội và cáp. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.1.7  Khi không có căn cứ thực nghiệm riêng thì không cho phép sử dụng bê tông hạt nhỏ cho các kết cấu bê tông cốt thép chịu tác dụng của tải trọng lặp lại nhiều lần, cũng như cho các kết cấu ứng suất trước có nhịp lớn hơn 12 m với cốt thép bằng dây kéo nguội và cáp. (tcvn_5574_2018.md#muc-6-1-1-7).",
     "anchor": "muc-6-1-1-7",
@@ -672,27 +609,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng 6 - Các cường độ tiêu chuẩn của bê tông, $R_{b,n}$ và $ R_{bt,n}$, và các cường độ tính toán của bê tông đối với các trạng thái giới hạn thứ hai, $ R_{b,ser}$ và $ R_{bt,ser}$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 6 - Các cường độ tiêu chuẩn của bê tông, $R_{b,n}$ và $ R_{bt,n}$, và các cường độ tính toán của bê tông đối với các trạng thái giới hạn thứ hai, $ R_{b,ser}$ và $ R_{bt,ser}$ (tcvn_5574_2018.md#bang-bang-06).",
-    "anchor": "bang-bang-06",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 7 - Các cường độ tính toán của bê tông, $R_{b}$ và $ R_{bt}$, đối với các trạng thái giới hạn thứ nhất của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 7 - Các cường độ tính toán của bê tông, $R_{b}$ và $ R_{bt}$, đối với các trạng thái giới hạn thứ nhất (tcvn_5574_2018.md#bang-bang-07).",
-    "anchor": "bang-bang-07",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 8 - Cường độ chịu kéo tính toán của bê tông đối với các trạng thái giới hạn thứ nhất $R_{bt}$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 8 - Cường độ chịu kéo tính toán của bê tông đối với các trạng thái giới hạn thứ nhất $R_{bt}$ (tcvn_5574_2018.md#bang-bang-08).",
-    "anchor": "bang-bang-08",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 6.1.3  Các đặc trưng biến dạng của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.3  Các đặc trưng biến dạng của bê tông (tcvn_5574_2018.md#muc-6-1-3).",
     "anchor": "muc-6-1-3",
@@ -710,13 +626,6 @@
     "question": "Quy định tại 6.1.3.2  Các giá trị biến dạng tương đối giới hạn của bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất lấy như sau: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.3.2  Các giá trị biến dạng tương đối giới hạn của bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất lấy như sau: (tcvn_5574_2018.md#muc-6-1-3-2).",
     "anchor": "muc-6-1-3-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 9 - Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 9 - Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng (tcvn_5574_2018.md#bang-bang-09).",
-    "anchor": "bang-bang-09",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -749,20 +658,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng 10 - Mô đun đàn hồi ban đầu của bê tông khi nén và khi kéo, $E_{b}$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 10 - Mô đun đàn hồi ban đầu của bê tông khi nén và khi kéo, $E_{b}$ (tcvn_5574_2018.md#bang-bang-10).",
-    "anchor": "bang-bang-10",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 11 - Hệ số từ biến của bê tông $\\varphi_{b,cr}$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 11 - Hệ số từ biến của bê tông $\\varphi_{b,cr}$ (tcvn_5574_2018.md#bang-bang-11).",
-    "anchor": "bang-bang-11",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 6.1.4  Các biểu đồ biến dạng của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.4  Các biểu đồ biến dạng của bê tông (tcvn_5574_2018.md#muc-6-1-4).",
     "anchor": "muc-6-1-4",
@@ -780,13 +675,6 @@
     "question": "Quy định tại 6.1.4.2  Đối với biểu đồ ba đoạn thẳng (Hình 1a) thì ứng suất nén của bê tông $\\sigma_{b}$, phụ thuộc vào biến dạng co ngắn tương đối của bê tông $\\epsilon_{b}$, được xác định theo các công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.4.2  Đối với biểu đồ ba đoạn thẳng (Hình 1a) thì ứng suất nén của bê tông $\\sigma_{b}$, phụ thuộc vào biến dạng co ngắn tương đối của bê tông $\\epsilon_{b}$, được xác định theo các công thức: (tcvn_5574_2018.md#muc-6-1-4-2).",
     "anchor": "muc-6-1-4-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 1](figures/images/hinh_1.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 1](figures/images/hinh_1.png) (tcvn_5574_2018.md#hinh-1).",
-    "anchor": "hinh-1",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -924,27 +812,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng 12 - Cường độ chịu kéo tiêu chuẩn của cốt thép $R_{s,n}$ và cường độ chịu kéo tính toán của cốt thép đối với các trạng thái giới hạn thứ hai $ R_{s,ser}$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 12 - Cường độ chịu kéo tiêu chuẩn của cốt thép $R_{s,n}$ và cường độ chịu kéo tính toán của cốt thép đối với các trạng thái giới hạn thứ hai $ R_{s,ser}$ (tcvn_5574_2018.md#bang-bang-12).",
-    "anchor": "bang-bang-12",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 13 - Cường độ tính toán chịu kéo và chịu nén của cốt thép đối với các trạng thái giới hạn thứ nhất của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 13 - Cường độ tính toán chịu kéo và chịu nén của cốt thép đối với các trạng thái giới hạn thứ nhất (tcvn_5574_2018.md#bang-bang-13).",
-    "anchor": "bang-bang-13",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 14 - Cường độ chịu kéo tính toán của cốt thép ngang (cốt thép đai và các thanh uốn xiên) đối với các trạng thái giới hạn thứ nhất của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 14 - Cường độ chịu kéo tính toán của cốt thép ngang (cốt thép đai và các thanh uốn xiên) đối với các trạng thái giới hạn thứ nhất (tcvn_5574_2018.md#bang-bang-14).",
-    "anchor": "bang-bang-14",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 6.2.3  Các đặc trưng biến dạng của cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.3  Các đặc trưng biến dạng của cốt thép (tcvn_5574_2018.md#muc-6-2-3).",
     "anchor": "muc-6-2-3",
@@ -983,13 +850,6 @@
     "question": "Quy định tại 6.2.4.1  Các biểu đồ biến dạng của cốt thép được sử dụng khi tính toán các cấu kiện bê tông cốt thép theo mô hình biến dạng phi tuyến. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4.1  Các biểu đồ biến dạng của cốt thép được sử dụng khi tính toán các cấu kiện bê tông cốt thép theo mô hình biến dạng phi tuyến. (tcvn_5574_2018.md#muc-6-2-4-1).",
     "anchor": "muc-6-2-4-1",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 2](figures/images/hinh_2.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 2](figures/images/hinh_2.png) (tcvn_5574_2018.md#hinh-2).",
-    "anchor": "hinh-2",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1050,20 +910,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 3](figures/images/hinh_3.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 3](figures/images/hinh_3.png) (tcvn_5574_2018.md#hinh-3).",
-    "anchor": "hinh-3",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 4](figures/images/hinh_4.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 4](figures/images/hinh_4.png) (tcvn_5574_2018.md#hinh-4).",
-    "anchor": "hinh-4",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 7.2.4  Tính toán độ bền các cấu kiện bê tông khi có tác dụng của lực cắt được tiến hành theo điều kiện mà tổng của tỉ số giữa ứng suất kéo chính và cường độ chịu kéo dọc trục tính toán, ($\\sigma_{mt}$/$ R_{bt}$), và tỉ số giữa ứng suất nén chính và cường độ chịu nén tính toán dọc trục, ($\\sigma_{mc}$/$ R_{b}$), không được vượt quá 1,0, nghĩa là ($\\sigma_{mt}$/$ R_{bt}$) + ($\\sigma_{mc}$/$ R_{b}$) ≤ 1,0. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 7.2.4  Tính toán độ bền các cấu kiện bê tông khi có tác dụng của lực cắt được tiến hành theo điều kiện mà tổng của tỉ số giữa ứng suất kéo chính và cường độ chịu kéo dọc trục tính toán, ($\\sigma_{mt}$/$ R_{bt}$), và tỉ số giữa ứng suất nén chính và cường độ chịu nén tính toán dọc trục, ($\\sigma_{mc}$/$ R_{b}$), không được vượt quá 1,0, nghĩa là ($\\sigma_{mt}$/$ R_{bt}$) + ($\\sigma_{mc}$/$ R_{b}$) ≤ 1,0. (tcvn_5574_2018.md#muc-7-2-4).",
     "anchor": "muc-7-2-4",
@@ -1113,27 +959,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$N \\le R_{b}A_{b} \\tag{21}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N \\le R_{b}A_{b} \\tag{21}$$ (tcvn_5574_2018.md#formula-21).",
-    "anchor": "formula-21",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N \\le \\varphiR_{b} A \\tag{23}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N \\le \\varphiR_{b} A \\tag{23}$$ (tcvn_5574_2018.md#formula-23).",
-    "anchor": "formula-23",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 15 - Hệ số φ khi có tác dụng dài hạn của tải trọng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 15 - Hệ số φ khi có tác dụng dài hạn của tải trọng (tcvn_5574_2018.md#bang-bang-15).",
-    "anchor": "bang-bang-15",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 7.3.4  Tính toán các cấu kiện bê tông chịu nén lệch tâm khi lực nén dọc trục nằm ngoài phạm vi tiết diện ngang của cấu kiện được tiến hành theo các điều kiện (24) và (25). của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 7.3.4  Tính toán các cấu kiện bê tông chịu nén lệch tâm khi lực nén dọc trục nằm ngoài phạm vi tiết diện ngang của cấu kiện được tiến hành theo các điều kiện (24) và (25). (tcvn_5574_2018.md#muc-7-3-4).",
     "anchor": "muc-7-3-4",
@@ -1151,27 +976,6 @@
     "question": "Quy định tại 7.4  Tính toán cấu kiện bê tông chịu uốn theo nội lực giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 7.4  Tính toán cấu kiện bê tông chịu uốn theo nội lực giới hạn (tcvn_5574_2018.md#muc-7-4).",
     "anchor": "muc-7-4",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M \\le M_u \\tag{28}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M \\le M_u \\tag{28}$$ (tcvn_5574_2018.md#formula-28).",
-    "anchor": "formula-28",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_u = R_{bt} W \\tag{29}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_u = R_{bt} W \\tag{29}$$ (tcvn_5574_2018.md#formula-29).",
-    "anchor": "formula-29",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$W = \\frac{bh^2}{6} \\tag{30}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$W = \\frac{bh^2}{6} \\tag{30}$$ (tcvn_5574_2018.md#formula-30).",
-    "anchor": "formula-30",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1281,13 +1085,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$M \\le M_{u} \\tag{33}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M \\le M_{u} \\tag{33}$$ (tcvn_5574_2018.md#formula-33).",
-    "anchor": "formula-33",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.3.2  Giá trị $M_{u}$ đối với cấu kiện chịu uốn tiết diện chữ nhật (Hình 5) khi ξ = x/$ h_{0}$ ≤ $\\xi_{R}$ được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.3.2  Giá trị $M_{u}$ đối với cấu kiện chịu uốn tiết diện chữ nhật (Hình 5) khi ξ = x/$ h_{0}$ ≤ $\\xi_{R}$ được xác định theo công thức: (tcvn_5574_2018.md#muc-8-1-2-3-2).",
     "anchor": "muc-8-1-2-3-2",
@@ -1295,51 +1092,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$M_u = R_b b x (h_0 - 0,5x) + R_{sc} A'_s (h_0 - a') \\tag{34}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_u = R_b b x (h_0 - 0,5x) + R_{sc} A'_s (h_0 - a') \\tag{34}$$ (tcvn_5574_2018.md#formula-34).",
-    "anchor": "formula-34",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$x = \\frac{R_s A_s - R_{sc} A'_s}{R_b b} \\tag{35}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$x = \\frac{R_s A_s - R_{sc} A'_s}{R_b b} \\tag{35}$$ (tcvn_5574_2018.md#formula-35).",
-    "anchor": "formula-35",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 5](figures/images/hinh_5.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 5](figures/images/hinh_5.png) (tcvn_5574_2018.md#hinh-5).",
-    "anchor": "hinh-5",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.3.3  Giá trị $M_{u}$ đối với cấu kiện chịu uốn có cánh nằm trong vùng chịu nén (tiết diện chữ T và chữ I), khi ξ = x/$ h_{0}$ ≤ $\\xi_{R}$ được xác định phụ thuộc vào vị trí biên vùng chịu nén: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.3.3  Giá trị $M_{u}$ đối với cấu kiện chịu uốn có cánh nằm trong vùng chịu nén (tiết diện chữ T và chữ I), khi ξ = x/$ h_{0}$ ≤ $\\xi_{R}$ được xác định phụ thuộc vào vị trí biên vùng chịu nén: (tcvn_5574_2018.md#muc-8-1-2-3-3).",
     "anchor": "muc-8-1-2-3-3",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_u = R_b b x (h_0 - 0,5x) + R_b (b'_f - b) h'_f (h_0 - 0,5 h'_f) + R_{sc} A'_s (h_0 - a') \\tag{37}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_u = R_b b x (h_0 - 0,5x) + R_b (b'_f - b) h'_f (h_0 - 0,5 h'_f) + R_{sc} A'_s (h_0 - a') \\tag{37}$$ (tcvn_5574_2018.md#formula-37).",
-    "anchor": "formula-37",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$x = \\frac{R_s A_s - R_{sc} A'_s - R_b (b'_f - b) h'_f}{R_b b} \\tag{38}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$x = \\frac{R_s A_s - R_{sc} A'_s - R_b (b'_f - b) h'_f}{R_b b} \\tag{38}$$ (tcvn_5574_2018.md#formula-38).",
-    "anchor": "formula-38",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 6](figures/images/hinh_6.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 6](figures/images/hinh_6.png) (tcvn_5574_2018.md#hinh-6).",
-    "anchor": "hinh-6",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1365,13 +1120,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$N e \\le R_b b x (h_0 - 0,5x) + R_{sc} A'_s (h_0 - a') \\qquad (39)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N e \\le R_b b x (h_0 - 0,5x) + R_{sc} A'_s (h_0 - a') \\qquad (39)$$ (tcvn_5574_2018.md#formula-39).",
-    "anchor": "formula-39",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.4  Tính toán cấu kiện bê tông cốt thép chịu nén lệch tâm theo nội lực giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.4  Tính toán cấu kiện bê tông cốt thép chịu nén lệch tâm theo nội lực giới hạn (tcvn_5574_2018.md#muc-8-1-2-4).",
     "anchor": "muc-8-1-2-4",
@@ -1386,20 +1134,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$x = \\frac{N + R_s A_s - R_{sc} A'_s}{R_b b} \\qquad (42)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$x = \\frac{N + R_s A_s - R_{sc} A'_s}{R_b b} \\qquad (42)$$ (tcvn_5574_2018.md#formula-42).",
-    "anchor": "formula-42",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 7](figures/images/hinh_7.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 7](figures/images/hinh_7.png) (tcvn_5574_2018.md#hinh-7).",
-    "anchor": "hinh-7",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.4.2  Giá trị hệ số uốn dọc η khi tính toán kết cấu theo sơ đồ không biến dạng được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.4.2  Giá trị hệ số uốn dọc η khi tính toán kết cấu theo sơ đồ không biến dạng được xác định theo công thức: (tcvn_5574_2018.md#muc-8-1-2-4-2).",
     "anchor": "muc-8-1-2-4-2",
@@ -1407,37 +1141,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$D = k_{b}E_{b} I + k_{s}E_{s}I_{s} \\tag{46}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$D = k_{b}E_{b} I + k_{s}E_{s}I_{s} \\tag{46}$$ (tcvn_5574_2018.md#formula-46).",
-    "anchor": "formula-46",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.4.3  Tính toán độ bền tiết diện chữ nhật của các cấu kiện chịu nén lệch tâm với cốt thép nằm ở các phía đối diện nhau trong mặt phẳng uốn của tiết diện, khi độ lệch tâm của lực dọc $e_{0}$ ≤ h/30 và độ mảnh $ L_{0}$/h ≤ 20, được phép tiến hành theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.4.3  Tính toán độ bền tiết diện chữ nhật của các cấu kiện chịu nén lệch tâm với cốt thép nằm ở các phía đối diện nhau trong mặt phẳng uốn của tiết diện, khi độ lệch tâm của lực dọc $e_{0}$ ≤ h/30 và độ mảnh $ L_{0}$/h ≤ 20, được phép tiến hành theo điều kiện: (tcvn_5574_2018.md#muc-8-1-2-4-3).",
     "anchor": "muc-8-1-2-4-3",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N \\le N_{u} \\tag{49}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N \\le N_{u} \\tag{49}$$ (tcvn_5574_2018.md#formula-49).",
-    "anchor": "formula-49",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{u} = φ( R_{b} A+ R_{sc}A_{s,tot} ) \\tag{50}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{u} = φ( R_{b} A+ R_{sc}A_{s,tot} ) \\tag{50}$$ (tcvn_5574_2018.md#formula-50).",
-    "anchor": "formula-50",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 16 - Hệ số φ khi có tác dụng dài hạn của tải trọng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 16 - Hệ số φ khi có tác dụng dài hạn của tải trọng (tcvn_5574_2018.md#bang-bang-16).",
-    "anchor": "bang-bang-16",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1456,72 +1162,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$N \\le N_{u} \\tag{51}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N \\le N_{u} \\tag{51}$$ (tcvn_5574_2018.md#formula-51).",
-    "anchor": "formula-51",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{u} = R_{s}A_{s,tot} \\tag{52}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{u} = R_{s}A_{s,tot} \\tag{52}$$ (tcvn_5574_2018.md#formula-52).",
-    "anchor": "formula-52",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.6  Tính toán cấu kiện bê tông cốt thép chịu kéo lệch tâm theo nội lực giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.6  Tính toán cấu kiện bê tông cốt thép chịu kéo lệch tâm theo nội lực giới hạn (tcvn_5574_2018.md#muc-8-1-2-6).",
     "anchor": "muc-8-1-2-6",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N e \\le M_u \\tag{53}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N e \\le M_u \\tag{53}$$ (tcvn_5574_2018.md#formula-53).",
-    "anchor": "formula-53",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N e' \\le M'_u \\tag{54}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N e' \\le M'_u \\tag{54}$$ (tcvn_5574_2018.md#formula-54).",
-    "anchor": "formula-54",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_u = R_s A_s (h_0 - a') \\tag{55}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_u = R_s A_s (h_0 - a') \\tag{55}$$ (tcvn_5574_2018.md#formula-55).",
-    "anchor": "formula-55",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M'_u = R_s A'_s (h_0 - a') \\tag{56}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M'_u = R_s A'_s (h_0 - a') \\tag{56}$$ (tcvn_5574_2018.md#formula-56).",
-    "anchor": "formula-56",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_u = R_b b x (h_0 - 0,5x) + R_{sc} A'_s (h_0 - a') \\tag{57}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_u = R_b b x (h_0 - 0,5x) + R_{sc} A'_s (h_0 - a') \\tag{57}$$ (tcvn_5574_2018.md#formula-57).",
-    "anchor": "formula-57",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$x = \\frac{R_s A_s - R_{sc} A'_s - N}{R_b b} \\tag{58}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$x = \\frac{R_s A_s - R_{sc} A'_s - N}{R_b b} \\tag{58}$$ (tcvn_5574_2018.md#formula-58).",
-    "anchor": "formula-58",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 8](figures/images/hinh_8.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 8](figures/images/hinh_8.png) (tcvn_5574_2018.md#hinh-8).",
-    "anchor": "hinh-8",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1554,30 +1197,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 9](figures/images/hinh_9.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 9](figures/images/hinh_9.png) (tcvn_5574_2018.md#hinh-9).",
-    "anchor": "hinh-9",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.7.4  Khi tính toán độ bền tiết diện thẳng góc trong trường hợp tổng quát (xem Hình 9) thì sử dụng: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.7.4  Khi tính toán độ bền tiết diện thẳng góc trong trường hợp tổng quát (xem Hình 9) thì sử dụng: (tcvn_5574_2018.md#muc-8-1-2-7-4).",
     "anchor": "muc-8-1-2-7-4",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{x} = M_{xd} + Ne_{x} \\tag{66}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{x} = M_{xd} + Ne_{x} \\tag{66}$$ (tcvn_5574_2018.md#formula-66).",
-    "anchor": "formula-66",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{y} = M_{yd} + Ne_{y} \\tag{67}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{y} = M_{yd} + Ne_{y} \\tag{67}$$ (tcvn_5574_2018.md#formula-67).",
-    "anchor": "formula-67",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1624,13 +1246,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\epsilon_{bt,max} \\le \\epsilon_{bt,u} \\tag{85}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\epsilon_{bt,max} \\le \\epsilon_{bt,u} \\tag{85}$$ (tcvn_5574_2018.md#formula-85).",
-    "anchor": "formula-85",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.2.7.11  Giá trị giới hạn của các biến dạng tương đối của bê tông $\\epsilon_{b,u}$ và $\\epsilon_{bt,u}$ khi biểu đồ biến dạng đổi dấu (nén và kéo) trong tiết diện ngang của bê tông của cấu kiện (uốn, nén lệch tâm hoặc kéo lệch tâm với độ lệch tâm lớn) được lấy lần lượt bằng $\\epsilon_{b2}$ và $\\epsilon_{bt2}$. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2.7.11  Giá trị giới hạn của các biến dạng tương đối của bê tông $\\epsilon_{b,u}$ và $\\epsilon_{bt,u}$ khi biểu đồ biến dạng đổi dấu (nén và kéo) trong tiết diện ngang của bê tông của cấu kiện (uốn, nén lệch tâm hoặc kéo lệch tâm với độ lệch tâm lớn) được lấy lần lượt bằng $\\epsilon_{b2}$ và $\\epsilon_{bt2}$. (tcvn_5574_2018.md#muc-8-1-2-7-11).",
     "anchor": "muc-8-1-2-7-11",
@@ -1659,13 +1274,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$Q \\le \\varphi_{b1}R_{b}bh_{0} \\tag{88}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q \\le \\varphi_{b1}R_{b}bh_{0} \\tag{88}$$ (tcvn_5574_2018.md#formula-88).",
-    "anchor": "formula-88",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.3.3  Tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng chịu lực cắt của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.3.3  Tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng chịu lực cắt (tcvn_5574_2018.md#muc-8-1-3-3).",
     "anchor": "muc-8-1-3-3",
@@ -1680,76 +1288,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 10](figures/images/hinh_10.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 10](figures/images/hinh_10.png) (tcvn_5574_2018.md#hinh-10).",
-    "anchor": "hinh-10",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q \\le Q_{b} + Q_{sw} \\tag{89}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q \\le Q_{b} + Q_{sw} \\tag{89}$$ (tcvn_5574_2018.md#formula-89).",
-    "anchor": "formula-89",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{sw} = \\varphi_{sw}q_{sw} C \\tag{91}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{sw} = \\varphi_{sw}q_{sw} C \\tag{91}$$ (tcvn_5574_2018.md#formula-91).",
-    "anchor": "formula-91",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$q_{sw} = \\frac{R_{sw} A_{sw}}{s_w} \\qquad (92)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$q_{sw} = \\frac{R_{sw} A_{sw}}{s_w} \\qquad (92)$$ (tcvn_5574_2018.md#formula-92).",
-    "anchor": "formula-92",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{1} \\le Q_{b,1} + Q_{sw,1} \\tag{93}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{1} \\le Q_{b,1} + Q_{sw,1} \\tag{93}$$ (tcvn_5574_2018.md#formula-93).",
-    "anchor": "formula-93",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{b,1} = 0,5 R_{bt}bh_{0} \\tag{94}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{b,1} = 0,5 R_{bt}bh_{0} \\tag{94}$$ (tcvn_5574_2018.md#formula-94).",
-    "anchor": "formula-94",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{sw,1} = q_{sw}h_{0} \\tag{95}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{sw,1} = q_{sw}h_{0} \\tag{95}$$ (tcvn_5574_2018.md#formula-95).",
-    "anchor": "formula-95",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$q_{sw} \\ge 0,25 R_{bt} b \\tag{96}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$q_{sw} \\ge 0,25 R_{bt} b \\tag{96}$$ (tcvn_5574_2018.md#formula-96).",
-    "anchor": "formula-96",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_b = \\frac{4\\varphi_{b2} h_0^2 q_{sw}}{C} \\tag{97}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_b = \\frac{4\\varphi_{b2} h_0^2 q_{sw}}{C} \\tag{97}$$ (tcvn_5574_2018.md#formula-97).",
-    "anchor": "formula-97",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\frac{s_{w,\\max}}{h_0} = \\frac{R_{bt} b h_0}{Q} \\tag{98}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\frac{s_{w,\\max}}{h_0} = \\frac{R_{bt} b h_0}{Q} \\tag{98}$$ (tcvn_5574_2018.md#formula-98).",
-    "anchor": "formula-98",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.3.3.2  Ảnh hưởng của các ứng suất nén và kéo khi tính toán dải bê tông giữa các tiết diện nghiêng và khi tính toán các tiết diện nghiêng cần được kể đến bằng hệ số $\\varphi_{n}$ mà vế phải các điều kiện (88), (90) hoặc (94) phải nhân vào. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.3.3.2  Ảnh hưởng của các ứng suất nén và kéo khi tính toán dải bê tông giữa các tiết diện nghiêng và khi tính toán các tiết diện nghiêng cần được kể đến bằng hệ số $\\varphi_{n}$ mà vế phải các điều kiện (88), (90) hoặc (94) phải nhân vào. (tcvn_5574_2018.md#muc-8-1-3-3-2).",
     "anchor": "muc-8-1-3-3-2",
@@ -1760,34 +1298,6 @@
     "question": "Quy định tại 8.1.3.4  Tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng chịu mô men của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.3.4  Tính toán cấu kiện bê tông cốt thép theo tiết diện nghiêng chịu mô men (tcvn_5574_2018.md#muc-8-1-3-4).",
     "anchor": "muc-8-1-3-4",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M \\le M_{s} + M_{sw} \\tag{99}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M \\le M_{s} + M_{sw} \\tag{99}$$ (tcvn_5574_2018.md#formula-99).",
-    "anchor": "formula-99",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 11](figures/images/hinh_11.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 11](figures/images/hinh_11.png) (tcvn_5574_2018.md#hinh-11).",
-    "anchor": "hinh-11",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{s} = N_{s}z_{s} \\tag{100}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{s} = N_{s}z_{s} \\tag{100}$$ (tcvn_5574_2018.md#formula-100).",
-    "anchor": "formula-100",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{sw} = 0,5 Q_{sw} C \\tag{101}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{sw} = 0,5 Q_{sw} C \\tag{101}$$ (tcvn_5574_2018.md#formula-101).",
-    "anchor": "formula-101",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1820,79 +1330,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$T \\le 0,1 R_{b}b^{2} h \\tag{102}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$T \\le 0,1 R_{b}b^{2} h \\tag{102}$$ (tcvn_5574_2018.md#formula-102).",
-    "anchor": "formula-102",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.4.2.2  Tính toán độ bền các tiết diện không gian được tiến hành theo điều kiện (Hình 12): của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.4.2.2  Tính toán độ bền các tiết diện không gian được tiến hành theo điều kiện (Hình 12): (tcvn_5574_2018.md#muc-8-1-4-2-2).",
     "anchor": "muc-8-1-4-2-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$T \\le T_{sw} + T_{s} \\tag{103}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$T \\le T_{sw} + T_{s} \\tag{103}$$ (tcvn_5574_2018.md#formula-103).",
-    "anchor": "formula-103",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 12](figures/images/hinh_12.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 12](figures/images/hinh_12.png) (tcvn_5574_2018.md#hinh-12).",
-    "anchor": "hinh-12",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$T_{sw} = 0,9 N_{sw}Z_{2} \\tag{104}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$T_{sw} = 0,9 N_{sw}Z_{2} \\tag{104}$$ (tcvn_5574_2018.md#formula-104).",
-    "anchor": "formula-104",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$T_s = 0,9 N_s \\frac{z_1}{C} z_2 \\qquad (105)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$T_s = 0,9 N_s \\frac{z_1}{C} z_2 \\qquad (105)$$ (tcvn_5574_2018.md#formula-105).",
-    "anchor": "formula-105",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{sw} = q_{sw,1}C_{sw} \\tag{106}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{sw} = q_{sw,1}C_{sw} \\tag{106}$$ (tcvn_5574_2018.md#formula-106).",
-    "anchor": "formula-106",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$q_{sw,1} = \\frac{R_{sw} A_{sw,1}}{s_w} \\qquad (107)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$q_{sw,1} = \\frac{R_{sw} A_{sw,1}}{s_w} \\qquad (107)$$ (tcvn_5574_2018.md#formula-107).",
-    "anchor": "formula-107",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$C_{sw} = \\delta \\cdot C \\qquad (108)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$C_{sw} = \\delta \\cdot C \\qquad (108)$$ (tcvn_5574_2018.md#formula-108).",
-    "anchor": "formula-108",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{s} = R_{s}A_{s,1} \\tag{110}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{s} = R_{s}A_{s,1} \\tag{110}$$ (tcvn_5574_2018.md#formula-110).",
-    "anchor": "formula-110",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$T_{1} \\le T_{sw,1} + T_{s,1} \\tag{111}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$T_{1} \\le T_{sw,1} + T_{s,1} \\tag{111}$$ (tcvn_5574_2018.md#formula-111).",
-    "anchor": "formula-111",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -1960,13 +1400,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 13](figures/images/hinh_13.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 13](figures/images/hinh_13.png) (tcvn_5574_2018.md#hinh-13).",
-    "anchor": "hinh-13",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.5.3  Tính toán các cấu kiện chịu nén cục bộ khi đặt lưới thép hàn (cốt thép hạn chế biến dạng ngang) được tiến hành theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.5.3  Tính toán các cấu kiện chịu nén cục bộ khi đặt lưới thép hàn (cốt thép hạn chế biến dạng ngang) được tiến hành theo điều kiện: (tcvn_5574_2018.md#muc-8-1-5-3).",
     "anchor": "muc-8-1-5-3",
@@ -1988,27 +1421,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 14](figures/images/hinh_14.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 14](figures/images/hinh_14.png) (tcvn_5574_2018.md#hinh-14).",
-    "anchor": "hinh-14",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 15](figures/images/hinh_15.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 15](figures/images/hinh_15.png) (tcvn_5574_2018.md#hinh-15).",
-    "anchor": "hinh-15",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 16](figures/images/hinh_16.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 16](figures/images/hinh_16.png) (tcvn_5574_2018.md#hinh-16).",
-    "anchor": "hinh-16",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.6.2  Tính toán chọc thủng cấu kiện chịu lực tập trung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.6.2  Tính toán chọc thủng cấu kiện chịu lực tập trung (tcvn_5574_2018.md#muc-8-1-6-2).",
     "anchor": "muc-8-1-6-2",
@@ -2023,65 +1435,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\mu_{s,xy} = \\frac{n_x A_{sx} L_x + n_y A_{sy} L_y}{A_{b,\\text{loc},\\text{ef}} s} \\qquad (123)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\mu_{s,xy} = \\frac{n_x A_{sx} L_x + n_y A_{sy} L_y}{A_{b,\\text{loc},\\text{ef}} s} \\qquad (123)$$ (tcvn_5574_2018.md#formula-123).",
-    "anchor": "formula-123",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$F_{b,u} = R_{bt}A_{b} \\tag{124}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$F_{b,u} = R_{bt}A_{b} \\tag{124}$$ (tcvn_5574_2018.md#formula-124).",
-    "anchor": "formula-124",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$A_{b} = uh_{0} \\tag{125}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$A_{b} = uh_{0} \\tag{125}$$ (tcvn_5574_2018.md#formula-125).",
-    "anchor": "formula-125",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 17](figures/images/hinh_17.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 17](figures/images/hinh_17.png) (tcvn_5574_2018.md#hinh-17).",
-    "anchor": "hinh-17",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.6.2.2  Tính toán chọc thủng cho cấu kiện có cốt thép ngang chịu lực tập trung (Hình 18) được tiến hành theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.6.2.2  Tính toán chọc thủng cho cấu kiện có cốt thép ngang chịu lực tập trung (Hình 18) được tiến hành theo điều kiện: (tcvn_5574_2018.md#muc-8-1-6-2-2).",
     "anchor": "muc-8-1-6-2-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$F \\le F_{b,u} + F_{sw,u} \\tag{126}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$F \\le F_{b,u} + F_{sw,u} \\tag{126}$$ (tcvn_5574_2018.md#formula-126).",
-    "anchor": "formula-126",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$F_{sw,u} = 0,8 q_{sw} u \\tag{127}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$F_{sw,u} = 0,8 q_{sw} u \\tag{127}$$ (tcvn_5574_2018.md#formula-127).",
-    "anchor": "formula-127",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$q_{sw} = \\frac{R_{sw} A_{sw}}{s_w} \\qquad (128)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$q_{sw} = \\frac{R_{sw} A_{sw}}{s_w} \\qquad (128)$$ (tcvn_5574_2018.md#formula-128).",
-    "anchor": "formula-128",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 18](figures/images/hinh_18.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 18](figures/images/hinh_18.png) (tcvn_5574_2018.md#hinh-18).",
-    "anchor": "hinh-18",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2100,23 +1456,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$M_{b,u} = R_{bt}W_{b}h_{0} \\tag{130}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{b,u} = R_{bt}W_{b}h_{0} \\tag{130}$$ (tcvn_5574_2018.md#formula-130).",
-    "anchor": "formula-130",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.6.3.2  Tính toán chọc thủng cấu kiện có cốt thép ngang khi có tác dụng đồng thời của lực tập trung và mô men uốn tập trung được tiến hành theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.6.3.2  Tính toán chọc thủng cấu kiện có cốt thép ngang khi có tác dụng đồng thời của lực tập trung và mô men uốn tập trung được tiến hành theo điều kiện: (tcvn_5574_2018.md#muc-8-1-6-3-2).",
     "anchor": "muc-8-1-6-3-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{sw,u} = 0,8 q_{sw}W_{sw} \\tag{133}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{sw,u} = 0,8 q_{sw}W_{sw} \\tag{133}$$ (tcvn_5574_2018.md#formula-133).",
-    "anchor": "formula-133",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2156,58 +1498,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 19](figures/images/hinh_19.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 19](figures/images/hinh_19.png) (tcvn_5574_2018.md#hinh-19).",
-    "anchor": "hinh-19",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 20](figures/images/hinh_20.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 20](figures/images/hinh_20.png) (tcvn_5574_2018.md#hinh-20).",
-    "anchor": "hinh-20",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{bxy,u} = 0,1 R_{b}b^{2} h \\tag{141}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{bxy,u} = 0,1 R_{b}b^{2} h \\tag{141}$$ (tcvn_5574_2018.md#formula-141).",
-    "anchor": "formula-141",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{sxy,u} = 0,5 R_{s} ( A_{sx} + A_{sy} ) h_{0} \\tag{142}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{sxy,u} = 0,5 R_{s} ( A_{sx} + A_{sy} ) h_{0} \\tag{142}$$ (tcvn_5574_2018.md#formula-142).",
-    "anchor": "formula-142",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.7.3  Tính toán phần tử phẳng được tách ra chịu tác dụng của lực cắt được tiến hành theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.7.3  Tính toán phần tử phẳng được tách ra chịu tác dụng của lực cắt được tiến hành theo điều kiện: (tcvn_5574_2018.md#muc-8-1-7-3).",
     "anchor": "muc-8-1-7-3",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{x(y),u} = Q_{b} + Q_{sw} \\tag{144}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{x(y),u} = Q_{b} + Q_{sw} \\tag{144}$$ (tcvn_5574_2018.md#formula-144).",
-    "anchor": "formula-144",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{b} = 0,5 R_{bt}bh_{0} \\tag{145}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{b} = 0,5 R_{bt}bh_{0} \\tag{145}$$ (tcvn_5574_2018.md#formula-145).",
-    "anchor": "formula-145",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{sw} = q_{sw}h_{0} \\tag{146}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{sw} = q_{sw}h_{0} \\tag{146}$$ (tcvn_5574_2018.md#formula-146).",
-    "anchor": "formula-146",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2219,30 +1512,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 21](figures/images/hinh_21.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 21](figures/images/hinh_21.png) (tcvn_5574_2018.md#hinh-21).",
-    "anchor": "hinh-21",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.1.7.5  Tính toán tường trong trường hợp tổng quát nên được tiến hành bằng cách chia phần tử phẳng thành các lớp bê tông chịu nén và cốt thép chịu kéo và tính toán từng lớp riêng biệt chịu tác dụng của lực pháp tuyến và lực trượt trong lớp này. Các lực này do tác dụng của mô men uốn và mô men xoắn, lực pháp tuyến tổng quát và lực trượt tổng quát gây ra. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.7.5  Tính toán tường trong trường hợp tổng quát nên được tiến hành bằng cách chia phần tử phẳng thành các lớp bê tông chịu nén và cốt thép chịu kéo và tính toán từng lớp riêng biệt chịu tác dụng của lực pháp tuyến và lực trượt trong lớp này. Các lực này do tác dụng của mô men uốn và mô men xoắn, lực pháp tuyến tổng quát và lực trượt tổng quát gây ra. (tcvn_5574_2018.md#muc-8-1-7-5).",
     "anchor": "muc-8-1-7-5",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{bxy,u} = 0,3 R_{b}A_{b} \\tag{151}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{bxy,u} = 0,3 R_{b}A_{b} \\tag{151}$$ (tcvn_5574_2018.md#formula-151).",
-    "anchor": "formula-151",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{sxy,u} = 0,5 R_{s} ( A_{sx} + A_{sy} ) \\tag{152}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{sxy,u} = 0,5 R_{s} ( A_{sx} + A_{sy} ) \\tag{152}$$ (tcvn_5574_2018.md#formula-152).",
-    "anchor": "formula-152",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2317,20 +1589,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$M > M_{crc} \\tag{153}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M > M_{crc} \\tag{153}$$ (tcvn_5574_2018.md#formula-153).",
-    "anchor": "formula-153",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N > N_{crc} \\tag{154}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N > N_{crc} \\tag{154}$$ (tcvn_5574_2018.md#formula-154).",
-    "anchor": "formula-154",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.2.2.1.2  Trong các trường hợp, khi mà các điều kiện (153) và (154) xảy ra, thì cần tính toán chiều rộng vết nứt. Cần tính toán các cấu kiện bê tông cốt thép theo các vết nứt ngắn hạn và dài hạn. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.2.1.2  Trong các trường hợp, khi mà các điều kiện (153) và (154) xảy ra, thì cần tính toán chiều rộng vết nứt. Cần tính toán các cấu kiện bê tông cốt thép theo các vết nứt ngắn hạn và dài hạn. (tcvn_5574_2018.md#muc-8-2-2-1-2).",
     "anchor": "muc-8-2-2-1-2",
@@ -2345,37 +1603,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$a_{crc} \\le a_{crc,u} \\tag{155}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$a_{crc} \\le a_{crc,u} \\tag{155}$$ (tcvn_5574_2018.md#formula-155).",
-    "anchor": "formula-155",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 17 - Chiều rộng vết nứt giới hạn cho phép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 17 - Chiều rộng vết nứt giới hạn cho phép (tcvn_5574_2018.md#bang-bang-17).",
-    "anchor": "bang-bang-17",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.2.2.1.4  Tính toán cấu kiện bê tông cốt thép cần được tiến hành theo sự mở rộng dài hạn và ngắn hạn của các vết nứt thẳng góc và xiên. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.2.1.4  Tính toán cấu kiện bê tông cốt thép cần được tiến hành theo sự mở rộng dài hạn và ngắn hạn của các vết nứt thẳng góc và xiên. (tcvn_5574_2018.md#muc-8-2-2-1-4).",
     "anchor": "muc-8-2-2-1-4",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$a_{crc} = a_{crc,1} \\tag{156}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$a_{crc} = a_{crc,1} \\tag{156}$$ (tcvn_5574_2018.md#formula-156).",
-    "anchor": "formula-156",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$M_{crc} = R_{bt,ser} W_{pl} \\pm N e_x \\qquad (157)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$M_{crc} = R_{bt,ser} W_{pl} \\pm N e_x \\qquad (157)$$ (tcvn_5574_2018.md#formula-157).",
-    "anchor": "formula-157",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2415,20 +1645,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 22](figures/images/hinh_22.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 22](figures/images/hinh_22.png) (tcvn_5574_2018.md#hinh-22).",
-    "anchor": "hinh-22",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$W_{pl} = \\gammaW_{red} \\tag{159}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$W_{pl} = \\gammaW_{red} \\tag{159}$$ (tcvn_5574_2018.md#formula-159).",
-    "anchor": "formula-159",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.2.2.2.5  Mô men kháng uốn $W_{red}$ và khoảng cách $ e_{x}$ được xác định theo các công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.2.2.5  Mô men kháng uốn $W_{red}$ và khoảng cách $ e_{x}$ được xác định theo các công thức: (tcvn_5574_2018.md#muc-8-2-2-2-5).",
     "anchor": "muc-8-2-2-2-5",
@@ -2439,13 +1655,6 @@
     "question": "Quy định tại 8.2.2.2.6  Nội lực $N_{crc}$ khi hình thành vết nứt trong các cấu kiện chịu kéo đúng tâm được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.2.2.6  Nội lực $N_{crc}$ khi hình thành vết nứt trong các cấu kiện chịu kéo đúng tâm được xác định theo công thức: (tcvn_5574_2018.md#muc-8-2-2-2-6).",
     "anchor": "muc-8-2-2-2-6",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{crc} = A_{red}R_{bt,ser} \\tag{165}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{crc} = A_{red}R_{bt,ser} \\tag{165}$$ (tcvn_5574_2018.md#formula-165).",
-    "anchor": "formula-165",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2474,20 +1683,6 @@
     "question": "Quy định tại 8.2.2.3.2  Giá trị ứng suất $\\sigma_{s}$ trong cốt thép chịu kéo của cấu kiện chịu uốn được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.2.3.2  Giá trị ứng suất $\\sigma_{s}$ trong cốt thép chịu kéo của cấu kiện chịu uốn được xác định theo công thức: (tcvn_5574_2018.md#muc-8-2-2-3-2).",
     "anchor": "muc-8-2-2-3-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 23](figures/images/hinh_23.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 23](figures/images/hinh_23.png) (tcvn_5574_2018.md#hinh-23).",
-    "anchor": "hinh-23",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$z_s = h_0 - \\frac{x}{3} \\qquad (171)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$z_s = h_0 - \\frac{x}{3} \\qquad (171)$$ (tcvn_5574_2018.md#formula-171).",
-    "anchor": "formula-171",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2548,13 +1743,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$f \\le f_{u} \\tag{177}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$f \\le f_{u} \\tag{177}$$ (tcvn_5574_2018.md#formula-177).",
-    "anchor": "formula-177",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.2.3.2.2  Độ võng do biến dạng uốn gây ra được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.3.2.2  Độ võng do biến dạng uốn gây ra được xác định theo công thức: (tcvn_5574_2018.md#muc-8-2-3-2-2).",
     "anchor": "muc-8-2-3-2-2",
@@ -2579,13 +1767,6 @@
     "question": "Quy định tại 8.2.3.2.5  Đối với cấu kiện chịu uốn khi L/h < 10 thì cần kể đến ảnh hưởng của lực cắt đến độ võng. Trong trường hợp này, độ võng toàn phần f bằng tổng độ võng do biến dạng uốn $f_{m}$ (xem 8.2.3.2.3 và 8.2.3.2.4) và độ võng do biến dạng trượt $ f_{q}$. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.3.2.5  Đối với cấu kiện chịu uốn khi L/h < 10 thì cần kể đến ảnh hưởng của lực cắt đến độ võng. Trong trường hợp này, độ võng toàn phần f bằng tổng độ võng do biến dạng uốn $f_{m}$ (xem 8.2.3.2.3 và 8.2.3.2.4) và độ võng do biến dạng trượt $ f_{q}$. (tcvn_5574_2018.md#muc-8-2-3-2-5).",
     "anchor": "muc-8-2-3-2-5",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q > 0,5 R_{bt,ser}bh_{0} \\tag{184}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q > 0,5 R_{bt,ser}bh_{0} \\tag{184}$$ (tcvn_5574_2018.md#formula-184).",
-    "anchor": "formula-184",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2618,20 +1799,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\left(\\frac{1}{r}\\right) = \\frac{M}{D} \\qquad (187)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\left(\\frac{1}{r}\\right) = \\frac{M}{D} \\qquad (187)$$ (tcvn_5574_2018.md#formula-187).",
-    "anchor": "formula-187",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$D = E_{b1}I_{red} \\tag{188}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$D = E_{b1}I_{red} \\tag{188}$$ (tcvn_5574_2018.md#formula-188).",
-    "anchor": "formula-188",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.2.3.3.4  Độ cứng của các cấu kiện bê tông cốt thép trên các đoạn không có vết nứt trong vùng chịu kéo của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.3.3.4  Độ cứng của các cấu kiện bê tông cốt thép trên các đoạn không có vết nứt trong vùng chịu kéo (tcvn_5574_2018.md#muc-8-2-3-3-4).",
     "anchor": "muc-8-2-3-3-4",
@@ -2639,23 +1806,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$E_{b1} = 0,85 E_{b} \\tag{191}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$E_{b1} = 0,85 E_{b} \\tag{191}$$ (tcvn_5574_2018.md#formula-191).",
-    "anchor": "formula-191",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 8.2.3.3.5  Độ cứng của cấu kiện bê tông cốt thép trên các đoạn có vết nứt trong vùng chịu kéo của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.3.3.5  Độ cứng của cấu kiện bê tông cốt thép trên các đoạn có vết nứt trong vùng chịu kéo (tcvn_5574_2018.md#muc-8-2-3-3-5).",
     "anchor": "muc-8-2-3-3-5",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 24](figures/images/hinh_24.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 24](figures/images/hinh_24.png) (tcvn_5574_2018.md#hinh-24).",
-    "anchor": "hinh-24",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2670,20 +1823,6 @@
     "question": "Quy định tại 8.2.3.3.7  Cho phép xác định độ cứng của cấu kiện bê tông cốt thép chịu uốn theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.3.3.7  Cho phép xác định độ cứng của cấu kiện bê tông cốt thép chịu uốn theo công thức: (tcvn_5574_2018.md#muc-8-2-3-3-7).",
     "anchor": "muc-8-2-3-3-7",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$D = E_{s,red}A_{s} z( h_{0} - x_{m} ) \\tag{200}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$D = E_{s,red}A_{s} z( h_{0} - x_{m} ) \\tag{200}$$ (tcvn_5574_2018.md#formula-200).",
-    "anchor": "formula-200",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$z = h_0 - \\frac{x_m}{3} \\qquad (201)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$z = h_0 - \\frac{x_m}{3} \\qquad (201)$$ (tcvn_5574_2018.md#formula-201).",
-    "anchor": "formula-201",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2768,13 +1907,6 @@
     "question": "Quy định tại 9.1.7  Khi căng cốt thép trên bê tông thì hao tổn $\\Delta\\sigma_{sp4}$ do biến dạng neo của thiết bị căng được xác định theo công thức (213), trong đó lấy ΔL = 2 mm, còn hao tổn $\\Delta\\sigma_{sp7}$ do ma sát với thành của rãnh (hoặc ống lồng) hoặc với bề mặt kết cấu được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 9.1.7  Khi căng cốt thép trên bê tông thì hao tổn $\\Delta\\sigma_{sp4}$ do biến dạng neo của thiết bị căng được xác định theo công thức (213), trong đó lấy ΔL = 2 mm, còn hao tổn $\\Delta\\sigma_{sp7}$ do ma sát với thành của rãnh (hoặc ống lồng) hoặc với bề mặt kết cấu được xác định theo công thức: (tcvn_5574_2018.md#muc-9-1-7).",
     "anchor": "muc-9-1-7",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 18 - Các hệ số để xác định hao tổn do ma sát cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 18 - Các hệ số để xác định hao tổn do ma sát cốt thép (tcvn_5574_2018.md#bang-bang-18).",
-    "anchor": "bang-bang-18",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -2912,13 +2044,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 25](figures/images/hinh_25.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 25](figures/images/hinh_25.png) (tcvn_5574_2018.md#hinh-25).",
-    "anchor": "hinh-25",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 9.2.3.3  Tính toán độ bền cấu kiện có tiết diện chữ T và chữ I trong giai đoạn nén trước được tiến hành phụ thuộc vào vị trí biên vùng chịu nén: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 9.2.3.3  Tính toán độ bền cấu kiện có tiết diện chữ T và chữ I trong giai đoạn nén trước được tiến hành phụ thuộc vào vị trí biên vùng chịu nén: (tcvn_5574_2018.md#muc-9-2-3-3).",
     "anchor": "muc-9-2-3-3",
@@ -2943,13 +2068,6 @@
     "question": "Quy định tại 9.2.4.2  Khi tính toán độ bền tiết diện thẳng góc (Hình 26) trong trường hợp tổng quát thì sử dụng: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 9.2.4.2  Khi tính toán độ bền tiết diện thẳng góc (Hình 26) trong trường hợp tổng quát thì sử dụng: (tcvn_5574_2018.md#muc-9-2-4-2).",
     "anchor": "muc-9-2-4-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 26](figures/images/hinh_26.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 26](figures/images/hinh_26.png) (tcvn_5574_2018.md#hinh-26).",
-    "anchor": "hinh-26",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -3045,13 +2163,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\sigma_{si} = \\left( \\frac{E_{si} \\varepsilon_{si}}{\\psi_{si}} + E_{si}\\varepsilon_{0si} \\right) \\qquad (244)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\sigma_{si} = \\left( \\frac{E_{si} \\varepsilon_{si}}{\\psi_{si}} + E_{si}\\varepsilon_{0si} \\right) \\qquad (244)$$ (tcvn_5574_2018.md#formula-244).",
-    "anchor": "formula-244",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 9.3.2.2.4  Nội lực $N_{crc}$ khi hình thành vết nứt trong các cấu kiện chịu kéo đúng tâm được xác định theo công thức (165). của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3.2.2.4  Nội lực $N_{crc}$ khi hình thành vết nứt trong các cấu kiện chịu kéo đúng tâm được xác định theo công thức (165). (tcvn_5574_2018.md#muc-9-3-2-2-4).",
     "anchor": "muc-9-3-2-2-4",
@@ -3069,20 +2180,6 @@
     "question": "Quy định tại 9.3.2.3  Tính toán chiều rộng vết nứt thẳng góc với trục dọc cấu kiện của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3.2.3  Tính toán chiều rộng vết nứt thẳng góc với trục dọc cấu kiện (tcvn_5574_2018.md#muc-9-3-2-3).",
     "anchor": "muc-9-3-2-3",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\psi_{si(j)} = \\frac{1}{1 + 0,8 \\frac{\\varepsilon_{si(j),cr}}{\\varepsilon_{si(j)}}} \\qquad (246)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\psi_{si(j)} = \\frac{1}{1 + 0,8 \\frac{\\varepsilon_{si(j),cr}}{\\varepsilon_{si(j)}}} \\qquad (246)$$ (tcvn_5574_2018.md#formula-246).",
-    "anchor": "formula-246",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\sigma_{sj} = \\frac{E_{sj} \\varepsilon_{sj}}{\\psi_{sj}} \\qquad (248)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\sigma_{sj} = \\frac{E_{sj} \\varepsilon_{sj}}{\\psi_{sj}} \\qquad (248)$$ (tcvn_5574_2018.md#formula-248).",
-    "anchor": "formula-248",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -3111,20 +2208,6 @@
     "question": "Quy định tại 9.3.3.3  Độ cong của cấu kiện ứng suất trước chịu uốn 1/r do tác dụng của các tải trọng tương ứng được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3.3.3  Độ cong của cấu kiện ứng suất trước chịu uốn 1/r do tác dụng của các tải trọng tương ứng được xác định theo công thức: (tcvn_5574_2018.md#muc-9-3-3-3).",
     "anchor": "muc-9-3-3-3",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\frac{1}{r} = \\frac{M - N_p z_p}{E_{s,red} A_s z (h_0 - x_N)} \\qquad (249)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\frac{1}{r} = \\frac{M - N_p z_p}{E_{s,red} A_s z (h_0 - x_N)} \\qquad (249)$$ (tcvn_5574_2018.md#formula-249).",
-    "anchor": "formula-249",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 27](figures/images/hinh_27.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 27](figures/images/hinh_27.png) (tcvn_5574_2018.md#hinh-27).",
-    "anchor": "hinh-27",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -3209,13 +2292,6 @@
     "question": "Quy định tại 10.3.1.2  Chiều dày lớp bê tông bảo vệ được xác định dựa theo các yêu cầu trong điều này có kể đến vai trò của cốt thép trong kết cấu (là cốt thép dọc chịu lực hoặc cốt thép cấu tạo), loại kết cấu (cột, bản sàn, dầm, các cấu kiện của móng, tường và các kết cấu tương tự), đường kính và loại cốt thép, cũng như TCVN 12251:2018. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.1.2  Chiều dày lớp bê tông bảo vệ được xác định dựa theo các yêu cầu trong điều này có kể đến vai trò của cốt thép trong kết cấu (là cốt thép dọc chịu lực hoặc cốt thép cấu tạo), loại kết cấu (cột, bản sàn, dầm, các cấu kiện của móng, tường và các kết cấu tương tự), đường kính và loại cốt thép, cũng như TCVN 12251:2018. (tcvn_5574_2018.md#muc-10-3-1-2).",
     "anchor": "muc-10-3-1-2",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 19 - Chiều dày tối thiểu của lớp bê tông bảo vệ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 19 - Chiều dày tối thiểu của lớp bê tông bảo vệ (tcvn_5574_2018.md#bang-bang-19).",
-    "anchor": "bang-bang-19",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -3395,13 +2471,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$l_{0,an} = \\alpha \\frac{R_s A_s}{R_{bond} u_s} \\qquad (255)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$l_{0,an} = \\alpha \\frac{R_s A_s}{R_{bond} u_s} \\qquad (255)$$ (tcvn_5574_2018.md#formula-255).",
-    "anchor": "formula-255",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 10.3.5.5  Chiều dài neo tính toán yêu cầu của cốt thép, có kể đến giải pháp cấu tạo vùng neo của cấu kiện, được xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.5.5  Chiều dài neo tính toán yêu cầu của cốt thép, có kể đến giải pháp cấu tạo vùng neo của cấu kiện, được xác định theo công thức: (tcvn_5574_2018.md#muc-10-3-5-5).",
     "anchor": "muc-10-3-5-5",
@@ -3514,13 +2583,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 28](figures/images/hinh_28.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 28](figures/images/hinh_28.png) (tcvn_5574_2018.md#hinh-28).",
-    "anchor": "hinh-28",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 10.4.6  Bố trí cốt thép cho các trụ trung gian nằm giữa các tường và các cột được tiến hành như đối với cột hoặc đối với tường phụ thuộc vào tỉ số giữa chiều dài và chiều rộng của tiết diện ngang của trụ. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 10.4.6  Bố trí cốt thép cho các trụ trung gian nằm giữa các tường và các cột được tiến hành như đối với cột hoặc đối với tường phụ thuộc vào tỉ số giữa chiều dài và chiều rộng của tiết diện ngang của trụ. (tcvn_5574_2018.md#muc-10-4-6).",
     "anchor": "muc-10-4-6",
@@ -3580,20 +2642,6 @@
     "question": "Quy định tại 10.4.14  Trong các bản móng phẳng và trong các bản sàn tầng khi chiều cao tiết diện của chúng bằng 700 mm và lớn hơn cần bố trí cốt thép dọc cấu tạo dưới dạng lưới làm từ các thanh cốt thép có diện tích tiết diện không nhỏ hơn 0,05 % diện tích tiết diện bê tông, lấy bằng tích của khoảng cách giữa các lưới theo chiều cao và kích thước tương ứng trong mặt bằng của bản. Bước lưới thép cấu tạo theo chiều cao lấy không lớn hơn 1000 mm và không lớn hơn 1/3 chiều dày bản. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 10.4.14  Trong các bản móng phẳng và trong các bản sàn tầng khi chiều cao tiết diện của chúng bằng 700 mm và lớn hơn cần bố trí cốt thép dọc cấu tạo dưới dạng lưới làm từ các thanh cốt thép có diện tích tiết diện không nhỏ hơn 0,05 % diện tích tiết diện bê tông, lấy bằng tích của khoảng cách giữa các lưới theo chiều cao và kích thước tương ứng trong mặt bằng của bản. Bước lưới thép cấu tạo theo chiều cao lấy không lớn hơn 1000 mm và không lớn hơn 1/3 chiều dày bản. (tcvn_5574_2018.md#muc-10-4-14).",
     "anchor": "muc-10-4-14",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 29](figures/images/hinh_29.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 29](figures/images/hinh_29.png) (tcvn_5574_2018.md#hinh-29).",
-    "anchor": "hinh-29",
-    "source_file": "tcvn_5574_2018.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 30](figures/images/hinh_30.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 30](figures/images/hinh_30.png) (tcvn_5574_2018.md#hinh-30).",
-    "anchor": "hinh-30",
     "source_file": "tcvn_5574_2018.md",
     "jurisdiction": "CQXD"
   },
@@ -3745,30 +2793,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$R_{b,n} /B = (0,77 - 0,001B) \\tag{A.1}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$R_{b,n} /B = (0,77 - 0,001B) \\tag{A.1}$$ (annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md#formula-a_1).",
-    "anchor": "formula-a_1",
-    "source_file": "annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$R_{b,n} /B = (0,95 - 0,005B) \\tag{A.2}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$R_{b,n} /B = (0,95 - 0,005B) \\tag{A.2}$$ (annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md#formula-a_2).",
-    "anchor": "formula-a_2",
-    "source_file": "annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại A.2  Quan hệ giữa cấp cường độ chịu nén B (với xác suất đảm bảo không dưới 0,95) với cường độ chịu nén trung bình $R_{m}$ của bê tông được biểu diễn bằng công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại A.2  Quan hệ giữa cấp cường độ chịu nén B (với xác suất đảm bảo không dưới 0,95) với cường độ chịu nén trung bình $R_{m}$ của bê tông được biểu diễn bằng công thức: (annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md#muc-a-2).",
     "anchor": "muc-a-2",
-    "source_file": "annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$B = R_{m} (1 - 1,64v) \\tag{A.3}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$B = R_{m} (1 - 1,64v) \\tag{A.3}$$ (annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md#formula-a_3).",
-    "anchor": "formula-a_3",
     "source_file": "annexes/phu_luc_a_quan_he_giua_cac_cuong_do_chiu_nen_cua_be_ton.md",
     "jurisdiction": "CQXD"
   },
@@ -3790,13 +2817,6 @@
     "question": "Quy định tại B.2  Khi nén một trục và nén thuần túy đối với bê tông thì biểu đồ biến dạng ban đầu của bê tông (Hình B.1a) được mô tả bằng các quan hệ từ (B.1) đến (B.5), trong đó các đại lượng được lấy như sau: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại B.2  Khi nén một trục và nén thuần túy đối với bê tông thì biểu đồ biến dạng ban đầu của bê tông (Hình B.1a) được mô tả bằng các quan hệ từ (B.1) đến (B.5), trong đó các đại lượng được lấy như sau: (annexes/phu_luc_b_cac_bieu_do_bien_dang_cua_be_tong.md#muc-b-2).",
     "anchor": "muc-b-2",
-    "source_file": "annexes/phu_luc_b_cac_bieu_do_bien_dang_cua_be_tong.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình B.1](../figures/images/hinh_b_1.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình B.1](../figures/images/hinh_b_1.png) (annexes/phu_luc_b_cac_bieu_do_bien_dang_cua_be_tong.md#hinh-b_1).",
-    "anchor": "hinh-b_1",
     "source_file": "annexes/phu_luc_b_cac_bieu_do_bien_dang_cua_be_tong.md",
     "jurisdiction": "CQXD"
   },
@@ -3836,55 +2856,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng C.1 - Cốt thép thanh tròn trơn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.1 - Cốt thép thanh tròn trơn (annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md#bang-bang-c-1).",
-    "anchor": "bang-bang-c-1",
-    "source_file": "annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng C.2 - Cốt thép thanh vằn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.2 - Cốt thép thanh vằn (annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md#bang-bang-c-2).",
-    "anchor": "bang-bang-c-2",
-    "source_file": "annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng C.3 - Dây thép vuốt nguội cường độ thấp của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.3 - Dây thép vuốt nguội cường độ thấp (annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md#bang-bang-c-3).",
-    "anchor": "bang-bang-c-3",
-    "source_file": "annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng C.4 - Cốt thép thanh cường độ cao của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.4 - Cốt thép thanh cường độ cao (annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md#bang-bang-c-4).",
-    "anchor": "bang-bang-c-4",
-    "source_file": "annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng C.5 - Dãy thép ứng suất trước cường độ cao của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.5 - Dãy thép ứng suất trước cường độ cao (annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md#bang-bang-c-5).",
-    "anchor": "bang-bang-c-5",
-    "source_file": "annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng C.6 - Các loại cáp 7 sợi cường độ cao của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.6 - Các loại cáp 7 sợi cường độ cao (annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md#bang-bang-c-6).",
-    "anchor": "bang-bang-c-6",
-    "source_file": "annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng C.7 - Các loại cáp 19 sợi cường độ cao của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.7 - Các loại cáp 19 sợi cường độ cao (annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md#bang-bang-c-7).",
-    "anchor": "bang-bang-c-7",
-    "source_file": "annexes/phu_luc_c_huong_dan_ap_dung_mot_so_loai_cot_thep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại PHỤ LỤC D  (Tham khảo)  TÍNH TOÁN CHI TIẾT ĐẶT SẴN của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại PHỤ LỤC D  (Tham khảo)  TÍNH TOÁN CHI TIẾT ĐẶT SẴN (annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md#phu-luc-d).",
     "anchor": "phu-luc-d",
@@ -3899,20 +2870,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình D.1](../figures/images/hinh_d_1.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình D.1](../figures/images/hinh_d_1.png) (annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md#hinh-d_1).",
-    "anchor": "hinh-d_1",
-    "source_file": "annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{an,j,0} = R_{s}A_{an,j} \\tag{D.6}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{an,j,0} = R_{s}A_{an,j} \\tag{D.6}$$ (annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md#formula-d_6).",
-    "anchor": "formula-d_6",
-    "source_file": "annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại D.2  Trong các chi tiết đặt sẵn có các thanh neo được hàn xiên với một góc từ 15 ° đến 30 ° thì các thanh neo xiên này được tính chịu lực trượt (khi Q > N, với N là lực giật đứt) theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại D.2  Trong các chi tiết đặt sẵn có các thanh neo được hàn xiên với một góc từ 15 ° đến 30 ° thì các thanh neo xiên này được tính chịu lực trượt (khi Q > N, với N là lực giật đứt) theo công thức: (annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md#muc-d-2).",
     "anchor": "muc-d-2",
@@ -3923,13 +2880,6 @@
     "question": "Quy định tại D.3  Cấu tạo của các chi tiết đặt sẵn bằng thép với các chi tiết hàn vào chúng để truyền tải trọng lên các chi tiết đặt sẵn cần đảm bảo cho các thanh neo làm việc theo sơ đồ tính toán đã lựa chọn. Các chi tiết bên ngoài của các chi tiết đặt sẵn và các liên kết hàn của chúng được tính theo TCVN 5575:2012. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại D.3  Cấu tạo của các chi tiết đặt sẵn bằng thép với các chi tiết hàn vào chúng để truyền tải trọng lên các chi tiết đặt sẵn cần đảm bảo cho các thanh neo làm việc theo sơ đồ tính toán đã lựa chọn. Các chi tiết bên ngoài của các chi tiết đặt sẵn và các liên kết hàn của chúng được tính theo TCVN 5575:2012. (annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md#muc-d-3).",
     "anchor": "muc-d-3",
-    "source_file": "annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$t \\ge 0,25 d_{an} \\frac{R_s}{f_v} \\qquad (D.8)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$t \\ge 0,25 d_{an} \\frac{R_s}{f_v} \\qquad (D.8)$$ (annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md#formula-d_8).",
-    "anchor": "formula-d_8",
     "source_file": "annexes/phu_luc_d_tinh_toan_chi_tiet_dat_san.md",
     "jurisdiction": "CQXD"
   },
@@ -4130,30 +3080,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình F.1](../figures/images/hinh_f_1.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình F.1](../figures/images/hinh_f_1.png) (annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md#hinh-f_1).",
-    "anchor": "hinh-f_1",
-    "source_file": "annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại F.2  Cột tiết diện tròn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại F.2  Cột tiết diện tròn (annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md#muc-f-2).",
     "anchor": "muc-f-2",
-    "source_file": "annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N \\le 0,77 R_{b} A + 0,645 R_{s}A_{s,tot} \\tag{F.8}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N \\le 0,77 R_{b} A + 0,645 R_{s}A_{s,tot} \\tag{F.8}$$ (annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md#formula-f_8).",
-    "anchor": "formula-f_8",
-    "source_file": "annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình F.2](../figures/images/hinh_f_2.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình F.2](../figures/images/hinh_f_2.png) (annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md#hinh-f_2).",
-    "anchor": "hinh-f_2",
     "source_file": "annexes/phu_luc_f_tinh_toan_cot_tiet_dien_vanh_khuyen_va_tron.md",
     "jurisdiction": "CQXD"
   },
@@ -4172,20 +3101,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình G.1](../figures/images/hinh_g_1.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình G.1](../figures/images/hinh_g_1.png) (annexes/phu_luc_g_tinh_toan_chot_be_tong.md#hinh-g_1).",
-    "anchor": "hinh-g_1",
-    "source_file": "annexes/phu_luc_g_tinh_toan_chot_be_tong.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$h_k \\ge \\frac{Q - 0,7N}{2 R_{bt} L_k n_k} \\qquad (G.3)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$h_k \\ge \\frac{Q - 0,7N}{2 R_{bt} L_k n_k} \\qquad (G.3)$$ (annexes/phu_luc_g_tinh_toan_chot_be_tong.md#formula-g_3).",
-    "anchor": "formula-g_3",
-    "source_file": "annexes/phu_luc_g_tinh_toan_chot_be_tong.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại PHỤ LỤC H  (Tham khảo)  TÍNH TOÁN CÔNG XÔN NGẮN của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại PHỤ LỤC H  (Tham khảo)  TÍNH TOÁN CÔNG XÔN NGẮN (annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md#phu-luc-h).",
     "anchor": "phu-luc-h",
@@ -4200,37 +3115,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình H.1](../figures/images/hinh_h_1.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình H.1](../figures/images/hinh_h_1.png) (annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md#hinh-h_1).",
-    "anchor": "hinh-h_1",
-    "source_file": "annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình H.2](../figures/images/hinh_h_2.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình H.2](../figures/images/hinh_h_2.png) (annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md#hinh-h_2).",
-    "anchor": "hinh-h_2",
-    "source_file": "annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại H.2  Khi dầm tựa khớp lên công xôn của cột (vai cột) thì cốt thép dọc của công xôn được kiểm tra theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại H.2  Khi dầm tựa khớp lên công xôn của cột (vai cột) thì cốt thép dọc của công xôn được kiểm tra theo điều kiện: (annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md#muc-h-2).",
     "anchor": "muc-h-2",
-    "source_file": "annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q \\frac{L_1}{h_0} \\le R_s A_s \\qquad (H.2)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q \\frac{L_1}{h_0} \\le R_s A_s \\qquad (H.2)$$ (annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md#formula-h_2).",
-    "anchor": "formula-h_2",
-    "source_file": "annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q \\frac{L_1}{h_0} - N_s \\le R_s A_s \\qquad (H.3)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q \\frac{L_1}{h_0} - N_s \\le R_s A_s \\qquad (H.3)$$ (annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md#formula-h_3).",
-    "anchor": "formula-h_3",
     "source_file": "annexes/phu_luc_h_tinh_toan_cong_xon_ngan.md",
     "jurisdiction": "CQXD"
   },
@@ -4270,23 +3157,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$N_{j} \\le R_{s}A_{s,j} \\tag{I.2}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{j} \\le R_{s}A_{s,j} \\tag{I.2}$$ (annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md#formula-i_2).",
-    "anchor": "formula-i_2",
-    "source_file": "annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại I.5  Tính toán chống trượt cho các mối nối tiếp xúc không cốt thép nên được tiến hành theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại I.5  Tính toán chống trượt cho các mối nối tiếp xúc không cốt thép nên được tiến hành theo điều kiện: (annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md#muc-i-5).",
     "anchor": "muc-i-5",
-    "source_file": "annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$Q_{j} \\le _{b,sh,j}R_{bt}A_{b,j} \\tag{I.3}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$Q_{j} \\le _{b,sh,j}R_{bt}A_{b,j} \\tag{I.3}$$ (annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md#formula-i_3).",
-    "anchor": "formula-i_3",
     "source_file": "annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md",
     "jurisdiction": "CQXD"
   },
@@ -4298,30 +3171,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\frac{Q_j}{Q_{j,0}} + \\frac{N_j}{N_{j,0}} \\le 1 \\qquad (I.5)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\frac{Q_j}{Q_{j,0}} + \\frac{N_j}{N_{j,0}} \\le 1 \\qquad (I.5)$$ (annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md#formula-i_5).",
-    "anchor": "formula-i_5",
-    "source_file": "annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại I.7  Tính toán chịu nén cho các mối nối tiếp xúc không cốt thép được tiến hành theo điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại I.7  Tính toán chịu nén cho các mối nối tiếp xúc không cốt thép được tiến hành theo điều kiện: (annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md#muc-i-7).",
     "anchor": "muc-i-7",
-    "source_file": "annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{j} \\le R_{b}A_{b,j} \\tag{I.6}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{j} \\le R_{b}A_{b,j} \\tag{I.6}$$ (annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md#formula-i_6).",
-    "anchor": "formula-i_6",
-    "source_file": "annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$N_{j} \\le R_{b}A_{b,j} + R_{sc}A_{s,j} \\tag{I.7}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$N_{j} \\le R_{b}A_{b,j} + R_{sc}A_{s,j} \\tag{I.7}$$ (annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md#formula-i_7).",
-    "anchor": "formula-i_7",
     "source_file": "annexes/phu_luc_i_tinh_toan_ket_cau_ban_lap_ghep.md",
     "jurisdiction": "CQXD"
   },
@@ -4368,23 +3220,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$v_0 = \\frac{R_b}{R_{b,red}} \\qquad (K.13)$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$v_0 = \\frac{R_b}{R_{b,red}} \\qquad (K.13)$$ (annexes/phu_luc_k_xet_den_cot_thep_han_che_bien_dang_ngang_khi.md#formula-k_13).",
-    "anchor": "formula-k_13",
-    "source_file": "annexes/phu_luc_k_xet_den_cot_thep_han_che_bien_dang_ngang_khi.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại PHỤ LỤC L  (Quy định)  HỆ SỐ XÁC ĐỊNH MÔ MEN KHÁNG UỐN ĐÀN DẺO CỦA MỘT SỐ TIẾT DIỆN của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại PHỤ LỤC L  (Quy định)  HỆ SỐ XÁC ĐỊNH MÔ MEN KHÁNG UỐN ĐÀN DẺO CỦA MỘT SỐ TIẾT DIỆN (annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md#phu-luc-l).",
     "anchor": "phu-luc-l",
-    "source_file": "annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng L.1 - Giá trị hệ số γ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng L.1 - Giá trị hệ số γ (annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md#bang-bang-l-1).",
-    "anchor": "bang-bang-l-1",
     "source_file": "annexes/phu_luc_l_he_so_xac_dinh_mo_men_khang_uon_dan_deo_cua_m.md",
     "jurisdiction": "CQXD"
   },
@@ -4413,13 +3251,6 @@
     "question": "Quy định tại M.2.1  Khi tính toán các kết cấu xây dựng thì độ võng (độ vồng) hoặc chuyển vị cần phải thoả mãn điều kiện: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại M.2.1  Khi tính toán các kết cấu xây dựng thì độ võng (độ vồng) hoặc chuyển vị cần phải thoả mãn điều kiện: (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#muc-m-2-1).",
     "anchor": "muc-m-2-1",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$f \\le f_u \\tag{M.1}$$ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$f \\le f_u \\tag{M.1}$$ (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#formula-m_1).",
-    "anchor": "formula-m_1",
     "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
     "jurisdiction": "CQXD"
   },
@@ -4522,27 +3353,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình M.1](../figures/images/hinh_m_1.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình M.1](../figures/images/hinh_m_1.png) (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#hinh-m_1).",
-    "anchor": "hinh-m_1",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình M.2](../figures/images/hinh_m_2.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình M.2](../figures/images/hinh_m_2.png) (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#hinh-m_2).",
-    "anchor": "hinh-m_2",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình M.3](../figures/images/hinh_m_3.png) của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình M.3](../figures/images/hinh_m_3.png) (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#hinh-m_3).",
-    "anchor": "hinh-m_3",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại M.4  Độ võng và chuyển vị giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại M.4  Độ võng và chuyển vị giới hạn (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#muc-m-4).",
     "anchor": "muc-m-4",
@@ -4592,23 +3402,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng M.1 - Độ võng giới hạn theo phương đứng $f_{u}$ và tải trọng tương ứng để xác định độ võng theo phương đứng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng M.1 - Độ võng giới hạn theo phương đứng $f_{u}$ và tải trọng tương ứng để xác định độ võng theo phương đứng (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#bang-bang-m-1).",
-    "anchor": "bang-bang-m-1",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại M.4.2.2  Độ võng giới hạn theo các yêu cầu về tâm sinh lý của các cấu kiện của: sàn tầng (dầm, xà, bản), cầu thang, ban công, lôgia, các phòng trong nhà ở và nhà công cộng, cũng như của các phòng sinh hoạt của các nhà sản xuất cần xác định theo công thức: của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại M.4.2.2  Độ võng giới hạn theo các yêu cầu về tâm sinh lý của các cấu kiện của: sàn tầng (dầm, xà, bản), cầu thang, ban công, lôgia, các phòng trong nhà ở và nhà công cộng, cũng như của các phòng sinh hoạt của các nhà sản xuất cần xác định theo công thức: (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#muc-m-4-2-2).",
     "anchor": "muc-m-4-2-2",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng M.2 - Các hệ số p, $p_{1}$, n, b của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng M.2 - Các hệ số p, $p_{1}$, n, b (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#bang-bang-m-2).",
-    "anchor": "bang-bang-m-2",
     "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
     "jurisdiction": "CQXD"
   },
@@ -4623,13 +3419,6 @@
     "question": "Quy định tại M.4.3.1  Độ võng giới hạn theo phương ngang của cột nhà có cần trục kiểu cầu (cầu trục), của trụ cầu cạn, cũng như của dầm cầu trục và của kết cấu hãm (dầm và giàn) lấy theo Bảng M.3 nhưng không nhỏ hơn 6 mm. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại M.4.3.1  Độ võng giới hạn theo phương ngang của cột nhà có cần trục kiểu cầu (cầu trục), của trụ cầu cạn, cũng như của dầm cầu trục và của kết cấu hãm (dầm và giàn) lấy theo Bảng M.3 nhưng không nhỏ hơn 6 mm. (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#muc-m-4-3-1).",
     "anchor": "muc-m-4-3-1",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng M.3 - Độ võng giới hạn theo phương ngang $f_{u}$ của cột nhà có cầu trục, trụ cầu cạn, dầm cầu trục và kết cấu hãm của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng M.3 - Độ võng giới hạn theo phương ngang $f_{u}$ của cột nhà có cầu trục, trụ cầu cạn, dầm cầu trục và kết cấu hãm (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#bang-bang-m-3).",
-    "anchor": "bang-bang-m-3",
     "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
     "jurisdiction": "CQXD"
   },
@@ -4658,13 +3447,6 @@
     "question": "Quy định tại M.4.4.2  Chuyển vị ngang của nhà cần được xác định có kể đến độ nghiêng (lún không đều) của móng. Khi đó tải trọng do trọng lượng của thiết bị, đồ gỗ, con người, các loại vật liệu chất kho chỉ kể đến khi các tải trọng này được chất đều lên toàn bộ tất cả các sàn của nhà nhiều tầng (có giảm đi phụ thuộc vào số tầng), trừ các trường hợp dự kiến trước phương án tải khác theo điều kiện sử dụng bình thường. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại M.4.4.2  Chuyển vị ngang của nhà cần được xác định có kể đến độ nghiêng (lún không đều) của móng. Khi đó tải trọng do trọng lượng của thiết bị, đồ gỗ, con người, các loại vật liệu chất kho chỉ kể đến khi các tải trọng này được chất đều lên toàn bộ tất cả các sàn của nhà nhiều tầng (có giảm đi phụ thuộc vào số tầng), trừ các trường hợp dự kiến trước phương án tải khác theo điều kiện sử dụng bình thường. (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#muc-m-4-4-2).",
     "anchor": "muc-m-4-4-2",
-    "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng M.4 - Chuyển vị giới hạn theo phương ngang $f_{u}$ theo yêu cầu cấu tạo của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng M.4 - Chuyển vị giới hạn theo phương ngang $f_{u}$ theo yêu cầu cấu tạo (annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md#bang-bang-m-4).",
-    "anchor": "bang-bang-m-4",
     "source_file": "annexes/phu_luc_m_do_vong_va_chuyen_vi_cua_ket_cau.md",
     "jurisdiction": "CQXD"
   },
@@ -4725,9 +3507,534 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng N.1 - Các nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng N.1 - Các nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#bang-bang-n-1).",
-    "anchor": "bang-bang-n-1",
+    "question": "Quy định tại 1  PHẠM VI ÁP DỤNG của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 1  PHẠM VI ÁP DỤNG (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-1).",
+    "anchor": "phu-luc-n-muc-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 2  TÀI LIỆU VIỆN DẪN của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 2  TÀI LIỆU VIỆN DẪN (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-2).",
+    "anchor": "phu-luc-n-muc-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-3).",
+    "anchor": "phu-luc-n-muc-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 3.1  Thuật ngữ và định nghĩa của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 3.1  Thuật ngữ và định nghĩa (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-3-1).",
+    "anchor": "phu-luc-n-muc-3-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 3.2  Ký hiệu của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 3.2  Ký hiệu (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-3-2).",
+    "anchor": "phu-luc-n-muc-3-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 4  YÊU CẦU CHUNG ĐỐI VỚI KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 4  YÊU CẦU CHUNG ĐỐI VỚI KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-4).",
+    "anchor": "phu-luc-n-muc-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5  YÊU CẦU ĐỐI VỚI TÍNH TOÁN KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5  YÊU CẦU ĐỐI VỚI TÍNH TOÁN KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5).",
+    "anchor": "phu-luc-n-muc-5",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-1).",
+    "anchor": "phu-luc-n-muc-5-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.2  Yêu cầu đối với tính toán cấu kiện bê tông và bê tông cốt thép theo độ bền của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2  Yêu cầu đối với tính toán cấu kiện bê tông và bê tông cốt thép theo độ bền (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-2).",
+    "anchor": "phu-luc-n-muc-5-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.2.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-2-1).",
+    "anchor": "phu-luc-n-muc-5-2-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.2.2  Tính toán cấu kiện bê tông theo độ bền của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.2  Tính toán cấu kiện bê tông theo độ bền (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-2-2).",
+    "anchor": "phu-luc-n-muc-5-2-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.2.3  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện thẳng góc của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.3  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện thẳng góc (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-2-3).",
+    "anchor": "phu-luc-n-muc-5-2-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.2.4  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện nghiêng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.4  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện nghiêng (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-2-4).",
+    "anchor": "phu-luc-n-muc-5-2-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.2.5  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện không gian của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.5  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện không gian (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-2-5).",
+    "anchor": "phu-luc-n-muc-5-2-5",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.2.6  Tính toán cấu kiện bê tông cốt thép chịu tác dụng cục bộ của tải trọng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.6  Tính toán cấu kiện bê tông cốt thép chịu tác dụng cục bộ của tải trọng (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-2-6).",
+    "anchor": "phu-luc-n-muc-5-2-6",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.3  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo sự hình thành vết nứt của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.3  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo sự hình thành vết nứt (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-3).",
+    "anchor": "phu-luc-n-muc-5-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.4  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo sự mở rộng vết nứt của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.4  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo sự mở rộng vết nứt (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-4).",
+    "anchor": "phu-luc-n-muc-5-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5.5  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo biến dạng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5.5  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo biến dạng (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-5-5).",
+    "anchor": "phu-luc-n-muc-5-5",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6  VẬT LIỆU CHO KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6  VẬT LIỆU CHO KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6).",
+    "anchor": "phu-luc-n-muc-6",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.1  Bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1  Bê tông (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-1).",
+    "anchor": "phu-luc-n-muc-6-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.1.1  Các chỉ tiêu chất lượng của bê tông được sử dụng khi thiết kế của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.1  Các chỉ tiêu chất lượng của bê tông được sử dụng khi thiết kế (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-1-1).",
+    "anchor": "phu-luc-n-muc-6-1-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.1.2  Các đặc trưng độ bền tiêu chuẩn và tính toán của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.2  Các đặc trưng độ bền tiêu chuẩn và tính toán của bê tông (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-1-2).",
+    "anchor": "phu-luc-n-muc-6-1-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.1.3  Các đặc trưng biến dạng của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.3  Các đặc trưng biến dạng của bê tông (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-1-3).",
+    "anchor": "phu-luc-n-muc-6-1-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.1.4  Các biểu đồ biến dạng của bê tông của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1.4  Các biểu đồ biến dạng của bê tông (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-1-4).",
+    "anchor": "phu-luc-n-muc-6-1-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.2  Cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2  Cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-2).",
+    "anchor": "phu-luc-n-muc-6-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.2.1  Các chỉ tiêu chất lượng của cốt thép được sử dụng khi thiết kế của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.1  Các chỉ tiêu chất lượng của cốt thép được sử dụng khi thiết kế (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-2-1).",
+    "anchor": "phu-luc-n-muc-6-2-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.2.2  Các đặc trưng độ bền tiêu chuẩn và tính toán của cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.2  Các đặc trưng độ bền tiêu chuẩn và tính toán của cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-2-2).",
+    "anchor": "phu-luc-n-muc-6-2-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.2.3  Các đặc trưng biến dạng của cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.3  Các đặc trưng biến dạng của cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-2-3).",
+    "anchor": "phu-luc-n-muc-6-2-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6.2.4  Các biểu đồ biến dạng của cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4  Các biểu đồ biến dạng của cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-6-2-4).",
+    "anchor": "phu-luc-n-muc-6-2-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 7  KẾT CẤU BÊ TÔNG của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 7  KẾT CẤU BÊ TÔNG (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-7).",
+    "anchor": "phu-luc-n-muc-7",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 7.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 7.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-7-1).",
+    "anchor": "phu-luc-n-muc-7-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 7.2  Tính toán cấu kiện bê tông theo độ bền của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 7.2  Tính toán cấu kiện bê tông theo độ bền (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-7-2).",
+    "anchor": "phu-luc-n-muc-7-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 7.3  Tính toán cấu kiện bê tông chịu nén lệch tâm theo nội lực giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 7.3  Tính toán cấu kiện bê tông chịu nén lệch tâm theo nội lực giới hạn (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-7-3).",
+    "anchor": "phu-luc-n-muc-7-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 7.4  Tính toán cấu kiện bê tông chịu uốn theo nội lực giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 7.4  Tính toán cấu kiện bê tông chịu uốn theo nội lực giới hạn (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-7-4).",
+    "anchor": "phu-luc-n-muc-7-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8  KẾT CẤU BÊ TÔNG CỐT THÉP KHÔNG ỨNG SUẤT TRƯỚC của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8  KẾT CẤU BÊ TÔNG CỐT THÉP KHÔNG ỨNG SUẤT TRƯỚC (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8).",
+    "anchor": "phu-luc-n-muc-8",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1  Tính toán cấu kiện bê tông cốt thép theo các trạng thái giới hạn thứ nhất của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1  Tính toán cấu kiện bê tông cốt thép theo các trạng thái giới hạn thứ nhất (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1).",
+    "anchor": "phu-luc-n-muc-8-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1.1  Yêu cầu chung đối với tính toán độ bền của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.1  Yêu cầu chung đối với tính toán độ bền (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1-1).",
+    "anchor": "phu-luc-n-muc-8-1-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1.2  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của mô men uốn và lực dọc. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.2  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của mô men uốn và lực dọc. (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1-2).",
+    "anchor": "phu-luc-n-muc-8-1-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1.3  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của lực cắt của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.3  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của lực cắt (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1-3).",
+    "anchor": "phu-luc-n-muc-8-1-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1.4  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của mô men xoắn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.4  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của mô men xoắn (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1-4).",
+    "anchor": "phu-luc-n-muc-8-1-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1.5  Tính toán cấu kiện bê tông cốt thép chịu nén cục bộ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.5  Tính toán cấu kiện bê tông cốt thép chịu nén cục bộ (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1-5).",
+    "anchor": "phu-luc-n-muc-8-1-5",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1.6  Tính toán chọc thủng cấu kiện bê tông cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.6  Tính toán chọc thủng cấu kiện bê tông cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1-6).",
+    "anchor": "phu-luc-n-muc-8-1-6",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.1.7  Tính toán cấu kiện bê tông cốt thép phẳng của bản và tường theo độ bền của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.1.7  Tính toán cấu kiện bê tông cốt thép phẳng của bản và tường theo độ bền (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-1-7).",
+    "anchor": "phu-luc-n-muc-8-1-7",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.2  Tính toán cấu kiện của các kết cấu bê tông cốt thép theo các trạng thái giới hạn thứ hai của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2  Tính toán cấu kiện của các kết cấu bê tông cốt thép theo các trạng thái giới hạn thứ hai (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-2).",
+    "anchor": "phu-luc-n-muc-8-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.2.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-2-1).",
+    "anchor": "phu-luc-n-muc-8-2-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.2.2  Tính toán cấu kiện bê tông cốt thép theo sự hình thành và mở rộng vết nứt của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.2  Tính toán cấu kiện bê tông cốt thép theo sự hình thành và mở rộng vết nứt (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-2-2).",
+    "anchor": "phu-luc-n-muc-8-2-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 8.2.3  Tính toán cấu kiện bê tông cốt thép theo biến dạng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 8.2.3  Tính toán cấu kiện bê tông cốt thép theo biến dạng (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-8-2-3).",
+    "anchor": "phu-luc-n-muc-8-2-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9  KẾT CẤU BÊ TÔNG CỐT THÉP ỨNG SUẤT TRƯỚC của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9  KẾT CẤU BÊ TÔNG CỐT THÉP ỨNG SUẤT TRƯỚC (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9).",
+    "anchor": "phu-luc-n-muc-9",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.1  Ứng suất trước của cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.1  Ứng suất trước của cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-1).",
+    "anchor": "phu-luc-n-muc-9-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo các trạng thái giới hạn thứ nhất. của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo các trạng thái giới hạn thứ nhất. (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-2).",
+    "anchor": "phu-luc-n-muc-9-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.2.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.2.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-2-1).",
+    "anchor": "phu-luc-n-muc-9-2-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.2.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước chịu mô men uốn trong giai đoạn sử dụng theo nội lực giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.2.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước chịu mô men uốn trong giai đoạn sử dụng theo nội lực giới hạn (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-2-2).",
+    "anchor": "phu-luc-n-muc-9-2-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.2.3  Tính toán cấu kiện ứng suất trước trong giai đoạn nén trước theo nội lực giới hạn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.2.3  Tính toán cấu kiện ứng suất trước trong giai đoạn nén trước theo nội lực giới hạn (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-2-3).",
+    "anchor": "phu-luc-n-muc-9-2-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.2.4  Tính toán độ bền tiết diện thẳng góc theo mô hình biến dạng phi tuyến của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.2.4  Tính toán độ bền tiết diện thẳng góc theo mô hình biến dạng phi tuyến (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-2-4).",
+    "anchor": "phu-luc-n-muc-9-2-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.3  Tính toán cấu kiện ứng suất trước của các kết cấu bê tông cốt thép theo các trạng thái giới hạn thứ hai của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3  Tính toán cấu kiện ứng suất trước của các kết cấu bê tông cốt thép theo các trạng thái giới hạn thứ hai (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-3).",
+    "anchor": "phu-luc-n-muc-9-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.3.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-3-1).",
+    "anchor": "phu-luc-n-muc-9-3-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.3.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo sự hình thành và mở rộng vết nứt của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo sự hình thành và mở rộng vết nứt (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-3-2).",
+    "anchor": "phu-luc-n-muc-9-3-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.3.3  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo biến dạng của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3.3  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo biến dạng (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-3-3).",
+    "anchor": "phu-luc-n-muc-9-3-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 9.3.4  Xác định độ cong của cấu kiện ứng suất trước theo mô hình biến dạng phi tuyến của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 9.3.4  Xác định độ cong của cấu kiện ứng suất trước theo mô hình biến dạng phi tuyến (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-9-3-4).",
+    "anchor": "phu-luc-n-muc-9-3-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10  YÊU CẦU CẤU TẠO của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10  YÊU CẦU CẤU TẠO (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10).",
+    "anchor": "phu-luc-n-muc-10",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-1).",
+    "anchor": "phu-luc-n-muc-10-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.2  Yêu cầu về kích thước hình học của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.2  Yêu cầu về kích thước hình học (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-2).",
+    "anchor": "phu-luc-n-muc-10-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3  Yêu cầu về bố trí cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3  Yêu cầu về bố trí cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3).",
+    "anchor": "phu-luc-n-muc-10-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3.1  Lớp bê tông bảo vệ của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.1  Lớp bê tông bảo vệ (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3-1).",
+    "anchor": "phu-luc-n-muc-10-3-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3.2  Khoảng cách thông thủy tối thiểu giữa các thanh cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.2  Khoảng cách thông thủy tối thiểu giữa các thanh cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3-2).",
+    "anchor": "phu-luc-n-muc-10-3-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3.3  Bố trí cốt thép dọc của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.3  Bố trí cốt thép dọc (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3-3).",
+    "anchor": "phu-luc-n-muc-10-3-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3.4  Bố trí cốt thép ngang của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.4  Bố trí cốt thép ngang (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3-4).",
+    "anchor": "phu-luc-n-muc-10-3-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3.5  Neo cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.5  Neo cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3-5).",
+    "anchor": "phu-luc-n-muc-10-3-5",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3.6  Nối cốt thép không ứng suất trước của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.6  Nối cốt thép không ứng suất trước (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3-6).",
+    "anchor": "phu-luc-n-muc-10-3-6",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.3.7  Các thanh thép uốn của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.3.7  Các thanh thép uốn (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-3-7).",
+    "anchor": "phu-luc-n-muc-10-3-7",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 10.4  Cấu tạo các kết cấu bê tông cốt thép chịu lực chính của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 10.4  Cấu tạo các kết cấu bê tông cốt thép chịu lực chính (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-10-4).",
+    "anchor": "phu-luc-n-muc-10-4",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 11  YÊU CẦU ĐỐI VỚI KHÔI PHỤC VÀ GIA CƯỜNG KẾT CẤU BÊ TÔNG CỐT THÉP của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 11  YÊU CẦU ĐỐI VỚI KHÔI PHỤC VÀ GIA CƯỜNG KẾT CẤU BÊ TÔNG CỐT THÉP (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-11).",
+    "anchor": "phu-luc-n-muc-11",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 11.1  Yêu cầu chung của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 11.1  Yêu cầu chung (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-11-1).",
+    "anchor": "phu-luc-n-muc-11-1",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 11.2  Khảo sát hiện trạng kết cấu của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 11.2  Khảo sát hiện trạng kết cấu (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-11-2).",
+    "anchor": "phu-luc-n-muc-11-2",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 11.3  Tính toán kiểm tra kết cấu của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 11.3  Tính toán kiểm tra kết cấu (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-11-3).",
+    "anchor": "phu-luc-n-muc-11-3",
+    "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 11.4  Gia cường kết cấu bê tông cốt thép của Thiết kế kết cấu bê tông và bê tông cốt thép là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 11.4  Gia cường kết cấu bê tông cốt thép (annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md#phu-luc-n-muc-11-4).",
+    "anchor": "phu-luc-n-muc-11-4",
     "source_file": "annexes/phu_luc_n_cac_nhom_che_do_lam_viec_cua_can_truc_kieu_ca.md",
     "jurisdiction": "CQXD"
   }

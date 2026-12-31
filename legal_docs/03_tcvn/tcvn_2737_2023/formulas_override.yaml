@@ -1,127 +1,182 @@
-# formulas_override.yaml - Bundle-level LaTeX formula overrides for TCVN 2737:2023
-"6.3":
-  formula_id: "F_TCVN2737_C6_3_HE_SO_TO_HOP_PSI_L"
-  latex: '\psi_{L,1} = 1,0; \quad \psi_{L,2} = \psi_{L,3} = \dots = 0,95'
-"6.4":
-  formula_id: "F_TCVN2737_C6_4_HE_SO_TO_HOP_PSI_T_CO_BAN"
-  latex: '\psi_{t,1} = 1,0; \quad \psi_{t,2} = 0,9; \quad \psi_{t,3} = \psi_{t,4} = \dots = 0,7'
-"6.5":
-  formula_id: "F_TCVN2737_C6_5_HE_SO_TO_HOP_PSI_T_DAC_BIET"
-  latex: '\psi_{t,1} = 0,5; \quad \psi_{t,2} = \psi_{t,3} = \dots = 0,3'
-"1":
-  formula_id: "F_TCVN2737_TO_HOP_CO_BAN_1"
-  latex: 'C_m = \gamma_n \left( \sum_{i \ge 1} \gamma_{f,i} G_{k,i} \text{ “+” } \sum_{j \ge 1} \gamma_{f,j} \psi_{L,j} Q_{k,L,j} \text{ “+” } \sum_{m \ge 1} \gamma_{f,m} \psi_{t,m} Q_{k,t,m} \right)'
-"2":
-  formula_id: "F_TCVN2737_TO_HOP_DAC_BIET_2"
-  latex: 'C_a = \left( \sum_{i \ge 1} \gamma_{f,i} G_{k,i} \text{ “+” } \sum_{j \ge 1} \gamma_{f,j} \psi_{L,j} Q_{k,L,j} \text{ “+” } \sum_{m \ge 1} \gamma_{f,m} \psi_{t,m} Q_{k,t,m} \right) \text{ “+” } A_d'
-"3":
-  formula_id: "F_TCVN2737_HE_SO_GIAM_DIEN_TICH_1"
-  latex: '\varphi_1 = 0,4 + \frac{0,6}{\sqrt{A / A_1}} \ge 0,6'
-"4":
-  formula_id: "F_TCVN2737_HE_SO_GIAM_DIEN_TICH_2"
-  latex: '\varphi_2 = 0,5 + \frac{0,5}{\sqrt{A / A_2}} \ge 0,6'
-"5":
-  formula_id: "F_TCVN2737_HE_SO_GIAM_SO_TANG_1"
-  latex: '\varphi_3 = 0,4 + \frac{\varphi_1 - 0,4}{\sqrt{n}} \ge 0,5'
-"6":
-  formula_id: "F_TCVN2737_HE_SO_GIAM_SO_TANG_2"
-  latex: '\varphi_4 = 0,5 + \frac{\varphi_2 - 0,5}{\sqrt{n}} \ge 0,5'
-"7":
-  formula_id: "F_TCVN2737_LUC_CAT_CANH_TRUC_THANG"
-  latex: 'F_{d,up} = \gamma_f \cdot \xi \cdot Q_{k,t}'
-"8":
-  formula_id: "F_TCVN2737_LUC_VA_CHAM_TRUC_THANG"
-  latex: 'F_{d,down} = C \sqrt{m}'
-"9":
-  formula_id: "F_TCVN2737_LUC_VA_CHAM_XE_NANG"
-  latex: 'F_{d,h} = \xi \cdot G_k'
-"10":
-  formula_id: "F_TCVN2737_AP_LUC_GIO_TIEU_CHUAN"
-  latex: 'W_k = W_{3s,10} \cdot k(z_e) \cdot c \cdot G_f'
-"11":
-  formula_id: "F_TCVN2737_VAN_TOC_GIO_3S_10"
-  latex: 'W_0 = 0,0613 \, V_0^2'
-"12":
-  formula_id: "F_TCVN2737_HE_SO_DO_CAO_GIO"
-  latex: 'k(z_e) = 2,01 \left(\frac{z_e}{z_g}\right)^{2/\alpha}'
-"13":
-  formula_id: "F_TCVN2737_HE_SO_GIAT_GF"
-  latex: 'G_f = 0,925 \left( \frac{1 + 1,7 I(z_s) \sqrt{g_Q^2 Q^2 + g_R^2 R^2}}{1 + 1,7 g_v I(z_s)} \right)'
-"14":
-  formula_id: "F_TCVN2737_CUONG_DO_NHIEU_DONG"
-  latex: 'I(z_s) = c_r \left(\frac{10}{z_s}\right)^{1/6}'
-"15":
-  formula_id: "F_TCVN2737_HE_SO_DINH_CONG_HUONG_GR"
-  latex: 'g_R = \sqrt{2 \ln(3\,600 n_1)} + \frac{0,577}{\sqrt{2 \ln(3\,600 n_1)}}'
-"16":
-  formula_id: "F_TCVN2737_HE_SO_PHAN_UNG_NEN"
-  latex: 'Q = \sqrt{\frac{1}{1 + 0,63 \left(\frac{b + h}{L(z_s)}\right)^{0,63}}}'
-"17":
-  formula_id: "F_TCVN2737_TY_LE_CHIEU_DAI_TICH_PHAN"
-  latex: 'L(z_s) = \ell \left(\frac{z_s}{10}\right)^{\bar{\epsilon}}'
-"18":
-  formula_id: "F_TCVN2737_HE_SO_PHAN_UNG_CONG_HUONG_R"
-  latex: 'R = \sqrt{\frac{1}{\beta} R_n R_h R_b (0,53 + 0,47 R_d)}'
-"19":
-  formula_id: "F_TCVN2737_HAM_MAT_DO_PHO_NANG_LUONG"
-  latex: 'R_n = \frac{7,47 N_1}{(1 + 10,3 N_1)^{5/3}}'
-"20":
-  formula_id: "F_TCVN2737_TAN_SO_KHONG_THU_NGUYEN"
-  latex: 'N_1 = \frac{n_1 L(z_s)}{V(z_s)_{3\,600\text{s},50}}'
-"21":
-  formula_id: "F_TCVN2737_VAN_TOC_GIO_TRUNG_BINH_3600S"
-  latex: 'V(z_s)_{3\,600\text{s},50} = \bar{b} \left(\frac{z_s}{10}\right)^{\bar{\alpha}} V_{3s,50}'
-"22":
-  formula_id: "F_TCVN2737_HAM_TUONG_QUAN_CHIEU_CAO"
-  latex: 'R_h = \frac{1}{\eta_h} - \frac{1}{2\eta_h^2}\left(1 - e^{-2\eta_h}\right); \quad R_h = 1 \text{ khi } \eta_h = 0'
-"23":
-  formula_id: "F_TCVN2737_HAM_TUONG_QUAN_CHIEU_RONG"
-  latex: 'R_b = \frac{1}{\eta_b} - \frac{1}{2\eta_b^2}\left(1 - e^{-2\eta_b}\right); \quad R_b = 1 \text{ khi } \eta_b = 0'
-"24":
-  formula_id: "F_TCVN2737_HAM_TUONG_QUAN_CHIEU_SAU"
-  latex: 'R_d = \frac{1}{\eta_d} - \frac{1}{2\eta_d^2}\left(1 - e^{-2\eta_d}\right); \quad R_d = 1 \text{ khi } \eta_d = 0'
-"10.2.7.3":
-  formula_id: "F_TCVN2737_HE_SO_DAN_SUAT_KHI_DONG_ETA"
-  latex: '\eta_h = 4{,}6 \frac{n_1 h}{V(z_s)_{3\,600\text{s},50}}; \quad \eta_b = 4{,}6 \frac{n_1 b}{V(z_s)_{3\,600\text{s},50}}; \quad \eta_d = 15{,}4 \frac{n_1 d}{V(z_s)_{3\,600\text{s},50}}'
-"25":
-  formula_id: "F_TCVN2737_DO_VONG_GIOI_HAN"
-  latex: 'f \le f_u'
-"B.1":
-  formula_id: "F_TCVN2737_LUC_VA_CHAM_B1"
-  latex: 'F_k = \frac{m v^2}{f}'
-"B.2":
-  formula_id: "F_TCVN2737_KHOI_LUONG_QUY_DOI_B2"
-  latex: 'm = \frac{m_b}{2} + (m_c + k m_q) \frac{L - L_1}{L}'
-"B.3":
-  formula_id: "F_TCVN2737_LUC_VA_CHAM_TINH_TOAN_B3"
-  latex: 'F_d = \gamma_f F_k'
-"F.1":
-  formula_id: "F_TCVN2737_SO_REYNOLD_F1"
-  latex: '\text{Re} = \frac{d \cdot V(z_e)_{3\,600\text{s},50}}{\nu}'
-"F.2":
-  formula_id: "F_TCVN2737_VAN_TOC_GIO_F2"
-  latex: 'V(z_e)_{3\,600\text{s},50} = \bar{b} \left(\frac{z_e}{10}\right)^{\bar{\alpha}} V_{3\text{s},50}'
-"F.3":
-  formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F3"
-  latex: 'c_{e1} = k_{\lambda 1} c_\beta'
-"F.4":
-  formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F4"
-  latex: 'c_x = k_\lambda c_{x\infty}'
-"F.5":
-  formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F5"
-  latex: 'c_{x\beta} = c_x \sin^2 \beta'
-"F.6":
-  formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F6"
-  latex: 'c_x = k_\lambda c_{x\infty}'
-"F.7":
-  formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F7"
-  latex: 'c_x = \frac{\sum c_{xi} A_i}{A_c}'
-"F.8":
-  formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F8"
-  latex: 'c_t = c_x (1 + \eta) k_1'
-"F.9":
-  formula_id: "F_TCVN2737_HE_SO_KHI_DONG_F9"
-  latex: '\varphi = \frac{\sum A_i}{A_c} = \frac{A}{A_c}'
-"G.1":
-  formula_id: "F_TCVN2737_DO_VONG_GIOI_HAN_G1"
-  latex: 'f_u = \frac{g(p + p_1 + q)}{30n^2 (bp + p_1 + q)}'
+'6.3':
+  formula_id: F_TCVN2737_C6_3_HE_SO_TO_HOP_PSI_L
+  latex: \psi_{L,1} = 1,0; \quad \psi_{L,2} = \psi_{L,3} = \dots = 0,95
+'6.4':
+  formula_id: F_TCVN2737_C6_4_HE_SO_TO_HOP_PSI_T_CO_BAN
+  latex: \psi_{t,1} = 1,0; \quad \psi_{t,2} = 0,9; \quad \psi_{t,3} = \psi_{t,4} =
+    \dots = 0,7
+'6.5':
+  formula_id: F_TCVN2737_C6_5_HE_SO_TO_HOP_PSI_T_DAC_BIET
+  latex: \psi_{t,1} = 0,5; \quad \psi_{t,2} = \psi_{t,3} = \dots = 0,3
+'1':
+  formula_id: F_TCVN2737_TO_HOP_CO_BAN_1
+  latex: C_m = \gamma_n \left( \sum_{i \ge 1} \gamma_{f,i} G_{k,i} \text{ “+” } \sum_{j
+    \ge 1} \gamma_{f,j} \psi_{L,j} Q_{k,L,j} \text{ “+” } \sum_{m \ge 1} \gamma_{f,m}
+    \psi_{t,m} Q_{k,t,m} \right)
+'2':
+  formula_id: F_TCVN2737_TO_HOP_DAC_BIET_2
+  latex: C_a = \left( \sum_{i \ge 1} \gamma_{f,i} G_{k,i} \text{ “+” } \sum_{j \ge
+    1} \gamma_{f,j} \psi_{L,j} Q_{k,L,j} \text{ “+” } \sum_{m \ge 1} \gamma_{f,m}
+    \psi_{t,m} Q_{k,t,m} \right) \text{ “+” } A_d
+'3':
+  formula_id: F_TCVN2737_HE_SO_GIAM_DIEN_TICH_1
+  latex: \varphi_1 = 0,4 + \frac{0,6}{\sqrt{A / A_1}} \ge 0,6
+'4':
+  formula_id: F_TCVN2737_HE_SO_GIAM_DIEN_TICH_2
+  latex: \varphi_2 = 0,5 + \frac{0,5}{\sqrt{A / A_2}} \ge 0,6
+'5':
+  formula_id: F_TCVN2737_HE_SO_GIAM_SO_TANG_1
+  latex: \varphi_3 = 0,4 + \frac{\varphi_1 - 0,4}{\sqrt{n}} \ge 0,5
+'6':
+  formula_id: F_TCVN2737_HE_SO_GIAM_SO_TANG_2
+  latex: \varphi_4 = 0,5 + \frac{\varphi_2 - 0,5}{\sqrt{n}} \ge 0,5
+'7':
+  formula_id: F_TCVN2737_LUC_CAT_CANH_TRUC_THANG
+  latex: F_{d,up} = \gamma_f \cdot \xi \cdot Q_{k,t}
+'8':
+  formula_id: F_TCVN2737_LUC_VA_CHAM_TRUC_THANG
+  latex: F_{d,down} = C \sqrt{m}
+'9':
+  formula_id: F_TCVN2737_LUC_VA_CHAM_XE_NANG
+  latex: F_{d,h} = \xi \cdot G_k
+'10':
+  formula_id: F_TCVN2737_AP_LUC_GIO_TIEU_CHUAN
+  latex: W_k = W_{3s,10} \cdot k(z_e) \cdot c \cdot G_f
+'11':
+  formula_id: F_TCVN2737_VAN_TOC_GIO_3S_10
+  latex: W_0 = 0,0613 \, V_0^2
+'12':
+  formula_id: F_TCVN2737_HE_SO_DO_CAO_GIO
+  latex: k(z_e) = 2,01 \left(\frac{z_e}{z_g}\right)^{2/\alpha}
+'13':
+  formula_id: F_TCVN2737_HE_SO_GIAT_GF
+  latex: G_f = 0,925 \left( \frac{1 + 1,7 I(z_s) \sqrt{g_Q^2 Q^2 + g_R^2 R^2}}{1 +
+    1,7 g_v I(z_s)} \right)
+'14':
+  formula_id: F_TCVN2737_CUONG_DO_NHIEU_DONG
+  latex: I(z_s) = c_r \left(\frac{10}{z_s}\right)^{1/6}
+'15':
+  formula_id: F_TCVN2737_HE_SO_DINH_CONG_HUONG_GR
+  latex: g_R = \sqrt{2 \ln(3\,600 n_1)} + \frac{0,577}{\sqrt{2 \ln(3\,600 n_1)}}
+'16':
+  formula_id: F_TCVN2737_HE_SO_PHAN_UNG_NEN
+  latex: Q = \sqrt{\frac{1}{1 + 0,63 \left(\frac{b + h}{L(z_s)}\right)^{0,63}}}
+'17':
+  formula_id: F_TCVN2737_TY_LE_CHIEU_DAI_TICH_PHAN
+  latex: L(z_s) = \ell \left(\frac{z_s}{10}\right)^{\bar{\epsilon}}
+'18':
+  formula_id: F_TCVN2737_HE_SO_PHAN_UNG_CONG_HUONG_R
+  latex: R = \sqrt{\frac{1}{\beta} R_n R_h R_b (0,53 + 0,47 R_d)}
+'19':
+  formula_id: F_TCVN2737_HAM_MAT_DO_PHO_NANG_LUONG
+  latex: R_n = \frac{7,47 N_1}{(1 + 10,3 N_1)^{5/3}}
+'20':
+  formula_id: F_TCVN2737_TAN_SO_KHONG_THU_NGUYEN
+  latex: N_1 = \frac{n_1 L(z_s)}{V(z_s)_{3\,600\text{s},50}}
+'21':
+  formula_id: F_TCVN2737_VAN_TOC_GIO_TRUNG_BINH_3600S
+  latex: V(z_s)_{3\,600\text{s},50} = \bar{b} \left(\frac{z_s}{10}\right)^{\bar{\alpha}}
+    V_{3s,50}
+'22':
+  formula_id: F_TCVN2737_HAM_TUONG_QUAN_CHIEU_CAO
+  latex: R_h = \frac{1}{\eta_h} - \frac{1}{2\eta_h^2}\left(1 - e^{-2\eta_h}\right);
+    \quad R_h = 1 \text{ khi } \eta_h = 0
+'23':
+  formula_id: F_TCVN2737_HAM_TUONG_QUAN_CHIEU_RONG
+  latex: R_b = \frac{1}{\eta_b} - \frac{1}{2\eta_b^2}\left(1 - e^{-2\eta_b}\right);
+    \quad R_b = 1 \text{ khi } \eta_b = 0
+'24':
+  formula_id: F_TCVN2737_HAM_TUONG_QUAN_CHIEU_SAU
+  latex: R_d = \frac{1}{\eta_d} - \frac{1}{2\eta_d^2}\left(1 - e^{-2\eta_d}\right);
+    \quad R_d = 1 \text{ khi } \eta_d = 0
+10.2.7.3:
+  formula_id: F_TCVN2737_HE_SO_DAN_SUAT_KHI_DONG_ETA
+  latex: \eta_h = 4{,}6 \frac{n_1 h}{V(z_s)_{3\,600\text{s},50}}; \quad \eta_b = 4{,}6
+    \frac{n_1 b}{V(z_s)_{3\,600\text{s},50}}; \quad \eta_d = 15{,}4 \frac{n_1 d}{V(z_s)_{3\,600\text{s},50}}
+'25':
+  formula_id: F_TCVN2737_DO_VONG_GIOI_HAN
+  latex: f \le f_u
+B.1:
+  formula_id: F_TCVN2737_LUC_VA_CHAM_B1
+  latex: F_k = \frac{m v^2}{f}
+B.2:
+  formula_id: F_TCVN2737_KHOI_LUONG_QUY_DOI_B2
+  latex: m = \frac{m_b}{2} + (m_c + k m_q) \frac{L - L_1}{L}
+B.3:
+  formula_id: F_TCVN2737_LUC_VA_CHAM_TINH_TOAN_B3
+  latex: F_d = \gamma_f F_k
+F.1:
+  formula_id: F_TCVN2737_SO_REYNOLD_F1
+  latex: \text{Re} = \frac{d \cdot V(z_e)_{3\,600\text{s},50}}{\nu}
+F.2:
+  formula_id: F_TCVN2737_VAN_TOC_GIO_F2
+  latex: V(z_e)_{3\,600\text{s},50} = \bar{b} \left(\frac{z_e}{10}\right)^{\bar{\alpha}}
+    V_{3\text{s},50}
+F.3:
+  formula_id: F_TCVN2737_HE_SO_KHI_DONG_F3
+  latex: c_{e1} = k_{\lambda 1} c_\beta
+F.4:
+  formula_id: F_TCVN2737_HE_SO_KHI_DONG_F4
+  latex: c_x = k_\lambda c_{x\infty}
+F.5:
+  formula_id: F_TCVN2737_HE_SO_KHI_DONG_F5
+  latex: c_{x\beta} = c_x \sin^2 \beta
+F.6:
+  formula_id: F_TCVN2737_HE_SO_KHI_DONG_F6
+  latex: c_x = k_\lambda c_{x\infty}
+F.7:
+  formula_id: F_TCVN2737_HE_SO_KHI_DONG_F7
+  latex: c_x = \frac{\sum c_{xi} A_i}{A_c}
+F.8:
+  formula_id: F_TCVN2737_HE_SO_KHI_DONG_F8
+  latex: c_t = c_x (1 + \eta) k_1
+F.9:
+  formula_id: F_TCVN2737_HE_SO_KHI_DONG_F9
+  latex: \varphi = \frac{\sum A_i}{A_c} = \frac{A}{A_c}
+G.1:
+  formula_id: F_TCVN2737_DO_VONG_GIOI_HAN_G1
+  latex: f_u = \frac{g(p + p_1 + q)}{30n^2 (bp + p_1 + q)}
+rId18:
+  formula_id: F_TCVN_2737_2023_RID18
+  latex: \ell
+  sha256: cc86bae1c67c
+rId19:
+  formula_id: F_TCVN_2737_2023_RID19
+  latex: \bar{\epsilon}
+  sha256: 80f23e8e89df
+rId28:
+  formula_id: F_TCVN_2737_2023_RID28
+  latex: \bar{b}
+  sha256: 207d28bbfe73
+rId105:
+  formula_id: F_TCVN_2737_2023_RID105
+  latex: f_u = \frac{g(p + p_1 + q)}{30 n^2 (b p + p_1 + q)}
+  sha256: bcb042e3aa44
+rId106:
+  formula_id: F_TCVN_2737_2023_RID106
+  latex: 125 \sqrt{\frac{Q}{\alpha \cdot p \cdot a \cdot L}}
+  sha256: 4df48f20aad6
+rId107:
+  formula_id: F_TCVN_2737_2023_RID107
+  latex: 'DIAGRAM: word/media/image104.png'
+  sha256: f8a5be0c6609
+rId108:
+  formula_id: F_TCVN_2737_2023_RID108
+  latex: 'TEXT: Надежность строительных конструкций и оснований. Основные'
+  sha256: fd2558a5ce6b
+rId109:
+  formula_id: F_TCVN_2737_2023_RID109
+  latex: 'TEXT: положения'
+  sha256: 99db9ae5ca63
+rId110:
+  formula_id: F_TCVN_2737_2023_RID110
+  latex: 'TEXT: Нагрузки и воздействия. Актуализированная редакция СНиП 2.01.07-85*'
+  sha256: 65ef0e35fcbb
+rId36:
+  formula_id: F_TCVN2737_HE_SO_AP_LUC_KHONG_KHI_E1
+  latex: G_f = 0{,}85 + \frac{h}{2\,840} \qquad (E.1)
+  sha256: 6ffdd978e879
+rId37:
+  formula_id: F_TCVN2737_HE_SO_DO_CAO_E2
+  latex: G_f = 0{,}85 + \frac{h}{1\,010} \qquad (E.2)
+  sha256: cf55c51b434f

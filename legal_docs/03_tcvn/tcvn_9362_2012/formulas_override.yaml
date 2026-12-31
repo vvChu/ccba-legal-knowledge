@@ -1,0 +1,32 @@
+rId28:
+  formula_id: F_TCVN_9362_2012_RID28
+  latex: F_z = \frac{p}{p_{oz}} \quad \text{và} \quad a = \frac{L - b}{2}
+  sha256: 16f34bae7e88
+rId105:
+  formula_id: F_TCVN_9362_2012_RID105
+  latex: \Delta = n \times \sum_{i=1}^{n} p_i^2 - \left(\sum_{i=1}^{n} p_i\right)^2
+    \qquad (A.5)
+  sha256: ea4380e037b2
+rId106:
+  formula_id: F_TCVN_9362_2012_RID106
+  latex: k_d = \frac{1}{1 \pm \rho} \qquad (A.6)
+  sha256: 367c9c09b619
+rId109:
+  formula_id: F_TCVN_9362_2012_RID109
+  latex: \begin{aligned} \sigma_c &= \sigma_\tau \times \sqrt{\frac{1}{\Delta} \times
+    \sum_{1}^{n} p_i^2} \qquad (A.10) \\ \sigma_{\operatorname{tg}\varphi} &= \sigma_\tau
+    \times \sqrt{\frac{n}{\Delta}} \qquad (A.11) \end{aligned}
+  sha256: 3bdfdd37457a
+rId110:
+  formula_id: F_TCVN_9362_2012_RID110
+  latex: \sigma_\tau = \sqrt{\frac{1}{n - 2} \times \sum_{1}^{n} (p_i \times \operatorname{tg}\varphi^{tc}
+    + c^{tc} - \tau_i)^2} \qquad (A.12)
+  sha256: 0b09a992eaeb
+rId123:
+  formula_id: F_TCVN_9362_2012_RID123
+  latex: p_{oz}^g = \frac{\alpha_1}{4} \times p_o \qquad (C.2)
+  sha256: 99e9c6c9771b
+rId131:
+  formula_id: F_TCVN_9362_2012_RID131
+  latex: S = \beta \times \sum_{1}^{n} \frac{p_i \times h_i}{E_i} \qquad (C.5)
+  sha256: b836b5e8e7a8

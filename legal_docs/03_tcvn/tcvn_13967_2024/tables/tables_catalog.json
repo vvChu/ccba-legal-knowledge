@@ -20,12 +20,13 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Các không gian chức năng có thể được kết hợp hoặc bố trí riêng phù hợp với mục đích, nhu cầu sử dụng."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-5-10"
       ]
     }

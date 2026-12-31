@@ -378,19 +378,19 @@ Lời nói đầu
 ## 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA VÀ KÝ HIỆU
 
 
-<a id="muc-3-1"></a>
+<a id="phu-luc-1-muc-3-1"></a>
 ### 3.1  Thuật ngữ và định nghĩa
 
 
-<a id="muc-3-1-1"></a>
+<a id="phu-luc-1-muc-3-1-1"></a>
 ### 3.1.1  Thuật ngữ chung
 
 
-<a id="muc-3-1-2"></a>
+<a id="phu-luc-1-muc-3-1-2"></a>
 ### 3.1.2  Các thuật ngữ liên quan đến tài sản và dự án (terms related to assets and projects)
 
 
-<a id="muc-3-2"></a>
+<a id="phu-luc-1-muc-3-2"></a>
 ### 3.2  Ký hiệu
 
 
@@ -402,33 +402,33 @@ Lời nói đầu
 ## 5  QUÁ TRÌNH QUẢN LÝ THÔNG TIN TRONG GIAI ĐOẠN CHUYỂN GIAO TÀI SẢN
 
 
-<a id="muc-5-1"></a>
+<a id="phu-luc-1-muc-5-1"></a>
 ### 5.1  Quá trình quản lý thông tin - Các hoạt động đánh giá và xác định nhu cầu
 
 
-<a id="muc-5-2"></a>
+<a id="phu-luc-1-muc-5-2"></a>
 ### 5.2  Quá trình quản lý thông tin - Hồ sơ yêu cầu
 
 
-<a id="muc-5-3"></a>
+<a id="phu-luc-1-muc-5-3"></a>
 ### 5.3  Quá trình quản lý thông tin - Hồ sơ đề xuất
 
 
-<a id="muc-5-4"></a>
+<a id="phu-luc-1-muc-5-4"></a>
 ### 5.4  Quá trình quản lý thông tin - Thỏa thuận
 
 
-<a id="muc-5-5"></a>
+<a id="phu-luc-1-muc-5-5"></a>
 ### 5.5  Quá trình quản lý thông tin - Huy động
 
 
-<a id="muc-5-6"></a>
+<a id="phu-luc-1-muc-5-6"></a>
 ### 5.6  Quá trình quản lý thông tin - Các hoạt động hợp tác tạo lập thông tin
 
 
-<a id="muc-5-7"></a>
+<a id="phu-luc-1-muc-5-7"></a>
 ### 5.7  Quá trình quản lý thông tin - Chuyển giao mô hình thông tin
 
 
-<a id="muc-5-8"></a>
+<a id="phu-luc-1-muc-5-8"></a>
 ### 5.8  Quá trình quản lý thông tin - Kết thúc chuyển giao dự án

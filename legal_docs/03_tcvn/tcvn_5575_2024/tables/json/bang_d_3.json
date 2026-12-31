@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_d_3",
   "table_number": "D.3",
-  "table_title": "Bảng D.3 - Hệ số ổn định khi nén lệch tâm $\\varphi_{e}$ của cấu kiện tiết diện bụng đặc trong mặt phẳng tác dụng của mô men uốn trùng với mặt phẳng đối xứng",
+  "part_id": null,
+  "title": "Bảng D.3 - Hệ số ổn định khi nén lệch tâm $\\varphi_{e}$ của cấu kiện tiết diện bụng đặc trong mặt phẳng tác dụng của mô men uốn trùng với mặt phẳng đối xứng",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 31,
+  "columns_count": 10,
   "headers": [
     "Độ mảnh quy ước, $\\bar{\\lambda}$",
     "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1",
@@ -17,7 +23,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "0,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,967",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,922",
@@ -30,7 +35,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,538"
     },
     {
-      "_row_id": 2,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "1,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,925",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,854",
@@ -43,7 +47,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,484"
     },
     {
-      "_row_id": 3,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "1,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,875",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,804",
@@ -56,7 +59,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,439"
     },
     {
-      "_row_id": 4,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "2,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,813",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,742",
@@ -69,7 +71,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,397"
     },
     {
-      "_row_id": 5,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "2,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,742",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,672",
@@ -82,7 +83,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,357"
     },
     {
-      "_row_id": 6,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "3,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,667",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,597",
@@ -95,7 +95,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,320"
     },
     {
-      "_row_id": 7,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "3,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,587",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,522",
@@ -108,7 +107,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,287"
     },
     {
-      "_row_id": 8,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "4,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,505",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,447",
@@ -121,7 +119,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,256"
     },
     {
-      "_row_id": 9,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "4,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,418",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,382",
@@ -134,7 +131,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,229"
     },
     {
-      "_row_id": 10,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "5,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,354",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,326",
@@ -147,7 +143,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,205"
     },
     {
-      "_row_id": 11,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "5,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,302",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,280",
@@ -160,7 +155,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,184"
     },
     {
-      "_row_id": 12,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "6,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,258",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,244",
@@ -173,7 +167,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,166"
     },
     {
-      "_row_id": 13,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "6,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,223",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,213",
@@ -186,7 +179,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,149"
     },
     {
-      "_row_id": 14,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "7,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,194",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,186",
@@ -199,7 +191,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,136"
     },
     {
-      "_row_id": 15,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "8,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,152",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,146",
@@ -212,7 +203,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,113"
     },
     {
-      "_row_id": 16,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "9,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,122",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,117",
@@ -225,7 +215,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,093"
     },
     {
-      "_row_id": 17,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "0,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,469",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,417",
@@ -238,7 +227,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,222"
     },
     {
-      "_row_id": 18,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "1,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,427",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,382",
@@ -251,7 +239,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,209"
     },
     {
-      "_row_id": 19,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "1,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,388",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,347",
@@ -264,7 +251,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,195"
     },
     {
-      "_row_id": 20,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "2,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,352",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,315",
@@ -277,7 +263,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,182"
     },
     {
-      "_row_id": 21,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "2,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,317",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,287",
@@ -290,7 +275,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,168"
     },
     {
-      "_row_id": 22,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "3,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,287",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,260",
@@ -303,7 +287,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,156"
     },
     {
-      "_row_id": 23,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "3,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,258",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,233",
@@ -316,7 +299,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,145"
     },
     {
-      "_row_id": 24,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "4,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,232",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,212",
@@ -329,7 +311,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,135"
     },
     {
-      "_row_id": 25,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "4,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,208",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,192",
@@ -342,7 +323,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,125"
     },
     {
-      "_row_id": 26,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "5,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,188",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,175",
@@ -355,7 +335,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,117"
     },
     {
-      "_row_id": 27,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "5,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,170",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,158",
@@ -368,7 +347,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,108"
     },
     {
-      "_row_id": 28,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "6,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,153",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,145",
@@ -381,7 +359,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,100"
     },
     {
-      "_row_id": 29,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "6,5",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,140",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,132",
@@ -394,7 +371,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,094"
     },
     {
-      "_row_id": 30,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "7,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,127",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,121",
@@ -407,7 +383,6 @@
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 2,0": "0,087"
     },
     {
-      "_row_id": 31,
       "Độ mảnh quy ước, $\\bar{\\lambda}$": "8,0",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,1": "0,106",
       "Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 0,25": "0,100",

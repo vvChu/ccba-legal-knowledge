@@ -18,5 +18,5 @@
 > &nbsp;&nbsp;+ Vùng G (mép đón gió)
 > &nbsp;&nbsp;+ Vùng H (diện tích giữa)
 > &nbsp;&nbsp;+ Vùng I (mép nóc/khuất gió)
-> \- **Bảng tra liên kết:** [F.3a](#bang-bang-f-3a), [F.3b](#bang-bang-f-3b)
+> \- **Bảng tra liên kết:** [F.3a](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-3a), [F.3b](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-3b)
 

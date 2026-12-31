@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 7.10 — Chi tiết cấu tạo của dầm nối ngàm vào tường (các chi tiết là của DCH)</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

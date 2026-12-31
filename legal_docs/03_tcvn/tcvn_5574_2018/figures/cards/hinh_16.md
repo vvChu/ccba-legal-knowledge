@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 16 — Sơ đồ đường bao tính toán khi có lỗ mở trong bản</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

@@ -8,12 +8,14 @@
     "jurisdiction": "CQXD",
     "line_start": 49,
     "line_end": 50,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -34,6 +36,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -54,6 +58,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -74,6 +80,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -94,6 +102,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 6305-1"
@@ -116,6 +126,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -136,6 +148,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -151,11 +165,13 @@
     "line_start": 103,
     "line_end": 107,
     "pdf_page_start": 1,
-    "pdf_page_end": 1,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -170,12 +186,14 @@
     "jurisdiction": "CQXD",
     "line_start": 110,
     "line_end": 114,
-    "pdf_page_start": 1,
+    "pdf_page_start": 2,
     "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -196,6 +214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -216,6 +236,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -236,6 +258,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -256,6 +280,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -276,6 +302,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -296,6 +324,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -316,6 +346,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -336,6 +368,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -356,6 +390,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -376,6 +412,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -396,6 +434,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -416,6 +456,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -431,11 +473,13 @@
     "line_start": 204,
     "line_end": 208,
     "pdf_page_start": 2,
-    "pdf_page_end": 3,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -456,6 +500,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -476,6 +522,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -496,6 +544,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -516,6 +566,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -536,6 +588,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -556,6 +610,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -576,6 +632,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -596,6 +654,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -616,6 +676,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -636,6 +698,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -656,6 +720,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -671,11 +737,13 @@
     "line_start": 291,
     "line_end": 295,
     "pdf_page_start": 3,
-    "pdf_page_end": 4,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -690,12 +758,14 @@
     "jurisdiction": "CQXD",
     "line_start": 298,
     "line_end": 302,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -710,12 +780,14 @@
     "jurisdiction": "CQXD",
     "line_start": 305,
     "line_end": 309,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -730,12 +802,14 @@
     "jurisdiction": "CQXD",
     "line_start": 312,
     "line_end": 316,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -750,12 +824,14 @@
     "jurisdiction": "CQXD",
     "line_start": 319,
     "line_end": 323,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -770,12 +846,14 @@
     "jurisdiction": "CQXD",
     "line_start": 326,
     "line_end": 330,
-    "pdf_page_start": 4,
+    "pdf_page_start": 3,
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -790,12 +868,14 @@
     "jurisdiction": "CQXD",
     "line_start": 333,
     "line_end": 334,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -810,12 +890,14 @@
     "jurisdiction": "CQXD",
     "line_start": 337,
     "line_end": 338,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -830,12 +912,14 @@
     "jurisdiction": "CQXD",
     "line_start": 341,
     "line_end": 342,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -850,12 +934,14 @@
     "jurisdiction": "CQXD",
     "line_start": 345,
     "line_end": 346,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -870,12 +956,14 @@
     "jurisdiction": "CQXD",
     "line_start": 349,
     "line_end": 350,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 5,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -890,12 +978,14 @@
     "jurisdiction": "CQXD",
     "line_start": 353,
     "line_end": 354,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -910,12 +1000,14 @@
     "jurisdiction": "CQXD",
     "line_start": 357,
     "line_end": 358,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -930,12 +1022,14 @@
     "jurisdiction": "CQXD",
     "line_start": 361,
     "line_end": 362,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -950,12 +1044,14 @@
     "jurisdiction": "CQXD",
     "line_start": 365,
     "line_end": 366,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -969,83 +1065,22 @@
     "source_file": "tcvn_7336_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 369,
-    "line_end": 370,
-    "pdf_page_start": 4,
+    "line_end": 467,
+    "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-1",
-    "anchor": "bang-1",
-    "title": "Bảng 1 - Các thông số kỹ thuật cơ bản của hệ thống chữa cháy tự động bằng nước, bọt",
-    "breadcrumb": "TCVN 7336:2021 > 5.1  Quy định chung > Bảng 1 - Các thông số kỹ thuật cơ bản của hệ thống chữa cháy tự động bằng nước, bọt",
-    "source_file": "tcvn_7336_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 373,
-    "line_end": 407,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
+        "bang-1",
+        "bang-2",
+        "bang-3",
         "bang_01",
         "bang_02",
         "bang_03"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-2",
-    "anchor": "bang-2",
-    "title": "Bảng 2 - Cường độ phun, lưu lượng của hệ thống chữa cháy tự động bằng nước, bọt cho các phòng trong các nhà kho thuộc nhóm nguy cơ phát sinh cháy 5, 6, 7",
-    "breadcrumb": "TCVN 7336:2021 > 5.1  Quy định chung > Bảng 2 - Cường độ phun, lưu lượng của hệ thống chữa cháy tự động bằng nước, bọt cho các phòng trong ",
-    "source_file": "tcvn_7336_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 411,
-    "line_end": 438,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_02"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-3",
-    "anchor": "bang-3",
-    "title": "Bảng 3 - Các thông số của hệ thống chữa cháy tự động bằng nước, bọt cho các phòng có chiều cao từ 10 m đến 20 m",
-    "breadcrumb": "TCVN 7336:2021 > 5.1  Quy định chung > Bảng 3 - Các thông số của hệ thống chữa cháy tự động bằng nước, bọt cho các phòng có chiều cao từ 10",
-    "source_file": "tcvn_7336_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 442,
-    "line_end": 467,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_03"
-      ],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1066,6 +1101,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1086,6 +1123,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1101,11 +1140,13 @@
     "line_start": 479,
     "line_end": 483,
     "pdf_page_start": 6,
-    "pdf_page_end": 7,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1120,12 +1161,14 @@
     "jurisdiction": "CQXD",
     "line_start": 486,
     "line_end": 493,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1140,12 +1183,14 @@
     "jurisdiction": "CQXD",
     "line_start": 496,
     "line_end": 497,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1160,12 +1205,14 @@
     "jurisdiction": "CQXD",
     "line_start": 500,
     "line_end": 501,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1180,14 +1227,16 @@
     "jurisdiction": "CQXD",
     "line_start": 504,
     "line_end": 505,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1202,12 +1251,14 @@
     "jurisdiction": "CQXD",
     "line_start": 508,
     "line_end": 509,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1222,14 +1273,16 @@
     "jurisdiction": "CQXD",
     "line_start": 512,
     "line_end": 522,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1244,12 +1297,14 @@
     "jurisdiction": "CQXD",
     "line_start": 525,
     "line_end": 526,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 6,
+    "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1264,12 +1319,14 @@
     "jurisdiction": "CQXD",
     "line_start": 529,
     "line_end": 530,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1284,12 +1341,14 @@
     "jurisdiction": "CQXD",
     "line_start": 533,
     "line_end": 534,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1304,12 +1363,14 @@
     "jurisdiction": "CQXD",
     "line_start": 537,
     "line_end": 538,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1324,12 +1385,14 @@
     "jurisdiction": "CQXD",
     "line_start": 541,
     "line_end": 542,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1344,12 +1407,14 @@
     "jurisdiction": "CQXD",
     "line_start": 545,
     "line_end": 546,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1364,12 +1429,14 @@
     "jurisdiction": "CQXD",
     "line_start": 549,
     "line_end": 550,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1384,12 +1451,14 @@
     "jurisdiction": "CQXD",
     "line_start": 553,
     "line_end": 554,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1404,12 +1473,14 @@
     "jurisdiction": "CQXD",
     "line_start": 557,
     "line_end": 558,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1424,12 +1495,14 @@
     "jurisdiction": "CQXD",
     "line_start": 561,
     "line_end": 562,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1444,12 +1517,14 @@
     "jurisdiction": "CQXD",
     "line_start": 565,
     "line_end": 566,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1464,12 +1539,14 @@
     "jurisdiction": "CQXD",
     "line_start": 569,
     "line_end": 570,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1484,12 +1561,14 @@
     "jurisdiction": "CQXD",
     "line_start": 573,
     "line_end": 574,
-    "pdf_page_start": 7,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1504,12 +1583,14 @@
     "jurisdiction": "CQXD",
     "line_start": 577,
     "line_end": 578,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1524,12 +1605,14 @@
     "jurisdiction": "CQXD",
     "line_start": 581,
     "line_end": 582,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1544,12 +1627,14 @@
     "jurisdiction": "CQXD",
     "line_start": 585,
     "line_end": 586,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1564,12 +1649,14 @@
     "jurisdiction": "CQXD",
     "line_start": 589,
     "line_end": 590,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1584,12 +1671,14 @@
     "jurisdiction": "CQXD",
     "line_start": 593,
     "line_end": 594,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1604,12 +1693,14 @@
     "jurisdiction": "CQXD",
     "line_start": 597,
     "line_end": 598,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1624,12 +1715,14 @@
     "jurisdiction": "CQXD",
     "line_start": 601,
     "line_end": 602,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1644,12 +1737,14 @@
     "jurisdiction": "CQXD",
     "line_start": 605,
     "line_end": 610,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1663,37 +1758,18 @@
     "source_file": "tcvn_7336_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 613,
-    "line_end": 614,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
-    "adjacency": {
-      "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-4",
-    "anchor": "bang-4",
-    "title": "Bảng 4 - Nhiệt độ tác động danh định của đầu phun theo nhiệt độ môi trường",
-    "breadcrumb": "TCVN 7336:2021 > 5.2  Hệ thống Sprinkler > Bảng 4 - Nhiệt độ tác động danh định của đầu phun theo nhiệt độ môi trường",
-    "source_file": "tcvn_7336_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 617,
     "line_end": 633,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [
+        "bang-4",
         "bang_04"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1708,12 +1784,14 @@
     "jurisdiction": "CQXD",
     "line_start": 637,
     "line_end": 642,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1728,12 +1806,14 @@
     "jurisdiction": "CQXD",
     "line_start": 645,
     "line_end": 646,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 6305-1"
@@ -1750,12 +1830,14 @@
     "jurisdiction": "CQXD",
     "line_start": 649,
     "line_end": 650,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1770,12 +1852,14 @@
     "jurisdiction": "CQXD",
     "line_start": 653,
     "line_end": 654,
-    "pdf_page_start": 8,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1790,14 +1874,16 @@
     "jurisdiction": "CQXD",
     "line_start": 657,
     "line_end": 664,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1812,12 +1898,14 @@
     "jurisdiction": "CQXD",
     "line_start": 667,
     "line_end": 668,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1832,12 +1920,14 @@
     "jurisdiction": "CQXD",
     "line_start": 671,
     "line_end": 672,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1852,12 +1942,14 @@
     "jurisdiction": "CQXD",
     "line_start": 675,
     "line_end": 676,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1872,12 +1964,14 @@
     "jurisdiction": "CQXD",
     "line_start": 679,
     "line_end": 680,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1892,12 +1986,14 @@
     "jurisdiction": "CQXD",
     "line_start": 683,
     "line_end": 692,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1912,12 +2008,14 @@
     "jurisdiction": "CQXD",
     "line_start": 695,
     "line_end": 696,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1932,12 +2030,14 @@
     "jurisdiction": "CQXD",
     "line_start": 699,
     "line_end": 700,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1952,12 +2052,14 @@
     "jurisdiction": "CQXD",
     "line_start": 703,
     "line_end": 704,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1972,12 +2074,14 @@
     "jurisdiction": "CQXD",
     "line_start": 707,
     "line_end": 708,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1992,12 +2096,14 @@
     "jurisdiction": "CQXD",
     "line_start": 711,
     "line_end": 712,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2012,12 +2118,14 @@
     "jurisdiction": "CQXD",
     "line_start": 715,
     "line_end": 716,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2032,12 +2140,14 @@
     "jurisdiction": "CQXD",
     "line_start": 719,
     "line_end": 720,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2052,12 +2162,14 @@
     "jurisdiction": "CQXD",
     "line_start": 723,
     "line_end": 724,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2072,12 +2184,14 @@
     "jurisdiction": "CQXD",
     "line_start": 727,
     "line_end": 728,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2092,12 +2206,14 @@
     "jurisdiction": "CQXD",
     "line_start": 731,
     "line_end": 732,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2112,12 +2228,14 @@
     "jurisdiction": "CQXD",
     "line_start": 735,
     "line_end": 736,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2132,12 +2250,14 @@
     "jurisdiction": "CQXD",
     "line_start": 739,
     "line_end": 740,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2152,12 +2272,14 @@
     "jurisdiction": "CQXD",
     "line_start": 743,
     "line_end": 744,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2172,12 +2294,14 @@
     "jurisdiction": "CQXD",
     "line_start": 747,
     "line_end": 752,
-    "pdf_page_start": 9,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2192,12 +2316,14 @@
     "jurisdiction": "CQXD",
     "line_start": 755,
     "line_end": 762,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2212,12 +2338,14 @@
     "jurisdiction": "CQXD",
     "line_start": 765,
     "line_end": 766,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2232,12 +2360,14 @@
     "jurisdiction": "CQXD",
     "line_start": 769,
     "line_end": 770,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2252,12 +2382,14 @@
     "jurisdiction": "CQXD",
     "line_start": 773,
     "line_end": 774,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2272,12 +2404,14 @@
     "jurisdiction": "CQXD",
     "line_start": 777,
     "line_end": 778,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2292,12 +2426,14 @@
     "jurisdiction": "CQXD",
     "line_start": 781,
     "line_end": 782,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2312,12 +2448,14 @@
     "jurisdiction": "CQXD",
     "line_start": 785,
     "line_end": 786,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2332,12 +2470,14 @@
     "jurisdiction": "CQXD",
     "line_start": 789,
     "line_end": 790,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2352,12 +2492,14 @@
     "jurisdiction": "CQXD",
     "line_start": 793,
     "line_end": 794,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2372,12 +2514,14 @@
     "jurisdiction": "CQXD",
     "line_start": 797,
     "line_end": 798,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2392,12 +2536,14 @@
     "jurisdiction": "CQXD",
     "line_start": 801,
     "line_end": 802,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2412,12 +2558,14 @@
     "jurisdiction": "CQXD",
     "line_start": 805,
     "line_end": 806,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2432,12 +2580,14 @@
     "jurisdiction": "CQXD",
     "line_start": 809,
     "line_end": 810,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2452,12 +2602,14 @@
     "jurisdiction": "CQXD",
     "line_start": 813,
     "line_end": 814,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2472,12 +2624,14 @@
     "jurisdiction": "CQXD",
     "line_start": 817,
     "line_end": 818,
-    "pdf_page_start": 10,
-    "pdf_page_end": 10,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2492,12 +2646,14 @@
     "jurisdiction": "CQXD",
     "line_start": 821,
     "line_end": 826,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2512,12 +2668,14 @@
     "jurisdiction": "CQXD",
     "line_start": 829,
     "line_end": 830,
-    "pdf_page_start": 10,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2532,12 +2690,14 @@
     "jurisdiction": "CQXD",
     "line_start": 833,
     "line_end": 834,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2552,12 +2712,14 @@
     "jurisdiction": "CQXD",
     "line_start": 837,
     "line_end": 842,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2572,12 +2734,14 @@
     "jurisdiction": "CQXD",
     "line_start": 845,
     "line_end": 846,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2592,12 +2756,14 @@
     "jurisdiction": "CQXD",
     "line_start": 849,
     "line_end": 850,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2612,12 +2778,14 @@
     "jurisdiction": "CQXD",
     "line_start": 853,
     "line_end": 854,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2632,12 +2800,14 @@
     "jurisdiction": "CQXD",
     "line_start": 857,
     "line_end": 866,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2652,12 +2822,14 @@
     "jurisdiction": "CQXD",
     "line_start": 869,
     "line_end": 870,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2672,12 +2844,14 @@
     "jurisdiction": "CQXD",
     "line_start": 873,
     "line_end": 874,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2692,12 +2866,14 @@
     "jurisdiction": "CQXD",
     "line_start": 877,
     "line_end": 878,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2712,12 +2888,14 @@
     "jurisdiction": "CQXD",
     "line_start": 881,
     "line_end": 882,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2732,12 +2910,14 @@
     "jurisdiction": "CQXD",
     "line_start": 885,
     "line_end": 886,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2752,12 +2932,14 @@
     "jurisdiction": "CQXD",
     "line_start": 889,
     "line_end": 890,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2772,12 +2954,14 @@
     "jurisdiction": "CQXD",
     "line_start": 893,
     "line_end": 894,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2792,12 +2976,14 @@
     "jurisdiction": "CQXD",
     "line_start": 897,
     "line_end": 902,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2812,12 +2998,14 @@
     "jurisdiction": "CQXD",
     "line_start": 905,
     "line_end": 906,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2832,12 +3020,14 @@
     "jurisdiction": "CQXD",
     "line_start": 909,
     "line_end": 910,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2852,12 +3042,14 @@
     "jurisdiction": "CQXD",
     "line_start": 913,
     "line_end": 914,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2872,12 +3064,14 @@
     "jurisdiction": "CQXD",
     "line_start": 917,
     "line_end": 918,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2892,12 +3086,14 @@
     "jurisdiction": "CQXD",
     "line_start": 921,
     "line_end": 922,
-    "pdf_page_start": 11,
+    "pdf_page_start": 12,
     "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2918,6 +3114,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2938,6 +3136,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2958,6 +3158,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2978,6 +3180,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2992,12 +3196,14 @@
     "jurisdiction": "CQXD",
     "line_start": 941,
     "line_end": 942,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3018,6 +3224,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3038,6 +3246,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3058,6 +3268,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3078,6 +3290,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3098,6 +3312,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3118,6 +3334,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3138,6 +3356,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3158,6 +3378,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3178,6 +3400,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3198,6 +3422,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3218,6 +3444,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3238,6 +3466,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3253,11 +3483,13 @@
     "line_start": 1017,
     "line_end": 1018,
     "pdf_page_start": 12,
-    "pdf_page_end": 13,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3278,6 +3510,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3298,6 +3532,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3318,6 +3554,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3338,6 +3576,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3358,6 +3598,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3378,6 +3620,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3398,6 +3642,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3418,6 +3664,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3438,6 +3686,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3458,6 +3708,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3478,6 +3730,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3498,6 +3752,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3518,6 +3774,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3538,6 +3796,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3558,6 +3818,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3578,6 +3840,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3598,6 +3862,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3618,6 +3884,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3638,6 +3906,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3658,6 +3928,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3678,6 +3950,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3698,6 +3972,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3718,6 +3994,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3738,6 +4016,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3752,12 +4032,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1148,
     "line_end": 1149,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 14,
+    "pdf_page_end": 14,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3778,6 +4060,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3798,6 +4082,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3818,6 +4104,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3838,6 +4126,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3858,6 +4148,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3878,6 +4170,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3898,6 +4192,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3918,6 +4214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3938,6 +4236,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3958,6 +4258,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3978,6 +4280,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3993,11 +4297,13 @@
     "line_start": 1213,
     "line_end": 1214,
     "pdf_page_start": 14,
-    "pdf_page_end": 15,
+    "pdf_page_end": 14,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4018,6 +4324,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4038,6 +4346,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4058,6 +4368,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4078,6 +4390,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4098,6 +4412,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4118,6 +4434,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4138,6 +4456,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4158,6 +4478,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4178,6 +4500,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4198,6 +4522,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4218,6 +4544,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4238,6 +4566,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4258,6 +4588,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4278,6 +4610,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4298,6 +4632,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4318,6 +4654,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4338,6 +4676,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4358,6 +4698,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4378,6 +4720,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4398,6 +4742,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4412,12 +4758,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1307,
     "line_end": 1308,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4438,6 +4786,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4453,11 +4803,13 @@
     "line_start": 1315,
     "line_end": 1316,
     "pdf_page_start": 15,
-    "pdf_page_end": 16,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4478,6 +4830,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4498,6 +4852,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4518,6 +4874,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4532,12 +4890,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1339,
     "line_end": 1340,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4558,6 +4918,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4578,6 +4940,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4598,6 +4962,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4618,6 +4984,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4640,6 +5008,8 @@
       "annexes": [
         "phu_luc_c_phuong_phap_tinh_toan_chua_chay_bang_bot"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4660,6 +5030,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4680,6 +5052,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4700,6 +5074,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4720,6 +5096,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4740,6 +5118,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4760,6 +5140,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4780,6 +5162,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4800,6 +5184,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4820,6 +5206,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4840,6 +5228,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4860,6 +5250,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4880,6 +5272,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4900,6 +5294,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4920,6 +5316,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4935,11 +5333,13 @@
     "line_start": 1428,
     "line_end": 1429,
     "pdf_page_start": 16,
-    "pdf_page_end": 17,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4960,6 +5360,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4980,6 +5382,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5000,6 +5404,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5020,6 +5426,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5040,6 +5448,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5060,6 +5470,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5080,6 +5492,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5100,6 +5514,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5120,6 +5536,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5140,6 +5558,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5160,6 +5580,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5180,6 +5602,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5200,6 +5624,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5220,6 +5646,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5240,6 +5668,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5260,6 +5690,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5275,11 +5707,13 @@
     "line_start": 1580,
     "line_end": 1584,
     "pdf_page_start": 18,
-    "pdf_page_end": 19,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5294,12 +5728,14 @@
     "jurisdiction": "CQXD",
     "line_start": 9,
     "line_end": 11,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5314,12 +5750,14 @@
     "jurisdiction": "CQXD",
     "line_start": 9,
     "line_end": 11,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5335,11 +5773,13 @@
     "line_start": 20,
     "line_end": 21,
     "pdf_page_start": 19,
-    "pdf_page_end": 20,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5360,6 +5800,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5380,6 +5822,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5400,6 +5844,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5420,6 +5866,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5442,6 +5890,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5462,6 +5912,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5482,6 +5934,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5502,6 +5956,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5524,6 +5980,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5544,6 +6002,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5564,6 +6024,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5584,6 +6046,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5604,6 +6068,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5624,6 +6090,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5644,6 +6112,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5664,6 +6134,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5679,11 +6151,13 @@
     "line_start": 185,
     "line_end": 186,
     "pdf_page_start": 22,
-    "pdf_page_end": 23,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5704,6 +6178,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5724,6 +6200,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5744,6 +6222,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5764,6 +6244,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5784,6 +6266,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5804,6 +6288,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5824,6 +6310,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5844,6 +6332,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5864,6 +6354,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5884,6 +6376,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5904,6 +6398,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5924,6 +6420,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5944,6 +6442,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5964,6 +6464,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5984,6 +6486,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6004,6 +6508,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6024,6 +6530,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6044,6 +6552,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6059,11 +6569,13 @@
     "line_start": 266,
     "line_end": 267,
     "pdf_page_start": 23,
-    "pdf_page_end": 24,
+    "pdf_page_end": 23,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6084,6 +6596,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6104,6 +6618,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6124,6 +6640,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6144,6 +6662,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6166,6 +6686,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6188,6 +6710,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6208,6 +6732,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6228,6 +6754,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6248,6 +6776,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6268,6 +6798,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6283,11 +6815,13 @@
     "line_start": 346,
     "line_end": 355,
     "pdf_page_start": 24,
-    "pdf_page_end": 25,
+    "pdf_page_end": 24,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6308,6 +6842,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6328,6 +6864,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6348,6 +6886,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6368,6 +6908,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6388,6 +6930,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6403,11 +6947,13 @@
     "line_start": 424,
     "line_end": 425,
     "pdf_page_start": 25,
-    "pdf_page_end": 26,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6428,6 +6974,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6450,6 +6998,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6465,11 +7015,13 @@
     "line_start": 433,
     "line_end": 434,
     "pdf_page_start": 26,
-    "pdf_page_end": 26,
+    "pdf_page_end": 27,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6484,14 +7036,16 @@
     "jurisdiction": "CQXD",
     "line_start": 9,
     "line_end": 11,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 26,
+    "pdf_page_end": 26,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [
         "phu_luc_c_phuong_phap_tinh_toan_chua_chay_bang_bot"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6512,6 +7066,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6532,6 +7088,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6552,6 +7110,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6572,6 +7132,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6592,6 +7154,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6607,11 +7171,13 @@
     "line_start": 61,
     "line_end": 64,
     "pdf_page_start": 26,
-    "pdf_page_end": 27,
+    "pdf_page_end": 26,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

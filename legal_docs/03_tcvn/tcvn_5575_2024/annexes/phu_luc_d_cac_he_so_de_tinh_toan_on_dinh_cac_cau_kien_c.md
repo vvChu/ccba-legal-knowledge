@@ -144,7 +144,7 @@
 | 8,0 | 0,106 | 0,100 | 0,095 | 0,091 | 0,087 | 0,083 | 0,081 | 0,078 | 0,076 |
 
 
-<a id="bang-bang-d"></a>
+<a id="bang-bang-d-dup2"></a>
 ### Bảng D - 3 (kết thúc)
 
 | Độ mảnh quy ước, $\bar{\lambda}$ | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 7,0 | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 8,0 | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 9,0 | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 10 | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 12 | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 14 | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 17 | Giá trị φ<sub>e</sub> khi độ lệch tâm tương đối quy đổi m<sub>ef</sub> bằng — 20 |
@@ -190,7 +190,7 @@
 | 8,0 | 0,148 | 0,142 | 0,136 | 0,130 | 0,123 | 0,118 | 0,113 | 0,108 | 0,105 |
 
 
-<a id="bang-bang-d"></a>
+<a id="bang-bang-d-dup3"></a>
 ### Bảng D - 4 (tiếp theo)
 
 | $\bar{\lambda}_{\text{ef}}$ | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 7,0 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 8,0 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 9,0 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 10 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 12 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 14 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 17 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 20 |
@@ -206,7 +206,7 @@
 | 4,5 | 0,096 | 0,089 | 0,079 | 0,073 | 0,065 | 0,055 | 0,048 | 0,040 |
 
 
-<a id="bang-bang-d"></a>
+<a id="bang-bang-d-dup4"></a>
 ### Bảng D - 4 (kết thúc)
 
 | $\bar{\lambda}_{\text{ef}}$ | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 7,0 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 8,0 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 9,0 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 10 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 12 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 14 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 17 | Giá trị $\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 20 |

@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_9362_2012
 standard: TCVN 9362 2012
 total_figures: 7
+total_supporting_media: 4
 figures:
 - figure_id: FIG_C_1
   slug: c_1
@@ -15,6 +17,9 @@ figures:
   - word/media/image81.png
   source_rids:
   - rId118
+  role: standalone_figure
+  pdf_page_start: 45
+  pdf_page_end: 45
 - figure_id: FIG_C_2
   slug: c_2
   tag: C.2
@@ -28,6 +33,9 @@ figures:
   - word/media/image88.png
   source_rids:
   - rId129
+  role: standalone_figure
+  pdf_page_start: 47
+  pdf_page_end: 47
 - figure_id: FIG_C_3
   slug: c_3
   tag: C.3
@@ -41,6 +49,9 @@ figures:
   - word/media/image93.png
   source_rids:
   - rId134
+  role: standalone_figure
+  pdf_page_start: 49
+  pdf_page_end: 49
 - figure_id: FIG_C_4
   slug: c_4
   tag: C.4
@@ -54,6 +65,9 @@ figures:
   - word/media/image104.png
   source_rids:
   - rId146
+  role: standalone_figure
+  pdf_page_start: 52
+  pdf_page_end: 52
 - figure_id: FIG_C_5
   slug: c_5
   tag: C.5
@@ -66,6 +80,9 @@ figures:
   - word/media/image117.png
   source_rids:
   - rId162
+  role: standalone_figure
+  pdf_page_start: 54
+  pdf_page_end: 54
 - figure_id: FIG_E_1
   slug: e_1
   tag: E.1
@@ -78,6 +95,9 @@ figures:
   - word/media/image127.png
   source_rids:
   - rId174
+  role: standalone_figure
+  pdf_page_start: 58
+  pdf_page_end: 58
 - figure_id: FIG_E_2
   slug: e_2
   tag: E.2
@@ -90,3 +110,50 @@ figures:
   - word/media/image128.png
   source_rids:
   - rId175
+  role: standalone_figure
+  pdf_page_start: 58
+  pdf_page_end: 58
+- figure_id: MEDIA_diagram_image107
+  tag: diagram_image107
+  slug: diagram_image107
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image107)
+  image_relpath: figures/images/diagram_image107.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md
+  pdf_page_start: 52
+  pdf_page_end: 52
+- figure_id: MEDIA_diagram_image2
+  tag: diagram_image2
+  slug: diagram_image2
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image2)
+  image_relpath: figures/images/diagram_image2.png
+  has_image: true
+  referenced_in:
+  - tcvn_9362_2012.md
+  pdf_page_start: 3
+  pdf_page_end: 3
+- figure_id: MEDIA_diagram_image21
+  tag: diagram_image21
+  slug: diagram_image21
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image21)
+  image_relpath: figures/images/diagram_image21.png
+  has_image: true
+  referenced_in:
+  - tcvn_9362_2012.md
+  pdf_page_start: 16
+  pdf_page_end: 16
+- figure_id: MEDIA_diagram_image47
+  tag: diagram_image47
+  slug: diagram_image47
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image47)
+  image_relpath: figures/images/diagram_image47.png
+  has_image: true
+  referenced_in:
+  - tcvn_9362_2012.md
+  pdf_page_start: 22
+  pdf_page_end: 22

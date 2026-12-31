@@ -12,15 +12,15 @@
 
 - [Toàn văn Quy phạm](./tcvn_8793_2011.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `138` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `138` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `135` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `135` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `3` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  PHẠM VI ÁP DỤNG](./tcvn_8793_2011.md#muc-1) `[L55–L62]`
+- [1  PHẠM VI ÁP DỤNG](./tcvn_8793_2011.md#muc-1) `[L55–L62]` *(tr. 1)*
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_8793_2011.md#muc-2) `[L65–L104]` *(tr. 1)*
-- [3  QUY ĐỊNH CHUNG](./tcvn_8793_2011.md#muc-3) `[L107–L108]`
+- [3  QUY ĐỊNH CHUNG](./tcvn_8793_2011.md#muc-3) `[L107–L108]` *(tr. 1)*
 - [3.1  Quy hoạch trường tiểu học phải phù hợp với quy hoạch mạng lưới trường học, đáp ứng yêu cầu phát triể…](./tcvn_8793_2011.md#muc-3-1) `[L111–L112]` *(tr. 2)*
 - [3.2  Trường tiểu học được thiết kế tối đa 30 lớp với số học sinh mỗi lớp không lớn hơn 35 học sinh.](./tcvn_8793_2011.md#muc-3-2) `[L115–L118]` *(tr. 2)*
 - [3.3  Quy mô của trường tiểu học có nội trú được xác định tùy điều kiện cụ thể và được thiết kế theo nhiệm…](./tcvn_8793_2011.md#muc-3-3) `[L121–L122]` *(tr. 2)*
@@ -34,7 +34,7 @@
 - [4.1.1  Trường tiểu học được bố trí trên địa bàn xã, phường.](./tcvn_8793_2011.md#muc-4-1-1) `[L155–L156]` *(tr. 2)*
 - [4.1.2  Khu đất xây dựng trường tiểu học phải đáp ứng các yêu cầu sau:](./tcvn_8793_2011.md#muc-4-1-2) `[L159–L174]` *(tr. 2)*
 - [4.1.3  Khu đất xây dựng trường tiểu học phải có hàng rào bảo vệ với chiều cao không nhỏ hơn 1,5 m và đảm…](./tcvn_8793_2011.md#muc-4-1-3) `[L177–L178]` *(tr. 2)*
-- *(… và 122 điều/mục khác trong `clauses.json`)*
+- *(… và 119 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`3` bảng)
 

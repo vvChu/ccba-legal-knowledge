@@ -7,33 +7,17 @@
     "source_file": "tccs_41_2022_tcdbvn.md",
     "jurisdiction": "CQXD",
     "line_start": 3136,
-    "line_end": 3147,
+    "line_end": 3170,
     "pdf_page_start": 78,
     "pdf_page_end": 78,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-d_3",
-    "anchor": "hinh-d_3",
-    "title": "![Hình D.3](figures/images/hinh_d_3.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > ![Hình D.3](figures/images/hinh_d_3.png)",
-    "source_file": "tccs_41_2022_tcdbvn.md",
-    "jurisdiction": "CQXD",
-    "line_start": 3150,
-    "line_end": 3170,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-d_3"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -48,12 +32,14 @@
     "jurisdiction": "CQXD",
     "line_start": 3173,
     "line_end": 3185,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 78,
+    "pdf_page_end": 79,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -74,6 +60,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -88,12 +76,14 @@
     "jurisdiction": "CQXD",
     "line_start": 8,
     "line_end": 17,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 79,
+    "pdf_page_end": 79,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -114,6 +104,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -128,12 +120,14 @@
     "jurisdiction": "CQXD",
     "line_start": 24,
     "line_end": 27,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 79,
+    "pdf_page_end": 79,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -148,12 +142,14 @@
     "jurisdiction": "CQXD",
     "line_start": 30,
     "line_end": 33,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 79,
+    "pdf_page_end": 79,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -168,12 +164,14 @@
     "jurisdiction": "CQXD",
     "line_start": 36,
     "line_end": 41,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 79,
+    "pdf_page_end": 79,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -194,6 +192,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -214,6 +214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -227,33 +229,17 @@
     "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
     "jurisdiction": "CQXD",
     "line_start": 60,
-    "line_end": 83,
+    "line_end": 96,
     "pdf_page_start": 79,
     "pdf_page_end": 80,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_1",
-    "anchor": "hinh-e_1",
-    "title": "![Hình E.1](../figures/images/hinh_e_1.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.1](../figures/images/hinh_e_1.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 86,
-    "line_end": 96,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_1"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -274,6 +260,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -294,6 +282,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -314,6 +304,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -334,6 +326,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -354,6 +348,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 11823"
@@ -376,6 +372,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -396,6 +394,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -416,6 +416,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -436,6 +438,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -456,6 +460,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -476,6 +482,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4054",
@@ -492,38 +500,21 @@
     "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
     "jurisdiction": "CQXD",
     "line_start": 187,
-    "line_end": 274,
+    "line_end": 285,
     "pdf_page_start": 82,
-    "pdf_page_end": 84,
+    "pdf_page_end": 83,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_2"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN\n\n9436",
-        "TCVN 11823"
-      ]
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_2",
-    "anchor": "hinh-e_2",
-    "title": "![Hình E.2](../figures/images/hinh_e_2.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.2](../figures/images/hinh_e_2.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 277,
-    "line_end": 285,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": [
+        "TCVN 11823",
         "TCVN 9436"
       ]
     },
@@ -544,6 +535,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -564,6 +557,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -584,6 +579,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -604,6 +601,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 11823"
@@ -626,6 +625,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 11823"
@@ -648,6 +649,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -668,6 +671,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -688,6 +693,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -703,11 +710,13 @@
     "line_start": 334,
     "line_end": 343,
     "pdf_page_start": 84,
-    "pdf_page_end": 85,
+    "pdf_page_end": 84,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -721,33 +730,17 @@
     "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
     "jurisdiction": "CQXD",
     "line_start": 346,
-    "line_end": 359,
+    "line_end": 370,
     "pdf_page_start": 85,
     "pdf_page_end": 85,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_3",
-    "anchor": "hinh-e_3",
-    "title": "![Hình E.3](../figures/images/hinh_e_3.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.3](../figures/images/hinh_e_3.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 362,
-    "line_end": 370,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_3"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -768,6 +761,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -788,6 +783,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -808,6 +805,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -823,11 +822,13 @@
     "line_start": 397,
     "line_end": 402,
     "pdf_page_start": 85,
-    "pdf_page_end": 86,
+    "pdf_page_end": 85,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -848,6 +849,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -868,6 +871,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -881,73 +886,19 @@
     "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
     "jurisdiction": "CQXD",
     "line_start": 425,
-    "line_end": 470,
+    "line_end": 585,
     "pdf_page_start": 86,
     "pdf_page_end": 89,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_4",
-    "anchor": "hinh-e_4",
-    "title": "![Hình E.4](../figures/images/hinh_e_4.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.4](../figures/images/hinh_e_4.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 473,
-    "line_end": 493,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_5",
-    "anchor": "hinh-e_5",
-    "title": "![Hình E.5](../figures/images/hinh_e_5.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.5](../figures/images/hinh_e_5.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 496,
-    "line_end": 554,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_6",
-    "anchor": "hinh-e_6",
-    "title": "![Hình E.6](../figures/images/hinh_e_6.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.6](../figures/images/hinh_e_6.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 557,
-    "line_end": 585,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_4",
+        "hinh-e_5",
+        "hinh-e_6"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -962,12 +913,36 @@
     "jurisdiction": "CQXD",
     "line_start": 588,
     "line_end": 589,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 89,
+    "pdf_page_end": 89,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-e-muc-7-dup2",
+    "anchor": "phu-luc-e-muc-7-dup2",
+    "title": "7  MÔ ĐUN 3",
+    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > 7  MÔ ĐUN 3",
+    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
+    "jurisdiction": "CQXD",
+    "line_start": 592,
+    "line_end": 593,
+    "pdf_page_start": 89,
+    "pdf_page_end": 89,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -981,33 +956,17 @@
     "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
     "jurisdiction": "CQXD",
     "line_start": 596,
-    "line_end": 599,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_7",
-    "anchor": "hinh-e_7",
-    "title": "![Hình E.7](../figures/images/hinh_e_7.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.7](../figures/images/hinh_e_7.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 602,
     "line_end": 612,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 89,
+    "pdf_page_end": 89,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_7"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1028,6 +987,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1048,6 +1009,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1068,6 +1031,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1083,11 +1048,13 @@
     "line_start": 639,
     "line_end": 666,
     "pdf_page_start": 90,
-    "pdf_page_end": 91,
+    "pdf_page_end": 90,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1108,6 +1075,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9436"
@@ -1130,6 +1099,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1150,6 +1121,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1170,6 +1143,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9436"
@@ -1192,6 +1167,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1207,11 +1184,13 @@
     "line_start": 753,
     "line_end": 756,
     "pdf_page_start": 92,
-    "pdf_page_end": 93,
+    "pdf_page_end": 92,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9436"
@@ -1234,6 +1213,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1254,6 +1235,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1274,6 +1257,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1294,6 +1279,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1314,6 +1301,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1334,6 +1323,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1354,6 +1345,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1374,6 +1367,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1394,6 +1389,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1414,6 +1411,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1434,6 +1433,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1449,11 +1450,13 @@
     "line_start": 839,
     "line_end": 856,
     "pdf_page_start": 94,
-    "pdf_page_end": 95,
+    "pdf_page_end": 94,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1467,33 +1470,17 @@
     "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
     "jurisdiction": "CQXD",
     "line_start": 859,
-    "line_end": 870,
+    "line_end": 897,
     "pdf_page_start": 95,
     "pdf_page_end": 95,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_8",
-    "anchor": "hinh-e_8",
-    "title": "![Hình E.8](../figures/images/hinh_e_8.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.8](../figures/images/hinh_e_8.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 873,
-    "line_end": 897,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_8"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1514,6 +1501,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1534,6 +1523,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1548,12 +1539,14 @@
     "jurisdiction": "CQXD",
     "line_start": 920,
     "line_end": 921,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 96,
+    "pdf_page_end": 96,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1574,6 +1567,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 11823"
@@ -1591,11 +1586,13 @@
     "line_start": 928,
     "line_end": 931,
     "pdf_page_start": 96,
-    "pdf_page_end": 97,
+    "pdf_page_end": 96,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 11823"
@@ -1611,33 +1608,17 @@
     "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
     "jurisdiction": "CQXD",
     "line_start": 934,
-    "line_end": 971,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-e_9",
-    "anchor": "hinh-e_9",
-    "title": "![Hình E.9](../figures/images/hinh_e_9.png)",
-    "breadcrumb": "TCCS 41:2022/TCĐBVN > PHỤ LỤC E (Quy định) — Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữ > ![Hình E.9](../figures/images/hinh_e_9.png)",
-    "source_file": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 974,
     "line_end": 996,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 96,
+    "pdf_page_end": 97,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_9"
+      ],
       "internal_refs": [],
       "external_refs": []
     },

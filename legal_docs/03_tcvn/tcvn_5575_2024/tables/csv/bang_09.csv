@@ -1,8 +1,8 @@
-﻿Tiết diện,"Độ mảnh quy ước của cấu kiện, $\bar{\lambda}$","Độ mảnh quy ước giới hạn của bản bụng, $\bar{\lambda}_{uw}$","Độ mảnh quy ước giới hạn của bản bụng, $\bar{\lambda}_{uw}$"
-[Sơ đồ: figures/images/tbl_09_94cc84b87f.png],"≤ 2,0","1,2",(22)
-[Sơ đồ: figures/images/tbl_09_94cc84b87f.png],"> 2,0","1,0 + 0,2 $\bar{\lambda}$ ≤ 1,6",(23)
-[Sơ đồ: figures/images/tbl_09_6abeeae412.png],"≤ 1,0","1,2",(24)
-[Sơ đồ: figures/images/tbl_09_6abeeae412.png],"> 1,0","0,85 + 0,19 $\bar{\lambda}$ ≤ 1,6",(25)
-[Sơ đồ: figures/images/tbl_09_5c8bcb126e.png],"≤ 0,8","1,0",(26)
-[Sơ đồ: figures/images/tbl_09_5c8bcb126e.png],"> 0,8","0,85 + 0,19 ≤ 1,6",(27)
-[Sơ đồ: figures/images/tbl_09_5344198553.png],"≥ 0,8 và ≤ 4,0",,(28)
+﻿Tiết diện,"Độ mảnh quy ước của cấu kiện, $\bar{\lambda}$","Độ mảnh quy ước giới hạn của bản bụng, $\bar{\lambda}_{uw}$"
+[Sơ đồ: figures/images/tbl_09_94cc84b87f.png],"≤ 2,0","1,30 + 0,15 $\bar{\lambda}^2$ (22)"
+[Sơ đồ: figures/images/tbl_09_94cc84b87f.png],"> 2,0","1,20 + 0,35 $\bar{\lambda}$ ≤ 2,3 (23)"
+[Sơ đồ: figures/images/tbl_09_6abeeae412.png],"≤ 1,0","1,2 (24)"
+[Sơ đồ: figures/images/tbl_09_6abeeae412.png],"> 1,0","1,0 + 0,2 $\bar{\lambda}$ ≤ 1,6 (25)"
+[Sơ đồ: figures/images/tbl_09_5c8bcb126e.png],"≤ 0,8","1,0 (26)"
+[Sơ đồ: figures/images/tbl_09_5c8bcb126e.png],"> 0,8","0,85 + 0,19 $\bar{\lambda}$ ≤ 1,6 (27)"
+[Sơ đồ: figures/images/tbl_09_5344198553.png],"≥ 0,8 và ≤ 4,0","$(0,40 + 0,07\bar{\lambda})\left(1 + 0,25\sqrt{2 - b_f / h_{ef}}\right) \qquad (28)$"

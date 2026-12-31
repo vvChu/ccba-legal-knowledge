@@ -13,8 +13,7 @@ Nhật ký công tác về hạ giếng chìm hơi ép
 ## 1  KÍCH THƯỚC CỦA GIẾNG CHÌM HƠI ÉP TRÊN MẶT BẰNG
 
 
-<a id="phu-luc-s-muc-2"></a>
-## 2  NGÀY THÁNG:
+**2.** NGÀY THÁNG:
 
 Tháo tấm lót:
 
@@ -23,8 +22,7 @@ Bắt đầu hạ giếng:
 Kết thúc hạ giếng:
 
 
-<a id="phu-luc-s-muc-3"></a>
-## 3  ĐỘ CAO CHÂN GIẾNG:
+**3.** ĐỘ CAO CHÂN GIẾNG:
 
 a. Lúc bắt đầu hạ:
 
@@ -33,16 +31,14 @@ b. Lúc kết thúc hạ:
 c. Theo thiết kế:
 
 
-<a id="phu-luc-s-muc-4"></a>
-## 4  VẬT LIỆU CỦA KẾT CẤU:
+**4.** VẬT LIỆU CỦA KẾT CẤU:
 
 a. Buồng két xông:
 
 b. Chân giếng:
 
 
-<a id="phu-luc-s-muc-5"></a>
-## 5  TRANG THIẾT BỊ:
+**5.** TRANG THIẾT BỊ:
 
 a. Thiết bị đóng mở các buồng ra vào của hệ thống      cái
 
@@ -61,7 +57,7 @@ c. Vòi phụt nước     cái
 MỤC LỤC
 
 
-<a id="phu-luc-s-muc-1"></a>
+<a id="phu-luc-s-muc-1-dup2"></a>
 ## 1  PHẠM VI ÁP DỤNG
 
 

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_13",
   "table_number": "13",
-  "table_title": "Bảng 13",
+  "part_id": null,
+  "title": "Bảng 13",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 4,
   "headers": [
     "Dụng cụ vệ sinh",
     "Hệ số hoạt động đồng thời của các dụng cụ vệ sinh — Rạp chiếu bóng, hội trường, câu lạc bộ công trình thể thao",
@@ -11,11 +17,10 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu rửa mặt\n&nbsp;&nbsp;\\- Bình xả chậu xí\n&nbsp;&nbsp;\\- Chậu tiểu treo\n&nbsp;&nbsp;\\- Vòi tắm hương sen\n&nbsp;&nbsp;\\- Chậu rửa trong quầy căng tin\n&nbsp;&nbsp;\\- Máy rửa bát",
-      "Hệ số hoạt động đồng thời của các dụng cụ vệ sinh — Rạp chiếu bóng, hội trường, câu lạc bộ công trình thể thao": "0,8\n0,7\n1,0\n1,0\n1,0\n-",
-      "Hệ số hoạt động đồng thời của các dụng cụ vệ sinh — Nhà hát, rạp xiếc": "0,6\n0,5\n0,8\n1,0\n1,0\n-",
-      "Hệ số hoạt động đồng thời của các dụng cụ vệ sinh — Cửa hàng ăn uống công cộng": "0,8\n0,6\n0,5\n1,0\n-"
+      "Dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu rửa mặt<br>&nbsp;&nbsp;\\- Bình xả chậu xí<br>&nbsp;&nbsp;\\- Chậu tiểu treo<br>&nbsp;&nbsp;\\- Vòi tắm hương sen<br>&nbsp;&nbsp;\\- Chậu rửa trong quầy căng tin<br>&nbsp;&nbsp;\\- Máy rửa bát",
+      "Hệ số hoạt động đồng thời của các dụng cụ vệ sinh — Rạp chiếu bóng, hội trường, câu lạc bộ công trình thể thao": "0,8<br>0,7<br>1,0<br>1,0<br>1,0<br>-",
+      "Hệ số hoạt động đồng thời của các dụng cụ vệ sinh — Nhà hát, rạp xiếc": "0,6<br>0,5<br>0,8<br>1,0<br>1,0<br>-",
+      "Hệ số hoạt động đồng thời của các dụng cụ vệ sinh — Cửa hàng ăn uống công cộng": "0,8<br>0,6<br>0,5<br>1,0<br>-"
     }
   ],
   "footnotes": []

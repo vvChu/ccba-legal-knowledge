@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_14176_2_2024",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_1_nay_dua_ra_de_xuat_cho_tieu_de_cua_cac_bang_p",
+      "code": "Phụ lục 1",
+      "title": "PHỤ LỤC — này đưa ra đề xuất cho tiêu đề của các bảng phân loại, nhưng các ví dụ này và trình tự của chúng không đầy đủ và chỉ dùng để tham khảo.",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_1_nay_dua_ra_de_xuat_cho_tieu_de_cua_cac_bang_p.md",
+      "sha256": "5bb57f04cdfca9838a1b4329de9ffc90d48b1803c4085087328543ccfcc5aae2",
+      "clauses_count": 13,
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_a_tieu_de_bang_phan_loai_va_vi_du",
+      "code": "PHỤ LỤC A",
+      "title": "Tiêu đề bảng phân loại và ví dụ",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_tieu_de_bang_phan_loai_va_vi_du.md",
+      "sha256": "c8c20bdabbd678915725c4cbb5955d30289d0b8e780c4f141876ae1603ca5020",
+      "clauses_count": 2,
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_cac_khai_niem_ve_phan_loai",
+      "code": "PHỤ LỤC B",
+      "title": "Các khái niệm về phân loại",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_cac_khai_niem_ve_phan_loai.md",
+      "sha256": "48e7956aaba3fcaa1979177cab00ef076f9a4614d96022493f2e6224549e3452",
+      "clauses_count": 21,
+      "pdf_page_start": 15,
+      "pdf_page_end": 17,
+      "referenced_by_clauses": []
+    }
+  ]
+}

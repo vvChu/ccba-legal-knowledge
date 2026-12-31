@@ -62,7 +62,7 @@ $$\sum_{i=1}^{n} \tau_i \times \sum_{i=1}^{n} p_i$$
 trong đó:
 
 
-$$\Delta = n \times \sum_{i=1}^{n} p_i^2 - \left( \sum_{i=1}^{n} p_i \right)^2 \qquad (A.5)$$
+$$\Delta = n \times \sum_{i=1}^{n} p_i^2 - \left(\sum_{i=1}^{n} p_i\right)^2 \qquad (A.5)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID105" -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- n là số lần thí nghiệm của đại lượng .
@@ -72,7 +72,7 @@ $$\Delta = n \times \sum_{i=1}^{n} p_i^2 - \left( \sum_{i=1}^{n} p_i \right)^2 \
 ### A.2.3  Hệ số an toàn về đất $k_{đ}$ (xem 4.3.4 và 4.3.5) khi xác định trị tính toán của lực dính đơn vị c, góc ma sát trong , cường độ giới hạn về nén một trục $R_{n}$ và khối lượng thể tích đất  được tính toán theo công thức:
 
 
-$$k_d = \frac{1}{1 \pm \rho} \tag{A.6}$$
+$$k_d = \frac{1}{1 \pm \rho} \qquad (A.6)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID106" -->
 
 trong đó  là chỉ số độ chính xác đánh giá trị trung bình các đặc trưng của đất được quy định theo chỉ dẫn ở A.2.4.
@@ -88,7 +88,7 @@ trong đó  là chỉ số độ chính xác đánh giá trị trung bình các 
 $$Đối với c và tg: = t \times v \qquad (A.7)$$
 <!-- formula_id: "F_TCVN_9362_2012_FORMULA_A_7" -->
 
-Đối với $R_{n}$ và :  = $\frac{s_{w,\max}}{h_0}$
+Đối với $R_{n}$ và :  = $\frac{t_{\alpha}xv}{n}$
 
 **CHÚ THÍCH:** Khi tìm giá trị tính toán c,  dùng tổng số lần thí nghiệm  làm n (xem A.4).
 
@@ -137,16 +137,13 @@ trong đó:
 a) Đối với c và .
 
 
-$$\begin{aligned}
-\sigma_{c} &= \sigma_{r} \times \sqrt{\frac{1}{\Delta} \times \sum_{1}^{n} p_{i}^{2}} && (\text{A}.10) \\
-\sigma_{\operatorname{tg}\varphi} &= \sigma_{r} \times \sqrt{\frac{n}{\Delta}} && (\text{A}.11)
-\end{aligned}$$
+$$\begin{aligned} \sigma_c &= \sigma_\tau \times \sqrt{\frac{1}{\Delta} \times \sum_{1}^{n} p_i^2} \qquad (A.10) \\ \sigma_{\operatorname{tg}\varphi} &= \sigma_\tau \times \sqrt{\frac{n}{\Delta}} \qquad (A.11) \end{aligned}$$
 <!-- formula_id: "F_TCVN_9362_2012_RID109" -->
 
 trong đó:
 
 
-$$\sigma_{\tau} = \sqrt{\frac{1}{n-2} \times \sum_{1}^{n} (p_i \times \text{tg}\varphi^{tc} + c^{tc} - \tau_i)^2} \qquad (A.12)$$
+$$\sigma_\tau = \sqrt{\frac{1}{n - 2} \times \sum_{1}^{n} (p_i \times \operatorname{tg}\varphi^{tc} + c^{tc} - \tau_i)^2} \qquad (A.12)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID110" -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- có ý nghĩa như trong công thức (A.5)

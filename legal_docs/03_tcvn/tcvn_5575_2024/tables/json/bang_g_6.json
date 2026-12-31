@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_6",
   "table_number": "G.6",
-  "table_title": "Bảng G.6 - Hệ số chiều dài tính toán μ của cột tiết diện không đổi chịu tải trọng không đều",
+  "part_id": null,
+  "title": "Bảng G.6 - Hệ số chiều dài tính toán μ của cột tiết diện không đổi chịu tải trọng không đều",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 5,
   "headers": [
     "Cột 1",
     "Cột 2",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Cột 1": "Sơ đồ tính của cột",
       "Cột 2": "[Sơ đồ: figures/images/tbl_g_6_970f78a704.png]",
       "Cột 3": "[Sơ đồ: figures/images/tbl_g_6_4da1b766b3.png]",
@@ -20,7 +25,6 @@
       "Cột 5": "[Sơ đồ: figures/images/tbl_g_6_2566c317ee.png]"
     },
     {
-      "_row_id": 2,
       "Cột 1": "Hệ số μ",
       "Cột 2": "1,12",
       "Cột 3": "0,725",

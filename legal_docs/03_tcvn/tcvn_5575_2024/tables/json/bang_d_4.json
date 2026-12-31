@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_d_4",
   "table_number": "D.4",
-  "table_title": "Bảng D.4 - Hệ số ổn định khi nén lệch tâm $\\varphi_{e}$ của cấu kiện tiết diện rỗng trong mặt phẳng tác dụng của mô men uốn trùng với mặt phẳng đối xứng",
+  "part_id": null,
+  "title": "Bảng D.4 - Hệ số ổn định khi nén lệch tâm $\\varphi_{e}$ của cấu kiện tiết diện rỗng trong mặt phẳng tác dụng của mô men uốn trùng với mặt phẳng đối xứng",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 15,
+  "columns_count": 10,
   "headers": [
     "$\\bar{\\lambda}_{\\text{ef}}$",
     "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1",
@@ -17,7 +23,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "$\\bar{\\lambda}_{\\text{ef}}$": "0,5",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,908",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,800",
@@ -30,7 +35,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,333"
     },
     {
-      "_row_id": 2,
       "$\\bar{\\lambda}_{\\text{ef}}$": "1,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,872",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,762",
@@ -43,7 +47,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,328"
     },
     {
-      "_row_id": 3,
       "$\\bar{\\lambda}_{\\text{ef}}$": "1,5",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,830",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,727",
@@ -56,7 +59,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,311"
     },
     {
-      "_row_id": 4,
       "$\\bar{\\lambda}_{\\text{ef}}$": "2,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,774",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,673",
@@ -69,7 +71,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,293"
     },
     {
-      "_row_id": 5,
       "$\\bar{\\lambda}_{\\text{ef}}$": "2,5",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,708",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,608",
@@ -82,7 +83,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,274"
     },
     {
-      "_row_id": 6,
       "$\\bar{\\lambda}_{\\text{ef}}$": "3,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,637",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,545",
@@ -95,7 +95,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,255"
     },
     {
-      "_row_id": 7,
       "$\\bar{\\lambda}_{\\text{ef}}$": "3,5",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,562",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,480",
@@ -108,7 +107,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,235"
     },
     {
-      "_row_id": 8,
       "$\\bar{\\lambda}_{\\text{ef}}$": "4,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,484",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,422",
@@ -121,7 +119,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,215"
     },
     {
-      "_row_id": 9,
       "$\\bar{\\lambda}_{\\text{ef}}$": "4,5",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,415",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,365",
@@ -134,7 +131,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,196"
     },
     {
-      "_row_id": 10,
       "$\\bar{\\lambda}_{\\text{ef}}$": "5,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,350",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,315",
@@ -147,7 +143,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,178"
     },
     {
-      "_row_id": 11,
       "$\\bar{\\lambda}_{\\text{ef}}$": "5,5",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,300",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,273",
@@ -160,7 +155,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,163"
     },
     {
-      "_row_id": 12,
       "$\\bar{\\lambda}_{\\text{ef}}$": "6,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,255",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,237",
@@ -173,7 +167,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,149"
     },
     {
-      "_row_id": 13,
       "$\\bar{\\lambda}_{\\text{ef}}$": "6,5",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,221",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,208",
@@ -186,7 +179,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,137"
     },
     {
-      "_row_id": 14,
       "$\\bar{\\lambda}_{\\text{ef}}$": "7,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,192",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,184",
@@ -199,7 +191,6 @@
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 2,0": "0,125"
     },
     {
-      "_row_id": 15,
       "$\\bar{\\lambda}_{\\text{ef}}$": "8,0",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,1": "0,148",
       "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 0,25": "0,142",

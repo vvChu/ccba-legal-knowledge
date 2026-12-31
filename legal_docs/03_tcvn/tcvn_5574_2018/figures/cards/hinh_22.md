@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 22 — Sơ đồ trạng thái ứng suất - biến dạng của tiết diện cấu kiện khi kiểm tra sự hình thành vết nứt</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

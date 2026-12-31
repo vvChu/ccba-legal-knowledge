@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_d_5",
   "table_number": "D.5",
-  "table_title": "Bảng D.5 - Độ lệch tâm tương đối quy đổi $m_{ef}$ của cấu kiện chịu nén lệch tâm hai đầu khớp",
+  "part_id": null,
+  "title": "Bảng D.5 - Độ lệch tâm tương đối quy đổi $m_{ef}$ của cấu kiện chịu nén lệch tâm hai đầu khớp",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 28,
+  "columns_count": 13,
   "headers": [
     "$\\delta = \\frac{M_2}{M_1}$",
     "$\\bar{\\lambda}$",
@@ -20,7 +26,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_bab18ef8ff.png]",
       "$\\bar{\\lambda}$": "1",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -36,7 +41,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "19,40"
     },
     {
-      "_row_id": 2,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_bab18ef8ff.png]",
       "$\\bar{\\lambda}$": "2",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -52,7 +56,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "18,50"
     },
     {
-      "_row_id": 3,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_bab18ef8ff.png]",
       "$\\bar{\\lambda}$": "3",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -68,7 +71,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "17,20"
     },
     {
-      "_row_id": 4,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_bab18ef8ff.png]",
       "$\\bar{\\lambda}$": "4",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -84,7 +86,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "15,40"
     },
     {
-      "_row_id": 5,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_bab18ef8ff.png]",
       "$\\bar{\\lambda}$": "5",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -100,7 +101,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "13,40"
     },
     {
-      "_row_id": 6,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_bab18ef8ff.png]",
       "$\\bar{\\lambda}$": "6",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -116,7 +116,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "11,40"
     },
     {
-      "_row_id": 7,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_bab18ef8ff.png]",
       "$\\bar{\\lambda}$": "7",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -132,7 +131,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "9,50"
     },
     {
-      "_row_id": 8,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_c701e00516.png]",
       "$\\bar{\\lambda}$": "1",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -148,7 +146,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "19,40"
     },
     {
-      "_row_id": 9,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_c701e00516.png]",
       "$\\bar{\\lambda}$": "2",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -164,7 +161,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "18,50"
     },
     {
-      "_row_id": 10,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_c701e00516.png]",
       "$\\bar{\\lambda}$": "3",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -180,7 +176,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "17,20"
     },
     {
-      "_row_id": 11,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_c701e00516.png]",
       "$\\bar{\\lambda}$": "4",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -196,7 +191,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "15,40"
     },
     {
-      "_row_id": 12,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_c701e00516.png]",
       "$\\bar{\\lambda}$": "5",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -212,7 +206,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "13,40"
     },
     {
-      "_row_id": 13,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_c701e00516.png]",
       "$\\bar{\\lambda}$": "6",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -228,7 +221,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "11,50"
     },
     {
-      "_row_id": 14,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_c701e00516.png]",
       "$\\bar{\\lambda}$": "7",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -244,7 +236,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "10,80"
     },
     {
-      "_row_id": 15,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_2b4645aab3.png]",
       "$\\bar{\\lambda}$": "1",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -260,7 +251,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "19,40"
     },
     {
-      "_row_id": 16,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_2b4645aab3.png]",
       "$\\bar{\\lambda}$": "2",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -276,7 +266,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "18,50"
     },
     {
-      "_row_id": 17,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_2b4645aab3.png]",
       "$\\bar{\\lambda}$": "3",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -292,7 +281,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "17,20"
     },
     {
-      "_row_id": 18,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_2b4645aab3.png]",
       "$\\bar{\\lambda}$": "4",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -308,7 +296,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "15,40"
     },
     {
-      "_row_id": 19,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_2b4645aab3.png]",
       "$\\bar{\\lambda}$": "5",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -324,7 +311,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "14,50"
     },
     {
-      "_row_id": 20,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_2b4645aab3.png]",
       "$\\bar{\\lambda}$": "6",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -340,7 +326,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "13,80"
     },
     {
-      "_row_id": 21,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_2b4645aab3.png]",
       "$\\bar{\\lambda}$": "7",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -356,7 +341,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "13,00"
     },
     {
-      "_row_id": 22,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_97c2c32831.png]",
       "$\\bar{\\lambda}$": "1",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -372,7 +356,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "19,40"
     },
     {
-      "_row_id": 23,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_97c2c32831.png]",
       "$\\bar{\\lambda}$": "2",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -388,7 +371,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "18,50"
     },
     {
-      "_row_id": 24,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_97c2c32831.png]",
       "$\\bar{\\lambda}$": "3",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -404,7 +386,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "18,00"
     },
     {
-      "_row_id": 25,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_97c2c32831.png]",
       "$\\bar{\\lambda}$": "4",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -420,7 +401,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "17,50"
     },
     {
-      "_row_id": 26,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_97c2c32831.png]",
       "$\\bar{\\lambda}$": "5",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -436,7 +416,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "17,00"
     },
     {
-      "_row_id": 27,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_97c2c32831.png]",
       "$\\bar{\\lambda}$": "6",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -452,7 +431,6 @@
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 20,0": "16,50"
     },
     {
-      "_row_id": 28,
       "$\\delta = \\frac{M_2}{M_1}$": "[Sơ đồ: figures/images/tbl_d_5_97c2c32831.png]",
       "$\\bar{\\lambda}$": "7",
       "Giá trị m<sub>ef</sub> khi m<sub>ef,</sub><sub>1</sub> bằng — 0,1": "0,10",
@@ -469,6 +447,6 @@
     }
   ],
   "footnotes": [
-    "Các ký hiệu trong Bảng D.5:\n$m_{\\text{ef},1} = \\eta \\frac{M_1}{N} \\cdot \\frac{A}{W_c} \\,;\\, \\delta = \\frac{M_2}{M_1}$"
+    "Các ký hiệu trong Bảng D.5: $m_{\\text{ef},1} = \\eta \\frac{M_1}{N} \\cdot \\frac{A}{W_c} \\,;\\, \\delta = \\frac{M_2}{M_1}$"
   ]
 }

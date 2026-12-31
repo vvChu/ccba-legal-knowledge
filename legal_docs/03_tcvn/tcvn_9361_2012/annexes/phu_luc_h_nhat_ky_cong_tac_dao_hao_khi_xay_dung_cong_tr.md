@@ -9,12 +9,10 @@ Công trình:
 Nhật ký công tác đào hào khi xây dựng công trình bằng phương pháp “tường trong đất”
 
 
-<a id="phu-luc-h-muc-1"></a>
-## 1  THIẾT BỊ ĐÀO ĐẤT:
+**1.** THIẾT BỊ ĐÀO ĐẤT:
 
 
-<a id="phu-luc-h-muc-2"></a>
-## 2  ĐỘ SÂU THIẾT KẾ CỦA TƯỜNG:
+**2.** ĐỘ SÂU THIẾT KẾ CỦA TƯỜNG:
 
 
 <a id="bang-bang-phu-luc-h"></a>

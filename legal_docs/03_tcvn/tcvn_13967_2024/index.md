@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./tcvn_13967_2024.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `214` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `214` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `181` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `181` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
@@ -36,7 +36,7 @@
 - [4.7  Phương tiện quảng cáo ngoài trời (nếu có) phải được lắp đặt phù hợp với [11].](./tcvn_13967_2024.md#muc-4-7) `[L466–L467]`
 - [4.8  Hồ sơ thiết kế kiến trúc nhà ở riêng lẻ phù hợp với các yêu cầu nêu trong TCVN 5671.](./tcvn_13967_2024.md#muc-4-8) `[L470–L471]`
 - [5  YÊU CẦU VỀ QUY HOẠCH VÀ THIẾT KẾ KIẾN TRÚC](./tcvn_13967_2024.md#muc-5) `[L474–L475]`
-- *(… và 157 điều/mục khác trong `clauses.json`)*
+- *(… và 155 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
 

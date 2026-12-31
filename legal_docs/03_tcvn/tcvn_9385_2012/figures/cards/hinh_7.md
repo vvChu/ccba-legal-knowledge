@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 7 — Điểm đo kiểm tra</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH:** Phủ lớp chống gỉ cho tất cả các nút và liên kết

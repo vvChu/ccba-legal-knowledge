@@ -1,0 +1,186 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_5575_2024",
+  "total_annexes": 12,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_nhom_ket_cau_thep_theo_cong_nang_su_dung_dieu",
+      "code": "PHỤ LỤC A",
+      "title": "Nhóm kết cấu thép theo công năng sử dụng, điều kiện làm việc và sự có mặt của liên kết hàn",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_nhom_ket_cau_thep_theo_cong_nang_su_dung_dieu.md",
+      "sha256": "40b4d0d472ee407bfaf44e9e57dcaba12d3527e059d1c62a6529e78bdde8cd00",
+      "clauses_count": 1,
+      "pdf_page_start": 103,
+      "pdf_page_end": 104,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_vat_lieu_dung_cho_ket_cau_thep",
+      "code": "PHỤ LỤC B",
+      "title": "Vật liệu dùng cho kết cấu thép",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_vat_lieu_dung_cho_ket_cau_thep.md",
+      "sha256": "50ec43010a5a7b5db109ebf3c2b6d361634b512065244ea843b88614d0c4e7f7",
+      "clauses_count": 1,
+      "pdf_page_start": 104,
+      "pdf_page_end": 105,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_vat_lieu_dung_cho_lien_ket",
+      "code": "PHỤ LỤC C",
+      "title": "Vật liệu dùng cho liên kết",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_vat_lieu_dung_cho_lien_ket.md",
+      "sha256": "2c4e18851425bb25c13a0bb8870fe56aec54530ab985292a33532ea221b0969c",
+      "clauses_count": 1,
+      "pdf_page_start": 110,
+      "pdf_page_end": 111,
+      "referenced_by_clauses": [
+        "muc-14-2-1",
+        "muc-14-2-9",
+        "muc-14-3-3",
+        "muc-16-3",
+        "muc-5-2-2-1",
+        "muc-5-2-2-3",
+        "muc-6-3",
+        "muc-6-4",
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c",
+      "code": "PHỤ LỤC D",
+      "title": "Các hệ số để tính toán ổn định các cấu kiện chịu nén đúng tâm và nén lệch tâm",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md",
+      "sha256": "2565405b229b1595e71d116472d5b2661ca49db93c21ba6db6f2d81066b5ca28",
+      "clauses_count": 11,
+      "pdf_page_start": 111,
+      "pdf_page_end": 119,
+      "referenced_by_clauses": [
+        "muc-7-1-2-1",
+        "muc-7-1-2-2",
+        "muc-9-1-3",
+        "muc-9-2-10",
+        "muc-9-2-2",
+        "muc-9-2-3",
+        "muc-9-2-5",
+        "muc-9-2-7",
+        "muc-9-2-9",
+        "muc-9-3-2",
+        "muc-f-3",
+        "muc-f-5",
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke",
+      "code": "PHỤ LỤC E",
+      "title": "Các hệ số để tính toán độ bền cấu kiện có kể đến sự phát triển biến dạng dẻo",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md",
+      "sha256": "10db419c04b745c9db157614813ddb57faa6d7b91cc4d4b0fdae7d0a14d20433",
+      "clauses_count": 1,
+      "pdf_page_start": 119,
+      "pdf_page_end": 120,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_f_he_so_on_dinh_khi_uon_b",
+      "code": "PHỤ LỤC F",
+      "title": "Hệ số ổn định khi uốn φb",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md",
+      "sha256": "3227dd4d1b1f502dc9a3121b5d8bd8bea0b34d9e02d37ecdbcf487d528226908",
+      "clauses_count": 8,
+      "pdf_page_start": 120,
+      "pdf_page_end": 125,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien",
+      "code": "PHỤ LỤC G",
+      "title": "Hệ số chiều dài tính toán của các cấu kiện",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md",
+      "sha256": "126c181024f0df54da8702f5f2c3328b76b33a91c26bc34f13e215a62f67a963",
+      "clauses_count": 10,
+      "pdf_page_start": 125,
+      "pdf_page_end": 132,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to",
+      "code": "PHỤ LỤC H",
+      "title": "Nhóm cấu kiện và liên kết kết cấu khi tính toán chịu mỏi",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md",
+      "sha256": "973c0bd2247d1160aaa1a50dcf183529845f69e951ea96d3c438ae2886ce3753",
+      "clauses_count": 1,
+      "pdf_page_start": 132,
+      "pdf_page_end": 135,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_i_yeu_cau_bo_sung_doi_voi_gian_va_giang",
+      "code": "PHỤ LỤC I",
+      "title": "Yêu cầu bổ sung đối với giàn và giằng",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_i_yeu_cau_bo_sung_doi_voi_gian_va_giang.md",
+      "sha256": "6e2b8c70a26a3a808e2b1cba305d477f846a05344ae70aa2e4b330979a6741e8",
+      "clauses_count": 74,
+      "pdf_page_start": 135,
+      "pdf_page_end": 156,
+      "referenced_by_clauses": [
+        "muc-15-2-5",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_k_dam_bung_lo_va_dam_bung_manh",
+      "code": "PHỤ LỤC K",
+      "title": "Dầm bụng lỗ và dầm bụng mảnh",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_k_dam_bung_lo_va_dam_bung_manh.md",
+      "sha256": "4f6805051e774933b2a4cd4dd5091bb7e7f3cc77dbdaa598b4459ac21bd58901",
+      "clauses_count": 25,
+      "pdf_page_start": 156,
+      "pdf_page_end": 161,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_l_bu_long_neo",
+      "code": "PHỤ LỤC L",
+      "title": "Bu lông neo",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_l_bu_long_neo.md",
+      "sha256": "5b0b44c67051e0abe79882d2b1a82b5ade6d08bafd5d63f4675cc1da16de9a10",
+      "clauses_count": 28,
+      "pdf_page_start": 161,
+      "pdf_page_end": 165,
+      "referenced_by_clauses": [
+        "muc-14-2-15",
+        "muc-5-2-2-3",
+        "phu-luc-l"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_m_tinh_chat_co_hoc_cua_mot_so_loai_thep_nuoc_ng",
+      "code": "PHỤ LỤC M",
+      "title": "Tính chất cơ học của một số loại thép nước ngoài",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_m_tinh_chat_co_hoc_cua_mot_so_loai_thep_nuoc_ng.md",
+      "sha256": "4e92b8a421e79089681454e08206e2fab3264b0d158872c6edc1b7e74170eda0",
+      "clauses_count": 1,
+      "pdf_page_start": 166,
+      "pdf_page_end": 176,
+      "referenced_by_clauses": [
+        "muc-5-1-3",
+        "phu-luc-m"
+      ]
+    }
+  ]
+}

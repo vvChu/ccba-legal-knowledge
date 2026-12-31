@@ -8,12 +8,14 @@
     "jurisdiction": "CQXD",
     "line_start": 23,
     "line_end": 34,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9379",
@@ -37,6 +39,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 8590-1",
@@ -61,6 +65,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -76,13 +82,15 @@
     "line_start": 53,
     "line_end": 210,
     "pdf_page_start": 1,
-    "pdf_page_end": 4,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [
         "bang_08"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN-5574-2018"
@@ -99,12 +107,14 @@
     "jurisdiction": "CQXD",
     "line_start": 213,
     "line_end": 243,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -119,12 +129,14 @@
     "jurisdiction": "CQXD",
     "line_start": 246,
     "line_end": 247,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 1,
+    "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -139,12 +151,14 @@
     "jurisdiction": "CQXD",
     "line_start": 250,
     "line_end": 253,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 1,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -159,12 +173,14 @@
     "jurisdiction": "CQXD",
     "line_start": 256,
     "line_end": 261,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -179,12 +195,14 @@
     "jurisdiction": "CQXD",
     "line_start": 264,
     "line_end": 265,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -199,12 +217,14 @@
     "jurisdiction": "CQXD",
     "line_start": 268,
     "line_end": 269,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -219,12 +239,14 @@
     "jurisdiction": "CQXD",
     "line_start": 272,
     "line_end": 273,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 2,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -239,12 +261,14 @@
     "jurisdiction": "CQXD",
     "line_start": 276,
     "line_end": 277,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -259,12 +283,14 @@
     "jurisdiction": "CQXD",
     "line_start": 280,
     "line_end": 281,
-    "pdf_page_start": 4,
-    "pdf_page_end": 4,
+    "pdf_page_start": 5,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -279,12 +305,14 @@
     "jurisdiction": "CQXD",
     "line_start": 284,
     "line_end": 287,
-    "pdf_page_start": 4,
+    "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -305,6 +333,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -325,6 +355,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -345,6 +377,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -360,11 +394,13 @@
     "line_start": 344,
     "line_end": 361,
     "pdf_page_start": 5,
-    "pdf_page_end": 6,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -379,12 +415,14 @@
     "jurisdiction": "CQXD",
     "line_start": 364,
     "line_end": 365,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -405,6 +443,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -418,53 +458,18 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 374,
-    "line_end": 377,
+    "line_end": 425,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-1",
-    "anchor": "formula-1",
-    "title": "$$C_m = \\gamma_n \\left( \\sum_{i \\ge 1} \\gamma_{f,i} G_{k,i} \\text{ “+” } \\sum_{j \\ge 1} \\gamma_{f,j} \\psi_{L,j} Q_{k,L,j} \\text{ “+” } \\sum_{m \\ge 1} \\gamma_{f,m} \\psi_{t,m} Q_{k,t,m} \\right) \\qquad (1)$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.2  Tùy thuộc vào các thành phần tải trọng được kể đến, cần phân biệt: > $$C_m = \\gamma_n \\left( \\sum_{i \\ge 1} \\gamma_{f,i} G_{k,i} \\text{ “+” } \\sum_{j \\ge 1} \\gamma_{f,j}",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 380,
-    "line_end": 410,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-2",
-    "anchor": "formula-2",
-    "title": "$$C_a = \\left( \\sum_{i \\ge 1} \\gamma_{f,i} G_{k,i} \\text{ “+” } \\sum_{j \\ge 1} \\gamma_{f,j} \\psi_{L,j} Q_{k,L,j} \\text{ “+” } \\sum_{m \\ge 1} \\gamma_{f,m} \\psi_{t,m} Q_{k,t,m} \\right) \\text{ “+” } A_d \\qquad (2)$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.2  Tùy thuộc vào các thành phần tải trọng được kể đến, cần phân biệt: > $$C_a = \\left( \\sum_{i \\ge 1} \\gamma_{f,i} G_{k,i} \\text{ “+” } \\sum_{j \\ge 1} \\gamma_{f,j} \\psi_{L,",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 413,
-    "line_end": 425,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-1",
+        "formula-2"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -478,37 +483,21 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 428,
-    "line_end": 429,
+    "line_end": 439,
     "pdf_page_start": 6,
     "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-6-3"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9386"
       ]
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-6-3",
-    "anchor": "formula-6-3",
-    "title": "$$\\psi_{L,1} = 1,0; \\quad \\psi_{L,2} = \\psi_{L,3} = \\dots = 0,95$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.3  Đối với các tổ hợp cơ bản và đặc biệt, trừ các trường hợp nêu trong TCVN 9386 và tron > $$\\psi_{L,1} = 1,0; \\quad \\psi_{L,2} = \\psi_{L,3} = \\dots = 0,95$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 431,
-    "line_end": 439,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "TCVN"
   },
@@ -520,33 +509,17 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 442,
-    "line_end": 443,
+    "line_end": 457,
     "pdf_page_start": 6,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-6-4",
-    "anchor": "formula-6-4",
-    "title": "$$\\psi_{t,1} = 1,0; \\quad \\psi_{t,2} = 0,9; \\quad \\psi_{t,3} = \\psi_{t,4} = \\dots = 0,7$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.4  Đối với các tổ hợp cơ bản theo công thức (1), giá trị hệ số tổ hợp của các tải trọng  > $$\\psi_{t,1} = 1,0; \\quad \\psi_{t,2} = 0,9; \\quad \\psi_{t,3} = \\psi_{t,4} = \\dots = 0,7$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 445,
-    "line_end": 457,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-6-4"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -560,33 +533,17 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 460,
-    "line_end": 461,
+    "line_end": 473,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-6-5",
-    "anchor": "formula-6-5",
-    "title": "$$\\psi_{t,1} = 0,5; \\quad \\psi_{t,2} = \\psi_{t,3} = \\dots = 0,3$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.5  Đối với tổ hợp đặc biệt theo công thức (2), các giá trị hệ số tổ hợp của tải trọng tạ > $$\\psi_{t,1} = 0,5; \\quad \\psi_{t,2} = \\psi_{t,3} = \\dots = 0,3$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 463,
-    "line_end": 473,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-6-5"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -607,6 +564,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -620,60 +579,22 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 484,
-    "line_end": 487,
+    "line_end": 503,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
       "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-3",
-    "anchor": "formula-3",
-    "title": "$$\\varphi_1 = 0,4 + \\frac{0,6}{\\sqrt{A / A_1}} \\ge 0,6 \\qquad (3)$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.7  Khi tính toán dầm, xà, tường, cột và móng chịu tải trọng truyền từ một sàn thì giá tr > $$\\varphi_1 = 0,4 + \\frac{0,6}{\\sqrt{A / A_1}} \\ge 0,6 \\qquad (3)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 490,
-    "line_end": 494,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-4",
-    "anchor": "formula-4",
-    "title": "$$\\varphi_2 = 0,5 + \\frac{0,5}{\\sqrt{A / A_2}} \\ge 0,6 \\qquad (4)$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.7  Khi tính toán dầm, xà, tường, cột và móng chịu tải trọng truyền từ một sàn thì giá tr > $$\\varphi_2 = 0,5 + \\frac{0,5}{\\sqrt{A / A_2}} \\ge 0,6 \\qquad (4)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 497,
-    "line_end": 503,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
         "bang_02",
+        "bang_04",
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-3",
+        "formula-4"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -687,7 +608,7 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 506,
-    "line_end": 509,
+    "line_end": 527,
     "pdf_page_start": 7,
     "pdf_page_end": 7,
     "adjacency": {
@@ -696,48 +617,11 @@
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-5",
-    "anchor": "formula-5",
-    "title": "$$\\varphi_3 = 0,4 + \\frac{\\varphi_1 - 0,4}{\\sqrt{n}} \\ge 0,5 \\qquad (5)$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.8  Khi xác định nội lực để tính toán cột, tường và móng chịu tải trọng truyền từ hai sàn > $$\\varphi_3 = 0,4 + \\frac{\\varphi_1 - 0,4}{\\sqrt{n}} \\ge 0,5 \\qquad (5)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 512,
-    "line_end": 516,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_04"
+      "formulas": [
+        "formula-5",
+        "formula-6"
       ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-6",
-    "anchor": "formula-6",
-    "title": "$$\\varphi_4 = 0,5 + \\frac{\\varphi_2 - 0,5}{\\sqrt{n}} \\ge 0,5 \\qquad (6)$$",
-    "breadcrumb": "TCVN 2737:2023 > 6.8  Khi xác định nội lực để tính toán cột, tường và móng chịu tải trọng truyền từ hai sàn > $$\\varphi_4 = 0,5 + \\frac{\\varphi_2 - 0,5}{\\sqrt{n}} \\ge 0,5 \\qquad (6)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 519,
-    "line_end": 527,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -758,6 +642,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -773,11 +659,13 @@
     "line_start": 534,
     "line_end": 537,
     "pdf_page_start": 7,
-    "pdf_page_end": 8,
+    "pdf_page_end": 7,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -792,14 +680,16 @@
     "jurisdiction": "CQXD",
     "line_start": 540,
     "line_end": 541,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 7,
+    "pdf_page_end": 7,
     "adjacency": {
       "tables": [
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -813,35 +703,18 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 544,
-    "line_end": 547,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1 - Hệ số độ tin cậy về tải trọng $\\gamma_{f}$ của trọng lượng kết cấu và đất",
-    "breadcrumb": "TCVN 2737:2023 > 7.3  Khi kiểm tra kết cấu về ổn định vị trí chống lật, cũng như trong các trường hợp khác  > Bảng 1 - Hệ số độ tin cậy về tải trọng $\\gamma_{f}$ của trọng lượng kết cấu và đất",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 550,
     "line_end": 565,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 7,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -856,12 +729,14 @@
     "jurisdiction": "CQXD",
     "line_start": 568,
     "line_end": 569,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -876,12 +751,14 @@
     "jurisdiction": "CQXD",
     "line_start": 572,
     "line_end": 585,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -896,12 +773,14 @@
     "jurisdiction": "CQXD",
     "line_start": 588,
     "line_end": 589,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -916,12 +795,14 @@
     "jurisdiction": "CQXD",
     "line_start": 592,
     "line_end": 599,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -936,12 +817,14 @@
     "jurisdiction": "CQXD",
     "line_start": 602,
     "line_end": 611,
-    "pdf_page_start": 8,
+    "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -955,37 +838,18 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 614,
-    "line_end": 617,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
-    "adjacency": {
-      "tables": [
-        "bang_02"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-02",
-    "anchor": "bang-bang-02",
-    "title": "Bảng 2 - Giá trị tiêu chuẩn của tải trọng lên sàn khu vực kho",
-    "breadcrumb": "TCVN 2737:2023 > 8.2  Xác định tải trọng do thiết bị, vật liệu và sản phẩm chất kho > Bảng 2 - Giá trị tiêu chuẩn của tải trọng lên sàn khu vực kho",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 620,
     "line_end": 630,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [
+        "bang-bang-02",
         "bang_02"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -999,37 +863,18 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 633,
-    "line_end": 634,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
-    "adjacency": {
-      "tables": [
-        "bang_03"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-03",
-    "anchor": "bang-bang-03",
-    "title": "Bảng 3 - Hệ số độ tin cậy về tải trọng $\\gamma_{f}$ của lượng thiết bị và vật liệu",
-    "breadcrumb": "TCVN 2737:2023 > 8.2  Xác định tải trọng do thiết bị, vật liệu và sản phẩm chất kho > Bảng 3 - Hệ số độ tin cậy về tải trọng $\\gamma_{f}$ của lượng thiết bị và vật liệu",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 637,
     "line_end": 649,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [
+        "bang-bang-03",
         "bang_03"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1050,6 +895,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1063,37 +910,18 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 656,
-    "line_end": 657,
+    "line_end": 712,
     "pdf_page_start": 9,
     "pdf_page_end": 9,
     "adjacency": {
       "tables": [
+        "bang-bang-04",
         "bang_04"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-04",
-    "anchor": "bang-bang-04",
-    "title": "Bảng 4 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn phân bố đều $q_{k,t}$ lên sàn, mái, cầu thang bộ",
-    "breadcrumb": "TCVN 2737:2023 > 8.3  Tải trọng phân bố đều > Bảng 4 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn phân bố đều $q_{k,t}$ lên sàn, mái, cầu ",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 660,
-    "line_end": 712,
-    "pdf_page_start": 9,
-    "pdf_page_end": 11,
-    "adjacency": {
-      "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1108,12 +936,14 @@
     "jurisdiction": "CQXD",
     "line_start": 715,
     "line_end": 716,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1128,14 +958,16 @@
     "jurisdiction": "CQXD",
     "line_start": 719,
     "line_end": 720,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
         "bang_04"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1150,12 +982,14 @@
     "jurisdiction": "CQXD",
     "line_start": 723,
     "line_end": 732,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1170,12 +1004,14 @@
     "jurisdiction": "CQXD",
     "line_start": 735,
     "line_end": 742,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1190,12 +1026,14 @@
     "jurisdiction": "CQXD",
     "line_start": 745,
     "line_end": 746,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1210,12 +1048,14 @@
     "jurisdiction": "CQXD",
     "line_start": 749,
     "line_end": 750,
-    "pdf_page_start": 11,
-    "pdf_page_end": 11,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1230,12 +1070,14 @@
     "jurisdiction": "CQXD",
     "line_start": 753,
     "line_end": 762,
-    "pdf_page_start": 11,
-    "pdf_page_end": 12,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1250,12 +1092,14 @@
     "jurisdiction": "CQXD",
     "line_start": 765,
     "line_end": 766,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1270,12 +1114,14 @@
     "jurisdiction": "CQXD",
     "line_start": 769,
     "line_end": 770,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1290,14 +1136,16 @@
     "jurisdiction": "CQXD",
     "line_start": 773,
     "line_end": 782,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1312,14 +1160,16 @@
     "jurisdiction": "CQXD",
     "line_start": 785,
     "line_end": 786,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1333,37 +1183,18 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 789,
-    "line_end": 790,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
-    "adjacency": {
-      "tables": [
-        "bang_05"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-05",
-    "anchor": "bang-bang-05",
-    "title": "Bảng 5 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn tương đương thẳng đứng phân bố đều và cục bộ lên các sàn (sàn tầng, sàn mái và sàn trên nền đất) của bãi đỗ xe",
-    "breadcrumb": "TCVN 2737:2023 > 8.5  Tải trọng do phương tiện giao thông > Bảng 5 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn tương đương thẳng đứng phân bố đều và cụ",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 793,
     "line_end": 810,
-    "pdf_page_start": 12,
-    "pdf_page_end": 12,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
+        "bang-bang-05",
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1378,14 +1209,16 @@
     "jurisdiction": "CQXD",
     "line_start": 813,
     "line_end": 814,
-    "pdf_page_start": 12,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
         "bang_05"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1400,12 +1233,14 @@
     "jurisdiction": "CQXD",
     "line_start": 817,
     "line_end": 818,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1420,12 +1255,14 @@
     "jurisdiction": "CQXD",
     "line_start": 821,
     "line_end": 822,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1440,12 +1277,14 @@
     "jurisdiction": "CQXD",
     "line_start": 825,
     "line_end": 826,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1460,12 +1299,14 @@
     "jurisdiction": "CQXD",
     "line_start": 829,
     "line_end": 830,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1480,12 +1321,14 @@
     "jurisdiction": "CQXD",
     "line_start": 833,
     "line_end": 836,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1500,12 +1343,14 @@
     "jurisdiction": "CQXD",
     "line_start": 839,
     "line_end": 840,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1520,12 +1365,14 @@
     "jurisdiction": "CQXD",
     "line_start": 843,
     "line_end": 844,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1540,12 +1387,14 @@
     "jurisdiction": "CQXD",
     "line_start": 847,
     "line_end": 848,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1559,37 +1408,18 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 851,
-    "line_end": 854,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
-    "adjacency": {
-      "tables": [
-        "bang_06"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-06",
-    "anchor": "bang-bang-06",
-    "title": "Bảng 6 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn lên sàn mái nhà do trực thăng",
-    "breadcrumb": "TCVN 2737:2023 > 8.7  Tải trọng do trực thăng > Bảng 6 - Giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn lên sàn mái nhà do trực thăng",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 857,
     "line_end": 867,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [
+        "bang-bang-06",
         "bang_06"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1603,33 +1433,17 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 870,
-    "line_end": 871,
-    "pdf_page_start": 13,
-    "pdf_page_end": 13,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-7",
-    "anchor": "formula-7",
-    "title": "$$F_{d,up} = \\gamma_f \\cdot \\xi \\cdot Q_{k,t} \\qquad (7)$$",
-    "breadcrumb": "TCVN 2737:2023 > 8.7  Tải trọng do trực thăng > $$F_{d,up} = \\gamma_f \\cdot \\xi \\cdot Q_{k,t} \\qquad (7)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 874,
     "line_end": 882,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-7"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1643,33 +1457,17 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 885,
-    "line_end": 890,
-    "pdf_page_start": 13,
-    "pdf_page_end": 14,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-8",
-    "anchor": "formula-8",
-    "title": "$$F_{d,down} = C \\sqrt{m} \\qquad (8)$$",
-    "breadcrumb": "TCVN 2737:2023 > 8.7  Tải trọng do trực thăng > $$F_{d,down} = C \\sqrt{m} \\qquad (8)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 893,
     "line_end": 903,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-8"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1683,33 +1481,17 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 906,
-    "line_end": 909,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-9",
-    "anchor": "formula-9",
-    "title": "$$F_{d,h} = \\xi \\cdot G_k \\qquad (9)$$",
-    "breadcrumb": "TCVN 2737:2023 > 8.8  Tải trọng va chạm do xe nâng > $$F_{d,h} = \\xi \\cdot G_k \\qquad (9)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 912,
     "line_end": 920,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 9,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-9"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1724,12 +1506,14 @@
     "jurisdiction": "CQXD",
     "line_start": 923,
     "line_end": 924,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1744,14 +1528,16 @@
     "jurisdiction": "CQXD",
     "line_start": 927,
     "line_end": 928,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [
         "bang_b_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1766,12 +1552,14 @@
     "jurisdiction": "CQXD",
     "line_start": 931,
     "line_end": 934,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1786,12 +1574,14 @@
     "jurisdiction": "CQXD",
     "line_start": 937,
     "line_end": 940,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1806,12 +1596,14 @@
     "jurisdiction": "CQXD",
     "line_start": 943,
     "line_end": 950,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1826,12 +1618,14 @@
     "jurisdiction": "CQXD",
     "line_start": 953,
     "line_end": 956,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1846,12 +1640,14 @@
     "jurisdiction": "CQXD",
     "line_start": 959,
     "line_end": 960,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1866,12 +1662,14 @@
     "jurisdiction": "CQXD",
     "line_start": 963,
     "line_end": 964,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1886,12 +1684,14 @@
     "jurisdiction": "CQXD",
     "line_start": 967,
     "line_end": 968,
-    "pdf_page_start": 14,
-    "pdf_page_end": 14,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1906,12 +1706,14 @@
     "jurisdiction": "CQXD",
     "line_start": 971,
     "line_end": 982,
-    "pdf_page_start": 14,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1926,12 +1728,14 @@
     "jurisdiction": "CQXD",
     "line_start": 985,
     "line_end": 988,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1946,12 +1750,14 @@
     "jurisdiction": "CQXD",
     "line_start": 991,
     "line_end": 992,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1966,12 +1772,14 @@
     "jurisdiction": "CQXD",
     "line_start": 995,
     "line_end": 996,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1986,12 +1794,14 @@
     "jurisdiction": "CQXD",
     "line_start": 999,
     "line_end": 1010,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2006,12 +1816,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1013,
     "line_end": 1014,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2026,12 +1838,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1017,
     "line_end": 1024,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2046,12 +1860,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1027,
     "line_end": 1028,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2066,12 +1882,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1031,
     "line_end": 1032,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2086,12 +1904,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1035,
     "line_end": 1048,
-    "pdf_page_start": 15,
-    "pdf_page_end": 15,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2106,12 +1926,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1051,
     "line_end": 1060,
-    "pdf_page_start": 15,
+    "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2132,6 +1954,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2146,12 +1970,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1069,
     "line_end": 1070,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2166,12 +1992,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1073,
     "line_end": 1074,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2192,6 +2020,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2212,6 +2042,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2232,6 +2064,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2252,6 +2086,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2272,6 +2108,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2292,6 +2130,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2312,6 +2152,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2332,6 +2174,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2345,33 +2189,17 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 1131,
-    "line_end": 1132,
-    "pdf_page_start": 16,
-    "pdf_page_end": 17,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-10",
-    "anchor": "formula-10",
-    "title": "$$W_k = W_{3s,10} \\cdot k(z_e) \\cdot c \\cdot G_f \\qquad (10)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$W_k = W_{3s,10} \\cdot k(z_e) \\cdot c \\cdot G_f \\qquad (10)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1135,
     "line_end": 1149,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-10"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2385,57 +2213,20 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 1152,
-    "line_end": 1153,
-    "pdf_page_start": 17,
-    "pdf_page_end": 17,
-    "adjacency": {
-      "tables": [
-        "bang_07"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-07",
-    "anchor": "bang-bang-07",
-    "title": "Bảng 7 - Giá trị của áp lực gió cơ sở $W_{0}$ theo bản đồ phân vùng áp lực gió trên lãnh thổ Việt Nam",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > Bảng 7 - Giá trị của áp lực gió cơ sở $W_{0}$ theo bản đồ phân vùng áp lực gió trên lãnh thổ Việt Na",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1156,
-    "line_end": 1163,
-    "pdf_page_start": 17,
-    "pdf_page_end": 17,
-    "adjacency": {
-      "tables": [
-        "bang_07"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-11",
-    "anchor": "formula-11",
-    "title": "$$W_0 = 0,0613 \\, V_0^2 \\qquad (11)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$W_0 = 0,0613 \\, V_0^2 \\qquad (11)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1166,
     "line_end": 1170,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 17,
+    "pdf_page_end": 17,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-07",
+        "bang_07"
+      ],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-11"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2458,6 +2249,8 @@
       "annexes": [
         "phu_luc_c_phuong_phap_xac_dinh_moc_chuan"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2471,53 +2264,13 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 1199,
-    "line_end": 1200,
+    "line_end": 1257,
     "pdf_page_start": 17,
     "pdf_page_end": 18,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-12",
-    "anchor": "formula-12",
-    "title": "$$k(z_e) = 2,01 \\left(\\frac{z_e}{z_g}\\right)^{2/\\alpha} \\qquad (12)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$k(z_e) = 2,01 \\left(\\frac{z_e}{z_g}\\right)^{2/\\alpha} \\qquad (12)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1203,
-    "line_end": 1213,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
-        "bang_08"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-08",
-    "anchor": "bang-bang-08",
-    "title": "Bảng 8 - Các hệ số $z_{g}$, $z_{min}$ và α",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > Bảng 8 - Các hệ số $z_{g}$, $z_{min}$ và α",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1216,
-    "line_end": 1229,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
+        "bang-bang-08",
+        "bang-bang-09",
         "bang_08",
         "bang_09"
       ],
@@ -2525,28 +2278,10 @@
       "annexes": [
         "phu_luc_d_minh_hoa_cac_dang_dia_hinh"
       ],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-09",
-    "anchor": "bang-bang-09",
-    "title": "Bảng 9 - Hệ số k($z_{e}$)",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > Bảng 9 - Hệ số k($z_{e}$)",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1232,
-    "line_end": 1257,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_09"
+      "formulas": [
+        "formula-12"
       ],
-      "templates": [],
-      "annexes": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2567,6 +2302,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2587,6 +2324,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2607,6 +2346,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2627,6 +2368,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2640,301 +2383,32 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 1286,
-    "line_end": 1287,
+    "line_end": 1415,
     "pdf_page_start": 19,
     "pdf_page_end": 20,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-13",
-    "anchor": "formula-13",
-    "title": "$$G_f = 0,925 \\left( \\frac{1 + 1,7 I(z_s) \\sqrt{g_Q^2 Q^2 + g_R^2 R^2}}{1 + 1,7 g_v I(z_s)} \\right) \\qquad (13)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$G_f = 0,925 \\left( \\frac{1 + 1,7 I(z_s) \\sqrt{g_Q^2 Q^2 + g_R^2 R^2}}{1 + 1,7 g_v I(z_s)} \\right) ",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1290,
-    "line_end": 1296,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-14",
-    "anchor": "formula-14",
-    "title": "$$I(z_s) = c_r \\left(\\frac{10}{z_s}\\right)^{1/6} \\qquad (14)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$I(z_s) = c_r \\left(\\frac{10}{z_s}\\right)^{1/6} \\qquad (14)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1299,
-    "line_end": 1313,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
+        "bang-bang-10",
         "bang_10"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-15",
-    "anchor": "formula-15",
-    "title": "$$g_R = \\sqrt{2 \\ln(3\\,600 n_1)} + \\frac{0,577}{\\sqrt{2 \\ln(3\\,600 n_1)}} \\qquad (15)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$g_R = \\sqrt{2 \\ln(3\\,600 n_1)} + \\frac{0,577}{\\sqrt{2 \\ln(3\\,600 n_1)}} \\qquad (15)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1316,
-    "line_end": 1322,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-16",
-    "anchor": "formula-16",
-    "title": "$$Q = \\sqrt{\\frac{1}{1 + 0,63 \\left(\\frac{b + h}{L(z_s)}\\right)^{0,63}}} \\qquad (16)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$Q = \\sqrt{\\frac{1}{1 + 0,63 \\left(\\frac{b + h}{L(z_s)}\\right)^{0,63}}} \\qquad (16)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1325,
-    "line_end": 1333,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-17",
-    "anchor": "formula-17",
-    "title": "$$L(z_s) = \\ell \\left(\\frac{z_s}{10}\\right)^{\\bar{\\epsilon}} \\qquad (17)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$L(z_s) = \\ell \\left(\\frac{z_s}{10}\\right)^{\\bar{\\epsilon}} \\qquad (17)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1336,
-    "line_end": 1342,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_10"
+      "formulas": [
+        "formula-13",
+        "formula-14",
+        "formula-15",
+        "formula-16",
+        "formula-17",
+        "formula-18",
+        "formula-19",
+        "formula-20",
+        "formula-21",
+        "formula-22",
+        "formula-23",
+        "formula-24",
+        "formula-eta-h-b-d"
       ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-18",
-    "anchor": "formula-18",
-    "title": "$$R = \\sqrt{\\frac{1}{\\beta} R_n R_h R_b (0,53 + 0,47 R_d)} \\qquad (18)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$R = \\sqrt{\\frac{1}{\\beta} R_n R_h R_b (0,53 + 0,47 R_d)} \\qquad (18)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1345,
-    "line_end": 1357,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-19",
-    "anchor": "formula-19",
-    "title": "$$R_n = \\frac{7,47 N_1}{(1 + 10,3 N_1)^{5/3}} \\qquad (19)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$R_n = \\frac{7,47 N_1}{(1 + 10,3 N_1)^{5/3}} \\qquad (19)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1360,
-    "line_end": 1364,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-20",
-    "anchor": "formula-20",
-    "title": "$$N_1 = \\frac{n_1 L(z_s)}{V(z_s)_{3\\,600\\text{s},50}} \\qquad (20)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$N_1 = \\frac{n_1 L(z_s)}{V(z_s)_{3\\,600\\text{s},50}} \\qquad (20)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1367,
-    "line_end": 1371,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-21",
-    "anchor": "formula-21",
-    "title": "$$V(z_s)_{3\\,600\\text{s},50} = \\bar{b} \\left(\\frac{z_s}{10}\\right)^{\\bar{\\alpha}} V_{3s,50} \\qquad (21)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$V(z_s)_{3\\,600\\text{s},50} = \\bar{b} \\left(\\frac{z_s}{10}\\right)^{\\bar{\\alpha}} V_{3s,50} \\qquad (",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1374,
-    "line_end": 1380,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-22",
-    "anchor": "formula-22",
-    "title": "$$R_h = \\frac{1}{\\eta_h} - \\frac{1}{2\\eta_h^2}\\left(1 - e^{-2\\eta_h}\\right); \\quad R_h = 1 \\text{ khi } \\eta_h = 0 \\qquad (22)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$R_h = \\frac{1}{\\eta_h} - \\frac{1}{2\\eta_h^2}\\left(1 - e^{-2\\eta_h}\\right); \\quad R_h = 1 \\text{ kh",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1383,
-    "line_end": 1385,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-23",
-    "anchor": "formula-23",
-    "title": "$$R_b = \\frac{1}{\\eta_b} - \\frac{1}{2\\eta_b^2}\\left(1 - e^{-2\\eta_b}\\right); \\quad R_b = 1 \\text{ khi } \\eta_b = 0 \\qquad (23)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$R_b = \\frac{1}{\\eta_b} - \\frac{1}{2\\eta_b^2}\\left(1 - e^{-2\\eta_b}\\right); \\quad R_b = 1 \\text{ kh",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1388,
-    "line_end": 1390,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-24",
-    "anchor": "formula-24",
-    "title": "$$R_d = \\frac{1}{\\eta_d} - \\frac{1}{2\\eta_d^2}\\left(1 - e^{-2\\eta_d}\\right); \\quad R_d = 1 \\text{ khi } \\eta_d = 0 \\qquad (24)$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$R_d = \\frac{1}{\\eta_d} - \\frac{1}{2\\eta_d^2}\\left(1 - e^{-2\\eta_d}\\right); \\quad R_d = 1 \\text{ kh",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1393,
-    "line_end": 1395,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-eta-h-b-d",
-    "anchor": "formula-eta-h-b-d",
-    "title": "$$\\eta_h = 4{,}6 \\frac{n_1 h}{V(z_s)_{3\\,600\\text{s},50}}; \\quad \\eta_b = 4{,}6 \\frac{n_1 b}{V(z_s)_{3\\,600\\text{s},50}}; \\quad \\eta_d = 15{,}4 \\frac{n_1 d}{V(z_s)_{3\\,600\\text{s},50}}$$",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > $$\\eta_h = 4{,}6 \\frac{n_1 h}{V(z_s)_{3\\,600\\text{s},50}}; \\quad \\eta_b = 4{,}6 \\frac{n_1 b}{V(z_s)_",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1397,
-    "line_end": 1405,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_10"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-10",
-    "anchor": "bang-bang-10",
-    "title": "Bảng 10 - Giá trị các hệ số cho các dạng địa hình",
-    "breadcrumb": "TCVN 2737:2023 > 10.2  Tải trọng gió chính > Bảng 10 - Giá trị các hệ số cho các dạng địa hình",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1408,
-    "line_end": 1415,
-    "pdf_page_start": 20,
-    "pdf_page_end": 20,
-    "adjacency": {
-      "tables": [
-        "bang_10"
-      ],
-      "templates": [],
-      "annexes": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2955,6 +2429,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2975,6 +2451,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2989,12 +2467,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1432,
     "line_end": 1433,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 20,
+    "pdf_page_end": 20,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3008,33 +2488,17 @@
     "source_file": "tcvn_2737_2023.md",
     "jurisdiction": "CQXD",
     "line_start": 1436,
-    "line_end": 1437,
+    "line_end": 1460,
     "pdf_page_start": 20,
     "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-25",
-    "anchor": "formula-25",
-    "title": "$$f \\le f_u \\qquad (25)$$",
-    "breadcrumb": "TCVN 2737:2023 > 11.2  Yêu cầu chung > $$f \\le f_u \\qquad (25)$$",
-    "source_file": "tcvn_2737_2023.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1440,
-    "line_end": 1460,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-25"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3055,6 +2519,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3075,6 +2541,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3095,6 +2563,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3115,6 +2585,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3135,6 +2607,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3155,6 +2629,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3175,6 +2651,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3195,6 +2673,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3215,6 +2695,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3235,6 +2717,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3248,37 +2732,18 @@
     "source_file": "annexes/phu_luc_a_trong_luong_don_vi_cua_vat_lieu.md",
     "jurisdiction": "CQXD",
     "line_start": 5,
-    "line_end": 6,
-    "pdf_page_start": 21,
-    "pdf_page_end": 21,
-    "adjacency": {
-      "tables": [
-        "bang_a_1"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-a-1",
-    "anchor": "bang-bang-a-1",
-    "title": "Bảng A.1 — Trọng lượng đơn vị của một số vật liệu",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC A  (Tham khảo)  TRỌNG LƯỢNG ĐƠN VỊ CỦA VẬT LIỆU > Bảng A.1 — Trọng lượng đơn vị của một số vật liệu",
-    "source_file": "annexes/phu_luc_a_trong_luong_don_vi_cua_vat_lieu.md",
-    "jurisdiction": "CQXD",
-    "line_start": 9,
     "line_end": 20,
     "pdf_page_start": 21,
     "pdf_page_end": 21,
     "adjacency": {
       "tables": [
+        "bang-bang-a-1",
         "bang_a_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3299,6 +2764,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3319,6 +2786,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3332,35 +2801,18 @@
     "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
     "jurisdiction": "CQXD",
     "line_start": 5,
-    "line_end": 6,
-    "pdf_page_start": 21,
-    "pdf_page_end": 21,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-b-1",
-    "anchor": "bang-bang-b-1",
-    "title": "Bảng B.1 — Danh mục một số cần trục theo nhóm chế độ làm việc",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC B  (Quy định)  DANH MỤC CẦN TRỤC THEO NHÓM CHẾ ĐỘ LÀM VIỆC VÀ TẢI TRỌNG VA CHẠM CỦ > Bảng B.1 — Danh mục một số cần trục theo nhóm chế độ làm việc",
-    "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
-    "jurisdiction": "CQXD",
-    "line_start": 9,
     "line_end": 27,
     "pdf_page_start": 21,
     "pdf_page_end": 22,
     "adjacency": {
       "tables": [
+        "bang-bang-b-1",
         "bang_b_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 8590-1"
@@ -3383,6 +2835,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3396,53 +2850,18 @@
     "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
     "jurisdiction": "CQXD",
     "line_start": 34,
-    "line_end": 35,
+    "line_end": 75,
     "pdf_page_start": 22,
     "pdf_page_end": 23,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-b_1",
-    "anchor": "formula-b_1",
-    "title": "$$F_k = \\frac{m v^2}{f} \\qquad (B.1)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC B  (Quy định)  DANH MỤC CẦN TRỤC THEO NHÓM CHẾ ĐỘ LÀM VIỆC VÀ TẢI TRỌNG VA CHẠM CỦ > $$F_k = \\frac{m v^2}{f} \\qquad (B.1)$$",
-    "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
-    "jurisdiction": "CQXD",
-    "line_start": 37,
-    "line_end": 53,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-b_2",
-    "anchor": "formula-b_2",
-    "title": "$$m = \\frac{m_b}{2} + (m_c + k m_q) \\frac{L - L_1}{L} \\qquad (B.2)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC B  (Quy định)  DANH MỤC CẦN TRỤC THEO NHÓM CHẾ ĐỘ LÀM VIỆC VÀ TẢI TRỌNG VA CHẠM CỦ > $$m = \\frac{m_b}{2} + (m_c + k m_q) \\frac{L - L_1}{L} \\qquad (B.2)$$",
-    "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
-    "jurisdiction": "CQXD",
-    "line_start": 55,
-    "line_end": 75,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-b_1",
+        "formula-b_2"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3456,57 +2875,20 @@
     "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
     "jurisdiction": "CQXD",
     "line_start": 78,
-    "line_end": 79,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-b_3",
-    "anchor": "formula-b_3",
-    "title": "$$F_d = \\gamma_f F_k \\qquad (B.3)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC B  (Quy định)  DANH MỤC CẦN TRỤC THEO NHÓM CHẾ ĐỘ LÀM VIỆC VÀ TẢI TRỌNG VA CHẠM CỦ > $$F_d = \\gamma_f F_k \\qquad (B.3)$$",
-    "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
-    "jurisdiction": "CQXD",
-    "line_start": 81,
-    "line_end": 91,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_b_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-b-2",
-    "anchor": "bang-bang-b-2",
-    "title": "Bảng B.2 — Giá trị giới hạn $F_u$ của tải trọng ngang do va chạm của cần trục với gối chặn cuối đường ray",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC B  (Quy định)  DANH MỤC CẦN TRỤC THEO NHÓM CHẾ ĐỘ LÀM VIỆC VÀ TẢI TRỌNG VA CHẠM CỦ > Bảng B.2 — Giá trị giới hạn $F_u$ của tải trọng ngang do va chạm của cần trục với gối chặn cuối đườn",
-    "source_file": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
-    "jurisdiction": "CQXD",
-    "line_start": 94,
     "line_end": 102,
     "pdf_page_start": 23,
     "pdf_page_end": 23,
     "adjacency": {
       "tables": [
+        "bang-bang-b-2",
         "bang_b_2"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-b_3"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3529,6 +2911,8 @@
       "annexes": [
         "phu_luc_c_phuong_phap_xac_dinh_moc_chuan"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3542,53 +2926,19 @@
     "source_file": "annexes/phu_luc_c_phuong_phap_xac_dinh_moc_chuan.md",
     "jurisdiction": "CQXD",
     "line_start": 5,
-    "line_end": 12,
+    "line_end": 46,
     "pdf_page_start": 23,
     "pdf_page_end": 24,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_1",
-    "anchor": "hinh-c_1",
-    "title": "![Hình C.1a](../figures/images/hinh_c_1a.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC C  (Quy định)  PHƯƠNG PHÁP XÁC ĐỊNH MỐC CHUẨN > ![Hình C.1a](../figures/images/hinh_c_1a.png)",
-    "source_file": "annexes/phu_luc_c_phuong_phap_xac_dinh_moc_chuan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 15,
-    "line_end": 25,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-c_1b",
-    "anchor": "hinh-c_1b",
-    "title": "![Hình C.1b](../figures/images/hinh_c_1b.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC C  (Quy định)  PHƯƠNG PHÁP XÁC ĐỊNH MỐC CHUẨN > ![Hình C.1b](../figures/images/hinh_c_1b.png)",
-    "source_file": "annexes/phu_luc_c_phuong_phap_xac_dinh_moc_chuan.md",
-    "jurisdiction": "CQXD",
-    "line_start": 28,
-    "line_end": 46,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-c_1",
+        "hinh-c_1a",
+        "hinh-c_1b"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3602,78 +2952,30 @@
     "source_file": "annexes/phu_luc_d_minh_hoa_cac_dang_dia_hinh.md",
     "jurisdiction": "CQXD",
     "line_start": 1,
-    "line_end": 2,
+    "line_end": 54,
     "pdf_page_start": 24,
     "pdf_page_end": 25,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [
-        "phu_luc_d_minh_hoa_cac_dang_dia_hinh"
-      ],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-d_1",
-    "anchor": "hinh-d_1",
-    "title": "![Hình D.1](../figures/images/hinh_d_1.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC D  (Tham khảo)  MINH HỌA CÁC DẠNG ĐỊA HÌNH > ![Hình D.1](../figures/images/hinh_d_1.png)",
-    "source_file": "annexes/phu_luc_d_minh_hoa_cac_dang_dia_hinh.md",
-    "jurisdiction": "CQXD",
-    "line_start": 5,
-    "line_end": 15,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-d_2",
-    "anchor": "hinh-d_2",
-    "title": "![Hình D.2](../figures/images/hinh_d_2.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC D  (Tham khảo)  MINH HỌA CÁC DẠNG ĐỊA HÌNH > ![Hình D.2](../figures/images/hinh_d_2.png)",
-    "source_file": "annexes/phu_luc_d_minh_hoa_cac_dang_dia_hinh.md",
-    "jurisdiction": "CQXD",
-    "line_start": 18,
-    "line_end": 28,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-d_3",
-    "anchor": "hinh-d_3",
-    "title": "![Hình D.3](../figures/images/hinh_d_3.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC D  (Tham khảo)  MINH HỌA CÁC DẠNG ĐỊA HÌNH > ![Hình D.3](../figures/images/hinh_d_3.png)",
-    "source_file": "annexes/phu_luc_d_minh_hoa_cac_dang_dia_hinh.md",
-    "jurisdiction": "CQXD",
-    "line_start": 31,
-    "line_end": 54,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
     "adjacency": {
       "tables": [
         "bang_08",
         "bang_09"
       ],
       "templates": [],
-      "annexes": [],
+      "annexes": [
+        "phu_luc_d_minh_hoa_cac_dang_dia_hinh"
+      ],
+      "formulas": [],
+      "figures": [
+        "hinh-d_1",
+        "hinh-d_1a",
+        "hinh-d_1b",
+        "hinh-d_2",
+        "hinh-d_2a",
+        "hinh-d_2b",
+        "hinh-d_3",
+        "hinh-d_3a",
+        "hinh-d_3b"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3694,6 +2996,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3707,53 +3011,18 @@
     "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
     "jurisdiction": "CQXD",
     "line_start": 5,
-    "line_end": 10,
+    "line_end": 23,
     "pdf_page_start": 25,
     "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_1",
-    "anchor": "formula-e_1",
-    "title": "$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > $$",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 12,
-    "line_end": 18,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-e_2",
-    "anchor": "formula-e_2",
-    "title": "$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > $$",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 20,
-    "line_end": 27,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-e_1",
+        "formula-e_2"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3766,134 +3035,24 @@
     "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > E.2  Kích thước tương đương cho một số mặt bằng phức tạp của công trình",
     "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
     "jurisdiction": "CQXD",
-    "line_start": 30,
-    "line_end": 39,
+    "line_start": 26,
+    "line_end": 117,
     "pdf_page_start": 25,
-    "pdf_page_end": 27,
+    "pdf_page_end": 26,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_1",
-    "anchor": "hinh-e_1",
-    "title": "![Hình E.1a](../figures/images/hinh_e_1a.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > ![Hình E.1a](../figures/images/hinh_e_1a.png)",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 42,
-    "line_end": 50,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_1b",
-    "anchor": "hinh-e_1b",
-    "title": "![Hình E.1b](../figures/images/hinh_e_1b.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > ![Hình E.1b](../figures/images/hinh_e_1b.png)",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 53,
-    "line_end": 61,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_1c",
-    "anchor": "hinh-e_1c",
-    "title": "![Hình E.1c](../figures/images/hinh_e_1c.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > ![Hình E.1c](../figures/images/hinh_e_1c.png)",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 64,
-    "line_end": 72,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_1d",
-    "anchor": "hinh-e_1d",
-    "title": "![Hình E.1d](../figures/images/hinh_e_1d.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > ![Hình E.1d](../figures/images/hinh_e_1d.png)",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 75,
-    "line_end": 87,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_1e",
-    "anchor": "hinh-e_1e",
-    "title": "![Hình E.1e](../figures/images/hinh_e_1e.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > ![Hình E.1e](../figures/images/hinh_e_1e.png)",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 90,
-    "line_end": 100,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-e_1f",
-    "anchor": "hinh-e_1f",
-    "title": "![Hình E.1f](../figures/images/hinh_e_1f.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH T > ![Hình E.1f](../figures/images/hinh_e_1f.png)",
-    "source_file": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 103,
-    "line_end": 121,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-e_1",
+        "hinh-e_1a",
+        "hinh-e_1b",
+        "hinh-e_1c",
+        "hinh-e_1d",
+        "hinh-e_1e",
+        "hinh-e_1f"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3914,6 +3073,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3934,6 +3095,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3956,6 +3119,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3976,6 +3141,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3989,55 +3156,20 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 19,
-    "line_end": 21,
+    "line_end": 48,
     "pdf_page_start": 27,
     "pdf_page_end": 28,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_1",
-    "anchor": "hinh-f_1",
-    "title": "![Hình F.1](../figures/images/hinh_f_1.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.1](../figures/images/hinh_f_1.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 23,
-    "line_end": 33,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-1",
-    "anchor": "bang-bang-f-1",
-    "title": "Bảng F.1 — Hệ số $c_x$ cho các vùng trên tường phẳng, hàng rào và kết cấu tương tự (xem [Hình F.1](#hinh-f_1))",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.1 — Hệ số $c_x$ cho các vùng trên tường phẳng, hàng rào và kết cấu tương tự (xem [Hình F.1](#",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 35,
-    "line_end": 48,
-    "pdf_page_start": 28,
-    "pdf_page_end": 28,
-    "adjacency": {
       "tables": [
+        "bang-bang-f-1",
         "bang_f_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_1"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4051,33 +3183,17 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 50,
-    "line_end": 60,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_2",
-    "anchor": "hinh-f_2",
-    "title": "![Hình F.2](../figures/images/hinh_f_2.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.2](../figures/images/hinh_f_2.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 62,
     "line_end": 72,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 28,
+    "pdf_page_end": 28,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_2"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4098,6 +3214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4118,6 +3236,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4138,6 +3258,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4151,57 +3273,20 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 86,
-    "line_end": 88,
-    "pdf_page_start": 28,
-    "pdf_page_end": 29,
-    "adjacency": {
-      "tables": [
-        "bang_f_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_3",
-    "anchor": "hinh-f_3",
-    "title": "![Hình F.3](../figures/images/hinh_f_3.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.3](../figures/images/hinh_f_3.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 91,
-    "line_end": 103,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-2",
-    "anchor": "bang-bang-f-2",
-    "title": "Bảng F.2 — Hệ số $c_e$ cho mái bằng",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.2 — Hệ số $c_e$ cho mái bằng",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 105,
     "line_end": 129,
-    "pdf_page_start": 29,
+    "pdf_page_start": 28,
     "pdf_page_end": 30,
     "adjacency": {
       "tables": [
+        "bang-bang-f-2",
         "bang_f_2"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_3"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4222,6 +3307,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4242,6 +3329,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4255,73 +3344,22 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 139,
-    "line_end": 141,
-    "pdf_page_start": 30,
-    "pdf_page_end": 30,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_4",
-    "anchor": "hinh-f_4",
-    "title": "![Hình F.4](../figures/images/hinh_f_4.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.4](../figures/images/hinh_f_4.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 143,
-    "line_end": 153,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-3a",
-    "anchor": "bang-bang-f-3a",
-    "title": "Bảng F.3a — Hệ số khí động áp lực ngoài $c_e$ cho mái dốc một phía khi góc hướng gió $\\theta = 0^\\circ$ và $\\theta = 180^\\circ$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.3a — Hệ số khí động áp lực ngoài $c_e$ cho mái dốc một phía khi góc hướng gió $\\theta = 0^\\ci",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 155,
-    "line_end": 169,
-    "pdf_page_start": 30,
-    "pdf_page_end": 31,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-3b",
-    "anchor": "bang-bang-f-3b",
-    "title": "Bảng F.3b — Hệ số khí động áp lực ngoài $c_e$ cho mái dốc một phía khi góc hướng gió $\\theta = 90^\\circ$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.3b — Hệ số khí động áp lực ngoài $c_e$ cho mái dốc một phía khi góc hướng gió $\\theta = 90^\\c",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 171,
     "line_end": 184,
-    "pdf_page_start": 31,
+    "pdf_page_start": 30,
     "pdf_page_end": 31,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-f-3a",
+        "bang-bang-f-3b",
+        "bang_f_3a",
+        "bang_f_3b"
+      ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_4"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4342,6 +3380,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4355,77 +3395,21 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 190,
-    "line_end": 194,
+    "line_end": 226,
     "pdf_page_start": 31,
     "pdf_page_end": 32,
     "adjacency": {
       "tables": [
+        "bang-bang-f-4",
         "bang_f_4"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_5a",
-    "anchor": "hinh-f_5a",
-    "title": "![Hình F.5a](../figures/images/hinh_f_5a.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.5a](../figures/images/hinh_f_5a.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 196,
-    "line_end": 204,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_5b",
-    "anchor": "hinh-f_5b",
-    "title": "![Hình F.5b](../figures/images/hinh_f_5b.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.5b](../figures/images/hinh_f_5b.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 206,
-    "line_end": 214,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-4",
-    "anchor": "bang-bang-f-4",
-    "title": "Bảng F.4 — Hệ số $c_e$ cho tường thẳng đứng của nhà có mặt bằng chữ nhật",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.4 — Hệ số $c_e$ cho tường thẳng đứng của nhà có mặt bằng chữ nhật",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 216,
-    "line_end": 226,
-    "pdf_page_start": 32,
-    "pdf_page_end": 32,
-    "adjacency": {
-      "tables": [
-        "bang_f_4"
+      "formulas": [],
+      "figures": [
+        "hinh-f_5a",
+        "hinh-f_5b"
       ],
-      "templates": [],
-      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4446,6 +3430,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4466,6 +3452,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4486,6 +3474,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4501,11 +3491,13 @@
     "line_start": 240,
     "line_end": 242,
     "pdf_page_start": 32,
-    "pdf_page_end": 33,
+    "pdf_page_end": 32,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4519,73 +3511,22 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 244,
-    "line_end": 246,
-    "pdf_page_start": 33,
-    "pdf_page_end": 33,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_6",
-    "anchor": "hinh-f_6",
-    "title": "![Hình F.6](../figures/images/hinh_f_6.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.6](../figures/images/hinh_f_6.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 248,
-    "line_end": 260,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-5a",
-    "anchor": "bang-bang-f-5a",
-    "title": "Bảng F.5a — Hệ số $c_e$ khi góc hướng gió $\\theta = 0^\\circ$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.5a — Hệ số $c_e$ khi góc hướng gió $\\theta = 0^\\circ$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 262,
-    "line_end": 281,
-    "pdf_page_start": 33,
-    "pdf_page_end": 34,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-5b",
-    "anchor": "bang-bang-f-5b",
-    "title": "Bảng F.5b — Hệ số $c_e$ khi góc hướng gió $\\theta = 90^\\circ$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.5b — Hệ số $c_e$ khi góc hướng gió $\\theta = 90^\\circ$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 283,
     "line_end": 300,
-    "pdf_page_start": 34,
+    "pdf_page_start": 33,
     "pdf_page_end": 34,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-f-5a",
+        "bang-bang-f-5b",
+        "bang_f_5a",
+        "bang_f_5b"
+      ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_6"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4606,6 +3547,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4626,6 +3569,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4639,57 +3584,20 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 310,
-    "line_end": 312,
+    "line_end": 342,
     "pdf_page_start": 34,
     "pdf_page_end": 35,
     "adjacency": {
       "tables": [
+        "bang-bang-f-6",
         "bang_f_6"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_7",
-    "anchor": "hinh-f_7",
-    "title": "![Hình F.7](../figures/images/hinh_f_7.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.7](../figures/images/hinh_f_7.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 314,
-    "line_end": 324,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-6",
-    "anchor": "bang-bang-f-6",
-    "title": "Bảng F.6 — Hệ số khí động áp lực ngoài $c_e$ cho mái dốc bốn phía",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.6 — Hệ số khí động áp lực ngoài $c_e$ cho mái dốc bốn phía",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 326,
-    "line_end": 342,
-    "pdf_page_start": 35,
-    "pdf_page_end": 35,
-    "adjacency": {
-      "tables": [
-        "bang_f_6"
+      "formulas": [],
+      "figures": [
+        "hinh-f_7"
       ],
-      "templates": [],
-      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4710,6 +3618,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4732,6 +3642,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4745,33 +3657,17 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 352,
-    "line_end": 354,
+    "line_end": 370,
     "pdf_page_start": 35,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_8",
-    "anchor": "hinh-f_8",
-    "title": "![Hình F.8](../figures/images/hinh_f_8.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.8](../figures/images/hinh_f_8.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 356,
-    "line_end": 370,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_8"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4785,33 +3681,17 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 372,
-    "line_end": 374,
-    "pdf_page_start": 36,
-    "pdf_page_end": 37,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_9a",
-    "anchor": "hinh-f_9a",
-    "title": "![Hình F.9a](../figures/images/hinh_f_9a.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.9a](../figures/images/hinh_f_9a.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 376,
     "line_end": 384,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 36,
+    "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_9a"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4825,57 +3705,20 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 386,
-    "line_end": 388,
+    "line_end": 406,
     "pdf_page_start": 37,
     "pdf_page_end": 37,
     "adjacency": {
       "tables": [
+        "bang-bang-f-7",
         "bang_f_7"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_9b",
-    "anchor": "hinh-f_9b",
-    "title": "![Hình F.9b](../figures/images/hinh_f_9b.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.9b](../figures/images/hinh_f_9b.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 390,
-    "line_end": 398,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-7",
-    "anchor": "bang-bang-f-7",
-    "title": "Bảng F.7 — Hệ số khí động áp lực ngoài $c_e$ cho mái nón",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.7 — Hệ số khí động áp lực ngoài $c_e$ cho mái nón",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 400,
-    "line_end": 406,
-    "pdf_page_start": 37,
-    "pdf_page_end": 38,
-    "adjacency": {
-      "tables": [
-        "bang_f_7"
+      "formulas": [],
+      "figures": [
+        "hinh-f_9b"
       ],
-      "templates": [],
-      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4896,6 +3739,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4916,6 +3761,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4936,6 +3783,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4956,6 +3805,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4978,6 +3829,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4991,53 +3844,19 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 437,
-    "line_end": 439,
+    "line_end": 465,
     "pdf_page_start": 38,
     "pdf_page_end": 38,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_10",
-    "anchor": "hinh-f_10",
-    "title": "![Hình F.10a](../figures/images/hinh_f_10a.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.10a](../figures/images/hinh_f_10a.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 441,
-    "line_end": 449,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_10b",
-    "anchor": "hinh-f_10b",
-    "title": "![Hình F.10b](../figures/images/hinh_f_10b.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.10b](../figures/images/hinh_f_10b.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 451,
-    "line_end": 465,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_10",
+        "hinh-f_10a",
+        "hinh-f_10b"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5058,6 +3877,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5078,6 +3899,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5098,6 +3921,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5113,13 +3938,15 @@
     "line_start": 479,
     "line_end": 481,
     "pdf_page_start": 38,
-    "pdf_page_end": 39,
+    "pdf_page_end": 38,
     "adjacency": {
       "tables": [
         "bang_f_4"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5133,33 +3960,17 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 483,
-    "line_end": 485,
+    "line_end": 497,
     "pdf_page_start": 39,
     "pdf_page_end": 39,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_11",
-    "anchor": "hinh-f_11",
-    "title": "![Hình F.11](../figures/images/hinh_f_11.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.11](../figures/images/hinh_f_11.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 487,
-    "line_end": 497,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_11"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5180,6 +3991,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5200,6 +4013,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5222,6 +4037,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5242,6 +4059,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5255,33 +4074,17 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 515,
-    "line_end": 517,
+    "line_end": 529,
     "pdf_page_start": 39,
     "pdf_page_end": 39,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_12",
-    "anchor": "hinh-f_12",
-    "title": "![Hình F.12](../figures/images/hinh_f_12.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.12](../figures/images/hinh_f_12.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 519,
-    "line_end": 529,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_12"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5295,58 +4098,21 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 531,
-    "line_end": 533,
-    "pdf_page_start": 39,
-    "pdf_page_end": 39,
-    "adjacency": {
-      "tables": [
-        "bang_f_8"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_13",
-    "anchor": "hinh-f_13",
-    "title": "![Hình F.13](../figures/images/hinh_f_13.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.13](../figures/images/hinh_f_13.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 535,
-    "line_end": 543,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-8",
-    "anchor": "bang-bang-f-8",
-    "title": "Bảng F.8 — Hệ số $c_e$ cho tường và mái của nhà có góc lõm",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.8 — Hệ số $c_e$ cho tường và mái của nhà có góc lõm",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 545,
     "line_end": 551,
     "pdf_page_start": 39,
     "pdf_page_end": 39,
     "adjacency": {
       "tables": [
+        "bang-bang-f-8",
         "bang_f_4",
         "bang_f_8"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_13"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5362,11 +4128,13 @@
     "line_start": 553,
     "line_end": 557,
     "pdf_page_start": 39,
-    "pdf_page_end": 40,
+    "pdf_page_end": 39,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5387,6 +4155,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5401,12 +4171,14 @@
     "jurisdiction": "CQXD",
     "line_start": 563,
     "line_end": 567,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 40,
+    "pdf_page_end": 40,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5420,77 +4192,21 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 569,
-    "line_end": 571,
-    "pdf_page_start": 40,
-    "pdf_page_end": 40,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_14",
-    "anchor": "hinh-f_14",
-    "title": "![Hình F.14](../figures/images/hinh_f_14.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.14](../figures/images/hinh_f_14.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 573,
-    "line_end": 585,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_f_9"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_15",
-    "anchor": "hinh-f_15",
-    "title": "![Hình F.15](../figures/images/hinh_f_15.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.15](../figures/images/hinh_f_15.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 587,
-    "line_end": 597,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-9",
-    "anchor": "bang-bang-f-9",
-    "title": "Bảng F.9 — Hệ số $c_e$ cho mái che",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.9 — Hệ số $c_e$ cho mái che",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 599,
     "line_end": 622,
     "pdf_page_start": 40,
     "pdf_page_end": 41,
     "adjacency": {
       "tables": [
+        "bang-bang-f-9",
         "bang_f_9"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_14",
+        "hinh-f_15"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5504,53 +4220,18 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 624,
-    "line_end": 628,
+    "line_end": 648,
     "pdf_page_start": 41,
     "pdf_page_end": 41,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_16",
-    "anchor": "hinh-f_16",
-    "title": "![Hình F.16](../figures/images/hinh_f_16.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.16](../figures/images/hinh_f_16.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 630,
-    "line_end": 638,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_17",
-    "anchor": "hinh-f_17",
-    "title": "![Hình F.17](../figures/images/hinh_f_17.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.17](../figures/images/hinh_f_17.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 640,
-    "line_end": 648,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-f_16",
+        "hinh-f_17"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5571,6 +4252,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5586,11 +4269,13 @@
     "line_start": 658,
     "line_end": 660,
     "pdf_page_start": 41,
-    "pdf_page_end": 41,
+    "pdf_page_end": 42,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5604,55 +4289,20 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 662,
-    "line_end": 664,
-    "pdf_page_start": 41,
-    "pdf_page_end": 42,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_1",
-    "anchor": "formula-f_1",
-    "title": "$$\\text{Re} = \\frac{d \\cdot V(z_e)_{3\\,600\\text{s},50}}{\\nu} \\qquad (F.1)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$\\text{Re} = \\frac{d \\cdot V(z_e)_{3\\,600\\text{s},50}}{\\nu} \\qquad (F.1)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 666,
-    "line_end": 676,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_2",
-    "anchor": "formula-f_2",
-    "title": "$$V(z_e)_{3\\,600\\text{s},50} = \\bar{b} \\left(\\frac{z_e}{10}\\right)^{\\bar{\\alpha}} V_{3\\text{s},50} \\qquad (F.2)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$V(z_e)_{3\\,600\\text{s},50} = \\bar{b} \\left(\\frac{z_e}{10}\\right)^{\\bar{\\alpha}} V_{3\\text{s},50} \\",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 678,
     "line_end": 692,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 42,
+    "pdf_page_end": 42,
     "adjacency": {
       "tables": [
         "bang_10"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-f_1",
+        "formula-f_2"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5666,97 +4316,23 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 694,
-    "line_end": 696,
+    "line_end": 744,
     "pdf_page_start": 42,
     "pdf_page_end": 43,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_3",
-    "anchor": "formula-f_3",
-    "title": "$$c_{e1} = k_{\\lambda 1} c_\\beta \\qquad (F.3)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$c_{e1} = k_{\\lambda 1} c_\\beta \\qquad (F.3)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 698,
-    "line_end": 708,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
+        "bang-bang-f-10",
         "bang_f_10"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_18",
-    "anchor": "hinh-f_18",
-    "title": "![Hình F.18](../figures/images/hinh_f_18.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.18](../figures/images/hinh_f_18.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 710,
-    "line_end": 718,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_19",
-    "anchor": "hinh-f_19",
-    "title": "![Hình F.19](../figures/images/hinh_f_19.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.19](../figures/images/hinh_f_19.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 720,
-    "line_end": 728,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-10",
-    "anchor": "bang-bang-f-10",
-    "title": "Bảng F.10 — Các giá trị βmin, βb, cmin và cb",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.10 — Các giá trị βmin, βb, cmin và cb",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 730,
-    "line_end": 744,
-    "pdf_page_start": 43,
-    "pdf_page_end": 43,
-    "adjacency": {
-      "tables": [
-        "bang_f_10"
+      "formulas": [
+        "formula-f_3"
       ],
-      "templates": [],
-      "annexes": [],
+      "figures": [
+        "hinh-f_18",
+        "hinh-f_19"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5770,37 +4346,18 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 746,
-    "line_end": 748,
-    "pdf_page_start": 43,
-    "pdf_page_end": 43,
-    "adjacency": {
-      "tables": [
-        "bang_f_11"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-11",
-    "anchor": "bang-bang-f-11",
-    "title": "Bảng F.11 — Các hệ số $c_e$2 và ci",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.11 — Các hệ số $c_e$2 và ci",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 750,
     "line_end": 756,
     "pdf_page_start": 43,
     "pdf_page_end": 43,
     "adjacency": {
       "tables": [
+        "bang-bang-f-11",
         "bang_f_11"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5814,53 +4371,19 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 758,
-    "line_end": 760,
-    "pdf_page_start": 43,
-    "pdf_page_end": 44,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_4",
-    "anchor": "formula-f_4",
-    "title": "$$c_x = k_\\lambda c_{x\\infty} \\qquad (F.4)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$c_x = k_\\lambda c_{x\\infty} \\qquad (F.4)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 762,
-    "line_end": 770,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_20",
-    "anchor": "hinh-f_20",
-    "title": "![Hình F.20](../figures/images/hinh_f_20.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.20](../figures/images/hinh_f_20.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 772,
     "line_end": 780,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 43,
+    "pdf_page_end": 43,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-f_4"
+      ],
+      "figures": [
+        "hinh-f_20"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5881,6 +4404,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5894,53 +4419,19 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 786,
-    "line_end": 788,
+    "line_end": 814,
     "pdf_page_start": 44,
     "pdf_page_end": 44,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_5",
-    "anchor": "formula-f_5",
-    "title": "$$c_{x\\beta} = c_x \\sin^2 \\beta \\qquad (F.5)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$c_{x\\beta} = c_x \\sin^2 \\beta \\qquad (F.5)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 790,
-    "line_end": 798,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_21",
-    "anchor": "hinh-f_21",
-    "title": "![Hình F.21](../figures/images/hinh_f_21.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.21](../figures/images/hinh_f_21.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 800,
-    "line_end": 814,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-f_5"
+      ],
+      "figures": [
+        "hinh-f_21"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5956,11 +4447,13 @@
     "line_start": 816,
     "line_end": 824,
     "pdf_page_start": 44,
-    "pdf_page_end": 45,
+    "pdf_page_end": 44,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5974,77 +4467,22 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 826,
-    "line_end": 828,
+    "line_end": 859,
     "pdf_page_start": 45,
     "pdf_page_end": 45,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_6",
-    "anchor": "formula-f_6",
-    "title": "$$c_x = k_\\lambda c_{x\\infty} \\qquad (F.6)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$c_x = k_\\lambda c_{x\\infty} \\qquad (F.6)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 830,
-    "line_end": 838,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
+        "bang-bang-f-12",
         "bang_f_12"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_22",
-    "anchor": "hinh-f_22",
-    "title": "![Hình F.22](../figures/images/hinh_f_22.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.22](../figures/images/hinh_f_22.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 840,
-    "line_end": 848,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-12",
-    "anchor": "bang-bang-f-12",
-    "title": "Bảng F.12 — Hệ số $c_{x\\infty}$ cho tiết diện $n$ góc và các cấu kiện kết cấu (dạng định hình)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.12 — Hệ số $c_{x\\infty}$ cho tiết diện $n$ góc và các cấu kiện kết cấu (dạng định hình)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 850,
-    "line_end": 859,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_f_12"
+      "formulas": [
+        "formula-f_6"
       ],
-      "templates": [],
-      "annexes": [],
+      "figures": [
+        "hinh-f_22"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6065,6 +4503,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6079,12 +4519,14 @@
     "jurisdiction": "CQXD",
     "line_start": 867,
     "line_end": 869,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 45,
+    "pdf_page_end": 45,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6105,6 +4547,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6125,6 +4569,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6138,53 +4584,19 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 879,
-    "line_end": 883,
+    "line_end": 905,
     "pdf_page_start": 45,
     "pdf_page_end": 46,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_7",
-    "anchor": "formula-f_7",
-    "title": "$$c_x = \\frac{\\sum c_{xi} A_i}{A_c} \\qquad (F.7)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$c_x = \\frac{\\sum c_{xi} A_i}{A_c} \\qquad (F.7)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 885,
-    "line_end": 895,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_23",
-    "anchor": "hinh-f_23",
-    "title": "![Hình F.23](../figures/images/hinh_f_23.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.23](../figures/images/hinh_f_23.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 897,
-    "line_end": 905,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [
+        "formula-f_7"
+      ],
+      "figures": [
+        "hinh-f_23"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6198,57 +4610,20 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 907,
-    "line_end": 913,
+    "line_end": 940,
     "pdf_page_start": 46,
     "pdf_page_end": 46,
     "adjacency": {
       "tables": [
+        "bang-bang-f-13",
         "bang_f_13"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_24",
-    "anchor": "hinh-f_24",
-    "title": "![Hình F.24](../figures/images/hinh_f_24.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.24](../figures/images/hinh_f_24.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 915,
-    "line_end": 923,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-13",
-    "anchor": "bang-bang-f-13",
-    "title": "Bảng F.13 — Hệ số $\\eta$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.13 — Hệ số $\\eta$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 925,
-    "line_end": 940,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_f_13"
+      "formulas": [],
+      "figures": [
+        "hinh-f_24"
       ],
-      "templates": [],
-      "annexes": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6262,77 +4637,22 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 942,
-    "line_end": 946,
+    "line_end": 978,
     "pdf_page_start": 46,
     "pdf_page_end": 47,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_8",
-    "anchor": "formula-f_8",
-    "title": "$$c_t = c_x (1 + \\eta) k_1 \\qquad (F.8)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$c_t = c_x (1 + \\eta) k_1 \\qquad (F.8)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 948,
-    "line_end": 958,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
+        "bang-bang-f-14",
         "bang_f_14"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_25",
-    "anchor": "hinh-f_25",
-    "title": "![Hình F.25](../figures/images/hinh_f_25.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.25](../figures/images/hinh_f_25.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 960,
-    "line_end": 968,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-14",
-    "anchor": "bang-bang-f-14",
-    "title": "Bảng F.14 — Hệ số $k_1$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.14 — Hệ số $k_1$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 970,
-    "line_end": 978,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_f_14"
+      "formulas": [
+        "formula-f_8"
       ],
-      "templates": [],
-      "annexes": [],
+      "figures": [
+        "hinh-f_25"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6346,120 +4666,25 @@
     "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
     "jurisdiction": "CQXD",
     "line_start": 980,
-    "line_end": 984,
+    "line_end": 1052,
     "pdf_page_start": 47,
     "pdf_page_end": 48,
     "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-f_9",
-    "anchor": "formula-f_9",
-    "title": "$$\\varphi = \\frac{\\sum A_i}{A_c} = \\frac{A}{A_c} \\qquad (F.9)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > $$\\varphi = \\frac{\\sum A_i}{A_c} = \\frac{A}{A_c} \\qquad (F.9)$$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 986,
-    "line_end": 994,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_26",
-    "anchor": "hinh-f_26",
-    "title": "![Hình F.26](../figures/images/hinh_f_26.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.26](../figures/images/hinh_f_26.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 996,
-    "line_end": 1008,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
       "tables": [
-        "bang_f_15"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-f_27",
-    "anchor": "hinh-f_27",
-    "title": "![Hình F.27](../figures/images/hinh_f_27.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > ![Hình F.27](../figures/images/hinh_f_27.png)",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1010,
-    "line_end": 1018,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-15",
-    "anchor": "bang-bang-f-15",
-    "title": "Bảng F.15 — Độ mảnh hiệu dụng $\\lambda_e$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.15 — Độ mảnh hiệu dụng $\\lambda_e$",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1020,
-    "line_end": 1033,
-    "pdf_page_start": 48,
-    "pdf_page_end": 49,
-    "adjacency": {
-      "tables": [
+        "bang-bang-f-15",
+        "bang-bang-f-16",
         "bang_f_15",
         "bang_f_16"
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-f-16",
-    "anchor": "bang-bang-f-16",
-    "title": "Bảng F.16 — Độ nhám $\\Delta$ của bề mặt kết cấu",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG > Bảng F.16 — Độ nhám $\\Delta$ của bề mặt kết cấu",
-    "source_file": "annexes/phu_luc_f_he_so_khi_dong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1035,
-    "line_end": 1052,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_f_16"
+      "formulas": [
+        "formula-f_9"
       ],
-      "templates": [],
-      "annexes": [],
+      "figures": [
+        "hinh-f_26",
+        "hinh-f_27"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6480,6 +4705,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6500,6 +4727,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6520,6 +4749,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6540,6 +4771,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6560,6 +4793,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6580,6 +4815,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6600,6 +4837,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6613,7 +4852,7 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 49,
-    "line_end": 51,
+    "line_end": 69,
     "pdf_page_start": 49,
     "pdf_page_end": 50,
     "adjacency": {
@@ -6622,26 +4861,10 @@
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-g_1",
-    "anchor": "hinh-g_1",
-    "title": "![Hình G.1](../figures/images/hinh_g_1.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > ![Hình G.1](../figures/images/hinh_g_1.png)",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 53,
-    "line_end": 69,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-g_1"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6655,7 +4878,7 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 71,
-    "line_end": 73,
+    "line_end": 91,
     "pdf_page_start": 50,
     "pdf_page_end": 50,
     "adjacency": {
@@ -6664,26 +4887,10 @@
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-g_2",
-    "anchor": "hinh-g_2",
-    "title": "![Hình G.2](../figures/images/hinh_g_2.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > ![Hình G.2](../figures/images/hinh_g_2.png)",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 75,
-    "line_end": 91,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-g_2"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6704,6 +4911,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6724,6 +4933,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6737,39 +4948,20 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 103,
-    "line_end": 105,
-    "pdf_page_start": 50,
-    "pdf_page_end": 50,
-    "adjacency": {
-      "tables": [
-        "bang_g_1"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-1",
-    "anchor": "bang-bang-g-1",
-    "title": "Bảng G.1 — Độ võng đứng giới hạn fu và tải trọng tương ứng để xác định độ võng đứng f",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > Bảng G.1 — Độ võng đứng giới hạn fu và tải trọng tương ứng để xác định độ võng đứng f",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 107,
     "line_end": 139,
     "pdf_page_start": 50,
-    "pdf_page_end": 52,
+    "pdf_page_end": 51,
     "adjacency": {
       "tables": [
+        "bang-bang-g-1",
         "bang_04",
         "bang_b_1",
         "bang_g_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 8590-1"
@@ -6785,58 +4977,20 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 141,
-    "line_end": 145,
-    "pdf_page_start": 52,
-    "pdf_page_end": 52,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "formula-g_1",
-    "anchor": "formula-g_1",
-    "title": "$$f_u = \\frac{g(p + p_1 + q)}{30n^2 (bp + p_1 + q)} \\qquad (G.1)$$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > $$f_u = \\frac{g(p + p_1 + q)}{30n^2 (bp + p_1 + q)} \\qquad (G.1)$$",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 147,
-    "line_end": 165,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_g_2"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-2",
-    "anchor": "bang-bang-g-2",
-    "title": "Bảng G.2 — Các hệ số $p$, $p_1$, $n$, $b$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > Bảng G.2 — Các hệ số $p$, $p_1$, $n$, $b$",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 167,
     "line_end": 182,
     "pdf_page_start": 52,
     "pdf_page_end": 52,
     "adjacency": {
       "tables": [
-        "bang_04",
+        "bang-bang-g-2",
         "bang_g_2"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-g_1"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6850,38 +5004,19 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 184,
-    "line_end": 190,
-    "pdf_page_start": 52,
-    "pdf_page_end": 52,
-    "adjacency": {
-      "tables": [
-        "bang_g_3"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-3",
-    "anchor": "bang-bang-g-3",
-    "title": "Bảng G.3 — Độ võng ngang giới hạn $f_u$ của cột nhà có cầu trục, trụ cầu cạn, dầm đỡ cầu trục và kết cấu hãm",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > Bảng G.3 — Độ võng ngang giới hạn $f_u$ của cột nhà có cầu trục, trụ cầu cạn, dầm đỡ cầu trục và kết",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 192,
     "line_end": 206,
     "pdf_page_start": 52,
     "pdf_page_end": 53,
     "adjacency": {
       "tables": [
+        "bang-bang-g-3",
         "bang_b_1",
         "bang_g_3"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6902,6 +5037,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6922,6 +5059,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6942,6 +5081,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6962,6 +5103,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -6982,6 +5125,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7002,6 +5147,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7015,39 +5162,20 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 240,
-    "line_end": 242,
-    "pdf_page_start": 53,
-    "pdf_page_end": 53,
-    "adjacency": {
-      "tables": [
-        "bang_g_4"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-4",
-    "anchor": "bang-bang-g-4",
-    "title": "Bảng G.4 — Độ võng đứng giới hạn fu và tải trọng tương ứng để xác định độ võng đứng f",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > Bảng G.4 — Độ võng đứng giới hạn fu và tải trọng tương ứng để xác định độ võng đứng f",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 244,
     "line_end": 274,
     "pdf_page_start": 53,
     "pdf_page_end": 54,
     "adjacency": {
       "tables": [
+        "bang-bang-g-4",
         "bang_04",
         "bang_05",
         "bang_g_4"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 8590-1"
@@ -7070,6 +5198,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7090,6 +5220,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7110,6 +5242,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7123,38 +5257,19 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 290,
-    "line_end": 296,
-    "pdf_page_start": 54,
-    "pdf_page_end": 54,
-    "adjacency": {
-      "tables": [
-        "bang_07",
-        "bang_g_5"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-g-5",
-    "anchor": "bang-bang-g-5",
-    "title": "Bảng G.5 — Chuyển vị ngang giới hạn $f_u$ theo yêu cầu cấu tạo",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > Bảng G.5 — Chuyển vị ngang giới hạn $f_u$ theo yêu cầu cấu tạo",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 298,
     "line_end": 318,
     "pdf_page_start": 54,
     "pdf_page_end": 55,
     "adjacency": {
       "tables": [
+        "bang-bang-g-5",
+        "bang_07",
         "bang_g_5"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7168,7 +5283,7 @@
     "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
     "jurisdiction": "CQXD",
     "line_start": 320,
-    "line_end": 322,
+    "line_end": 338,
     "pdf_page_start": 55,
     "pdf_page_end": 55,
     "adjacency": {
@@ -7177,26 +5292,10 @@
       ],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-g_3",
-    "anchor": "hinh-g_3",
-    "title": "![Hình G.3](../figures/images/hinh_g_3.png)",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ > ![Hình G.3](../figures/images/hinh_g_3.png)",
-    "source_file": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 324,
-    "line_end": 338,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-g_3"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7212,7 +5311,7 @@
     "line_start": 340,
     "line_end": 358,
     "pdf_page_start": 55,
-    "pdf_page_end": 56,
+    "pdf_page_end": 55,
     "adjacency": {
       "tables": [
         "bang_g_1",
@@ -7222,6 +5321,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7242,6 +5343,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7262,6 +5365,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -7282,6 +5387,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN-03-2022-BXD"
@@ -7297,37 +5404,18 @@
     "source_file": "annexes/phu_luc_h_he_so_tam_quan_trong_cua_cong_trinh.md",
     "jurisdiction": "CQXD",
     "line_start": 15,
-    "line_end": 17,
-    "pdf_page_start": 56,
-    "pdf_page_end": 56,
-    "adjacency": {
-      "tables": [
-        "bang_h_1"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-h-1",
-    "anchor": "bang-bang-h-1",
-    "title": "Bảng H.1 — Giá trị tối thiểu của hệ số tầm quan trọng $\\gamma_n$",
-    "breadcrumb": "TCVN 2737:2023 > PHỤ LỤC H  (Quy định)  HỆ SỐ TẦM QUAN TRỌNG CỦA CÔNG TRÌNH > Bảng H.1 — Giá trị tối thiểu của hệ số tầm quan trọng $\\gamma_n$",
-    "source_file": "annexes/phu_luc_h_he_so_tam_quan_trong_cua_cong_trinh.md",
-    "jurisdiction": "CQXD",
-    "line_start": 20,
     "line_end": 59,
     "pdf_page_start": 56,
     "pdf_page_end": 57,
     "adjacency": {
       "tables": [
+        "bang-bang-h-1",
         "bang_h_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN-02-2022-BXD",

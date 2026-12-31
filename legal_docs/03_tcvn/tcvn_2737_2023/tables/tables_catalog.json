@@ -20,13 +20,15 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 8,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Khi xác định tải trọng do đất, cần kể đến tải trọng do vật liệu chất đống, thiết bị, phương tiện giao thông truyền lên đất."
+      ],
+      "pdf_page_start": 9,
       "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "muc-7-2"
+        "muc-7-2",
+        "muc-7-3"
       ]
     },
     {
@@ -46,13 +48,14 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Giá trị $q_{k,t}$ dùng để xác định hiệu ứng tổng thể và giá trị $Q_{k,t}$ dùng để xác định hiệu ứng cục bộ. Các giá trị $q_{k,t}$ và $Q_{k,t}$ không áp dụng đồng thời."
+      ],
       "pdf_page_start": 9,
       "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-02",
-        "formula-4",
+        "muc-6-7",
         "muc-8-2-3"
       ]
     },
@@ -77,7 +80,6 @@
       "pdf_page_start": 9,
       "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-8-2-4"
       ]
     },
@@ -97,21 +99,23 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 5,
+      "footnotes": [
+        "CHÚ THÍCH 1: Riêng cầu thang bộ và tiền sảnh (trước cửa ra vào chính) của nhà ở và tổ hợp cao trên 75 m; công trình công cộng cao trên 50 m và nhà đa năng (mà trong đó các gian phòng có công năng công cộng được bố trí ở độ cao trên 50 m) thì $q_{k,t}$ lấy không nhỏ hơn 5,0 kN/$\\text{m}^2$.",
+        "CHÚ THÍCH 2: Riêng sảnh, phòng chờ, hành lang tầng 1 của các nhà và công trình nêu tại CHÚ THÍCH 1 thì $q_{k,t}$ lấy không nhỏ hơn 4,0 kN/$\\text{m}^2$.",
+        "CHÚ THÍCH 3: Khi thiết kế các gian phòng khiêu vũ, sân khấu nhà hát và khán đài công trình thể thao thì phải kể đến tác dụng động của tải trọng với tần số bằng 2 Hz và biên độ bằng 1,7 kPa. Giá trị hệ số động lực, cũng như diện tích tác dụng được quy định trong các tiêu chuẩn về thiết kế hoặc trong nhiệm vụ thiết kế.",
+        "*Chú thích:*",
+        "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và L2."
+      ],
       "pdf_page_start": 9,
-      "pdf_page_end": 12,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-04",
-        "bang-bang-g-1",
-        "bang-bang-g-2",
-        "bang-bang-g-4",
-        "formula-3",
-        "formula-5",
         "muc-6-7",
         "muc-6-8",
         "muc-8-3-1",
-        "muc-8-3-3"
+        "muc-8-3-3",
+        "muc-g-2-2-1",
+        "muc-g-2-5-1-1"
       ]
     },
     {
@@ -131,18 +135,21 @@
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 12,
-      "pdf_page_end": 13,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Tổng trọng lượng là tổng của trọng lượng bản thân phương tiện giao thông và tải trọng có ích lớn nhất trong xe.",
+        "CHÚ THÍCH 2: Giá trị tiêu chuẩn của tải trọng đối với khu vực G cần được lấy theo nhiệm vụ thiết kế trên cơ sở các giải pháp công nghệ.",
+        "CHÚ THÍCH 3: Giá trị $q_{k,t}$ dùng để xác định hiệu ứng tổng thể và giá trị $Q_{k,t}$ dùng để xác định hiệu ứng cục bộ. Các giá trị $q_{k,t}$ và $Q_{k,t}$ không áp dụng đồng thời trong một tổ hợp tải trọng."
+      ],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-05",
-        "bang-bang-g-4",
-        "formula-4",
+        "muc-6-7",
         "muc-8-5-1",
         "muc-8-5-2",
         "muc-8-5-3",
-        "muc-8-5-4"
+        "muc-8-5-4",
+        "muc-g-2-5-1-1"
       ]
     },
     {
@@ -164,12 +171,15 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 13,
-      "pdf_page_end": 17,
+      "footnotes_count": 3,
+      "footnotes": [
+        "*Chú thích:*",
+        "$^{1)}$ Tải trọng tiêu chuẩn do trọng lượng cất cánh của trực thăng lên kết cấu đỡ chính (quy ước) không lớn hơn 20 kN.",
+        "$^{2)}$ Tải trọng tiêu chuẩn do trọng lượng cất cánh của trực thăng lên kết cấu đỡ chính (quy ước) trên 20 kN đến 60 kN."
+      ],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-8-7-1"
       ]
     },
@@ -196,9 +206,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 17,
-      "pdf_page_end": 20,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-07",
         "muc-10-2-3",
         "muc-g-2-5-3-1"
       ]
@@ -224,13 +233,12 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 17,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-08",
-        "formula-12",
-        "hinh-d_3",
-        "muc-3-1"
+        "muc-10-2-5",
+        "muc-3-1",
+        "phu-luc-d"
       ]
     },
     {
@@ -251,14 +259,16 @@
       ],
       "csv_path": "tables/csv/bang_09.csv",
       "json_path": "tables/json/bang_09.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Đối với các độ cao tương đương $z_{e}$ trung gian cho phép xác định giá trị $k(z_{e})$ bằng cách nội suy tuyến tính.",
+        "CHÚ THÍCH 2: Khi xác định tải trọng gió cho một công trình, các dạng địa hình có thể khác nhau theo hướng gió khác nhau."
+      ],
+      "pdf_page_start": 18,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-08",
-        "bang-bang-09",
-        "hinh-d_3"
+        "muc-10-2-5",
+        "phu-luc-d"
       ]
     },
     {
@@ -273,8 +283,8 @@
       "columns_count": 6,
       "headers": [
         "Dạng địa hình",
-        "$c_{r}$",
-        "$\\ell$, m",
+        "c<sub>r</sub>",
+        "$\\ell$ , m",
         "$\\bar{\\epsilon}$",
         "$\\bar{b}$",
         "ᾱ"
@@ -284,13 +294,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 20,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-10",
-        "formula-14",
-        "formula-17",
-        "formula-eta-h-b-d",
-        "formula-f_2"
+        "muc-10-2-7-3",
+        "muc-f-14-4"
       ]
     },
     {
@@ -314,7 +321,6 @@
       "pdf_page_start": 21,
       "pdf_page_end": 21,
       "referenced_by_clauses": [
-        "bang-bang-a-1",
         "muc-a-1"
       ],
       "unit": "Đơn vị tính bằng kilôniutơn trên mét khối"
@@ -336,15 +342,17 @@
       ],
       "csv_path": "tables/csv/bang_b_1.csv",
       "json_path": "tables/json/bang_b_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 21,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Nhóm chế độ làm việc của cần trục (cầu trục và cần trục treo) lấy theo TCVN 8590-1:2010 (ISO 4301-1:1986)."
+      ],
+      "pdf_page_start": 22,
       "pdf_page_end": 23,
       "referenced_by_clauses": [
-        "bang-bang-b-1",
-        "bang-bang-g-1",
-        "bang-bang-g-3",
-        "muc-9-1"
+        "muc-9-1",
+        "muc-b-1",
+        "muc-g-2-2-1",
+        "muc-g-2-3"
       ]
     },
     {
@@ -366,10 +374,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 23,
-      "pdf_page_end": 43,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
-        "bang-bang-b-2",
-        "formula-b_3"
+        "muc-b-2-2"
       ]
     },
     {
@@ -395,11 +402,11 @@
       "json_path": "tables/json/bang_f_1.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
       "referenced_by_clauses": [
-        "bang-bang-f-1",
-        "muc-f-1-1-1"
+        "muc-f-1-1-1",
+        "muc-f-1-1-3"
       ]
     },
     {
@@ -421,15 +428,19 @@
       ],
       "csv_path": "tables/csv/bang_f_10.csv",
       "json_path": "tables/json/bang_f_10.json",
-      "footnotes_count": 1,
+      "footnotes_count": 6,
       "footnotes": [
-        "Các ký hiệu trong Bảng F.10: $\\beta_{min}$ là vị trí có giá trị áp lực gió nhỏ nhất; $c_{min}$ là giá trị hệ số khí động áp lực gió nhỏ nhất; $\\beta_{b}$ là vị trí dòng gió tách nhánh; $c_{b}$ là giá trị hệ số khí động áp lực gió nền."
+        "Các ký hiệu trong Bảng F.10: $\\beta_{min}$ là vị trí có giá trị áp lực gió nhỏ nhất; $c_{min}$ là giá trị hệ số khí động áp lực gió nhỏ nhất; $\\beta_{b}$ là vị trí dòng gió tách nhánh; $c_{b}$ là giá trị hệ số khí động áp lực gió nền.",
+        "*Ký hiệu:*",
+        "\\- $\\beta_{min}$ là vị trí có giá trị áp lực gió nhỏ nhất;",
+        "\\- $c_{min}$ là giá trị hệ số khí động áp lực gió nhỏ nhất;",
+        "\\- $\\beta_b$ là vị trí dòng gió tách nhánh;",
+        "\\- $c_b$ là giá trị hệ số khí động áp lực gió nền."
       ],
       "pdf_page_start": 43,
       "pdf_page_end": 43,
       "referenced_by_clauses": [
-        "bang-bang-f-10",
-        "formula-f_3"
+        "muc-f-15-1"
       ]
     },
     {
@@ -456,9 +467,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 43,
-      "pdf_page_end": 46,
+      "pdf_page_end": 43,
       "referenced_by_clauses": [
-        "bang-bang-f-11",
         "muc-f-15-2"
       ]
     },
@@ -482,11 +492,10 @@
       "json_path": "tables/json/bang_f_12.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 45,
+      "pdf_page_end": 45,
       "referenced_by_clauses": [
-        "bang-bang-f-12",
-        "formula-f_6"
+        "muc-f-16-1"
       ]
     },
     {
@@ -512,9 +521,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 46,
-      "pdf_page_end": 48,
+      "pdf_page_end": 46,
       "referenced_by_clauses": [
-        "bang-bang-f-13",
         "muc-f-17-3"
       ]
     },
@@ -536,11 +544,10 @@
       "json_path": "tables/json/bang_f_14.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-f-14",
-        "formula-f_8"
+        "muc-f-17-4"
       ]
     },
     {
@@ -561,15 +568,15 @@
       ],
       "csv_path": "tables/csv/bang_f_15.csv",
       "json_path": "tables/json/bang_f_15.json",
-      "footnotes_count": 1,
+      "footnotes_count": 2,
       "footnotes": [
-        "Các ký hiệu trong Bảng F.15: L, b tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió."
+        "Các ký hiệu trong Bảng F.15: L, b tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió.",
+        "Các ký hiệu trong Bảng F.15:** $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió; $\\lambda = L/b$."
       ],
       "pdf_page_start": 48,
       "pdf_page_end": 48,
       "referenced_by_clauses": [
-        "bang-bang-f-15",
-        "hinh-f_26"
+        "muc-f-17-5"
       ]
     },
     {
@@ -591,10 +598,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 48,
-      "pdf_page_end": 48,
+      "pdf_page_end": 49,
       "referenced_by_clauses": [
-        "bang-bang-f-15",
-        "bang-bang-f-16"
+        "muc-f-17-5"
       ],
       "unit": "Đơn vị tính bằng mét"
     },
@@ -618,12 +624,18 @@
       ],
       "csv_path": "tables/csv/bang_f_2.csv",
       "json_path": "tables/json/bang_f_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 6,
+      "footnotes": [
+        "CHÚ THÍCH 1: Đối với mái có tường chắn mái hoặc mái có cạnh bo tròn, có thể sử dụng nội suy tuyến tính cho các giá trị trung gian của $h_p/h$ và $r/h$.",
+        "CHÚ THÍCH 2: Đối với mái có cạnh vát góc, có thể sử dụng nội suy tuyến tính giữa $\\alpha = 30^\\circ$, $\\alpha = 45^\\circ$ và $\\alpha = 60^\\circ$. Khi $\\alpha > 60^\\circ$, sử dụng nội suy tuyến tính giữa giá trị $\\alpha = 60^\\circ$ và giá trị cho mái bằng có cạnh sắc.",
+        "CHÚ THÍCH 3: Trong vùng I, nơi có các giá trị dương và âm, thì cần xét cả hai giá trị này.",
+        "CHÚ THÍCH 4: Đối với mái có cạnh vát góc, hệ số khí động áp lực ngoài $c_e$ lấy theo Bảng F.5a, vùng F và G, phụ thuộc vào góc dốc của mái có cạnh vát góc.",
+        "CHÚ THÍCH 5: Đối với mái có cạnh bo tròn, hệ số khí động áp lực ngoài $c_e$ được xác định bằng nội suy tuyến tính (dọc theo đường bo tròn) giữa các giá trị cho tường và cho mái.",
+        "CHÚ THÍCH 6: Đối với mái có cạnh vát góc với kích thước nằm ngang nhỏ hơn $e/10$ thì sử dụng giá trị $c_e$ cho mái có cạnh sắc. $e$ được xác định như trên [Hình F.3](#hinh-f_3)."
+      ],
+      "pdf_page_start": 29,
+      "pdf_page_end": 32,
       "referenced_by_clauses": [
-        "bang-bang-f-2",
         "muc-f-2-4",
         "muc-f-8-4"
       ]
@@ -649,11 +661,16 @@
       ],
       "csv_path": "tables/csv/bang_f_3a.csv",
       "json_path": "tables/json/bang_f_3a.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 30,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương khi góc dốc $+ 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không được xét đồng thời giá trị âm và dương trên cùng một mặt.",
+        "CHÚ THÍCH 2: Sử dụng phương pháp nội suy tuyến tính cho các góc dốc trung gian nằm giữa các giá trị cùng dấu. Các giá trị bằng 0,0 dùng để nội suy tuyến tính."
+      ],
+      "pdf_page_start": 31,
       "pdf_page_end": 31,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "muc-f-3-3"
+      ]
     },
     {
       "table_id": "bang_f_3b",
@@ -678,8 +695,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 31,
-      "pdf_page_end": 35,
-      "referenced_by_clauses": []
+      "pdf_page_end": 31,
+      "referenced_by_clauses": [
+        "muc-f-3-3"
+      ]
     },
     {
       "table_id": "bang_f_4",
@@ -701,14 +720,15 @@
       ],
       "csv_path": "tables/csv/bang_f_4.csv",
       "json_path": "tables/json/bang_f_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Sử dụng nội suy tuyến tính cho các giá trị trung gian của tỷ lệ $h/d$."
+      ],
+      "pdf_page_start": 32,
+      "pdf_page_end": 34,
       "referenced_by_clauses": [
-        "bang-bang-f-4",
-        "bang-bang-f-8",
         "muc-f-10-3",
+        "muc-f-11-1",
         "muc-f-4-1-1",
         "muc-f-6-2",
         "muc-f-9-4"
@@ -734,11 +754,17 @@
       ],
       "csv_path": "tables/csv/bang_f_5a.csv",
       "json_path": "tables/json/bang_f_5a.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương khi góc dốc $- 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không được xét đồng thời giá trị âm và dương trên cùng một mặt.",
+        "CHÚ THÍCH 2: Sử dụng nội suy tuyến tính cho các góc dốc nằm trong khoảng giữa các giá trị cùng dấu (không nội suy giữa $\\alpha = + 5^\\circ$ và $\\alpha = - 5^\\circ$ mà dùng số liệu cho mái bằng trong F.2). Các giá trị bằng 0,0 dùng để nội suy tuyến tính.",
+        "CHÚ THÍCH 3: Góc dốc của mặt đón gió luôn ảnh hưởng tới hệ số khí động áp lực."
+      ],
+      "pdf_page_start": 33,
+      "pdf_page_end": 34,
+      "referenced_by_clauses": [
+        "muc-f-4-2-3"
+      ]
     },
     {
       "table_id": "bang_f_5b",
@@ -761,9 +787,11 @@
       "json_path": "tables/json/bang_f_5b.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 34,
+      "pdf_page_end": 34,
+      "referenced_by_clauses": [
+        "muc-f-4-2-3"
+      ]
     },
     {
       "table_id": "bang_f_6",
@@ -789,12 +817,14 @@
       ],
       "csv_path": "tables/csv/bang_f_6.csv",
       "json_path": "tables/json/bang_f_6.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương khi góc dốc $+ 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không được xét đồng thời giá trị âm và dương trên cùng một mặt.",
+        "CHÚ THÍCH 2: Sử dụng phương pháp nội suy tuyến tính cho các góc dốc trung gian nằm giữa các giá trị cùng dấu. Các giá trị bằng 0,0 dùng để nội suy tuyến tính."
+      ],
       "pdf_page_start": 35,
       "pdf_page_end": 37,
       "referenced_by_clauses": [
-        "bang-bang-f-6",
         "muc-f-5-3"
       ]
     },
@@ -820,9 +850,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 50,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
-        "bang-bang-f-7",
         "muc-f-7-2"
       ]
     },
@@ -847,10 +876,9 @@
       "json_path": "tables/json/bang_f_8.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 39,
       "referenced_by_clauses": [
-        "bang-bang-f-8",
         "muc-f-11-1"
       ]
     },
@@ -874,13 +902,16 @@
       ],
       "csv_path": "tables/csv/bang_f_9.csv",
       "json_path": "tables/json/bang_f_9.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Đối với các giá trị âm của $c_{e1}, c_{e2}, c_{e3}, c_{e4}$, hướng áp lực trên các sơ đồ cần được thay thế ngược lại.",
+        "CHÚ THÍCH 2: Đối với mái che lượn sóng, hệ số khí động ma sát $c_f = 0{,}04$.",
+        "CHÚ THÍCH 3: Đối với mái che nằm ngang, phải xét hai phương án chất tải ứng với các sơ đồ III và IV với $\\alpha = 10^\\circ$."
+      ],
+      "pdf_page_start": 40,
+      "pdf_page_end": 42,
       "referenced_by_clauses": [
-        "bang-bang-f-9",
-        "hinh-f_14"
+        "muc-f-12-3"
       ]
     },
     {
@@ -901,14 +932,22 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 1,
+      "footnotes_count": 10,
       "footnotes": [
-        "Các ký hiệu trong Bảng G.1: L là nhịp tính toán của cấu kiện. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
+        "Các ký hiệu trong Bảng G.1: L là nhịp tính toán của cấu kiện. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.",
+        "CHÚ THÍCH 1: Đối với công xôn $L$ được lấy bằng hai lần chiều dài vươn công xôn.",
+        "CHÚ THÍCH 2: Đối với các giá trị trung gian của $L$ trong mục 2a, độ võng giới hạn xác định bằng nội suy tuyến tính có kể đến các yêu cầu trong G.1.7.",
+        "CHÚ THÍCH 3: Trong mục 2a lấy số trong ngoặc đơn khi chiều cao phòng đến nhỏ hơn hoặc bằng 6 m.",
+        "CHÚ THÍCH 4: Cách tính độ võng theo mục 2b được nêu trong G.1.8.",
+        "CHÚ THÍCH 5: Khi khống chế độ võng giới hạn theo yêu cầu thẩm mỹ - tâm lý thì cho phép chiều dài nhịp $L$ lấy bằng khoảng cách giữa mặt trong của các tường chịu lực (hoặc các cột).",
+        "CHÚ THÍCH 6: Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo lấy theo Bảng B.1, Phụ lục B.",
+        "*Ký hiệu:*",
+        "\\- $L$ là nhịp tính toán của cấu kiện.",
+        "\\- $a$ là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
       ],
       "pdf_page_start": 50,
-      "pdf_page_end": 52,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
-        "bang-bang-g-1",
         "muc-g-1-7",
         "muc-g-1-8",
         "muc-g-2-2-1",
@@ -926,21 +965,28 @@
       "rows_count": 2,
       "columns_count": 5,
       "headers": [
-        "Các khu vực (theo Bảng 4)",
-        "p (kN/m2)",
-        "p1 (kN/m2)",
-        "n (Hz)",
+        "Các khu vực (theo Bảng<sup>4)</sup>",
+        "p, kN/m<sup>2</sup>",
+        "p<sub>1</sub><sub>,</sub> kN/m<sup>2</sup>",
+        "n, Hz",
         "b"
       ],
       "csv_path": "tables/csv/bang_g_2.csv",
       "json_path": "tables/json/bang_g_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 7,
+      "footnotes": [
+        "Các ký hiệu trong bảng:",
+        "&nbsp;&nbsp;&nbsp;&nbsp;\\- $Q$ là trọng lượng của một người, lấy bằng $0{,}8\\text{ kN}$.",
+        "&nbsp;&nbsp;&nbsp;&nbsp;\\- $\\alpha$ là hệ số, lấy bằng:",
+        "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ $1{,}0$ – đối với cấu kiện tính theo sơ đồ dầm;",
+        "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ $0{,}6$ – đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê ba hoặc bốn cạnh).",
+        "&nbsp;&nbsp;&nbsp;&nbsp;\\- $a$ là bước dầm, xà; chiều rộng bản sàn (tấm), tính bằng mét (m).",
+        "&nbsp;&nbsp;&nbsp;&nbsp;\\- $L$ là nhịp tính toán của cấu kiện kết cấu, tính bằng mét (m)."
+      ],
       "pdf_page_start": 52,
-      "pdf_page_end": 52,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
-        "bang-bang-g-2",
-        "formula-g_1"
+        "muc-g-2-2"
       ]
     },
     {
@@ -961,15 +1007,17 @@
       ],
       "csv_path": "tables/csv/bang_g_3.csv",
       "json_path": "tables/json/bang_g_3.json",
-      "footnotes_count": 2,
+      "footnotes_count": 5,
       "footnotes": [
         "Ký hiệu: h là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng); L là nhịp tính toán của cấu kiện (dầm).",
-        "CHÚ THÍCH: Nhóm chế độ làm việc của cầu trục lấy theo Bảng B.1, Phụ lục B."
+        "CHÚ THÍCH: Nhóm chế độ làm việc của cầu trục lấy theo Bảng B.1, Phụ lục B.",
+        "*Ký hiệu:*",
+        "\\- $h$ là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng);",
+        "\\- $L$ là nhịp tính toán của cấu kiện (dầm)."
       ],
       "pdf_page_start": 52,
-      "pdf_page_end": 53,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
-        "bang-bang-g-3",
         "muc-g-2-3",
         "muc-g-2-5-4"
       ]
@@ -992,14 +1040,20 @@
       ],
       "csv_path": "tables/csv/bang_g_4.csv",
       "json_path": "tables/json/bang_g_4.json",
-      "footnotes_count": 1,
+      "footnotes_count": 8,
       "footnotes": [
-        "Các ký hiệu trong Bảng G.4: L là nhịp tính toán của cấu kiện kết cấu. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào."
+        "Các ký hiệu trong Bảng G.4: L là nhịp tính toán của cấu kiện kết cấu. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.",
+        "*Ký hiệu:*",
+        "\\- $L$ là nhịp tính toán của cấu kiện kết cấu.",
+        "\\- $a$ là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.",
+        "*Chú thích:*",
+        "1) Đối với công xôn $L$ được lấy bằng hai lần chiều dài vươn công xôn.",
+        "2) Cách tính độ võng theo mục 2b được nêu trong G.1.8.",
+        "3) Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo lấy theo Phụ lục B."
       ],
       "pdf_page_start": 53,
-      "pdf_page_end": 54,
+      "pdf_page_end": 55,
       "referenced_by_clauses": [
-        "bang-bang-g-4",
         "muc-g-2-5-1-1",
         "muc-g-2-5-4"
       ]
@@ -1021,17 +1075,22 @@
       ],
       "csv_path": "tables/csv/bang_g_5.csv",
       "json_path": "tables/json/bang_g_5.json",
-      "footnotes_count": 4,
+      "footnotes_count": 10,
       "footnotes": [
-        "Ký hiệu: h là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái; hs là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới cùng — bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn tầng; đối với các tầng còn lại — bằng khoảng cách giữa các trục của các xà liền kề.",
         "CHÚ THÍCH 1: Đối với tầng trên cùng của nhà nhiều tầng được thiết kế có sử dụng các cấu kiện của mái nhà một tầng thì các chuyển vị ngang giới hạn được lấy như đối với nhà một tầng. Khi đó chiều cao tầng trên cùng hs được tính từ trục của dầm đỡ sàn tầng đến mặt dưới của kết cấu vì kèo.",
         "CHÚ THÍCH 2: Các liên kết sau được xếp vào loại mềm: liên kết giữa tường hoặc tường ngăn với khung mà không ngăn cản dịch chuyển của khung (không truyền vào tường và tường ngăn nội lực có thể gây hư hỏng các cấu kiện cấu tạo); các liên kết được xếp vào loại cứng: liên kết ngăn cản các dịch chuyển tương hỗ của khung, tường hoặc tường ngăn.",
-        "CHÚ THÍCH 3: Đối với nhà một tầng có tường treo (cũng như khi không có tấm mái cứng) và đối với khung độc lập nhiều tầng đỡ thiết bị trong nhà công nghiệp, chuyển vị ngang giới hạn cho phép tăng lên 30 % (nhưng lấy không lớn hơn hs/150), trong phạm vi mỗi tầng."
+        "CHÚ THÍCH 3: Đối với nhà một tầng có tường treo (cũng như khi không có tấm mái cứng) và đối với khung độc lập nhiều tầng đỡ thiết bị trong nhà công nghiệp, chuyển vị ngang giới hạn cho phép tăng lên 30 % (nhưng lấy không lớn hơn hs/150), trong phạm vi mỗi tầng.",
+        "Ký hiệu: h là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái; hs là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới cùng — bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn tầng; đối với các tầng còn lại — bằng khoảng cách giữa các trục của các xà liền kề.",
+        "**Ký hiệu:**",
+        "\\- $h$ là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái.",
+        "\\- $h_s$ là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới cùng — bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn tầng; đối với các tầng còn lại — bằng khoảng cách giữa các trục của các xà liền kề.",
+        "1) Đối với tầng trên cùng của nhà nhiều tầng được thiết kế có sử dụng các cấu kiện của mái nhà một tầng thì các chuyển vị ngang giới hạn được lấy như đối với nhà một tầng. Khi đó chiều cao tầng trên cùng $h_s$ được tính từ trục của dầm đỡ sàn tầng đến mặt dưới của kết cấu vì kèo.",
+        "2) Các liên kết sau được xếp vào loại mềm: liên kết giữa tường hoặc tường ngăn với khung mà không ngăn cản dịch chuyển của khung (không truyền vào tường và tường ngăn nội lực có thể gây hư hỏng các cấu kiện cấu tạo); các liên kết được xếp vào loại cứng: liên kết ngăn cản các dịch chuyển tương hỗ của khung, tường hoặc tường ngăn.",
+        "3) Đối với nhà một tầng có tường treo (cũng như khi không có tấm mái cứng) và đối với khung độc lập nhiều tầng đỡ thiết bị trong nhà công nghiệp, chuyển vị ngang giới hạn cho phép tăng lên 30 % (nhưng lấy không lớn hơn $h_s/150$), trong phạm vi mỗi tầng."
       ],
       "pdf_page_start": 54,
-      "pdf_page_end": 56,
+      "pdf_page_end": 55,
       "referenced_by_clauses": [
-        "bang-bang-g-5",
         "muc-g-2-5-3-1",
         "muc-g-2-5-3-2",
         "muc-g-2-5-4"
@@ -1059,7 +1118,6 @@
       "pdf_page_start": 56,
       "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-h-1",
         "muc-h-3"
       ]
     }

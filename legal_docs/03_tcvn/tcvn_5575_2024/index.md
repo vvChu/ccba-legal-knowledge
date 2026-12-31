@@ -12,31 +12,31 @@
 
 - [Toàn văn Quy phạm](./tcvn_5575_2024.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `933` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `933` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `581` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `581` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `107` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `12` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  PHẠM VI ÁP DỤNG](./tcvn_5575_2024.md#muc-1) `[L67–L74]`
-- [2  TÀI LIỆU VIỆN DẪN](./tcvn_5575_2024.md#muc-2) `[L76–L137]` *(tr. 1)*
-- [3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU](./tcvn_5575_2024.md#muc-3) `[L139–L140]` *(tr. 1)*
-- [3.1  Thuật ngữ và định nghĩa](./tcvn_5575_2024.md#muc-3-1) `[L142–L287]` *(tr. 1)*
-- [3.2  Ký hiệu](./tcvn_5575_2024.md#muc-3-2) `[L289–L290]`
+- [1  PHẠM VI ÁP DỤNG](./tcvn_5575_2024.md#muc-1) `[L67–L74]` *(tr. 4)*
+- [2  TÀI LIỆU VIỆN DẪN](./tcvn_5575_2024.md#muc-2) `[L76–L137]` *(tr. 4)*
+- [3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU](./tcvn_5575_2024.md#muc-3) `[L139–L140]` *(tr. 4)*
+- [3.1  Thuật ngữ và định nghĩa](./tcvn_5575_2024.md#muc-3-1) `[L142–L287]` *(tr. 4)*
+- [3.2  Ký hiệu](./tcvn_5575_2024.md#muc-3-2) `[L289–L290]` *(tr. 7)*
 - [3.2.1  Các đặc trưng hình học](./tcvn_5575_2024.md#muc-3-2-1) `[L292–L352]` *(tr. 7)*
 - [3.2.2  Các đặc trưng vật liệu](./tcvn_5575_2024.md#muc-3-2-2) `[L354–L384]` *(tr. 8)*
 - [3.2.3  Các đặc trưng về lực, mô men, ứng suất](./tcvn_5575_2024.md#muc-3-2-3) `[L386–L407]` *(tr. 9)*
-- [3.2.4  Các thông số](./tcvn_5575_2024.md#muc-3-2-4) `[L409–L451]`
-- [4  YÊU CẦU CHUNG](./tcvn_5575_2024.md#muc-4) `[L453–L454]`
+- [3.2.4  Các thông số](./tcvn_5575_2024.md#muc-3-2-4) `[L409–L451]` *(tr. 9)*
+- [4  YÊU CẦU CHUNG](./tcvn_5575_2024.md#muc-4) `[L453–L454]` *(tr. 10)*
 - [4.1  Yêu cầu cơ bản đối với kết cấu](./tcvn_5575_2024.md#muc-4-1) `[L456–L457]` *(tr. 10)*
 - [4.1.1  Khi thiết kế kết cấu thép cần:](./tcvn_5575_2024.md#muc-4-1-1) `[L459–L476]` *(tr. 10)*
 - [4.1.2  Kết cấu thép của các công trình hở (được khai thác sử dụng trong môi trường không khí, nghĩa là kh…](./tcvn_5575_2024.md#muc-4-1-2) `[L478–L481]` *(tr. 10)*
-- [4.1.3  Bản vẽ thi công kết cấu phải phù hợp với yêu cầu về chế tạo, chất lượng theo TCVN 12002 : 2020 và…](./tcvn_5575_2024.md#muc-4-1-3) `[L483–L502]` *(tr. 11)*
-- [4.2  Yêu cầu cơ bản đối với tính toán](./tcvn_5575_2024.md#muc-4-2) `[L504–L505]` *(tr. 11)*
-- [4.2.1  Kết cấu thép và việc tính toán theo các trạng thái giới hạn phải thỏa mãn các yêu cầu về độ tin cậ…](./tcvn_5575_2024.md#muc-4-2-1) `[L507–L512]` *(tr. 11)*
-- *(… và 587 điều/mục khác trong `clauses.json`)*
+- [4.1.3  Bản vẽ thi công kết cấu phải phù hợp với yêu cầu về chế tạo, chất lượng theo TCVN 12002 : 2020 và…](./tcvn_5575_2024.md#muc-4-1-3) `[L483–L502]` *(tr. 10)*
+- [4.2  Yêu cầu cơ bản đối với tính toán](./tcvn_5575_2024.md#muc-4-2) `[L504–L505]` *(tr. 10)*
+- [4.2.1  Kết cấu thép và việc tính toán theo các trạng thái giới hạn phải thỏa mãn các yêu cầu về độ tin cậ…](./tcvn_5575_2024.md#muc-4-2-1) `[L507–L512]` *(tr. 10)*
+- *(… và 403 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`107` bảng)
 

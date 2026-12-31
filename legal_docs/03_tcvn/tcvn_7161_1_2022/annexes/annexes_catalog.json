@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_7161_1_2022",
+  "total_annexes": 9,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din",
+      "code": "Phụ lục 1",
+      "title": "PHỤ LỤC — này qui định các yêu cầu tối thiểu để xác định nồng độ dập tắt ngọn lửa của khí chữa cháy trong không khí đối với các chất lỏng và khí cháy khi sử dụng thiết bị chén nung.",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
+      "sha256": "c7b47601ac2cd3c3f12b5e8ff7ffd27f40ca43148f46baa884e90c86ebf60cd6",
+      "clauses_count": 43,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_a_ho_so",
+      "code": "PHỤ LỤC A",
+      "title": "Hồ sơ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_ho_so.md",
+      "sha256": "e2fc0b032d8f2c22fa2d90730e1a0d072d59c27eb7d029025e646f1e9e3d124f",
+      "clauses_count": 6,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_xac_dinh_nong_do_dap_tat_ngon_lua_cua_khi_chu",
+      "code": "PHỤ LỤC B",
+      "title": "Xác định nồng độ dập tắt ngọn lửa của khí chữa cháy bằng phương pháp chén nung",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_xac_dinh_nong_do_dap_tat_ngon_lua_cua_khi_chu.md",
+      "sha256": "27b00ddad5f0944c871ca0c964802a9430d272057e9ce01085b4907099c2a71f",
+      "clauses_count": 2,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich",
+      "code": "PHỤ LỤC C",
+      "title": "Qui trình thử khả năng dập tắt cháy/ diện tích bảo vệ của hệ thống thiết kế và hệ thống chế tạo sẵn",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
+      "sha256": "5f72ccf403b6c60c476e3f35707060ba0121efc034c312f0e42049ef70622119",
+      "clauses_count": 102,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "muc-6-3-6-1",
+        "muc-7-5-1-2",
+        "muc-7-5-1-3",
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_phuong_phap_danh_gia_nong_do_tro_cua_khi_chua",
+      "code": "PHỤ LỤC D",
+      "title": "Phương pháp đánh giá nồng độ trơ của khí chữa cháy",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_d_phuong_phap_danh_gia_nong_do_tro_cua_khi_chua.md",
+      "sha256": "9f109176a69ccd5aa53dcba8348bd1fed6e9c6109ac1df435e71331bfc8e018c",
+      "clauses_count": 2,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "muc-7-5-2",
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_thu_quat_o_cua_de_xac_dinh_thoi_gian_duy_tri",
+      "code": "PHỤ LỤC E",
+      "title": "Thử quạt ở cửa để xác định thời gian duy trì nhỏ nhất",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_thu_quat_o_cua_de_xac_dinh_thoi_gian_duy_tri.md",
+      "sha256": "3b0c223e67c6a0af3bc609bdf0a328773f7b5a6fb705f884e8a8c60646811a13",
+      "clauses_count": 2,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_f_kiem_tra_tinh_nang_cua_he_thong_chua_chay",
+      "code": "PHỤ LỤC F",
+      "title": "Kiểm tra tính năng của hệ thống chữa cháy",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_f_kiem_tra_tinh_nang_cua_he_thong_chua_chay.md",
+      "sha256": "0431d5267a6cb8c61a80ab8f6b660daf85ec6889ad369992c692daa79704582e",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_huong_dan_an_toan_cho_cac_nhan_vien_tiep_xuc",
+      "code": "PHỤ LỤC G",
+      "title": "Hướng dẫn an toàn cho các nhân viên tiếp xúc với các khí chữa cháy",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_g_huong_dan_an_toan_cho_cac_nhan_vien_tiep_xuc.md",
+      "sha256": "4c97c83f4e2a1424a9d151ede6da81afe3eb8f23a63312a1731dd5a5e143f823",
+      "clauses_count": 2,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_phuong_phap_tinh_luu_luong_kiem_tra_viec_tinh",
+      "code": "PHỤ LỤC H",
+      "title": "Phương pháp tính lưu lượng, kiểm tra việc tính lưu lượng và thử nghiệm cho phê duyệt",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_h_phuong_phap_tinh_luu_luong_kiem_tra_viec_tinh.md",
+      "sha256": "36f0ba618bdb7a595dbd91d0f0c755a2c43ba704acf1dc5a474a0709a1253b43",
+      "clauses_count": 2,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

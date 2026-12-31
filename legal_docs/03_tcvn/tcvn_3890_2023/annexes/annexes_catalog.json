@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_3890_2023",
+  "total_annexes": 8,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_quy_dinh_ve_trang_bi_he_thong_bao_chay_tu_don",
+      "code": "Phụ lục A",
+      "title": "PHỤ LỤC A  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ HỆ THỐNG BÁO CHÁY TỰ ĐỘNG, THIẾT BỊ BÁO CHÁY CỤC BỘ VÀ HỆ THỐNG CHỮA CHÁY TỰ ĐỘNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_quy_dinh_ve_trang_bi_he_thong_bao_chay_tu_don.md",
+      "sha256": "df8d81f1e3a611d9a061bac20afff28a4a5f31796d90cad6182b387d9b0356a1",
+      "clauses_count": 1,
+      "pdf_page_start": 12,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_quy_dinh_ve_trang_bi_he_thong_hong_nuoc_chua",
+      "code": "Phụ lục B",
+      "title": "PHỤ LỤC B  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ HỆ THỐNG HỌNG NƯỚC CHỮA CHÁY TRONG NHÀ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_quy_dinh_ve_trang_bi_he_thong_hong_nuoc_chua.md",
+      "sha256": "835bc7a6d70b6ad0853c49f723aeaac90ce37e819433403068718a61c6a348e7",
+      "clauses_count": 1,
+      "pdf_page_start": 18,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_quy_dinh_ve_trang_bi_he_thong_cap_nuoc_chua_c",
+      "code": "Phụ lục C",
+      "title": "PHỤ LỤC C  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ HỆ THỐNG CẤP NƯỚC CHỮA CHÁY NGOÀI NHÀ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_c_quy_dinh_ve_trang_bi_he_thong_cap_nuoc_chua_c.md",
+      "sha256": "fadd2b6bbf8acdf7d2ce9c4e01aa2249413df7accfddc81a86063f1f8cae7df3",
+      "clauses_count": 1,
+      "pdf_page_start": 19,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "muc-5-4-2-1",
+        "phu-luc-c",
+        "phu-luc-h-muc-5"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_quy_dinh_ve_trang_bi_phuong_tien_chua_chay_co",
+      "code": "Phụ lục D",
+      "title": "PHỤ LỤC D  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ PHƯƠNG TIỆN CHỮA CHÁY CƠ GIỚI",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_d_quy_dinh_ve_trang_bi_phuong_tien_chua_chay_co.md",
+      "sha256": "c969a140be2ce03c267f4d03c77b9567a2e1e2a5b6c1bd51a9fe740d0f8d18ed",
+      "clauses_count": 1,
+      "pdf_page_start": 20,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "muc-5-5-1",
+        "phu-luc-d",
+        "phu-luc-h-muc-5"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_quy_dinh_ve_trang_bi_dung_cu_pha_do_tho_so",
+      "code": "Phụ lục E",
+      "title": "PHỤ LỤC E  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ DỤNG CỤ PHÁ DỠ THÔ SƠ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_quy_dinh_ve_trang_bi_dung_cu_pha_do_tho_so.md",
+      "sha256": "b39873483d5fd66d90958c9d95767d728a78af8803075548f4b3d1a562743a88",
+      "clauses_count": 1,
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_f_quy_dinh_ve_trang_bi_mat_na_loc_doc_va_mat_na",
+      "code": "Phụ lục F",
+      "title": "PHỤ LỤC F  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ MẶT NẠ LỌC ĐỘC VÀ MẶT NẠ PHÒNG ĐỘC CÁCH LY",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_f_quy_dinh_ve_trang_bi_mat_na_loc_doc_va_mat_na.md",
+      "sha256": "c164d8d248cc191fd42dedfc2d1694145cbf3806e55ecab036faecbc80df934f",
+      "clauses_count": 1,
+      "pdf_page_start": 22,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_quy_dinh_ve_trang_bi_he_thong_loa_thong_bao_v",
+      "code": "Phụ lục G",
+      "title": "PHỤ LỤC G  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ HỆ THỐNG LOA THÔNG BÁO VÀ HƯỚNG DẪN THOÁT NẠN",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_g_quy_dinh_ve_trang_bi_he_thong_loa_thong_bao_v.md",
+      "sha256": "063ad87fd8037a5e00edf3757ce36d062bd64fb54082e828b3d3b8af6b36013e",
+      "clauses_count": 1,
+      "pdf_page_start": 23,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_quy_dinh_ve_trang_bi_phuong_tien_dung_cu_chua",
+      "code": "Phụ lục H",
+      "title": "PHỤ LỤC H  (Quy định)  QUY ĐỊNH VỀ TRANG BỊ PHƯƠNG TIỆN, DỤNG CỤ CHỮA CHÁY BAN ĐẦU",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_h_quy_dinh_ve_trang_bi_phuong_tien_dung_cu_chua.md",
+      "sha256": "83c9b1ab6ca0ce3ab92463532031ad00939ac9917cae3e84b4ffb4a45f8ae6b7",
+      "clauses_count": 6,
+      "pdf_page_start": 23,
+      "pdf_page_end": 25,
+      "referenced_by_clauses": []
+    }
+  ]
+}

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_7",
   "table_number": "B.7",
-  "table_title": "Bảng B.7 - Tính chất cơ học của thép tấm mỏng cán nóng chất lượng kết cấu có giới hạn chảy cao theo TCVN 6523:2018 (ISO 4996:2014)",
+  "part_id": null,
+  "title": "Bảng B.7 - Tính chất cơ học của thép tấm mỏng cán nóng chất lượng kết cấu có giới hạn chảy cao theo TCVN 6523:2018 (ISO 4996:2014)",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 5,
   "headers": [
     "Mác",
     "Giới hạn chảy nhỏ nhất, MPa",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Mác": "HS355",
       "Giới hạn chảy nhỏ nhất, MPa": "355",
       "Giới hạn bền kéo, MPa": "430",
@@ -20,7 +25,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 6": "22"
     },
     {
-      "_row_id": 2,
       "Mác": "HS390",
       "Giới hạn chảy nhỏ nhất, MPa": "390",
       "Giới hạn bền kéo, MPa": "460",
@@ -28,7 +32,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 6": "20"
     },
     {
-      "_row_id": 3,
       "Mác": "HS420",
       "Giới hạn chảy nhỏ nhất, MPa": "420",
       "Giới hạn bền kéo, MPa": "490",
@@ -36,7 +39,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 6": "19"
     },
     {
-      "_row_id": 4,
       "Mác": "HS460",
       "Giới hạn chảy nhỏ nhất, MPa": "460",
       "Giới hạn bền kéo, MPa": "530",
@@ -44,7 +46,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 6": "17"
     },
     {
-      "_row_id": 5,
       "Mác": "HS490",
       "Giới hạn chảy nhỏ nhất, MPa": "490",
       "Giới hạn bền kéo, MPa": "590",
@@ -52,7 +53,7 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — ≥ 3; ≤ 6": "15"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem TCVN 6523:2018 (ISO 4996:2014)."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Để có thêm thông tin đầy đủ, xem TCVN 6523:2018 (ISO 4996:2014)."
+  ]
 }

@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9381_2012",
+  "total_annexes": 4,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_trinh_tu_va_noi_dung_khao_sat_ky_thuat_nha",
+      "code": "PHỤ LỤC A",
+      "title": "Trình tự và nội dung khảo sát kỹ thuật nhà",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_trinh_tu_va_noi_dung_khao_sat_ky_thuat_nha.md",
+      "sha256": "f57f996b153bbb0f24250372a7aa628a9f7987ecb1f4791f0f37ddb462e357fa",
+      "clauses_count": 20,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep",
+      "code": "PHỤ LỤC B",
+      "title": "Vết nứt trong kết cấu bê tông cốt thép",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md",
+      "sha256": "de51c2dd37007fe0ebf30e515367ce4b3b03a0cfac11b04b27544201bc5b8647",
+      "clauses_count": 20,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_vet_nut_trong_ket_cau_xay_gach",
+      "code": "PHỤ LỤC C",
+      "title": "Vết nứt trong két cấu xây gạch",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_vet_nut_trong_ket_cau_xay_gach.md",
+      "sha256": "d4f9a2c3c9ad96aba5e68aa243bcb154dbc829fe228b17ff0dccbd027cfa2a0f",
+      "clauses_count": 12,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_vi_du_tinh_toan",
+      "code": "PHỤ LỤC D",
+      "title": "Ví dụ tính toán",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_vi_du_tinh_toan.md",
+      "sha256": "a18e7b33fcd6e1c1c7c71380e374c090f41f80bf15893c6b0f00a337a1b6b8f4",
+      "clauses_count": 24,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "phu-luc-d"
+      ]
+    }
+  ]
+}

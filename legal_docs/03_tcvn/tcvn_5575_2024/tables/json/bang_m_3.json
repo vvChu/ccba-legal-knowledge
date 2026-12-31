@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_m_3",
   "table_number": "M.3",
-  "table_title": "Bảng M.3 - Tính chất cơ học của thép cán tấm, cán dải rộng đa năng và phôi làm định hình uốn theo GOST 27772-2021",
+  "part_id": null,
+  "title": "Bảng M.3 - Tính chất cơ học của thép cán tấm, cán dải rộng đa năng và phôi làm định hình uốn theo GOST 27772-2021",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 43,
+  "columns_count": 5,
   "headers": [
     "Ký hiệu",
     "Chiều dày tiết diện, mm — nhỏ nhất",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ký hiệu": "1",
       "Chiều dày tiết diện, mm — nhỏ nhất": "2",
       "Giới hạn chảy, MPa — nhỏ nhất": "3",
@@ -20,7 +25,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "5"
     },
     {
-      "_row_id": 2,
       "Ký hiệu": "C235",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2; ≤ 2,9",
       "Giới hạn chảy, MPa — nhỏ nhất": "235",
@@ -28,7 +32,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "-"
     },
     {
-      "_row_id": 3,
       "Ký hiệu": "C235",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 3; ≤ 4",
       "Giới hạn chảy, MPa — nhỏ nhất": "235",
@@ -36,7 +39,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "-"
     },
     {
-      "_row_id": 4,
       "Ký hiệu": "C245",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2; ≤ 2,9",
       "Giới hạn chảy, MPa — nhỏ nhất": "245",
@@ -44,7 +46,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "-"
     },
     {
-      "_row_id": 5,
       "Ký hiệu": "C245",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 3; ≤ 4",
       "Giới hạn chảy, MPa — nhỏ nhất": "245",
@@ -52,7 +53,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "26"
     },
     {
-      "_row_id": 6,
       "Ký hiệu": "C245",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 4; ≤ 10",
       "Giới hạn chảy, MPa — nhỏ nhất": "235",
@@ -60,7 +60,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "25"
     },
     {
-      "_row_id": 7,
       "Ký hiệu": "C245",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 10; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "235",
@@ -68,7 +67,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "25"
     },
     {
-      "_row_id": 8,
       "Ký hiệu": "C255",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2; ≤ 3,9",
       "Giới hạn chảy, MPa — nhỏ nhất": "255",
@@ -76,7 +74,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "-"
     },
     {
-      "_row_id": 9,
       "Ký hiệu": "C255",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 4; ≤ 10",
       "Giới hạn chảy, MPa — nhỏ nhất": "245",
@@ -84,7 +81,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "25"
     },
     {
-      "_row_id": 10,
       "Ký hiệu": "C255",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 10; ≤ 20",
       "Giới hạn chảy, MPa — nhỏ nhất": "245",
@@ -92,7 +88,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "25"
     },
     {
-      "_row_id": 11,
       "Ký hiệu": "C255",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 20; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "235",
@@ -100,7 +95,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "25"
     },
     {
-      "_row_id": 12,
       "Ký hiệu": "C345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 2; ≤ 3,9",
       "Giới hạn chảy, MPa — nhỏ nhất": "345",
@@ -108,7 +102,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "-"
     },
     {
-      "_row_id": 13,
       "Ký hiệu": "C345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 4; ≤ 10",
       "Giới hạn chảy, MPa — nhỏ nhất": "345",
@@ -116,7 +109,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 14,
       "Ký hiệu": "C345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 10; ≤ 20",
       "Giới hạn chảy, MPa — nhỏ nhất": "325",
@@ -124,7 +116,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 15,
       "Ký hiệu": "C345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 20; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "305",
@@ -132,7 +123,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 16,
       "Ký hiệu": "C345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 60",
       "Giới hạn chảy, MPa — nhỏ nhất": "285",
@@ -140,7 +130,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 17,
       "Ký hiệu": "C345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 60; ≤ 80",
       "Giới hạn chảy, MPa — nhỏ nhất": "275",
@@ -148,7 +137,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 18,
       "Ký hiệu": "C345",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 80; ≤ 160",
       "Giới hạn chảy, MPa — nhỏ nhất": "265",
@@ -156,7 +144,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 19,
       "Ký hiệu": "C345K",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 4; ≤ 10",
       "Giới hạn chảy, MPa — nhỏ nhất": "345",
@@ -164,7 +151,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 20,
       "Ký hiệu": "C355",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 4; ≤ 16",
       "Giới hạn chảy, MPa — nhỏ nhất": "355",
@@ -172,7 +158,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 21,
       "Ký hiệu": "C355",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "345",
@@ -180,7 +165,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 22,
       "Ký hiệu": "C355",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 60",
       "Giới hạn chảy, MPa — nhỏ nhất": "335",
@@ -188,7 +172,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 23,
       "Ký hiệu": "C355",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 60; ≤ 80",
       "Giới hạn chảy, MPa — nhỏ nhất": "325",
@@ -196,7 +179,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 24,
       "Ký hiệu": "C355",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 80; ≤ 100",
       "Giới hạn chảy, MPa — nhỏ nhất": "315",
@@ -204,7 +186,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 25,
       "Ký hiệu": "C355",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 100; ≤ 160",
       "Giới hạn chảy, MPa — nhỏ nhất": "295",
@@ -212,31 +193,27 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 26,
-      "Ký hiệu": "C355-1; \nC355-K",
+      "Ký hiệu": "C355-1; <br>C355-K",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 8; ≤ 16",
       "Giới hạn chảy, MPa — nhỏ nhất": "345",
       "Giới hạn bền kéo, MPa — nhỏ nhất": "470",
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 27,
-      "Ký hiệu": "C355-1; \nC355-K",
+      "Ký hiệu": "C355-1; <br>C355-K",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "345",
       "Giới hạn bền kéo, MPa — nhỏ nhất": "470",
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 28,
-      "Ký hiệu": "C355-1; \nC355-K",
+      "Ký hiệu": "C355-1; <br>C355-K",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 50",
       "Giới hạn chảy, MPa — nhỏ nhất": "335",
       "Giới hạn bền kéo, MPa — nhỏ nhất": "470",
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 29,
       "Ký hiệu": "C355П",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 8; ≤ 16",
       "Giới hạn chảy, MPa — nhỏ nhất": "355",
@@ -244,7 +221,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 30,
       "Ký hiệu": "C355П",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 16; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "345",
@@ -252,7 +228,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "21"
     },
     {
-      "_row_id": 31,
       "Ký hiệu": "C390-1",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 8; ≤ 50",
       "Giới hạn chảy, MPa — nhỏ nhất": "390",
@@ -260,7 +235,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 32,
       "Ký hiệu": "C390",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 8; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "390",
@@ -268,7 +242,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 33,
       "Ký hiệu": "C390",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 40; ≤ 60",
       "Giới hạn chảy, MPa — nhỏ nhất": "385",
@@ -276,7 +249,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 34,
       "Ký hiệu": "C390",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 60; ≤ 80",
       "Giới hạn chảy, MPa — nhỏ nhất": "375",
@@ -284,7 +256,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 35,
       "Ký hiệu": "C390",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 80; ≤ 100",
       "Giới hạn chảy, MPa — nhỏ nhất": "365",
@@ -292,7 +263,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 36,
       "Ký hiệu": "C390",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 100; ≤ 160",
       "Giới hạn chảy, MPa — nhỏ nhất": "360",
@@ -300,7 +270,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 37,
       "Ký hiệu": "C440",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 8; ≤ 40",
       "Giới hạn chảy, MPa — nhỏ nhất": "440",
@@ -308,7 +277,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 38,
       "Ký hiệu": "C440",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 8; ≤ 60",
       "Giới hạn chảy, MPa — nhỏ nhất": "430",
@@ -316,7 +284,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 39,
       "Ký hiệu": "C440",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 60; ≤ 80",
       "Giới hạn chảy, MPa — nhỏ nhất": "420",
@@ -324,7 +291,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 40,
       "Ký hiệu": "C440",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 8; ≤ 100",
       "Giới hạn chảy, MPa — nhỏ nhất": "410",
@@ -332,7 +298,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 41,
       "Ký hiệu": "C440",
       "Chiều dày tiết diện, mm — nhỏ nhất": "> 100; ≤ 120",
       "Giới hạn chảy, MPa — nhỏ nhất": "400",
@@ -340,7 +305,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "20"
     },
     {
-      "_row_id": 42,
       "Ký hiệu": "C550",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 8; ≤ 50",
       "Giới hạn chảy, MPa — nhỏ nhất": "540",
@@ -348,7 +312,6 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "17"
     },
     {
-      "_row_id": 43,
       "Ký hiệu": "C590",
       "Chiều dày tiết diện, mm — nhỏ nhất": "≥ 8; ≤ 50",
       "Giới hạn chảy, MPa — nhỏ nhất": "590",
@@ -356,12 +319,8 @@
       "Độ giãn dài tương đối, % — nhỏ nhất": "15"
     }
   ],
-  "footnotes": {
-    "fn_1": "CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.",
-    "fn_2": "CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.",
-    "fn_3": "CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.",
-    "fn_4": "CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.",
-    "fn_5": "CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021.",
-    "fn_6": "**CHÚ THÍCH:** Dấu “-” biểu thị “không quy định và không kiểm soát”."
-  }
+  "footnotes": [
+    "CHÚ THÍCH 1: Dấu “-” biểu thị “không quy định và không kiểm soát”.",
+    "CHÚ THÍCH 2: Để có thêm thông tin đầy đủ, xem trong GOST 27772-2021."
+  ]
 }

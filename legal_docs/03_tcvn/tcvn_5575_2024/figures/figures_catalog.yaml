@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_5575_2024
 standard: TCVN 5575 2024
 total_figures: 48
+total_supporting_media: 175
 figures:
 - figure_id: FIG_1
   slug: '1'
@@ -17,6 +19,9 @@ figures:
   source_rids:
   - rId18
   - rId19
+  role: standalone_figure
+  pdf_page_start: 10
+  pdf_page_end: 10
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -29,6 +34,9 @@ figures:
   - word/media/image26.png
   source_rids:
   - rId29
+  role: standalone_figure
+  pdf_page_start: 18
+  pdf_page_end: 18
 - figure_id: FIG_3
   slug: '3'
   tag: '3'
@@ -41,6 +49,9 @@ figures:
   - word/media/image27.png
   source_rids:
   - rId30
+  role: standalone_figure
+  pdf_page_start: 18
+  pdf_page_end: 18
 - figure_id: FIG_4
   slug: '4'
   tag: '4'
@@ -57,6 +68,9 @@ figures:
   - rId43
   - rId44
   - rId45
+  role: standalone_figure
+  pdf_page_start: 20
+  pdf_page_end: 20
 - figure_id: FIG_5
   slug: '5'
   tag: '5'
@@ -75,6 +89,9 @@ figures:
   - rId70
   - rId71
   - rId72
+  role: standalone_figure
+  pdf_page_start: 21
+  pdf_page_end: 21
 - figure_id: FIG_6
   slug: '6'
   tag: '6'
@@ -87,6 +104,9 @@ figures:
   - word/media/image70.png
   source_rids:
   - rId73
+  role: standalone_figure
+  pdf_page_start: 22
+  pdf_page_end: 22
 - figure_id: FIG_7
   slug: '7'
   tag: '7'
@@ -103,6 +123,9 @@ figures:
   - rId84
   - rId85
   - rId86
+  role: standalone_figure
+  pdf_page_start: 24
+  pdf_page_end: 24
 - figure_id: FIG_8
   slug: '8'
   tag: '8'
@@ -119,6 +142,9 @@ figures:
   - rId149
   - rId150
   - rId151
+  role: standalone_figure
+  pdf_page_start: 28
+  pdf_page_end: 28
 - figure_id: FIG_9
   slug: '9'
   tag: '9'
@@ -133,6 +159,9 @@ figures:
   source_rids:
   - rId153
   - rId154
+  role: standalone_figure
+  pdf_page_start: 29
+  pdf_page_end: 29
 - figure_id: FIG_10
   slug: '10'
   tag: '10'
@@ -147,6 +176,9 @@ figures:
   source_rids:
   - rId217
   - rId218
+  role: standalone_figure
+  pdf_page_start: 36
+  pdf_page_end: 36
 - figure_id: FIG_11
   slug: '11'
   tag: '11'
@@ -161,6 +193,9 @@ figures:
   source_rids:
   - rId252
   - rId253
+  role: standalone_figure
+  pdf_page_start: 41
+  pdf_page_end: 41
 - figure_id: FIG_12
   slug: '12'
   tag: '12'
@@ -174,6 +209,9 @@ figures:
   - word/media/image256.png
   source_rids:
   - rId259
+  role: standalone_figure
+  pdf_page_start: 41
+  pdf_page_end: 41
 - figure_id: FIG_13
   slug: '13'
   tag: '13'
@@ -188,6 +226,9 @@ figures:
   source_rids:
   - rId270
   - rId271
+  role: standalone_figure
+  pdf_page_start: 42
+  pdf_page_end: 42
 - figure_id: FIG_14
   slug: '14'
   tag: '14'
@@ -200,6 +241,9 @@ figures:
   - word/media/image341.jpeg
   source_rids:
   - rId344
+  role: standalone_figure
+  pdf_page_start: 49
+  pdf_page_end: 49
 - figure_id: FIG_15
   slug: '15'
   tag: '15'
@@ -213,6 +257,9 @@ figures:
   - word/media/image419.png
   source_rids:
   - rId481
+  role: standalone_figure
+  pdf_page_start: 52
+  pdf_page_end: 52
 - figure_id: FIG_16
   slug: '16'
   tag: '16'
@@ -225,6 +272,9 @@ figures:
   - word/media/image424.png
   source_rids:
   - rId486
+  role: standalone_figure
+  pdf_page_start: 53
+  pdf_page_end: 53
 - figure_id: FIG_17
   slug: '17'
   tag: '17'
@@ -239,6 +289,9 @@ figures:
   source_rids:
   - rId487
   - rId488
+  role: standalone_figure
+  pdf_page_start: 55
+  pdf_page_end: 55
 - figure_id: FIG_18
   slug: '18'
   tag: '18'
@@ -251,6 +304,9 @@ figures:
   - word/media/image471.jpeg
   source_rids:
   - rId536
+  role: standalone_figure
+  pdf_page_start: 62
+  pdf_page_end: 62
 - figure_id: FIG_19
   slug: '19'
   tag: '19'
@@ -263,6 +319,9 @@ figures:
   - word/media/image475.jpeg
   source_rids:
   - rId540
+  role: standalone_figure
+  pdf_page_start: 63
+  pdf_page_end: 63
 - figure_id: FIG_20
   slug: '20'
   tag: '20'
@@ -275,6 +334,9 @@ figures:
   - word/media/image493.png
   source_rids:
   - rId558
+  role: standalone_figure
+  pdf_page_start: 65
+  pdf_page_end: 65
 - figure_id: FIG_21
   slug: '21'
   tag: '21'
@@ -290,6 +352,9 @@ figures:
   source_rids:
   - rId567
   - rId568
+  role: standalone_figure
+  pdf_page_start: 69
+  pdf_page_end: 69
 - figure_id: FIG_22
   slug: '22'
   tag: '22'
@@ -302,6 +367,9 @@ figures:
   - word/media/image513.png
   source_rids:
   - rId578
+  role: standalone_figure
+  pdf_page_start: 73
+  pdf_page_end: 73
 - figure_id: FIG_23
   slug: '23'
   tag: '23'
@@ -314,6 +382,9 @@ figures:
   - word/media/image519.jpeg
   source_rids:
   - rId584
+  role: standalone_figure
+  pdf_page_start: 74
+  pdf_page_end: 74
 - figure_id: FIG_24
   slug: '24'
   tag: '24'
@@ -326,6 +397,9 @@ figures:
   - word/media/image524.jpeg
   source_rids:
   - rId589
+  role: standalone_figure
+  pdf_page_start: 75
+  pdf_page_end: 75
 - figure_id: FIG_25
   slug: '25'
   tag: '25'
@@ -338,6 +412,9 @@ figures:
   - word/media/image536.jpeg
   source_rids:
   - rId601
+  role: standalone_figure
+  pdf_page_start: 87
+  pdf_page_end: 87
 - figure_id: FIG_26
   slug: '26'
   tag: '26'
@@ -352,6 +429,9 @@ figures:
   source_rids:
   - rId606
   - rId607
+  role: standalone_figure
+  pdf_page_start: 90
+  pdf_page_end: 90
 - figure_id: FIG_27
   slug: '27'
   tag: '27'
@@ -366,6 +446,9 @@ figures:
   source_rids:
   - rId642
   - rId643
+  role: standalone_figure
+  pdf_page_start: 101
+  pdf_page_end: 101
 - figure_id: FIG_28
   slug: '28'
   tag: '28'
@@ -378,6 +461,9 @@ figures:
   - word/media/image585.png
   source_rids:
   - rId655
+  role: standalone_figure
+  pdf_page_start: 101
+  pdf_page_end: 101
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1
@@ -391,6 +477,9 @@ figures:
   - word/media/image589.png
   source_rids:
   - rId659
+  role: standalone_figure
+  pdf_page_start: 103
+  pdf_page_end: 103
 - figure_id: FIG_D_1
   slug: d_1
   tag: D.1
@@ -403,6 +492,9 @@ figures:
   - word/media/image658.png
   source_rids:
   - rId728
+  role: standalone_figure
+  pdf_page_start: 119
+  pdf_page_end: 119
 - figure_id: FIG_F_1
   slug: f_1
   tag: F.1
@@ -415,6 +507,9 @@ figures:
   - word/media/image707.png
   source_rids:
   - rId777
+  role: standalone_figure
+  pdf_page_start: 124
+  pdf_page_end: 124
 - figure_id: FIG_G_1
   slug: g_1
   tag: G.1
@@ -433,6 +528,9 @@ figures:
   - rId802
   - rId803
   - rId804
+  role: standalone_figure
+  pdf_page_start: 128
+  pdf_page_end: 128
 - figure_id: FIG_I_1
   slug: i_1
   tag: I.1
@@ -450,6 +548,9 @@ figures:
   - rId898
   - rId899
   - rId900
+  role: standalone_figure
+  pdf_page_start: 136
+  pdf_page_end: 136
 - figure_id: FIG_I_2
   slug: i_2
   tag: I.2
@@ -472,6 +573,9 @@ figures:
   - rId908
   - rId909
   - rId910
+  role: standalone_figure
+  pdf_page_start: 137
+  pdf_page_end: 137
 - figure_id: FIG_I_3
   slug: i_3
   tag: I.3
@@ -485,6 +589,9 @@ figures:
   - word/media/image844.png
   source_rids:
   - rId914
+  role: standalone_figure
+  pdf_page_start: 139
+  pdf_page_end: 139
 - figure_id: FIG_I_4
   slug: i_4
   tag: I.4
@@ -499,6 +606,9 @@ figures:
   source_rids:
   - rId920
   - rId921
+  role: standalone_figure
+  pdf_page_start: 140
+  pdf_page_end: 140
 - figure_id: FIG_I_5
   slug: i_5
   tag: I.5
@@ -513,6 +623,9 @@ figures:
   source_rids:
   - rId932
   - rId933
+  role: standalone_figure
+  pdf_page_start: 142
+  pdf_page_end: 142
 - figure_id: FIG_I_6
   slug: i_6
   tag: I.6
@@ -525,6 +638,9 @@ figures:
   - word/media/image864.png
   source_rids:
   - rId934
+  role: standalone_figure
+  pdf_page_start: 142
+  pdf_page_end: 142
 - figure_id: FIG_I_7
   slug: i_7
   tag: I.7
@@ -537,6 +653,9 @@ figures:
   - word/media/image877.png
   source_rids:
   - rId947
+  role: standalone_figure
+  pdf_page_start: 145
+  pdf_page_end: 145
 - figure_id: FIG_I_8
   slug: i_8
   tag: I.8
@@ -549,6 +668,9 @@ figures:
   - word/media/image878.png
   source_rids:
   - rId948
+  role: standalone_figure
+  pdf_page_start: 145
+  pdf_page_end: 145
 - figure_id: FIG_I_9
   slug: i_9
   tag: I.9
@@ -561,6 +683,9 @@ figures:
   - word/media/image885.png
   source_rids:
   - rId955
+  role: standalone_figure
+  pdf_page_start: 148
+  pdf_page_end: 148
 - figure_id: FIG_I_10
   slug: i_10
   tag: I.10
@@ -574,6 +699,9 @@ figures:
   - word/media/image886.png
   source_rids:
   - rId956
+  role: standalone_figure
+  pdf_page_start: 149
+  pdf_page_end: 149
 - figure_id: FIG_I_11
   slug: i_11
   tag: I.11
@@ -588,6 +716,9 @@ figures:
   source_rids:
   - rId957
   - rId958
+  role: standalone_figure
+  pdf_page_start: 150
+  pdf_page_end: 150
 - figure_id: FIG_I_12
   slug: i_12
   tag: I.12
@@ -604,6 +735,9 @@ figures:
   - rId962
   - rId963
   - rId964
+  role: standalone_figure
+  pdf_page_start: 152
+  pdf_page_end: 152
 - figure_id: FIG_I_13
   slug: i_13
   tag: I.13
@@ -616,6 +750,9 @@ figures:
   - word/media/image895.png
   source_rids:
   - rId965
+  role: standalone_figure
+  pdf_page_start: 153
+  pdf_page_end: 153
 - figure_id: FIG_I_14
   slug: i_14
   tag: I.14
@@ -630,6 +767,9 @@ figures:
   source_rids:
   - rId978
   - rId979
+  role: standalone_figure
+  pdf_page_start: 155
+  pdf_page_end: 155
 - figure_id: FIG_K_1
   slug: k_1
   tag: K.1
@@ -644,6 +784,9 @@ figures:
   source_rids:
   - rId985
   - rId986
+  role: standalone_figure
+  pdf_page_start: 157
+  pdf_page_end: 157
 - figure_id: FIG_K_2
   slug: k_2
   tag: K.2
@@ -656,3 +799,2106 @@ figures:
   - word/media/image944.png
   source_rids:
   - rId1014
+  role: standalone_figure
+  pdf_page_start: 160
+  pdf_page_end: 160
+- figure_id: MEDIA_tbl_07_50ee262fe5
+  tag: tbl_07_50ee262fe5
+  slug: tbl_07_50ee262fe5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_07_50ee262fe5)
+  image_relpath: figures/images/tbl_07_50ee262fe5.png
+  has_image: true
+  parent_table_id: bang_07
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 19
+  pdf_page_end: 19
+- figure_id: MEDIA_tbl_07_cb8b671a15
+  tag: tbl_07_cb8b671a15
+  slug: tbl_07_cb8b671a15
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_07_cb8b671a15)
+  image_relpath: figures/images/tbl_07_cb8b671a15.png
+  has_image: true
+  parent_table_id: bang_07
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 19
+  pdf_page_end: 19
+- figure_id: MEDIA_tbl_07_d811b7b0af
+  tag: tbl_07_d811b7b0af
+  slug: tbl_07_d811b7b0af
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_07_d811b7b0af)
+  image_relpath: figures/images/tbl_07_d811b7b0af.png
+  has_image: true
+  parent_table_id: bang_07
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 19
+  pdf_page_end: 19
+- figure_id: MEDIA_tbl_08_2701f4018d
+  tag: tbl_08_2701f4018d
+  slug: tbl_08_2701f4018d
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_08_2701f4018d)
+  image_relpath: figures/images/tbl_08_2701f4018d.png
+  has_image: true
+  parent_table_id: bang_08
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 21
+  pdf_page_end: 21
+- figure_id: MEDIA_tbl_08_282d866a29
+  tag: tbl_08_282d866a29
+  slug: tbl_08_282d866a29
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_08_282d866a29)
+  image_relpath: figures/images/tbl_08_282d866a29.png
+  has_image: true
+  parent_table_id: bang_08
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 23
+  pdf_page_end: 23
+- figure_id: MEDIA_tbl_08_2faab86501
+  tag: tbl_08_2faab86501
+  slug: tbl_08_2faab86501
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_08_2faab86501)
+  image_relpath: figures/images/tbl_08_2faab86501.png
+  has_image: true
+  parent_table_id: bang_08
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 23
+  pdf_page_end: 23
+- figure_id: MEDIA_tbl_09_5344198553
+  tag: tbl_09_5344198553
+  slug: tbl_09_5344198553
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_09_5344198553)
+  image_relpath: figures/images/tbl_09_5344198553.png
+  has_image: true
+  parent_table_id: bang_09
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_tbl_09_5c8bcb126e
+  tag: tbl_09_5c8bcb126e
+  slug: tbl_09_5c8bcb126e
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_09_5c8bcb126e)
+  image_relpath: figures/images/tbl_09_5c8bcb126e.png
+  has_image: true
+  parent_table_id: bang_09
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 24
+  pdf_page_end: 24
+- figure_id: MEDIA_tbl_09_6abeeae412
+  tag: tbl_09_6abeeae412
+  slug: tbl_09_6abeeae412
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_09_6abeeae412)
+  image_relpath: figures/images/tbl_09_6abeeae412.png
+  has_image: true
+  parent_table_id: bang_09
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 24
+  pdf_page_end: 24
+- figure_id: MEDIA_tbl_09_94cc84b87f
+  tag: tbl_09_94cc84b87f
+  slug: tbl_09_94cc84b87f
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_09_94cc84b87f)
+  image_relpath: figures/images/tbl_09_94cc84b87f.png
+  has_image: true
+  parent_table_id: bang_09
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 24
+  pdf_page_end: 24
+- figure_id: MEDIA_tbl_10_0bdd35fc07
+  tag: tbl_10_0bdd35fc07
+  slug: tbl_10_0bdd35fc07
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_10_0bdd35fc07)
+  image_relpath: figures/images/tbl_10_0bdd35fc07.png
+  has_image: true
+  parent_table_id: bang_10
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_tbl_10_a4070d732c
+  tag: tbl_10_a4070d732c
+  slug: tbl_10_a4070d732c
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_10_a4070d732c)
+  image_relpath: figures/images/tbl_10_a4070d732c.png
+  has_image: true
+  parent_table_id: bang_10
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_tbl_10_c3eebcbf61
+  tag: tbl_10_c3eebcbf61
+  slug: tbl_10_c3eebcbf61
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_10_c3eebcbf61)
+  image_relpath: figures/images/tbl_10_c3eebcbf61.png
+  has_image: true
+  parent_table_id: bang_10
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_tbl_10_fc15d19175
+  tag: tbl_10_fc15d19175
+  slug: tbl_10_fc15d19175
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_10_fc15d19175)
+  image_relpath: figures/images/tbl_10_fc15d19175.png
+  has_image: true
+  parent_table_id: bang_10
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 26
+  pdf_page_end: 26
+- figure_id: MEDIA_tbl_22_0b00af1518
+  tag: tbl_22_0b00af1518
+  slug: tbl_22_0b00af1518
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_22_0b00af1518)
+  image_relpath: figures/images/tbl_22_0b00af1518.png
+  has_image: true
+  parent_table_id: bang_22
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 46
+  pdf_page_end: 46
+- figure_id: MEDIA_tbl_22_2f3a345773
+  tag: tbl_22_2f3a345773
+  slug: tbl_22_2f3a345773
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_22_2f3a345773)
+  image_relpath: figures/images/tbl_22_2f3a345773.png
+  has_image: true
+  parent_table_id: bang_22
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 46
+  pdf_page_end: 46
+- figure_id: MEDIA_tbl_22_a94baaf9e9
+  tag: tbl_22_a94baaf9e9
+  slug: tbl_22_a94baaf9e9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_22_a94baaf9e9)
+  image_relpath: figures/images/tbl_22_a94baaf9e9.png
+  has_image: true
+  parent_table_id: bang_22
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 46
+  pdf_page_end: 46
+- figure_id: MEDIA_tbl_22_d0313eda6e
+  tag: tbl_22_d0313eda6e
+  slug: tbl_22_d0313eda6e
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_22_d0313eda6e)
+  image_relpath: figures/images/tbl_22_d0313eda6e.png
+  has_image: true
+  parent_table_id: bang_22
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 46
+  pdf_page_end: 46
+- figure_id: MEDIA_tbl_23_1b36862a9c
+  tag: tbl_23_1b36862a9c
+  slug: tbl_23_1b36862a9c
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_23_1b36862a9c)
+  image_relpath: figures/images/tbl_23_1b36862a9c.png
+  has_image: true
+  parent_table_id: bang_23
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 49
+  pdf_page_end: 49
+- figure_id: MEDIA_tbl_23_686d428f16
+  tag: tbl_23_686d428f16
+  slug: tbl_23_686d428f16
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_23_686d428f16)
+  image_relpath: figures/images/tbl_23_686d428f16.png
+  has_image: true
+  parent_table_id: bang_23
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 49
+  pdf_page_end: 49
+- figure_id: MEDIA_tbl_23_76f2b57c73
+  tag: tbl_23_76f2b57c73
+  slug: tbl_23_76f2b57c73
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_23_76f2b57c73)
+  image_relpath: figures/images/tbl_23_76f2b57c73.png
+  has_image: true
+  parent_table_id: bang_23
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 50
+  pdf_page_end: 50
+- figure_id: MEDIA_tbl_23_87850ee6e8
+  tag: tbl_23_87850ee6e8
+  slug: tbl_23_87850ee6e8
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_23_87850ee6e8)
+  image_relpath: figures/images/tbl_23_87850ee6e8.png
+  has_image: true
+  parent_table_id: bang_23
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 50
+  pdf_page_end: 50
+- figure_id: MEDIA_tbl_23_eb152c34bd
+  tag: tbl_23_eb152c34bd
+  slug: tbl_23_eb152c34bd
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_23_eb152c34bd)
+  image_relpath: figures/images/tbl_23_eb152c34bd.png
+  has_image: true
+  parent_table_id: bang_23
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 49
+  pdf_page_end: 49
+- figure_id: MEDIA_tbl_24_082a27f110
+  tag: tbl_24_082a27f110
+  slug: tbl_24_082a27f110
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_24_082a27f110)
+  image_relpath: figures/images/tbl_24_082a27f110.png
+  has_image: true
+  parent_table_id: bang_24
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 51
+  pdf_page_end: 51
+- figure_id: MEDIA_tbl_24_fa6ca33858
+  tag: tbl_24_fa6ca33858
+  slug: tbl_24_fa6ca33858
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_24_fa6ca33858)
+  image_relpath: figures/images/tbl_24_fa6ca33858.png
+  has_image: true
+  parent_table_id: bang_24
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 51
+  pdf_page_end: 51
+- figure_id: MEDIA_tbl_24_fe6d274ae3
+  tag: tbl_24_fe6d274ae3
+  slug: tbl_24_fe6d274ae3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_24_fe6d274ae3)
+  image_relpath: figures/images/tbl_24_fe6d274ae3.png
+  has_image: true
+  parent_table_id: bang_24
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 51
+  pdf_page_end: 51
+- figure_id: MEDIA_tbl_31_0a5e6916c6
+  tag: tbl_31_0a5e6916c6
+  slug: tbl_31_0a5e6916c6
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_0a5e6916c6)
+  image_relpath: figures/images/tbl_31_0a5e6916c6.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_31_3913838d91
+  tag: tbl_31_3913838d91
+  slug: tbl_31_3913838d91
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_3913838d91)
+  image_relpath: figures/images/tbl_31_3913838d91.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_31_61b2afcbcc
+  tag: tbl_31_61b2afcbcc
+  slug: tbl_31_61b2afcbcc
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_61b2afcbcc)
+  image_relpath: figures/images/tbl_31_61b2afcbcc.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_31_7d065c2459
+  tag: tbl_31_7d065c2459
+  slug: tbl_31_7d065c2459
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_7d065c2459)
+  image_relpath: figures/images/tbl_31_7d065c2459.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_31_d192dc8587
+  tag: tbl_31_d192dc8587
+  slug: tbl_31_d192dc8587
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_d192dc8587)
+  image_relpath: figures/images/tbl_31_d192dc8587.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_31_e4bfec4819
+  tag: tbl_31_e4bfec4819
+  slug: tbl_31_e4bfec4819
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_e4bfec4819)
+  image_relpath: figures/images/tbl_31_e4bfec4819.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_31_edd7521572
+  tag: tbl_31_edd7521572
+  slug: tbl_31_edd7521572
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_edd7521572)
+  image_relpath: figures/images/tbl_31_edd7521572.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_31_ee16ff352b
+  tag: tbl_31_ee16ff352b
+  slug: tbl_31_ee16ff352b
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_31_ee16ff352b)
+  image_relpath: figures/images/tbl_31_ee16ff352b.png
+  has_image: true
+  parent_table_id: bang_31
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_32_37a1534b13
+  tag: tbl_32_37a1534b13
+  slug: tbl_32_37a1534b13
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_32_37a1534b13)
+  image_relpath: figures/images/tbl_32_37a1534b13.png
+  has_image: true
+  parent_table_id: bang_32
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 58
+  pdf_page_end: 58
+- figure_id: MEDIA_tbl_32_3c786a22f8
+  tag: tbl_32_3c786a22f8
+  slug: tbl_32_3c786a22f8
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_32_3c786a22f8)
+  image_relpath: figures/images/tbl_32_3c786a22f8.png
+  has_image: true
+  parent_table_id: bang_32
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 58
+  pdf_page_end: 58
+- figure_id: MEDIA_tbl_32_5683163be6
+  tag: tbl_32_5683163be6
+  slug: tbl_32_5683163be6
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_32_5683163be6)
+  image_relpath: figures/images/tbl_32_5683163be6.png
+  has_image: true
+  parent_table_id: bang_32
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 58
+  pdf_page_end: 58
+- figure_id: MEDIA_tbl_32_68c6d4b0d3
+  tag: tbl_32_68c6d4b0d3
+  slug: tbl_32_68c6d4b0d3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_32_68c6d4b0d3)
+  image_relpath: figures/images/tbl_32_68c6d4b0d3.png
+  has_image: true
+  parent_table_id: bang_32
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 58
+  pdf_page_end: 58
+- figure_id: MEDIA_tbl_32_965f95770c
+  tag: tbl_32_965f95770c
+  slug: tbl_32_965f95770c
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_32_965f95770c)
+  image_relpath: figures/images/tbl_32_965f95770c.png
+  has_image: true
+  parent_table_id: bang_32
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 58
+  pdf_page_end: 58
+- figure_id: MEDIA_tbl_32_cf2b8d84f4
+  tag: tbl_32_cf2b8d84f4
+  slug: tbl_32_cf2b8d84f4
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_32_cf2b8d84f4)
+  image_relpath: figures/images/tbl_32_cf2b8d84f4.png
+  has_image: true
+  parent_table_id: bang_32
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_32_feb6911616
+  tag: tbl_32_feb6911616
+  slug: tbl_32_feb6911616
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_32_feb6911616)
+  image_relpath: figures/images/tbl_32_feb6911616.png
+  has_image: true
+  parent_table_id: bang_32
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 57
+  pdf_page_end: 57
+- figure_id: MEDIA_tbl_40_25aba3ace6
+  tag: tbl_40_25aba3ace6
+  slug: tbl_40_25aba3ace6
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_25aba3ace6)
+  image_relpath: figures/images/tbl_40_25aba3ace6.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_40_2f4d01ab51
+  tag: tbl_40_2f4d01ab51
+  slug: tbl_40_2f4d01ab51
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_2f4d01ab51)
+  image_relpath: figures/images/tbl_40_2f4d01ab51.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_40_399c456d8a
+  tag: tbl_40_399c456d8a
+  slug: tbl_40_399c456d8a
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_399c456d8a)
+  image_relpath: figures/images/tbl_40_399c456d8a.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_40_3c205b7088
+  tag: tbl_40_3c205b7088
+  slug: tbl_40_3c205b7088
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_3c205b7088)
+  image_relpath: figures/images/tbl_40_3c205b7088.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_40_52e1d3a1f9
+  tag: tbl_40_52e1d3a1f9
+  slug: tbl_40_52e1d3a1f9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_52e1d3a1f9)
+  image_relpath: figures/images/tbl_40_52e1d3a1f9.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_40_591df258fc
+  tag: tbl_40_591df258fc
+  slug: tbl_40_591df258fc
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_591df258fc)
+  image_relpath: figures/images/tbl_40_591df258fc.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_40_c00a3bb889
+  tag: tbl_40_c00a3bb889
+  slug: tbl_40_c00a3bb889
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_c00a3bb889)
+  image_relpath: figures/images/tbl_40_c00a3bb889.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_40_f1cb799acd
+  tag: tbl_40_f1cb799acd
+  slug: tbl_40_f1cb799acd
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_40_f1cb799acd)
+  image_relpath: figures/images/tbl_40_f1cb799acd.png
+  has_image: true
+  parent_table_id: bang_40
+  referenced_in:
+  - tcvn_5575_2024.md
+  pdf_page_start: 70
+  pdf_page_end: 70
+- figure_id: MEDIA_tbl_d_2_02cf0923f3
+  tag: tbl_d_2_02cf0923f3
+  slug: tbl_d_2_02cf0923f3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_02cf0923f3)
+  image_relpath: figures/images/tbl_d_2_02cf0923f3.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 113
+  pdf_page_end: 113
+- figure_id: MEDIA_tbl_d_2_3f8aeeafc5
+  tag: tbl_d_2_3f8aeeafc5
+  slug: tbl_d_2_3f8aeeafc5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_3f8aeeafc5)
+  image_relpath: figures/images/tbl_d_2_3f8aeeafc5.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 112
+  pdf_page_end: 112
+- figure_id: MEDIA_tbl_d_2_8edacf221f
+  tag: tbl_d_2_8edacf221f
+  slug: tbl_d_2_8edacf221f
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_8edacf221f)
+  image_relpath: figures/images/tbl_d_2_8edacf221f.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 113
+  pdf_page_end: 113
+- figure_id: MEDIA_tbl_d_2_9c3fb4214d
+  tag: tbl_d_2_9c3fb4214d
+  slug: tbl_d_2_9c3fb4214d
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_9c3fb4214d)
+  image_relpath: figures/images/tbl_d_2_9c3fb4214d.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 112
+  pdf_page_end: 112
+- figure_id: MEDIA_tbl_d_2_9d0938e98f
+  tag: tbl_d_2_9d0938e98f
+  slug: tbl_d_2_9d0938e98f
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_9d0938e98f)
+  image_relpath: figures/images/tbl_d_2_9d0938e98f.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 112
+  pdf_page_end: 112
+- figure_id: MEDIA_tbl_d_2_ad9ac13244
+  tag: tbl_d_2_ad9ac13244
+  slug: tbl_d_2_ad9ac13244
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_ad9ac13244)
+  image_relpath: figures/images/tbl_d_2_ad9ac13244.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 112
+  pdf_page_end: 112
+- figure_id: MEDIA_tbl_d_2_b5a135257b
+  tag: tbl_d_2_b5a135257b
+  slug: tbl_d_2_b5a135257b
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_b5a135257b)
+  image_relpath: figures/images/tbl_d_2_b5a135257b.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 112
+  pdf_page_end: 112
+- figure_id: MEDIA_tbl_d_2_c229d51fd9
+  tag: tbl_d_2_c229d51fd9
+  slug: tbl_d_2_c229d51fd9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_c229d51fd9)
+  image_relpath: figures/images/tbl_d_2_c229d51fd9.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 112
+  pdf_page_end: 112
+- figure_id: MEDIA_tbl_d_2_c3f20713e5
+  tag: tbl_d_2_c3f20713e5
+  slug: tbl_d_2_c3f20713e5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_c3f20713e5)
+  image_relpath: figures/images/tbl_d_2_c3f20713e5.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 113
+  pdf_page_end: 113
+- figure_id: MEDIA_tbl_d_2_ceb682203e
+  tag: tbl_d_2_ceb682203e
+  slug: tbl_d_2_ceb682203e
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_ceb682203e)
+  image_relpath: figures/images/tbl_d_2_ceb682203e.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 113
+  pdf_page_end: 113
+- figure_id: MEDIA_tbl_d_2_d9e40073d5
+  tag: tbl_d_2_d9e40073d5
+  slug: tbl_d_2_d9e40073d5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_2_d9e40073d5)
+  image_relpath: figures/images/tbl_d_2_d9e40073d5.png
+  has_image: true
+  parent_table_id: bang_d_2
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 113
+  pdf_page_end: 113
+- figure_id: MEDIA_tbl_d_5_2b4645aab3
+  tag: tbl_d_5_2b4645aab3
+  slug: tbl_d_5_2b4645aab3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_5_2b4645aab3)
+  image_relpath: figures/images/tbl_d_5_2b4645aab3.png
+  has_image: true
+  parent_table_id: bang_d_5
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 116
+  pdf_page_end: 116
+- figure_id: MEDIA_tbl_d_5_97c2c32831
+  tag: tbl_d_5_97c2c32831
+  slug: tbl_d_5_97c2c32831
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_5_97c2c32831)
+  image_relpath: figures/images/tbl_d_5_97c2c32831.png
+  has_image: true
+  parent_table_id: bang_d_5
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 116
+  pdf_page_end: 116
+- figure_id: MEDIA_tbl_d_5_bab18ef8ff
+  tag: tbl_d_5_bab18ef8ff
+  slug: tbl_d_5_bab18ef8ff
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_5_bab18ef8ff)
+  image_relpath: figures/images/tbl_d_5_bab18ef8ff.png
+  has_image: true
+  parent_table_id: bang_d_5
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 116
+  pdf_page_end: 116
+- figure_id: MEDIA_tbl_d_5_c701e00516
+  tag: tbl_d_5_c701e00516
+  slug: tbl_d_5_c701e00516
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_5_c701e00516)
+  image_relpath: figures/images/tbl_d_5_c701e00516.png
+  has_image: true
+  parent_table_id: bang_d_5
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 116
+  pdf_page_end: 116
+- figure_id: MEDIA_tbl_d_6_1a36ddb1bf
+  tag: tbl_d_6_1a36ddb1bf
+  slug: tbl_d_6_1a36ddb1bf
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_6_1a36ddb1bf)
+  image_relpath: figures/images/tbl_d_6_1a36ddb1bf.png
+  has_image: true
+  parent_table_id: bang_d_6
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 118
+  pdf_page_end: 118
+- figure_id: MEDIA_tbl_d_6_5c54eba1a9
+  tag: tbl_d_6_5c54eba1a9
+  slug: tbl_d_6_5c54eba1a9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_6_5c54eba1a9)
+  image_relpath: figures/images/tbl_d_6_5c54eba1a9.png
+  has_image: true
+  parent_table_id: bang_d_6
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 118
+  pdf_page_end: 118
+- figure_id: MEDIA_tbl_d_6_6bb057317f
+  tag: tbl_d_6_6bb057317f
+  slug: tbl_d_6_6bb057317f
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_6_6bb057317f)
+  image_relpath: figures/images/tbl_d_6_6bb057317f.png
+  has_image: true
+  parent_table_id: bang_d_6
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 118
+  pdf_page_end: 118
+- figure_id: MEDIA_tbl_d_6_73dc3c8324
+  tag: tbl_d_6_73dc3c8324
+  slug: tbl_d_6_73dc3c8324
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_6_73dc3c8324)
+  image_relpath: figures/images/tbl_d_6_73dc3c8324.png
+  has_image: true
+  parent_table_id: bang_d_6
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 118
+  pdf_page_end: 118
+- figure_id: MEDIA_tbl_d_6_b68cb2639e
+  tag: tbl_d_6_b68cb2639e
+  slug: tbl_d_6_b68cb2639e
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_d_6_b68cb2639e)
+  image_relpath: figures/images/tbl_d_6_b68cb2639e.png
+  has_image: true
+  parent_table_id: bang_d_6
+  referenced_in:
+  - annexes/phu_luc_d_cac_he_so_de_tinh_toan_on_dinh_cac_cau_kien_c.md
+  pdf_page_start: 118
+  pdf_page_end: 118
+- figure_id: MEDIA_tbl_e_1_25b5ead989
+  tag: tbl_e_1_25b5ead989
+  slug: tbl_e_1_25b5ead989
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_25b5ead989)
+  image_relpath: figures/images/tbl_e_1_25b5ead989.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 120
+  pdf_page_end: 120
+- figure_id: MEDIA_tbl_e_1_3ef0eb5088
+  tag: tbl_e_1_3ef0eb5088
+  slug: tbl_e_1_3ef0eb5088
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_3ef0eb5088)
+  image_relpath: figures/images/tbl_e_1_3ef0eb5088.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 120
+  pdf_page_end: 120
+- figure_id: MEDIA_tbl_e_1_4895e8f0f1
+  tag: tbl_e_1_4895e8f0f1
+  slug: tbl_e_1_4895e8f0f1
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_4895e8f0f1)
+  image_relpath: figures/images/tbl_e_1_4895e8f0f1.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_e_1_52ef4cdab6
+  tag: tbl_e_1_52ef4cdab6
+  slug: tbl_e_1_52ef4cdab6
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_52ef4cdab6)
+  image_relpath: figures/images/tbl_e_1_52ef4cdab6.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 120
+  pdf_page_end: 120
+- figure_id: MEDIA_tbl_e_1_5c1c7ea7f5
+  tag: tbl_e_1_5c1c7ea7f5
+  slug: tbl_e_1_5c1c7ea7f5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_5c1c7ea7f5)
+  image_relpath: figures/images/tbl_e_1_5c1c7ea7f5.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_e_1_5ed260d913
+  tag: tbl_e_1_5ed260d913
+  slug: tbl_e_1_5ed260d913
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_5ed260d913)
+  image_relpath: figures/images/tbl_e_1_5ed260d913.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_e_1_acbcfaed1f
+  tag: tbl_e_1_acbcfaed1f
+  slug: tbl_e_1_acbcfaed1f
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_acbcfaed1f)
+  image_relpath: figures/images/tbl_e_1_acbcfaed1f.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 120
+  pdf_page_end: 120
+- figure_id: MEDIA_tbl_e_1_f3bff4801a
+  tag: tbl_e_1_f3bff4801a
+  slug: tbl_e_1_f3bff4801a
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_f3bff4801a)
+  image_relpath: figures/images/tbl_e_1_f3bff4801a.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_e_1_f6c26cb2c7
+  tag: tbl_e_1_f6c26cb2c7
+  slug: tbl_e_1_f6c26cb2c7
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_f6c26cb2c7)
+  image_relpath: figures/images/tbl_e_1_f6c26cb2c7.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_f_1_10694da1ad
+  tag: tbl_f_1_10694da1ad
+  slug: tbl_f_1_10694da1ad
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_10694da1ad)
+  image_relpath: figures/images/tbl_f_1_10694da1ad.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_14edfcfebb
+  tag: tbl_f_1_14edfcfebb
+  slug: tbl_f_1_14edfcfebb
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_14edfcfebb)
+  image_relpath: figures/images/tbl_f_1_14edfcfebb.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 123
+  pdf_page_end: 123
+- figure_id: MEDIA_tbl_f_1_175da9cae2
+  tag: tbl_f_1_175da9cae2
+  slug: tbl_f_1_175da9cae2
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_175da9cae2)
+  image_relpath: figures/images/tbl_f_1_175da9cae2.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_179bbc89da
+  tag: tbl_f_1_179bbc89da
+  slug: tbl_f_1_179bbc89da
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_179bbc89da)
+  image_relpath: figures/images/tbl_f_1_179bbc89da.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 123
+  pdf_page_end: 123
+- figure_id: MEDIA_tbl_f_1_297d0141c1
+  tag: tbl_f_1_297d0141c1
+  slug: tbl_f_1_297d0141c1
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_297d0141c1)
+  image_relpath: figures/images/tbl_f_1_297d0141c1.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_2f0d06d06a
+  tag: tbl_f_1_2f0d06d06a
+  slug: tbl_f_1_2f0d06d06a
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_2f0d06d06a)
+  image_relpath: figures/images/tbl_f_1_2f0d06d06a.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_3218ba8878
+  tag: tbl_f_1_3218ba8878
+  slug: tbl_f_1_3218ba8878
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_3218ba8878)
+  image_relpath: figures/images/tbl_f_1_3218ba8878.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_36f077ced4
+  tag: tbl_f_1_36f077ced4
+  slug: tbl_f_1_36f077ced4
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_36f077ced4)
+  image_relpath: figures/images/tbl_f_1_36f077ced4.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_4ea2ffb9dc
+  tag: tbl_f_1_4ea2ffb9dc
+  slug: tbl_f_1_4ea2ffb9dc
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_4ea2ffb9dc)
+  image_relpath: figures/images/tbl_f_1_4ea2ffb9dc.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_510363f85b
+  tag: tbl_f_1_510363f85b
+  slug: tbl_f_1_510363f85b
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_510363f85b)
+  image_relpath: figures/images/tbl_f_1_510363f85b.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_580857d23c
+  tag: tbl_f_1_580857d23c
+  slug: tbl_f_1_580857d23c
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_580857d23c)
+  image_relpath: figures/images/tbl_f_1_580857d23c.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_5a0c8dd20c
+  tag: tbl_f_1_5a0c8dd20c
+  slug: tbl_f_1_5a0c8dd20c
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_5a0c8dd20c)
+  image_relpath: figures/images/tbl_f_1_5a0c8dd20c.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_6341759f99
+  tag: tbl_f_1_6341759f99
+  slug: tbl_f_1_6341759f99
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_6341759f99)
+  image_relpath: figures/images/tbl_f_1_6341759f99.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_6fed3990ca
+  tag: tbl_f_1_6fed3990ca
+  slug: tbl_f_1_6fed3990ca
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_6fed3990ca)
+  image_relpath: figures/images/tbl_f_1_6fed3990ca.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_775015d385
+  tag: tbl_f_1_775015d385
+  slug: tbl_f_1_775015d385
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_775015d385)
+  image_relpath: figures/images/tbl_f_1_775015d385.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_782a54287a
+  tag: tbl_f_1_782a54287a
+  slug: tbl_f_1_782a54287a
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_782a54287a)
+  image_relpath: figures/images/tbl_f_1_782a54287a.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_7e6747c063
+  tag: tbl_f_1_7e6747c063
+  slug: tbl_f_1_7e6747c063
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_7e6747c063)
+  image_relpath: figures/images/tbl_f_1_7e6747c063.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_8a2816acb9
+  tag: tbl_f_1_8a2816acb9
+  slug: tbl_f_1_8a2816acb9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_8a2816acb9)
+  image_relpath: figures/images/tbl_f_1_8a2816acb9.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 123
+  pdf_page_end: 123
+- figure_id: MEDIA_tbl_f_1_8cae7043a7
+  tag: tbl_f_1_8cae7043a7
+  slug: tbl_f_1_8cae7043a7
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_8cae7043a7)
+  image_relpath: figures/images/tbl_f_1_8cae7043a7.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_929fbb0cb9
+  tag: tbl_f_1_929fbb0cb9
+  slug: tbl_f_1_929fbb0cb9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_929fbb0cb9)
+  image_relpath: figures/images/tbl_f_1_929fbb0cb9.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 123
+  pdf_page_end: 123
+- figure_id: MEDIA_tbl_f_1_aae57fbe46
+  tag: tbl_f_1_aae57fbe46
+  slug: tbl_f_1_aae57fbe46
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_aae57fbe46)
+  image_relpath: figures/images/tbl_f_1_aae57fbe46.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_bfbe219046
+  tag: tbl_f_1_bfbe219046
+  slug: tbl_f_1_bfbe219046
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_bfbe219046)
+  image_relpath: figures/images/tbl_f_1_bfbe219046.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_cc3f05b173
+  tag: tbl_f_1_cc3f05b173
+  slug: tbl_f_1_cc3f05b173
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_cc3f05b173)
+  image_relpath: figures/images/tbl_f_1_cc3f05b173.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_e31cae6cec
+  tag: tbl_f_1_e31cae6cec
+  slug: tbl_f_1_e31cae6cec
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_e31cae6cec)
+  image_relpath: figures/images/tbl_f_1_e31cae6cec.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_1_f21f21fdfa
+  tag: tbl_f_1_f21f21fdfa
+  slug: tbl_f_1_f21f21fdfa
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_f21f21fdfa)
+  image_relpath: figures/images/tbl_f_1_f21f21fdfa.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122
+- figure_id: MEDIA_tbl_f_2_283a6b37ea
+  tag: tbl_f_2_283a6b37ea
+  slug: tbl_f_2_283a6b37ea
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_2_283a6b37ea)
+  image_relpath: figures/images/tbl_f_2_283a6b37ea.png
+  has_image: true
+  parent_table_id: bang_f_2
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 123
+  pdf_page_end: 123
+- figure_id: MEDIA_tbl_f_2_5b7bf7e31d
+  tag: tbl_f_2_5b7bf7e31d
+  slug: tbl_f_2_5b7bf7e31d
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_2_5b7bf7e31d)
+  image_relpath: figures/images/tbl_f_2_5b7bf7e31d.png
+  has_image: true
+  parent_table_id: bang_f_2
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 123
+  pdf_page_end: 123
+- figure_id: MEDIA_tbl_f_4_184504c4f0
+  tag: tbl_f_4_184504c4f0
+  slug: tbl_f_4_184504c4f0
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_4_184504c4f0)
+  image_relpath: figures/images/tbl_f_4_184504c4f0.png
+  has_image: true
+  parent_table_id: bang_f_4
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 124
+  pdf_page_end: 124
+- figure_id: MEDIA_tbl_f_4_2f441e39d1
+  tag: tbl_f_4_2f441e39d1
+  slug: tbl_f_4_2f441e39d1
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_4_2f441e39d1)
+  image_relpath: figures/images/tbl_f_4_2f441e39d1.png
+  has_image: true
+  parent_table_id: bang_f_4
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 124
+  pdf_page_end: 124
+- figure_id: MEDIA_tbl_f_4_ad7aa49cf6
+  tag: tbl_f_4_ad7aa49cf6
+  slug: tbl_f_4_ad7aa49cf6
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_4_ad7aa49cf6)
+  image_relpath: figures/images/tbl_f_4_ad7aa49cf6.png
+  has_image: true
+  parent_table_id: bang_f_4
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 124
+  pdf_page_end: 124
+- figure_id: MEDIA_tbl_f_4_bfb738d65a
+  tag: tbl_f_4_bfb738d65a
+  slug: tbl_f_4_bfb738d65a
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_4_bfb738d65a)
+  image_relpath: figures/images/tbl_f_4_bfb738d65a.png
+  has_image: true
+  parent_table_id: bang_f_4
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 124
+  pdf_page_end: 124
+- figure_id: MEDIA_tbl_g_1_f941a8b825
+  tag: tbl_g_1_f941a8b825
+  slug: tbl_g_1_f941a8b825
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_1_f941a8b825)
+  image_relpath: figures/images/tbl_g_1_f941a8b825.png
+  has_image: true
+  parent_table_id: bang_g_1
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 126
+  pdf_page_end: 126
+- figure_id: MEDIA_tbl_g_2_109e499a46
+  tag: tbl_g_2_109e499a46
+  slug: tbl_g_2_109e499a46
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_2_109e499a46)
+  image_relpath: figures/images/tbl_g_2_109e499a46.png
+  has_image: true
+  parent_table_id: bang_g_2
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 126
+  pdf_page_end: 126
+- figure_id: MEDIA_tbl_g_3_05a58aefdb
+  tag: tbl_g_3_05a58aefdb
+  slug: tbl_g_3_05a58aefdb
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_3_05a58aefdb)
+  image_relpath: figures/images/tbl_g_3_05a58aefdb.png
+  has_image: true
+  parent_table_id: bang_g_3
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 126
+  pdf_page_end: 126
+- figure_id: MEDIA_tbl_g_3_1f4c8fa6cb
+  tag: tbl_g_3_1f4c8fa6cb
+  slug: tbl_g_3_1f4c8fa6cb
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_3_1f4c8fa6cb)
+  image_relpath: figures/images/tbl_g_3_1f4c8fa6cb.png
+  has_image: true
+  parent_table_id: bang_g_3
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 126
+  pdf_page_end: 126
+- figure_id: MEDIA_tbl_g_3_f57d4bb102
+  tag: tbl_g_3_f57d4bb102
+  slug: tbl_g_3_f57d4bb102
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_3_f57d4bb102)
+  image_relpath: figures/images/tbl_g_3_f57d4bb102.png
+  has_image: true
+  parent_table_id: bang_g_3
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 126
+  pdf_page_end: 126
+- figure_id: MEDIA_tbl_g_4_20269d03e0
+  tag: tbl_g_4_20269d03e0
+  slug: tbl_g_4_20269d03e0
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_4_20269d03e0)
+  image_relpath: figures/images/tbl_g_4_20269d03e0.png
+  has_image: true
+  parent_table_id: bang_g_4
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 126
+  pdf_page_end: 126
+- figure_id: MEDIA_tbl_g_4_89f4f8bda0
+  tag: tbl_g_4_89f4f8bda0
+  slug: tbl_g_4_89f4f8bda0
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_4_89f4f8bda0)
+  image_relpath: figures/images/tbl_g_4_89f4f8bda0.png
+  has_image: true
+  parent_table_id: bang_g_4
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 127
+  pdf_page_end: 127
+- figure_id: MEDIA_tbl_g_6_2566c317ee
+  tag: tbl_g_6_2566c317ee
+  slug: tbl_g_6_2566c317ee
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_6_2566c317ee)
+  image_relpath: figures/images/tbl_g_6_2566c317ee.png
+  has_image: true
+  parent_table_id: bang_g_6
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_6_4da1b766b3
+  tag: tbl_g_6_4da1b766b3
+  slug: tbl_g_6_4da1b766b3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_6_4da1b766b3)
+  image_relpath: figures/images/tbl_g_6_4da1b766b3.png
+  has_image: true
+  parent_table_id: bang_g_6
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_6_970f78a704
+  tag: tbl_g_6_970f78a704
+  slug: tbl_g_6_970f78a704
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_6_970f78a704)
+  image_relpath: figures/images/tbl_g_6_970f78a704.png
+  has_image: true
+  parent_table_id: bang_g_6
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_6_aa230dc726
+  tag: tbl_g_6_aa230dc726
+  slug: tbl_g_6_aa230dc726
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_6_aa230dc726)
+  image_relpath: figures/images/tbl_g_6_aa230dc726.png
+  has_image: true
+  parent_table_id: bang_g_6
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_0c15543af3
+  tag: tbl_g_7_0c15543af3
+  slug: tbl_g_7_0c15543af3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_0c15543af3)
+  image_relpath: figures/images/tbl_g_7_0c15543af3.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_23704aef5e
+  tag: tbl_g_7_23704aef5e
+  slug: tbl_g_7_23704aef5e
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_23704aef5e)
+  image_relpath: figures/images/tbl_g_7_23704aef5e.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_3dac1adbb2
+  tag: tbl_g_7_3dac1adbb2
+  slug: tbl_g_7_3dac1adbb2
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_3dac1adbb2)
+  image_relpath: figures/images/tbl_g_7_3dac1adbb2.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_3ef3424953
+  tag: tbl_g_7_3ef3424953
+  slug: tbl_g_7_3ef3424953
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_3ef3424953)
+  image_relpath: figures/images/tbl_g_7_3ef3424953.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_45e8407875
+  tag: tbl_g_7_45e8407875
+  slug: tbl_g_7_45e8407875
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_45e8407875)
+  image_relpath: figures/images/tbl_g_7_45e8407875.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_4782306071
+  tag: tbl_g_7_4782306071
+  slug: tbl_g_7_4782306071
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_4782306071)
+  image_relpath: figures/images/tbl_g_7_4782306071.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_502dbdf200
+  tag: tbl_g_7_502dbdf200
+  slug: tbl_g_7_502dbdf200
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_502dbdf200)
+  image_relpath: figures/images/tbl_g_7_502dbdf200.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_59837f2f4e
+  tag: tbl_g_7_59837f2f4e
+  slug: tbl_g_7_59837f2f4e
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_59837f2f4e)
+  image_relpath: figures/images/tbl_g_7_59837f2f4e.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_6bd1d54861
+  tag: tbl_g_7_6bd1d54861
+  slug: tbl_g_7_6bd1d54861
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_6bd1d54861)
+  image_relpath: figures/images/tbl_g_7_6bd1d54861.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_7ea0110907
+  tag: tbl_g_7_7ea0110907
+  slug: tbl_g_7_7ea0110907
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_7ea0110907)
+  image_relpath: figures/images/tbl_g_7_7ea0110907.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_7_8426517985
+  tag: tbl_g_7_8426517985
+  slug: tbl_g_7_8426517985
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_7_8426517985)
+  image_relpath: figures/images/tbl_g_7_8426517985.png
+  has_image: true
+  parent_table_id: bang_g_7
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 129
+  pdf_page_end: 129
+- figure_id: MEDIA_tbl_g_8_46ae253bd3
+  tag: tbl_g_8_46ae253bd3
+  slug: tbl_g_8_46ae253bd3
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_46ae253bd3)
+  image_relpath: figures/images/tbl_g_8_46ae253bd3.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_4a045a07ed
+  tag: tbl_g_8_4a045a07ed
+  slug: tbl_g_8_4a045a07ed
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_4a045a07ed)
+  image_relpath: figures/images/tbl_g_8_4a045a07ed.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_6e488bc680
+  tag: tbl_g_8_6e488bc680
+  slug: tbl_g_8_6e488bc680
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_6e488bc680)
+  image_relpath: figures/images/tbl_g_8_6e488bc680.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_797411396b
+  tag: tbl_g_8_797411396b
+  slug: tbl_g_8_797411396b
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_797411396b)
+  image_relpath: figures/images/tbl_g_8_797411396b.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_92a57030ce
+  tag: tbl_g_8_92a57030ce
+  slug: tbl_g_8_92a57030ce
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_92a57030ce)
+  image_relpath: figures/images/tbl_g_8_92a57030ce.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_a7ded94ba6
+  tag: tbl_g_8_a7ded94ba6
+  slug: tbl_g_8_a7ded94ba6
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_a7ded94ba6)
+  image_relpath: figures/images/tbl_g_8_a7ded94ba6.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_c5157655c7
+  tag: tbl_g_8_c5157655c7
+  slug: tbl_g_8_c5157655c7
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_c5157655c7)
+  image_relpath: figures/images/tbl_g_8_c5157655c7.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_e60915c857
+  tag: tbl_g_8_e60915c857
+  slug: tbl_g_8_e60915c857
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_e60915c857)
+  image_relpath: figures/images/tbl_g_8_e60915c857.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_eda93cfdf2
+  tag: tbl_g_8_eda93cfdf2
+  slug: tbl_g_8_eda93cfdf2
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_eda93cfdf2)
+  image_relpath: figures/images/tbl_g_8_eda93cfdf2.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_8_f392d2347b
+  tag: tbl_g_8_f392d2347b
+  slug: tbl_g_8_f392d2347b
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_8_f392d2347b)
+  image_relpath: figures/images/tbl_g_8_f392d2347b.png
+  has_image: true
+  parent_table_id: bang_g_8
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 130
+  pdf_page_end: 130
+- figure_id: MEDIA_tbl_g_9_14188eeea9
+  tag: tbl_g_9_14188eeea9
+  slug: tbl_g_9_14188eeea9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_9_14188eeea9)
+  image_relpath: figures/images/tbl_g_9_14188eeea9.png
+  has_image: true
+  parent_table_id: bang_g_9
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 131
+  pdf_page_end: 131
+- figure_id: MEDIA_tbl_g_9_8c34856a01
+  tag: tbl_g_9_8c34856a01
+  slug: tbl_g_9_8c34856a01
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_9_8c34856a01)
+  image_relpath: figures/images/tbl_g_9_8c34856a01.png
+  has_image: true
+  parent_table_id: bang_g_9
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 131
+  pdf_page_end: 131
+- figure_id: MEDIA_tbl_g_9_95f009ba1e
+  tag: tbl_g_9_95f009ba1e
+  slug: tbl_g_9_95f009ba1e
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_9_95f009ba1e)
+  image_relpath: figures/images/tbl_g_9_95f009ba1e.png
+  has_image: true
+  parent_table_id: bang_g_9
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 131
+  pdf_page_end: 131
+- figure_id: MEDIA_tbl_g_9_dd8419dc63
+  tag: tbl_g_9_dd8419dc63
+  slug: tbl_g_9_dd8419dc63
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_9_dd8419dc63)
+  image_relpath: figures/images/tbl_g_9_dd8419dc63.png
+  has_image: true
+  parent_table_id: bang_g_9
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 131
+  pdf_page_end: 131
+- figure_id: MEDIA_tbl_g_9_f10898dbdd
+  tag: tbl_g_9_f10898dbdd
+  slug: tbl_g_9_f10898dbdd
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_g_9_f10898dbdd)
+  image_relpath: figures/images/tbl_g_9_f10898dbdd.png
+  has_image: true
+  parent_table_id: bang_g_9
+  referenced_in:
+  - annexes/phu_luc_g_he_so_chieu_dai_tinh_toan_cua_cac_cau_kien.md
+  pdf_page_start: 131
+  pdf_page_end: 131
+- figure_id: MEDIA_tbl_h_1_0216e814a5
+  tag: tbl_h_1_0216e814a5
+  slug: tbl_h_1_0216e814a5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_0216e814a5)
+  image_relpath: figures/images/tbl_h_1_0216e814a5.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_0471e3d7f9
+  tag: tbl_h_1_0471e3d7f9
+  slug: tbl_h_1_0471e3d7f9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_0471e3d7f9)
+  image_relpath: figures/images/tbl_h_1_0471e3d7f9.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 133
+  pdf_page_end: 133
+- figure_id: MEDIA_tbl_h_1_0afba31d99
+  tag: tbl_h_1_0afba31d99
+  slug: tbl_h_1_0afba31d99
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_0afba31d99)
+  image_relpath: figures/images/tbl_h_1_0afba31d99.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_0d5e1e19eb
+  tag: tbl_h_1_0d5e1e19eb
+  slug: tbl_h_1_0d5e1e19eb
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_0d5e1e19eb)
+  image_relpath: figures/images/tbl_h_1_0d5e1e19eb.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 133
+  pdf_page_end: 133
+- figure_id: MEDIA_tbl_h_1_174cf95879
+  tag: tbl_h_1_174cf95879
+  slug: tbl_h_1_174cf95879
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_174cf95879)
+  image_relpath: figures/images/tbl_h_1_174cf95879.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 133
+  pdf_page_end: 133
+- figure_id: MEDIA_tbl_h_1_1e99388481
+  tag: tbl_h_1_1e99388481
+  slug: tbl_h_1_1e99388481
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_1e99388481)
+  image_relpath: figures/images/tbl_h_1_1e99388481.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_1fdd8ad83a
+  tag: tbl_h_1_1fdd8ad83a
+  slug: tbl_h_1_1fdd8ad83a
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_1fdd8ad83a)
+  image_relpath: figures/images/tbl_h_1_1fdd8ad83a.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 132
+  pdf_page_end: 132
+- figure_id: MEDIA_tbl_h_1_241e2ddcea
+  tag: tbl_h_1_241e2ddcea
+  slug: tbl_h_1_241e2ddcea
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_241e2ddcea)
+  image_relpath: figures/images/tbl_h_1_241e2ddcea.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_2a4c3052a5
+  tag: tbl_h_1_2a4c3052a5
+  slug: tbl_h_1_2a4c3052a5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_2a4c3052a5)
+  image_relpath: figures/images/tbl_h_1_2a4c3052a5.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 132
+  pdf_page_end: 132
+- figure_id: MEDIA_tbl_h_1_318c319664
+  tag: tbl_h_1_318c319664
+  slug: tbl_h_1_318c319664
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_318c319664)
+  image_relpath: figures/images/tbl_h_1_318c319664.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 133
+  pdf_page_end: 133
+- figure_id: MEDIA_tbl_h_1_3958245634
+  tag: tbl_h_1_3958245634
+  slug: tbl_h_1_3958245634
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_3958245634)
+  image_relpath: figures/images/tbl_h_1_3958245634.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 132
+  pdf_page_end: 132
+- figure_id: MEDIA_tbl_h_1_3a9c57f005
+  tag: tbl_h_1_3a9c57f005
+  slug: tbl_h_1_3a9c57f005
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_3a9c57f005)
+  image_relpath: figures/images/tbl_h_1_3a9c57f005.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 132
+  pdf_page_end: 132
+- figure_id: MEDIA_tbl_h_1_45d69a3e65
+  tag: tbl_h_1_45d69a3e65
+  slug: tbl_h_1_45d69a3e65
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_45d69a3e65)
+  image_relpath: figures/images/tbl_h_1_45d69a3e65.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 132
+  pdf_page_end: 132
+- figure_id: MEDIA_tbl_h_1_5aa6c68672
+  tag: tbl_h_1_5aa6c68672
+  slug: tbl_h_1_5aa6c68672
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_5aa6c68672)
+  image_relpath: figures/images/tbl_h_1_5aa6c68672.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 132
+  pdf_page_end: 132
+- figure_id: MEDIA_tbl_h_1_62afb60b04
+  tag: tbl_h_1_62afb60b04
+  slug: tbl_h_1_62afb60b04
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_62afb60b04)
+  image_relpath: figures/images/tbl_h_1_62afb60b04.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 133
+  pdf_page_end: 133
+- figure_id: MEDIA_tbl_h_1_6a225200ab
+  tag: tbl_h_1_6a225200ab
+  slug: tbl_h_1_6a225200ab
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_6a225200ab)
+  image_relpath: figures/images/tbl_h_1_6a225200ab.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_791309964a
+  tag: tbl_h_1_791309964a
+  slug: tbl_h_1_791309964a
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_791309964a)
+  image_relpath: figures/images/tbl_h_1_791309964a.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 133
+  pdf_page_end: 133
+- figure_id: MEDIA_tbl_h_1_9d06dad700
+  tag: tbl_h_1_9d06dad700
+  slug: tbl_h_1_9d06dad700
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_9d06dad700)
+  image_relpath: figures/images/tbl_h_1_9d06dad700.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 132
+  pdf_page_end: 132
+- figure_id: MEDIA_tbl_h_1_a3a7e2ad0c
+  tag: tbl_h_1_a3a7e2ad0c
+  slug: tbl_h_1_a3a7e2ad0c
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_a3a7e2ad0c)
+  image_relpath: figures/images/tbl_h_1_a3a7e2ad0c.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_d83ea6e07c
+  tag: tbl_h_1_d83ea6e07c
+  slug: tbl_h_1_d83ea6e07c
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_d83ea6e07c)
+  image_relpath: figures/images/tbl_h_1_d83ea6e07c.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_f6ea2f5b90
+  tag: tbl_h_1_f6ea2f5b90
+  slug: tbl_h_1_f6ea2f5b90
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_f6ea2f5b90)
+  image_relpath: figures/images/tbl_h_1_f6ea2f5b90.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 134
+  pdf_page_end: 134
+- figure_id: MEDIA_tbl_h_1_fa4e3e279f
+  tag: tbl_h_1_fa4e3e279f
+  slug: tbl_h_1_fa4e3e279f
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_h_1_fa4e3e279f)
+  image_relpath: figures/images/tbl_h_1_fa4e3e279f.png
+  has_image: true
+  parent_table_id: bang_h
+  referenced_in:
+  - annexes/phu_luc_h_nhom_cau_kien_va_lien_ket_ket_cau_khi_tinh_to.md
+  pdf_page_start: 133
+  pdf_page_end: 133
+- figure_id: MEDIA_tbl_l_1_0333d33b77
+  tag: tbl_l_1_0333d33b77
+  slug: tbl_l_1_0333d33b77
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_0333d33b77)
+  image_relpath: figures/images/tbl_l_1_0333d33b77.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_bu_long_neo.md
+  pdf_page_start: 163
+  pdf_page_end: 163
+- figure_id: MEDIA_tbl_l_1_08d85748f9
+  tag: tbl_l_1_08d85748f9
+  slug: tbl_l_1_08d85748f9
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_08d85748f9)
+  image_relpath: figures/images/tbl_l_1_08d85748f9.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_bu_long_neo.md
+  pdf_page_start: 163
+  pdf_page_end: 163
+- figure_id: MEDIA_tbl_l_1_2d8f57e71b
+  tag: tbl_l_1_2d8f57e71b
+  slug: tbl_l_1_2d8f57e71b
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_2d8f57e71b)
+  image_relpath: figures/images/tbl_l_1_2d8f57e71b.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_bu_long_neo.md
+  pdf_page_start: 163
+  pdf_page_end: 163
+- figure_id: MEDIA_tbl_l_1_3ef8896157
+  tag: tbl_l_1_3ef8896157
+  slug: tbl_l_1_3ef8896157
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_3ef8896157)
+  image_relpath: figures/images/tbl_l_1_3ef8896157.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_bu_long_neo.md
+  pdf_page_start: 163
+  pdf_page_end: 163
+- figure_id: MEDIA_tbl_l_1_4bc8936c38
+  tag: tbl_l_1_4bc8936c38
+  slug: tbl_l_1_4bc8936c38
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_l_1_4bc8936c38)
+  image_relpath: figures/images/tbl_l_1_4bc8936c38.png
+  has_image: true
+  parent_table_id: bang_l_1
+  referenced_in:
+  - annexes/phu_luc_l_bu_long_neo.md
+  pdf_page_start: 163
+  pdf_page_end: 163
+- figure_id: MEDIA_tbl_e_1_a824521746
+  tag: tbl_e_1_a824521746
+  slug: tbl_e_1_a824521746
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_e_1_a824521746)
+  image_relpath: figures/images/tbl_e_1_a824521746.png
+  has_image: true
+  parent_table_id: bang_e_1
+  referenced_in:
+  - annexes/phu_luc_e_cac_he_so_de_tinh_toan_do_ben_cau_kien_co_ke.md
+  pdf_page_start: 119
+  pdf_page_end: 119
+- figure_id: MEDIA_tbl_f_1_a174743965
+  tag: tbl_f_1_a174743965
+  slug: tbl_f_1_a174743965
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_f_1_a174743965)
+  image_relpath: figures/images/tbl_f_1_a174743965.png
+  has_image: true
+  parent_table_id: bang_f_1
+  referenced_in:
+  - annexes/phu_luc_f_he_so_on_dinh_khi_uon_b.md
+  pdf_page_start: 122
+  pdf_page_end: 122

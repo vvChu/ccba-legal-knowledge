@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 29 — Các nút giao dầm với cột</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

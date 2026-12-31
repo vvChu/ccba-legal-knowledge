@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9386_2025",
+  "total_annexes": 5,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_pho_phan_ung_chuyen_vi_dan_hoi",
+      "code": "PHỤ LỤC A",
+      "title": "Phổ phản ứng chuyển vị đàn hồi",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_pho_phan_ung_chuyen_vi_dan_hoi.md",
+      "sha256": "a0cf1c65c1b149a0a43a517013794d269695e0b3813f97f63d70de5681678922",
+      "clauses_count": 3,
+      "pdf_page_start": 127,
+      "pdf_page_end": 128,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_xac_dinh_chuyen_vi_muc_tieu_doi_voi_phan_tich",
+      "code": "PHỤ LỤC B",
+      "title": "Xác định chuyển vị mục tiêu đối với phân tích tĩnh phi tuyến (đẩy dần)",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_xac_dinh_chuyen_vi_muc_tieu_doi_voi_phan_tich.md",
+      "sha256": "34dcaa00906e9ee9afb2556ee4d7f9e517539ec6657684d82ed120388f8b2893",
+      "clauses_count": 7,
+      "pdf_page_start": 128,
+      "pdf_page_end": 131,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_thiet_ke_ban_cua_dam_lien_hop_thep_be_tong_ta",
+      "code": "PHỤ LỤC C",
+      "title": "Thiết kế bản của dầm liên hợp thép-bê tông tại liên kết dầm-cột trong khung chịu mô men",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_c_thiet_ke_ban_cua_dam_lien_hop_thep_be_tong_ta.md",
+      "sha256": "32ed1f9d7c982d184e751f4f449bb5b168e51282547989cb1fa4558f676d9224",
+      "clauses_count": 16,
+      "pdf_page_start": 131,
+      "pdf_page_end": 137,
+      "referenced_by_clauses": [
+        "muc-7-5-4",
+        "muc-7-6-2",
+        "muc-7-6-3",
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_cap_hau_qua_cua_cong_trinh_xay_dung",
+      "code": "PHỤ LỤC D",
+      "title": "Cấp hậu quả của công trình xây dựng",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_d_cap_hau_qua_cua_cong_trinh_xay_dung.md",
+      "sha256": "e4038c4a2204ab5a4f5de5b54657059750586346cd80581b7d272ebf11548ab1",
+      "clauses_count": 1,
+      "pdf_page_start": 137,
+      "pdf_page_end": 137,
+      "referenced_by_clauses": [
+        "muc-4-2-5",
+        "muc-4-4-1",
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_danh_muc_cac_dia_danh_hanh_chinh_cap_tinh_ap",
+      "code": "PHỤ LỤC E",
+      "title": "Danh mục các địa danh hành chính cấp tỉnh áp dụng các loại phổ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_danh_muc_cac_dia_danh_hanh_chinh_cap_tinh_ap.md",
+      "sha256": "4ece9ba9c397e804229565b07621e9cb6ad02d8dba1347bc653a8514140f721b",
+      "clauses_count": 1,
+      "pdf_page_start": 137,
+      "pdf_page_end": 138,
+      "referenced_by_clauses": []
+    }
+  ]
+}

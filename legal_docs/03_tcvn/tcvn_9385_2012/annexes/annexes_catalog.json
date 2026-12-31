@@ -1,0 +1,72 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9385_2012",
+  "total_annexes": 5,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_cac_khia_canh_ky_thuat_cua_hien_tuong_set",
+      "code": "PHỤ LỤC A",
+      "title": "Các khía cạnh kỹ thuật của hiện tượng sét",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_cac_khia_canh_ky_thuat_cua_hien_tuong_set.md",
+      "sha256": "e09f7bec84d8dfa8e06cf40c03643e8aa7cc515ab7c3ae6dbed04cd1593a7558",
+      "clauses_count": 1,
+      "pdf_page_start": 51,
+      "pdf_page_end": 53,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_giai_thich_mot_so_dieu_khoan_cua_tieu_chuan",
+      "code": "PHỤ LỤC B",
+      "title": "Giải thích một số điều khoản của tiêu chuẩn",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_giai_thich_mot_so_dieu_khoan_cua_tieu_chuan.md",
+      "sha256": "916db657c09381473e4980a26b2bde877a0875afce26b139c50a24e3aa11091a",
+      "clauses_count": 1,
+      "pdf_page_start": 53,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_huong_dan_chung_chong_set_cho_thiet_bi_dien_t",
+      "code": "PHỤ LỤC C",
+      "title": "Hướng dẫn chung chống sét cho thiết bị điện trong và trên công trình",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_huong_dan_chung_chong_set_cho_thiet_bi_dien_t.md",
+      "sha256": "860a38503fcae79f19b072902598a1c436fc4a96d18f41144c075681cce94fcd",
+      "clauses_count": 1,
+      "pdf_page_start": 57,
+      "pdf_page_end": 63,
+      "referenced_by_clauses": [
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_mot_so_vi_du_tinh_toan",
+      "code": "PHỤ LỤC D",
+      "title": "Một số ví dụ tính toán",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_mot_so_vi_du_tinh_toan.md",
+      "sha256": "63181d8b97402a83e3c0bd6d5d30719713d574f459895f9ed8b3850e6f8f7520",
+      "clauses_count": 1,
+      "pdf_page_start": 82,
+      "pdf_page_end": 84,
+      "referenced_by_clauses": [
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_huong_dan_su_dung_ban_do_mat_do_set_tren_lanh",
+      "code": "PHỤ LỤC E",
+      "title": "Hướng dẫn sử dụng bản đồ mật độ sét trên lãnh thổ Việt Nam",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_e_huong_dan_su_dung_ban_do_mat_do_set_tren_lanh.md",
+      "sha256": "a557525258d4e87159ec4c18a6fcb18cf00afc1ee798d063444d46ae0fab146a",
+      "clauses_count": 31,
+      "pdf_page_start": 84,
+      "pdf_page_end": 87,
+      "referenced_by_clauses": []
+    }
+  ]
+}

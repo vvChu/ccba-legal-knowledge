@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_e",
   "table_number": "PLE",
-  "table_title": "Bảng Phụ lục E",
+  "part_id": null,
+  "title": "Bảng Phụ lục E",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 19,
   "headers": [
     "Đóng các ống bơm",
     "Thành phần dung dịch (silicát hóa hoặc nhựa)",
@@ -26,7 +32,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Đóng các ống bơm": "Ngày tháng/ ca kíp",
       "Thành phần dung dịch (silicát hóa hoặc nhựa)": "$N^{0}$ lỗ khoan",
       "Bơm dung dịch": "$N^{0}$ ống bơm",
@@ -48,7 +53,6 @@
       "col_19": ""
     },
     {
-      "_row_id": 2,
       "Đóng các ống bơm": "",
       "Thành phần dung dịch (silicát hóa hoặc nhựa)": "",
       "Bơm dung dịch": "",
@@ -70,7 +74,6 @@
       "col_19": ""
     },
     {
-      "_row_id": 3,
       "Đóng các ống bơm": "1",
       "Thành phần dung dịch (silicát hóa hoặc nhựa)": "2",
       "Bơm dung dịch": "3",

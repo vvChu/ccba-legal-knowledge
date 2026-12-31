@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_21",
   "table_number": "21",
-  "table_title": "Bảng 21",
+  "part_id": null,
+  "title": "Bảng 21",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 3,
   "headers": [
     "Tên phòng",
     "Đơn vị tính",
@@ -10,11 +16,13 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Tên phòng": "l - Phòng trạm trưởng và y bác sĩ trực\n2 - Phòng khám\n3 - Phòng tiêm và thủ thuật\n4 - Phòng y tá hồ sơ kiêm phát thuốc\n5 - Kho thuốc và dụng cụ\n6 -Phòng bệnh nhân\n7 - Phòng bệnh nhân nặng và cách li\n8 - Phòng ăn cho bệnh nhân",
-      "Đơn vị tính": "1 phòng\n1 phòng\n1 phòng\n1 phòng\n1 phòng\n1 giường cho 100 học sinh\nTheo chú thích chỗ ngồi",
-      "Diện tích ($m^{2}$)": "18\n18\n18\n12\n12\n6/1 giường\n9/1 giường\n1,2"
+      "Tên phòng": "l - Phòng trạm trưởng và y bác sĩ trực<br>2 - Phòng khám<br>3 - Phòng tiêm và thủ thuật<br>4 - Phòng y tá hồ sơ kiêm phát thuốc<br>5 - Kho thuốc và dụng cụ<br>6 -Phòng bệnh nhân<br>7 - Phòng bệnh nhân nặng và cách li<br>8 - Phòng ăn cho bệnh nhân",
+      "Đơn vị tính": "1 phòng<br>1 phòng<br>1 phòng<br>1 phòng<br>1 phòng<br>1 giường cho 100 học sinh<br>Theo chú thích chỗ ngồi",
+      "Diện tích ($m^{2}$)": "18<br>18<br>18<br>12<br>12<br>6/1 giường<br>9/1 giường<br>1,2"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: a) Trạm y tế trường đại học không thiết kế quá 30 giường bệnh nhân. Dành 1/6 – 1/5 giường cho bệnh nhân nặng và cách li, số giường này phân bổ thành phòng một hoặc hai giường.",
+    "b) Ngoài các quy định trên, khi thiết kế cần tham khảo, tiêu chuẩn thiết kế bệnh viện hiện hành."
+  ]
 }

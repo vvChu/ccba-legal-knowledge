@@ -1,10 +1,25 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_1",
   "table_number": "F.1",
-  "table_title": "Bảng F.1 - Hệ số $c_{x}$ cho các vùng trên tường phẳng, hàng rào và kết cấu tương tự (xem Hình F.1)",
+  "part_id": null,
+  "title": "Bảng F.1 - Hệ số $c_{x}$ cho các vùng trên tường phẳng, hàng rào và kết cấu tương tự (xem Hình F.1)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 7,
+  "headers": [
+    "Hệ số đặc",
+    "Tường",
+    "Vùng",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Hệ số đặc": "Hệ số đặc",
       "Tường": "Tường",
       "Vùng": "A",
@@ -14,7 +29,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 2,
       "Hệ số đặc": "φ = 1,0",
       "Tường": "Thẳng",
       "Vùng": "L/h ≤ 3",
@@ -24,7 +38,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 3,
       "Hệ số đặc": "φ = 1,0",
       "Tường": "Thẳng",
       "Vùng": "L/h = 5",
@@ -34,7 +47,6 @@
       "col_7": "1,2"
     },
     {
-      "_row_id": 4,
       "Hệ số đặc": "φ = 1,0",
       "Tường": "Thẳng",
       "Vùng": "L/h ≥ 10",
@@ -44,7 +56,6 @@
       "col_7": "1,2"
     },
     {
-      "_row_id": 5,
       "Hệ số đặc": "φ = 1,0",
       "Tường": "Có bẻ góc với chiều dài phần bẻ góc không nhỏ hơn h $^{1)}$",
       "Vùng": "2,1",
@@ -54,7 +65,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 6,
       "Hệ số đặc": "φ = 0,8",
       "Tường": "",
       "Vùng": "1,2",
@@ -64,7 +74,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 7,
       "Hệ số đặc": "$^{1)}$ Đối với chiều dài phần bẻ góc trong khoảng từ 0 đến h, có thể xác định $c_{x}$ bằng nội suy tuyến tính.",
       "Tường": "",
       "Vùng": "",
@@ -73,5 +82,6 @@
       "col_6": "",
       "col_7": ""
     }
-  ]
+  ],
+  "footnotes": []
 }

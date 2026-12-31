@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 5 — Độ vươn ra cho phép của mái đón, mái hè phố</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH:**

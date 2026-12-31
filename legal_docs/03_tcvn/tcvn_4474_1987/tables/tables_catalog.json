@@ -25,11 +25,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 1,
-      "pdf_page_end": 5,
+      "pdf_page_end": 3,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "formula-1",
-        "muc-2-2"
+        "muc-2-2",
+        "muc-6-1"
       ]
     },
     {
@@ -53,10 +52,9 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 5,
-      "pdf_page_end": 6,
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-5-11"
       ]
     },
@@ -82,9 +80,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 6,
-      "pdf_page_end": 7,
+      "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-5-15"
       ]
     },
@@ -104,12 +101,13 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 7,
-      "pdf_page_end": 8,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Khi chiều dài đường ống xả vượt quá quy định ở bảng 4 cần đặt thêm giếng thăm."
+      ],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-5-20"
       ]
     },
@@ -137,13 +135,16 @@
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Khi xác đinh lưu lượng nước thải sinh họat trong nhà sản xuất không xét đến lượng nước thải từ các chậu vệ sinh phụ nữ (biđê)",
+        "CHÚ THÍCH 2: Số phần trăm hoạt động đồng thời của chậu rửa và các dụng cụ thu nước thải khác không có trong bảng 5 lấy theo thiết kế công nghệ."
+      ],
       "pdf_page_start": 8,
-      "pdf_page_end": 8,
+      "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-05",
-        "muc-6-4"
+        "muc-6-4",
+        "muc-6-5"
       ]
     },
     {
@@ -164,12 +165,14 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Đường ống có đường kính 50mm thoát nước từ bồn tắm độ dày cho phép là 0,8;",
+        "CHÚ THÍCH 2: ống thoát nước từ nhóm chậu rửa mặt đến xi phông chung cho phép với độ dốc 0,01;"
+      ],
       "pdf_page_start": 8,
-      "pdf_page_end": 8,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-6-6"
       ]
     },
@@ -192,12 +195,16 @@
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH 1: ống có đường kính lớn hơn 200mm độ dốc nhỏ nhất xác định theo tốc độ tự làm sạch nhỏ nhất của nước thải ở độ đầy thiết kế theo quy định trong tiêu chuẩn “ Thoát nước đô thị. Tiêu chuẩn thiết kế”.",
+        "CHÚ THÍCH 2: Độ dốc lớn nhất của đường ống thoát nước không được vượt quá 0,15 ( trừ đường ống nhánh dài đến 1,5m nối từ dụng cụ vệ sinh).",
+        "CHÚ THÍCH 3: Kích thước và độ dốc rãnh cần quy định theo điều kiện đảm bảo tốc độ tự làm sạch của nước thải. Độ dầy rãnh không quá 0,8m chiều cao rãnh. Chiều rộng rãnh không nhỏ hơn 0,2m.",
+        "CHÚ THÍCH 4: Chiều rộng rãnh quy định theo tính toán thủy lực và theo cấu tạo, nhưng khi chiều cao rãnh lớn hơn 0,5m chiều rộng rãnh phải không nhỏ hơn 0,7m."
+      ],
       "pdf_page_start": 8,
-      "pdf_page_end": 8,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-07",
         "muc-6-7"
       ]
     },
@@ -219,12 +226,15 @@
       ],
       "csv_path": "tables/csv/bang_08.csv",
       "json_path": "tables/json/bang_08.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 5,
-      "pdf_page_end": 12,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Đường kính ống đứng cần chọn không nhỏ hơn đường kính lớn nhất của ống nhánh nối với ống",
+        "CHÚ THÍCH 2: đứng;",
+        "CHÚ THÍCH 2: Khi đặt chậu xí đơn ở tầng dưới của nhà nhiều tầng, đường kính ống đứng thông hơi cho phép lấy bằng 50mm;"
+      ],
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-08",
         "muc-5-10",
         "muc-6-8"
       ]
@@ -253,10 +263,9 @@
       "pdf_page_start": 12,
       "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-09",
-        "formula-9",
         "muc-9-10",
-        "muc-9-12"
+        "muc-9-12",
+        "muc-9-16"
       ]
     },
     {
@@ -279,10 +288,9 @@
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 13,
-      "pdf_page_end": 15,
+      "pdf_page_start": 12,
+      "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-10",
         "muc-10-1"
       ]
     },
@@ -304,11 +312,15 @@
       ],
       "csv_path": "tables/csv/bang_phu_luc_1.csv",
       "json_path": "tables/json/bang_phu_luc_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với các địa điểm xây dựng, không có trong danh mục trên có thể lấy trị số cường độ mưa của các địa phương lân cận để tính toán."
+      ],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "phu-luc-1"
+      ]
     }
   ]
 }

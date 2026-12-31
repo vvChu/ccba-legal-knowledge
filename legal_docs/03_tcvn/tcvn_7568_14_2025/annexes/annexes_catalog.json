@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_7568_14_2025",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_chon_dau_bao_chay_tu_dong_theo_tinh_chat_cac",
+      "code": "PHỤ LỤC A",
+      "title": "Chọn đầu báo cháy tự động theo tính chất các cơ sở được trang bị",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_chon_dau_bao_chay_tu_dong_theo_tinh_chat_cac.md",
+      "sha256": "33b29a4be2205cabe6f3c4a09ee877ae28b7f8daf9e0fbca8faa121b2d8e6aad",
+      "clauses_count": 1,
+      "pdf_page_start": 43,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_vi_tri_lap_dat_nut_an_bao_chay_tuy_thuoc_vao",
+      "code": "PHỤ LỤC B",
+      "title": "Vị trí lắp đặt nút ấn báo cháy tùy thuộc vào mục đích của các tòa nhà và các vị trí",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_vi_tri_lap_dat_nut_an_bao_chay_tuy_thuoc_vao.md",
+      "sha256": "a83b882643bb618c62f9a16d9804278a157dd1bebebcd2e9680d4fff9d1d9b7f",
+      "clauses_count": 1,
+      "pdf_page_start": 46,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_tinh_toan_nguon_dien",
+      "code": "PHỤ LỤC C",
+      "title": "Tính toán nguồn diện",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_tinh_toan_nguon_dien.md",
+      "sha256": "bc1cbbb649ea0676ed28c68f273145323ffa75d92e7f73d99ddef6aa382fdf3f",
+      "clauses_count": 10,
+      "pdf_page_start": 47,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": [
+        "muc-5-13",
+        "phu-luc-c"
+      ]
+    }
+  ]
+}

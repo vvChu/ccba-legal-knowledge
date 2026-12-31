@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình H.2 — Sơ đồ tính toán công xôn ngắn khi dầm lắp ghép chạy dọc chiều dài vươn công xôn và tựa khớp lên công xôn</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

@@ -1023,7 +1023,7 @@ Giá trị hệ số $k_\lambda$ phụ thuộc vào độ mảnh hiệu dụng $
 
 | λ<sub>e</sub>= λ/2 | λ<sub>e</sub>= λ | λ<sub>e</sub>= 2λ | λ<sub>e</sub>= ∞ |
 | :--- | :--- | :--- | :--- |
-| Công trình tự do 2 đầu (hoặc hở 2 đầu dòng khí) | ![Sơ đồ](../figures/images/tbl_f_15_9960a7fd4e.png) |  |  |
+| Công trình tự do 2 đầu (hoặc hở 2 đầu dòng khí) | ![Sơ đồ](../figures/images/tbl_f_15_9960a7fd4e.png) | ![Sơ đồ](../figures/images/tbl_f_15_485308e4c3.png) | ![Sơ đồ](../figures/images/tbl_f_15_0a42e84b33.png) |
 
 **Các ký hiệu trong Bảng F.15:**  
 $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió; $\lambda = L/b$.

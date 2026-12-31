@@ -1,36 +1,45 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
+  "table_number": "2",
+  "part_id": null,
   "title": "Bảng 2 - Quy định lắp đặt đầu báo cháy nhiệt kiểu điểm",
-  "data": [
-    [
-      "Độ cao của khu vực bảo vệ (m)",
-      "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)",
-      "Khoảng cách tối đa (m)",
-      "Khoảng cách tối đa (m)"
-    ],
-    [
-      "Độ cao của khu vực bảo vệ (m)",
-      "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)",
-      "Giữa các đầu báo cháy",
-      "Từ đầu báo cháy đến tường nhà"
-    ],
-    [
-      "Đến 3,5",
-      "Đến 25",
-      "5,0",
-      "2,5"
-    ],
-    [
-      "Lớn hơn 3,5 đến 6,0",
-      "Đến 20",
-      "4,5",
-      "2,0"
-    ],
-    [
-      "Lớn hơn 6,0 đến 9,0",
-      "Đến 15",
-      "4,0",
-      "2,0"
-    ]
-  ]
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 4,
+  "headers": [
+    "Độ cao của khu vực bảo vệ (m)",
+    "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)",
+    "Khoảng cách tối đa (m)",
+    "Khoảng cách tối đa (m)"
+  ],
+  "rows": [
+    {
+      "Độ cao của khu vực bảo vệ (m)": "Độ cao của khu vực bảo vệ (m)",
+      "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)": "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)",
+      "Khoảng cách tối đa (m)": "Giữa các đầu báo cháy",
+      "Khoảng cách tối đa (m)_2": "Từ đầu báo cháy đến tường nhà"
+    },
+    {
+      "Độ cao của khu vực bảo vệ (m)": "Đến 3,5",
+      "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)": "Đến 25",
+      "Khoảng cách tối đa (m)": "5,0",
+      "Khoảng cách tối đa (m)_2": "2,5"
+    },
+    {
+      "Độ cao của khu vực bảo vệ (m)": "Lớn hơn 3,5 đến 6,0",
+      "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)": "Đến 20",
+      "Khoảng cách tối đa (m)": "4,5",
+      "Khoảng cách tối đa (m)_2": "2,0"
+    },
+    {
+      "Độ cao của khu vực bảo vệ (m)": "Lớn hơn 6,0 đến 9,0",
+      "Diện tích bảo vệ trung bình của một đầu báo cháy (m2)": "Đến 15",
+      "Khoảng cách tối đa (m)": "4,0",
+      "Khoảng cách tối đa (m)_2": "2,0"
+    }
+  ],
+  "footnotes": []
 }

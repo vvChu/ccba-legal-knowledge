@@ -12,19 +12,19 @@
 
 - [Toàn văn Quy phạm](./tcvn_5574_2018.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `676` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `676` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `577` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `577` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `32` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `13` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  PHẠM VI ÁP DỤNG](./tcvn_5574_2018.md#muc-1) `[L32–L39]`
+- [1  PHẠM VI ÁP DỤNG](./tcvn_5574_2018.md#muc-1) `[L32–L39]` *(tr. 1)*
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_5574_2018.md#muc-2) `[L42–L81]` *(tr. 1)*
 - [3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU](./tcvn_5574_2018.md#muc-3) `[L84–L85]` *(tr. 2)*
 - [3.1  Thuật ngữ và định nghĩa](./tcvn_5574_2018.md#muc-3-1) `[L88–L315]` *(tr. 2)*
-- [3.2  Ký hiệu](./tcvn_5574_2018.md#muc-3-2) `[L318–L319]`
+- [3.2  Ký hiệu](./tcvn_5574_2018.md#muc-3-2) `[L318–L319]` *(tr. 5)*
 - [3.2.1  Nội lực trong tiết diện ngang của cấu kiện do tải trọng và tác động ngoài](./tcvn_5574_2018.md#muc-3-2-1) `[L322–L333]` *(tr. 5)*
 - [3.2.2  Các đặc trưng vật liệu](./tcvn_5574_2018.md#muc-3-2-2) `[L336–L383]` *(tr. 5)*
 - [3.2.3  Các đặc trưng vị trí cốt thép dọc trong tiết diện ngang của cấu kiện](./tcvn_5574_2018.md#muc-3-2-3) `[L386–L405]` *(tr. 6)*
@@ -36,7 +36,7 @@
 - [4.3  Để thực hiện các yêu cầu về điều kiện sử dụng bình thường thì kết cấu cần phải có các đặc trưng ban…](./tcvn_5574_2018.md#muc-4-3) `[L524–L537]` *(tr. 7)*
 - [4.4  Để thực hiện các yêu cầu về độ bền lâu thì kết cấu cần phải có các đặc trưng ban đầu sao cho trong s…](./tcvn_5574_2018.md#muc-4-4) `[L540–L541]` *(tr. 8)*
 - [4.5  Sự an toàn, điều kiện sử dụng, độ bền lâu của kết cấu bê tông và bê tông cốt thép và các yêu cầu khá…](./tcvn_5574_2018.md#muc-4-5) `[L544–L559]` *(tr. 8)*
-- *(… và 517 điều/mục khác trong `clauses.json`)*
+- *(… và 381 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`32` bảng)
 

@@ -1,37 +1,39 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_1",
   "table_number": "G.1",
-  "table_title": "Bảng G.1 - Chênh lệch áp suất qua các bộ phận cản khói",
+  "part_id": null,
+  "title": "Bảng G.1 - Chênh lệch áp suất qua các bộ phận cản khói",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 3,
   "headers": [
     "Loại công trình",
     "Chiều cao trần, m",
-    "Chênh lệch áp suất 1), Pa"
+    "Chênh lệch áp suất <sup>1)</sup>, Pa"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại công trình": "1. Không trang bị sprinkler",
       "Chiều cao trần, m": "Bất kỳ",
-      "Chênh lệch áp suất 1), Pa": "12,5"
+      "Chênh lệch áp suất <sup>1)</sup>, Pa": "12,5"
     },
     {
-      "_row_id": 2,
       "Loại công trình": "2. Có trang bị sprinkler",
       "Chiều cao trần, m": "2,745",
-      "Chênh lệch áp suất 1), Pa": "25"
+      "Chênh lệch áp suất <sup>1)</sup>, Pa": "25"
     },
     {
-      "_row_id": 3,
       "Loại công trình": "2. Có trang bị sprinkler",
       "Chiều cao trần, m": "4,575",
-      "Chênh lệch áp suất 1), Pa": "35"
+      "Chênh lệch áp suất <sup>1)</sup>, Pa": "35"
     },
     {
-      "_row_id": 4,
       "Loại công trình": "2. Có trang bị sprinkler",
       "Chiều cao trần, m": "6,405",
-      "Chênh lệch áp suất 1), Pa": "45"
+      "Chênh lệch áp suất <sup>1)</sup>, Pa": "45"
     }
   ],
   "footnotes": [

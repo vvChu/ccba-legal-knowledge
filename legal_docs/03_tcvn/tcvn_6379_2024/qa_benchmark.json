@@ -63,13 +63,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng 1 - Thông số và kích thước cơ bản của trụ nước chữa cháy của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 1 - Thông số và kích thước cơ bản của trụ nước chữa cháy (tcvn_6379_2024.md#bang-bang-01).",
-    "anchor": "bang-bang-01",
-    "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 5  YÊU CẦU KỸ THUẬT của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5  YÊU CẦU KỸ THUẬT (tcvn_6379_2024.md#muc-5).",
     "anchor": "muc-5",
@@ -164,13 +157,6 @@
     "question": "Quy định tại 5.13  Phần có ren của khớp nối trụ ngầm phải được chế tạo bằng vật liệu có cơ tính không thấp hơn hợp kim đồng có các thông số chính nêu tại Bảng 2. của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.13  Phần có ren của khớp nối trụ ngầm phải được chế tạo bằng vật liệu có cơ tính không thấp hơn hợp kim đồng có các thông số chính nêu tại Bảng 2. (tcvn_6379_2024.md#muc-5-13).",
     "anchor": "muc-5-13",
-    "source_file": "tcvn_6379_2024.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 2 - Cơ tính cơ bản của hợp kim đồng của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 2 - Cơ tính cơ bản của hợp kim đồng (tcvn_6379_2024.md#bang-bang-02).",
-    "anchor": "bang-bang-02",
     "source_file": "tcvn_6379_2024.md",
     "jurisdiction": "CQXD"
   },
@@ -343,30 +329,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình A.1](../figures/images/hinh_a_1.png) của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình A.1](../figures/images/hinh_a_1.png) (annexes/phu_luc_a_cau_tao_tru_nuoc_chua_chay.md#hinh-a_1).",
-    "anchor": "hinh-a_1",
-    "source_file": "annexes/phu_luc_a_cau_tao_tru_nuoc_chua_chay.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình A.2](../figures/images/hinh_a_2.png) của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình A.2](../figures/images/hinh_a_2.png) (annexes/phu_luc_a_cau_tao_tru_nuoc_chua_chay.md#hinh-a_2).",
-    "anchor": "hinh-a_2",
-    "source_file": "annexes/phu_luc_a_cau_tao_tru_nuoc_chua_chay.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại PHỤ LỤC B (quy định) — Lắp đặt trụ nước chữa cháy nổi của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại PHỤ LỤC B (quy định) — Lắp đặt trụ nước chữa cháy nổi (annexes/phu_luc_b_lap_dat_tru_nuoc_chua_chay_noi.md#phu-luc-b).",
     "anchor": "phu-luc-b",
-    "source_file": "annexes/phu_luc_b_lap_dat_tru_nuoc_chua_chay_noi.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình B.1](../figures/images/hinh_b_1.png) của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình B.1](../figures/images/hinh_b_1.png) (annexes/phu_luc_b_lap_dat_tru_nuoc_chua_chay_noi.md#hinh-b_1).",
-    "anchor": "hinh-b_1",
     "source_file": "annexes/phu_luc_b_lap_dat_tru_nuoc_chua_chay_noi.md",
     "jurisdiction": "CQXD"
   },
@@ -378,23 +343,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình C.1](../figures/images/hinh_c_1.png) của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.1](../figures/images/hinh_c_1.png) (annexes/phu_luc_c_cot_lay_nuoc_chua_chay.md#hinh-c_1).",
-    "anchor": "hinh-c_1",
-    "source_file": "annexes/phu_luc_c_cot_lay_nuoc_chua_chay.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại PHỤ LỤC D (tham khảo) — Hố trụ nước chữa cháy ngầm của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại PHỤ LỤC D (tham khảo) — Hố trụ nước chữa cháy ngầm (annexes/phu_luc_d_ho_tru_nuoc_chua_chay_ngam.md#phu-luc-d).",
     "anchor": "phu-luc-d",
-    "source_file": "annexes/phu_luc_d_ho_tru_nuoc_chua_chay_ngam.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình D.1](../figures/images/hinh_d_1.png) của Thiết bị chữa cháy — Trụ nước chữa cháy là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình D.1](../figures/images/hinh_d_1.png) (annexes/phu_luc_d_ho_tru_nuoc_chua_chay_ngam.md#hinh-d_1).",
-    "anchor": "hinh-d_1",
     "source_file": "annexes/phu_luc_d_ho_tru_nuoc_chua_chay_ngam.md",
     "jurisdiction": "CQXD"
   }

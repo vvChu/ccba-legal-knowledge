@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_2",
   "table_number": "PL2",
-  "table_title": "Bảng Phụ lục 2",
+  "part_id": null,
+  "title": "Bảng Phụ lục 2",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 8,
   "headers": [
     "Số đương lượng",
     "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2",
@@ -15,7 +21,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Số đương lượng": "1",
       "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "2",
       "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "3",
@@ -26,48 +31,44 @@
       "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "8"
     },
     {
-      "_row_id": 2,
-      "Số đương lượng": "2\n3\n4\n5\n6\n7\n8\n9\n10\n12\n14\n16\n18\n20\n25\n30\n35\n40\n45",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "0,28\n0,34\n0,37\n0,41\n0,46\n0,50\n0,53\n0,56\n0,57\n0,64\n0,70\n0,74\n0,78\n0,82\n0,91\n1,00\n1,06\n1,15\n1,22",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "0,28\n0,34\n0,39\n0,43\n0,47\n0,50\n0,54\n0,57\n0,60\n0,66\n0,72\n0,75\n0,80\n0,84\n0,93\n1,02\n1,11\n1,19\n1,25",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "0,28\n0,34\n0,39\n0,43\n0,48\n0,50\n0,55\n0,58\n0,61\n0,66\n0,73\n0,76\n0,81\n0,85\n0,94\n1,02\n1,12\n1,19\n1,27",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "0,28\n0,34\n0,39\n0,43\n0,48\n0,50\n0,55\n0,58\n0,63\n0,66\n0,74\n0,76\n0,81\n0,85\n0,95\n1,04\n1,12\n1,20\n1,28",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "0,28\n0,34\n0,40\n0,43\n0,49\n0,53\n0,57\n0,60\n0,64\n0,70\n0,77\n0,81\n0,86\n0,90\n1,01\n1,11\n1,12\n1,19\n1,37",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "0,28\n0,35\n0,41\n0,46\n0,50\n0,54\n0,59\n0,62\n0,65\n0,71\n0,78\n0,83\n0,89\n0,93\n1,05\n1,15\n1,25\n1,43\n1,43",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "0,29\n0,37\n0,44\n0,49\n0,54\n0,59\n0,63\n0,67\n0,71\n0,78\n0,86\n0,92\n0,99\n1,04\n1,18\n1,32\n1,36\n1,38\n1,64"
+      "Số đương lượng": "2<br>3<br>4<br>5<br>6<br>7<br>8<br>9<br>10<br>12<br>14<br>16<br>18<br>20<br>25<br>30<br>35<br>40<br>45",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "0,28<br>0,34<br>0,37<br>0,41<br>0,46<br>0,50<br>0,53<br>0,56<br>0,57<br>0,64<br>0,70<br>0,74<br>0,78<br>0,82<br>0,91<br>1,00<br>1,06<br>1,15<br>1,22",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "0,28<br>0,34<br>0,39<br>0,43<br>0,47<br>0,50<br>0,54<br>0,57<br>0,60<br>0,66<br>0,72<br>0,75<br>0,80<br>0,84<br>0,93<br>1,02<br>1,11<br>1,19<br>1,25",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "0,28<br>0,34<br>0,39<br>0,43<br>0,48<br>0,50<br>0,55<br>0,58<br>0,61<br>0,66<br>0,73<br>0,76<br>0,81<br>0,85<br>0,94<br>1,02<br>1,12<br>1,19<br>1,27",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "0,28<br>0,34<br>0,39<br>0,43<br>0,48<br>0,50<br>0,55<br>0,58<br>0,63<br>0,66<br>0,74<br>0,76<br>0,81<br>0,85<br>0,95<br>1,04<br>1,12<br>1,20<br>1,28",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "0,28<br>0,34<br>0,40<br>0,43<br>0,49<br>0,53<br>0,57<br>0,60<br>0,64<br>0,70<br>0,77<br>0,81<br>0,86<br>0,90<br>1,01<br>1,11<br>1,12<br>1,19<br>1,37",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "0,28<br>0,35<br>0,41<br>0,46<br>0,50<br>0,54<br>0,59<br>0,62<br>0,65<br>0,71<br>0,78<br>0,83<br>0,89<br>0,93<br>1,05<br>1,15<br>1,25<br>1,43<br>1,43",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "0,29<br>0,37<br>0,44<br>0,49<br>0,54<br>0,59<br>0,63<br>0,67<br>0,71<br>0,78<br>0,86<br>0,92<br>0,99<br>1,04<br>1,18<br>1,32<br>1,36<br>1,38<br>1,64"
     },
     {
-      "_row_id": 3,
-      "Số đương lượng": "50\n60\n70\n80\n90\n100\n120\n140\n160\n180\n200\n220\n240",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "1,28\n1,50\n1,50\n1,61\n1,70\n1,82\n2,0\n2,21\n2,33\n2,47\n2,63\n2,77\n2,91",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "1,32\n1,46\n1,57\n1,68\n1,79\n1,88\n2,06\n2,29\n2,43\n2,56\n2,74\n2,86\n3,02",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "1,33\n1,46\n1,58\n1,70\n1,79\n1,91\n2,09\n2,30\n2,44\n2,58\n2,76\n2,90\n3,06",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "1,34\n1,47\n1,60\n1,71\n1,81\n1,92\n2,12\n2,32\n2,48\n2,62\n2,78\n2,94\n3,06",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "1,44\n1,58\n1,73\n1,86\n1,98\n2,10\n2,30\n2,51\n2,70\n2,84\n3,04\n3,22\n3,38",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "1,52\n1,67\n1,81\n1,95\n2,07\n2,20\n2,43\n2,65\n2,85\n3,00\n3,23\n3,41\n3,58",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "1,75\n1,96\n2,12\n2,24\n2,43\n2,62\n2,88\n3,17\n3,42\n3,64\n3,89\n4,08\n4,34"
+      "Số đương lượng": "50<br>60<br>70<br>80<br>90<br>100<br>120<br>140<br>160<br>180<br>200<br>220<br>240",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "1,28<br>1,50<br>1,50<br>1,61<br>1,70<br>1,82<br>2,0<br>2,21<br>2,33<br>2,47<br>2,63<br>2,77<br>2,91",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "1,32<br>1,46<br>1,57<br>1,68<br>1,79<br>1,88<br>2,06<br>2,29<br>2,43<br>2,56<br>2,74<br>2,86<br>3,02",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "1,33<br>1,46<br>1,58<br>1,70<br>1,79<br>1,91<br>2,09<br>2,30<br>2,44<br>2,58<br>2,76<br>2,90<br>3,06",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "1,34<br>1,47<br>1,60<br>1,71<br>1,81<br>1,92<br>2,12<br>2,32<br>2,48<br>2,62<br>2,78<br>2,94<br>3,06",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "1,44<br>1,58<br>1,73<br>1,86<br>1,98<br>2,10<br>2,30<br>2,51<br>2,70<br>2,84<br>3,04<br>3,22<br>3,38",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "1,52<br>1,67<br>1,81<br>1,95<br>2,07<br>2,20<br>2,43<br>2,65<br>2,85<br>3,00<br>3,23<br>3,41<br>3,58",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "1,75<br>1,96<br>2,12<br>2,24<br>2,43<br>2,62<br>2,88<br>3,17<br>3,42<br>3,64<br>3,89<br>4,08<br>4,34"
     },
     {
-      "_row_id": 4,
-      "Số đương lượng": "260\n280\n300\n320\n340\n360\n380\n400\n430\n500\n550\n600\n650\n700\n750\n800\n850\n900\n950\n1000\n1100\n1200\n1300\n1400\n1500\n1600",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "3,03\n3,15\n3,26\n3,74\n3,87\n3,99\n4,12\n4,25\n4,63\n4,93\n5,73\n6,08\n6,46\n6,76\n7,07\n7,40\n8,58\n8,93\n9,25\n9,64\n10,20\n11,02\n13,00\n13,80\n14,54\n15,32",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "3,14\n3,28\n3,40\n3,87\n3,99\n4,12\n4,28\n4,42\n4,77\n5,06\n5,92\n6,26\n6,60\n7,00\n7,33\n7,63\n8,81\n9,19\n9,55\n9,92\n10,46\n11,16\n13,32\n14,12\n14,90\n15,69",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "3,18\n3,33\n3,43\n3,90\n4,02\n4,14\n4,32\n4,44\n4,80\n5,06\n5,94\n6,30\n6,67\n7,03\n7,36\n7,71\n8,87\n9,22\n9,63\n9,96\n10,68\n11,41\n13,40\n14,00\n14,98\n15,78",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "3,20\n3,34\n3,46\n3,92\n4,06\n4,20\n4,32\n4,48\n4,88\n5,16\n6,02\n6,34\n6,70\n7,06\n7,40\n7,80\n8,96\n9,30\n9,65\n10,04\n10,78\n11,48\n13,46\n14,32\n15,08\n15,88",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "3,52\n3,70\n3,83\n4,30\n4,46\n4,58\n4,72\n4,94\n5,31\n5,51\n6,32\n6,90\n7,30\n7,70\n8,08\n8,36\n9,63\n9,99\n10,34\n10,64\n11,56\n12,34\n14,36\n15,26\n16,02\n16,91",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "3,75\n3,91\n4,07\n4,54\n4,71\n4,88\n5,04\n5,20\n5,59\n5,17\n6,89\n7,30\n7,70\n8,09\n8,48\n8,86\n10,08\n10,50\n10,91\n11,32\n12,14\n12,93\n15,01\n15,83\n16,74\n17,60",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "4,52\n4,47\n4,93\n5,46\n5,67\n5,88\n6,07\n6,40\n6,73\n7,14\n8,25\n8,68\n9,22\n9,69\n10,10\n10,56\n11,85\n12,28\n12,86\n13,34\n14,83\n15,15\n17,38\n18,20\n19,10\n20,24"
+      "Số đương lượng": "260<br>280<br>300<br>320<br>340<br>360<br>380<br>400<br>430<br>500<br>550<br>600<br>650<br>700<br>750<br>800<br>850<br>900<br>950<br>1000<br>1100<br>1200<br>1300<br>1400<br>1500<br>1600",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "3,03<br>3,15<br>3,26<br>3,74<br>3,87<br>3,99<br>4,12<br>4,25<br>4,63<br>4,93<br>5,73<br>6,08<br>6,46<br>6,76<br>7,07<br>7,40<br>8,58<br>8,93<br>9,25<br>9,64<br>10,20<br>11,02<br>13,00<br>13,80<br>14,54<br>15,32",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "3,14<br>3,28<br>3,40<br>3,87<br>3,99<br>4,12<br>4,28<br>4,42<br>4,77<br>5,06<br>5,92<br>6,26<br>6,60<br>7,00<br>7,33<br>7,63<br>8,81<br>9,19<br>9,55<br>9,92<br>10,46<br>11,16<br>13,32<br>14,12<br>14,90<br>15,69",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "3,18<br>3,33<br>3,43<br>3,90<br>4,02<br>4,14<br>4,32<br>4,44<br>4,80<br>5,06<br>5,94<br>6,30<br>6,67<br>7,03<br>7,36<br>7,71<br>8,87<br>9,22<br>9,63<br>9,96<br>10,68<br>11,41<br>13,40<br>14,00<br>14,98<br>15,78",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "3,20<br>3,34<br>3,46<br>3,92<br>4,06<br>4,20<br>4,32<br>4,48<br>4,88<br>5,16<br>6,02<br>6,34<br>6,70<br>7,06<br>7,40<br>7,80<br>8,96<br>9,30<br>9,65<br>10,04<br>10,78<br>11,48<br>13,46<br>14,32<br>15,08<br>15,88",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "3,52<br>3,70<br>3,83<br>4,30<br>4,46<br>4,58<br>4,72<br>4,94<br>5,31<br>5,51<br>6,32<br>6,90<br>7,30<br>7,70<br>8,08<br>8,36<br>9,63<br>9,99<br>10,34<br>10,64<br>11,56<br>12,34<br>14,36<br>15,26<br>16,02<br>16,91",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "3,75<br>3,91<br>4,07<br>4,54<br>4,71<br>4,88<br>5,04<br>5,20<br>5,59<br>5,17<br>6,89<br>7,30<br>7,70<br>8,09<br>8,48<br>8,86<br>10,08<br>10,50<br>10,91<br>11,32<br>12,14<br>12,93<br>15,01<br>15,83<br>16,74<br>17,60",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "4,52<br>4,47<br>4,93<br>5,46<br>5,67<br>5,88<br>6,07<br>6,40<br>6,73<br>7,14<br>8,25<br>8,68<br>9,22<br>9,69<br>10,10<br>10,56<br>11,85<br>12,28<br>12,86<br>13,34<br>14,83<br>15,15<br>17,38<br>18,20<br>19,10<br>20,24"
     },
     {
-      "_row_id": 5,
-      "Số đương lượng": "1700\n1800\n1900\n2000\n2200\n2400\n2600\n2800\n3000\n3200\n3400\n3600\n3800\n4000\n4200\n4400\n4600\n4800\n5000",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "16,08\n16,84\n17,58\n18,33\n19,81\n21,28\n22,73\n24,18\n25,61\n27,04\n28,46\n29,87\n31,28\n32,68\n34,07\n35,46\n36,83\n38,22\n39,60",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "16,46\n17,23\n18,00\n18,75\n20,21\n21,74\n23,22\n24,69\n26,14\n27,39\n29,03\n30,46\n31,86\n33,30\n34,72\n36,12\n37,53\n38,82\n40,32",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "16,57\n17,34\n18,10\n18,86\n20,37\n21,87\n23,35\n24,82\n26,28\n27,89\n29,18\n30,62\n32,05\n33,47\n34,09\n36,30\n37,71\n39,11\n40,51",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "16,66\n17,44\n18,21\n18,97\n20,49\n22,00\n23,48\n24,96\n26,43\n29,00\n29,34\n30,78\n32,22\n33,65\n35,06\n36,48\n37,89\n39,30\n40,70",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "17,73\n18,54\n19,35\n20,15\n21,74\n23,31\n24,86\n26,41\n27,94\n29,46\n30,96\n32,46\n33,95\n35,43\n36,90\n38,38\n39,84\n41,30\n42,75",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "18,45\n19,29\n20,12\n20,94\n22,58\n24,20\n25,80\n27,38\n28,95\n30,51\n32,06\n33,60\n35,13\n36,65\n38,16\n39,67\n41,16\n42,66\n44,14",
-      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "21,34\n22,30\n23,24\n24,17\n26,01\n27,83\n29,62\n31,40\n33,15\n34,89\n36,62\n38,32\n40,02\n41,71\n43,38\n45,04\n47,70\n48,34\n49,97"
+      "Số đương lượng": "1700<br>1800<br>1900<br>2000<br>2200<br>2400<br>2600<br>2800<br>3000<br>3200<br>3400<br>3600<br>3800<br>4000<br>4200<br>4400<br>4600<br>4800<br>5000",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 100 — Khi hệ số dùng nước không đều (m) — 2,2": "16,08<br>16,84<br>17,58<br>18,33<br>19,81<br>21,28<br>22,73<br>24,18<br>25,61<br>27,04<br>28,46<br>29,87<br>31,28<br>32,68<br>34,07<br>35,46<br>36,83<br>38,22<br>39,60",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 125 — Khi hệ số dùng nước không đều (m) — 2,16": "16,46<br>17,23<br>18,00<br>18,75<br>20,21<br>21,74<br>23,22<br>24,69<br>26,14<br>27,39<br>29,03<br>30,46<br>31,86<br>33,30<br>34,72<br>36,12<br>37,53<br>38,82<br>40,32",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 150 — Khi hệ số dùng nước không đều (m) — 2,15": "16,57<br>17,34<br>18,10<br>18,86<br>20,37<br>21,87<br>23,35<br>24,82<br>26,28<br>27,89<br>29,18<br>30,62<br>32,05<br>33,47<br>34,09<br>36,30<br>37,71<br>39,11<br>40,51",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 200 — Khi hệ số dùng nước không đều (m) — 2,14": "16,66<br>17,44<br>18,21<br>18,97<br>20,49<br>22,00<br>23,48<br>24,96<br>26,43<br>29,00<br>29,34<br>30,78<br>32,22<br>33,65<br>35,06<br>36,48<br>37,89<br>39,30<br>40,70",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 250 — Khi hệ số dùng nước không đều (m) — 2,05": "17,73<br>18,54<br>19,35<br>20,15<br>21,74<br>23,31<br>24,86<br>26,41<br>27,94<br>29,46<br>30,96<br>32,46<br>33,95<br>35,43<br>36,90<br>38,38<br>39,84<br>41,30<br>42,75",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 300 — Khi hệ số dùng nước không đều (m) — 2": "18,45<br>19,29<br>20,12<br>20,94<br>22,58<br>24,20<br>25,80<br>27,38<br>28,95<br>30,51<br>32,06<br>33,60<br>35,13<br>36,65<br>38,16<br>39,67<br>41,16<br>42,66<br>44,14",
+      "Lưu lượng nước 1/s khi tiêu chuẩn dùng nước 1/ng.ng.đ — 400 — Khi hệ số dùng nước không đều (m) — 1,85": "21,34<br>22,30<br>23,24<br>24,17<br>26,01<br>27,83<br>29,62<br>31,40<br>33,15<br>34,89<br>36,62<br>38,32<br>40,02<br>41,71<br>43,38<br>45,04<br>47,70<br>48,34<br>49,97"
     }
   ],
   "footnotes": []

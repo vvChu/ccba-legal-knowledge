@@ -86,8 +86,7 @@ trong đó: R là điện trở nối đất tính bằng ôm ();
 &nbsp;&nbsp;&nbsp;&nbsp;\- Ứng dụng của công thức:
 
 
-<a id="phu-luc-b-muc-5"></a>
-## 5  $M^{3}$ BÊ TÔNG CỐT THÉP TRONG ĐẤT 100 M THÌ ĐIỆN TRỞ NỐI ĐẤT XẤP XỈ 10 .
+**5.** $M^{3}$ BÊ TÔNG CỐT THÉP TRONG ĐẤT 100 M THÌ ĐIỆN TRỞ NỐI ĐẤT XẤP XỈ 10 .
 
 Các chân đế móng trong đất 100 m có giá trị điện trở sau:
 

@@ -25,8 +25,7 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "hinh-1"
+        "muc-5"
       ]
     },
     {
@@ -45,13 +44,16 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Trên phần nhô ra chỉ được làm ban công, không được che chắn tạo thành lô-gia hay buồng. &nbsp;&nbsp;\\- Trường hợp lộ giới có chiều rộng trên 15 m nhưng chiều rộng vỉa hè nhỏ hơn 3 m, thì độ vươn ban công tối đa là 1,2 m.",
+        "&nbsp;&nbsp;\\- Trên phần nhô ra chỉ được làm ban công, không được che chắn tạo thành lô-gia hay buồng.",
+        "&nbsp;&nbsp;\\- Trường hợp lộ giới có chiều rộng trên 15 m nhưng chiều rộng vỉa hè nhỏ hơn 3 m, thì độ vươn ban công tối đa là 1,2 m."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-02",
-        "hinh-5"
+        "muc-6"
       ]
     },
     {
@@ -80,7 +82,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-7"
       ]
     }

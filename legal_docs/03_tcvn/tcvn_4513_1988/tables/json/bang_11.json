@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_11",
   "table_number": "11",
-  "table_title": "Bảng 11",
+  "part_id": null,
+  "title": "Bảng 11",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 7,
   "headers": [
     "Hệ số",
     "Loại nhà — Nhà tắm công cộng, nhà trẻ",
@@ -14,7 +20,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Hệ số": "α",
       "Loại nhà — Nhà tắm công cộng, nhà trẻ": "1,2",
       "Loại nhà — Bệnh viện, phòng khám đa khoa": "1,4",
@@ -24,5 +29,7 @@
       "Loại nhà — Nhà ở tập thể, nhà trọ, khách sạn, kí túc xá": "2,5"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: 1. Lưu lượng nước tính toán trong một giây dùng cho nhu cầu sinh hoạt trong các loại nhà"
+  ]
 }

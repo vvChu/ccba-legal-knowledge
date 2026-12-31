@@ -8,12 +8,14 @@
     "jurisdiction": "CQXD",
     "line_start": 112,
     "line_end": 121,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 3,
+    "pdf_page_end": 3,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -34,6 +36,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14176-2",
@@ -57,6 +61,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -77,6 +83,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177-1"
@@ -99,6 +107,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -119,6 +129,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -139,6 +151,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -153,12 +167,14 @@
     "jurisdiction": "CQXD",
     "line_start": 204,
     "line_end": 215,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 4,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -172,33 +188,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 218,
-    "line_end": 236,
-    "pdf_page_start": 4,
+    "line_end": 253,
+    "pdf_page_start": 5,
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-3",
-    "anchor": "hinh-3",
-    "title": "![Hình 3](figures/images/hinh_3.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 3.2  Ký hiệu > ![Hình 3](figures/images/hinh_3.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 239,
-    "line_end": 253,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-3"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177-1"
@@ -221,6 +221,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -241,6 +243,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -261,6 +265,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177-1"
@@ -283,6 +289,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"
@@ -305,6 +313,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -325,6 +335,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -345,6 +357,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -365,6 +379,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -385,6 +401,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14176-2"
@@ -407,6 +425,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -420,33 +440,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 435,
-    "line_end": 438,
-    "pdf_page_start": 7,
-    "pdf_page_end": 8,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-4",
-    "anchor": "hinh-4",
-    "title": "![Hình 4](figures/images/hinh_4.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.1  Quá trình quản lý thông tin - Các hoạt động đánh giá và xác định nhu cầu > ![Hình 4](figures/images/hinh_4.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 441,
     "line_end": 471,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 7,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-4"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -461,12 +465,14 @@
     "jurisdiction": "CQXD",
     "line_start": 474,
     "line_end": 475,
-    "pdf_page_start": 8,
-    "pdf_page_end": 8,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -481,12 +487,14 @@
     "jurisdiction": "CQXD",
     "line_start": 477,
     "line_end": 520,
-    "pdf_page_start": 8,
-    "pdf_page_end": 9,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -501,12 +509,14 @@
     "jurisdiction": "CQXD",
     "line_start": 522,
     "line_end": 537,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -521,12 +531,14 @@
     "jurisdiction": "CQXD",
     "line_start": 539,
     "line_end": 554,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -541,12 +553,14 @@
     "jurisdiction": "CQXD",
     "line_start": 556,
     "line_end": 575,
-    "pdf_page_start": 9,
-    "pdf_page_end": 9,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -560,33 +574,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 577,
-    "line_end": 580,
-    "pdf_page_start": 9,
+    "line_end": 605,
+    "pdf_page_start": 10,
     "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-5",
-    "anchor": "hinh-5",
-    "title": "![Hình 5](figures/images/hinh_5.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.2  Quá trình quản lý thông tin - Hồ sơ yêu cầu > ![Hình 5](figures/images/hinh_5.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 583,
-    "line_end": 605,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-5"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -607,6 +605,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -627,6 +627,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -647,6 +649,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -667,6 +671,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -687,6 +693,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -707,6 +715,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -727,6 +737,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -747,6 +759,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -760,33 +774,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 774,
-    "line_end": 777,
+    "line_end": 810,
     "pdf_page_start": 12,
     "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-6",
-    "anchor": "hinh-6",
-    "title": "![Hình 6](figures/images/hinh_6.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.3  Quá trình quản lý thông tin - Hồ sơ đề xuất > ![Hình 6](figures/images/hinh_6.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 780,
-    "line_end": 810,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-6"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -807,6 +805,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -822,11 +822,13 @@
     "line_start": 816,
     "line_end": 833,
     "pdf_page_start": 12,
-    "pdf_page_end": 13,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -847,6 +849,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -867,6 +871,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -887,6 +893,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -907,6 +915,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -927,6 +937,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -947,6 +959,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -960,33 +974,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 983,
-    "line_end": 986,
+    "line_end": 1019,
     "pdf_page_start": 14,
     "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-7",
-    "anchor": "hinh-7",
-    "title": "![Hình 7](figures/images/hinh_7.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.4  Quá trình quản lý thông tin - Thỏa thuận > ![Hình 7](figures/images/hinh_7.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 989,
-    "line_end": 1019,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-7"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1007,6 +1005,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1027,6 +1027,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1047,6 +1049,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1067,6 +1071,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1080,33 +1086,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 1070,
-    "line_end": 1073,
+    "line_end": 1096,
     "pdf_page_start": 16,
     "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-8",
-    "anchor": "hinh-8",
-    "title": "![Hình 8](figures/images/hinh_8.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.5  Quá trình quản lý thông tin - Huy động > ![Hình 8](figures/images/hinh_8.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1076,
-    "line_end": 1096,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-8"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1127,6 +1117,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1147,6 +1139,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1167,6 +1161,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1187,6 +1183,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1207,6 +1205,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1227,6 +1227,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1240,33 +1242,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 1201,
-    "line_end": 1204,
+    "line_end": 1235,
     "pdf_page_start": 17,
     "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-9",
-    "anchor": "hinh-9",
-    "title": "![Hình 9](figures/images/hinh_9.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.6  Quá trình quản lý thông tin - Các hoạt động hợp tác tạo lập thông tin > ![Hình 9](figures/images/hinh_9.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1207,
-    "line_end": 1235,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-9"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1287,6 +1273,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1307,6 +1295,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1327,6 +1317,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1347,6 +1339,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1367,6 +1361,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1380,33 +1376,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 1295,
-    "line_end": 1298,
+    "line_end": 1325,
     "pdf_page_start": 18,
     "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-10",
-    "anchor": "hinh-10",
-    "title": "![Hình 10](figures/images/hinh_10.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.7  Quá trình quản lý thông tin - Chuyển giao mô hình thông tin > ![Hình 10](figures/images/hinh_10.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1301,
-    "line_end": 1325,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-10"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1427,6 +1407,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1447,6 +1429,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1467,6 +1451,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1480,33 +1466,17 @@
     "source_file": "tcvn_iso_19650_2_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 1353,
-    "line_end": 1356,
-    "pdf_page_start": 19,
-    "pdf_page_end": 21,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-11",
-    "anchor": "hinh-11",
-    "title": "![Hình 11](figures/images/hinh_11.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > 5.8  Quá trình quản lý thông tin - Kết thúc chuyển giao dự án > ![Hình 11](figures/images/hinh_11.png)",
-    "source_file": "tcvn_iso_19650_2_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1359,
     "line_end": 1382,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 19,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-11"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1521,12 +1491,14 @@
     "jurisdiction": "CQXD",
     "line_start": 2,
     "line_end": 3,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1547,6 +1519,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1561,12 +1535,14 @@
     "jurisdiction": "CQXD",
     "line_start": 10,
     "line_end": 13,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177-2"
@@ -1582,33 +1558,17 @@
     "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
     "jurisdiction": "CQXD",
     "line_start": 16,
-    "line_end": 19,
+    "line_end": 34,
     "pdf_page_start": 21,
     "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-b_1",
-    "anchor": "hinh-b_1",
-    "title": "![Hình B.1](../figures/images/hinh_b_1.png)",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > ![Hình B.1](../figures/images/hinh_b_1.png)",
-    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
-    "jurisdiction": "CQXD",
-    "line_start": 22,
-    "line_end": 34,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-b_1"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1623,12 +1583,14 @@
     "jurisdiction": "CQXD",
     "line_start": 37,
     "line_end": 44,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 22,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1643,12 +1605,14 @@
     "jurisdiction": "CQXD",
     "line_start": 47,
     "line_end": 48,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 22,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1663,12 +1627,14 @@
     "jurisdiction": "CQXD",
     "line_start": 51,
     "line_end": 56,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 22,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1683,12 +1649,14 @@
     "jurisdiction": "CQXD",
     "line_start": 59,
     "line_end": 68,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 22,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1703,12 +1671,14 @@
     "jurisdiction": "CQXD",
     "line_start": 71,
     "line_end": 76,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 22,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1724,11 +1694,13 @@
     "line_start": 79,
     "line_end": 90,
     "pdf_page_start": 22,
-    "pdf_page_end": 24,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1743,12 +1715,14 @@
     "jurisdiction": "CQXD",
     "line_start": 93,
     "line_end": 118,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 22,
+    "pdf_page_end": 23,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1763,12 +1737,14 @@
     "jurisdiction": "CQXD",
     "line_start": 121,
     "line_end": 186,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 23,
+    "pdf_page_end": 23,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1783,12 +1759,14 @@
     "jurisdiction": "CQXD",
     "line_start": 189,
     "line_end": 236,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 23,
+    "pdf_page_end": 24,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1803,12 +1781,14 @@
     "jurisdiction": "CQXD",
     "line_start": 239,
     "line_end": 246,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 24,
+    "pdf_page_end": 24,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1829,6 +1809,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1843,12 +1825,14 @@
     "jurisdiction": "CQXD",
     "line_start": 253,
     "line_end": 258,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 24,
+    "pdf_page_end": 24,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14176-2"
@@ -1864,35 +1848,18 @@
     "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
     "jurisdiction": "CQXD",
     "line_start": 261,
-    "line_end": 262,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-b-1",
-    "anchor": "bang-bang-b-1",
-    "title": "Bảng B.1 - Mã trạng thái cho các công-te-nơ thông tin trong môi trường dữ liệu chung",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > Bảng B.1 - Mã trạng thái cho các công-te-nơ thông tin trong môi trường dữ liệu chung",
-    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
-    "jurisdiction": "CQXD",
-    "line_start": 265,
     "line_end": 286,
     "pdf_page_start": 24,
     "pdf_page_end": 25,
     "adjacency": {
       "tables": [
+        "bang-bang-b-1",
         "bang_b_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1907,12 +1874,14 @@
     "jurisdiction": "CQXD",
     "line_start": 289,
     "line_end": 298,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1927,12 +1896,14 @@
     "jurisdiction": "CQXD",
     "line_start": 301,
     "line_end": 308,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14176-2"
@@ -1955,6 +1926,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1969,12 +1942,14 @@
     "jurisdiction": "CQXD",
     "line_start": 315,
     "line_end": 332,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1990,11 +1965,13 @@
     "line_start": 335,
     "line_end": 336,
     "pdf_page_start": 25,
-    "pdf_page_end": 26,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2009,12 +1986,14 @@
     "jurisdiction": "CQXD",
     "line_start": 339,
     "line_end": 366,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 11866:2017",
@@ -2035,12 +2014,14 @@
     "jurisdiction": "CQXD",
     "line_start": 369,
     "line_end": 370,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2055,12 +2036,14 @@
     "jurisdiction": "CQXD",
     "line_start": 373,
     "line_end": 374,
-    "pdf_page_start": 26,
-    "pdf_page_end": 26,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2075,12 +2058,102 @@
     "jurisdiction": "CQXD",
     "line_start": 377,
     "line_end": 378,
-    "pdf_page_start": 26,
-    "pdf_page_end": 26,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-3-1",
+    "anchor": "phu-luc-1-muc-3-1",
+    "title": "3.1  Thuật ngữ và định nghĩa",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 3.1  Thuật ngữ và định nghĩa",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 381,
+    "line_end": 382,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-3-1-1",
+    "anchor": "phu-luc-1-muc-3-1-1",
+    "title": "3.1.1  Thuật ngữ chung",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 3.1  Thuật ngữ và định nghĩa > 3.1.1  Thuật ngữ chung",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 385,
+    "line_end": 386,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-3-1-2",
+    "anchor": "phu-luc-1-muc-3-1-2",
+    "title": "3.1.2  Các thuật ngữ liên quan đến tài sản và dự án (terms related to assets and projects)",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 3.1  Thuật ngữ và định nghĩa > 3.1.2  Các thuật ngữ liên quan đến tài sản và dự án (terms related to assets and projects)",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 389,
+    "line_end": 390,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-3-2",
+    "anchor": "phu-luc-1-muc-3-2",
+    "title": "3.2  Ký hiệu",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 3.1  Thuật ngữ và định nghĩa > 3.2  Ký hiệu",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 393,
+    "line_end": 394,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2095,12 +2168,14 @@
     "jurisdiction": "CQXD",
     "line_start": 397,
     "line_end": 398,
-    "pdf_page_start": 26,
-    "pdf_page_end": 26,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2115,12 +2190,190 @@
     "jurisdiction": "CQXD",
     "line_start": 401,
     "line_end": 402,
-    "pdf_page_start": 26,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-1",
+    "anchor": "phu-luc-1-muc-5-1",
+    "title": "5.1  Quá trình quản lý thông tin - Các hoạt động đánh giá và xác định nhu cầu",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 3.2  Ký hiệu > 5.1  Quá trình quản lý thông tin - Các hoạt động đánh giá và xác định nhu cầu",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 405,
+    "line_end": 406,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-2",
+    "anchor": "phu-luc-1-muc-5-2",
+    "title": "5.2  Quá trình quản lý thông tin - Hồ sơ yêu cầu",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 5.1  Quá trình quản lý thông tin - Các hoạt động đánh giá và xác định nhu cầu > 5.2  Quá trình quản lý thông tin - Hồ sơ yêu cầu",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 409,
+    "line_end": 410,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-3",
+    "anchor": "phu-luc-1-muc-5-3",
+    "title": "5.3  Quá trình quản lý thông tin - Hồ sơ đề xuất",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 5.2  Quá trình quản lý thông tin - Hồ sơ yêu cầu > 5.3  Quá trình quản lý thông tin - Hồ sơ đề xuất",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 413,
+    "line_end": 414,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-4",
+    "anchor": "phu-luc-1-muc-5-4",
+    "title": "5.4  Quá trình quản lý thông tin - Thỏa thuận",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 5.3  Quá trình quản lý thông tin - Hồ sơ đề xuất > 5.4  Quá trình quản lý thông tin - Thỏa thuận",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 417,
+    "line_end": 418,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-5",
+    "anchor": "phu-luc-1-muc-5-5",
+    "title": "5.5  Quá trình quản lý thông tin - Huy động",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 5.4  Quá trình quản lý thông tin - Thỏa thuận > 5.5  Quá trình quản lý thông tin - Huy động",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 421,
+    "line_end": 422,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-6",
+    "anchor": "phu-luc-1-muc-5-6",
+    "title": "5.6  Quá trình quản lý thông tin - Các hoạt động hợp tác tạo lập thông tin",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 5.5  Quá trình quản lý thông tin - Huy động > 5.6  Quá trình quản lý thông tin - Các hoạt động hợp tác tạo lập thông tin",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 425,
+    "line_end": 426,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-7",
+    "anchor": "phu-luc-1-muc-5-7",
+    "title": "5.7  Quá trình quản lý thông tin - Chuyển giao mô hình thông tin",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 5.6  Quá trình quản lý thông tin - Các hoạt động hợp tác tạo lập thông tin > 5.7  Quá trình quản lý thông tin - Chuyển giao mô hình thông tin",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 429,
+    "line_end": 430,
+    "pdf_page_start": 25,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-1-muc-5-8",
+    "anchor": "phu-luc-1-muc-5-8",
+    "title": "5.8  Quá trình quản lý thông tin - Kết thúc chuyển giao dự án",
+    "breadcrumb": "TCVN ISO 19650-2:2021 > Phụ lục (phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien) > 5.7  Quá trình quản lý thông tin - Chuyển giao mô hình thông tin > 5.8  Quá trình quản lý thông tin - Kết thúc chuyển giao dự án",
+    "source_file": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+    "jurisdiction": "CQXD",
+    "line_start": 433,
+    "line_end": 434,
+    "pdf_page_start": 25,
     "pdf_page_end": 26,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2134,35 +2387,18 @@
     "source_file": "annexes/phu_luc_a_ma_tran_trach_nhiem_quan_ly_thong_tin.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
-    "pdf_page_start": 26,
-    "pdf_page_end": 26,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-a-1",
-    "anchor": "bang-bang-a-1",
-    "title": "Bảng A.1 - Mẫu ma trận trách nhiệm quản lý thông tin",
-    "breadcrumb": "TCVN ISO 19650-2:2021 > PHỤ LỤC A (Tham khảo) — Ma trận trách nhiệm quản lý thông tin > Bảng A.1 - Mẫu ma trận trách nhiệm quản lý thông tin",
-    "source_file": "annexes/phu_luc_a_ma_tran_trach_nhiem_quan_ly_thong_tin.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
     "line_end": 49,
     "pdf_page_start": 20,
     "pdf_page_end": 26,
     "adjacency": {
       "tables": [
+        "bang-bang-a-1",
         "bang_a_1"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2177,12 +2413,14 @@
     "jurisdiction": "CQXD",
     "line_start": 2,
     "line_end": 3,
-    "pdf_page_start": 26,
-    "pdf_page_end": 26,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177-2"
@@ -2199,12 +2437,14 @@
     "jurisdiction": "CQXD",
     "line_start": 6,
     "line_end": 11,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 21,
+    "pdf_page_end": 22,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

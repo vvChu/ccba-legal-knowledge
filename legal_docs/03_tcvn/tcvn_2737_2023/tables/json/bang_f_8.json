@@ -1,15 +1,29 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_8",
   "table_number": "F.8",
-  "table_title": "Bảng F.8 - Hệ số $c_e$ cho tường và mái của nhà có góc lõm",
+  "part_id": null,
+  "title": "Bảng F.8 - Hệ số $c_{e}$ cho tường và mái của nhà có góc lõm",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 5,
+  "headers": [
+    "Tường — Vùng K",
+    "Tường — Vùng L",
+    "Tường — Vùng M",
+    "Các mặt đứng còn lại",
+    "Mái"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Tường — Vùng K": "Theo Bảng F.4",
       "Tường — Vùng L": "Nội suy tuyến tính giữa vùng K và M",
       "Tường — Vùng M": "0,8",
       "Các mặt đứng còn lại": "Theo Bảng F.4",
       "Mái": "Theo các bảng F.5a và F.5b"
     }
-  ]
+  ],
+  "footnotes": []
 }

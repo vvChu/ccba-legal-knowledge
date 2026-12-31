@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_b",
   "table_number": "PLB",
-  "table_title": "Bảng Phụ lục B",
+  "part_id": null,
+  "title": "Bảng Phụ lục B",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 12,
   "headers": [
     "$N^{o}$ cọc đất",
     "Xuyên lỗ qua — Ngày tháng/ ca kíp",
@@ -19,7 +25,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "$N^{o}$ cọc đất": "1",
       "Xuyên lỗ qua — Ngày tháng/ ca kíp": "2",
       "Xuyên lỗ qua — Thời gian xuyên min": "3",

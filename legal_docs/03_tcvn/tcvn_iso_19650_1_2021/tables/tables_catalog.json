@@ -21,12 +21,13 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Ví dụ về các sản phẩm chuyển giao có liên quan đến góc độ của từng quan điểm và không thể hiện quyền sở hữu đối với chuyển giao hoặc ai thực hiện tạo ra các chuyển giao."
+      ],
       "pdf_page_start": 7,
-      "pdf_page_end": 24,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-4-3",
         "muc-7-2"
       ]

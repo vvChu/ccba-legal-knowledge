@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_19",
   "table_number": "19",
-  "table_title": "Bảng 19",
+  "part_id": null,
+  "title": "Bảng 19",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 7,
   "headers": [
     "Thành phần và số người",
     "Số lượng thiết kế (chỗ) — Tắm",
@@ -14,14 +20,13 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Thành phần và số người": "1 – Nam: 16 học sinh\n2 – Nữ : 16 học sinh\n: 25 học sinh",
-      "Số lượng thiết kế (chỗ) — Tắm": "1\n1",
-      "Số lượng thiết kế (chỗ) — Rửa": "1\n1",
-      "Số lượng thiết kế (chỗ) — Giặt": "1\n1",
-      "Số lượng thiết kế (chỗ) — Xí": "1\n1",
-      "Số lượng thiết kế (chỗ) — Tiểu": "1\n1",
-      "Số lượng thiết kế (chỗ) — Vệ sinh phụ nữ": "1\n1"
+      "Thành phần và số người": "1 – Nam: 16 học sinh<br>2 – Nữ : 16 học sinh<br>: 25 học sinh",
+      "Số lượng thiết kế (chỗ) — Tắm": "1<br>1",
+      "Số lượng thiết kế (chỗ) — Rửa": "1<br>1",
+      "Số lượng thiết kế (chỗ) — Giặt": "1<br>1",
+      "Số lượng thiết kế (chỗ) — Xí": "1<br>1",
+      "Số lượng thiết kế (chỗ) — Tiểu": "1<br>1",
+      "Số lượng thiết kế (chỗ) — Vệ sinh phụ nữ": "1<br>1"
     }
   ],
   "footnotes": []

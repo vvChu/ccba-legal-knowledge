@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_6379_2024
 standard: TCVN 6379 2024
 total_figures: 5
+total_supporting_media: 0
 figures:
 - figure_id: FIG_A_1
   slug: a_1
@@ -11,6 +13,9 @@ figures:
   anchor: hinh-a_1
   image_relpath: figures/images/hinh_a_1.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 2
+  pdf_page_end: 2
 - figure_id: FIG_A_2
   slug: a_2
   tag: A.2
@@ -19,6 +24,9 @@ figures:
   anchor: hinh-a_2
   image_relpath: figures/images/hinh_a_2.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 2
+  pdf_page_end: 2
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1
@@ -27,6 +35,9 @@ figures:
   anchor: hinh-b_1
   image_relpath: figures/images/hinh_b_1.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 6
+  pdf_page_end: 6
 - figure_id: FIG_C_1
   slug: c_1
   tag: C.1
@@ -35,6 +46,9 @@ figures:
   anchor: hinh-c_1
   image_relpath: figures/images/hinh_c_1.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 6
+  pdf_page_end: 6
 - figure_id: FIG_D_1
   slug: d_1
   tag: D.1
@@ -43,3 +57,6 @@ figures:
   anchor: hinh-d_1
   image_relpath: figures/images/hinh_d_1.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 6
+  pdf_page_end: 6

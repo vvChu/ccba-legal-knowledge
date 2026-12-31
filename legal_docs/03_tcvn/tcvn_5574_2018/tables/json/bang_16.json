@@ -1,10 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_16",
   "table_number": "16",
-  "table_title": "Bảng 16 - Hệ số φ khi có tác dụng dài hạn của tải trọng",
+  "part_id": null,
+  "title": "Bảng 16 - Hệ số φ khi có tác dụng dài hạn của tải trọng",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 5,
+  "headers": [
+    "Cấp cường độ chịu nén của bê tông",
+    "Giá trị của φ khi $L_{0}$/h bằng",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Cấp cường độ chịu nén của bê tông": "Cấp cường độ chịu nén của bê tông",
       "Giá trị của φ khi $L_{0}$/h bằng": "6",
       "col_3": "10",
@@ -12,7 +25,6 @@
       "col_5": "20"
     },
     {
-      "_row_id": 2,
       "Cấp cường độ chịu nén của bê tông": "B20 đến B55",
       "Giá trị của φ khi $L_{0}$/h bằng": "0,92",
       "col_3": "0,90",
@@ -20,7 +32,6 @@
       "col_5": "0,70"
     },
     {
-      "_row_id": 3,
       "Cấp cường độ chịu nén của bê tông": "B60 đến B70",
       "Giá trị của φ khi $L_{0}$/h bằng": "0,91",
       "col_3": "0,89",
@@ -28,7 +39,6 @@
       "col_5": "0,65"
     },
     {
-      "_row_id": 4,
       "Cấp cường độ chịu nén của bê tông": "B80 đến B90",
       "Giá trị của φ khi $L_{0}$/h bằng": "0,90",
       "col_3": "0,88",
@@ -36,12 +46,14 @@
       "col_5": "0,64"
     },
     {
-      "_row_id": 5,
       "Cấp cường độ chịu nén của bê tông": "B100",
       "Giá trị của φ khi $L_{0}$/h bằng": "0,89",
       "col_3": "0,87",
       "col_4": "0,78",
       "col_5": "0,63"
     }
+  ],
+  "footnotes": [
+    "CHÚ THÍCH: Với các giá trị trung gian của $L_{0}$/h thì giá trị của φ lấy theo nội suy tuyến tính."
   ]
 }

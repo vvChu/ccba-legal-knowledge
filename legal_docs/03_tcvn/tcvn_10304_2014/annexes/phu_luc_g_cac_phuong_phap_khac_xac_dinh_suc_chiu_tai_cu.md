@@ -107,13 +107,13 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $k_{i}$ là hệ số áp lực ngang của đất lên cọc, phụ thuộc vào loại cọc: cọc chuyển vị (đóng, ép) hay cọc thay thế (khoan nhồi hoặc barrette);
 
-&nbsp;&nbsp;&nbsp;&nbsp;\- $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là ứng suất pháp hiệu quả theo phương đứng trung bình trong lớp đất thứ “i”;
+&nbsp;&nbsp;&nbsp;&nbsp;\- $\sigma _{v,z}$ là ứng suất pháp hiệu quả theo phương đứng trung bình trong lớp đất thứ “i”;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $_{i}$ là góc ma sát giữa đất và cọc, thông thường đối với cọc bê tông $_{i}$ lấy bằng góc ma sát trong của đất $_{i}$, đối với cọc thép $_{i}$ lấy bằng 2$_{i}$/3.
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Theo công thức (G.6) thì càng xuống sâu, cường độ sức kháng trên thân cọc càng tăng. Tuy nhiên nó chỉ tăng đến độ sâu giới hạn $Z_{L}$ nào đó bằng khoảng 15 lần đến 20 lần đường kính cọc, d, rồi thôi không tăng nữa. Vì vậy cường độ sức kháng trên thân cọc trong đất rời có thể tính như sau:
 
-&nbsp;&nbsp;&nbsp;&nbsp;\- Trên đoạn cọc có độ sâu nhỏ hơn $Z_{L}$ , fi = k $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$
+&nbsp;&nbsp;&nbsp;&nbsp;\- Trên đoạn cọc có độ sâu nhỏ hơn $Z_{L}$ , fi = k $\sigma '_{V,Z}$
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trên đoạn cọc có độ sâu bằng và lớn hơn $Z_{L}$ , fi = k $\sigma '_{V,ZL}_{.}$
 
@@ -395,27 +395,27 @@ Lời nói đầu
 ## 7  THIẾT KẾ MÓNG CỌC
 
 
-<a id="muc-7-1"></a>
+<a id="phu-luc-g-muc-7-1"></a>
 ### 7.1  Những chỉ dẫn cơ bản về tính toán
 
 
-<a id="muc-7-2"></a>
+<a id="phu-luc-g-muc-7-2"></a>
 ### 7.2  Xác định sức chịu tải của cọc theo các chỉ tiêu cơ lý đất đá
 
 
-<a id="muc-7-3"></a>
+<a id="phu-luc-g-muc-7-3"></a>
 ### 7.3  Xác định sức chịu tải của cọc theo kết quả thí nghiệm hiện trường
 
 
-<a id="muc-7-4"></a>
+<a id="phu-luc-g-muc-7-4"></a>
 ### 7.4  Tính toán cọc và móng cọc theo biến dạng
 
 
-<a id="muc-7-5"></a>
+<a id="phu-luc-g-muc-7-5"></a>
 ### 7.5  Đặc điểm thiết kế nhóm cọc kích thước lớn và đài dạng tấm
 
 
-<a id="muc-7-6"></a>
+<a id="phu-luc-g-muc-7-6"></a>
 ### 7.6  Đặc điểm thiết kế móng cọc khi cải tạo xây dựng lại nhà và công trình
 
 

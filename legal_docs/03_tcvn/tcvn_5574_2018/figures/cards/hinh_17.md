@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 17 — Sơ đồ tính toán chọc thủng của cấu kiện không có cốt thép ngang</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

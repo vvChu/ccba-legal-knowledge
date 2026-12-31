@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_c",
   "table_number": "PLC",
-  "table_title": "Bảng Phụ lục C",
+  "part_id": null,
+  "title": "Bảng Phụ lục C",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
   "headers": [
-    "Mô hình móng khối quy ước cho trường hợp nền đồng nhất",
-    "Mô hình móng khối quy ước cho trường hợp nền không đồng nhất"
+    "Cột 1",
+    "Cột 2"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "Cột 1": "Mô hình móng khối quy ước cho trường hợp nền đồng nhất",
+      "Cột 2": "Mô hình móng khối quy ước cho trường hợp nền không đồng nhất"
+    }
+  ],
   "footnotes": []
 }

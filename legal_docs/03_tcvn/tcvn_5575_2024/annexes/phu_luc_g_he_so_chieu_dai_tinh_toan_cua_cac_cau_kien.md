@@ -220,19 +220,19 @@ $$\alpha_3 = \frac{L_3}{L_1} \sqrt{\frac{I_1 F_3}{I_3 (F_1 + F_2 + F_3)}}$$
 <a id="bang-bang-g-7"></a>
 ### Bảng G.7 - Hệ số chiều dài tính toán của cột tiết diện không đổi với liên kết đàn hồi hai đầu
 
-| Sơ đồ tính tổng quát | Công thức tính hệ số µ | Các trường hợp riêng | Các trường hợp riêng | Sơ đồ tính | Công thức tính hệ số µ | Công thức tính hệ số µ |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| ![Sơ đồ](../figures/images/tbl_g_7_0c15543af3.png) | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n = 0 | ![Sơ đồ](../figures/images/tbl_g_7_4782306071.png) | $\sqrt{\frac{n_1 + 18}{2n_1 + 4,5}};$ (G.6)<br>0,7 ≤ μ ≤ 2,0 | $\sqrt{\frac{n_1 + 18}{2n_1 + 4,5}};$ (G.6)<br>0,7 ≤ μ ≤ 2,0 |
-| ↳ | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n = $\infty$ | ![Sơ đồ](../figures/images/tbl_g_7_59837f2f4e.png) | $\sqrt{\frac{0,25n_1 + 5,4}{n_1 + 5,4}};$ (G.7)<br>0,5 ≤ μ ≤ 2,0 | $\sqrt{\frac{0,25n_1 + 5,4}{n_1 + 5,4}};$ (G.7)<br>0,5 ≤ μ ≤ 2,0 |
-| ↳ | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n<sub>1</sub> = 0 | ![Sơ đồ](../figures/images/tbl_g_7_502dbdf200.png) | $\sqrt{\frac{n + 4}{n + 1}};$ (G.8)<br>1,0 ≤ μ ≤ 2,0 | $\sqrt{\frac{n + 4}{n + 1}};$ (G.8)<br>1,0 ≤ μ ≤ 2,0 |
-| ↳ | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n<sub>1</sub> = $\infty$ | ![Sơ đồ](../figures/images/tbl_g_7_23704aef5e.png) | $0,5\sqrt{\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7 | $0,5\sqrt{\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7 |
-| ![Sơ đồ](../figures/images/tbl_g_7_6bd1d54861.png) | $0,5 \cdot \sqrt{\frac{(n + 4,8)(\psi n + 4,8)}{(n + 2,4)(\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0 | n<sub>1</sub> = $\infty$<br>0,5 ≤ n ≤ $\infty$ | Ψ = $\infty$ | ↳ | $0,5\sqrt{\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7 | $0,5\sqrt{\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7 |
-| ↳ | $0,5 \cdot \sqrt{\frac{(n + 4,8)(\psi n + 4,8)}{(n + 2,4)(\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0 | n<sub>1</sub> = $\infty$<br>0,5 ≤ n ≤ $\infty$ | Ψ = 1 | ![Sơ đồ](../figures/images/tbl_g_7_7ea0110907.png) | $\frac{n + 4,8}{2n + 4,8};$ (G.10)<br>0,5 ≤ μ ≤ 1,0 | $\frac{n + 4,8}{2n + 4,8};$ (G.10)<br>0,5 ≤ μ ≤ 1,0 |
-| ↳ | $0,5 \cdot \sqrt{\frac{(n + 4,8)(\psi n + 4,8)}{(n + 2,4)(\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0 | n<sub>1</sub> = $\infty$<br>0,5 ≤ n ≤ $\infty$ | Ψ = 0 | ![Sơ đồ](../figures/images/tbl_g_7_3dac1adbb2.png) | $\sqrt{\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0 | $\sqrt{\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0 |
-| ![Sơ đồ](../figures/images/tbl_g_7_8426517985.png) | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | 0 ≤ n ≤ $\infty$ | n<sub>1</sub> = $\infty$ | ↳ | $\sqrt{\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0 | $\sqrt{\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0 |
-| ↳ | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | 0 ≤ n<sub>1</sub> ≤ π<sup>2</sup> | n = $\infty$ | ![Sơ đồ](../figures/images/tbl_g_7_45e8407875.png) | $\pi\sqrt{\frac{1,3}{n_1 + 3}};$ (G.12)<br>1,0 ≤ μ ≤ 2,0 | $\pi\sqrt{\frac{1,3}{n_1 + 3}};$ (G.12)<br>1,0 ≤ μ ≤ 2,0 |
-| ↳ | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | 0 ≤ n<sub>1</sub> ≤ π<sup>2</sup> | n = 0 | ![Sơ đồ](../figures/images/tbl_g_7_3ef3424953.png) | $\frac{\pi}{\sqrt{n_1}}$ | (G.13) |
-| ↳ | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | n<sub>1</sub>> π<sup>2</sup> | n = 0 | ↳ | 1,0 | (G.13) |
+| Sơ đồ tính tổng quát | Công thức tính hệ số µ | Các trường hợp riêng | Các trường hợp riêng | Sơ đồ tính | Công thức tính hệ số µ |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ![Sơ đồ](../figures/images/tbl_g_7_0c15543af3.png) | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n = 0 | ![Sơ đồ](../figures/images/tbl_g_7_4782306071.png) | $\sqrt{\frac{n_1 + 18}{2n_1 + 4,5}};$ (G.6)<br>0,7 ≤ μ ≤ 2,0 |
+| ↳ | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n = $\infty$ | ![Sơ đồ](../figures/images/tbl_g_7_59837f2f4e.png) | $\sqrt{\frac{0,25n_1 + 5,4}{n_1 + 5,4}};$ (G.7)<br>0,5 ≤ μ ≤ 2,0 |
+| ↳ | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n<sub>1</sub> = 0 | ![Sơ đồ](../figures/images/tbl_g_7_502dbdf200.png) | $\sqrt{\frac{n + 4}{n + 1}};$ (G.8)<br>1,0 ≤ μ ≤ 2,0 |
+| ↳ | $\sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};$<br>0,5 ≤ μ ≤ 2,0 | 0 ≤ n<sub>1</sub> ≤ $\infty$ | n<sub>1</sub> = $\infty$ | ![Sơ đồ](../figures/images/tbl_g_7_23704aef5e.png) | $0,5\sqrt{\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7 |
+| ![Sơ đồ](../figures/images/tbl_g_7_6bd1d54861.png) | $0,5 \cdot \sqrt{\frac{(n + 4,8)(\psi n + 4,8)}{(n + 2,4)(\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0 | n<sub>1</sub> = $\infty$<br>0,5 ≤ n ≤ $\infty$ | Ψ = $\infty$ | ↳ | $0,5\sqrt{\frac{n + 4,8}{n + 2,4}};$ (G.9)<br>0,5 ≤ μ ≤ 0,7 |
+| ↳ | $0,5 \cdot \sqrt{\frac{(n + 4,8)(\psi n + 4,8)}{(n + 2,4)(\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0 | n<sub>1</sub> = $\infty$<br>0,5 ≤ n ≤ $\infty$ | Ψ = 1 | ![Sơ đồ](../figures/images/tbl_g_7_7ea0110907.png) | $\frac{n + 4,8}{2n + 4,8};$ (G.10)<br>0,5 ≤ μ ≤ 1,0 |
+| ↳ | $0,5 \cdot \sqrt{\frac{(n + 4,8)(\psi n + 4,8)}{(n + 2,4)(\psi n + 2,4)}};$<br>0,5 ≤ μ ≤ 1,0 | n<sub>1</sub> = $\infty$<br>0,5 ≤ n ≤ $\infty$ | Ψ = 0 | ![Sơ đồ](../figures/images/tbl_g_7_3dac1adbb2.png) | $\sqrt{\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0 |
+| ![Sơ đồ](../figures/images/tbl_g_7_8426517985.png) | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | 0 ≤ n ≤ $\infty$ | n<sub>1</sub> = $\infty$ | ↳ | $\sqrt{\frac{n + 4,8}{2n + 4,8}};$ (G.11)<br>0,7 ≤ μ ≤ 1,0 |
+| ↳ | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | 0 ≤ n<sub>1</sub> ≤ π<sup>2</sup> | n = $\infty$ | ![Sơ đồ](../figures/images/tbl_g_7_45e8407875.png) | $\pi\sqrt{\frac{1,3}{n_1 + 3}};$ (G.12)<br>1,0 ≤ μ ≤ 2,0 |
+| ↳ | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | 0 ≤ n<sub>1</sub> ≤ π<sup>2</sup> | n = 0 | ![Sơ đồ](../figures/images/tbl_g_7_3ef3424953.png) | $\frac{\pi}{\sqrt{n_1}} \qquad (G.13)$ |
+| ↳ | $\pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};$<br>μ ≥ 1,0 | n<sub>1</sub>> π<sup>2</sup> | n = 0 | ↳ | 1,0 (G.13) |
 
 Các ký hiệu trong Bảng G.7:
 
@@ -250,7 +250,7 @@ $C_{n}$ là hệ số độ cứng của gối tựa đàn hồi, bằng giá tr
 
 | Sơ đồ tính của khung | Số công thức tính μ theo Bảng G.7 | Giá trị C<sub>m</sub> và C<sub>n</sub> |
 | :--- | :--- | :--- |
-| ![Sơ đồ](../figures/images/tbl_g_8_92a57030ce.png) | (G.11) | Giá trị<br>C<sub>m</sub> và C<sub>n</sub> |
+| ![Sơ đồ](../figures/images/tbl_g_8_92a57030ce.png) | (G.11) | $C_m = \frac{3 E I_1}{L_1}$ |
 | ![Sơ đồ](../figures/images/tbl_g_8_46ae253bd3.png) | (G.11) | $C_m = \frac{4EI_1}{L_1}$ |
 | ![Sơ đồ](../figures/images/tbl_g_8_c5157655c7.png) | (G.10) | $C_m = \frac{3EI_1}{L_1}$ |
 | ![Sơ đồ](../figures/images/tbl_g_8_797411396b.png) | (G.6) | $C_{m}$ = 0<br>$C_n = \frac{3EI_1}{L_1^3}$ |

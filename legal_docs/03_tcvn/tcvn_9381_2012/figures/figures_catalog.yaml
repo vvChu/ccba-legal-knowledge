@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_9381_2012
 standard: TCVN 9381 2012
 total_figures: 7
+total_supporting_media: 4
 figures:
 - figure_id: FIG_A_1
   slug: a_1
@@ -15,6 +17,9 @@ figures:
   - word/media/image37.png
   source_rids:
   - rId80
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1
@@ -33,6 +38,9 @@ figures:
   - rId86
   - rId87
   - rId88
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_B_2
   slug: b_2
   tag: B.2
@@ -45,6 +53,9 @@ figures:
   - word/media/image46.png
   source_rids:
   - rId89
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_B_3
   slug: b_3
   tag: B.3
@@ -61,6 +72,9 @@ figures:
   - rId90
   - rId91
   - rId92
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_B_4
   slug: b_4
   tag: B.4
@@ -73,6 +87,9 @@ figures:
   - word/media/image50.png
   source_rids:
   - rId93
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_1
   slug: c_1
   tag: C.1
@@ -87,6 +104,9 @@ figures:
   source_rids:
   - rId94
   - rId95
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_2
   slug: c_2
   tag: C.2
@@ -109,3 +129,54 @@ figures:
   - rId97
   - rId98
   - rId99
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_tbl_b_1_031036ed04
+  tag: tbl_b_1_031036ed04
+  slug: tbl_b_1_031036ed04
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_b_1_031036ed04)
+  image_relpath: figures/images/tbl_b_1_031036ed04.png
+  has_image: true
+  parent_table_id: bang_b_1
+  referenced_in:
+  - annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_tbl_b_1_4680afa7a1
+  tag: tbl_b_1_4680afa7a1
+  slug: tbl_b_1_4680afa7a1
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_b_1_4680afa7a1)
+  image_relpath: figures/images/tbl_b_1_4680afa7a1.png
+  has_image: true
+  parent_table_id: bang_b_1
+  referenced_in:
+  - annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_tbl_b_1_4e28a0d5c5
+  tag: tbl_b_1_4e28a0d5c5
+  slug: tbl_b_1_4e28a0d5c5
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_b_1_4e28a0d5c5)
+  image_relpath: figures/images/tbl_b_1_4e28a0d5c5.png
+  has_image: true
+  parent_table_id: bang_b_1
+  referenced_in:
+  - annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_tbl_b_1_c304ea0214
+  tag: tbl_b_1_c304ea0214
+  slug: tbl_b_1_c304ea0214
+  role: table_cell_sketch
+  title: Hình phác họa ô bảng (tbl_b_1_c304ea0214)
+  image_relpath: figures/images/tbl_b_1_c304ea0214.png
+  has_image: true
+  parent_table_id: bang_b_1
+  referenced_in:
+  - annexes/phu_luc_b_vet_nut_trong_ket_cau_be_tong_cot_thep.md
+  pdf_page_start: null
+  pdf_page_end: null

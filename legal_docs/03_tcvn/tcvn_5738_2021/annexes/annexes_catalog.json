@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_5738_2021",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_chon_dau_bao_chay_tu_dong",
+      "code": "PHỤ LỤC A",
+      "title": "PHỤ LỤC A",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_chon_dau_bao_chay_tu_dong.md",
+      "sha256": "ec464d7cef5593104115eabea089c60c3c473346d26a214162548b63e2e89364",
+      "clauses_count": 1,
+      "pdf_page_start": 11,
+      "pdf_page_end": 12,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_vi_tri_lap_dat_nut_an_bao_chay",
+      "code": "PHỤ LỤC B",
+      "title": "PHỤ LỤC B",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_vi_tri_lap_dat_nut_an_bao_chay.md",
+      "sha256": "b5700ba0ecd29db1e497e0955124839c15cb16d14b6505849a6cc48ed66a5589",
+      "clauses_count": 1,
+      "pdf_page_start": 12,
+      "pdf_page_end": 13,
+      "referenced_by_clauses": []
+    }
+  ]
+}

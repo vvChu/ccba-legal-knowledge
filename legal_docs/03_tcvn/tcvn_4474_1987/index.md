@@ -12,31 +12,31 @@
 
 - [Toàn văn Quy phạm](./tcvn_4474_1987.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `156` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `156` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `140` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `140` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `11` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  QUY ĐỊNH CHUNG](./tcvn_4474_1987.md#muc-1) `[L50–L51]`
+- [1  QUY ĐỊNH CHUNG](./tcvn_4474_1987.md#muc-1) `[L50–L51]` *(tr. 1)*
 - [1.1  Hệ thống thoát nước bên trong được thiết kế để thoát nước mưa trên máng xả ra hệ thống thoát nước bê…](./tcvn_4474_1987.md#muc-1-1) `[L54–L59]` *(tr. 1)*
 - [1.2  Tùy theo thành phần của nước thải, điều kiện địa hình, địa chất thủy văn, mực nước ngầm, quy mô xây…](./tcvn_4474_1987.md#muc-1-2) `[L62–L67]` *(tr. 1)*
 - [2  TIÊU CHUẨN THOÁT NƯỚC VÀ LƯU LƯỢNG TÍNH TOÁN NƯỚC THẢI](./tcvn_4474_1987.md#muc-2) `[L70–L71]` *(tr. 1)*
 - [2.1  Tiêu chuẩn nước thải sinh hoạt phải lấy theo tiêu chuẩn dùng nước, quy định trong tiêu chuẩn “Cấp nư…](./tcvn_4474_1987.md#muc-2-1) `[L74–L83]` *(tr. 1)*
-- [2.2  Lưu thông nước thải tính toán trong 1 giây của từng dụng cụ vệ sinh, đường kính và độ dốc của ống nh…](./tcvn_4474_1987.md#muc-2-2) `[L86–L87]` *(tr. 1)*
-- [Bảng 1](./tcvn_4474_1987.md#bang-bang-01) `[L90–L95]`
-- [3  HỆ THỐNG THOÁT NƯỚC BÊN TRONG](./tcvn_4474_1987.md#muc-3) `[L98–L99]` *(tr. 2)*
-- [3.1  Tùy theo tính chất và độ bẩn của nước thải mà thiết kế các hệ thống thoát nước bẩn sau đây :](./tcvn_4474_1987.md#muc-3-1) `[L102–L111]` *(tr. 2)*
-- [3.2  Phải thiết kế các hệ thống thoát nước thải sản xuất riêng biệt để thoát các loại nước thải khác nhau…](./tcvn_4474_1987.md#muc-3-2) `[L114–L121]` *(tr. 2)*
-- [4  DỤNG CỤ THU NƯỚC THẢI](./tcvn_4474_1987.md#muc-4) `[L124–L125]` *(tr. 2)*
-- [4.1  Đường ống, phụ tùng nối ống, dụng cụ vệ sinh, bộ phận lắp ráp và vật liệu dùng để cấu tạo hệ thống t…](./tcvn_4474_1987.md#muc-4-1) `[L128–L129]` *(tr. 2)*
-- [4.2  Phễu thu nước thải phải làm bằng vật liệu bền, không thấm nước, không chịu tác động hóa học của nước…](./tcvn_4474_1987.md#muc-4-2) `[L132–L137]` *(tr. 2)*
-- [4.3  Mặt trong của dụng cụ vệ sinh bằng gang ( buồng tắm chậu rửa, chậu trút nước bẩn, chậu xí…) phải trá…](./tcvn_4474_1987.md#muc-4-3) `[L140–L151]` *(tr. 2)*
-- [4.4  Các dụng cụ vệ sinh và thiết bị thu nước thải sinh hoạt và sản xuất nối liền với đường ống thoát nướ…](./tcvn_4474_1987.md#muc-4-4) `[L154–L169]` *(tr. 2)*
-- [4.5  Kiểu loại và số lượng dụng cụ vệ sinh cần thiết để trang bị cho mỗi loại công trình nào, cần phải th…](./tcvn_4474_1987.md#muc-4-5) `[L172–L173]` *(tr. 3)*
-- *(… và 138 điều/mục khác trong `clauses.json`)*
+- [2.2  Lưu thông nước thải tính toán trong 1 giây của từng dụng cụ vệ sinh, đường kính và độ dốc của ống nh…](./tcvn_4474_1987.md#muc-2-2) `[L86–L95]` *(tr. 1)*
+- [3  HỆ THỐNG THOÁT NƯỚC BÊN TRONG](./tcvn_4474_1987.md#muc-3) `[L98–L99]` *(tr. 1)*
+- [3.1  Tùy theo tính chất và độ bẩn của nước thải mà thiết kế các hệ thống thoát nước bẩn sau đây :](./tcvn_4474_1987.md#muc-3-1) `[L102–L111]` *(tr. 1)*
+- [3.2  Phải thiết kế các hệ thống thoát nước thải sản xuất riêng biệt để thoát các loại nước thải khác nhau…](./tcvn_4474_1987.md#muc-3-2) `[L114–L121]` *(tr. 1)*
+- [4  DỤNG CỤ THU NƯỚC THẢI](./tcvn_4474_1987.md#muc-4) `[L124–L125]` *(tr. 1)*
+- [4.1  Đường ống, phụ tùng nối ống, dụng cụ vệ sinh, bộ phận lắp ráp và vật liệu dùng để cấu tạo hệ thống t…](./tcvn_4474_1987.md#muc-4-1) `[L128–L129]` *(tr. 1)*
+- [4.2  Phễu thu nước thải phải làm bằng vật liệu bền, không thấm nước, không chịu tác động hóa học của nước…](./tcvn_4474_1987.md#muc-4-2) `[L132–L137]` *(tr. 1)*
+- [4.3  Mặt trong của dụng cụ vệ sinh bằng gang ( buồng tắm chậu rửa, chậu trút nước bẩn, chậu xí…) phải trá…](./tcvn_4474_1987.md#muc-4-3) `[L140–L151]` *(tr. 1)*
+- [4.4  Các dụng cụ vệ sinh và thiết bị thu nước thải sinh hoạt và sản xuất nối liền với đường ống thoát nướ…](./tcvn_4474_1987.md#muc-4-4) `[L154–L169]` *(tr. 1)*
+- [4.5  Kiểu loại và số lượng dụng cụ vệ sinh cần thiết để trang bị cho mỗi loại công trình nào, cần phải th…](./tcvn_4474_1987.md#muc-4-5) `[L172–L173]` *(tr. 1)*
+- [4.6  Kiểu loại và số lượng thiết bị thu nước thải sản xuất do phần thiết kế công nghệ quy định.](./tcvn_4474_1987.md#muc-4-6) `[L176–L177]` *(tr. 1)*
+- *(… và 123 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`11` bảng)
 

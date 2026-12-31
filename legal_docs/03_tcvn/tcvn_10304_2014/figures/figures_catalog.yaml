@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_10304_2014
 standard: TCVN 10304 2014
 total_figures: 5
+total_supporting_media: 0
 figures:
 - figure_id: FIG_1
   slug: '1'
@@ -15,6 +17,9 @@ figures:
   - word/media/image30.png
   source_rids:
   - rId62
+  role: standalone_figure
+  pdf_page_start: 27
+  pdf_page_end: 27
 - figure_id: FIG_A_1
   slug: a_1
   tag: A.1
@@ -27,6 +32,9 @@ figures:
   - word/media/image43.png
   source_rids:
   - rId87
+  role: standalone_figure
+  pdf_page_start: 44
+  pdf_page_end: 44
 - figure_id: FIG_C_1
   slug: c_1
   tag: C.1
@@ -39,6 +47,9 @@ figures:
   - word/media/image56.png
   source_rids:
   - rId116
+  role: standalone_figure
+  pdf_page_start: 47
+  pdf_page_end: 47
 - figure_id: FIG_G_1
   slug: g_1
   tag: G.1
@@ -51,6 +62,9 @@ figures:
   - word/media/image59.png
   source_rids:
   - rId121
+  role: standalone_figure
+  pdf_page_start: 51
+  pdf_page_end: 51
 - figure_id: FIG_G_2
   slug: g_2
   tag: G.2
@@ -63,3 +77,6 @@ figures:
   - word/media/image66.png
   source_rids:
   - rId134
+  role: standalone_figure
+  pdf_page_start: 53
+  pdf_page_end: 53

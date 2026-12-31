@@ -108,23 +108,23 @@ MỤC LỤC
 Lời nói đầu
 
 
-<a id="muc-1"></a>
+<a id="phu-luc-h-muc-1"></a>
 ## 1  PHẠM VI ÁP DỤNG
 
 
-<a id="muc-2"></a>
+<a id="phu-luc-h-muc-2"></a>
 ## 2  TÀI LIỆU VIỆN DẪN
 
 
-<a id="muc-3"></a>
+<a id="phu-luc-h-muc-3"></a>
 ## 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA
 
 
-<a id="muc-4"></a>
+<a id="phu-luc-h-muc-4"></a>
 ## 4  QUY ĐỊNH CHUNG
 
 
-<a id="muc-5"></a>
+<a id="phu-luc-h-muc-5"></a>
 ## 5  QUY ĐỊNH VỀ TRANG BỊ, BỐ TRÍ PHƯƠNG TIỆN, HỆ THỐNG PHÒNG CHÁY VÀ CHỮA CHÁY
 
 Phụ lục A (Quy định) Quy định về trang bị hệ thống báo cháy tự động, thiết bị báo cháy cục bộ và hệ thống chữa cháy tự động

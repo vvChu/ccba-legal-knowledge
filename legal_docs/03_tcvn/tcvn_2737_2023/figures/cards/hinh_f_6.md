@@ -19,5 +19,5 @@
 > &nbsp;&nbsp;+ Vùng H: Phần diện tích còn lại của nửa mái đón gió
 > &nbsp;&nbsp;+ Vùng I: Phần diện tích chính của nửa mái khuất gió
 > &nbsp;&nbsp;+ Vùng J: Dải mép nóc nửa mái khuất gió (chiều rộng e/10)
-> \- **Bảng tra liên kết:** [F.5a](#bang-bang-f-5a), [F.5b](#bang-bang-f-5b)
+> \- **Bảng tra liên kết:** [F.5a](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-5a), [F.5b](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-5b)
 

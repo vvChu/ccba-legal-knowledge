@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 15 — Sơ đồ đường bao tính toán của tiết diện ngang khi chọc thủng</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

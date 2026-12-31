@@ -12,15 +12,15 @@
 
 - [Toàn văn Quy phạm](./tcvn_4513_1988.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `158` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `158` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `133` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `133` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `21` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `3` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  QUY ĐỊNH CHUNG](./tcvn_4513_1988.md#muc-1) `[L52–L53]`
+- [1  QUY ĐỊNH CHUNG](./tcvn_4513_1988.md#muc-1) `[L52–L53]` *(tr. 1)*
 - [1.1  Hệ thống cấp nước bên trong được thiết kế để cấp nước trực tiếp tới các ni dùng nước.](./tcvn_4513_1988.md#muc-1-1) `[L56–L63]` *(tr. 1)*
 - [1.2  Hệ thống cấp nước ăn uống sinh hoạt (gọi tắt là cấp nước sinh hoạt) phải thiết kế đảm bảo cấp nước c…](./tcvn_4513_1988.md#muc-1-2) `[L66–L73]` *(tr. 1)*
 - [1.3  Hệ thống cấp nước sản xuất phải thiết kế đảm bảo các yêu cầu công nghệ, không làm ăn mòn đường ống v…](./tcvn_4513_1988.md#muc-1-3) `[L76–L77]` *(tr. 1)*
@@ -36,7 +36,7 @@
 - [2.3  Trong các nhà sản xuất và các nhà phụ trợ của xí nghiệp công nghiệp, có thể thiết kế các hệ thống cấ…](./tcvn_4513_1988.md#muc-2-3) `[L162–L167]` *(tr. 2)*
 - [2.4  Đối với nhà ở cao tầng, nhà hành chính, khách sạn, nhà an dưỡng, nhà nghỉ, nhà sản xuất, nhà phụ trợ…](./tcvn_4513_1988.md#muc-2-4) `[L170–L171]` *(tr. 2)*
 - [2.5  Việc cấp nước vào từng vùng có thể sử dụng máy bơm tăng áp, két nước áp lực hoặc khí nén và cũng có…](./tcvn_4513_1988.md#muc-2-5) `[L174–L177]` *(tr. 2)*
-- *(… và 135 điều/mục khác trong `clauses.json`)*
+- *(… và 114 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`21` bảng)
 

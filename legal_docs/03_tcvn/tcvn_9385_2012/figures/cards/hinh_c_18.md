@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình C.18 — Sơ đồ mạch điện đơn giản của máy phát điện trộn sóng điện từ</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH:** U là nguồn cao áp $R_{C}$ là điện trở thay đổi

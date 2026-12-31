@@ -27,12 +27,15 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 5,
-      "pdf_page_end": 9,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: <br>Phân loại cháy theo quy định của TCVN 4878 và TCVN 5760.<br>Dấu “++” Rất hiệu quả.<br>Dấu “+” Chữa cháy thích hợp.<br>Dấu “-” Chữa cháy không thích hợp.<br>Bột BC Bột dùng chữa các đám cháy có ký hiệu B, C.<br>Bột ABC Bột dùng chữa các đám cháy có ký hiệu A, B, C.<br>Bột ABCD Bột dùng chữa các đám cháy có ký hiệu A, B, C và D",
+        "- Chất chữa cháy khí chỉ trang bị cho khu vực đảm bảo thời gian duy trì nồng độ dập tắt theo quy định tại TCVN 7161-1, TCVN 6101, TCVN 13333. Chất chữa cháy $CO_{2}$ chỉ sử dụng tại các khu vực thường xuyên không có người.",
+        "CHÚ THÍCH: <br>Phân loại cháy theo quy định của TCVN 4878 và TCVN 5760.<br>Dấu “++”  Rất hiệu quả.<br>Dấu “+”  Chữa cháy thích hợp.<br>Dấu “-”  Chữa cháy không thích hợp.<br>Bột BC  Bột dùng chữa các đám cháy có ký hiệu B, C.<br>Bột ABC  Bột dùng chữa các đám cháy có ký hiệu A, B, C.<br>Bột ABCD  Bột dùng chữa các đám cháy có ký hiệu A, B, C và D"
+      ],
+      "pdf_page_start": 4,
+      "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-4-4"
       ]
     },
@@ -54,14 +57,15 @@
       ],
       "csv_path": "tables/csv/bang_a_1.csv",
       "json_path": "tables/json/bang_a_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 9,
-      "pdf_page_end": 13,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: <br>1) Đối với nhà có từ 2 công năng trở lên không thuộc diện phải trang bị hệ thống chữa cháy tự động theo quy định tại Bảng A.1 nhưng phần công năng bất kỳ của nhà có quy mô thuộc diện phải trang bị hệ thống chữa cháy tự động theo Bảng A.1 thì phải trang bị hệ thống chữa cháy tự động cho phần nhà đó.<br>Khi bố trí kinh doanh karaoke, vũ trường, quán bar, hộp đêm trong nhà công năng khác nhưng phần kinh doanh karaoke, vũ trường, quán bar, hộp đêm của nhà có quy mô thuộc diện phải trang bị hệ thống chữa cháy tự động theo Bảng A.1 hoặc kinh doanh karaoke, vũ trường, quán bar, hộp đêm được bố trí từ tầng 3 trở lên thì phải trang bị hệ thống chữa cháy tự động cho toàn bộ nhà.<br>2) Cho phép chỉ trang bị hệ thống báo cháy tự động hoặc thiết bị báo cháy cục bộ tại khu vực sản xuất, kinh doanh, tuy nhiên tại mỗi tầng của nhà phải có thiết bị cảnh báo âm thanh kết nối liên động với hệ thống báo cháy tự động hoặc thiết bị báo cháy cục bộ.<br>3) Nhà hành chính: trụ sở cơ quan nhà nước các cấp, nhà làm việc của doanh nghiệp, tổ chức chính trị, xã hội.<br>4) Cửa hàng kinh doanh hàng hóa chất dễ cháy bao gồm cửa hàng kinh doanh nội thất, quần áo, chăn nệm, sách báo, vàng mã và các cửa hàng có tính chất tương tự.<br>5) Nhà thương mại: chợ, siêu thị, trung tâm thương mại.<br>Cho phép không lắp đặt hệ thống chữa cháy tự động tại các khu vực lưu trữ và chế biến để bán thịt, cá, trái cây và rau quả (trong bao bì không cháy), xoong nồi, thiết bị, hàng hóa, vật liệu không cháy.<br>6) Cho phép không bố trí chữa cháy tự động trong các gara để xe ngầm một tầng được xây dựng trên khu đất trống khi sức chứa không quá 25 chỗ;<br>Trong các gara ô-tô 1 hoặc 2 tầng dạng ngăn (ngăn cách tối thiểu bằng vách ngăn cháy loại 1 có lối ra ngoài trời trực tiếp từ từng ngăn chứa, cho phép không trang bị hệ thống báo cháy và hệ thống chữa cháy tự động, với điều kiện mỗi ngăn không quá 2 xe.<br>Cho phép không trang bị hệ thống báo cháy tự động, hệ thống chữa cháy tự động đối với nhà lưu giữ, trưng bày xe máy cao không quá 02 tầng và diện tích không quá 1 000 $m^{2}$.<br>7) Nhà dạng hở: Nhà không có tường bao che ngoài. Nhà cũng được coi là hở nếu công trình có hai cạnh đối diện dài nhất được để hở. Cạnh được coi là được để hở nếu tổng diện tích phần để hở dọc theo cạnh này chiếm không ít hơn 50% diện tích mặt ngoài của nó ở trên từng tầng.<br>8) Không yêu cầu trang bị hệ thống báo cháy tự động, hệ thống chữa cháy tự động đối với nhà dạng hở để chăn nuôi gia súc, gia cầm và nhà chế biến và lưu trữ nông sản dạng hạt."
+      ],
+      "pdf_page_start": 13,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-a-1",
-        "bang-bang-a-3",
-        "muc-4-10"
+        "muc-4-10",
+        "phu-luc-a"
       ]
     },
     {
@@ -82,13 +86,15 @@
       ],
       "csv_path": "tables/csv/bang_a_2.csv",
       "json_path": "tables/json/bang_a_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: <br>1) Hạng mục cáp trong tiêu chuẩn này bao gồm hầm, đường hầm, giếng, sàn nâng, máng kín, khoang dùng để đặt cáp (bao gồm cả kết hợp với các phương tiện liên lạc khác).<br>2) Các khu vực áp dụng yêu cầu tại mục 6.1, 6.2 và 6.3 của bảng này, gồm:<br>&nbsp;&nbsp;\\- Hành lang thoát nạn, hội trường, tiền sảnh;<br>&nbsp;&nbsp;\\- Gian phòng có từ 50 người trở lên;<br>&nbsp;&nbsp;\\- Gian phòng cấp nguy hiểm cháy theo công năng nhóm F1.1 và F4.1 và kinh doanh dịch vụ karaoke, vũ trường, quán bar, hộp đêm.<br>Cho phép chỉ bố trí đầu phun chữa cháy, đầu báo cháy tại các vị trí các đường ống kỹ thuật và/hoặc đường máng cáp tại không gian phía trên trần treo.<br>3) Hạng mục cáp đặt tại không gian phía trên trần treo và dưới sàn nâng không phải trang bị hệ thống báo cháy tự động, chữa cháy tự động (ngoại trừ mục 1 đến mục 3 của bảng này), cụ thể:<br>&nbsp;&nbsp;\\- Cáp được luồn trong ống hoặc được bọc bằng vật liệu không cháy hoặc có tính cháy Ch1;<br>&nbsp;&nbsp;\\- Cáp đơn (dây dẫn) để cấp nguồn cho các hệ thống chiếu sáng và hệ thống cáp thông tin."
+      ],
       "pdf_page_start": 13,
-      "pdf_page_end": 18,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-a-2",
-        "muc-4-10"
+        "muc-4-10",
+        "phu-luc-a"
       ]
     },
     {
@@ -109,14 +115,16 @@
       ],
       "csv_path": "tables/csv/bang_a_3.csv",
       "json_path": "tables/json/bang_a_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: <br>1) Cho phép không lắp đặt hệ thống chữa cháy tự động cho toàn bộ gian phòng, khi trong gian phòng này được lắp đặt hệ thống báo cháy tự động và tất cả các thiết bị điện, điện tử (bao gồm cả thiết bị của hệ thống kiểm soát quy trình tự động) được bảo vệ bởi các thiết bị chữa cháy tự động theo tiêu chuẩn quốc gia và các tiêu chuẩn quốc tế, tiêu chuẩn nước ngoài được phép áp dụng tại Việt Nam.<br>2) Để bảo vệ các gian phòng này, hệ thống chữa cháy tự động không gây hư hỏng hoặc trục trặc cho thiết bị trong trường hợp kích hoạt sai.<br>3) Yêu cầu này không áp dụng cho các gian phòng tạm thời được sử dụng cho triển lãm, trưng bày.<br>Khi đặt ô tô trong các phòng trưng bày và thương mại, các gian phòng này phải được trang bị hệ thống chữa cháy tự động theo quy định tại mục 5.3 và mục 5.11 của bảng này.<br>4) Khi diện tích sân khấu từ 100 $m^{2}$ trở lên thì phải có giải pháp ngăn cháy giữa khu vực sân khấu và khu vực khán giả (bằng màn nước ngăn cháy drencher hoặc màn ngăn cháy có giới hạn chịu lửa tối thiểu EI 60).<br>Diện tích của gian phòng quy định trong Bảng này được hiểu là diện tích của một phần tòa nhà được bao quanh bởi các bộ phận ngăn cháy với giới hạn chịu lửa: tường, sàn, vách ngăn - không thấp hơn EI 45. Trường hợp các gian phòng được ngăn cách bằng các kết cấu có giới hạn chịu lửa thấp hơn EI 45 thì diện tích của gian phòng là tổng diện tích các gian phòng này, đồng thời xem xét đến phần công năng của phòng có yêu cầu trang bị cao nhất theo quy định của Phụ lục này.<br>Ghi chú: Các gian phòng sản xuất và các gian phòng kho, kể cả các phòng thì nghiệm và nhà xưởng có diện tích trên 50 $m^{2}$ trong các nhà thuộc nhóm F1, F2, F3 và F4 thì áp dụng quy định của tiêu chuẩn này như đối với gian phòng F5."
+      ],
+      "pdf_page_start": 14,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-a-3",
         "muc-4-10",
-        "muc-4-11"
+        "muc-4-11",
+        "phu-luc-a"
       ]
     },
     {
@@ -136,12 +144,14 @@
       ],
       "csv_path": "tables/csv/bang_b_1.csv",
       "json_path": "tables/json/bang_b_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: CHÚ THÍCH<br>$^{1)}$ Đối với nhà hỗn hợp không thuộc diện phải trang bị hệ thống họng nước chữa cháy trong nhà nhưng phần công năng bất kỳ của nhà có quy mô thuộc diện phải trang bị hệ thống họng nước chữa cháy trong nhà theo Bảng B.1 thì phải trang bị hệ thống họng nước chữa cháy trong nhà cho phần nhà đó. Đối với nhà hỗn hợp có phần công năng kinh doanh dịch vụ karaoke, vũ trường, quán bar, hộp đêm từ tầng 3 trở lên thì phải trang bị hệ thống họng nước chữa cháy trong nhà."
+      ],
       "pdf_page_start": 18,
-      "pdf_page_end": 19,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-b-1"
+        "phu-luc-b"
       ]
     },
     {
@@ -164,9 +174,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 19,
-      "pdf_page_end": 20,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
-        "bang-bang-c-1"
+        "phu-luc-c"
       ]
     },
     {
@@ -189,12 +199,14 @@
       ],
       "csv_path": "tables/csv/bang_d_1.csv",
       "json_path": "tables/json/bang_d_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: $^{1)}$: Nhà máy nhiệt điện có công suất từ 200 MW trở lên và nhà máy thủy điện có công suất từ 300 MW trở lên trong cùng một khuôn viên (hoặc liền kề nhau) và cùng một đơn vị quản lý, vận hành chỉ cần trang bị 01 xe chữa cháy."
+      ],
       "pdf_page_start": 20,
-      "pdf_page_end": 22,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
-        "bang-bang-d-1"
+        "phu-luc-d"
       ]
     },
     {
@@ -218,9 +230,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 22,
-      "pdf_page_end": 22,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
-        "bang-bang-e-1"
+        "phu-luc-e"
       ]
     },
     {
@@ -244,9 +256,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 22,
-      "pdf_page_end": 23,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
-        "bang-bang-f-1"
+        "phu-luc-f"
       ]
     },
     {
@@ -269,9 +281,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 23,
-      "pdf_page_end": 23,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
-        "bang-bang-g-1"
+        "phu-luc-g"
       ]
     },
     {
@@ -298,7 +310,7 @@
       "pdf_page_start": 23,
       "pdf_page_end": 25,
       "referenced_by_clauses": [
-        "bang-bang-h-1"
+        "phu-luc-h"
       ]
     }
   ]

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_i",
   "table_number": "PLI",
-  "table_title": "Bảng Phụ lục I",
+  "part_id": null,
+  "title": "Bảng Phụ lục I",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 12,
   "headers": [
     "Ngày/ Ca kíp",
     "Nơi lấy mẫu vữa thử",
@@ -19,7 +25,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ngày/ Ca kíp": "1",
       "Nơi lấy mẫu vữa thử": "2",
       "Các chỉ tiêu chất lượng của dung dịch — Tỷ trọng, g/cm³": "3",

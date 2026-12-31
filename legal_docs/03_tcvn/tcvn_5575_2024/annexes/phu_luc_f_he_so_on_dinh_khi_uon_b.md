@@ -108,7 +108,7 @@ Trong các trường hợp, khi tại phần công xôn của dầm cánh chịu
 <a id="bang-bang-f-1"></a>
 ### Bảng F.1 - Hệ số Ψ cho dầm tiết diện chữ I có hai trục đối xứng
 
-| Số điểm liên kết cánh chịu nén trong nhịp | Loại tải trọng trong nhịp | Biểu đồ M<sub>x</sub> trên đoạn L<sub>ef</sub> | C<sub>1</sub> | C<sub>2</sub> | Cánh được chất tải | Giá trị Ψ khi α — ≥ 0,1; ≤ 40 | Giá trị Ψ khi α — > 40; ≤ 400 | col_9 |
+| Số điểm liên kết cánh chịu nén trong nhịp | Loại tải trọng trong nhịp | Biểu đồ M<sub>x</sub> trên đoạn L<sub>ef</sub> — Biểu đồ M<sub>x</sub> trên đoạn L<sub>ef</sub> ![Sơ đồ](../figures/images/tbl_f_1_a174743965.png) | C<sub>1</sub> | C<sub>2</sub> | Cánh được chất tải | Giá trị Ψ khi α — ≥ 0,1; ≤ 40 | Giá trị Ψ khi α — > 40; ≤ 400 | col_9 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_10694da1ad.png) | ![Sơ đồ](../figures/images/tbl_f_1_782a54287a.png) | 1,37 | 0,55 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |
 | 1. Không có điểm liên kết L<sub>ef</sub> = L | ![Sơ đồ](../figures/images/tbl_f_1_f21f21fdfa.png) | ![Sơ đồ](../figures/images/tbl_f_1_297d0141c1.png) | 1,49 | 0,41 | Chịu nén, Chịu kéo | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ | $C_1 \left( \sqrt{0,95\alpha + 6,09C_2^2 + 5,78} \mp 2,47C_2 \right)$ |  |

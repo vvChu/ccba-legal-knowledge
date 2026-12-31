@@ -11,7 +11,7 @@
 | bang_07 | Bảng 7 - Các hệ số α và β | [CSV](csv/bang_07.csv) | [JSON](json/bang_07.json) |
 | bang_08 | Bảng 8 - Độ mảnh quy đổi của cấu kiện tiết diện rỗng $\lambda_{ef}$ | [CSV](csv/bang_08.csv) | [JSON](json/bang_08.json) |
 | bang_09 | Bảng 9 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén đúng tâm có tiết diện đặc $\bar{\lambda}_{uw}$ | [CSV](csv/bang_09.csv) | [JSON](json/bang_09.json) |
-| bang_10 | Bảng 10 - Độ mảnh quy ước giới hạn của phần vươn cánh cấu kiện chịu nén đúng tâm có tiết diện đặc $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ | [CSV](csv/bang_10.csv) | [JSON](json/bang_10.json) |
+| bang_10 | Bảng 10 - Độ mảnh quy ước giới hạn của phần vươn cánh cấu kiện chịu nén đúng tâm có tiết diện đặc $\bar{\lambda}_{uf}$ | [CSV](csv/bang_10.csv) | [JSON](json/bang_10.json) |
 | bang_11 | Bảng 11 - Hệ số $c_{\omega}$ | [CSV](csv/bang_11.csv) | [JSON](json/bang_11.json) |
 | bang_12 | Bảng 12 - Độ mảnh quy ước giới hạn của cánh chịu nén của dầm cán hoặc dầm hàn $\overline{\lambda}_{ub}$ | [CSV](csv/bang_12.csv) | [JSON](json/bang_12.json) |
 | bang_13 | Bảng 13 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện đối xứng khi $\sigma_{loc}$ = 0 | [CSV](csv/bang_13.csv) | [JSON](json/bang_13.json) |

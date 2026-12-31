@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 7.7 — Các cấu kiện trong kết cấu khung có mô men</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

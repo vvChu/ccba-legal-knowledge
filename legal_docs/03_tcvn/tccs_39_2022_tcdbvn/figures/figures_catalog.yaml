@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tccs_39_2022_tcdbvn
 standard: TCCS 39 2022 TCDBVN
 total_figures: 13
+total_supporting_media: 0
 figures:
 - figure_id: FIG_1
   slug: '1'
@@ -11,6 +13,9 @@ figures:
   anchor: hinh-1
   image_relpath: figures/images/hinh_1.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 5
+  pdf_page_end: 5
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -19,6 +24,9 @@ figures:
   anchor: hinh-2
   image_relpath: figures/images/hinh_2.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 16
+  pdf_page_end: 16
 - figure_id: FIG_3
   slug: '3'
   tag: '3'
@@ -27,6 +35,9 @@ figures:
   anchor: hinh-3
   image_relpath: figures/images/hinh_3.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 17
+  pdf_page_end: 17
 - figure_id: FIG_4
   slug: '4'
   tag: '4'
@@ -35,6 +46,9 @@ figures:
   anchor: hinh-4
   image_relpath: figures/images/hinh_4.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 19
+  pdf_page_end: 19
 - figure_id: FIG_5
   slug: '5'
   tag: '5'
@@ -43,6 +57,9 @@ figures:
   anchor: hinh-5
   image_relpath: figures/images/hinh_5.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 19
+  pdf_page_end: 19
 - figure_id: FIG_6
   slug: '6'
   tag: '6'
@@ -51,6 +68,9 @@ figures:
   anchor: hinh-6
   image_relpath: figures/images/hinh_6.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 21
+  pdf_page_end: 21
 - figure_id: FIG_7
   slug: '7'
   tag: '7'
@@ -59,6 +79,9 @@ figures:
   anchor: hinh-7
   image_relpath: figures/images/hinh_7.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 22
+  pdf_page_end: 22
 - figure_id: FIG_8
   slug: '8'
   tag: '8'
@@ -67,6 +90,9 @@ figures:
   anchor: hinh-8
   image_relpath: figures/images/hinh_8.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 23
+  pdf_page_end: 23
 - figure_id: FIG_9
   slug: '9'
   tag: '9'
@@ -75,6 +101,9 @@ figures:
   anchor: hinh-9
   image_relpath: figures/images/hinh_9.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 25
+  pdf_page_end: 25
 - figure_id: FIG_10
   slug: '10'
   tag: '10'
@@ -83,6 +112,9 @@ figures:
   anchor: hinh-10
   image_relpath: figures/images/hinh_10.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 26
+  pdf_page_end: 26
 - figure_id: FIG_11
   slug: '11'
   tag: '11'
@@ -91,6 +123,9 @@ figures:
   anchor: hinh-11
   image_relpath: figures/images/hinh_11.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 27
+  pdf_page_end: 27
 - figure_id: FIG_12
   slug: '12'
   tag: '12'
@@ -99,6 +134,9 @@ figures:
   anchor: hinh-12
   image_relpath: figures/images/hinh_12.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 30
+  pdf_page_end: 30
 - figure_id: FIG_13
   slug: '13'
   tag: '13'
@@ -107,3 +145,6 @@ figures:
   anchor: hinh-13
   image_relpath: figures/images/hinh_13.png
   has_image: true
+  role: standalone_figure
+  pdf_page_start: 32
+  pdf_page_end: 32

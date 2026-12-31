@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 23 — Sơ đồ trạng thái ứng suất - biến dạng của cấu kiện có vết nứt</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

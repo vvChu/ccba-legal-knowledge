@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_14496_2025
 standard: TCVN 14496 2025
 total_figures: 10
+total_supporting_media: 1
 figures:
 - figure_id: FIG_1
   slug: '1'
@@ -15,6 +17,9 @@ figures:
   - word/media/image1.png
   source_rids:
   - rId2
+  role: standalone_figure
+  pdf_page_start: 2
+  pdf_page_end: 2
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -29,6 +34,9 @@ figures:
   source_rids:
   - rId3
   - rId4
+  role: standalone_figure
+  pdf_page_start: 7
+  pdf_page_end: 7
 - figure_id: FIG_3
   slug: '3'
   tag: '3'
@@ -41,6 +49,9 @@ figures:
   - word/media/image4.png
   source_rids:
   - rId5
+  role: standalone_figure
+  pdf_page_start: 7
+  pdf_page_end: 7
 - figure_id: FIG_A_1
   slug: a_1
   tag: A.1
@@ -53,6 +64,9 @@ figures:
   - word/media/image6.png
   source_rids:
   - rId7
+  role: standalone_figure
+  pdf_page_start: 10
+  pdf_page_end: 10
 - figure_id: FIG_A_2
   slug: a_2
   tag: A.2
@@ -65,6 +79,9 @@ figures:
   - word/media/image7.png
   source_rids:
   - rId8
+  role: standalone_figure
+  pdf_page_start: 10
+  pdf_page_end: 10
 - figure_id: FIG_A_3
   slug: a_3
   tag: A.3
@@ -77,6 +94,9 @@ figures:
   - word/media/image8.png
   source_rids:
   - rId9
+  role: standalone_figure
+  pdf_page_start: 11
+  pdf_page_end: 11
 - figure_id: FIG_A_4
   slug: a_4
   tag: A.4
@@ -89,6 +109,9 @@ figures:
   - word/media/image9.png
   source_rids:
   - rId10
+  role: standalone_figure
+  pdf_page_start: 11
+  pdf_page_end: 11
 - figure_id: FIG_A_5
   slug: a_5
   tag: A.5
@@ -101,6 +124,9 @@ figures:
   - word/media/image10.png
   source_rids:
   - rId11
+  role: standalone_figure
+  pdf_page_start: 12
+  pdf_page_end: 12
 - figure_id: FIG_A_6
   slug: a_6
   tag: A.6
@@ -115,6 +141,9 @@ figures:
   source_rids:
   - rId12
   - rId13
+  role: standalone_figure
+  pdf_page_start: 12
+  pdf_page_end: 12
 - figure_id: FIG_A_7
   slug: a_7
   tag: A.7
@@ -129,3 +158,17 @@ figures:
   source_rids:
   - rId14
   - rId15
+  role: standalone_figure
+  pdf_page_start: 12
+  pdf_page_end: 12
+- figure_id: MEDIA_diagram_image15
+  tag: diagram_image15
+  slug: diagram_image15
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image15)
+  image_relpath: figures/images/diagram_image15.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_a_cac_hinh_minh_hoa.md
+  pdf_page_start: 13
+  pdf_page_end: 13

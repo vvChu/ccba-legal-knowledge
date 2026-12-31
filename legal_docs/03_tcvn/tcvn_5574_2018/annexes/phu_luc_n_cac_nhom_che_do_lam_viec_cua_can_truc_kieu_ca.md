@@ -96,307 +96,307 @@ Lời nói đầu
 Lời giới thiệu
 
 
-<a id="muc-1"></a>
+<a id="phu-luc-n-muc-1"></a>
 ## 1  PHẠM VI ÁP DỤNG
 
 
-<a id="muc-2"></a>
+<a id="phu-luc-n-muc-2"></a>
 ## 2  TÀI LIỆU VIỆN DẪN
 
 
-<a id="muc-3"></a>
+<a id="phu-luc-n-muc-3"></a>
 ## 3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU
 
 
-<a id="muc-3-1"></a>
+<a id="phu-luc-n-muc-3-1"></a>
 ### 3.1  Thuật ngữ và định nghĩa
 
 
-<a id="muc-3-2"></a>
+<a id="phu-luc-n-muc-3-2"></a>
 ### 3.2  Ký hiệu
 
 
-<a id="muc-4"></a>
+<a id="phu-luc-n-muc-4"></a>
 ## 4  YÊU CẦU CHUNG ĐỐI VỚI KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP
 
 
-<a id="muc-5"></a>
+<a id="phu-luc-n-muc-5"></a>
 ## 5  YÊU CẦU ĐỐI VỚI TÍNH TOÁN KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP
 
 
-<a id="muc-5-1"></a>
+<a id="phu-luc-n-muc-5-1"></a>
 ### 5.1  Yêu cầu chung
 
 
-<a id="muc-5-2"></a>
+<a id="phu-luc-n-muc-5-2"></a>
 ### 5.2  Yêu cầu đối với tính toán cấu kiện bê tông và bê tông cốt thép theo độ bền
 
 
-<a id="muc-5-2-1"></a>
+<a id="phu-luc-n-muc-5-2-1"></a>
 ### 5.2.1  Yêu cầu chung
 
 
-<a id="muc-5-2-2"></a>
+<a id="phu-luc-n-muc-5-2-2"></a>
 ### 5.2.2  Tính toán cấu kiện bê tông theo độ bền
 
 
-<a id="muc-5-2-3"></a>
+<a id="phu-luc-n-muc-5-2-3"></a>
 ### 5.2.3  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện thẳng góc
 
 
-<a id="muc-5-2-4"></a>
+<a id="phu-luc-n-muc-5-2-4"></a>
 ### 5.2.4  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện nghiêng
 
 
-<a id="muc-5-2-5"></a>
+<a id="phu-luc-n-muc-5-2-5"></a>
 ### 5.2.5  Tính toán cấu kiện bê tông cốt thép theo độ bền tiết diện không gian
 
 
-<a id="muc-5-2-6"></a>
+<a id="phu-luc-n-muc-5-2-6"></a>
 ### 5.2.6  Tính toán cấu kiện bê tông cốt thép chịu tác dụng cục bộ của tải trọng
 
 
-<a id="muc-5-3"></a>
+<a id="phu-luc-n-muc-5-3"></a>
 ### 5.3  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo sự hình thành vết nứt
 
 
-<a id="muc-5-4"></a>
+<a id="phu-luc-n-muc-5-4"></a>
 ### 5.4  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo sự mở rộng vết nứt
 
 
-<a id="muc-5-5"></a>
+<a id="phu-luc-n-muc-5-5"></a>
 ### 5.5  Yêu cầu đối với tính toán cấu kiện bê tông cốt thép theo biến dạng
 
 
-<a id="muc-6"></a>
+<a id="phu-luc-n-muc-6"></a>
 ## 6  VẬT LIỆU CHO KẾT CẤU BÊ TÔNG VÀ BÊ TÔNG CỐT THÉP
 
 
-<a id="muc-6-1"></a>
+<a id="phu-luc-n-muc-6-1"></a>
 ### 6.1  Bê tông
 
 
-<a id="muc-6-1-1"></a>
+<a id="phu-luc-n-muc-6-1-1"></a>
 ### 6.1.1  Các chỉ tiêu chất lượng của bê tông được sử dụng khi thiết kế
 
 
-<a id="muc-6-1-2"></a>
+<a id="phu-luc-n-muc-6-1-2"></a>
 ### 6.1.2  Các đặc trưng độ bền tiêu chuẩn và tính toán của bê tông
 
 
-<a id="muc-6-1-3"></a>
+<a id="phu-luc-n-muc-6-1-3"></a>
 ### 6.1.3  Các đặc trưng biến dạng của bê tông
 
 
-<a id="muc-6-1-4"></a>
+<a id="phu-luc-n-muc-6-1-4"></a>
 ### 6.1.4  Các biểu đồ biến dạng của bê tông
 
 
-<a id="muc-6-2"></a>
+<a id="phu-luc-n-muc-6-2"></a>
 ### 6.2  Cốt thép
 
 
-<a id="muc-6-2-1"></a>
+<a id="phu-luc-n-muc-6-2-1"></a>
 ### 6.2.1  Các chỉ tiêu chất lượng của cốt thép được sử dụng khi thiết kế
 
 
-<a id="muc-6-2-2"></a>
+<a id="phu-luc-n-muc-6-2-2"></a>
 ### 6.2.2  Các đặc trưng độ bền tiêu chuẩn và tính toán của cốt thép
 
 
-<a id="muc-6-2-3"></a>
+<a id="phu-luc-n-muc-6-2-3"></a>
 ### 6.2.3  Các đặc trưng biến dạng của cốt thép
 
 
-<a id="muc-6-2-4"></a>
+<a id="phu-luc-n-muc-6-2-4"></a>
 ### 6.2.4  Các biểu đồ biến dạng của cốt thép
 
 
-<a id="muc-7"></a>
+<a id="phu-luc-n-muc-7"></a>
 ## 7  KẾT CẤU BÊ TÔNG
 
 
-<a id="muc-7-1"></a>
+<a id="phu-luc-n-muc-7-1"></a>
 ### 7.1  Yêu cầu chung
 
 
-<a id="muc-7-2"></a>
+<a id="phu-luc-n-muc-7-2"></a>
 ### 7.2  Tính toán cấu kiện bê tông theo độ bền
 
 
-<a id="muc-7-3"></a>
+<a id="phu-luc-n-muc-7-3"></a>
 ### 7.3  Tính toán cấu kiện bê tông chịu nén lệch tâm theo nội lực giới hạn
 
 
-<a id="muc-7-4"></a>
+<a id="phu-luc-n-muc-7-4"></a>
 ### 7.4  Tính toán cấu kiện bê tông chịu uốn theo nội lực giới hạn
 
 
-<a id="muc-8"></a>
+<a id="phu-luc-n-muc-8"></a>
 ## 8  KẾT CẤU BÊ TÔNG CỐT THÉP KHÔNG ỨNG SUẤT TRƯỚC
 
 
-<a id="muc-8-1"></a>
+<a id="phu-luc-n-muc-8-1"></a>
 ### 8.1  Tính toán cấu kiện bê tông cốt thép theo các trạng thái giới hạn thứ nhất
 
 
-<a id="muc-8-1-1"></a>
+<a id="phu-luc-n-muc-8-1-1"></a>
 ### 8.1.1  Yêu cầu chung đối với tính toán độ bền
 
 
-<a id="muc-8-1-2"></a>
+<a id="phu-luc-n-muc-8-1-2"></a>
 ### 8.1.2  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của mô men uốn và lực dọc.
 
 
-<a id="muc-8-1-3"></a>
+<a id="phu-luc-n-muc-8-1-3"></a>
 ### 8.1.3  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của lực cắt
 
 
-<a id="muc-8-1-4"></a>
+<a id="phu-luc-n-muc-8-1-4"></a>
 ### 8.1.4  Tính toán độ bền cấu kiện bê tông cốt thép chịu tác dụng của mô men xoắn
 
 
-<a id="muc-8-1-5"></a>
+<a id="phu-luc-n-muc-8-1-5"></a>
 ### 8.1.5  Tính toán cấu kiện bê tông cốt thép chịu nén cục bộ
 
 
-<a id="muc-8-1-6"></a>
+<a id="phu-luc-n-muc-8-1-6"></a>
 ### 8.1.6  Tính toán chọc thủng cấu kiện bê tông cốt thép
 
 
-<a id="muc-8-1-7"></a>
+<a id="phu-luc-n-muc-8-1-7"></a>
 ### 8.1.7  Tính toán cấu kiện bê tông cốt thép phẳng của bản và tường theo độ bền
 
 
-<a id="muc-8-2"></a>
+<a id="phu-luc-n-muc-8-2"></a>
 ### 8.2  Tính toán cấu kiện của các kết cấu bê tông cốt thép theo các trạng thái giới hạn thứ hai
 
 
-<a id="muc-8-2-1"></a>
+<a id="phu-luc-n-muc-8-2-1"></a>
 ### 8.2.1  Yêu cầu chung
 
 
-<a id="muc-8-2-2"></a>
+<a id="phu-luc-n-muc-8-2-2"></a>
 ### 8.2.2  Tính toán cấu kiện bê tông cốt thép theo sự hình thành và mở rộng vết nứt
 
 
-<a id="muc-8-2-3"></a>
+<a id="phu-luc-n-muc-8-2-3"></a>
 ### 8.2.3  Tính toán cấu kiện bê tông cốt thép theo biến dạng
 
 
-<a id="muc-9"></a>
+<a id="phu-luc-n-muc-9"></a>
 ## 9  KẾT CẤU BÊ TÔNG CỐT THÉP ỨNG SUẤT TRƯỚC
 
 
-<a id="muc-9-1"></a>
+<a id="phu-luc-n-muc-9-1"></a>
 ### 9.1  Ứng suất trước của cốt thép
 
 
-<a id="muc-9-2"></a>
+<a id="phu-luc-n-muc-9-2"></a>
 ### 9.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo các trạng thái giới hạn thứ nhất.
 
 
-<a id="muc-9-2-1"></a>
+<a id="phu-luc-n-muc-9-2-1"></a>
 ### 9.2.1  Yêu cầu chung
 
 
-<a id="muc-9-2-2"></a>
+<a id="phu-luc-n-muc-9-2-2"></a>
 ### 9.2.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước chịu mô men uốn trong giai đoạn sử dụng theo nội lực giới hạn
 
 
-<a id="muc-9-2-3"></a>
+<a id="phu-luc-n-muc-9-2-3"></a>
 ### 9.2.3  Tính toán cấu kiện ứng suất trước trong giai đoạn nén trước theo nội lực giới hạn
 
 
-<a id="muc-9-2-4"></a>
+<a id="phu-luc-n-muc-9-2-4"></a>
 ### 9.2.4  Tính toán độ bền tiết diện thẳng góc theo mô hình biến dạng phi tuyến
 
 
-<a id="muc-9-3"></a>
+<a id="phu-luc-n-muc-9-3"></a>
 ### 9.3  Tính toán cấu kiện ứng suất trước của các kết cấu bê tông cốt thép theo các trạng thái giới hạn thứ hai
 
 
-<a id="muc-9-3-1"></a>
+<a id="phu-luc-n-muc-9-3-1"></a>
 ### 9.3.1  Yêu cầu chung
 
 
-<a id="muc-9-3-2"></a>
+<a id="phu-luc-n-muc-9-3-2"></a>
 ### 9.3.2  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo sự hình thành và mở rộng vết nứt
 
 
-<a id="muc-9-3-3"></a>
+<a id="phu-luc-n-muc-9-3-3"></a>
 ### 9.3.3  Tính toán cấu kiện bê tông cốt thép ứng suất trước theo biến dạng
 
 
-<a id="muc-9-3-4"></a>
+<a id="phu-luc-n-muc-9-3-4"></a>
 ### 9.3.4  Xác định độ cong của cấu kiện ứng suất trước theo mô hình biến dạng phi tuyến
 
 
-<a id="muc-10"></a>
+<a id="phu-luc-n-muc-10"></a>
 ## 10  YÊU CẦU CẤU TẠO
 
 
-<a id="muc-10-1"></a>
+<a id="phu-luc-n-muc-10-1"></a>
 ### 10.1  Yêu cầu chung
 
 
-<a id="muc-10-2"></a>
+<a id="phu-luc-n-muc-10-2"></a>
 ### 10.2  Yêu cầu về kích thước hình học
 
 
-<a id="muc-10-3"></a>
+<a id="phu-luc-n-muc-10-3"></a>
 ### 10.3  Yêu cầu về bố trí cốt thép
 
 
-<a id="muc-10-3-1"></a>
+<a id="phu-luc-n-muc-10-3-1"></a>
 ### 10.3.1  Lớp bê tông bảo vệ
 
 
-<a id="muc-10-3-2"></a>
+<a id="phu-luc-n-muc-10-3-2"></a>
 ### 10.3.2  Khoảng cách thông thủy tối thiểu giữa các thanh cốt thép
 
 
-<a id="muc-10-3-3"></a>
+<a id="phu-luc-n-muc-10-3-3"></a>
 ### 10.3.3  Bố trí cốt thép dọc
 
 
-<a id="muc-10-3-4"></a>
+<a id="phu-luc-n-muc-10-3-4"></a>
 ### 10.3.4  Bố trí cốt thép ngang
 
 
-<a id="muc-10-3-5"></a>
+<a id="phu-luc-n-muc-10-3-5"></a>
 ### 10.3.5  Neo cốt thép
 
 
-<a id="muc-10-3-6"></a>
+<a id="phu-luc-n-muc-10-3-6"></a>
 ### 10.3.6  Nối cốt thép không ứng suất trước
 
 
-<a id="muc-10-3-7"></a>
+<a id="phu-luc-n-muc-10-3-7"></a>
 ### 10.3.7  Các thanh thép uốn
 
 
-<a id="muc-10-4"></a>
+<a id="phu-luc-n-muc-10-4"></a>
 ### 10.4  Cấu tạo các kết cấu bê tông cốt thép chịu lực chính
 
 
-<a id="muc-11"></a>
+<a id="phu-luc-n-muc-11"></a>
 ## 11  YÊU CẦU ĐỐI VỚI KHÔI PHỤC VÀ GIA CƯỜNG KẾT CẤU BÊ TÔNG CỐT THÉP
 
 
-<a id="muc-11-1"></a>
+<a id="phu-luc-n-muc-11-1"></a>
 ### 11.1  Yêu cầu chung
 
 
-<a id="muc-11-2"></a>
+<a id="phu-luc-n-muc-11-2"></a>
 ### 11.2  Khảo sát hiện trạng kết cấu
 
 
-<a id="muc-11-3"></a>
+<a id="phu-luc-n-muc-11-3"></a>
 ### 11.3  Tính toán kiểm tra kết cấu
 
 
-<a id="muc-11-4"></a>
+<a id="phu-luc-n-muc-11-4"></a>
 ### 11.4  Gia cường kết cấu bê tông cốt thép
 
 12  Tính toán kết cấu bê tông cốt thép chịu mỏi

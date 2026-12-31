@@ -1,10 +1,25 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_3a",
   "table_number": "F.3a",
-  "table_title": "Bảng F.3a - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 0° và θ = 180°",
+  "part_id": null,
+  "title": "Bảng F.3a - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 0° và θ = 180°",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 12,
+  "columns_count": 7,
+  "headers": [
+    "Góc dốc α, °",
+    "Góc hướng gió θ = 0°",
+    "Góc hướng gió θ = 180°",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Góc dốc α, °": "Góc dốc α, °",
       "Góc hướng gió θ = 0°": "Vùng",
       "Góc hướng gió θ = 180°": "",
@@ -14,7 +29,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 2,
       "Góc dốc α, °": "Góc dốc α, °",
       "Góc hướng gió θ = 0°": "F",
       "Góc hướng gió θ = 180°": "G",
@@ -24,7 +38,6 @@
       "col_7": "H"
     },
     {
-      "_row_id": 3,
       "Góc dốc α, °": "5",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;\\- 1,7",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 1,2",
@@ -34,7 +47,6 @@
       "col_7": "&nbsp;&nbsp;\\- 0,8"
     },
     {
-      "_row_id": 4,
       "Góc dốc α, °": "5",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,0",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 2,3",
@@ -44,7 +56,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 5,
       "Góc dốc α, °": "15",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;\\- 0,9",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 0,8",
@@ -54,7 +65,6 @@
       "col_7": "&nbsp;&nbsp;\\- 0,9"
     },
     {
-      "_row_id": 6,
       "Góc dốc α, °": "15",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,2",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 2,5",
@@ -64,7 +74,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 7,
       "Góc dốc α, °": "30",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;\\- 0,5",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 0,2",
@@ -74,7 +83,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 8,
       "Góc dốc α, °": "30",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,4",
@@ -84,7 +92,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 9,
       "Góc dốc α, °": "45",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;\\- 0,0",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 0,6",
@@ -94,7 +101,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 10,
       "Góc dốc α, °": "45",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,6",
@@ -104,7 +110,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 11,
       "Góc dốc α, °": "60",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 0,5",
@@ -114,7 +119,6 @@
       "col_7": ""
     },
     {
-      "_row_id": 12,
       "Góc dốc α, °": "75",
       "Góc hướng gió θ = 0°": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,8",
       "Góc hướng gió θ = 180°": "&nbsp;&nbsp;\\- 0,5",
@@ -123,5 +127,9 @@
       "col_6": "",
       "col_7": ""
     }
+  ],
+  "footnotes": [
+    "CHÚ THÍCH 1: Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương khi góc dốc $+ 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không được xét đồng thời giá trị âm và dương trên cùng một mặt.",
+    "CHÚ THÍCH 2: Sử dụng phương pháp nội suy tuyến tính cho các góc dốc trung gian nằm giữa các giá trị cùng dấu. Các giá trị bằng 0,0 dùng để nội suy tuyến tính."
   ]
 }

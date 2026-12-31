@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_m",
   "table_number": "PLM",
-  "table_title": "Bảng Phụ lục M",
+  "part_id": null,
+  "title": "Bảng Phụ lục M",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 11,
   "headers": [
     "Số thứ tự",
     "No cọc theo mặt bằng cọc",
@@ -18,7 +24,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Số thứ tự": "1",
       "No cọc theo mặt bằng cọc": "2",
       "Loại cọc": "3",

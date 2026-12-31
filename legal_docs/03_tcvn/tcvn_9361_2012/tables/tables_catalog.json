@@ -21,13 +21,14 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: GHI CHÚ: Khi đóng các cọc ván thép, cũng như khi hạ các loại cọc bằng phương pháp xói nước khi các hệ số nói trên được tăng lên thêm 1,5 lần."
+      ],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "formula-7"
+        "muc-9-5"
       ]
     },
     {
@@ -48,10 +49,9 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-9-6"
       ]
     },
@@ -73,12 +73,13 @@
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Khi chọn loại búa rung hạ để hạ cọc ống có đường kính lớn hơn 1,2 m, tốt hơn hết là chọn các máy có lỗ thoát để đưa đất ở phía trong cọc ống ra ngoài mà không phải tháo máy hạ cọc. Trong trường hợp hạ các ống có đường kính lớn bằng máy rung hạ cọc ghép đôi đồng bộ trên toàn móng, chỗ nối các giá trị của momen lệch tâm $K_{0}$ và trọng lượng của hệ thống rung $Q_{B}$ phải là tổng cộng các chỉ tiêu tương ứng theo hai máy rung."
+      ],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-9-7"
       ]
     },
@@ -100,10 +101,9 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-9-11"
       ]
     },
@@ -132,11 +132,10 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-04",
-        "bang-bang-05"
+        "muc-9-11"
       ]
     },
     {
@@ -155,13 +154,14 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: khi cát chặt, giá trị hệ số M được lấy tăng lên 60 %; khi có các tài liệu xuyên tĩnh M được lấy tăng lên 100 %."
+      ],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-04",
-        "bang-bang-06"
+        "muc-9-11"
       ]
     },
     {
@@ -184,10 +184,9 @@
       "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-07",
         "muc-9-12"
       ]
     },
@@ -211,10 +210,9 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-08",
         "muc-9-12"
       ]
     },
@@ -236,10 +234,9 @@
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-09",
         "muc-9-22"
       ]
     },
@@ -259,12 +256,13 @@
       ],
       "csv_path": "tables/csv/bang_10.csv",
       "json_path": "tables/json/bang_10.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Số cọc hoặc cọc ống có độ lệch tối đa cho phép so với vị trí thiết kế không nên vượt quá 25 % tổng số cọc khi bố trí theo dải, còn khi tỷ lệ cọc - cột là 5 %, khả năng dùng các cọc có độ lệch cao hơn độ lệch cho phép sẽ do cơ quan thiết kế quy định."
+      ],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-10",
         "muc-9-25"
       ]
     },
@@ -286,10 +284,9 @@
       "json_path": "tables/json/bang_11.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-11",
         "muc-9-27"
       ]
     },
@@ -311,10 +308,9 @@
       "json_path": "tables/json/bang_12.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-12",
         "muc-10-4-3"
       ]
     },
@@ -340,9 +336,11 @@
       "json_path": "tables/json/bang_phu_luc_a.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-a-muc-7"
+      ]
     },
     {
       "table_id": "bang_phu_luc_b",
@@ -372,9 +370,11 @@
       "json_path": "tables/json/bang_phu_luc_b.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-b-muc-7"
+      ]
     },
     {
       "table_id": "bang_phu_luc_c",
@@ -404,9 +404,11 @@
       "json_path": "tables/json/bang_phu_luc_c.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-c-muc-4"
+      ]
     },
     {
       "table_id": "bang_phu_luc_d",
@@ -433,9 +435,11 @@
       "json_path": "tables/json/bang_phu_luc_d.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-d"
+      ]
     },
     {
       "table_id": "bang_phu_luc_e",
@@ -472,9 +476,11 @@
       "json_path": "tables/json/bang_phu_luc_e.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-e"
+      ]
     },
     {
       "table_id": "bang_phu_luc_f",
@@ -511,9 +517,11 @@
       "json_path": "tables/json/bang_phu_luc_f.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-f"
+      ]
     },
     {
       "table_id": "bang_phu_luc_g",
@@ -543,9 +551,11 @@
       "json_path": "tables/json/bang_phu_luc_g.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-g"
+      ]
     },
     {
       "table_id": "bang_phu_luc_h",
@@ -573,9 +583,11 @@
       "json_path": "tables/json/bang_phu_luc_h.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-h"
+      ]
     },
     {
       "table_id": "bang_phu_luc_i",
@@ -605,9 +617,11 @@
       "json_path": "tables/json/bang_phu_luc_i.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-i"
+      ]
     },
     {
       "table_id": "bang_phu_luc_k",
@@ -634,9 +648,11 @@
       "json_path": "tables/json/bang_phu_luc_k.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-k"
+      ]
     },
     {
       "table_id": "bang_phu_luc_l",
@@ -660,9 +676,11 @@
       "json_path": "tables/json/bang_phu_luc_l.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-l"
+      ]
     },
     {
       "table_id": "bang_phu_luc_m",
@@ -691,9 +709,11 @@
       "json_path": "tables/json/bang_phu_luc_m.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-m"
+      ]
     },
     {
       "table_id": "bang_phu_luc_m_2",
@@ -703,19 +723,21 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng Phụ lục M (Phần 2)",
       "title_source": "caption",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "Người thực hiện<br>(ký tên)"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_phu_luc_m_2.csv",
       "json_path": "tables/json/bang_phu_luc_m_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-m"
+      ]
     },
     {
       "table_id": "bang_phu_luc_n",
@@ -744,9 +766,11 @@
       "json_path": "tables/json/bang_phu_luc_n.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-n"
+      ]
     },
     {
       "table_id": "bang_phu_luc_o",
@@ -776,9 +800,11 @@
       "json_path": "tables/json/bang_phu_luc_o.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-o"
+      ]
     },
     {
       "table_id": "bang_phu_luc_o_2",
@@ -788,19 +814,21 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng Phụ lục O (Phần 2)",
       "title_source": "caption",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "Người thực hiện<br>(ký tên)"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_phu_luc_o_2.csv",
       "json_path": "tables/json/bang_phu_luc_o_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-o"
+      ]
     },
     {
       "table_id": "bang_phu_luc_p",
@@ -832,9 +860,11 @@
       "json_path": "tables/json/bang_phu_luc_p.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-p"
+      ]
     },
     {
       "table_id": "bang_phu_luc_q",
@@ -871,9 +901,11 @@
       "json_path": "tables/json/bang_phu_luc_q.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-q"
+      ]
     },
     {
       "table_id": "bang_phu_luc_r",
@@ -904,9 +936,11 @@
       "json_path": "tables/json/bang_phu_luc_r.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-r-muc-1"
+      ]
     },
     {
       "table_id": "bang_phu_luc_s",
@@ -937,9 +971,11 @@
       "json_path": "tables/json/bang_phu_luc_s.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 1,
+      "pdf_page_end": 1,
+      "referenced_by_clauses": [
+        "phu-luc-s-muc-1"
+      ]
     }
   ]
 }

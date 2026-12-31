@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 5.16 — Tiết diện ngang của mối nối thẳng đứng giữa các panen tấm lớn đúc sẵn</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

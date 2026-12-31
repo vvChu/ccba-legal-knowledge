@@ -155,7 +155,7 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $n$ là hệ số bằng 2,5 trừ các trường hợp sau:
 
-a) Các công trình đặc biệt quan trọng, khi  l ≤ 2,6 lấy $n$ = 4 và khi  l ≥ 5 lấy $n$ = 2,5; đối với các trị số $\frac{s_{w,\max}}{h_0}$ trung gian $n$ xác định theo nội suy.
+a) Các công trình đặc biệt quan trọng, khi  l ≤ 2,6 lấy $n$ = 4 và khi  l ≥ 5 lấy $n$ = 2,5; đối với các trị số $1$ trung gian $n$ xác định theo nội suy.
 
 b) Móng gồm một hàng cọc chịu lực nén thẳng đứng, lệch tâm lấy $n$= 4, không phụ thuộc vào chỉ số  l.
 

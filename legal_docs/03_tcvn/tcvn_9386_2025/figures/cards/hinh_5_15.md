@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 5.15 — Cốt thép chịu kéo tại đầu tường</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_l",
   "table_number": "PLL",
-  "table_title": "Bảng Phụ lục L",
+  "part_id": null,
+  "title": "Bảng Phụ lục L",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 6,
   "headers": [
     "$N^{o}$ lần đo",
     "Độ cao nâng phần đập của búa, cm",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "$N^{o}$ lần đo": "1",
       "Độ cao nâng phần đập của búa, cm": "2",
       "Số lần đập trong lần đo": "3",

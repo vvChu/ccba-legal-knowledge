@@ -1,10 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
   "table_number": "8",
-  "table_title": "Bảng 8 - Các hệ số $z_{g}$, $z_{min}$ và α",
+  "part_id": null,
+  "title": "Bảng 8 - Các hệ số $z_{g}$, $z_{min}$ và α",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 5,
+  "headers": [
+    "Dạng địa hình",
+    "Mô tả dạng địa hình",
+    "Giá trị $z_{g}$, m",
+    "Giá trị $z_{min}$, m",
+    "Giá trị<br>α"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Dạng địa hình": "A",
       "Mô tả dạng địa hình": "Trống trải, không có hoặc có rất ít vật cản cao không quá 1,5 m (bờ biển thoáng, mặt sông, hồ lớn, đồng muối, cánh đồng không có cây cao...), xem Hình D.1, Phụ lục D.",
       "Giá trị $z_{g}$, m": "213,36",
@@ -12,7 +25,6 @@
       "Giá trị<br>α": "11,5"
     },
     {
-      "_row_id": 2,
       "Dạng địa hình": "B",
       "Mô tả dạng địa hình": "Tương đối trống trải, có một số vật cản thưa thớt cao không quá 10 m (vùng ngoại ô ít nhà, thị trấn, làng mạc, rừng thưa hoặc rừng non, vùng trồng cây thưa...), xem Hình D.2, Phụ lục D.",
       "Giá trị $z_{g}$, m": "274,32",
@@ -20,12 +32,12 @@
       "Giá trị<br>α": "9,5"
     },
     {
-      "_row_id": 3,
       "Dạng địa hình": "C",
       "Mô tả dạng địa hình": "Bị che chắn mạnh, có nhiều vật cản sát nhau cao từ 10 m trở lên (trong thành phố, vùng rừng rậm...), xem Hình D.3, Phụ lục D.",
       "Giá trị $z_{g}$, m": "365,76",
       "Giá trị $z_{min}$, m": "9,14",
       "Giá trị<br>α": "7,0"
     }
-  ]
+  ],
+  "footnotes": []
 }

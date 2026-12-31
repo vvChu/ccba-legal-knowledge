@@ -1,27 +1,30 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_15",
   "table_number": "F.15",
-  "table_title": "Bảng F.15 - Độ mảnh hiệu dụng $\\lambda_e$",
-  "columns": [
-    "Sơ đồ cấu tạo và vị trí của công trình trong không gian",
-    "Độ mảnh hiệu dụng $\\lambda_e$"
-  ],
-  "rows": [
-    {
-      "_row_id": 1,
-      "λ<sub>e</sub>= λ/2": "Công trình tự do 2 đầu (hoặc hở 2 đầu dòng khí)",
-      "λ<sub>e</sub>= λ": "[Sơ đồ: figures/images/tbl_f_15_9960a7fd4e.png]",
-      "λ<sub>e</sub>= 2λ": "",
-      "λ<sub>e</sub>= ∞": ""
-    }
-  ],
-  "footnotes": [
-    "Các ký hiệu trong Bảng F.15: L, b tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió."
-  ],
+  "part_id": null,
+  "title": "Bảng F.15 - Độ mảnh hiệu dụng $\\lambda_{e}$",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 4,
   "headers": [
     "λ<sub>e</sub>= λ/2",
     "λ<sub>e</sub>= λ",
     "λ<sub>e</sub>= 2λ",
     "λ<sub>e</sub>= ∞"
+  ],
+  "rows": [
+    {
+      "λ<sub>e</sub>= λ/2": "Công trình tự do 2 đầu (hoặc hở 2 đầu dòng khí)",
+      "λ<sub>e</sub>= λ": "[Sơ đồ: figures/images/tbl_f_15_9960a7fd4e.png]",
+      "λ<sub>e</sub>= 2λ": "[Sơ đồ: figures/images/tbl_f_15_485308e4c3.png]",
+      "λ<sub>e</sub>= ∞": "[Sơ đồ: figures/images/tbl_f_15_0a42e84b33.png]"
+    }
+  ],
+  "footnotes": [
+    "Các ký hiệu trong Bảng F.15: L, b tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió.",
+    "Các ký hiệu trong Bảng F.15:** $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió; $\\lambda = L/b$."
   ]
 }

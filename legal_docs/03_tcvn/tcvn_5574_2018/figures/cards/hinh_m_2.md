@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình M.2 — Sơ đồ tính độ võng của kết cấu vì kèo khi có đường ray của cần trục treo</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

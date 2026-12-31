@@ -1,18 +1,28 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_18",
   "table_number": "18",
-  "table_title": "Bảng 18",
+  "part_id": null,
+  "title": "Bảng 18",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
   "headers": [
     "Loại học sinh",
     "Diện tích ở cho mỗi học sinh ($m^{2}$)"
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Loại học sinh": "1 - Học sinh nam và nữ\n2 -Cán bộ lớn tuổi đi học, thương binh\n3 - Học sinh hệ sau và trên đại học, học sinh nước ngoài và học sinh năng khiếu",
-      "Diện tích ở cho mỗi học sinh ($m^{2}$)": "35-38\n5\n6"
+      "Loại học sinh": "1 - Học sinh nam và nữ<br>2 -Cán bộ lớn tuổi đi học, thương binh<br>3 - Học sinh hệ sau và trên đại học, học sinh nước ngoài và học sinh năng khiếu",
+      "Diện tích ở cho mỗi học sinh ($m^{2}$)": "35-38<br>5<br>6"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: 1) Diện tích ở bao gồm cả diện tích để học sinh tự học",
+    "2) Đối với nhà ở của học sinh cần thiết kế giường hai tầng cho cả nam và nữ với chiều cao tầng nhà 3,3m.",
+    "3) Tuỳ theo loại trường mà tổ chức không gian cho học sinh phù hợp với yêu cầu đào tạo, sinh hoạt, mỗi phòng ở không ít hơn 2 người và không quá 8 người.",
+    "4) Khu vệ sinh bố trí theo phòng ở, tránh các khu vệ sinh công cộng"
+  ]
 }

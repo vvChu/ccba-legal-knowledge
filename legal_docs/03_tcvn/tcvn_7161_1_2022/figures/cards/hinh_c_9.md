@@ -9,3 +9,9 @@
 
 <p align="center"><strong>Hình C.9 — Giá đỡ các tấm polime</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**
+- 1 Khung kim loại góc
+- 2 Thanh định hướng khay nhiên liệu dạng góc
+- 3 Thanh định hướng khay nhiên liệu dạng chữ U

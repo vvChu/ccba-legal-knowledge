@@ -22,13 +22,15 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Yêu cầu bậc chịu lửa cần tham khảo quy định về an toàn cháy cho nhà và công trình [2] và TCVN 2622."
+      ],
       "pdf_page_start": 3,
-      "pdf_page_end": 8,
+      "pdf_page_end": 4,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "muc-4-2-3"
+        "muc-4-2-3",
+        "muc-5-2"
       ]
     },
     {
@@ -50,9 +52,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 8,
-      "pdf_page_end": 11,
+      "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-7-9-4-5"
       ]
     },
@@ -75,9 +76,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 11,
-      "pdf_page_end": 11,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-7-11-1-4"
       ]
     },
@@ -104,9 +104,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 11,
-      "pdf_page_end": 12,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-8-3"
       ]
     },
@@ -135,7 +134,6 @@
       "pdf_page_start": 12,
       "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-05",
         "muc-9-3"
       ]
     },
@@ -155,12 +153,13 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trị số độ rọi nêu trong Bảng được quy định cho toàn bộ khu vực làm việc hoặc vùng của một khu vực làm việc được tính trên mặt phẳng nằm ngang ở độ cao 0,85 m so với sàn."
+      ],
       "pdf_page_start": 12,
-      "pdf_page_end": 15,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-9-4"
       ]
     },
@@ -181,12 +180,14 @@
       ],
       "csv_path": "tables/csv/bang_a_1.csv",
       "json_path": "tables/json/bang_a_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: 1- Tiêu chuẩn diện tích cho các nhân viên thực hành chưa tính đến diện tích bố trí thiết bị sử dụng chung trong phòng (máy tính, máy sao chụp, telex…) 2- Trường hợp đặc biệt có thể tăng thêm 10 % tiêu chuẩn diện tích đã nêu trong Bảng. 3- Có thể tham khảo các trị số cho trong Bảng này khi thiết kế trụ sở hay nhà làm việc của các cơ quan khác."
+      ],
       "pdf_page_start": 15,
-      "pdf_page_end": 17,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-a-1"
+        "phu-luc-a"
       ]
     },
     {
@@ -211,7 +212,6 @@
       "pdf_page_start": 17,
       "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-c-1",
         "muc-c-7"
       ]
     },
@@ -238,9 +238,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 17,
-      "pdf_page_end": 18,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-d-1"
+        "phu-luc-d"
       ]
     },
     {
@@ -251,21 +251,23 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng Phụ lục B",
       "title_source": "caption",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 4,
       "headers": [
-        "Vệ sinh nam:",
-        "100 người một xí — 35 người một tiểu — Từ 1 đến 3 xí có một bồn rửa tay",
-        "Vệ sinh nữ:",
-        "50 người một xí — 300 người một phòng rửa — Từ 1 đến 3 xí một bồn rửa tay"
+        "Cột 1",
+        "Cột 2",
+        "Cột 3",
+        "Cột 4"
       ],
       "csv_path": "tables/csv/bang_phu_luc_b.csv",
       "json_path": "tables/json/bang_phu_luc_b.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 18,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": [
+        "muc-b-3"
+      ]
     }
   ]
 }

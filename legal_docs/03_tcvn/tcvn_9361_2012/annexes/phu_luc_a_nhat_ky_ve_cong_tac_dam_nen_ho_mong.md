@@ -13,12 +13,10 @@ Nhật ký về công tác đầm nện hố móng
 ## 1  CAO TRÌNH ĐÁY HỐ MÓNG (TUYỆT ĐỐI HOẶC TƯƠNG ĐỐI)     M
 
 
-<a id="phu-luc-a-muc-2"></a>
-## 2  TÊN ĐẤT:
+**2.** TÊN ĐẤT:
 
 
-<a id="phu-luc-a-muc-3"></a>
-## 3  ĐỘ ẨM CỦA ĐẤT:     %
+**3.** ĐỘ ẨM CỦA ĐẤT:     %
 
 
 <a id="phu-luc-a-muc-4"></a>

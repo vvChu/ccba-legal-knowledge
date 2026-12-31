@@ -95,7 +95,7 @@ Nhìn chung cần lắp đặt các thiết bị chống quá áp càng gần t�
 
 <p align="center"><strong>Hình C.3 — Phân bố dòng điện do sét đánh vào công trình có 15 cột chống xuống đất</strong></p>
 
-| $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 1) 0,015 H/m 5) 0,05 H/m | $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 2) 0,02 H/m 6) 0,07 H/m | $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 3) 0,03 H/m 7) 0,08 H/m | $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 4) 0,04 H/m |
+| ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 1) 0,015 H/m 5) 0,05 H/m | ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 2) 0,02 H/m 6) 0,07 H/m | ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 3) 0,03 H/m 7) 0,08 H/m | ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 4) 0,04 H/m |
 | :--- | :--- | :--- | :--- |
 
 
@@ -117,35 +117,35 @@ Nhìn chung cần lắp đặt các thiết bị chống quá áp càng gần t�
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > **CHÚ THÍCH:** Các cột ở bên trong (A, B và C) chỉ mang tải tương đương 3,1 %, 2,3 % và 3,1 % tổng cường độ sét.
 
@@ -649,7 +649,7 @@ Công trình liên quan tới các cột thu có thể có sự bảo vệ đặ
 
 a) Đấu nối đất ở điểm đầu vào công trình cho cáp nguồn và máy tính
 
-$\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$
+![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png)
 
 
 <a id="hinh-c_7"></a>
@@ -1079,7 +1079,7 @@ C.13.2. Độ mạnh xoay chiều đại diện cho thiết bị quá điện á
 
 Mức xấp xỉ của phép thử được cho trong các bảng C.8, C.9, C.10 cho các loại vị trí khác nhau và mức độ thử của thiết bị bảo vệ chống quá áp trong phép thử.
 
-<a id="bang-bang-c-8"></a>
+<a id="bang-bang-c-8-dup2"></a>
 ### Bảng C.8 - Loại vị trí (trục)
 
 | Mức độ thử | Điện áp (kV) | Dòng (A) |

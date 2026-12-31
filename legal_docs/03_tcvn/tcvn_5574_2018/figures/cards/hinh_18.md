@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 18 — Sơ đồ tính toán chọc thủng của bản bê tông cốt thép có cốt thép ngang đặt đều nhau theo phương đứng</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

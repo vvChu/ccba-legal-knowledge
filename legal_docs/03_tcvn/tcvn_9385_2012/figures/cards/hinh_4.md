@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 4 — Hệ thống chống sét cho ống khói xây gạch</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH:** Hình này không áp dụng cho ống khói BTCT sử dụng cốt thép làm dây xuống.

@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_iso_19650_2_2021",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_ma_tran_trach_nhiem_quan_ly_thong_tin",
+      "code": "PHỤ LỤC A",
+      "title": "Ma trận trách nhiệm quản lý thông tin",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_ma_tran_trach_nhiem_quan_ly_thong_tin.md",
+      "sha256": "8620ca13a0d28c5fda90088019e9e197fb94b3c0e8cc9b3f2c3a56fef3aa46b1",
+      "clauses_count": 1,
+      "pdf_page_start": 20,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien",
+      "code": "Phụ lục 1",
+      "title": "PHỤ LỤC — sẽ hỗ trợ người dùng hiểu được việc thực hiện tiêu chuẩn này bằng cách dịch các thuật ngữ chính và mở rộng các yêu cầu.",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_1_se_ho_tro_nguoi_dung_hieu_duoc_viec_thuc_hien.md",
+      "sha256": "b37f15533fb36273fb95b5018ab943906012a73e76efc99fb9ba0a62d8bca36f",
+      "clauses_count": 40,
+      "pdf_page_start": 21,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_vi_du_thuc_hien_theo_tcvn_14177_2_2024",
+      "code": "PHỤ LỤC B",
+      "title": "Ví dụ thực hiện theo TCVN 14177-2:2024",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_vi_du_thuc_hien_theo_tcvn_14177_2_2024.md",
+      "sha256": "40dfb484b836fd7636e50eece5d566648dd75dcc13416e7b0d9a95fe52e1096e",
+      "clauses_count": 2,
+      "pdf_page_start": 21,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": []
+    }
+  ]
+}

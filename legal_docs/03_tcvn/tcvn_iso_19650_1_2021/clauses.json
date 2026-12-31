@@ -8,12 +8,14 @@
     "jurisdiction": "CQXD",
     "line_start": 84,
     "line_end": 93,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"
@@ -36,6 +38,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177-2"
@@ -53,11 +57,13 @@
     "line_start": 104,
     "line_end": 107,
     "pdf_page_start": 2,
-    "pdf_page_end": 3,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -72,12 +78,14 @@
     "jurisdiction": "CQXD",
     "line_start": 110,
     "line_end": 125,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -98,6 +106,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -118,6 +128,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -138,6 +150,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -152,12 +166,14 @@
     "jurisdiction": "CQXD",
     "line_start": 382,
     "line_end": 393,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -171,37 +187,21 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 396,
-    "line_end": 403,
+    "line_end": 414,
     "pdf_page_start": 6,
-    "pdf_page_end": 7,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-1"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"
       ]
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-1",
-    "anchor": "hinh-1",
-    "title": "![Hình 1](figures/images/hinh_1.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 4.2  Quản lý thông tin theo bộ TCVN 14177 > ![Hình 1](figures/images/hinh_1.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 406,
-    "line_end": 414,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "TCVN"
   },
@@ -213,37 +213,18 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 417,
-    "line_end": 428,
-    "pdf_page_start": 7,
-    "pdf_page_end": 7,
-    "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1 - Quan điểm quản lý thông tin",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 4.3  Các quan điểm về quản lý thông tin > Bảng 1 - Quan điểm quản lý thông tin",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 431,
     "line_end": 441,
     "pdf_page_start": 7,
     "pdf_page_end": 8,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -259,11 +240,13 @@
     "line_start": 444,
     "line_end": 445,
     "pdf_page_start": 8,
-    "pdf_page_end": 9,
+    "pdf_page_end": 8,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -277,33 +260,17 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 448,
-    "line_end": 485,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-2",
-    "anchor": "hinh-2",
-    "title": "![Hình 2](figures/images/hinh_2.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 5.1  Nguyên tắc > ![Hình 2](figures/images/hinh_2.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 488,
     "line_end": 498,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 8,
+    "pdf_page_end": 9,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-2"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -324,6 +291,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -344,6 +313,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -364,6 +335,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -384,6 +357,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -404,6 +379,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -424,6 +401,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -444,6 +423,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -458,12 +439,14 @@
     "jurisdiction": "CQXD",
     "line_start": 571,
     "line_end": 584,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 10,
+    "pdf_page_end": 10,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -477,33 +460,17 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 587,
-    "line_end": 594,
+    "line_end": 631,
     "pdf_page_start": 10,
     "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-3",
-    "anchor": "hinh-3",
-    "title": "![Hình 3](figures/images/hinh_3.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 6.2  Sự liên kết với vòng đời tài sản > ![Hình 3](figures/images/hinh_3.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 597,
-    "line_end": 631,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-3"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"
@@ -526,6 +493,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -539,53 +508,18 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 638,
-    "line_end": 645,
+    "line_end": 673,
     "pdf_page_start": 11,
     "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-4",
-    "anchor": "hinh-4",
-    "title": "![Hình 4](figures/images/hinh_4.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin > ![Hình 4](figures/images/hinh_4.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 648,
-    "line_end": 658,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-5",
-    "anchor": "hinh-5",
-    "title": "![Hình 5](figures/images/hinh_5.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin > ![Hình 5](figures/images/hinh_5.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 661,
-    "line_end": 673,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-4",
+        "hinh-5"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -599,33 +533,17 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 676,
-    "line_end": 681,
-    "pdf_page_start": 12,
-    "pdf_page_end": 13,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-6",
-    "anchor": "hinh-6",
-    "title": "![Hình 6](figures/images/hinh_6.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin > ![Hình 6](figures/images/hinh_6.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 684,
     "line_end": 692,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 12,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-6"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -639,33 +557,17 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 695,
-    "line_end": 706,
+    "line_end": 717,
     "pdf_page_start": 13,
     "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-7",
-    "anchor": "hinh-7",
-    "title": "![Hình 7](figures/images/hinh_7.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin > ![Hình 7](figures/images/hinh_7.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 709,
-    "line_end": 717,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-7"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -679,33 +581,17 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 720,
-    "line_end": 725,
-    "pdf_page_start": 13,
-    "pdf_page_end": 14,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-8",
-    "anchor": "hinh-8",
-    "title": "![Hình 8](figures/images/hinh_8.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin > ![Hình 8](figures/images/hinh_8.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 728,
     "line_end": 736,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 13,
+    "pdf_page_end": 13,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-8"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -719,33 +605,17 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 739,
-    "line_end": 742,
+    "line_end": 753,
     "pdf_page_start": 14,
     "pdf_page_end": 14,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-9",
-    "anchor": "hinh-9",
-    "title": "![Hình 9](figures/images/hinh_9.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin > ![Hình 9](figures/images/hinh_9.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 745,
-    "line_end": 753,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-9"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -761,11 +631,13 @@
     "line_start": 756,
     "line_end": 757,
     "pdf_page_start": 14,
-    "pdf_page_end": 15,
+    "pdf_page_end": 14,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -780,12 +652,14 @@
     "jurisdiction": "CQXD",
     "line_start": 760,
     "line_end": 771,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 14,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -808,6 +682,8 @@
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -828,6 +704,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -848,6 +726,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -863,11 +743,13 @@
     "line_start": 800,
     "line_end": 801,
     "pdf_page_start": 15,
-    "pdf_page_end": 16,
+    "pdf_page_end": 15,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -882,12 +764,14 @@
     "jurisdiction": "CQXD",
     "line_start": 804,
     "line_end": 811,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 15,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -908,6 +792,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -928,6 +814,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -943,11 +831,13 @@
     "line_start": 846,
     "line_end": 847,
     "pdf_page_start": 16,
-    "pdf_page_end": 17,
+    "pdf_page_end": 16,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -962,12 +852,14 @@
     "jurisdiction": "CQXD",
     "line_start": 850,
     "line_end": 887,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 16,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -988,6 +880,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1008,6 +902,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1028,6 +924,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1048,6 +946,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1062,12 +962,14 @@
     "jurisdiction": "CQXD",
     "line_start": 932,
     "line_end": 939,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 18,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"
@@ -1090,6 +992,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1110,6 +1014,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14176-2"
@@ -1127,11 +1033,13 @@
     "line_start": 972,
     "line_end": 973,
     "pdf_page_start": 18,
-    "pdf_page_end": 19,
+    "pdf_page_end": 18,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1145,37 +1053,21 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 976,
-    "line_end": 1015,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "line_end": 1026,
+    "pdf_page_start": 18,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-10"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177-2"
       ]
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-10",
-    "anchor": "hinh-10",
-    "title": "![Hình 10](figures/images/hinh_10.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 12.1  Nguyên tắc > ![Hình 10](figures/images/hinh_10.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1018,
-    "line_end": 1026,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "TCVN"
   },
@@ -1189,11 +1081,13 @@
     "line_start": 1029,
     "line_end": 1032,
     "pdf_page_start": 19,
-    "pdf_page_end": 20,
+    "pdf_page_end": 19,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1214,6 +1108,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1234,6 +1130,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1254,6 +1152,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1274,6 +1174,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1294,6 +1196,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1307,37 +1211,21 @@
     "source_file": "tcvn_iso_19650_1_2021.md",
     "jurisdiction": "CQXD",
     "line_start": 1067,
-    "line_end": 1084,
+    "line_end": 1098,
     "pdf_page_start": 20,
-    "pdf_page_end": 21,
+    "pdf_page_end": 24,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-11"
+      ],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"
       ]
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-11",
-    "anchor": "hinh-11",
-    "title": "![Hình 11](figures/images/hinh_11.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > 12.7  Trạng thái lưu trữ > ![Hình 11](figures/images/hinh_11.png)",
-    "source_file": "tcvn_iso_19650_1_2021.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1087,
-    "line_end": 1098,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "TCVN"
   },
@@ -1356,6 +1244,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1370,12 +1260,14 @@
     "jurisdiction": "CQXD",
     "line_start": 6,
     "line_end": 19,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"
@@ -1398,6 +1290,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1413,11 +1307,13 @@
     "line_start": 30,
     "line_end": 33,
     "pdf_page_start": 21,
-    "pdf_page_end": 22,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1431,73 +1327,19 @@
     "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
     "jurisdiction": "CQXD",
     "line_start": 36,
-    "line_end": 39,
-    "pdf_page_start": 22,
-    "pdf_page_end": 23,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-a_1",
-    "anchor": "hinh-a_1",
-    "title": "![Hình A.1](../figures/images/hinh_a_1.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > ![Hình A.1](../figures/images/hinh_a_1.png)",
-    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
-    "jurisdiction": "CQXD",
-    "line_start": 42,
-    "line_end": 50,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-a_2",
-    "anchor": "hinh-a_2",
-    "title": "![Hình A.2](../figures/images/hinh_a_2.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > ![Hình A.2](../figures/images/hinh_a_2.png)",
-    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
-    "jurisdiction": "CQXD",
-    "line_start": 53,
-    "line_end": 61,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "TCVN"
-  },
-  {
-    "clause_id": "hinh-a_3",
-    "anchor": "hinh-a_3",
-    "title": "![Hình A.3](../figures/images/hinh_a_3.png)",
-    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > ![Hình A.3](../figures/images/hinh_a_3.png)",
-    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
-    "jurisdiction": "CQXD",
-    "line_start": 64,
     "line_end": 78,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-a_1",
+        "hinh-a_2",
+        "hinh-a_3"
+      ],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1512,12 +1354,14 @@
     "jurisdiction": "CQXD",
     "line_start": 81,
     "line_end": 82,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1532,12 +1376,14 @@
     "jurisdiction": "CQXD",
     "line_start": 85,
     "line_end": 86,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1552,12 +1398,80 @@
     "jurisdiction": "CQXD",
     "line_start": 89,
     "line_end": 90,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-3-1",
+    "anchor": "phu-luc-a-muc-3-1",
+    "title": "3.1  Thuật ngữ chung",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 3.1  Thuật ngữ chung",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 93,
+    "line_end": 94,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-3-2",
+    "anchor": "phu-luc-a-muc-3-2",
+    "title": "3.2  Các thuật ngữ liên quan đến tài sản và dự án",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 3.1  Thuật ngữ chung > 3.2  Các thuật ngữ liên quan đến tài sản và dự án",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 97,
+    "line_end": 98,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-3-3",
+    "anchor": "phu-luc-a-muc-3-3",
+    "title": "3.3  Các thuật ngữ liên quan đến quản lý thông tin",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 3.2  Các thuật ngữ liên quan đến tài sản và dự án > 3.3  Các thuật ngữ liên quan đến quản lý thông tin",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 101,
+    "line_end": 102,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1572,12 +1486,82 @@
     "jurisdiction": "CQXD",
     "line_start": 105,
     "line_end": 106,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-4-1",
+    "anchor": "phu-luc-a-muc-4-1",
+    "title": "4.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 3.3  Các thuật ngữ liên quan đến quản lý thông tin > 4.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 109,
+    "line_end": 110,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-4-2",
+    "anchor": "phu-luc-a-muc-4-2",
+    "title": "4.2  Quản lý thông tin theo bộ TCVN 14177",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 4.1  Nguyên tắc > 4.2  Quản lý thông tin theo bộ TCVN 14177",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 113,
+    "line_end": 114,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": [
+        "TCVN 14177"
+      ]
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-4-3",
+    "anchor": "phu-luc-a-muc-4-3",
+    "title": "4.3  Các quan điểm về quản lý thông tin",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 4.2  Quản lý thông tin theo bộ TCVN 14177 > 4.3  Các quan điểm về quản lý thông tin",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 117,
+    "line_end": 118,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1592,12 +1576,168 @@
     "jurisdiction": "CQXD",
     "line_start": 121,
     "line_end": 122,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-5-1",
+    "anchor": "phu-luc-a-muc-5-1",
+    "title": "5.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 4.3  Các quan điểm về quản lý thông tin > 5.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 125,
+    "line_end": 126,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-5-2",
+    "anchor": "phu-luc-a-muc-5-2",
+    "title": "5.2  Yêu cầu thông tin tổ chức (OIR)",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 5.1  Nguyên tắc > 5.2  Yêu cầu thông tin tổ chức (OIR)",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 129,
+    "line_end": 130,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-5-3",
+    "anchor": "phu-luc-a-muc-5-3",
+    "title": "5.3  Yêu cầu thông tin tài sản (AIR)",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 5.2  Yêu cầu thông tin tổ chức (OIR) > 5.3  Yêu cầu thông tin tài sản (AIR)",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 133,
+    "line_end": 134,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-5-4",
+    "anchor": "phu-luc-a-muc-5-4",
+    "title": "5.4  Yêu cầu thông tin dự án (PIR)",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 5.3  Yêu cầu thông tin tài sản (AIR) > 5.4  Yêu cầu thông tin dự án (PIR)",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 137,
+    "line_end": 138,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-5-5",
+    "anchor": "phu-luc-a-muc-5-5",
+    "title": "5.5  Yêu cầu thông tin trao đổi (EIR)",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 5.4  Yêu cầu thông tin dự án (PIR) > 5.5  Yêu cầu thông tin trao đổi (EIR)",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 141,
+    "line_end": 142,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-5-6",
+    "anchor": "phu-luc-a-muc-5-6",
+    "title": "5.6  Mô hình thông tin tài sản (AIM)",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 5.5  Yêu cầu thông tin trao đổi (EIR) > 5.6  Mô hình thông tin tài sản (AIM)",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 145,
+    "line_end": 146,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-5-7",
+    "anchor": "phu-luc-a-muc-5-7",
+    "title": "5.7  Mô hình thông tin dự án (PIM)",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 5.6  Mô hình thông tin tài sản (AIM) > 5.7  Mô hình thông tin dự án (PIM)",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 149,
+    "line_end": 150,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1612,12 +1752,80 @@
     "jurisdiction": "CQXD",
     "line_start": 153,
     "line_end": 154,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-6-1",
+    "anchor": "phu-luc-a-muc-6-1",
+    "title": "6.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 5.7  Mô hình thông tin dự án (PIM) > 6.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 157,
+    "line_end": 158,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-6-2",
+    "anchor": "phu-luc-a-muc-6-2",
+    "title": "6.2  Sự liên kết với vòng đời tài sản",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 6.1  Nguyên tắc > 6.2  Sự liên kết với vòng đời tài sản",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 161,
+    "line_end": 162,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-6-3",
+    "anchor": "phu-luc-a-muc-6-3",
+    "title": "6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 6.2  Sự liên kết với vòng đời tài sản > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 165,
+    "line_end": 166,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1632,12 +1840,102 @@
     "jurisdiction": "CQXD",
     "line_start": 169,
     "line_end": 170,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-7-1",
+    "anchor": "phu-luc-a-muc-7-1",
+    "title": "7.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin > 7.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 173,
+    "line_end": 174,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-7-2",
+    "anchor": "phu-luc-a-muc-7-2",
+    "title": "7.2  Các chức năng quản lý thông tin tài sản",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 7.1  Nguyên tắc > 7.2  Các chức năng quản lý thông tin tài sản",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 177,
+    "line_end": 178,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-7-3",
+    "anchor": "phu-luc-a-muc-7-3",
+    "title": "7.3  Các chức năng quản lý thông tin dự án",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 7.2  Các chức năng quản lý thông tin tài sản > 7.3  Các chức năng quản lý thông tin dự án",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 181,
+    "line_end": 182,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-7-4",
+    "anchor": "phu-luc-a-muc-7-4",
+    "title": "7.4  Các chức năng quản lý thông tin nhiệm vụ",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 7.3  Các chức năng quản lý thông tin dự án > 7.4  Các chức năng quản lý thông tin nhiệm vụ",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 185,
+    "line_end": 186,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1652,12 +1950,58 @@
     "jurisdiction": "CQXD",
     "line_start": 189,
     "line_end": 190,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-8-1",
+    "anchor": "phu-luc-a-muc-8-1",
+    "title": "8.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 7.4  Các chức năng quản lý thông tin nhiệm vụ > 8.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 193,
+    "line_end": 194,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-8-2",
+    "anchor": "phu-luc-a-muc-8-2",
+    "title": "8.2  Đánh giá năng lực và khả năng",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 8.1  Nguyên tắc > 8.2  Đánh giá năng lực và khả năng",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 197,
+    "line_end": 198,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1672,12 +2016,14 @@
     "jurisdiction": "CQXD",
     "line_start": 201,
     "line_end": 202,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1692,12 +2038,102 @@
     "jurisdiction": "CQXD",
     "line_start": 205,
     "line_end": 206,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-10-1",
+    "anchor": "phu-luc-a-muc-10-1",
+    "title": "10.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 8.2  Đánh giá năng lực và khả năng > 10.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 209,
+    "line_end": 210,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-10-2",
+    "anchor": "phu-luc-a-muc-10-2",
+    "title": "10.2  Thời điểm chuyển giao thông tin",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 10.1  Nguyên tắc > 10.2  Thời điểm chuyển giao thông tin",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 213,
+    "line_end": 214,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-10-3",
+    "anchor": "phu-luc-a-muc-10-3",
+    "title": "10.3  Ma trận trách nhiệm",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 10.2  Thời điểm chuyển giao thông tin > 10.3  Ma trận trách nhiệm",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 217,
+    "line_end": 218,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-10-4",
+    "anchor": "phu-luc-a-muc-10-4",
+    "title": "10.4  Xác định chiến lược liên hợp và cấu trúc phân chia cho các công-te-nơ thông tin",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 10.3  Ma trận trách nhiệm > 10.4  Xác định chiến lược liên hợp và cấu trúc phân chia cho các công-te-nơ thông tin",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 221,
+    "line_end": 222,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1712,12 +2148,80 @@
     "jurisdiction": "CQXD",
     "line_start": 225,
     "line_end": 226,
-    "pdf_page_start": 23,
-    "pdf_page_end": 23,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-11-1",
+    "anchor": "phu-luc-a-muc-11-1",
+    "title": "11.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 10.4  Xác định chiến lược liên hợp và cấu trúc phân chia cho các công-te-nơ thông tin > 11.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 229,
+    "line_end": 230,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-11-2",
+    "anchor": "phu-luc-a-muc-11-2",
+    "title": "11.2  Mức độ nhu cầu thông tin",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 11.1  Nguyên tắc > 11.2  Mức độ nhu cầu thông tin",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 233,
+    "line_end": 234,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-11-3",
+    "anchor": "phu-luc-a-muc-11-3",
+    "title": "11.3  Chất lượng thông tin",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 11.2  Mức độ nhu cầu thông tin > 11.3  Chất lượng thông tin",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 237,
+    "line_end": 238,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1732,12 +2236,168 @@
     "jurisdiction": "CQXD",
     "line_start": 241,
     "line_end": 242,
-    "pdf_page_start": 23,
-    "pdf_page_end": 24,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-12-1",
+    "anchor": "phu-luc-a-muc-12-1",
+    "title": "12.1  Nguyên tắc",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 11.3  Chất lượng thông tin > 12.1  Nguyên tắc",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 245,
+    "line_end": 246,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-12-2",
+    "anchor": "phu-luc-a-muc-12-2",
+    "title": "12.2  Trạng thái công việc đang tiến hành",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 12.1  Nguyên tắc > 12.2  Trạng thái công việc đang tiến hành",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 249,
+    "line_end": 250,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-12-3",
+    "anchor": "phu-luc-a-muc-12-3",
+    "title": "12.3  Quá trình chuyển đổi kiểm tra/xem xét/phê duyệt",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 12.2  Trạng thái công việc đang tiến hành > 12.3  Quá trình chuyển đổi kiểm tra/xem xét/phê duyệt",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 253,
+    "line_end": 254,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-12-4",
+    "anchor": "phu-luc-a-muc-12-4",
+    "title": "12.4  Trạng thái chia sẻ",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 12.3  Quá trình chuyển đổi kiểm tra/xem xét/phê duyệt > 12.4  Trạng thái chia sẻ",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 257,
+    "line_end": 258,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-12-5",
+    "anchor": "phu-luc-a-muc-12-5",
+    "title": "12.5  Chuyển đổi tình trạng xem xét/phê duyệt",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 12.4  Trạng thái chia sẻ > 12.5  Chuyển đổi tình trạng xem xét/phê duyệt",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 261,
+    "line_end": 262,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-12-6",
+    "anchor": "phu-luc-a-muc-12-6",
+    "title": "12.6  Trạng thái đã xuất",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 12.5  Chuyển đổi tình trạng xem xét/phê duyệt > 12.6  Trạng thái đã xuất",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 265,
+    "line_end": 266,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "TCVN"
+  },
+  {
+    "clause_id": "phu-luc-a-muc-12-7",
+    "anchor": "phu-luc-a-muc-12-7",
+    "title": "12.7  Trạng thái lưu trữ",
+    "breadcrumb": "TCVN ISO 19650-1:2021 > PHỤ LỤC A (Tham khảo) — Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te- > 12.6  Trạng thái đã xuất > 12.7  Trạng thái lưu trữ",
+    "source_file": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+    "jurisdiction": "CQXD",
+    "line_start": 269,
+    "line_end": 270,
+    "pdf_page_start": 21,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1752,12 +2412,14 @@
     "jurisdiction": "CQXD",
     "line_start": 273,
     "line_end": 274,
-    "pdf_page_start": 24,
-    "pdf_page_end": 24,
+    "pdf_page_start": 21,
+    "pdf_page_end": 23,
     "adjacency": {
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 14177"

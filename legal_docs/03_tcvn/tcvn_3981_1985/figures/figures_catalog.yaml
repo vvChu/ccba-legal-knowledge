@@ -1,5 +1,18 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_3981_1985
 standard: TCVN 3981 1985
 total_figures: 0
-figures: []
+total_supporting_media: 1
+figures:
+- figure_id: MEDIA_diagram_image1
+  tag: diagram_image1
+  slug: diagram_image1
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image1)
+  image_relpath: figures/images/diagram_image1.png
+  has_image: true
+  referenced_in:
+  - tcvn_3981_1985.md
+  pdf_page_start: 5
+  pdf_page_end: 5

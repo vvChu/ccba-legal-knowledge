@@ -14,6 +14,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -34,6 +36,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -54,6 +58,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9411"
@@ -76,6 +82,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -96,6 +104,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10304",
@@ -140,6 +150,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN-01-2021-BXD",
@@ -164,6 +176,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -184,6 +198,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -204,6 +220,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -224,6 +242,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -244,6 +264,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -264,6 +286,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -284,6 +308,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -304,6 +330,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -324,6 +352,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 5671"
@@ -346,6 +376,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -366,6 +398,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -386,6 +420,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -406,6 +442,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -426,6 +464,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -446,6 +486,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -466,6 +508,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -486,6 +530,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -506,6 +552,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -526,6 +574,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -546,6 +596,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -566,6 +618,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -579,37 +633,18 @@
     "source_file": "tcvn_13967_2024.md",
     "jurisdiction": "CQXD",
     "line_start": 542,
-    "line_end": 543,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1 - Diện tích sử dụng tối thiểu một số phòng/không gian chức năng cơ bản",
-    "breadcrumb": "TCVN 13967:2024 > 5.10  Diện tích sử dụng tối thiểu một số phòng/không gian chức năng cơ bản được nêu trong  > Bảng 1 - Diện tích sử dụng tối thiểu một số phòng/không gian chức năng cơ bản",
-    "source_file": "tcvn_13967_2024.md",
-    "jurisdiction": "CQXD",
-    "line_start": 546,
     "line_end": 559,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -630,6 +665,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -650,6 +687,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -670,6 +709,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7958",
@@ -693,6 +734,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -713,6 +756,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -733,6 +778,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -753,6 +800,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -773,6 +822,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -793,6 +844,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN-2737-2023"
@@ -815,6 +868,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10304",
@@ -841,6 +896,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -861,6 +918,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -881,6 +940,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -901,6 +962,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -921,6 +984,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -941,6 +1006,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4513"
@@ -963,6 +1030,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -983,6 +1052,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1003,6 +1074,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1023,6 +1096,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4474"
@@ -1045,6 +1120,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1065,6 +1142,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1085,6 +1164,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1105,6 +1186,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1125,6 +1208,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1145,6 +1230,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1165,6 +1252,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7447-5"
@@ -1187,6 +1276,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1207,6 +1298,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1227,6 +1320,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1247,6 +1342,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1267,6 +1364,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1287,6 +1386,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1307,6 +1408,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1327,6 +1430,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1347,6 +1452,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1367,6 +1474,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1387,6 +1496,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9888"
@@ -1409,6 +1520,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1429,6 +1542,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1449,6 +1564,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 5687"
@@ -1471,6 +1588,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1491,6 +1610,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1511,6 +1632,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1531,6 +1654,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1551,6 +1676,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1571,6 +1698,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1591,6 +1720,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1611,6 +1742,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1631,6 +1764,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1651,6 +1786,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 6396-20",
@@ -1674,6 +1811,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1694,6 +1833,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1714,6 +1855,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1734,6 +1877,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1754,6 +1899,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1774,6 +1921,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9377"
@@ -1796,6 +1945,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1816,6 +1967,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1836,6 +1989,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1856,6 +2011,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1876,6 +2033,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1896,6 +2055,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1916,6 +2077,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1936,6 +2099,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1956,6 +2121,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 5593",
@@ -1979,6 +2146,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1999,6 +2168,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 3890"
@@ -2021,6 +2192,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2041,6 +2214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2061,6 +2236,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2081,6 +2258,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2101,6 +2280,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2121,6 +2302,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2141,6 +2324,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2161,6 +2346,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2181,6 +2368,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2201,6 +2390,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2221,6 +2412,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2241,6 +2434,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2261,6 +2456,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2281,6 +2478,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2301,6 +2500,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2321,6 +2522,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2341,6 +2544,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2361,6 +2566,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2381,6 +2588,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2401,6 +2610,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2414,26 +2625,6 @@
     "source_file": "tcvn_13967_2024.md",
     "jurisdiction": "CQXD",
     "line_start": 1078,
-    "line_end": 1089,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "formula-1",
-    "anchor": "formula-1",
-    "title": "$$T = \\frac{A_0}{A_1} \\qquad (1)$$",
-    "breadcrumb": "TCVN 13967:2024 > 9.3  Nhà ở riêng lẻ có kết hợp các mục đích sử dụng khác > $$T = \\frac{A_0}{A_1} \\qquad (1)$$",
-    "source_file": "tcvn_13967_2024.md",
-    "jurisdiction": "CQXD",
-    "line_start": 1092,
     "line_end": 1113,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -2441,6 +2632,10 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [
+        "formula-1"
+      ],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2461,6 +2656,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2481,6 +2678,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2501,6 +2700,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2521,6 +2722,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2541,6 +2744,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2561,6 +2766,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2581,6 +2788,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 13926",
@@ -2604,6 +2813,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2624,6 +2835,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2644,6 +2857,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2664,6 +2879,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2684,6 +2901,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 13926",
@@ -2707,6 +2926,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2727,6 +2948,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2747,6 +2970,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2767,6 +2992,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2787,6 +3014,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2807,6 +3036,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2827,6 +3058,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2847,6 +3080,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2867,6 +3102,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2887,6 +3124,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2907,6 +3146,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2927,6 +3168,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2947,6 +3190,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 13926"
@@ -2969,6 +3214,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2989,6 +3236,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3009,6 +3258,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3029,6 +3280,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3049,6 +3302,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3069,6 +3324,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3089,6 +3346,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3109,6 +3368,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3129,6 +3390,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3149,6 +3412,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3169,6 +3434,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3189,6 +3456,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3209,6 +3478,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3229,6 +3500,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3249,6 +3522,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3269,6 +3544,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3289,6 +3566,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3309,6 +3588,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3329,6 +3610,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3349,6 +3632,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3369,6 +3654,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3389,6 +3676,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3409,6 +3698,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3429,6 +3720,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3449,6 +3742,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3469,6 +3764,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3489,6 +3786,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3509,6 +3808,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 13926",
@@ -3532,6 +3833,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3545,626 +3848,6 @@
     "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 5,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_1",
-    "anchor": "hinh-a_1",
-    "title": "![Hình A.1](../figures/images/hinh_a_1.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.1](../figures/images/hinh_a_1.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 8,
-    "line_end": 24,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_2",
-    "anchor": "hinh-a_2",
-    "title": "![Hình A.2](../figures/images/hinh_a_2.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.2](../figures/images/hinh_a_2.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 27,
-    "line_end": 43,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_3",
-    "anchor": "hinh-a_3",
-    "title": "![Hình A.3](../figures/images/hinh_a_3.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.3](../figures/images/hinh_a_3.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 46,
-    "line_end": 62,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_4",
-    "anchor": "hinh-a_4",
-    "title": "![Hình A.4](../figures/images/hinh_a_4.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.4](../figures/images/hinh_a_4.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 65,
-    "line_end": 79,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_5",
-    "anchor": "hinh-a_5",
-    "title": "![Hình A.5](../figures/images/hinh_a_5.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.5](../figures/images/hinh_a_5.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 82,
-    "line_end": 95,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_6",
-    "anchor": "hinh-a_6",
-    "title": "![Hình A.6](../figures/images/hinh_a_6.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.6](../figures/images/hinh_a_6.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 98,
-    "line_end": 114,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_7",
-    "anchor": "hinh-a_7",
-    "title": "![Hình A.7](../figures/images/hinh_a_7.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.7](../figures/images/hinh_a_7.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 117,
-    "line_end": 132,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_8",
-    "anchor": "hinh-a_8",
-    "title": "![Hình A.8](../figures/images/hinh_a_8.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.8](../figures/images/hinh_a_8.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 135,
-    "line_end": 148,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_9",
-    "anchor": "hinh-a_9",
-    "title": "![Hình A.9](../figures/images/hinh_a_9.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.9](../figures/images/hinh_a_9.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 151,
-    "line_end": 165,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_10",
-    "anchor": "hinh-a_10",
-    "title": "![Hình A.10](../figures/images/hinh_a_10.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.10](../figures/images/hinh_a_10.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 168,
-    "line_end": 176,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_11",
-    "anchor": "hinh-a_11",
-    "title": "![Hình A.11](../figures/images/hinh_a_11.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.11](../figures/images/hinh_a_11.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 179,
-    "line_end": 193,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_12",
-    "anchor": "hinh-a_12",
-    "title": "![Hình A.12](../figures/images/hinh_a_12.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.12](../figures/images/hinh_a_12.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 196,
-    "line_end": 210,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_13",
-    "anchor": "hinh-a_13",
-    "title": "![Hình A.13](../figures/images/hinh_a_13.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.13](../figures/images/hinh_a_13.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 213,
-    "line_end": 227,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_14",
-    "anchor": "hinh-a_14",
-    "title": "![Hình A.14](../figures/images/hinh_a_14.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.14](../figures/images/hinh_a_14.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 230,
-    "line_end": 238,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_15",
-    "anchor": "hinh-a_15",
-    "title": "![Hình A.15](../figures/images/hinh_a_15.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.15](../figures/images/hinh_a_15.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 241,
-    "line_end": 255,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_16",
-    "anchor": "hinh-a_16",
-    "title": "![Hình A.16](../figures/images/hinh_a_16.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.16](../figures/images/hinh_a_16.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 258,
-    "line_end": 271,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_17",
-    "anchor": "hinh-a_17",
-    "title": "![Hình A.17](../figures/images/hinh_a_17.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.17](../figures/images/hinh_a_17.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 274,
-    "line_end": 282,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_18",
-    "anchor": "hinh-a_18",
-    "title": "![Hình A.18](../figures/images/hinh_a_18.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.18](../figures/images/hinh_a_18.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 285,
-    "line_end": 293,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_19",
-    "anchor": "hinh-a_19",
-    "title": "![Hình A.19](../figures/images/hinh_a_19.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.19](../figures/images/hinh_a_19.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 296,
-    "line_end": 312,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_20",
-    "anchor": "hinh-a_20",
-    "title": "![Hình A.20](../figures/images/hinh_a_20.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.20](../figures/images/hinh_a_20.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 315,
-    "line_end": 329,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_21",
-    "anchor": "hinh-a_21",
-    "title": "![Hình A.21](../figures/images/hinh_a_21.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.21](../figures/images/hinh_a_21.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 332,
-    "line_end": 346,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_22",
-    "anchor": "hinh-a_22",
-    "title": "![Hình A.22](../figures/images/hinh_a_22.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.22](../figures/images/hinh_a_22.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 349,
-    "line_end": 362,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_23",
-    "anchor": "hinh-a_23",
-    "title": "![Hình A.23](../figures/images/hinh_a_23.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.23](../figures/images/hinh_a_23.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 365,
-    "line_end": 381,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_24",
-    "anchor": "hinh-a_24",
-    "title": "![Hình A.24](../figures/images/hinh_a_24.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.24](../figures/images/hinh_a_24.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 384,
-    "line_end": 394,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_25",
-    "anchor": "hinh-a_25",
-    "title": "![Hình A.25](../figures/images/hinh_a_25.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.25](../figures/images/hinh_a_25.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 397,
-    "line_end": 413,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_26",
-    "anchor": "hinh-a_26",
-    "title": "![Hình A.26](../figures/images/hinh_a_26.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.26](../figures/images/hinh_a_26.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 416,
-    "line_end": 431,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_27",
-    "anchor": "hinh-a_27",
-    "title": "![Hình A.27](../figures/images/hinh_a_27.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.27](../figures/images/hinh_a_27.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 434,
-    "line_end": 449,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_28",
-    "anchor": "hinh-a_28",
-    "title": "![Hình A.28](../figures/images/hinh_a_28.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.28](../figures/images/hinh_a_28.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 452,
-    "line_end": 468,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_29",
-    "anchor": "hinh-a_29",
-    "title": "![Hình A.29](../figures/images/hinh_a_29.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.29](../figures/images/hinh_a_29.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 471,
-    "line_end": 485,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_30",
-    "anchor": "hinh-a_30",
-    "title": "![Hình A.30](../figures/images/hinh_a_30.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.30](../figures/images/hinh_a_30.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 488,
-    "line_end": 496,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "Đang cập nhật"
-  },
-  {
-    "clause_id": "hinh-a_31",
-    "anchor": "hinh-a_31",
-    "title": "![Hình A.31](../figures/images/hinh_a_31.png)",
-    "breadcrumb": "TCVN 13967:2024 > PHỤ LỤC A (Tham khảo) — Các hình minh họa > ![Hình A.31](../figures/images/hinh_a_31.png)",
-    "source_file": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
-    "jurisdiction": "CQXD",
-    "line_start": 499,
     "line_end": 549,
     "pdf_page_start": null,
     "pdf_page_end": null,
@@ -4172,6 +3855,40 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [
+        "hinh-a_1",
+        "hinh-a_10",
+        "hinh-a_11",
+        "hinh-a_12",
+        "hinh-a_13",
+        "hinh-a_14",
+        "hinh-a_15",
+        "hinh-a_16",
+        "hinh-a_17",
+        "hinh-a_18",
+        "hinh-a_19",
+        "hinh-a_2",
+        "hinh-a_20",
+        "hinh-a_21",
+        "hinh-a_22",
+        "hinh-a_23",
+        "hinh-a_24",
+        "hinh-a_25",
+        "hinh-a_26",
+        "hinh-a_27",
+        "hinh-a_28",
+        "hinh-a_29",
+        "hinh-a_3",
+        "hinh-a_30",
+        "hinh-a_31",
+        "hinh-a_4",
+        "hinh-a_5",
+        "hinh-a_6",
+        "hinh-a_7",
+        "hinh-a_8",
+        "hinh-a_9"
+      ],
       "internal_refs": [],
       "external_refs": [
         "QCVN 01-1",
@@ -4207,6 +3924,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4227,6 +3946,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4247,6 +3968,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4267,6 +3990,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4287,6 +4012,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4307,6 +4034,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4327,6 +4056,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4347,6 +4078,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4367,6 +4100,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

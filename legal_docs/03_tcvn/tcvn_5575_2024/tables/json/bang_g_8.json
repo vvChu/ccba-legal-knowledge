@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_8",
   "table_number": "G.8",
-  "table_title": "Bảng G.8 - Các hệ số $C_{m}$ và $C_{n}$ của cột khung",
+  "part_id": null,
+  "title": "Bảng G.8 - Các hệ số $C_{m}$ và $C_{n}$ của cột khung",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 3,
   "headers": [
     "Sơ đồ tính của khung",
     "Số công thức tính μ theo Bảng G.7",
@@ -10,64 +16,54 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_92a57030ce.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.11)",
-      "Giá trị C<sub>m</sub> và C<sub>n</sub>": "Giá trị C m  và C n"
+      "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3 E I_1}{L_1}$"
     },
     {
-      "_row_id": 2,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_46ae253bd3.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.11)",
       "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{4EI_1}{L_1}$"
     },
     {
-      "_row_id": 3,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_c5157655c7.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.10)",
       "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3EI_1}{L_1}$"
     },
     {
-      "_row_id": 4,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_797411396b.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.6)",
-      "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_{m}$ = 0 $C_n = \\frac{3EI_1}{L_1^3}$"
+      "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_{m}$ = 0<br>$C_n = \\frac{3EI_1}{L_1^3}$"
     },
     {
-      "_row_id": 5,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_e60915c857.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.9)",
       "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3EI_1}{L_1}$"
     },
     {
-      "_row_id": 6,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_eda93cfdf2.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.9)",
       "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{4EI_1}{L_1}$"
     },
     {
-      "_row_id": 7,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_4a045a07ed.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.9)",
       "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3 E I_1 (L_1 + L_2)}{L_1 L_2}$"
     },
     {
-      "_row_id": 8,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_6e488bc680.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.8)",
       "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3EI_1(L_1 + L_2)}{L_1 L_2}$"
     },
     {
-      "_row_id": 9,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_a7ded94ba6.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.11)",
       "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3EI_1(4L_1 + 3L_2)}{L_1 L_2}$"
     },
     {
-      "_row_id": 10,
       "Sơ đồ tính của khung": "[Sơ đồ: figures/images/tbl_g_8_f392d2347b.png]",
       "Số công thức tính μ theo Bảng G.7": "(G.10)",
-      "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3EI_1(L_1 + L_2)}{L_1 L_2}$ $C_{m1} = \\frac{3EI_2(L_1 + L_2)}{L_1 L_2}$"
+      "Giá trị C<sub>m</sub> và C<sub>n</sub>": "$C_m = \\frac{3EI_1(L_1 + L_2)}{L_1 L_2}$<br>$C_{m1} = \\frac{3EI_2(L_1 + L_2)}{L_1 L_2}$"
     }
   ],
   "footnotes": []

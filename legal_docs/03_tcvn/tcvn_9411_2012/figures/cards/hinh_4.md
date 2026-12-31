@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 4 — Quy định về độ vươn ra của các bộ phận công trình</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH:** Độ vươn ra được tính từ chỉ giới đường đỏ tới mép ngoài cùng của phần nhô ra.

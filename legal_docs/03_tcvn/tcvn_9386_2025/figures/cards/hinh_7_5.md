@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình 7.5 — Cách bố trí cốt thép kháng chấn</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

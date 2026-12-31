@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
   "table_number": "4",
-  "table_title": "Bảng 4 - Khoảng cách giới hạn cho phép đi theo đường thoát nạn từ cửa ra vào của phòng xa nhất đến lối ra thoát nạn gần nhất",
+  "part_id": null,
+  "title": "Bảng 4 - Khoảng cách giới hạn cho phép đi theo đường thoát nạn từ cửa ra vào của phòng xa nhất đến lối ra thoát nạn gần nhất",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 6,
   "headers": [
     "Bậc chịu lửa",
     "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Đến 2",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Bậc chịu lửa": "**A - Từ phòng có cửa ra bố trí ở giữa buồng thang bộ hoặc giữa các lối ra bên ngoài**",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Đến 2": "",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Từ lớn hơn 2 đến 3": "",
@@ -22,7 +27,6 @@
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Lớn hơn 5": ""
     },
     {
-      "_row_id": 2,
       "Bậc chịu lửa": "I, II, III",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Đến 2": "60",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Từ lớn hơn 2 đến 3": "50",
@@ -31,7 +35,6 @@
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Lớn hơn 5": "20"
     },
     {
-      "_row_id": 3,
       "Bậc chịu lửa": "**B - Từ phòng có cửa ra mở vào hành lang cụt hoặc mở sảnh chung**",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Đến 2": "",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Từ lớn hơn 2 đến 3": "",
@@ -40,7 +43,6 @@
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Lớn hơn 5": ""
     },
     {
-      "_row_id": 4,
       "Bậc chịu lửa": "I, II, III",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Đến 2": "30",
       "Khoảng cách khi mật độ dòng người thoát nạn (người/$m^{2}$) — Từ lớn hơn 2 đến 3": "25",

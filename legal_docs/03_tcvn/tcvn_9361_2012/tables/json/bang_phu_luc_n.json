@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_n",
   "table_number": "PLN",
-  "table_title": "Bảng Phụ lục N",
+  "part_id": null,
+  "title": "Bảng Phụ lục N",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 11,
   "headers": [
     "Số thứ tự",
     "No cọc ván theo mặt bằng",
@@ -18,7 +24,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Số thứ tự": "1",
       "No cọc ván theo mặt bằng": "2",
       "Ngày/ca kíp": "3",

@@ -23,9 +23,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 2,
-      "pdf_page_end": 3,
+      "pdf_page_end": 2,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-3-3"
       ]
     },
@@ -45,14 +44,16 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Để định tên đất theo Bảng 2 phải cộng dần phần trăm hàm lượng hạt của đất nghiên cứu: Bắt đầu từ các hạt lớn hơn 200 mm, sau đó là các hạt lớn hơn 10 mm, tiếp đến là các hạt lớn hơn 2 mm ... Tên đất lấy theo chỉ tiêu đầu tiên được thỏa mãn trong thứ tự tên gọi ở Bảng 2."
+      ],
       "pdf_page_start": 3,
-      "pdf_page_end": 3,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-3-21",
         "muc-3-4",
+        "muc-3-5",
         "muc-4-3-7"
       ]
     },
@@ -75,9 +76,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 3,
-      "pdf_page_end": 3,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-3-5"
       ]
     },
@@ -100,9 +100,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 3,
-      "pdf_page_end": 4,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-3-6"
       ]
     },
@@ -124,12 +123,14 @@
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Không cho phép dùng xuyên động để xác định độ chặt của cát bụi no nước.",
+        "CHÚ THÍCH 2: Khi xuyên đất, dùng hình nón có góc ở đỉnh là 60° và đường kính là 36 mm để xuyên tĩnh và 74 mm để xuyên động."
+      ],
       "pdf_page_start": 4,
-      "pdf_page_end": 4,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-05",
         "muc-3-7",
         "muc-7-10"
       ]
@@ -150,12 +151,14 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Khi trong đất sét có những hạt lớn hơn 2 mm thì thêm vào tên gọi ở Bảng 6 từ “có cuội” (“có dăm”) hoặc “có sỏi” (“có sạn”) nếu lượng chứa các hạt tương ứng chiếm 15 % đến 25 % theo trọng lượng và từ “cuội” (“dăm”) hoặc “sỏi” (“sạn”) nếu các hạt này chứa trong đất từ 25 % đến 50 % theo trọng lượng.",
+        "CHÚ THÍCH 2: Khi loại hạt lớn hơn 2 mm chiếm trên 50 % trọng lượng đất thì được xếp vào đất hòn lớn (xem 3.2)."
+      ],
       "pdf_page_start": 4,
       "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-3-21",
         "muc-3-4",
         "muc-3-8"
@@ -180,9 +183,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 5,
-      "pdf_page_end": 5,
+      "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-07",
         "muc-3-9"
       ]
     },
@@ -205,9 +207,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 5,
-      "pdf_page_end": 6,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-08",
         "muc-3-10"
       ]
     },
@@ -232,7 +233,6 @@
       "pdf_page_start": 6,
       "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-09",
         "muc-3-12"
       ]
     },
@@ -259,7 +259,6 @@
       "pdf_page_start": 6,
       "pdf_page_end": 7,
       "referenced_by_clauses": [
-        "bang-bang-10",
         "muc-3-13"
       ]
     },
@@ -285,7 +284,6 @@
       "pdf_page_start": 7,
       "pdf_page_end": 7,
       "referenced_by_clauses": [
-        "bang-bang-11",
         "muc-3-17"
       ]
     },
@@ -305,12 +303,13 @@
       ],
       "csv_path": "tables/csv/bang_12.csv",
       "json_path": "tables/json/bang_12.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Tên các loại đất cát và đất sét có chứa tàn tích thực vật quy định theo 3.4 và 3.8 là dựa vào phần khoáng của đất sau khi đã loại các tàn tích thực vật."
+      ],
       "pdf_page_start": 7,
       "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-12",
         "muc-3-18",
         "muc-7-4"
       ]
@@ -333,10 +332,9 @@
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 8,
-      "pdf_page_end": 14,
+      "pdf_page_start": 7,
+      "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-13",
         "muc-3-20"
       ]
     },
@@ -358,12 +356,16 @@
       ],
       "csv_path": "tables/csv/bang_14.csv",
       "json_path": "tables/json/bang_14.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH: 1) Công thức (15) cho phép dùng với bất kỳ hình dạng móng nào trên mặt bằng. Đối với đáy móng có dạng hình tròn hoặc đa giác đều thì trị số b lấy bằng $F$ (trong đó F là diện tích đáy móng).",
+        "2) Khi chiều sâu đặt móng nhỏ hơn 1 m để tính toán R theo công thức (15) lấy h = 1 m; trừ trường hợp khi nền là cát bụi no nước hoặc đất sét có chỉ số sệt $I_{s}$ > 0,5, lúc này chiều sâu đặt móng lấy theo thực tế, kể từ cốt quy hoạch.",
+        "3) Khi chiều rộng tầng hầm lớn hơn 20 m thì chiều sâu đặt móng h lấy bằng $h_{tđ}$ (chiều sâu tính từ sàn tầng hầm).",
+        "4) Việc xác định áp lực đối với nền cát rời phải dựa trên các nghiên cứu đặc biệt."
+      ],
       "pdf_page_start": 14,
-      "pdf_page_end": 15,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-14",
         "muc-4-6-9"
       ]
     },
@@ -385,12 +387,15 @@
       ],
       "csv_path": "tables/csv/bang_15.csv",
       "json_path": "tables/json/bang_15.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Sơ đồ kết cấu cứng là những nhà và công trình mà kết cấu của nó có khả năng đặc biệt để chịu nội lực thêm gây ra bởi biến dạng của nền, muốn thế phải dùng các biện pháp nêu ở 4.8.7.",
+        "CHÚ THÍCH 2: Đối với nhà có sơ đồ kết cấu mềm thì hệ số $m_{2}$ lấy bằng 1.",
+        "CHÚ THÍCH 3: Khi tỷ số chiều dài trên chiều cao của nhà công trình nằm giữa các trị số nói trên thì hệ số $m_{2}$ xác định bằng nội suy."
+      ],
       "pdf_page_start": 15,
-      "pdf_page_end": 18,
+      "pdf_page_end": 15,
       "referenced_by_clauses": [
-        "bang-bang-15",
         "muc-4-6-10"
       ]
     },
@@ -406,19 +411,18 @@
       "columns_count": 5,
       "headers": [
         "Tên và đặc điểm kết cấu của công trình",
-        "Trị biến dạng giới hạn của nền $S_{gh}$ — Biến dạng tương đối — Dạng",
-        "Trị biến dạng giới hạn của nền $S_{gh}$ — Biến dạng tương đối — Độ lớn",
-        "Trị biến dạng giới hạn của nền $S_{gh}$ — Độ lún tuyệt đối trung bình và lớn nhất, cm — Dạng",
-        "Trị biến dạng giới hạn của nền $S_{gh}$ — Độ lún tuyệt đối trung bình và lớn nhất, cm — Độ lớn"
+        "Trị biến dạng giới hạn của nền S<sub>gh</sub> — Biến dạng tương đối — Dạng",
+        "Trị biến dạng giới hạn của nền S<sub>gh</sub> — Biến dạng tương đối — Độ lớn",
+        "Trị biến dạng giới hạn của nền S<sub>gh</sub> — Độ lún tuyệt đối trung bình và lớn nhất, cm — Dạng",
+        "Trị biến dạng giới hạn của nền S<sub>gh</sub> — Độ lún tuyệt đối trung bình và lớn nhất, cm — Độ lớn"
       ],
       "csv_path": "tables/csv/bang_16.csv",
       "json_path": "tables/json/bang_16.json",
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 18,
-      "pdf_page_end": 19,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-16",
         "muc-4-6-28",
         "muc-6-6"
       ]
@@ -439,12 +443,16 @@
       ],
       "csv_path": "tables/csv/bang_17.csv",
       "json_path": "tables/json/bang_17.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- 1 - Bảng 17 cho phép sử dụng khi: a) Đất gồm nhiều lớp nằm ngang trong nền nhà và công trình (độ nghiêng không quá 0,1) thuộc những loại đất liệt kê ở bảng này; &nbsp;&nbsp;\\- b) Nếu bề rộng các móng băng riêng biệt nằm dưới các kết cấu chịu lực hoặc diện tích của các móng trụ không chênh nhau quá 2 lần; &nbsp;&nbsp;\\- c) Đối với nhà và công trình có chức năng khác với chức năng nêu ở bảng nhưng giống nhau về kết cấu tải trọng và đất có tính nén không vượt quá tính nén của đất nêu trong bảng; 2 - Bảng 17 không áp dụng cho các nhà sản xuất có tải trọng trên sàn lớn hơn 2 MPa.",
+        "&nbsp;&nbsp;\\- 1 - Bảng 17 cho phép sử dụng khi: a) Đất gồm nhiều lớp nằm ngang trong nền nhà và công trình (độ nghiêng không quá 0,1) thuộc những loại đất liệt kê ở bảng này;",
+        "&nbsp;&nbsp;\\- b) Nếu bề rộng các móng băng riêng biệt nằm dưới các kết cấu chịu lực hoặc diện tích của các móng trụ không chênh nhau quá 2 lần;",
+        "&nbsp;&nbsp;\\- c) Đối với nhà và công trình có chức năng khác với chức năng nêu ở bảng nhưng giống nhau về kết cấu tải trọng và đất có tính nén không vượt quá tính nén của đất nêu trong bảng; 2 - Bảng 17 không áp dụng cho các nhà sản xuất có tải trọng trên sàn lớn hơn 2 MPa."
+      ],
       "pdf_page_start": 19,
-      "pdf_page_end": 35,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-17",
         "muc-12-5",
         "muc-4-6-29"
       ]
@@ -470,11 +478,11 @@
       "json_path": "tables/json/bang_18.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 33,
+      "pdf_page_end": 34,
       "referenced_by_clauses": [
-        "bang-bang-18",
-        "muc-12-3"
+        "muc-12-3",
+        "muc-12-5"
       ]
     },
     {
@@ -497,10 +505,9 @@
       "json_path": "tables/json/bang_19.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 35,
+      "pdf_page_end": 36,
       "referenced_by_clauses": [
-        "bang-bang-19",
         "muc-14-2"
       ]
     },
@@ -521,12 +528,13 @@
       ],
       "csv_path": "tables/csv/bang_20.csv",
       "json_path": "tables/json/bang_20.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Tử số là trị khối lượng thể tích của đất sét còn mẫu số là khối lượng thể tích của đất cát."
+      ],
       "pdf_page_start": 35,
       "pdf_page_end": 36,
       "referenced_by_clauses": [
-        "bang-bang-20",
         "muc-14-3"
       ]
     },
@@ -543,19 +551,21 @@
       "headers": [
         "Loại trụ điện",
         "Độ chôn tương đổi của móng trụ h/d",
-        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Đất sét có chỉ số sệt $I_{s}$ ≤ 0,5 — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$, T/m³ — 1,55",
-        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Đất sét có chỉ số sệt $I_{s}$ ≤ 0,5 — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$, T/m³ — 1,70",
-        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Cát trung và cát mịn ít ẩm và ẩm — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$, T/m³ — 1,55",
-        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Cát trung và cát mịn ít ẩm và ẩm — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$, T/m³ — 1,70"
+        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Đất sét có chỉ số sệt I<sub>s</sub> ≤ 0,5 — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$ , T/m³ — 1,55",
+        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Đất sét có chỉ số sệt I<sub>s</sub> ≤ 0,5 — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$ , T/m³ — 1,70",
+        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Cát trung và cát mịn ít ẩm và ẩm — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$ , T/m³ — 1,55",
+        "Áp lực tính toán trên đất đắp lại ở chế độ làm việc bình thường R đối với đất (kPa) — Cát trung và cát mịn ít ẩm và ẩm — Khi khối Iượng thể tích của đất đắp $\\gamma _{d}^{tc}$ , T/m³ — 1,70"
       ],
       "csv_path": "tables/csv/bang_21.csv",
       "json_path": "tables/json/bang_21.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Tử số Ià trị R đối với móng hình nấm cũng như đối với bản neo của trụ có dây chằng chôn trong đất. Mẫu số Ià đối với bản neo có trụ tựa kiểu khớp trên móng.",
+        "CHÚ THÍCH 2: Với những trị trung gian về độ chôn sâu tương đối h/d thì R xác định bằng nội suy."
+      ],
       "pdf_page_start": 36,
-      "pdf_page_end": 37,
+      "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-21",
         "muc-14-5",
         "muc-14-6"
       ]
@@ -578,12 +588,13 @@
       ],
       "csv_path": "tables/csv/bang_22.csv",
       "json_path": "tables/json/bang_22.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: B là khoảng cách giữa các trục móng theo hướng tác dụng của lực ngang. Ở các trụ có dây chằng, B là khoảng cách giữa trục móng chịu nén và neo làm việc do nhổ."
+      ],
       "pdf_page_start": 37,
       "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-22",
         "muc-14-8"
       ]
     },
@@ -606,9 +617,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 38,
-      "pdf_page_end": 39,
+      "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-23",
         "muc-14-9"
       ]
     },
@@ -629,12 +639,14 @@
       ],
       "csv_path": "tables/csv/bang_24.csv",
       "json_path": "tables/json/bang_24.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: Hệ số đối với cát bụi ẩm, sét và á sét ở chỉ số sệt 0,5 < $I_{s}$ ≤ 0,75 và á cát với 0,5 < $I_{s}$ ≤ 1 lần phải giảm đi 15 %.",
+        "CHÚ THÍCH: Hệ số  đối với cát bụi ẩm, sét và á sét ở chỉ số sệt 0,5 < $I_{s}$ ≤ 0,75 và á cát với 0,5 < $I_{s}$ ≤ 1 lần phải giảm đi 15 %."
+      ],
       "pdf_page_start": 39,
-      "pdf_page_end": 43,
+      "pdf_page_end": 39,
       "referenced_by_clauses": [
-        "bang-bang-24",
         "muc-14-10"
       ]
     },
@@ -660,11 +672,10 @@
       "json_path": "tables/json/bang_a_1.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 41,
+      "pdf_page_end": 41,
       "referenced_by_clauses": [
-        "bang-bang-a-1",
-        "formula-a_7"
+        "muc-a-2-4"
       ]
     },
     {
@@ -690,13 +701,13 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 43,
-      "pdf_page_end": 43,
+      "pdf_page_end": 44,
       "referenced_by_clauses": [
-        "bang-bang-b-1",
         "muc-b-1",
         "muc-b-2",
         "muc-b-4",
-        "muc-b-5"
+        "muc-b-5",
+        "muc-b-7"
       ]
     },
     {
@@ -728,8 +739,8 @@
       "pdf_page_start": 43,
       "pdf_page_end": 44,
       "referenced_by_clauses": [
-        "bang-bang-b-2",
-        "muc-b-3"
+        "muc-b-3",
+        "muc-b-7"
       ]
     },
     {
@@ -764,13 +775,13 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 44,
-      "pdf_page_end": 46,
+      "pdf_page_end": 44,
       "referenced_by_clauses": [
-        "bang-bang-b-3",
         "muc-b-1",
         "muc-b-3",
         "muc-b-4",
-        "muc-b-5"
+        "muc-b-5",
+        "muc-b-7"
       ]
     },
     {
@@ -796,13 +807,14 @@
       ],
       "csv_path": "tables/csv/bang_c_1.csv",
       "json_path": "tables/json/bang_c_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với những giá trị trung gian của m và n, đại lượng số được xác định bằng cách nội suy.",
+        "CHÚ THÍCH: Đối với những giá trị trung gian của m và n, đại lượng số  được xác định bằng cách nội suy."
+      ],
       "pdf_page_start": 46,
-      "pdf_page_end": 48,
+      "pdf_page_end": 46,
       "referenced_by_clauses": [
-        "bang-bang-c-1",
-        "hinh-c_1",
         "muc-c-1-2"
       ]
     },
@@ -825,10 +837,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 48,
-      "pdf_page_end": 55,
+      "pdf_page_end": 48,
       "referenced_by_clauses": [
-        "bang-bang-c-2",
-        "muc-c-1-8"
+        "muc-c-1-8",
+        "muc-c-1-9"
       ]
     },
     {
@@ -856,11 +868,11 @@
       "json_path": "tables/json/bang_c_3.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 48,
+      "pdf_page_end": 50,
       "referenced_by_clauses": [
-        "bang-bang-c-3",
-        "muc-c-1-8"
+        "muc-c-1-8",
+        "muc-c-1-9"
       ]
     },
     {
@@ -884,13 +896,15 @@
       ],
       "csv_path": "tables/csv/bang_c_4.csv",
       "json_path": "tables/json/bang_c_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Độ nghiêng của móng có đáy đa giác đều được tính toán theo công thức (C.10), trong đó lấy bán kính r = $F/ \\pi$ với F là diện tích đáy móng đa giác."
+      ],
+      "pdf_page_start": 50,
+      "pdf_page_end": 52,
       "referenced_by_clauses": [
-        "bang-bang-c-4",
-        "muc-c-2-1"
+        "muc-c-2-1",
+        "muc-c-2-2"
       ]
     },
     {
@@ -915,10 +929,9 @@
       "json_path": "tables/json/bang_c_5.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 50,
+      "pdf_page_end": 50,
       "referenced_by_clauses": [
-        "bang-bang-c-5",
         "muc-c-2-2"
       ]
     },
@@ -944,11 +957,11 @@
       "json_path": "tables/json/bang_c_6.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 54,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
-        "bang-bang-c-6",
-        "muc-c-4-3"
+        "muc-c-4-3",
+        "muc-c-4-4"
       ]
     },
     {
@@ -973,7 +986,6 @@
       "pdf_page_start": 55,
       "pdf_page_end": 56,
       "referenced_by_clauses": [
-        "bang-bang-d-1",
         "muc-4-6-13",
         "muc-d-1",
         "muc-d-2"
@@ -997,13 +1009,15 @@
       ],
       "csv_path": "tables/csv/bang_d_2.csv",
       "json_path": "tables/json/bang_d_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với đất sét có các giá trị trung gian e và $I_{s}$ cho phép xác định trị số $R_{0}$ bằng cách nội suy lúc đầu theo e đối với các giá trị $I_{s}$ = 0 và $I_{s}$ = 1, sau đó theo $I_{s}$ giữa các giá trị $R_{0}$ đã tìm đối với $I_{s}$ = 0 và $I_{s}$ = 1."
+      ],
       "pdf_page_start": 56,
-      "pdf_page_end": 56,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-d-2",
-        "muc-d-1"
+        "muc-d-1",
+        "muc-d-2"
       ]
     },
     {
@@ -1025,12 +1039,14 @@
       ],
       "csv_path": "tables/csv/bang_d_3.csv",
       "json_path": "tables/json/bang_d_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 56,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Trong Bảng D.3, tử số là giá trị $R_{0}$ thuộc đất lún ướt cấu trúc tự nhiên có độ no nước G ≤ 0,5 và khi không có khả năng thấm ướt chúng. Mẫu số là giá trị $R_{0}$ thuộc đất như trên nhưng có độ no nước G ≥ 0,3 và đất có độ no nước bé khi có khả năng thấm ướt chúng.",
+        "CHÚ THÍCH 2: Đối với đất lún sụt có các giá trị $_{k}$ và G trung gian thì $R_{0}$ xác định bằng nội suy."
+      ],
+      "pdf_page_start": 57,
       "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-d-3",
         "muc-5-9",
         "muc-d-1",
         "muc-d-2"
@@ -1055,14 +1071,19 @@
       ],
       "csv_path": "tables/csv/bang_d_4.csv",
       "json_path": "tables/json/bang_d_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH 1: Trị số $R_{0}$ ở Bảng D.4 là của các móng có độ sâu đặt móng $h_{1}$ = 2 m. Khi độ sâu đặt móng h < 2 m giá trị $R_{0}$ sẽ giảm bằng cách nhân với hệ số k = (h + $h_{1}$)/(2 x $h_{1}$);",
+        "CHÚ THÍCH 2: Trị số $R_{0}$ ở 2 điểm sau cùng trong Bảng D.4 là thuộc về đất rác và phế liệu sản xuất có chứa tạp chất hữu cơ không quá 10%;",
+        "CHÚ THÍCH 3: Đối với các bãi thải và nơi đổ đất và phế liệu sản xuất chưa ổn định thì trị số $R_{0}$ lấy theo Bảng D.4 với hệ số 0,8.",
+        "CHÚ THÍCH 4: Đại lượng $R_{0}$ đối với các giá trị trung gian của G từ 0,5 đến 0,8 cho phép xác định bằng nội suy."
+      ],
       "pdf_page_start": 57,
-      "pdf_page_end": 59,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-d-4",
         "muc-11-6",
-        "muc-d-1"
+        "muc-d-1",
+        "muc-d-2"
       ]
     }
   ]

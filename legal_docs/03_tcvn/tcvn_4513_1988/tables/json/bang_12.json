@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_12",
   "table_number": "12",
-  "table_title": "Bảng 12",
+  "part_id": null,
+  "title": "Bảng 12",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 10,
   "headers": [
     "Loại dụng cụ vệ sinh",
     "Số lượng dụng cụ vệ sinh — 1",
@@ -17,7 +23,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu rửa mặt",
       "Số lượng dụng cụ vệ sinh — 1": "1",
       "Số lượng dụng cụ vệ sinh — 3": "1",
@@ -30,7 +35,6 @@
       "Số lượng dụng cụ vệ sinh — 120": "1"
     },
     {
-      "_row_id": 2,
       "Loại dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu rửa mặt tròn có vòi phun nước",
       "Số lượng dụng cụ vệ sinh — 1": "1",
       "Số lượng dụng cụ vệ sinh — 3": "1",
@@ -43,7 +47,6 @@
       "Số lượng dụng cụ vệ sinh — 120": "1"
     },
     {
-      "_row_id": 3,
       "Loại dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Hương sen tắm",
       "Số lượng dụng cụ vệ sinh — 1": "1",
       "Số lượng dụng cụ vệ sinh — 3": "1",
@@ -56,7 +59,6 @@
       "Số lượng dụng cụ vệ sinh — 120": "1"
     },
     {
-      "_row_id": 4,
       "Loại dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu tiểu có bình xả tự động",
       "Số lượng dụng cụ vệ sinh — 1": "1",
       "Số lượng dụng cụ vệ sinh — 3": "1",
@@ -69,7 +71,6 @@
       "Số lượng dụng cụ vệ sinh — 120": "1"
     },
     {
-      "_row_id": 5,
       "Loại dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu tiểu treo",
       "Số lượng dụng cụ vệ sinh — 1": "1",
       "Số lượng dụng cụ vệ sinh — 3": "0,7",
@@ -82,7 +83,6 @@
       "Số lượng dụng cụ vệ sinh — 120": "0,25"
     },
     {
-      "_row_id": 6,
       "Loại dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu xí có vòi xả",
       "Số lượng dụng cụ vệ sinh — 1": "1",
       "Số lượng dụng cụ vệ sinh — 3": "0,3",
@@ -95,7 +95,6 @@
       "Số lượng dụng cụ vệ sinh — 120": "0,005"
     },
     {
-      "_row_id": 7,
       "Loại dụng cụ vệ sinh": "&nbsp;&nbsp;\\- Chậu xí có bình xả",
       "Số lượng dụng cụ vệ sinh — 1": "1",
       "Số lượng dụng cụ vệ sinh — 3": "0,75",
@@ -108,5 +107,9 @@
       "Số lượng dụng cụ vệ sinh — 120": "0,4"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: 1. Khi xác định lưu lượng nước tính toán trong 1 giây không tính lưu lượng nước ở vòi tưới, vòi phun nước uống biđê",
+    "2. Hệ số hoạt động đồng thời của các chậu rửa và các dụng cụ khác không có trong bảng lấy theo số liệu ở phần công nghệ của thiết kế.",
+    "**3.** MỘT BÌNH XẢ DÙNG ĐỀ RỬA TỰ ĐỘNG CHO 3 ĐẾN 4 CHẬU TIỂU"
+  ]
 }

@@ -1145,7 +1145,7 @@ Cũng có thể sử dụng ba lần thử không liên tiếp cho mỗi loại 
 Nồng độ thiết kế nhỏ nhất là nồng độ dập tắt cao nhất với ba loại nhiên liệu (xem C.6.3.2.2) nhân với một hệ số an toàn thích hợp.
 
 
-<a id="muc-c-6-3-4"></a>
+<a id="muc-c-6-3-4-dup2"></a>
 ### C.6.3.4  Báo cáo kết quả thử nghiệm
 
 Dữ liệu bổ sung trong C.6.3.3.3 theo C.6.3.4 và thông tin trong C.2.2 phải được báo cáo cho mỗi lần thử.

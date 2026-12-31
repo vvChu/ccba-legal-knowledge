@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình A.21 — Ví dụ minh họa xác định số tầng nhà cho trường hợp nhà có tầng nửa/bán hầm</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

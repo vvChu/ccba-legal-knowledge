@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "3",
-  "table_title": "Bảng 3 - Giới hạn tiện nghi vi khí hậu bên trong nhà ở",
+  "part_id": null,
+  "title": "Bảng 3 - Giới hạn tiện nghi vi khí hậu bên trong nhà ở",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 7,
   "headers": [
     "Các thời kỳ trong năm",
     "Nhiệt độ không khí $^{0}$C — Tiện nghi",
@@ -14,7 +20,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Các thời kỳ trong năm": "Lạnh",
       "Nhiệt độ không khí $^{0}$C — Tiện nghi": "từ 22 đến 24",
       "Nhiệt độ không khí $^{0}$C — Giới hạn cho phép": "từ 20 đến 22",
@@ -24,7 +29,6 @@
       "Tốc độ chuyển động của không khí m/s — Giới hạn cho phép": "0,5"
     },
     {
-      "_row_id": 2,
       "Các thời kỳ trong năm": "Nóng",
       "Nhiệt độ không khí $^{0}$C — Tiện nghi": "từ 25 đến 28",
       "Nhiệt độ không khí $^{0}$C — Giới hạn cho phép": "29",

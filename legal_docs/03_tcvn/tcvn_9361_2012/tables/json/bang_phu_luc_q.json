@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_q",
   "table_number": "PLQ",
-  "table_title": "Bảng Phụ lục Q",
+  "part_id": null,
+  "title": "Bảng Phụ lục Q",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 19,
   "headers": [
     "TT cọc theo mặt bằng",
     "Ngày tháng/ ca kíp",
@@ -26,7 +32,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "TT cọc theo mặt bằng": "1",
       "Ngày tháng/ ca kíp": "2",
       "Đường kính lỗ khoan, m": "3",

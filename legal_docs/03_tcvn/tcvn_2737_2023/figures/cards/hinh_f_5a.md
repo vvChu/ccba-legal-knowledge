@@ -19,5 +19,5 @@
 > &nbsp;&nbsp;+ Vùng C (dải cuối tường)
 > &nbsp;&nbsp;+ Vùng D (toàn bộ tường đón gió)
 > &nbsp;&nbsp;+ Vùng E (toàn bộ tường hút gió)
-> \- **Bảng tra liên kết:** [F.4a](#bang-bang-f-4a), [F.4b](#bang-bang-f-4b)
+> \- **Bảng tra liên kết:** [F.4a](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-4), [F.4b](../../annexes/phu_luc_f_he_so_khi_dong.md#bang-bang-f-4)
 

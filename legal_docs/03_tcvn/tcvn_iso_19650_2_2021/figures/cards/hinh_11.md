@@ -9,3 +9,8 @@
 
 <p align="center"><strong>Hình 11 — Quá trình quản lý thông tin - Kết thúc chuyển giao dự án</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**
+- 8.1 Lưu trữ mô hình thông tin dự án
+- 8.2 Ghi lại bài học kinh nghiệm cho các dự án trong tương lai

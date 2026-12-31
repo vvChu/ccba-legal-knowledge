@@ -1,28 +1,28 @@
 ﻿Sơ đồ khung,Hệ số — p,Hệ số — n,Hệ số µ
-1. Khung tự do,1. Khung tự do,1. Khung tự do,1. Khung tự do
-[Sơ đồ: figures/images/tbl_32_5683163be6.png],0,n,Hệ số µ
-[Sơ đồ: figures/images/tbl_32_5683163be6.png],0,1. Khung tự do,Hệ số µ
-[Sơ đồ: figures/images/tbl_32_cf2b8d84f4.png],∞,$\frac{I_s L_c}{I_c L}$,"$\mu = \sqrt{\frac{n + 0,56}{n + 0,14}} \tag{141}$"
-[Sơ đồ: figures/images/tbl_32_cf2b8d84f4.png],∞,$\begin{aligned} &\frac{k(n_1 + n_2)}{k+1} \\ &k \ge 2 \end{aligned}$,"$\mu = \sqrt{\frac{n + 0,56}{n + 0,14}} \tag{141}$"
-[Sơ đồ: figures/images/tbl_32_965f95770c.png],Tầng trên cùng,Tầng trên cùng,
-[Sơ đồ: figures/images/tbl_32_965f95770c.png],∞,$\frac{2k(n_1 + n_2)}{k+1}$,
-[Sơ đồ: figures/images/tbl_32_965f95770c.png],Tầng giữa,Tầng giữa,
-[Sơ đồ: figures/images/tbl_32_965f95770c.png],$\frac{k(p_1 + p_2)}{k + 1}$,$\frac{k(n_1 + n_2)}{k + 1}$,
-[Sơ đồ: figures/images/tbl_32_965f95770c.png],Tầng dưới cùng,Tầng dưới cùng,
-[Sơ đồ: figures/images/tbl_32_965f95770c.png],$\frac{2k(p_1 + p_2)}{k + 1}$,$\frac{k(n_1 + n_2)}{k + 1}$,
-,Các trường hợp riêng,Các trường hợp riêng,
-[Sơ đồ: figures/images/tbl_32_37a1534b13.png],0,"≥ 0,03;<br>≤ 0,20",
-[Sơ đồ: figures/images/tbl_32_37a1534b13.png],0,"> 0,20",
+1. Khung tự do,,,
+[Sơ đồ: figures/images/tbl_32_5683163be6.png],0,$\frac{I_s L_c}{I_c L}$,"$\mu = 2 \cdot \sqrt{1 + \frac{0,38}{n}} \qquad (140)$"
+[Sơ đồ: figures/images/tbl_32_5683163be6.png],0,$\frac{k(n_1 + n_2)}{k + 1} \quad (k \ge 2)$,"$\mu = 2 \cdot \sqrt{1 + \frac{0,38}{n}} \qquad (140)$"
+[Sơ đồ: figures/images/tbl_32_cf2b8d84f4.png],∞,$\frac{I_s L_c}{I_c L}$,"$\mu = \sqrt{\frac{n + 0,56}{n + 0,14}} \qquad (141)$"
+[Sơ đồ: figures/images/tbl_32_cf2b8d84f4.png],∞,$\frac{k(n_1 + n_2)}{k + 1} \quad (k \ge 2)$,"$\mu = \sqrt{\frac{n + 0,56}{n + 0,14}} \qquad (141)$"
+[Sơ đồ: figures/images/tbl_32_965f95770c.png],**Tầng trên cùng**,,"$\text{Khi } n \le 0,2: \mu = \frac{(p + 0,68)\sqrt{n + 0,22}}{\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \qquad (142); \quad \text{Khi } n > 0,2: \mu = \frac{(p + 0,63)\sqrt{n + 0,28}}{\sqrt{pn(p + 0,9) + 0,1n}} \qquad (143)$"
+[Sơ đồ: figures/images/tbl_32_965f95770c.png],$\frac{k(p_1 + p_2)}{k + 1}$,$\frac{2k(n_1 + n_2)}{k + 1}$,"$\text{Khi } n \le 0,2: \mu = \frac{(p + 0,68)\sqrt{n + 0,22}}{\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \qquad (142); \quad \text{Khi } n > 0,2: \mu = \frac{(p + 0,63)\sqrt{n + 0,28}}{\sqrt{pn(p + 0,9) + 0,1n}} \qquad (143)$"
+[Sơ đồ: figures/images/tbl_32_965f95770c.png],**Tầng giữa**,,"$\text{Khi } n \le 0,2: \mu = \frac{(p + 0,68)\sqrt{n + 0,22}}{\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \qquad (142); \quad \text{Khi } n > 0,2: \mu = \frac{(p + 0,63)\sqrt{n + 0,28}}{\sqrt{pn(p + 0,9) + 0,1n}} \qquad (143)$"
+[Sơ đồ: figures/images/tbl_32_965f95770c.png],$\frac{k(p_1 + p_2)}{k + 1}$,$\frac{k(n_1 + n_2)}{k + 1}$,"$\text{Khi } n \le 0,2: \mu = \frac{(p + 0,68)\sqrt{n + 0,22}}{\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \qquad (142); \quad \text{Khi } n > 0,2: \mu = \frac{(p + 0,63)\sqrt{n + 0,28}}{\sqrt{pn(p + 0,9) + 0,1n}} \qquad (143)$"
+[Sơ đồ: figures/images/tbl_32_965f95770c.png],**Tầng dưới cùng**,,"$\text{Khi } n \le 0,2: \mu = \frac{(p + 0,68)\sqrt{n + 0,22}}{\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \qquad (142); \quad \text{Khi } n > 0,2: \mu = \frac{(p + 0,63)\sqrt{n + 0,28}}{\sqrt{pn(p + 0,9) + 0,1n}} \qquad (143)$"
+[Sơ đồ: figures/images/tbl_32_965f95770c.png],$\frac{2k(p_1 + p_2)}{k + 1}$,$\frac{k(n_1 + n_2)}{k + 1}$,"$\text{Khi } n \le 0,2: \mu = \frac{(p + 0,68)\sqrt{n + 0,22}}{\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \qquad (142); \quad \text{Khi } n > 0,2: \mu = \frac{(p + 0,63)\sqrt{n + 0,28}}{\sqrt{pn(p + 0,9) + 0,1n}} \qquad (143)$"
+,**Các trường hợp riêng**,,
+[Sơ đồ: figures/images/tbl_32_37a1534b13.png],0,"≥ 0,03;<br>≤ 0,20","$\mu = 2,15 \cdot \sqrt{\frac{n + 0,22}{n}}$"
+[Sơ đồ: figures/images/tbl_32_37a1534b13.png],0,"> 0,20","$\mu = 2 \cdot \sqrt{\frac{n + 0,28}{n}}$"
 [Sơ đồ: figures/images/tbl_32_37a1534b13.png],"≥ 0,03;<br>≤ 50",∞,"$\mu = \frac{p + 0,63}{\sqrt{p(p + 0,9) + 0,1}}$"
 [Sơ đồ: figures/images/tbl_32_37a1534b13.png],∞,"≥ 0,03;<br>≤ 0,20","$\mu = 1,21 \cdot \sqrt{\frac{n + 0,22}{n + 0,08}}$"
 [Sơ đồ: figures/images/tbl_32_37a1534b13.png],∞,"> 0,20","$\mu = \sqrt{\frac{n + 0,28}{n}}$"
-2. Khung không tự do,2. Khung không tự do,2. Khung không tự do,2. Khung không tự do
-[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],Tầng trên cùng,Tầng trên cùng,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \tag{144}$"
-[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],"0,5 (p<sub>1</sub> + p<sub>2</sub>)",n<sub>1</sub>+ n<sub>2</sub>,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \tag{144}$"
-[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],Tầng giữa,Tầng giữa,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \tag{144}$"
-[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],"0,5 (p<sub>1</sub> + p<sub>2</sub>)","0,5 (n<sub>1</sub>+ n<sub>2</sub>)","$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \tag{144}$"
-[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],Tầng dưới cùng,Tầng dưới cùng,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \tag{144}$"
-[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],p<sub>1</sub> + p<sub>2</sub>,"0,5 (n<sub>1</sub>+ n<sub>2</sub>)","$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \tag{144}$"
-[Sơ đồ: figures/images/tbl_32_3c786a22f8.png],Các trường hợp riêng,Các trường hợp riêng,
-[Sơ đồ: figures/images/tbl_32_3c786a22f8.png],0,"0,5 (n<sub>1</sub>+ n<sub>2</sub>)","$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \tag{144}$"
-[Sơ đồ: figures/images/tbl_32_feb6911616.png],∞,Các trường hợp riêng,
+2. Khung không tự do,,,
+[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],**Tầng trên cùng**,,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \qquad (144)$"
+[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],"0,5 (p<sub>1</sub> + p<sub>2</sub>)",n<sub>1</sub>+ n<sub>2</sub>,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \qquad (144)$"
+[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],**Tầng giữa**,,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \qquad (144)$"
+[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],"0,5 (p<sub>1</sub> + p<sub>2</sub>)","0,5 (n<sub>1</sub>+ n<sub>2</sub>)","$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \qquad (144)$"
+[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],**Tầng dưới cùng**,,"$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \qquad (144)$"
+[Sơ đồ: figures/images/tbl_32_68c6d4b0d3.png],p<sub>1</sub> + p<sub>2</sub>,"0,5 (n<sub>1</sub>+ n<sub>2</sub>)","$\mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \qquad (144)$"
+[Sơ đồ: figures/images/tbl_32_3c786a22f8.png],**Các trường hợp riêng**,,
+[Sơ đồ: figures/images/tbl_32_3c786a22f8.png],0,$\frac{I_s L_c}{I_c L}$,"$\mu = \sqrt{\frac{1 + 0,46n}{1 + 0,93n}}$"
+[Sơ đồ: figures/images/tbl_32_feb6911616.png],∞,$\frac{I_s L_c}{I_c L}$,"$\mu = \sqrt{\frac{1 + 0,39n}{2 + 1,54n}}$"

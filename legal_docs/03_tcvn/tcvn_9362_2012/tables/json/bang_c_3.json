@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_c_3",
   "table_number": "C.3",
-  "table_title": "Bảng C.3 - Hệ số $k_{1}$ và $k_{b}$",
+  "part_id": null,
+  "title": "Bảng C.3 - Hệ số $k_{1}$ và $k_{b}$",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 28,
+  "columns_count": 9,
   "headers": [
     "m=2z/b hoặc m=z/r",
     "Hệ số k đối với các móng — Hình tròn bán kính r",
@@ -16,7 +22,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "m=2z/b hoặc m=z/r": "0,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,000",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,000",
@@ -28,7 +33,6 @@
       "Móng băng khi n ≥ 10": "0,000"
     },
     {
-      "_row_id": 2,
       "m=2z/b hoặc m=z/r": "0,4",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,090",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,100",
@@ -40,7 +44,6 @@
       "Móng băng khi n ≥ 10": "0,104"
     },
     {
-      "_row_id": 3,
       "m=2z/b hoặc m=z/r": "0,8",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,179",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,200",
@@ -52,7 +55,6 @@
       "Móng băng khi n ≥ 10": "0,208"
     },
     {
-      "_row_id": 4,
       "m=2z/b hoặc m=z/r": "1,2",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,266",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,299",
@@ -64,7 +66,6 @@
       "Móng băng khi n ≥ 10": "0,311"
     },
     {
-      "_row_id": 5,
       "m=2z/b hoặc m=z/r": "1,6",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,348",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,380",
@@ -76,7 +77,6 @@
       "Móng băng khi n ≥ 10": "0,412"
     },
     {
-      "_row_id": 6,
       "m=2z/b hoặc m=z/r": "2,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,411",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,446",
@@ -88,7 +88,6 @@
       "Móng băng khi n ≥ 10": "0,511"
     },
     {
-      "_row_id": 7,
       "m=2z/b hoặc m=z/r": "2,4",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,461",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,499",
@@ -100,7 +99,6 @@
       "Móng băng khi n ≥ 10": "0,605"
     },
     {
-      "_row_id": 8,
       "m=2z/b hoặc m=z/r": "2,8",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,501",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,542",
@@ -112,7 +110,6 @@
       "Móng băng khi n ≥ 10": "0,687"
     },
     {
-      "_row_id": 9,
       "m=2z/b hoặc m=z/r": "3,2",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,532",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,577",
@@ -124,7 +121,6 @@
       "Móng băng khi n ≥ 10": "0,763"
     },
     {
-      "_row_id": 10,
       "m=2z/b hoặc m=z/r": "3,6",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,558",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,606",
@@ -136,7 +132,6 @@
       "Móng băng khi n ≥ 10": "0,831"
     },
     {
-      "_row_id": 11,
       "m=2z/b hoặc m=z/r": "4,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,579",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,630",
@@ -148,7 +143,6 @@
       "Móng băng khi n ≥ 10": "0,892"
     },
     {
-      "_row_id": 12,
       "m=2z/b hoặc m=z/r": "4,4",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,596",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,650",
@@ -160,7 +154,6 @@
       "Móng băng khi n ≥ 10": "0,949"
     },
     {
-      "_row_id": 13,
       "m=2z/b hoặc m=z/r": "4,8",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,611",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,668",
@@ -172,7 +165,6 @@
       "Móng băng khi n ≥ 10": "1,001"
     },
     {
-      "_row_id": 14,
       "m=2z/b hoặc m=z/r": "5,2",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,624",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,683",
@@ -184,7 +176,6 @@
       "Móng băng khi n ≥ 10": "1,050"
     },
     {
-      "_row_id": 15,
       "m=2z/b hoặc m=z/r": "5,6",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,635",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,697",
@@ -196,7 +187,6 @@
       "Móng băng khi n ≥ 10": "1,095"
     },
     {
-      "_row_id": 16,
       "m=2z/b hoặc m=z/r": "6,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,645",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,708",
@@ -208,7 +198,6 @@
       "Móng băng khi n ≥ 10": "1,138"
     },
     {
-      "_row_id": 17,
       "m=2z/b hoặc m=z/r": "6,4",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,653",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,719",
@@ -220,7 +209,6 @@
       "Móng băng khi n ≥ 10": "1,178"
     },
     {
-      "_row_id": 18,
       "m=2z/b hoặc m=z/r": "6,8",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,661",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,728",
@@ -232,7 +220,6 @@
       "Móng băng khi n ≥ 10": "1,215"
     },
     {
-      "_row_id": 19,
       "m=2z/b hoặc m=z/r": "7,2",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,668",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,736",
@@ -244,7 +231,6 @@
       "Móng băng khi n ≥ 10": "1,251"
     },
     {
-      "_row_id": 20,
       "m=2z/b hoặc m=z/r": "7,6",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,674",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,744",
@@ -256,7 +242,6 @@
       "Móng băng khi n ≥ 10": "1,285"
     },
     {
-      "_row_id": 21,
       "m=2z/b hoặc m=z/r": "8,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,679",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,751",
@@ -268,7 +253,6 @@
       "Móng băng khi n ≥ 10": "1,316"
     },
     {
-      "_row_id": 22,
       "m=2z/b hoặc m=z/r": "8,4",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,684",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,757",
@@ -280,7 +264,6 @@
       "Móng băng khi n ≥ 10": "1,347"
     },
     {
-      "_row_id": 23,
       "m=2z/b hoặc m=z/r": "8,8",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,689",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,762",
@@ -292,7 +275,6 @@
       "Móng băng khi n ≥ 10": "1,376"
     },
     {
-      "_row_id": 24,
       "m=2z/b hoặc m=z/r": "9,2",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,693",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,768",
@@ -304,7 +286,6 @@
       "Móng băng khi n ≥ 10": "1,404"
     },
     {
-      "_row_id": 25,
       "m=2z/b hoặc m=z/r": "9,6",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,697",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,772",
@@ -316,7 +297,6 @@
       "Móng băng khi n ≥ 10": "1,431"
     },
     {
-      "_row_id": 26,
       "m=2z/b hoặc m=z/r": "10,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,700",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,777",
@@ -328,7 +308,6 @@
       "Móng băng khi n ≥ 10": "1,456"
     },
     {
-      "_row_id": 27,
       "m=2z/b hoặc m=z/r": "11,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,705",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,786",
@@ -340,7 +319,6 @@
       "Móng băng khi n ≥ 10": "1,506"
     },
     {
-      "_row_id": 28,
       "m=2z/b hoặc m=z/r": "12,0",
       "Hệ số k đối với các móng — Hình tròn bán kính r": "0,710",
       "Hệ số k đối với các móng — Hình chữ nhật với tỷ số các cạnh n=l/b bằng — 1": "0,794",

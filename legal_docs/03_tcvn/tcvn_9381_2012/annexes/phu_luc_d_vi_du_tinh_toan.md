@@ -83,23 +83,23 @@ MỤC LỤC
 ## 4  TRÌNH TỰ ĐÁNH GIÁ MỨC ĐỘ NGUY HIỂM CỦA NHÀ
 
 
-<a id="muc-4-1"></a>
+<a id="phu-luc-d-muc-4-1"></a>
 ### 4.1  Nội dung và phạm vi đánh giá
 
 
-<a id="muc-4-2"></a>
+<a id="phu-luc-d-muc-4-2"></a>
 ### 4.2  Khảo sát sơ bộ
 
 
-<a id="muc-4-3"></a>
+<a id="phu-luc-d-muc-4-3"></a>
 ### 4.3  Khảo sát chi tiết
 
 
-<a id="muc-4-4"></a>
+<a id="phu-luc-d-muc-4-4"></a>
 ### 4.4  Phân tích, đánh giá
 
 
-<a id="muc-4-5"></a>
+<a id="phu-luc-d-muc-4-5"></a>
 ### 4.5  Lập báo cáo
 
 
@@ -107,53 +107,53 @@ MỤC LỤC
 ## 5  PHƯƠNG PHÁP ĐÁNH GIÁ
 
 
-<a id="muc-5-1"></a>
+<a id="phu-luc-d-muc-5-1"></a>
 ### 5.1  Nguyên tắc đánh giá tổng hợp
 
 
-<a id="muc-5-2"></a>
+<a id="phu-luc-d-muc-5-2"></a>
 ### 5.2  Đánh giá mức độ nguy hiểm của cấu kiện
 
 
-<a id="muc-5-2-1"></a>
+<a id="phu-luc-d-muc-5-2-1"></a>
 ### 5.2.1  Nguyên tắc chung
 
 
-<a id="muc-5-2-2"></a>
+<a id="phu-luc-d-muc-5-2-2"></a>
 ### 5.2.2  Đáng giá nền móng
 
 
-<a id="muc-5-2-3"></a>
+<a id="phu-luc-d-muc-5-2-3"></a>
 ### 5.2.3  Đánh giá cấu kiện kết cấu xây gạch
 
 
-<a id="muc-5-2-4"></a>
+<a id="phu-luc-d-muc-5-2-4"></a>
 ### 5.2.4  Đánh giá cấu kiện kết cấu gỗ
 
 
-<a id="muc-5-2-5"></a>
+<a id="phu-luc-d-muc-5-2-5"></a>
 ### 5.2.5  Đánh giá cấu kiện kết cấu bê tông cốt thép
 
 
-<a id="muc-5-2-6"></a>
+<a id="phu-luc-d-muc-5-2-6"></a>
 ### 5.2.6  Đánh giá cấu kiện kết cấu thép
 
 
-<a id="muc-5-3"></a>
+<a id="phu-luc-d-muc-5-3"></a>
 ### 5.3  Đánh giá mức độ nguy hiểm của nhà
 
 
-<a id="muc-5-3-1"></a>
+<a id="phu-luc-d-muc-5-3-1"></a>
 ### 5.3.1  Nguyên tắc đánh giá chung
 
 
-<a id="muc-5-3-2"></a>
+<a id="phu-luc-d-muc-5-3-2"></a>
 ### 5.3.2  Phân cấp nguy hiểm của nhà
 
 
-<a id="muc-5-3-3"></a>
+<a id="phu-luc-d-muc-5-3-3"></a>
 ### 5.3.3  Nguyên tắc đánh giá tổng hợp
 
 
-<a id="muc-5-3-4"></a>
+<a id="phu-luc-d-muc-5-3-4"></a>
 ### 5.3.4  Phương pháp đánh giá tổng hợp

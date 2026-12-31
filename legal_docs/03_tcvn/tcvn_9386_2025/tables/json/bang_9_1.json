@@ -1,33 +1,39 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_9_1",
   "table_number": "9.1",
-  "table_title": "Bảng 9.1 - Các loại kết cấu và giới hạn trên của hệ số ứng xử",
+  "part_id": null,
+  "title": "Bảng 9.1 - Các loại kết cấu và giới hạn trên của hệ số ứng xử",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 2,
   "headers": [
     "Loại kết cấu",
     "Hệ số ứng xử q"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại kết cấu": "Kết cấu khối xây không có cốt thép phù hợp với các yêu cầu của riêng EN 1996 (chỉ khuyến nghị trong trường hợp động đất yếu)",
       "Hệ số ứng xử q": "1,5"
     },
     {
-      "_row_id": 2,
       "Loại kết cấu": "Kết cấu khối xây không có cốt thép phù hợp với tiêu chuẩn này",
       "Hệ số ứng xử q": "1,5"
     },
     {
-      "_row_id": 3,
       "Loại kết cấu": "Kết cấu khối xây bị hạn chế biến dạng",
       "Hệ số ứng xử q": "2,0"
     },
     {
-      "_row_id": 4,
       "Loại kết cấu": "Kết cấu khối xây có cốt thép",
       "Hệ số ứng xử q": "2,5"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH 1: Các giá trị giới hạn trên được gắn cho q (trong phạm vi của Bảng 9.1) được nêu trong Phụ lục Quốc gia. Các giá trị được khuyến nghị là giới hạn dưới của các phạm vi trong Bảng 9.1.",
+    "CHÚ THÍCH 2: Đối với những nhà được xây với hệ thống khối xây tạo ra độ dẻo lớn cho kết cấu thì có thể sử dụng các giá trị q khác, miễn là hệ thống và các giá trị q kèm theo được kiểm tra bằng thực nghiệm.",
+    "(5) Nếu nhà không đều đặn theo độ cao (xem 4.2.3.3) thì các giá trị q nêu trong Bảng 9.1 phải giảm đi 20% nhưng không cần lấy nhỏ hơn q = 1,5 (xem 4.2.3.1(7) và Bảng 4.1)."
+  ]
 }
