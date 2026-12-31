@@ -8,7 +8,7 @@ description: QCVN 03:2023/BCA — Quy chuẩn kỹ thuật quốc gia về Phư�
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2023-10-24'
 resource: legal_docs/02_qcvn/qcvn_03_2023_bca/qcvn_03_2023_bca.md
 id: QCVN-03-2023-BCA
 doc_id: QCVN-03-2023-BCA

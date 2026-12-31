@@ -1,3 +1,12 @@
+---
+template_id: "bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy"
+code: "bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy"
+title: "Biểu mẫu Hành chính — QCVN 12:2014/BXD Quy chuẩn kỹ thuật quốc gia QCVN 12:2014/BXD về Hệ thống điện của nhà ở và nhà công cộng là văn bản quy chuẩn kỹ thuật ch"
+document: "QCVN 12:2014/BXD"
+appendix: "Phụ lục"
+type: form_template
+---
+
 # Biểu mẫu Hành chính — QCVN 12:2014/BXD
 
 Quy chuẩn kỹ thuật quốc gia QCVN 12:2014/BXD về Hệ thống điện của nhà ở và nhà công cộng là văn bản quy chuẩn kỹ thuật chuyên ngành xây dựng thuần túy, quy định các yêu cầu kỹ thuật bắt buộc phải tuân thủ khi thiết kế, xây dựng mới hoặc cải tạo hệ thống điện của nhà ở và nhà công cộng nhằm đảm bảo an toàn cho người và tài sản.

@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
+  "table_number": "08",
+  "part_id": null,
   "title": "Bảng 8 - Lưu lượng nước cho chữa cháy ngoài nhà của nhà thuộc nhóm nguy hiểm cháy theo công năng F1, F2, F3, F4",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 6,
   "headers": [
     "Loại nhà",
     "Lưu lượng nước cho chữa cháy ngoài nhà không phụ thuộc bậc chịu lửa tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 - ≤ 1",
@@ -92,7 +100,7 @@
     }
   ],
   "footnotes": [
-    "1) Đối với nhà thuộc khu vực làng, xã (nông thôn) lấy lưu lượng nước cho 1 đám cháy là 5 L/s.",
-    "CHÚ THÍCH 1: Nếu hiệu suất của mạng đường ống ngoài nhà không đủ để truyền lưu lượng nước tính toán cho chữa cháy hoặc khi liên kết ống vào với mạng đường ống cụt thì cần phải xem xét lắp đặt bồn, bể, với thể tích phải bảo đảm lưu lượng nước cho chữa cháy ngoài nhà trong 3 giờ. CHÚ THÍCH 2: Trong khu dân cư không có đường ống nước chữa cháy thì phải có bồn, bể nước bảo đảm chữa cháy trong 3 giờ."
+    "CHÚ THÍCH 1: Nếu hiệu suất của mạng đường ống ngoài nhà không đủ để truyền lưu lượng nước tính toán cho chữa cháy hoặc khi liên kết ống vào với mạng đường ống cụt thì cần phải xem xét lắp đặt bồn, bể, với thể tích phải bảo đảm lưu lượng nước cho chữa cháy ngoài nhà trong 3 giờ. CHÚ THÍCH 2: Trong khu dân cư không có đường ống nước chữa cháy thì phải có bồn, bể nước bảo đảm chữa cháy trong 3 giờ.",
+    "1) Đối với nhà thuộc khu vực làng, xã (nông thôn) lấy lưu lượng nước cho 1 đám cháy là 5 L/s."
   ]
 }

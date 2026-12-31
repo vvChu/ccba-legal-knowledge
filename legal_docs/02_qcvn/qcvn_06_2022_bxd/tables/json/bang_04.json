@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
+  "table_number": "04",
+  "part_id": null,
   "title": "Bảng 4 - Sự phù hợp giữa bậc chịu lửa của nhà, công trình và khoang cháy với giới hạn chịu lửa của cấu kiện xây dựng của nhà, công trình và khoang cháy",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 8,
   "headers": [
     "Bậc chịu lửa của nhà, công trình và khoang cháy",
     "Giới hạn chịu lửa của cấu kiện, không nhỏ hơn",

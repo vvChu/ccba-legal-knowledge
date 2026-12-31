@@ -19,9 +19,7 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Bảng 1 - Giới hạn vùng nguy hiểm từ nguy cơ các vật rơi](./qcvn_18_2021_bxd.md#bang-bang-01) `[L542–L554]` *(tr. 20)*
-- [Bảng 2 - Giới hạn vùng nguy hiểm khi thử nghiệm đường ống có áp suất](./qcvn_18_2021_bxd.md#bang-bang-02) `[L557–L1760]` *(tr. 21)*
-- [2.6.1  Quy định chung](./qcvn_18_2021_bxd.md#muc-2-6-1) `[L1763–L1764]`
+- [2.6.1  Quy định chung](./qcvn_18_2021_bxd.md#muc-2-6-1) `[L1763–L1764]` *(tr. 63)*
 - [2.6.1.1  Thiết bị, dụng cụ cầm tay và các hệ thống máy, thiết bị khác được vận hành (điều khiển) bằng tay…](./qcvn_18_2021_bxd.md#muc-2-6-1-1) `[L1767–L1776]` *(tr. 63)*
 - [2.6.1.2  Phải có bảng chỉ dẫn đầy đủ, chi tiết về sử dụng, vận hành an toàn và phải được nhà sản xuất hoặ…](./qcvn_18_2021_bxd.md#muc-2-6-1-2) `[L1779–L1782]` *(tr. 64)*
 - [2.6.1.3  Biện pháp ĐBAT phải bao gồm cả các nội dung về quy trình sử dụng, vận hành an toàn đầy đủ, chi t…](./qcvn_18_2021_bxd.md#muc-2-6-1-3) `[L1785–L1786]` *(tr. 64)*
@@ -35,6 +33,8 @@
 - [2.6.2  Thiết bị, dụng cụ cầm tay](./qcvn_18_2021_bxd.md#muc-2-6-2) `[L1819–L1820]` *(tr. 65)*
 - [2.6.2.1  Thiết bị, dụng cụ cầm tay và các bộ phận đi kèm chỉ được phép gia cường, tháo lắp, sửa chữa bởi…](./qcvn_18_2021_bxd.md#muc-2-6-2-1) `[L1823–L1826]` *(tr. 65)*
 - [2.6.2.2  Lưỡi cắt của các thiết bị, dụng cụ cắt phải sắc.](./qcvn_18_2021_bxd.md#muc-2-6-2-2) `[L1829–L1830]` *(tr. 65)*
+- [2.6.2.3  Khi đầu của búa, dụng cụ để đập bị nứt hoặc có dấu hiệu hư hỏng (ví dụ: bị mủn, mốc với các dụng…](./qcvn_18_2021_bxd.md#muc-2-6-2-3) `[L1833–L1834]` *(tr. 65)*
+- [2.6.2.4  Khi không sử dụng (hoặc khi vận chuyển) các thiết bị, dụng cụ sắc, nhọn phải được bao bọc bằng c…](./qcvn_18_2021_bxd.md#muc-2-6-2-4) `[L1837–L1838]` *(tr. 65)*
 - *(… và 648 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`2` bảng)

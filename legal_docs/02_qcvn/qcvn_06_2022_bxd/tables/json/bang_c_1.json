@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_c_1",
+  "table_number": "c_1",
+  "part_id": null,
   "title": "Bảng C.1 - Hạng nguy hiểm cháy và cháy nổ của gian phòng",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 2,
   "headers": [
     "Hạng nguy hiểm cháy của gian phòng",
     "Đặc điểm của các chất và vật liệu có (hoặc hình thành) trong gian phòng"

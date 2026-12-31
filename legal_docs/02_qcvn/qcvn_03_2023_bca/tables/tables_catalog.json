@@ -27,10 +27,10 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 1,
       "footnotes": [
-        "Chú thích:"
+        "CHÚ THÍCH:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 10,
+      "pdf_page_end": 15,
       "referenced_by_clauses": [
         "muc-2-1",
         "muc-2-3",
@@ -61,8 +61,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 10,
+      "pdf_page_end": 12,
       "referenced_by_clauses": []
     },
     {
@@ -88,8 +88,8 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 20,
+      "pdf_page_end": 23,
       "referenced_by_clauses": []
     },
     {
@@ -115,8 +115,8 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 23,
+      "pdf_page_end": 41,
       "referenced_by_clauses": []
     },
     {
@@ -142,8 +142,8 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 41,
       "referenced_by_clauses": []
     },
     {
@@ -169,8 +169,8 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 43,
+      "pdf_page_end": 50,
       "referenced_by_clauses": []
     },
     {
@@ -198,8 +198,8 @@
       "footnotes": [
         "GHI CHÚ:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 50,
+      "pdf_page_end": 51,
       "referenced_by_clauses": []
     }
   ]

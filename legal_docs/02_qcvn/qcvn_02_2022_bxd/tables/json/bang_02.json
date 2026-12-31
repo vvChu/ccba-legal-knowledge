@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
+  "table_number": "02",
+  "part_id": null,
+  "title": "Bang 02",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 398,
   "columns_count": 5,
   "headers": [
@@ -9,7 +16,7 @@
     "V3s,50 (m/s) 3 s, 50 năm",
     "V10m,50 (m/s) 10 phút, 50 năm"
   ],
-  "records": [
+  "rows": [
     {
       "Địa danh": "(1)",
       "Vùng": "(2)",

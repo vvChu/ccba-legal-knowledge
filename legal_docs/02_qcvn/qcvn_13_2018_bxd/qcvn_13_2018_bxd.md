@@ -6,7 +6,7 @@ description: QCVN 13:2018/BXD — Quy chuẩn kỹ thuật quốc gia về Gara 
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2018-12-26'
 resource: legal_docs/02_qcvn/qcvn_13_2018_bxd/qcvn_13_2018_bxd.md
 id: QCVN-13-2018-BXD
 doc_id: QCVN-13-2018-BXD

@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "05",
+  "part_id": null,
   "title": "Bảng 05 (Phần 4. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 25,
+  "unit": null,
+  "rows_count": 24,
   "columns_count": 7,
   "headers": [
     "STT",
@@ -15,7 +18,7 @@
     "Phương pháp lấy mẫu, quy cách mẫu",
     "Mã hàng hóa xuất khẩu, nhập khẩu (HS)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "2.5.1.",
       "Tên sản phẩm": "Tủ điều khiển hệ thống chữa cháy tự động bằng khí",

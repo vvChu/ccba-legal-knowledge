@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./qcvn_16_2023_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `91` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `91` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `67` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `67` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `24` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `11` phụ lục quy phạm độc lập.
 
@@ -35,7 +35,7 @@
 - [1.3.6  Mẫu điển hình của sản phẩm, hàng hóa vật liệu xây dựng là mẫu đại diện cho một kiểu, loại cụ thể c…](./qcvn_16_2023_bxd.md#muc-1-3-6) `[L111–L112]` *(tr. 6)*
 - [1.3.7  Mẫu đại diện của lô sản phẩm, hàng hóa vật liệu xây dựng là mẫu được lấy theo tỷ lệ và ngẫu nhiên…](./qcvn_16_2023_bxd.md#muc-1-3-7) `[L115–L116]` *(tr. 6)*
 - [1.3.8  Lưu thông hàng hóa là hoạt động trưng bày, khuyến mại, vận chuyển và lưu giữ hàng hóa trong quá tr…](./qcvn_16_2023_bxd.md#muc-1-3-8) `[L119–L120]` *(tr. 6)*
-- *(… và 41 điều/mục khác trong `clauses.json`)*
+- *(… và 40 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`24` bảng)
 

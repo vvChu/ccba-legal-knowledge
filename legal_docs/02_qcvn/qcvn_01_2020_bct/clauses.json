@@ -14,6 +14,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -34,6 +36,30 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "15/2020/TT-BCT"
+  },
+  {
+    "clause_id": "muc-3-dup2",
+    "anchor": "muc-3-dup2",
+    "title": "3  KHU BÁN HÀNG",
+    "breadcrumb": "QCVN 01:2020/BCT > 3  KHU BÁN HÀNG",
+    "source_file": "qcvn_01_2020_bct.md",
+    "jurisdiction": "CQXD",
+    "line_start": 88,
+    "line_end": 91,
+    "pdf_page_start": null,
+    "pdf_page_end": null,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -54,6 +80,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -74,6 +102,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -94,6 +124,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -114,6 +146,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -134,6 +168,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -154,6 +190,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -167,15 +205,18 @@
     "source_file": "qcvn_01_2020_bct.md",
     "jurisdiction": "CQXD",
     "line_start": 134,
-    "line_end": 173,
+    "line_end": 195,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN 01:2019/BXD",
@@ -195,46 +236,25 @@
     "cong_bao_number": "15/2020/TT-BCT"
   },
   {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1 - Phân cấp cửa hàng xăng dầu",
-    "breadcrumb": "QCVN 01:2020/BCT > Bảng 1 - Phân cấp cửa hàng xăng dầu",
+    "clause_id": "muc-6-dup2",
+    "anchor": "muc-6-dup2",
+    "title": "6  QUY ĐỊNH ĐỐI VỚI VỚI CỬA HÀNG XĂNG DẦU TRÊN MẶT ĐẤT",
+    "breadcrumb": "QCVN 01:2020/BCT > 6  QUY ĐỊNH ĐỐI VỚI VỚI CỬA HÀNG XĂNG DẦU TRÊN MẶT ĐẤT",
     "source_file": "qcvn_01_2020_bct.md",
     "jurisdiction": "CQXD",
-    "line_start": 176,
-    "line_end": 195,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": [
-        "TCVN 6223:2017"
-      ]
-    },
-    "cong_bao_number": "15/2020/TT-BCT"
-  },
-  {
-    "clause_id": "bang-bang-02",
-    "anchor": "bang-bang-02",
-    "title": "Bảng 2 - Khoảng cách tối thiểu giữa các hạng mục xây dựng trong cửa hàng",
-    "breadcrumb": "QCVN 01:2020/BCT > Bảng 2 - Khoảng cách tối thiểu giữa các hạng mục xây dựng trong cửa hàng",
-    "source_file": "qcvn_01_2020_bct.md",
-    "jurisdiction": "CQXD",
-    "line_start": 206,
+    "line_start": 198,
     "line_end": 230,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-02",
         "bang_02"
       ],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "QCVN 06:2020/BXD"
@@ -243,95 +263,48 @@
     "cong_bao_number": "15/2020/TT-BCT"
   },
   {
-    "clause_id": "bang-bang-03",
-    "anchor": "bang-bang-03",
-    "title": "Bảng 3 - Phân cấp vùng nguy hiểm cháy nổ",
-    "breadcrumb": "QCVN 01:2020/BCT > Bảng 3 - Phân cấp vùng nguy hiểm cháy nổ",
+    "clause_id": "muc-7-dup2",
+    "anchor": "muc-7-dup2",
+    "title": "7  QUY ĐỊNH ĐỐI VỚI CỬA HÀNG XĂNG DẦU TRÊN MẶT NƯỚC",
+    "breadcrumb": "QCVN 01:2020/BCT > 7  QUY ĐỊNH ĐỐI VỚI CỬA HÀNG XĂNG DẦU TRÊN MẶT NƯỚC",
     "source_file": "qcvn_01_2020_bct.md",
     "jurisdiction": "CQXD",
-    "line_start": 247,
-    "line_end": 315,
+    "line_start": 233,
+    "line_end": 608,
     "pdf_page_start": null,
     "pdf_page_end": null,
     "adjacency": {
       "tables": [
+        "bang-bang-03",
+        "bang-bang-04",
+        "bang-bang-05",
+        "bang-bang-06",
         "bang_03",
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": [
-        "TCVN 4090:1985"
-      ]
-    },
-    "cong_bao_number": "15/2020/TT-BCT"
-  },
-  {
-    "clause_id": "bang-bang-04",
-    "anchor": "bang-bang-04",
-    "title": "Bảng 4 - Khoảng cách an toàn từ bể chứa và cột bơm đến công trình bên ngoài cửa hàng",
-    "breadcrumb": "QCVN 01:2020/BCT > Bảng 4 - Khoảng cách an toàn từ bể chứa và cột bơm đến công trình bên ngoài cửa hàng",
-    "source_file": "qcvn_01_2020_bct.md",
-    "jurisdiction": "CQXD",
-    "line_start": 318,
-    "line_end": 350,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_04"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": [
-        "QCVN 06:2020/BXD"
-      ]
-    },
-    "cong_bao_number": "15/2020/TT-BCT"
-  },
-  {
-    "clause_id": "bang-bang-05",
-    "anchor": "bang-bang-05",
-    "title": "Bảng 5 - Khoảng cách an toàn đối với cửa hàng xăng dầu trên mặt nước đến các hạng mục xây dựng",
-    "breadcrumb": "QCVN 01:2020/BCT > Bảng 5 - Khoảng cách an toàn đối với cửa hàng xăng dầu trên mặt nước đến các hạng mục xây dựng",
-    "source_file": "qcvn_01_2020_bct.md",
-    "jurisdiction": "CQXD",
-    "line_start": 353,
-    "line_end": 368,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
-        "bang_05"
-      ],
-      "templates": [],
-      "annexes": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "15/2020/TT-BCT"
-  },
-  {
-    "clause_id": "bang-bang-06",
-    "anchor": "bang-bang-06",
-    "title": "Bảng 6 - Số lượng phương tiện, dụng cụ chữa cháy ban đầu",
-    "breadcrumb": "QCVN 01:2020/BCT > Bảng 6 - Số lượng phương tiện, dụng cụ chữa cháy ban đầu",
-    "source_file": "qcvn_01_2020_bct.md",
-    "jurisdiction": "CQXD",
-    "line_start": 493,
-    "line_end": 511,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [
+        "bang_04",
+        "bang_05",
         "bang_06"
       ],
       "templates": [],
-      "annexes": [],
+      "annexes": [
+        "phu_luc_ii_so_do_nguyen_ly_cong_nghe_mot_he_thong_thu_ho"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
-      "external_refs": []
+      "external_refs": [
+        "36/2015/TT-BTNMT",
+        "38/2015/NĐ-CP",
+        "40/2019/NĐ-CP",
+        "QCVN 01:2013/BCT",
+        "QCVN 01:2019/BXD",
+        "QCVN 06:2020/BXD",
+        "QCVN 10:2015/BCT",
+        "QCVN 29:2010/BTNMT",
+        "QCVN 72:2013/BGTVT",
+        "TCVN 3890:2009",
+        "TCVN 4090:1985",
+        "TCVN 5334:2007"
+      ]
     },
     "cong_bao_number": "15/2020/TT-BCT"
   },
@@ -352,6 +325,8 @@
       "annexes": [
         "phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -372,6 +347,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -392,6 +369,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -412,6 +391,8 @@
       "tables": [],
       "templates": [],
       "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -434,6 +415,8 @@
       "annexes": [
         "phu_luc_ii_so_do_nguyen_ly_cong_nghe_mot_he_thong_thu_ho"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

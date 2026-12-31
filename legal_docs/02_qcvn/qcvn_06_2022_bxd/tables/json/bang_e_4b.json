@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_e_4b",
+  "table_number": "e_4b",
+  "part_id": null,
   "title": "Bảng E.4b - Tỷ lệ tổng diện tích lớn nhất của các lỗ mở không được bảo vệ chống cháy so với tổng diện tích bề mặt tường đối diện với đường ranh giới, % (cho các nhà thuộc mục 3, Bảng E.3)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 20,
   "headers": [
     "Khoảng cách phòng cháy chống cháy theo đường ranh giới, m",
     "Tổng diện tích tường ngoài, m2 - 9",

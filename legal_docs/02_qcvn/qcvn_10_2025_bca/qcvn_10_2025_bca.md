@@ -6,7 +6,7 @@ description: TEMP CONVERT — temp_convert
 tags:
 - tcvn
 - tieu_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: ''
 resource: legal_docs/03_tcvn/temp_convert/temp_convert.md
 id: temp_convert
 doc_id: temp_convert

@@ -8,7 +8,7 @@ description: QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ 
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2014-12-29'
 resource: legal_docs/02_qcvn/qcvn_12_2014_bxd/qcvn_12_2014_bxd.md
 id: QCVN-12-2014-BXD
 doc_id: QCVN-12-2014-BXD

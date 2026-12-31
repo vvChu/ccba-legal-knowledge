@@ -1,28 +1,40 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
   "table_number": "4",
-  "table_title": "Bảng 4 - Giá trị điều chỉnh ngưỡng quy định theo thời gian phát ra độ rung vào ban ngày từ các công trình xây dựng đang thi công",
+  "part_id": null,
+  "title": "Bảng 4 - Giá trị điều chỉnh ngưỡng quy định theo thời gian phát ra độ rung vào ban ngày từ các công trình xây dựng đang thi công",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 2,
   "headers": [
     "Thời gian phát ra độ rung",
     "Chênh lệch ngưỡng giá trị tại Bảng 3 được phép điều chỉnh"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Thời gian phát ra độ rung": "≤ 2 giờ mỗi ngày",
       "Chênh lệch ngưỡng giá trị tại Bảng 3 được phép điều chỉnh": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 10 dB"
     },
     {
-      "_row_id": 2,
       "Thời gian phát ra độ rung": "> 2 giờ và ≤ 4 giờ vào ban ngày",
       "Chênh lệch ngưỡng giá trị tại Bảng 3 được phép điều chỉnh": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 5 dB"
     },
     {
-      "_row_id": 3,
       "Thời gian phát ra độ rung": "> 4 giờ vào ban ngày",
       "Chênh lệch ngưỡng giá trị tại Bảng 3 được phép điều chỉnh": "Áp dụng quy định tại Bảng 3"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Ghi chú:",
+    "CHÚ THÍCH: i) <sup>(*)</sup> Tiếng ồn phát sinh từ loa không áp dụng đối với loa, còi xe chuyên dụng của cơ quan, đơn vị được sử dụng theo quy định pháp luật và từ loa của các chương trình biểu diễn nghệ thuật được cấp phép.",
+    "ii) <sup>(**)</sup> Ngoài việc áp dụng điều chỉnh ngưỡng theo quy định tại Bảng 4 thì được điều chỉnh +3dBA vào ban ngày đối với ngưỡng giá trị tối đa quy định đối với công trường xây dựng có các công việc sử dụng máy đóng cọc, máy nhổ cọc, máy đục lỗ, máy xúc.",
+    "iii) Ngoài việc áp dụng điều chỉnh ngưỡng theo quy định tại Bảng 4 thì phải điều chỉnh -5dBA trong giá trị tối đa cho phép của công trường thi công vào những ngày nghỉ theo quy định đối với các khu vực A và khu vực B.",
+    "iv) <sup>(***)</sup> “Cùng tòa nhà” là tòa nhà có mái, cột hoặc tường có cấu tạo liền khối của các công trình xây dựng theo quy định pháp luật. Giá trị tối đa cho phép đối với mức ồn từ các nguồn khác đối với “cùng tòa nhà” chỉ áp dụng cho các cơ sở sản xuất, kinh doanh, dịch vụ thực hiện hoạt động kinh doanh sau đây:",
+    "&nbsp;&nbsp;\\- Cơ sở kinh doanh phòng tập thể hình và fitness, võ đường, cơ sở kinh doanh vũ trường;",
+    "&nbsp;&nbsp;\\- Cơ sở giảng dạy âm nhạc;",
+    "&nbsp;&nbsp;\\- Kinh doanh quán bar, nhà hàng, siêu thị, karaoke."
+  ]
 }

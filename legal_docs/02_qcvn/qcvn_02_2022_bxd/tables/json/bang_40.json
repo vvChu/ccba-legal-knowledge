@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_40",
+  "table_number": "40",
+  "part_id": null,
+  "title": "Bang 40",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 150,
   "columns_count": 14,
   "headers": [
@@ -18,7 +25,7 @@
     "Tháng 12",
     "Năm"
   ],
-  "records": [
+  "rows": [
     {
       "Trạm": "1. Mường Tè",
       "Tháng 1": "17,9",

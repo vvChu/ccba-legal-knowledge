@@ -24,10 +24,9 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 11,
+      "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-2-1-9"
       ]
     },
@@ -51,10 +50,9 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 7,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-2-2-1-12"
       ]
     },
@@ -75,12 +73,13 @@
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Chiều dài của đường thoát hiểm được đo từ trục của các đường đi bộ và đường xe chạy có kể đến sự phân bố xe."
+      ],
+      "pdf_page_start": 10,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-2-2-1-14"
       ]
     },
@@ -104,10 +103,9 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 7,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-2-2-2"
       ]
     },
@@ -132,10 +130,9 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 7,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-05",
         "muc-2-2-3-1"
       ]
     },
@@ -160,10 +157,9 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 7,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-2-2-4-1"
       ]
     },
@@ -189,10 +185,9 @@
       "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-07",
         "muc-2-3-2-5"
       ]
     },
@@ -217,13 +212,15 @@
       ],
       "csv_path": "tables/csv/bang_08.csv",
       "json_path": "tables/json/bang_08.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: '+' - cần thiết; '*' - khuyến cáo; '-' - không yêu cầu."
+      ],
+      "pdf_page_start": 11,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-08",
-        "muc-2-3-5-5"
+        "muc-2-3-5-5",
+        "muc-2-4-4"
       ]
     },
     {
@@ -247,21 +244,29 @@
       ],
       "csv_path": "tables/csv/bang_a_1.csv",
       "json_path": "tables/json/bang_a_1.json",
-      "footnotes_count": 8,
+      "footnotes_count": 17,
       "footnotes": [
-        "Chú dẫn: * Được xác định theo thỏa thuận với các cơ quan quản lý nhà nước về vệ sinh dịch tễ;",
-        "** Đối với các gara ô-tô có bậc chịu lửa bậc III - V, thì các khoảng cách lấy không nhỏ hơn 12 m.",
         "CHÚ THÍCH 1: Khoảng cách được tính từ các cửa sổ của nhà ở, nhà công cộng và từ các đường ranh giới khu đất của các trường học, nhà trẻ và cơ quan y tế đến tường của các gara ô-tô hoặc đường ranh giới của bãi xe hở.",
         "CHÚ THÍCH 2: Khoảng cách từ các khối nhà ở tới các bãi xe hở có sức chứa từ 101 đến 300 xe đặt theo chiều dọc nhà lấy không nhỏ hơn 50 m.",
         "CHÚ THÍCH 3: Đối với các gara ô-tô có bậc chịu lửa bậc I - II thì các khoảng cách nêu trong Bảng A.1, được phép giảm xuống 25% khi trong các gara ô-tô không có các cửa sổ mở được hoặc khi các lối vào của gara ô-tô ở phía các nhà ở, nhà công cộng.",
         "CHÚ THÍCH 4: Các gara ô-tô và các bãi xe hở để lưu giữ xe con có sức chứa hơn 300 xe và các trạm phục vụ kỹ thuật có sức chứa hơn 30 chỗ phải bố trí ngoài các vùng dân cư trên khoảng cách không nhỏ hơn 50 m cách các nhà ở.",
         "CHÚ THÍCH 5: Đối với các gara ô-tô có sức chứa lớn hơn 10 xe nêu trong Bảng A.1, thì các khoảng cách cho phép lấy theo nội suy.",
-        "CHÚ THÍCH 6: Trong các gara ô-tô một tầng dạng ngăn thuộc sở hữu của công dân, cho phép có các đường chạy đà."
+        "CHÚ THÍCH 6: Trong các gara ô-tô một tầng dạng ngăn thuộc sở hữu của công dân, cho phép có các đường chạy đà.",
+        "CHÚ THÍCH: * Được xác định theo thỏa thuận với các cơ quan quản lý nhà nước về vệ sinh dịch tễ;",
+        "** Đối với các gara ô-tô có bậc chịu lửa bậc III - V, thì các khoảng cách lấy không nhỏ hơn 12 m.",
+        "CHÚ THÍCH:",
+        "&nbsp;&nbsp;\\- \\* Được xác định theo thỏa thuận với các cơ quan quản lý nhà nước về vệ sinh dịch tễ;",
+        "&nbsp;&nbsp;\\- \\*\\* Đối với các gara ô-tô có bậc chịu lửa bậc III - V, thì các khoảng cách lấy không nhỏ hơn 12 m.",
+        "1. Khoảng cách được tính từ các cửa sổ của nhà ở, nhà công cộng và từ các đường ranh giới khu đất của các trường học, nhà trẻ và cơ quan y tế đến tường của các gara ô-tô hoặc đường ranh giới của bãi xe hở.",
+        "2. Khoảng cách từ các khối nhà ở tới các bãi xe hở có sức chứa từ 101 đến 300 xe đặt theo chiều dọc nhà lấy không nhỏ hơn 50 m.",
+        "3. Đối với các gara ô-tô có bậc chịu lửa bậc I - II thì các khoảng cách nêu trong Bảng A.1, được phép giảm xuống 25% khi trong các gara ô-tô không có các cửa sổ mở được hoặc khi các lối vào của gara ô-tô ở phía các nhà ở, nhà công cộng.",
+        "4. Các gara ô-tô và các bãi xe hở để lưu giữ xe con có sức chứa hơn 300 xe và các trạm phục vụ kỹ thuật có sức chứa hơn 30 chỗ phải bố trí ngoài các vùng dân cư trên khoảng cách không nhỏ hơn 50 m cách các nhà ở.",
+        "5. Đối với các gara ô-tô có sức chứa lớn hơn 10 xe nêu trong Bảng A.1, thì các khoảng cách cho phép lấy theo nội suy.",
+        "6. Trong các gara ô-tô một tầng dạng ngăn thuộc sở hữu của công dân, cho phép có các đường chạy đà."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "bang-bang-a-1",
         "muc-a-2"
       ]
     }

@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình E.1 — Hệ thống nối đất và dây dẫn bảo vệ</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH:**

@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./qcvn_12_2014_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `424` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `424` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `387` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `387` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `17` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Kho Biểu Mẫu Nguyên Tử](./templates/) — `1` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `13` phụ lục quy phạm độc lập.
@@ -42,4 +42,4 @@
 
 ## 4. Biểu Mẫu Hành Chính (`1` mẫu)
 
-- [bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy.md): Biểu mẫu Hành chính — QCVN 12:2014/BXD Quy chuẩn kỹ thuật quốc gia QCVN 12:2014/BXD về Hệ thống…
+- [bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy.md): template_id: "bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy" code: "bieu_mau_hanh_chinh_qcvn_12_2014…

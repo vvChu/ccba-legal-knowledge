@@ -1,15 +1,29 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_2_27",
   "table_number": "2.27",
-  "table_title": "Bảng 2.27 - Chỉ tiêu cấp điện công trình công cộng, dịch vụ (theo %)",
+  "part_id": null,
+  "title": "Bảng 2.27 - Chỉ tiêu cấp điện công trình công cộng, dịch vụ (theo %)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 5,
+  "headers": [
+    "Loại đô thị",
+    "Đô thị loại đặc biệt",
+    "Đô thị loại I",
+    "Đô thị loại II-III",
+    "Đô thị loại IV-V"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại đô thị": "Điện công trình công cộng (tính bằng % phụ tải điện sinh hoạt)",
       "Đô thị loại đặc biệt": "50",
       "Đô thị loại I": "40",
       "Đô thị loại II-III": "35",
       "Đô thị loại IV-V": "30"
     }
-  ]
+  ],
+  "footnotes": []
 }

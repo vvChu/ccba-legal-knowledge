@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
+  "table_number": "06",
+  "part_id": null,
   "title": "Bảng 6 - Phân nhóm nhà1) dựa trên tính nguy hiểm cháy theo công năng",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 26,
+  "columns_count": 3,
   "headers": [
     "Nhóm",
     "Mục đích sử dụng",

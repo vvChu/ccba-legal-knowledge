@@ -27,7 +27,6 @@
       "pdf_page_start": 9,
       "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-1-5-3"
       ]
     },
@@ -59,9 +58,8 @@
         "CHÚ THÍCH: Dấu “+++” Chữa cháy rất hiệu quả; Dấu “++” Chữa cháy hiệu quả; Dấu “+” Chữa cháy hiệu quả thấp; Dấu “-” Chữa cháy không thích hợp."
       ],
       "pdf_page_start": 10,
-      "pdf_page_end": 16,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-1-5-5"
       ]
     },
@@ -85,19 +83,19 @@
       "json_path": "tables/json/bang_a_1.json",
       "footnotes_count": 8,
       "footnotes": [
+        "CHÚ THÍCH 1: Các nhà thuộc mục 6, 10, 12, 16, 20, 21 có bậc chịu lửa IV-V phải trang bị hệ thống báo cháy tự động khi tổng diện tích sàn từ 200 m2 trở lên và phải trang bị hệ thống chữa cháy tự động khi tổng diện tích sàn từ 1 200 m2 trở lên.",
+        "CHÚ THÍCH 2: Nhà điều trị nội trú có tổng diện tích sàn từ 3 000 m2 trở lên, nhà khám, chữa bệnh của bệnh viện tâm thần có tổng diện tích sàn từ 3 000 m2 trở lên, nhà dưỡng lão khi có tổng diện tích sàn từ 3 000 m2 trở lên và các nhà dân dụng có chiều cao PCCC từ 75 m trở lên phải trang bị hệ thống báo cháy địa chỉ khi xây dựng mới.",
         "(1) Đối với nhà hỗn hợp không thuộc diện phải trang bị hệ thống chữa cháy tự động theo quy định tại Bảng A.1 nhưng phần công năng bất kỳ của nhà có quy mô thuộc diện phải trang bị hệ thống chữa cháy tự động theo Bảng A.1 thì phải trang bị hệ thống chữa cháy tự động cho phần nhà đó. Khi bố trí kinh doanh karaoke, vũ trường trong nhà hỗn hợp nhưng phần kinh doanh karaoke, vũ trường của nhà có quy mô thuộc diện phải trang bị hệ thống chữa cháy tự động theo Bảng A.1 hoặc kinh doanh karaoke, vũ trường được bố trí từ tầng 3 trở lên thì phải trang bị hệ thống chữa cháy tự động cho toàn bộ nhà. Cho phép bố trí trang bị hệ thống chữa cháy tự động đóng gói (Package) thay cho hệ thống chữa cháy tự động trong các công trình quy định tại Phụ lục A TCVN 13926.",
         "(2) Cho phép chỉ trang bị hệ thống báo cháy tự động hoặc thiết bị báo cháy độc lập tại khu vực sản xuất, kinh doanh, tuy nhiên tại mỗi tầng của nhà phải có thiết bị cảnh báo âm thanh kết nối liên động với hệ thống báo cháy tự động hoặc thiết bị báo cháy độc lập. Đối với nhà ở riêng lẻ kết hợp kinh doanh dịch vụ, nhà ở riêng lẻ kết hợp sản xuất, kinh doanh hàng hóa dễ cháy có phần diện tích để sản xuất, kinh doanh từ 30 % đến 70 % tổng diện tích sàn của nhà trở lên thì việc trang bị hệ thống báo cháy tự động, thiết bị báo cháy độc lập và hệ thống chữa cháy tự động như đối với nhà hỗn hợp; trường hợp phần diện tích để sản xuất, kinh doanh trên 70 % tổng diện tích sàn của nhà thì việc trang bị hệ thống báo cháy tự động, thiết bị báo cháy độc lập và hệ thống chữa cháy tự động thực hiện theo công năng sản xuất, kinh doanh.",
         "(3) Cho phép không lắp đặt hệ thống chữa cháy tự động tại các khu vực trưng bày xoong nồi, thiết bị, hàng hóa, vật liệu không cháy; khu vực lưu trữ và chế biến để bán thịt, cá, trái cây và rau quả (trong bao bì không cháy).",
         "(4) Cho phép không bố trí hệ thống chữa cháy tự động trong các nhà để xe ngầm một tầng hầm được xây dựng bên dưới khu đất trống khi sức chứa không quá 25 chỗ. Trong các nhà để xe ô tô một hoặc hai tầng dạng ngăn (ngăn cách tối thiểu bằng vách ngăn cháy loại 1 có lối ra ngoài trời trực tiếp từ từng ngăn chứa), cho phép không trang bị hệ thống báo cháy tự động và hệ thống chữa cháy tự động, với điều kiện mỗi ngăn không quá 2 xe. Cho phép không trang bị hệ thống báo cháy tự động, hệ thống chữa cháy tự động đối với nhà lưu giữ, trưng bày xe máy cao không quá 02 tầng và tổng diện tích sàn không quá 1 000 m2.",
         "(5) Nhà dạng hở: nhà không có tường bao che ngoài. Nhà cũng được coi là hở nếu công trình có hai cạnh đối diện dài nhất được để hở. Cạnh được coi là được để hở nếu tổng diện tích sàn phần để hở dọc theo cạnh này chiếm không ít hơn 50 % diện tích mặt ngoài của nó ở trên từng tầng.",
-        "(6) Không yêu cầu trang bị hệ thống báo cháy tự động, hệ thống chữa cháy tự động đối với nhà dạng hở để chế biến, lưu trữ nông sản dạng hạt.",
-        "CHÚ THÍCH 1: Các nhà thuộc mục 6, 10, 12, 16, 20, 21 có bậc chịu lửa IV-V phải trang bị hệ thống báo cháy tự động khi tổng diện tích sàn từ 200 m2 trở lên và phải trang bị hệ thống chữa cháy tự động khi tổng diện tích sàn từ 1 200 m2 trở lên.",
-        "CHÚ THÍCH 2: Nhà điều trị nội trú có tổng diện tích sàn từ 3 000 m2 trở lên, nhà khám, chữa bệnh của bệnh viện tâm thần có tổng diện tích sàn từ 3 000 m2 trở lên, nhà dưỡng lão khi có tổng diện tích sàn từ 3 000 m2 trở lên và các nhà dân dụng có chiều cao PCCC từ 75 m trở lên phải trang bị hệ thống báo cháy địa chỉ khi xây dựng mới."
+        "(6) Không yêu cầu trang bị hệ thống báo cháy tự động, hệ thống chữa cháy tự động đối với nhà dạng hở để chế biến, lưu trữ nông sản dạng hạt."
       ],
       "pdf_page_start": 16,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-a-1"
+        "phu-luc-a"
       ]
     },
     {
@@ -125,9 +123,9 @@
         "(3) Các khu vực áp dụng yêu cầu tại mục 7.1, 7.2 của Bảng này, gồm: - Hành lang thoát nạn, hội trường, tiền sảnh; - Gian phòng có từ 50 người trở lên; - Gian phòng cấp nguy hiểm cháy theo công năng nhóm F1.1 và F4.1 và kinh doanh dịch vụ karaoke, vũ trường. Cho phép chỉ bố trí đầu báo cháy tại các vị trí các đường ống kỹ thuật và/hoặc đường máng cáp tại không gian phía trên trần treo và dưới sàn nâng."
       ],
       "pdf_page_start": 21,
-      "pdf_page_end": 22,
+      "pdf_page_end": 21,
       "referenced_by_clauses": [
-        "bang-bang-a-2"
+        "phu-luc-a"
       ]
     },
     {
@@ -158,9 +156,9 @@
         "CHÚ THÍCH: Các gian phòng sản xuất và các gian phòng kho, kể cả các phòng thí nghiệm và nhà xưởng có diện tích trên 50 m2 trong các nhà thuộc nhóm F1, F2, F3 và F4 thì áp dụng quy định của Quy chuẩn này như đối với gian phòng F5."
       ],
       "pdf_page_start": 22,
-      "pdf_page_end": 26,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
-        "bang-bang-a-3"
+        "phu-luc-a"
       ]
     },
     {
@@ -187,9 +185,9 @@
         "CHÚ THÍCH: Dấu “-” trong các bảng tại Phụ lục A được hiểu là không bắt buộc phải trang bị hệ thống báo cháy tự động/chữa cháy tự động."
       ],
       "pdf_page_start": 26,
-      "pdf_page_end": 27,
+      "pdf_page_end": 26,
       "referenced_by_clauses": [
-        "bang-bang-a-4"
+        "phu-luc-a"
       ]
     },
     {
@@ -216,9 +214,9 @@
         "CHÚ THÍCH 3: Không trang bị hệ thống họng nước chữa cháy trong nhà đối với nhà sản xuất, nhà kho có sử dụng hay bảo quản các chất khi tiếp xúc với nước có thể sinh ra cháy, nổ, ngọn lửa lan truyền."
       ],
       "pdf_page_start": 27,
-      "pdf_page_end": 29,
+      "pdf_page_end": 28,
       "referenced_by_clauses": [
-        "bang-bang-b-1"
+        "phu-luc-b"
       ]
     },
     {
@@ -238,16 +236,17 @@
       ],
       "csv_path": "tables/csv/bang_c_1.csv",
       "json_path": "tables/json/bang_c_1.json",
-      "footnotes_count": 3,
+      "footnotes_count": 4,
       "footnotes": [
         "(1) Chỉ yêu cầu đối với các trạm dừng nghỉ được quy hoạch theo các tuyến đường cao tốc.",
         "(2) Chỉ yêu cầu đối với các kho nằm độc lập, không bao gồm kho của các cơ sở sản xuất, dân dụng.",
-        "(3) Không yêu cầu đối với các nhà, công trình nằm trong các khu công nghiệp, cụm công nghiệp."
+        "(3) Không yêu cầu đối với các nhà, công trình nằm trong các khu công nghiệp, cụm công nghiệp.",
+        "CHÚ THÍCH: (1) Chỉ yêu cầu đối với các trạm dừng nghỉ được quy hoạch theo các tuyến đường cao tốc."
       ],
       "pdf_page_start": 29,
-      "pdf_page_end": 30,
+      "pdf_page_end": 29,
       "referenced_by_clauses": [
-        "bang-bang-c-1"
+        "phu-luc-c"
       ]
     },
     {
@@ -272,17 +271,17 @@
       "json_path": "tables/json/bang_d_1.json",
       "footnotes_count": 6,
       "footnotes": [
-        "(1) Áp dụng đối với các kho được trang bị hệ thống chữa cháy tự động, hệ thống chữa cháy và làm mát được lắp đặt cố định cho bồn chứa, trạm bơm dầu mỏ và sản phẩm dầu mỏ. Đối với các kho không được trang bị các hệ thống chữa cháy tự động, hệ thống chữa cháy và làm mát được lắp đặt cố định cho bồn chứa, trạm bơm dầu mỏ và sản phẩm dầu mỏ thì phải trang bị phương tiện chữa cháy cơ giới bằng hai lần định mức tại Bảng này.",
-        "(2) Cho phép thay thế máy bơm chữa cháy loại khiêng tay bằng xe ô tô chữa cháy.",
         "CHÚ THÍCH 1: Các dự án công trình liền kề hoặc có bán kính phục vụ chữa cháy không quá 03 km do cùng một cơ quan, tổ chức được chỉ định quản lý vận hành thì cho phép xem xét trang bị phương tiện chữa cháy cơ giới theo một dự án công trình có yêu cầu lớn hơn. Dự án công trình còn lại yêu cầu trang bị 01 máy bơm chữa cháy khiêng tay.",
         "CHÚ THÍCH 2: Cho phép thay thế máy bơm chữa cháy loại khiêng tay bằng xe ô tô chữa cháy.",
         "CHÚ THÍCH 3: Các khu khi được phân kỳ đầu tư theo quy định pháp luật về xây dựng thì cho phép trang bị phương tiện chữa cháy cơ giới theo quy mô của từng phân kỳ đầu tư.",
-        "CHÚ THÍCH 4: Cho phép thay thế tàu chữa cháy bằng tàu lai dắt có chức năng chữa cháy."
+        "CHÚ THÍCH 4: Cho phép thay thế tàu chữa cháy bằng tàu lai dắt có chức năng chữa cháy.",
+        "(1) Áp dụng đối với các kho được trang bị hệ thống chữa cháy tự động, hệ thống chữa cháy và làm mát được lắp đặt cố định cho bồn chứa, trạm bơm dầu mỏ và sản phẩm dầu mỏ. Đối với các kho không được trang bị các hệ thống chữa cháy tự động, hệ thống chữa cháy và làm mát được lắp đặt cố định cho bồn chứa, trạm bơm dầu mỏ và sản phẩm dầu mỏ thì phải trang bị phương tiện chữa cháy cơ giới bằng hai lần định mức tại Bảng này.",
+        "(2) Cho phép thay thế máy bơm chữa cháy loại khiêng tay bằng xe ô tô chữa cháy."
       ],
       "pdf_page_start": 30,
-      "pdf_page_end": 32,
+      "pdf_page_end": 31,
       "referenced_by_clauses": [
-        "bang-bang-d-1"
+        "phu-luc-d"
       ]
     },
     {
@@ -306,9 +305,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 32,
-      "pdf_page_end": 33,
+      "pdf_page_end": 32,
       "referenced_by_clauses": [
-        "bang-bang-e-1"
+        "phu-luc-e"
       ]
     },
     {
@@ -332,9 +331,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 33,
-      "pdf_page_end": 34,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
-        "bang-bang-f-1"
+        "phu-luc-f"
       ]
     },
     {
@@ -357,9 +356,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 34,
-      "pdf_page_end": 36,
+      "pdf_page_end": 34,
       "referenced_by_clauses": [
-        "bang-bang-g-1"
+        "phu-luc-g"
       ]
     },
     {
@@ -380,14 +379,18 @@
       ],
       "csv_path": "tables/csv/bang_h_1.csv",
       "json_path": "tables/json/bang_h_1.json",
-      "footnotes_count": 1,
+      "footnotes_count": 5,
       "footnotes": [
-        "CHÚ THÍCH 1: Lưu lượng nước cho chữa cháy ngoài nhà trong khu dân cư phải không nhỏ hơn lưu lượng nước chữa cháy cho nhà theo Bảng H.2. CHÚ THÍCH 2: Khi thực hiện cấp nước theo vùng, lưu lượng nước cho chữa cháy ngoài nhà và số đám cháy đồng thời theo từng vùng được lấy phụ thuộc vào số dân sống trong vùng. CHÚ THÍCH 3: Đối với hệ thống các cụm đường ống nhóm (chung), số đám cháy đồng thời lấy phụ thuộc vào tổng số dân trong các cụm có kết nối với hệ thống đường ống. Lưu lượng nước để hồi phục lượng nước chữa cháy theo cụm đường ống nhóm được xác định bằng tổng lượng nước cho khu dân cư (tương ứng với số đám cháy đồng thời) tối đa để chữa cháy tuân theo quy định tại H.1.3.3 và H.1.3.4. CHÚ THÍCH 4: Số đám cháy tính toán đồng thời trong khu dân cư phải bao gồm cả các đám cháy của nhà sản xuất và nhà kho trong khu dân cư đó. Khi đó lưu lượng nước tính toán bao gồm cả lưu lượngnước để chữa cháytươngứngcho các nhà đó,nhưngkhôngnhỏ hơngiá trịtrongBảngH.1."
+        "CHÚ THÍCH 1: Lưu lượng nước cho chữa cháy ngoài nhà trong khu dân cư phải không nhỏ hơn lưu lượng nước chữa cháy cho nhà theo Bảng H.2. CHÚ THÍCH 2: Khi thực hiện cấp nước theo vùng, lưu lượng nước cho chữa cháy ngoài nhà và số đám cháy đồng thời theo từng vùng được lấy phụ thuộc vào số dân sống trong vùng. CHÚ THÍCH 3: Đối với hệ thống các cụm đường ống nhóm (chung), số đám cháy đồng thời lấy phụ thuộc vào tổng số dân trong các cụm có kết nối với hệ thống đường ống. Lưu lượng nước để hồi phục lượng nước chữa cháy theo cụm đường ống nhóm được xác định bằng tổng lượng nước cho khu dân cư (tương ứng với số đám cháy đồng thời) tối đa để chữa cháy tuân theo quy định tại H.1.3.3 và H.1.3.4. CHÚ THÍCH 4: Số đám cháy tính toán đồng thời trong khu dân cư phải bao gồm cả các đám cháy của nhà sản xuất và nhà kho trong khu dân cư đó. Khi đó lưu lượng nước tính toán bao gồm cả lưu lượngnước để chữa cháytươngứngcho các nhà đó,nhưngkhôngnhỏ hơngiá trịtrongBảngH.1.",
+        "CHÚ THÍCH 1: Lưu lượng nước cho chữa cháy ngoài nhà trong khu dân cư phải không nhỏ hơn lưu lượng nước chữa cháy cho nhà theo Bảng H.2.",
+        "CHÚ THÍCH 2: Khi thực hiện cấp nước theo vùng, lưu lượng nước cho chữa cháy ngoài nhà và số đám cháy đồng thời theo từng vùng được lấy phụ thuộc vào số dân sống trong vùng.",
+        "CHÚ THÍCH 3: Đối với hệ thống các cụm đường ống nhóm (chung), số đám cháy đồng thời lấy phụ thuộc vào tổng số dân trong các cụm có kết nối với hệ thống đường ống. Lưu lượng nước để hồi phục lượng nước chữa cháy theo cụm đường ống nhóm được xác định bằng tổng lượng nước cho khu dân cư (tương ứng với số đám cháy đồng thời) tối đa để chữa cháy tuân theo quy định tại H.1.3.3 và H.1.3.4.",
+        "CHÚ THÍCH 4: Số đám cháy tính toán đồng thời trong khu dân cư phải bao gồm cả các đám cháy của nhà sản xuất và nhà kho trong khu dân cư đó. Khi đó lưu lượng nước tính toán bao gồm cả lưu lượng nước để chữa cháy tương ứng cho các nhà đó, nhưng không nhỏ hơn giá trị trong Bảng H.1."
       ],
       "pdf_page_start": 36,
-      "pdf_page_end": 36,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-bang-h-1"
+        "muc-h-1-2"
       ]
     },
     {
@@ -412,15 +415,14 @@
       "json_path": "tables/json/bang_h_2.json",
       "footnotes_count": 3,
       "footnotes": [
-        "(1) Đối với nhà thuộc khu vực nông thôn lấy lưu lượng nước cho 1 đám cháy là 5 L/s.",
         "CHÚ THÍCH 1: Nếu hiệu suất của mạng đường ống ngoài nhà không đủ để truyền lưu lượng nước tính toán cho chữa cháy hoặc khi liên kết ống vào với mạng đường ống cụt thì cần phải xem xét lắp đặt bồn, bể với thể tích phải bảo đảm lưu lượng nước cho chữa cháy ngoài nhà trong 3 h.",
-        "CHÚ THÍCH 2: Trong khu dân cư không có đường ống nước chữa cháy thì phải có bồn, bể nước bảo đảm chữa cháy trong 3 h."
+        "CHÚ THÍCH 2: Trong khu dân cư không có đường ống nước chữa cháy thì phải có bồn, bể nước bảo đảm chữa cháy trong 3 h.",
+        "(1) Đối với nhà thuộc khu vực nông thôn lấy lưu lượng nước cho 1 đám cháy là 5 L/s."
       ],
       "pdf_page_start": 36,
-      "pdf_page_end": 37,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-bang-h-1",
-        "bang-bang-h-2"
+        "muc-h-1-2"
       ]
     },
     {
@@ -451,9 +453,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 37,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-bang-h-3"
+        "muc-h-1-2"
       ]
     },
     {
@@ -487,9 +489,9 @@
         "CHÚ THÍCH: Lỗ mở trên mái là các lỗ mở để thông gió hoặc lấy sáng đặt trên kết cấu mái của nhà (nóc gió, cửa trời; lỗ thường xuyên mở; lỗ mở khi có cháy; ô kính; tấm lợp lấy sáng hoặc các lỗ mở tương tự) có diện tích không nhỏ hơn 2,5 % diện tích xây dựng của nhà đó."
       ],
       "pdf_page_start": 37,
-      "pdf_page_end": 42,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-bang-h-4"
+        "muc-h-1-2"
       ]
     },
     {
@@ -515,9 +517,9 @@
         "(2) Đối với nhà hành chính có chiều cao PCCC trên 50 m thì số tia phun chữa cháy và lưu lượng nước tối thiểu đối với hệ thống họng nước chữa cháy thực hiện theo quy định tại H.2.2."
       ],
       "pdf_page_start": 42,
-      "pdf_page_end": 44,
+      "pdf_page_end": 43,
       "referenced_by_clauses": [
-        "bang-bang-h-5"
+        "muc-h-1-5-10"
       ]
     },
     {
@@ -542,9 +544,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 44,
-      "pdf_page_end": 44,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-h-6",
+        "muc-h-1-5-10",
         "muc-h-2-3"
       ]
     },
@@ -581,9 +583,9 @@
         "(1) DN - Viết tắt của Diameter Nominal - Đường kính trong danh nghĩa, đơn vị tính bằng milimét (mm)."
       ],
       "pdf_page_start": 44,
-      "pdf_page_end": 49,
+      "pdf_page_end": 45,
       "referenced_by_clauses": [
-        "bang-bang-h-7"
+        "muc-h-1-5-10"
       ]
     }
   ]

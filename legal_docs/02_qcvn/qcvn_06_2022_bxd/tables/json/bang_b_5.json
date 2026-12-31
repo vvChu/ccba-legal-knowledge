@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_5",
+  "table_number": "b_5",
+  "part_id": null,
   "title": "Bảng B.5 - Nhóm vật liệu cháy theo độc tính",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 5,
   "headers": [
     "Nhóm độc tính của vật liệu",
     "Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ - 5",

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_c",
   "table_number": "C",
-  "table_title": "Bảng C - 2. Gạch gốm ốp lát đùn dẻo (Nhóm A)",
+  "part_id": null,
+  "title": "Bảng C - 2. Gạch gốm ốp lát đùn dẻo (Nhóm A)",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 11,
   "headers": [
     "TT",
     "Chỉ tiêu kỹ thuật",
@@ -18,7 +24,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "TT": "1.",
       "Chỉ tiêu kỹ thuật": "Độ hút nước, $E_{v}$, % khối lượng",
       "Mức yêu cầu — $AI_{a}$ $E_{v}$ ≤ 0,5%": "",
@@ -28,7 +33,7 @@
       "Mức yêu cầu — $AII_{b-1}$ 6% < $E_{v}$ ≤ 10%": "",
       "Mức yêu cầu — $AII_{b-2}$ 6% ≤ 10%": "",
       "Mức yêu cầu — AIII $E_{v}$ > 10%": "",
-      "Phương pháp thử": "TCVN\n6415-3:2016",
+      "Phương pháp thử": "TCVN<br>6415-3:2016",
       "Quy cách mẫu": "Từ 5 đến 20"
     }
   ],

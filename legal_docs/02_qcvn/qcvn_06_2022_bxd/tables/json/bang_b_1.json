@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_1",
+  "table_number": "b_1",
+  "part_id": null,
   "title": "Bảng B.1 - Nhóm vật liệu cháy theo tính cháy",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 5,
   "headers": [
     "Nhóm cháy của vật liệu",
     "Các thông số cháy - Nhiệt độ khí trong ống thoát khói, T,°C",

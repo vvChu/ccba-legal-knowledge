@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_9",
+  "table_number": "h_9",
+  "part_id": null,
   "title": "Bảng H.9 - Nhà sản xuất",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 24,
+  "columns_count": 7,
   "headers": [
     "Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy",
     "Chiều cao lớn nhất cho phép của nhà 1), m",

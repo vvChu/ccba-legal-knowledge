@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_9",
+  "table_number": "g_9",
+  "part_id": null,
   "title": "Bảng G.9 - Hệ số không gian sàn 1)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 14,
+  "columns_count": 2,
   "headers": [
     "Không gian sử dụng 2), 3)",
     "Hệ số không gian sàn, m2/người"

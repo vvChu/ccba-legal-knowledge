@@ -53,11 +53,11 @@ National Technical Regulation on Noise
 ---
 
 
-<a id="muc-1"></a>
+<a id="muc-p01-1"></a>
 ## 1  QUY ĐỊNH CHUNG
 
 
-<a id="muc-1-1"></a>
+<a id="muc-p01-1-1"></a>
 ### 1.1  Phạm vi điều chỉnh
 
 Quy chuẩn này quy định giới hạn tối đa các mức ồn tại các khu vực có con người sinh sống, hoạt động và làm việc nhằm giảm thiểu các tác động tiêu cực, bảo vệ sức khỏe và nâng cao chất lượng cuộc sống cho con người.
@@ -67,41 +67,41 @@ Quy chuẩn này quy định tiếng ồn phát sinh từ các cơ sở sản xu
 Quy chuẩn này không áp dụng để đánh giá tiếng ồn tiếp xúc trong môi trường lao động, nơi làm việc; bên trong khuôn viên của các cơ sở sản xuất, xây dựng, thương mại, dịch vụ bị tác động bởi tiếng ồn do chính các cơ sở tự gây ra.
 
 
-<a id="muc-1-2"></a>
+<a id="muc-p01-1-2"></a>
 ### 1.2  Đối tượng áp dụng
 
 Quy chuẩn này áp dụng đối với cơ quan quản lý nhà nước về môi trường và các tổ chức, cá nhân liên quan tới việc phát sinh tiếng ồn trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam.
 
 
-<a id="muc-1-3"></a>
+<a id="muc-p01-1-3"></a>
 ### 1.3  Giải thích thuật ngữ
 
 
-<a id="muc-1-3-1"></a>
+<a id="muc-p01-1-3-1"></a>
 ### 1.3.1  Tiếng ồn trong quy chuẩn này được hiểu là các âm thanh lớn phát ra từ việc sử dụng các thiết bị, máy móc, công cụ, dụng cụ và các nguồn khác tới khu vực bị ảnh hưởng gây cảm giác khó chịu cho con người.
 
 
-<a id="muc-1-3-2"></a>
+<a id="muc-p01-1-3-2"></a>
 ### 1.3.2  Khu vực bị ảnh hưởng là khu vực thực hiện việc đo đạc, quan trắc và kiểm soát tiếng ồn.
 
 
-<a id="muc-1-3-3"></a>
+<a id="muc-p01-1-3-3"></a>
 ### 1.3.3  Cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh có khả năng gây tiếng ồn quy định trong quy chuẩn này gồm:
 
 
-<a id="muc-1-3-3-1"></a>
+<a id="muc-p01-1-3-3-1"></a>
 ### 1.3.3.1  Các cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh có sử dụng thiết bị, máy móc, công cụ, dụng cụ phát ra tiếng ồn theo công suất, chủng loại và số lượng quy định tại Phụ lục kèm theo Quy chuẩn này.
 
 
-<a id="muc-1-3-3-2"></a>
+<a id="muc-p01-1-3-3-2"></a>
 ### 1.3.3.2  Các cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh khác không sử dụng thiết bị, máy móc, công cụ, dụng cụ phát ra tiếng ồn theo công suất, chủng loại và số lượng quy định tại Phụ lục kèm theo Quy chuẩn này.
 
 
-<a id="muc-1-3-4"></a>
+<a id="muc-p01-1-3-4"></a>
 ### 1.3.4  Mức ồn nền là mức ồn đo được tại vị trí đo của khu vực bị ảnh hưởng khi không có tiếng ồn phát sinh từ nguồn gây ồn cần đo.
 
 
-<a id="muc-1-3-5"></a>
+<a id="muc-p01-1-3-5"></a>
 ### 1.3.5  Phân loại tiếng ồn
 
 a) Tiếng ồn liên tục (continuous noise) là tiếng ồn được phát ra liên tục từ nguồn gây ồn mà không bị ngắt quãng. Tiếng ồn liên tục bao gồm:
@@ -115,11 +115,11 @@ b) Tiếng ồn xung (impulsive noise) là tiếng ồn phát ra trong khoảng 
 c) Tiếng ồn ngắt quãng (intermittent noise) là tiếng ồn phát ra liên tục từ một nguồn gây ồn xác định nhưng bị ngắt quãng trong một khoảng thời gian và mỗi lần xuất hiện tiếng ồn kéo dài tối thiểu 1 giây.
 
 
-<a id="muc-1-3-6"></a>
+<a id="muc-p01-1-3-6"></a>
 ### 1.3.6  Khoảng thời gian đo là khoảng thời gian mà phép đo được thực hiện liên tục và được sử dụng làm khoảng thời gian phát ra tiếng ồn.
 
 
-<a id="muc-1-3-7"></a>
+<a id="muc-p01-1-3-7"></a>
 ### 1.3.7  Mức áp suất âm theo trọng số tần số (LA) là mười lần logarit cơ số 10 của tỷ số giữa bình phương mức áp suất âm theo thời gian và bình phương của giá trị tham chiếu, được tính theo đơn vị decibel (dBA):
 
 
@@ -130,7 +130,7 @@ $p_{a}$ và $p_{0}$ là mức áp suất âm biểu thị bằng đơn vị pasc
 $p_{0}$ = 20 µPa
 
 
-<a id="muc-1-3-8"></a>
+<a id="muc-p01-1-3-8"></a>
 ### 1.3.8  Mức áp suất âm liên tục tương đương ($L_{eq,T}$) là mười lần logarit cơ số 10 của tỷ số giữa trung bình thời gian của bình phương áp suất âm $p_{a}$ trong khoảng thời gian đo T với bình phương áp suất âm tham chiếu $p_{0}$.
 
 
@@ -147,11 +147,11 @@ Trong đó:
 &nbsp;&nbsp;&nbsp;&nbsp;\- $L_{Aeq,T}$: mức áp suất âm tương đương theo trọng số A.
 
 
-<a id="muc-1-3-9"></a>
+<a id="muc-p01-1-3-9"></a>
 ### 1.3.9  Mức áp suất âm vượt 90 phần trăm ($L_{90}$) là mức áp suất âm mà tại đó giá trị quan trắc vượt quá chiếm 90% khoảng thời gian đo.
 
 
-<a id="muc-1-3-10"></a>
+<a id="muc-p01-1-3-10"></a>
 ### 1.3.10  Mức tiếp xúc âm ($L_{E}$) được tính là mười lần logarit cơ số 10 của tỷ số giữa âm tiếp xúc (E) với mức tham chiếu $E_{0}$.
 
 
@@ -165,17 +165,17 @@ Trong đó:
 $E_{0}$ = 400µ$Pa^{2}$ s
 
 
-<a id="muc-2"></a>
+<a id="muc-p01-2"></a>
 ## 2  QUY ĐỊNH KỸ THUẬT
 
 
-<a id="muc-2-1"></a>
+<a id="muc-p01-2-1"></a>
 ### 2.1  Phân loại khu vực bị ảnh hưởng
 
 Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này được thực hiện như sau:
 
 
-<a id="muc-2-1-1"></a>
+<a id="muc-p01-2-1-1"></a>
 ### 2.1.1  Khu vực A bao gồm các cơ sở, công trình sau đây:
 
 &nbsp;&nbsp;\- Các cơ sở giáo dục theo quy định của Luật Giáo dục và cơ sở giáo dục nghề nghiệp theo quy định của Luật Giáo dục nghề nghiệp;
@@ -189,7 +189,7 @@ Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này đ
 &nbsp;&nbsp;\- Nhà làm việc của các cơ quan của Đảng, Quốc hội, Chính phủ, Chủ tịch nước, nhà làm việc của các Bộ, ngành, Ủy ban nhân dân và cơ quan chuyên môn trực thuộc các cấp; trụ sở tổ chức chính trị, tổ chức chính trị - xã hội, trụ sở làm việc của các tổ chức xã hội - nghề nghiệp và trụ sở, văn phòng làm việc của các tổ chức, cá nhân.
 
 
-<a id="muc-2-1-2"></a>
+<a id="muc-p01-2-1-2"></a>
 ### 2.1.2  Khu vực B bao gồm các công trình sau đây:
 
 &nbsp;&nbsp;\- Nhà ở: nhà chung cư và các loại nhà ở tập thể khác; nhà ở riêng lẻ;
@@ -197,13 +197,13 @@ Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này đ
 &nbsp;&nbsp;\- Khách sạn, nhà khách, nhà nghỉ và các cơ sở dịch vụ lưu trú khác;
 
 
-<a id="muc-2-1-3"></a>
+<a id="muc-p01-2-1-3"></a>
 ### 2.1.3  Khu vực C bao gồm các công trình sau đây:
 
 Cơ sở chăn nuôi, trồng trọt, nuôi trồng thủy sản.
 
 
-<a id="muc-2-1-4"></a>
+<a id="muc-p01-2-1-4"></a>
 ### 2.1.4  Khu vực D bao gồm các công trình sau đây:
 
 &nbsp;&nbsp;\- Công trình thể thao ngoài trời và trong nhà;
@@ -215,7 +215,7 @@ Cơ sở chăn nuôi, trồng trọt, nuôi trồng thủy sản.
 &nbsp;&nbsp;\- Trung tâm thương mại, siêu thị, chợ, cửa hàng, nhà hàng ăn uống, giải khát và công trình tương tự khác.
 
 
-<a id="muc-2-1-5"></a>
+<a id="muc-p01-2-1-5"></a>
 ### 2.1.5  Khu vực E bao gồm các công trình sau đây:
 
 &nbsp;&nbsp;\- Nhà ga (hàng không, đường thủy, đường sắt), bến xe ô tô, bãi đỗ xe;
@@ -227,7 +227,7 @@ Cơ sở chăn nuôi, trồng trọt, nuôi trồng thủy sản.
 &nbsp;&nbsp;\- Các công trình khác.
 
 
-<a id="muc-2-2"></a>
+<a id="muc-p01-2-2"></a>
 ### 2.2  Giá trị tối đa cho phép đối với mức ồn phát sinh từ cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh quy định tại mục 1.3.3.1 được đo tại khu vực bị ảnh hưởng
 
 Giá trị tối đa cho phép đối với mức ồn phát sinh từ các cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh quy định tại mục 1.3.3.1 được đo tại khu vực bị ảnh hưởng quy định tại Bảng
@@ -263,7 +263,7 @@ Cho phép điều chỉnh ngưỡng giá trị tối đa cho phép đối với 
 | Một trong các trường hợp sau:<br>> 6 giờ vào ban ngày<br>> 3 giờ vào buổi tối<br>> 1,5 giờ vào buổi đêm | Áp dụng ngưỡng quy định tại Bảng 1 |
 
 
-<a id="muc-2-3"></a>
+<a id="muc-p01-2-3"></a>
 ### 2.3  Giá trị tối đa cho phép đối với mức ồn phát sinh từ các nguồn khác
 
 Giá trị tối đa cho phép đối với mức ồn phát sinh từ các nguồn khác được quy định tại Bảng 3.
@@ -313,7 +313,7 @@ iv) <sup>(***)</sup> “Cùng tòa nhà” là tòa nhà có mái, cột hoặc 
 &nbsp;&nbsp;\- Kinh doanh quán bar, nhà hàng, siêu thị, karaoke.
 
 
-<a id="muc-2-4"></a>
+<a id="muc-p01-2-4"></a>
 ### 2.4  Giá trị tối đa cho phép đối với mức ồn phát sinh từ phương tiện giao thông
 
 Giá trị tối đa cho phép đối với mức ồn phát sinh từ phương tiện giao thông được quy định tại Bảng 5.
@@ -334,7 +334,7 @@ Giá trị tối đa cho phép đối với mức ồn phát sinh từ phương 
 | Khu vực D, E | 75 | 65 |
 
 
-<a id="muc-2-5"></a>
+<a id="muc-p01-2-5"></a>
 ### 2.5  Giá trị hiệu chỉnh theo mức ồn nền
 
 Tiến hành đo mức ồn nền liên tục khi không có tiếng ồn phát sinh từ nguồn ồn cần đo tại khu vực bị ảnh hưởng trong thời gian tối thiểu 5 phút và lấy kết quả Leq làm mức ồn nền. Trường hợp không thể tách riêng được tiếng ồn phát sinh từ nguồn gây ồn để đo mức ồn nền thì tiến hành đo tại khu vực bị ảnh hưởng trong thời gian tối thiểu 5 phút và lấy giá trị L90 làm mức ồn nền.
@@ -352,11 +352,11 @@ Tiến hành đo mức ồn nền liên tục khi không có tiếng ồn phát 
 | Giá trị hiệu chỉnh kết quả đo mức ồn (dBA) | -3 | -2 | -1 |
 
 
-<a id="muc-3"></a>
+<a id="muc-p01-3"></a>
 ## 3  PHƯƠNG PHÁP XÁC ĐỊNH
 
 
-<a id="muc-3-1"></a>
+<a id="muc-p01-3-1"></a>
 ### 3.1  Vị trí đo mức ồn
 
 &nbsp;&nbsp;\- Vị trí đo là bên trong ranh giới của khu vực bị ảnh hưởng;
@@ -370,7 +370,7 @@ Tiến hành đo mức ồn nền liên tục khi không có tiếng ồn phát 
 &nbsp;&nbsp;\- Đối với vị trí đo trong nhà, phải lựa chọn vị trí có khoảng cách tối thiểu là 1m tới các vị trí có thể bị phản xạ trở lại (phản âm) và phải cách mặt đất từ 1,2m tới 1,5m.
 
 
-<a id="muc-3-2"></a>
+<a id="muc-p01-3-2"></a>
 ### 3.2  Thiết bị đo mức ồn
 
 &nbsp;&nbsp;\- Việc quan trắc, đo đạc mức ồn để đánh giá sự phù hợp với quy định trong Quy chuẩn này phải sử dụng thiết bị đo mức âm loại 1 theo quy định tại TCVN 12527-1:2018 - Điện âm - Máy đo mức âm - Phần 1: các yêu cầu
@@ -378,7 +378,7 @@ Tiến hành đo mức ồn nền liên tục khi không có tiếng ồn phát 
 &nbsp;&nbsp;\- Thiết bị đo phải được kiểm định, hiệu chuẩn theo quy định pháp luật.
 
 
-<a id="muc-3-3"></a>
+<a id="muc-p01-3-3"></a>
 ### 3.3  Điều kiện đo mức ồn
 
 Mức ồn bị ảnh hưởng bởi các điều kiện khí tượng, đặc biệt khi có khoảng cách lan truyền lớn. Do đó phải loại trừ tối đa các ảnh hưởng của điều kiện khí tượng khi tiến hành đo đạc.
@@ -390,7 +390,7 @@ Mức ồn bị ảnh hưởng bởi các điều kiện khí tượng, đặc b
 Các điều kiện thời tiết tại vị trí đo phải được mô tả và ghi lại trong các biên bản đo mức ồn trong suốt quá trình đo.
 
 
-<a id="muc-3-4"></a>
+<a id="muc-p01-3-4"></a>
 ### 3.4  Thời gian đo mức ồn
 
 &nbsp;&nbsp;\- Mức ồn được đo liên tục trong khoảng thời gian đo và phải thực hiện tối thiểu 15 phút. Khi tiến hành phép đo liên tục thì sử dụng thời gian đo là thời gian phát ra tiếng ồn.
@@ -398,7 +398,7 @@ Các điều kiện thời tiết tại vị trí đo phải được mô tả v
 &nbsp;&nbsp;\- Đối với tiếng ồn xung, thời gian đo mức ồn phải được thực hiện tối thiểu 15 phút. Trường hợp đo 15 phút chưa có đủ 50 giá trị đo thì phải tiếp tục đo để có tối thiểu 50 giá trị.
 
 
-<a id="muc-3-5"></a>
+<a id="muc-p01-3-5"></a>
 ### 3.5  Phương pháp đo mức ồn
 
 Phương pháp đo mức ồn thực hiện theo các tiêu chuẩn quốc gia sau đây:
@@ -408,17 +408,17 @@ Phương pháp đo mức ồn thực hiện theo các tiêu chuẩn quốc gia s
 &nbsp;&nbsp;\- TCVN 7878 - 2:2018 (ISO 1996 - 2:2017) Phần 2: Xác định mức áp suất âm.
 
 
-<a id="muc-3-6"></a>
+<a id="muc-p01-3-6"></a>
 ### 3.6  Kết quả đo và đánh giá sự phù hợp
 
 
-<a id="muc-3-6-1"></a>
+<a id="muc-p01-3-6-1"></a>
 ### 3.6.1  Đối với tiếng ồn liên tục
 
 Sử dụng kết quả đo là mức áp suất âm tương đương $L_{eq,T}$ trong khoảng thời gian đo để tính toán, đánh giá sự phù hợp với quy định của quy chuẩn này.
 
 
-<a id="muc-3-6-2"></a>
+<a id="muc-p01-3-6-2"></a>
 ### 3.6.2  Đối với tiếng ồn ngắt quãng và tiếng ồn xung
 
 Cần phải xác định mức áp suất âm tương đương đối với từng lần xuất hiện của tiếng ồn ngắt quãng hoặc của các xung (đối với tiếng ồn xung), sau đó xác định mức âm tương đương trong toàn bộ khoảng thời gian đo, cụ thể như sau:
@@ -441,77 +441,72 @@ Trong đó:
 Giá trị $L_{eq,T}$ được sử dụng để tính toán, đánh giá sự phù hợp với quy định của quy chuẩn này.
 
 
-<a id="muc-4"></a>
+<a id="muc-p01-4"></a>
 ## 4  QUY ĐỊNH QUẢN LÝ
 
 
-<a id="muc-4-1"></a>
+<a id="muc-p01-4-1"></a>
 ### 4.1  Việc quan trắc mức ồn và sử dụng kết quả quan trắc để phục vụ các mục tiêu quản lý nhà nước về môi trường phải được thực hiện bởi tổ chức đáp ứng các yêu cầu, điều kiện về năng lực quan trắc môi trường theo quy định của pháp luật.
 
 
-<a id="muc-4-2"></a>
+<a id="muc-p01-4-2"></a>
 ### 4.2  Khi tiến hành đo đạc, đánh giá mức ồn nền, trường hợp mức ồn nền đo được tại khu vực bị ảnh hưởng có giá trị Leq lớn hơn mức quy định tương ứng trong Quy chuẩn này thì không tiến hành đánh giá mức ồn phát sinh từ nguồn ồn cần đo và cần thực hiện các biện pháp để giảm thiểu tiếng ồn tới khu vực bị ảnh hưởng. Việc phát sinh tiếng ồn được đánh giá là tuân thủ và phù hợp với Quy chuẩn này khi kết quả đo đạc, quan trắc mức ồn tại khu vực bị ảnh hưởng không vượt quá giá trị cho phép tương ứng quy định tại mục 2 về quy định kỹ thuật.
 
 
-<a id="muc-4-3"></a>
+<a id="muc-p01-4-3"></a>
 ### 4.3  Khi mức ồn tại các khu vực bị ảnh hưởng vượt quá giá trị cho phép tương ứng quy định tại Quy chuẩn này thì các cơ quan quản lý nhà nước, các tổ chức, cá nhân cần thực hiện các biện pháp để giảm thiểu các tác động của tiếng ồn tới khu vực bị ảnh hưởng.
 
 
-<a id="muc-4-4"></a>
+<a id="muc-p01-4-4"></a>
 ### 4.4  Kết quả đánh giá sự tuân thủ và phù hợp so với Quy chuẩn này là cơ sở để cơ quan quản lý nhà nước xem xét, xử lý theo quy định của pháp luật.
 
 
-<a id="muc-5"></a>
+<a id="muc-p01-5"></a>
 ## 5  TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
 
 
-<a id="muc-5-1"></a>
+<a id="muc-p01-5-1"></a>
 ### 5.1  Các tổ chức, cá nhân có khả năng gây ra tiếng ồn có trách nhiệm bảo đảm mức ồn phát sinh tới các khu vực bị ảnh hưởng không vượt quá giá trị giới hạn cho phép quy định tại Quy chuẩn này.
 
 
-<a id="muc-5-2"></a>
+<a id="muc-p01-5-2"></a>
 ### 5.2  Cơ quan quản lý nhà nước có trách nhiệm đo đạc, quan trắc mức ồn tại các khu vực bị ảnh hưởng và xây dựng các kế hoạch tổng thể kiểm soát tiếng ồn, đảm bảo đáp ứng giới hạn cho phép quy định tại Quy chuẩn này.
 
 
-<a id="muc-6"></a>
+<a id="muc-p01-6"></a>
 ## 6  TỔ CHỨC THỰC HIỆN
 
 
-<a id="muc-6-1"></a>
+<a id="muc-p01-6-1"></a>
 ### 6.1  Cơ quan quản lý nhà nước về môi trường có trách nhiệm hướng dẫn, kiểm tra, giám sát việc thực hiện Quy chuẩn này.
 
 
-<a id="muc-6-2"></a>
+<a id="muc-p01-6-2"></a>
 ### 6.2  Trường hợp các văn bản, quy định được viện dẫn trong Quy chuẩn này sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản, quy định mới./.
 
 
-<a id="muc-1"></a>
-## 1  MÁY ÉP KHÔNG DÙNG THỦY LỰC CÓ CÔNG SUẤT TỪ 15KW TRỞ LÊN;
+**1.** MÁY ÉP KHÔNG DÙNG THỦY LỰC CÓ CÔNG SUẤT TỪ 15KW TRỞ LÊN;
 
 
-<a id="muc-2"></a>
-## 2  MÁY NGHIỀN (BAO GỒM CẢ MÁY NGHIỀN THÔ VÀ NGHIỀN MỊN) CÓ CÔNG SUẤT TỪ 22,5 KW TRỞ LÊN;
+**2.** MÁY NGHIỀN (BAO GỒM CẢ MÁY NGHIỀN THÔ VÀ NGHIỀN MỊN) CÓ CÔNG SUẤT TỪ 22,5 KW TRỞ LÊN;
 
 
-<a id="muc-3"></a>
-## 3  MÁY RÈN CÓ CÔNG SUẤT TỪ 22,5KW TRỞ LÊN;
+**3.** MÁY RÈN CÓ CÔNG SUẤT TỪ 22,5KW TRỞ LÊN;
 
 
-<a id="muc-4"></a>
-## 4  MÁY XAY XÁT GẠO CÓ CÔNG SUẤT TỪ 22,5KW TRỞ LÊN;
+**4.** MÁY XAY XÁT GẠO CÓ CÔNG SUẤT TỪ 22,5KW TRỞ LÊN;
 
 5. Máy chế biến gỗ (máy bào, máy cắt, máy mài, máy CNC, máy khoan) có công suất từ 22,5kW trở lên;
 
 
-<a id="muc-6"></a>
-## 6  MÁY ÉP ĐÙN, MÁY ÉP PHUN CÓ CÔNG SUẤT TỪ 37,5KW TRỞ LÊN;
+**6.** MÁY ÉP ĐÙN, MÁY ÉP PHUN CÓ CÔNG SUẤT TỪ 37,5KW TRỞ LÊN;
 
 
-<a id="muc-7"></a>
+<a id="muc-p01-7"></a>
 ## 7  MÁY ÉP THAN CÓ CÔNG SUẤT TỪ 7,5KW TRỞ LÊN;
 
 
-<a id="muc-8"></a>
+<a id="muc-p01-8"></a>
 ## 8  TỪ 4 MÁY SẢN XUẤT GẠCH BLOCK VÀ GẠCH XI MĂNG TRỞ LÊN
 
 Ghi chú: Công suất của thiết bị, máy móc và công cụ tạo rung được tính cho 01 thiết bị.
@@ -533,49 +528,49 @@ QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ CHẤT LƯỢNG TRẦM TÍCH
 National Technical Regulation on Sediment Quality
 
 
-<a id="muc-1"></a>
+<a id="muc-p02-1"></a>
 ## 1  QUY ĐỊNH CHUNG
 
 
-<a id="muc-1-1"></a>
+<a id="muc-p02-1-1"></a>
 ### 1.1  Phạm vi điều chỉnh
 
 
-<a id="muc-1-1-1"></a>
+<a id="muc-p02-1-1-1"></a>
 ### 1.1.1  Quy chuẩn này quy định giá trị giới hạn các thông số chất lượng trầm tích nước mặt và trầm tích biển.
 
 
-<a id="muc-1-1-2"></a>
+<a id="muc-p02-1-1-2"></a>
 ### 1.1.2  Quy chuẩn này áp dụng để đánh giá, kiểm soát chất lượng trầm tích cho mục đích bảo vệ đời sống thủy sinh.
 
 
-<a id="muc-1-2"></a>
+<a id="muc-p02-1-2"></a>
 ### 1.2  Đối tượng áp dụng
 
 Quy chuẩn này áp dụng đối với cơ quan quản lý nhà nước về môi trường và các tổ chức, cá nhân thực hiện quan trắc môi trường, đánh giá chất lượng trầm tích trên đất liền và các vùng biển của nước Cộng hòa xã hội chủ nghĩa Việt Nam.
 
 
-<a id="muc-1-3"></a>
+<a id="muc-p02-1-3"></a>
 ### 1.3  Giải thích thuật ngữ
 
 Trong Quy chuẩn này, thuật ngữ dưới đây được hiểu như sau:
 
 
-<a id="muc-1-3-1"></a>
+<a id="muc-p02-1-3-1"></a>
 ### 1.3.1  Trầm tích là các hạt vật chất có kích thước, hình dạng, khoáng chất khác nhau từ nhiều nguồn khác nhau nằm ở đáy của khu vực nước mặt, biển. Trầm tích bao gồm đất sét, bùn, cát, sỏi, các chất hữu cơ phân hủy, vỏ sinh vật… Phương pháp lấy mẫu trầm tích được thực hiện theo quy định về kỹ thuật quan trắc trầm tích và các phương pháp xác định quy định tại Quy chuẩn này.
 
 
-<a id="muc-1-3-2"></a>
+<a id="muc-p02-1-3-2"></a>
 ### 1.3.2  Giá trị giới hạn các thông số trong trầm tích quy định trong quy chuẩn này là giá trị được sử dụng để làm mục tiêu kiểm soát chất lượng trầm tích tại khu vực nước mặt, biển. Khi giá trị thông số ô nhiễm vượt giá trị giới hạn quy định thì cơ quan nhà nước và các tổ chức, cá nhân cần thực hiện các nghiên cứu, đánh giá chuyên sâu về tác động sinh thái; thực hiện các biện pháp để ngăn chặn việc phát sinh chất ô nhiễm vào khu vực nước, đồng thời xem xét (nếu cần thiết) việc thực hiện các biện pháp xử lý nhằm loại bỏ chất ô nhiễm trong trầm tích tại khu vực nước quản lý.
 
 
-<a id="muc-2"></a>
+<a id="muc-p02-2"></a>
 ## 2  QUY ĐỊNH KỸ THUẬT
 
 Giá trị tối đa cho phép của các thông số chất lượng trầm tích được quy định tại Bảng 1 dưới đây.
 
 
-<a id="bang-bang-01"></a>
+<a id="bang-bang-01-dup2"></a>
 ### Bảng 1 - Giá trị tối đa cho phép của các thông số trong trầm tích
 
 | TT | Thông số | Đơn vị (theo khối lượng khô) | Giá trị giới hạn — Trầm tích nước mặt | Giá trị giới hạn — Trầm tích biển |
@@ -627,15 +622,15 @@ Giá trị tối đa cho phép của các thông số chất lượng trầm tí
 <sup>(4)</sup> PCBs: tổng hàm lượng các PCB 28; PCB 52; PCB 101; PCB 138; PCB 153; PCB 180.
 
 
-<a id="muc-3"></a>
+<a id="muc-p02-3"></a>
 ## 3  PHƯƠNG PHÁP XÁC ĐỊNH
 
 
-<a id="muc-3-1"></a>
+<a id="muc-p02-3-1"></a>
 ### 3.1  Phương pháp quan trắc để xác định giá trị nồng độ các thông số trong trầm tích được thực hiện theo quy định tại Bảng 2 hoặc theo quy định kỹ thuật quan trắc môi trường theo quy định pháp luật.
 
 
-<a id="bang-bang-02"></a>
+<a id="bang-bang-02-dup2"></a>
 ### Bảng 2 - Phương pháp lấy mẫu và xác định giá trị các thông số chất lượng trầm tích
 
 | STT | Thông số | Phương pháp quan trắc, số hiệu tiêu chuẩn |
@@ -678,39 +673,39 @@ Giá trị tối đa cho phép của các thông số chất lượng trầm tí
 |  | Pyrene | US EPA Method 8100;<br>US EPA Method 8270D;<br>US EPA Method 8270E |
 
 
-<a id="muc-4"></a>
+<a id="muc-p02-4"></a>
 ## 4  QUY ĐỊNH QUẢN LÝ
 
 
-<a id="muc-4-1"></a>
+<a id="muc-p02-4-1"></a>
 ### 4.1  Việc quan trắc định kỳ chất lượng trầm tích và sử dụng kết quả quan trắc để trực tiếp cung cấp, công bố thông tin về chất lượng môi trường cho cộng đồng phải được thực hiện bởi tổ chức đáp ứng các yêu cầu, điều kiện về năng lực quan trắc môi trường theo quy định pháp luật.
 
 
-<a id="muc-4-2"></a>
+<a id="muc-p02-4-2"></a>
 ### 4.2  Việc quan trắc chất lượng trầm tích định kỳ cần căn cứ vào mục tiêu quan trắc để lựa chọn các thông số phù hợp.
 
 
-<a id="muc-5"></a>
+<a id="muc-p02-5"></a>
 ## 5  TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
 
 
-<a id="muc-5-1"></a>
+<a id="muc-p02-5-1"></a>
 ### 5.1  Các tổ chức, cá nhân thực hiện quan trắc, đánh giá chất lượng trầm tích theo Quy chuẩn này phải thực hiện theo đúng các phương pháp quan trắc theo quy định.
 
 
-<a id="muc-5-2"></a>
+<a id="muc-p02-5-2"></a>
 ### 5.2  Cơ quan quản lý nhà nước về môi trường thực hiện đánh giá chất lượng trầm tích và triển khai các biện pháp quản lý theo quy định pháp luật.
 
 
-<a id="muc-6"></a>
+<a id="muc-p02-6"></a>
 ## 6  TỔ CHỨC THỰC HIỆN
 
 
-<a id="muc-6-1"></a>
+<a id="muc-p02-6-1"></a>
 ### 6.1  Cơ quan quản lý nhà nước về môi trường có trách nhiệm hướng dẫn, kiểm tra, giám sát việc thực hiện quy chuẩn này.
 
 
-<a id="muc-6-2"></a>
+<a id="muc-p02-6-2"></a>
 ### 6.2  Trường hợp các văn bản, quy định được viện dẫn trong Quy chuẩn này sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản, quy định mới./.
 
 
@@ -729,4 +724,4 @@ Toàn bộ 1 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
 - **Tra cứu 14 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

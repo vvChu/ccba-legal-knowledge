@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_3",
+  "table_number": "b_3",
+  "part_id": null,
   "title": "Bảng B.3 - Nhóm vật liệu cháy theo tính lan truyền lửa trên bề mặt",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 2,
   "headers": [
     "Nhóm lan truyền lửa trên bề mặt của vật liệu",
     "Cường độ thông lượng nhiệt bề mặt tới hạn, kW/m2"

@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_26_2025_bnnmt",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_1_danh_muc_chung_loai_va_so_luong_cac_thiet_bi",
+      "code": "Phụ lục 1",
+      "title": "PHỤ LỤC — Danh mục chủng loại và số lượng các thiết bị phát sinh tiếng ồn đối với cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_1_danh_muc_chung_loai_va_so_luong_cac_thiet_bi.md",
+      "sha256": "a0936c03682c7ed614969a09106a1698a54a97a3effc2897ae7a93e284d5ebf2",
+      "clauses_count": 54,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

@@ -8,7 +8,7 @@ description: QCVN 09:2017/BXD — Quy chuẩn kỹ thuật quốc gia về Các 
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2017-12-28'
 resource: legal_docs/02_qcvn/qcvn_09_2017_bxd/qcvn_09_2017_bxd.md
 id: QCVN-09-2017-BXD
 doc_id: QCVN-09-2017-BXD
@@ -92,7 +92,8 @@ National Technical Regulation on Energy Efficiency Buildings
 
 ---
 
-1. QUY ĐỊNH CHUNG
+<a id="muc-1"></a>
+## 1  QUY ĐỊNH CHUNG
 
 
 <a id="muc-1-1"></a>
@@ -260,7 +261,7 @@ Các tài liệu viện dẫn sau đây là cần thiết khi áp dụng Quy chu
 ### Bảng 2.1 - Hệ số SHGC của kính phụ thuộc vào tỷ số WWR
 
 | WWR (%) | SHGC — Hướng Bắc | SHGC — Hướng Nam | SHGC — Các hướng còn lại |
-| :---: | :---: | :---: | :---: |
+| :--- | :--- | :--- | :--- |
 | 20 | 0,90 | 0,90 | 0,80 |
 | 30 | 0,64 | 0,70 | 0,58 |
 | 40 | 0,50 | 0,56 | 0,46 |
@@ -675,4 +676,4 @@ Toàn bộ 6 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
 - **Tra cứu 9 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

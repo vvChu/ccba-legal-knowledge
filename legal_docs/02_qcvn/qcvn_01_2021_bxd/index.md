@@ -12,30 +12,30 @@
 
 - [Toàn văn Quy phạm](./qcvn_01_2021_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `198` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `198` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `165` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `165` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `32` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  QUY ĐỊNH CHUNG](./qcvn_01_2021_bxd.md#muc-1) `[L56–L57]`
-- [1.1  Phạm vi điều chỉnh](./qcvn_01_2021_bxd.md#muc-1-1) `[L60–L61]` *(tr. 2)*
-- [1.2  Đối tượng áp dụng](./qcvn_01_2021_bxd.md#muc-1-2) `[L64–L65]` *(tr. 2)*
-- [1.3  Tài liệu viện dẫn](./qcvn_01_2021_bxd.md#muc-1-3) `[L68–L69]` *(tr. 2)*
-- [1.4  Giải thích từ ngữ](./qcvn_01_2021_bxd.md#muc-1-4) `[L72–L73]` *(tr. 2)*
-- [1.5  Yêu cầu chung](./qcvn_01_2021_bxd.md#muc-1-5) `[L76–L77]`
-- [2  QUY ĐỊNH KỸ THUẬT](./qcvn_01_2021_bxd.md#muc-2) `[L80–L81]` *(tr. 2)*
-- [2.1  Yêu cầu về đất dân dụng](./qcvn_01_2021_bxd.md#muc-2-1) `[L84–L85]` *(tr. 2)*
-- [2.2  Yêu cầu về đơn vị ở](./qcvn_01_2021_bxd.md#muc-2-2) `[L88–L89]` *(tr. 2)*
-- [2.3  Yêu cầu về các công trình dịch vụ - công cộng](./qcvn_01_2021_bxd.md#muc-2-3) `[L92–L93]` *(tr. 2)*
-- [2.4  Yêu cầu về đất cây xanh](./qcvn_01_2021_bxd.md#muc-2-4) `[L96–L97]` *(tr. 2)*
-- [2.5  Yêu cầu về khu công nghiệp, khu chế xuất và khu công nghệ cao](./qcvn_01_2021_bxd.md#muc-2-5) `[L100–L101]` *(tr. 2)*
-- [2.6  Yêu cầu về kiến trúc cảnh quan, thiết kế đô thị và bố cục các công trình đối với các khu vực phát tr…](./qcvn_01_2021_bxd.md#muc-2-6) `[L104–L105]` *(tr. 2)*
-- [2.7  Yêu cầu về không gian và sử dụng đất các khu vực hiện hữu trong đô thị](./qcvn_01_2021_bxd.md#muc-2-7) `[L108–L109]` *(tr. 2)*
-- [2.8  Yêu cầu về cao độ nền và thoát nước mặt](./qcvn_01_2021_bxd.md#muc-2-8) `[L112–L113]` *(tr. 2)*
-- [2.9  Yêu cầu về giao thông](./qcvn_01_2021_bxd.md#muc-2-9) `[L116–L117]` *(tr. 2)*
-- *(… và 182 điều/mục khác trong `clauses.json`)*
+- [1  QUY ĐỊNH CHUNG](./qcvn_01_2021_bxd.md#muc-1) `[L140–L141]` *(tr. 4)*
+- [1.1  Phạm vi điều chỉnh](./qcvn_01_2021_bxd.md#muc-1-1) `[L144–L147]` *(tr. 4)*
+- [1.2  Đối tượng áp dụng](./qcvn_01_2021_bxd.md#muc-1-2) `[L150–L153]` *(tr. 4)*
+- [1.3  Tài liệu viện dẫn](./qcvn_01_2021_bxd.md#muc-1-3) `[L156–L185]` *(tr. 4)*
+- [1.4  Giải thích từ ngữ](./qcvn_01_2021_bxd.md#muc-1-4) `[L188–L191]` *(tr. 4)*
+- [1.4.1  Quy hoạch xây dựng](./qcvn_01_2021_bxd.md#muc-1-4-1) `[L194–L201]` *(tr. 4)*
+- [1.4.2  Quy hoạch đô thị:](./qcvn_01_2021_bxd.md#muc-1-4-2) `[L204–L207]` *(tr. 4)*
+- [1.4.3  Khu chức năng](./qcvn_01_2021_bxd.md#muc-1-4-3) `[L210–L213]` *(tr. 4)*
+- [1.4.4  Đô thị](./qcvn_01_2021_bxd.md#muc-1-4-4) `[L216–L219]` *(tr. 4)*
+- [1.4.5  Đất xây dựng đô thị](./qcvn_01_2021_bxd.md#muc-1-4-5) `[L222–L225]` *(tr. 7)*
+- [1.4.6  Đất dân dụng](./qcvn_01_2021_bxd.md#muc-1-4-6) `[L228–L231]` *(tr. 7)*
+- [1.4.7  Khu vực phát triển đô thị](./qcvn_01_2021_bxd.md#muc-1-4-7) `[L234–L237]` *(tr. 7)*
+- [1.4.8  Đơn vị ở](./qcvn_01_2021_bxd.md#muc-1-4-8) `[L240–L243]` *(tr. 7)*
+- [1.4.9  Nhóm nhà ở](./qcvn_01_2021_bxd.md#muc-1-4-9) `[L246–L249]` *(tr. 7)*
+- [1.4.10  Lô đất](./qcvn_01_2021_bxd.md#muc-1-4-10) `[L252–L255]` *(tr. 7)*
+- [1.4.11  Nhà ở riêng lẻ](./qcvn_01_2021_bxd.md#muc-1-4-11) `[L258–L261]` *(tr. 7)*
+- *(… và 149 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`32` bảng)
 

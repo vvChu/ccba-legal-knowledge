@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_02_2022_bxd",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_so_lieu_khi_hau_khi_tuong",
+      "code": "Phụ lục A",
+      "title": "<a id=\"phu-luc-a\" name=\"phu-luc-a\"></a>PHỤ LỤC A",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_so_lieu_khi_hau_khi_tuong.md",
+      "sha256": "e06fe08444e1c263b086893915b78fbaf1ead2b6b607c18861a6d204f76c7e75",
+      "clauses_count": 1,
+      "pdf_page_start": 110,
+      "pdf_page_end": 112,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_so_lieu_thoi_tiet_va_hien_tuong_tu_nhien_bat_loi",
+      "code": "Phụ lục B",
+      "title": "<a id=\"phu-luc-b\" name=\"phu-luc-b\"></a>PHỤ LỤC B",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_so_lieu_thoi_tiet_va_hien_tuong_tu_nhien_bat_loi.md",
+      "sha256": "f63af12a4108d325e1e66c4d52fc195a0e84a80bbe364787395e55d163e8f6a3",
+      "clauses_count": 1,
+      "pdf_page_start": 578,
+      "pdf_page_end": 582,
+      "referenced_by_clauses": []
+    }
+  ]
+}

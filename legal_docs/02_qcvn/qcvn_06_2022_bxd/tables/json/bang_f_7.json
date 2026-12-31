@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_7",
+  "table_number": "f_7",
+  "part_id": null,
   "title": "Bảng F.7 - Cột chống bằng thép được bọc bảo vệ (khối lượng cột trên 1 m dài không nhỏ hơn 45 kg)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 9,
+  "columns_count": 7,
   "headers": [
     "Kết cấu và vật liệu bọc bảo vệ",
     "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 240",
@@ -12,13 +20,13 @@
   ],
   "rows": [
     {
-      "Kết cấu và vật liệu bọc bảo vệ": "A. Lớp bảo vệ dạng đặc 1) (không trát)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 240": "A. Lớp bảo vệ dạng đặc 1) (không trát)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 180": "A. Lớp bảo vệ dạng đặc 1) (không trát)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 120": "A. Lớp bảo vệ dạng đặc 1) (không trát)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 90": "A. Lớp bảo vệ dạng đặc 1) (không trát)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 60": "A. Lớp bảo vệ dạng đặc 1) (không trát)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 30": "A. Lớp bảo vệ dạng đặc 1) (không trát)"
+      "Kết cấu và vật liệu bọc bảo vệ": "**A. Lớp bảo vệ dạng đặc 1) (không trát)**",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 240": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 180": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 120": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 90": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 60": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 30": ""
     },
     {
       "Kết cấu và vật liệu bọc bảo vệ": "1. Bê tông dùng cốt liệu tự nhiên, không nghèo hơn so với cấp phối 1:2:4 2):",
@@ -66,13 +74,13 @@
       "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 30": "50"
     },
     {
-      "Kết cấu và vật liệu bọc bảo vệ": "B. Lớp bảo vệ dạng rỗng 4)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 240": "B. Lớp bảo vệ dạng rỗng 4)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 180": "B. Lớp bảo vệ dạng rỗng 4)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 120": "B. Lớp bảo vệ dạng rỗng 4)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 90": "B. Lớp bảo vệ dạng rỗng 4)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 60": "B. Lớp bảo vệ dạng rỗng 4)",
-      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 30": "B. Lớp bảo vệ dạng rỗng 4)"
+      "Kết cấu và vật liệu bọc bảo vệ": "**B. Lớp bảo vệ dạng rỗng 4)**",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 240": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 180": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 120": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 90": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 60": "",
+      "Chiều dày nhỏ nhất, mm, của lớp bảo vệ để bảo đảm giới hạn chịu lửa - R 30": ""
     },
     {
       "Kết cấu và vật liệu bọc bảo vệ": "1. Gạch đặc đất sét nung có cốt thép tại tất cả các mạch ngang, không trát",

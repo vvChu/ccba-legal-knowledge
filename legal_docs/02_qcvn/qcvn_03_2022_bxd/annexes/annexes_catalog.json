@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_03_2022_bxd",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_cap_hau_qua_cua_cong_trinh_xay_dung",
+      "code": "PHỤ LỤC A",
+      "title": "CẤP HẬU QUẢ CỦA CÔNG TRÌNH XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_cap_hau_qua_cua_cong_trinh_xay_dung.md",
+      "sha256": "6c15cf91eb780407d8638438c388a4dbf0e2e26f6f5c6921adcea7b1a05eae87",
+      "clauses_count": 31,
+      "pdf_page_start": 7,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": []
+    }
+  ]
+}

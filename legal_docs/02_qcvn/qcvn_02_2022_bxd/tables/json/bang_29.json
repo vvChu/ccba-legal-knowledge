@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_29",
+  "table_number": "29",
+  "part_id": null,
+  "title": "Bang 29",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 582,
   "columns_count": 15,
   "headers": [
@@ -19,7 +26,7 @@
     "17h",
     "18h"
   ],
-  "records": [
+  "rows": [
     {
       "Hướng": "Trạm Sơn La",
       "Tháng": "",

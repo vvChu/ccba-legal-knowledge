@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_5",
+  "table_number": "h_5",
+  "part_id": null,
   "title": "Bảng H.5 - Nhà trẻ, mẫu giáo, mầm non",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 4,
   "headers": [
     "Số chỗ trong nhà",
     "Bậc chịu lửa của nhà, không thấp hơn",

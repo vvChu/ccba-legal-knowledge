@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
   "table_number": "6",
-  "table_title": "Bảng 6 - Giá trị hiệu chỉnh kết quả đo theo mức rung nền",
+  "part_id": null,
+  "title": "Bảng 6 - Giá trị hiệu chỉnh kết quả đo theo mức rung nền",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 4,
   "headers": [
     "Sai lệch giữa mức rung và mức rung nền tại khu vực đo (dB)",
     "3",
@@ -11,7 +17,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Sai lệch giữa mức rung và mức rung nền tại khu vực đo (dB)": "Giá trị hiệu chỉnh kết quả đo mức rung (dB)",
       "3": "-3",
       "4 ÷ 5": "-2",

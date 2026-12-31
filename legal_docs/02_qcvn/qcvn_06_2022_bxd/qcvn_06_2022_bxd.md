@@ -54,15 +54,15 @@ artifacts:
 - [5  CẤP NƯỚC CHỮA CHÁY](#muc-5)
 - [6  CHỮA CHÁY VÀ CỨU NẠN](#muc-6)
 - [7  TỔ CHỨC THỰC HIỆN](#muc-7)
-- [PHỤ LỤC A (quy định) QUY ĐỊNH BỔ SUNG ĐỐI VỚI MỘT SỐ NHÓM NHÀ CỤ THỂ](#phu-luc-a)
-- [PHỤ LỤC B (quy định) PHÂN LOẠI VẬT LIỆU XÂY DỰNG THEO ĐẶC TÍNH KỸ THUẬT VỀ CHÁY VÀ YÊU CẦU VỀ AN TOÀN CHÁY ĐỐI VỚI VẬT LIỆU](#phu-luc-b)
-- [PHỤ LỤC C (quy định) HẠNG NGUY HIỂM CHÁY VÀ CHÁY NỔ CỦA NHÀ, CÔNG TRÌNH VÀ CÁC GIAN PHÒNG CÓ CÔNG NĂNG SẢN XUẤT VÀ KHO](#phu-luc-c)
-- [PHỤ LỤC D (quy định) BẢO VỆ CHỐNG KHÓI](#phu-luc-d)
-- [PHỤ LỤC E (quy định) KHOẢNG CÁCH PHÒNG CHÁY CHỐNG CHÁY](#phu-luc-e)
-- [PHỤ LỤC F (quy định) GIỚI HẠN CHỊU LỬA DANH ĐỊNH CỦA MỘT SỐ CẤU KIỆN](#phu-luc-f)
-- [PHỤ LỤC G (quy định) KHOẢNG CÁCH ĐẾN CÁC LỐI RA THOÁT NẠN VÀ CHIỀU RỘNG LỐI RA THOÁT NẠN](#phu-luc-g)
-- [PHỤ LỤC H (quy định) BẬC CHỊU LỬA VÀ CÁC YÊU CẦU BẢO ĐẢM AN TOÀN CHÁY CHO NHÀ, CÔNG TRÌNH, KHOANG CHÁY](#phu-luc-h)
-- [PHỤ LỤC I (tham khảo) CÁC HÌNH MINH HỌA](#phu-luc-i)
+- [PHỤ LỤC A (quy định) QUY ĐỊNH BỔ SUNG ĐỐI VỚI MỘT SỐ NHÓM NHÀ CỤ THỂ](annexes/phu_luc_a_quy_dinh_bo_sung_nhom_nha_cu_the.md#phu-luc-a)
+- [PHỤ LỤC B (quy định) PHÂN LOẠI VẬT LIỆU XÂY DỰNG THEO ĐẶC TÍNH KỸ THUẬT VỀ CHÁY VÀ YÊU CẦU VỀ AN TOÀN CHÁY ĐỐI VỚI VẬT LIỆU](annexes/phu_luc_b_phan_loai_vat_lieu_xay_dung.md#phu-luc-b)
+- [PHỤ LỤC C (quy định) HẠNG NGUY HIỂM CHÁY VÀ CHÁY NỔ CỦA NHÀ, CÔNG TRÌNH VÀ CÁC GIAN PHÒNG CÓ CÔNG NĂNG SẢN XUẤT VÀ KHO](annexes/phu_luc_c_hang_nguy_hiem_chay_va_chay_no.md#phu-luc-c)
+- [PHỤ LỤC D (quy định) BẢO VỆ CHỐNG KHÓI](annexes/phu_luc_d_bao_ve_chong_khoi.md#phu-luc-d)
+- [PHỤ LỤC E (quy định) KHOẢNG CÁCH PHÒNG CHÁY CHỐNG CHÁY](annexes/phu_luc_e_khoang_cach_pccc.md#phu-luc-e)
+- [PHỤ LỤC F (quy định) GIỚI HẠN CHỊU LỬA DANH ĐỊNH CỦA MỘT SỐ CẤU KIỆN](annexes/phu_luc_f_gioi_han_chiu_lua_danh_dinh.md#phu-luc-f)
+- [PHỤ LỤC G (quy định) KHOẢNG CÁCH ĐẾN CÁC LỐI RA THOÁT NẠN VÀ CHIỀU RỘNG LỐI RA THOÁT NẠN](annexes/phu_luc_g_khoang_cach_va_chieu_rong_thoat_nan.md#phu-luc-g)
+- [PHỤ LỤC H (quy định) BẬC CHỊU LỬA VÀ CÁC YÊU CẦU BẢO ĐẢM AN TOÀN CHÁY CHO NHÀ, CÔNG TRÌNH, KHOANG CHÁY](annexes/phu_luc_h_bac_chiu_lua_va_khoang_chay.md#phu-luc-h)
+- [PHỤ LỤC I (tham khảo) CÁC HÌNH MINH HỌA](annexes/phu_luc_i_hinh_minh_hoa.md#phu-luc-i)
 
 ## Lời nói đầu
 
@@ -800,7 +800,7 @@ _CHÚ THÍCH: Cấp nguy hiểm cháy của vật liệu xây dựng là chỉ t
 <a id="muc-2-2-2"></a>
 ### 2.2.2  Phân loại cấu kiện xây dựng theo tính chịu lửa
 
-<a id="muc-2"></a>
+<a id="muc-2-dup2"></a>
 ### 2  2.2.1  Các cấu kiện xây dựng của nhà và công trình, phụ thuộc vào khả năng của chúng chống lại tác động của đám cháy và sự lan truyền các yếu tố nguy hiểm cháy của đám cháy trong điều kiện thử nghiệm tiêu chuẩn, được phân thành các cấu kiện xây dựng với các giới hạn chịu lửa như sau:
 
 - Không quy định;

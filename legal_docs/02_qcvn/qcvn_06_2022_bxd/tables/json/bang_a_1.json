@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_a_1",
+  "table_number": "a_1",
+  "part_id": null,
   "title": "Bảng A.1 - Giới hạn chịu lửa tối thiểu của các cấu kiện xây dựng",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 30,
+  "columns_count": 3,
   "headers": [
     "Tên cấu kiện (bộ phận nhà)",
     "Giới hạn chịu lửa tối thiểu cho nhà có chiều cao PCCC, m - > 50 và ≤ 100",
@@ -159,7 +167,7 @@
     }
   ],
   "footnotes": [
-    "1) Các bộ phận của nhà như các tường chịu lực, cột chịu lực, hệ giằng, vách cứng, các bộ phận của sàn (dầm xà hoặc tấm sàn) được xếp vào loại các bộ phận chịu lực của nhà nếu chúng tham gia vào việc bảo đảm sự ổn định tổng thể và sự bất biến hình của nhà khi có cháy. Các bộ phận chịu lực mà không tham gia vào việc bảo đảm ổn định tổng thể của nhà phải được đơn vị thiết kế chỉ dân trong tài liệu kỹ thuật của nhà.",
-    "CHÚ THÍCH 1: Giới hạn chịu lửa R của kết cấu chịu lực mà là gối tựa cho sàn ngăn cháy phải không nhỏ hơn giới hạn chịu lửa R của chính sàn ngăn cháy đó. CHÚ THÍCH 2: Cho phép áp dụng các quy định về giới hạn chịu lửa của tường ngoài không chịu lực theo chú thích 5, 6 của Bảng 4"
+    "CHÚ THÍCH 1: Giới hạn chịu lửa R của kết cấu chịu lực mà là gối tựa cho sàn ngăn cháy phải không nhỏ hơn giới hạn chịu lửa R của chính sàn ngăn cháy đó. CHÚ THÍCH 2: Cho phép áp dụng các quy định về giới hạn chịu lửa của tường ngoài không chịu lực theo chú thích 5, 6 của Bảng 4",
+    "1) Các bộ phận của nhà như các tường chịu lực, cột chịu lực, hệ giằng, vách cứng, các bộ phận của sàn (dầm xà hoặc tấm sàn) được xếp vào loại các bộ phận chịu lực của nhà nếu chúng tham gia vào việc bảo đảm sự ổn định tổng thể và sự bất biến hình của nhà khi có cháy. Các bộ phận chịu lực mà không tham gia vào việc bảo đảm ổn định tổng thể của nhà phải được đơn vị thiết kế chỉ dân trong tài liệu kỹ thuật của nhà."
   ]
 }

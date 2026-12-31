@@ -9,3 +9,6 @@
 
 <p align="center"><strong>Hình I.1 — Phân tích điện áp sự cố</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ DẪN:**

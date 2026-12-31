@@ -1,11 +1,18 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
-  "rows_count": 4,
+  "table_number": "07",
+  "part_id": null,
+  "title": "Bang 07",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
   "columns_count": 1,
   "headers": [
     "I. Kiểu công trình (Nhà xây dựng thiếu biện pháp kháng chấn) Kiểu A: Nhà xây tường bằng đá có độ cứng kém, kiến trúc nông thôn; nhà xây tường bằng đất phiến, bằng đất sét. Kiểu B: Nhà gạch thông thường, nhà kiểu khối lớn và bằng vật liệu đúc sẵn, nhà kiến trúc nửa gỗ, nhà xây bằng đá đẽo cứng. Kiểu C: Nhà bằng bê tông cốt sắt, nhà bằng gỗ tốt."
   ],
-  "records": [
+  "rows": [
     {
       "I. Kiểu công trình (Nhà xây dựng thiếu biện pháp kháng chấn) Kiểu A: Nhà xây tường bằng đá có độ cứng kém, kiến trúc nông thôn; nhà xây tường bằng đất phiến, bằng đất sét. Kiểu B: Nhà gạch thông thường, nhà kiểu khối lớn và bằng vật liệu đúc sẵn, nhà kiến trúc nửa gỗ, nhà xây bằng đá đẽo cứng. Kiểu C: Nhà bằng bê tông cốt sắt, nhà bằng gỗ tốt.": "II. Đặc trưng về số lượng Ít: gần 5 %, nhiều: gần 50 %, đa số: gần 75 %."
     },

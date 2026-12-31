@@ -49,19 +49,19 @@ Hình I.5 – Nguyên tắc bảo đảm khoảng phân tán giữa các lối r
 CHÚ DẪN:
 CHÚ DẪN:
 
-<a id="muc-1"></a>
+<a id="phu-luc-i-hinh-minh-hoa-muc-1"></a>
 ### 1  - Cầu thang bộ loại 1 (cầu thang kín, trong nhà): cầu thang bên trong nhà, được bao che kín bởi kết cấu buồng thang và cửa ra vào có khả năng chịu lửa (ngăn cháy). Tường phía ngoài có thể có lỗ mở.
 
-<a id="muc-2"></a>
+<a id="phu-luc-i-hinh-minh-hoa-muc-2"></a>
 ### 2  - Cầu thang bộ loại 2 (cầu thang bộ hở, trong nhà): cầu thang bên trong nhà, không được bao kín bởi kết cấu buồng thang, không gian cầu thang thông với các không gian khác của nhà.
 
-<a id="muc-3"></a>
+<a id="phu-luc-i-hinh-minh-hoa-muc-3"></a>
 ### 3  - Cầu thang bộ loại 3 (cầu thang bộ hở, ngoài nhà): cầu thang nằm phía ngoài nhà và không có buồng thang.
 
-<a id="muc-4"></a>
+<a id="phu-luc-i-hinh-minh-hoa-muc-4"></a>
 ### 4  - Buồng thang bộ loại L1: kết cấu bao che cầu thang bộ trong nhà, có khả năng chịu lửa (ngăn cháy), có lỗ mở lấy ánh sáng ở tường ngoài trên mỗi tầng.
 
-<a id="muc-5"></a>
+<a id="phu-luc-i-hinh-minh-hoa-muc-5"></a>
 ### 5  - Buồng thang bộ loại L2: kết cấu bao che cầu thang bộ trong nhà, có khả năng chịu lửa (ngăn cháy), có lỗ mở lấy ánh sáng từ trên mái của buồng thang.
 
 Hình I.6 - Các dạng cầu thang bộ và buồng thang bộ thông thường

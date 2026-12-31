@@ -1,4 +1,14 @@
-# Biểu mẫu: I. THÔNG TIN DỰ ÁN VÀ CÔNG TRÌNH Tên dự án: [Tên Dự Án Đầu Tư Xây Dựng] Địa điểm xây dựng: [Địa chỉ / Tỉnh, Thành phố]
+---
+template_id: bieu_mau_thuyet_minh_phan_cap_cong_trinh
+code: bieu_mau_thuyet_minh_phan_cap_cong_trinh
+title: 'I. THÔNG TIN DỰ ÁN VÀ CÔNG TRÌNH Tên dự án: [Tên Dự Án Đầu Tư Xây Dựng] Địa
+  điểm xây dựng: [Địa chỉ / Tỉnh, Thành phố]'
+document: QCVN 03:2022/BXD
+appendix: Phụ lục
+type: form_template
+---
+
+# Phụ lục — I. THÔNG TIN DỰ ÁN VÀ CÔNG TRÌNH Tên dự án: [Tên Dự Án Đầu Tư Xây Dựng] Địa điểm xây dựng: [Địa chỉ / Tỉnh, Thành phố]
 
 ## BẢNG XÁC ĐỊNH CẤP HẬU QUẢ VÀ THỜI HẠN SỬ DỤNG THIẾT KẾ CÔNG TRÌNH
 ---

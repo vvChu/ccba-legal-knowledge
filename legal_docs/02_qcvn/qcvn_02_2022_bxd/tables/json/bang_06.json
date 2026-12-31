@@ -1,6 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
-  "rows_count": 433,
+  "table_number": "06",
+  "part_id": null,
+  "title": "Bang 06",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 432,
   "columns_count": 6,
   "headers": [
     "Địa danh",
@@ -10,2171 +17,3462 @@
     "Phổ gia tốc chu kỳ ngắn Ss",
     "Phổ gia tốc chu kỳ dài S1"
   ],
-  "records": [
+  "rows": [
     {
-      "Địa danh": "(4)",
-      "Phổ gia tốc chu kỳ ngắn Ss": "(5)",
-      "Phổ gia tốc chu kỳ dài S1": "(6)"
+      "Địa danh": "(1)",
+      "Phổ gia tốc chu kỳ ngắn Ss": "(2)",
+      "Phổ gia tốc chu kỳ dài S1": "(3)",
+      "Địa danh_2": "(4)",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "(5)",
+      "Phổ gia tốc chu kỳ dài S1_2": "(6)"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "1. Thành phố Hà Nội",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Đan Phượng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
+      "Địa danh": "Quận Ba Đình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,14×g",
+      "Địa danh_2": "Huyện Đan Phượng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
     },
     {
-      "Địa danh": "Huyện Đông Anh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Gia Lâm",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Hoài Đức",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Mê Linh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Mỹ Đức",
+      "Địa danh": "Quận Cầu Giấy",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Đông Anh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Phúc Thọ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
+      "Địa danh": "Quận Đống Đa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Gia Lâm",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Phú Xuyên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Quốc Oai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Sóc Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
-    },
-    {
-      "Địa danh": "Huyện Thạch Thất",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Oai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Trì",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Thường Tín",
+      "Địa danh": "Quận Hà Đông",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Hoài Đức",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
     },
     {
-      "Địa danh": "Huyện Ứng Hòa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
+      "Địa danh": "Quận Hai Bà Trưng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,35×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Mê Linh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "Quận Hoàn Kiếm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,32×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Mỹ Đức",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
+    },
+    {
+      "Địa danh": "Quận Hoàng Mai",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,14×g",
+      "Địa danh_2": "Huyện Phúc Thọ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Quận Long Biên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Phú Xuyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Quận Tây Hồ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,32×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Quốc Oai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Quận Thanh Xuân",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Sóc Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
+    },
+    {
+      "Địa danh": "Quận Bắc Từ Liêm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Thạch Thất",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Quận Nam Từ Liêm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Thanh Oai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Thị xã Sơn Tây",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Thanh Trì",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Huyện Ba Vì",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Thường Tín",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Chương Mỹ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Ứng Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "2. Thành phố Hồ Chí Minh",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Quận 11",
+      "Địa danh": "Thành phố Thủ Đức",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận 11",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận 12",
+      "Địa danh": "Quận 1",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận 12",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận Bình Thạnh",
+      "Địa danh": "Quận 3",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận Bình Thạnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận Bình Tân",
+      "Địa danh": "Quận 4",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận Bình Tân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận Gò Vấp",
+      "Địa danh": "Quận 5",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận Gò Vấp",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận Phú Nhuận",
+      "Địa danh": "Quận 6",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận Phú Nhuận",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận Tân Bình",
+      "Địa danh": "Quận 7",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận Tân Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận Tân Phú",
+      "Địa danh": "Quận 8",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Quận Tân Phú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Bình Chánh",
+      "Địa danh": "Quận 10",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Huyện Bình Chánh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Hóc Môn",
+      "Địa danh": "Huyện Cần Giờ",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Huyện Hóc Môn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Nhà Bè",
+      "Địa danh": "Huyện Củ Chi",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Huyện Nhà Bè",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "3. Thành phố Hải Phòng",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện An Lão",
+      "Địa danh": "Quận Hồng Bàng",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,21×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện An Lão",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,21×g"
     },
     {
-      "Địa danh": "Huyện Bạch Long Vĩ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Cát Hải",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Kiến Thụy",
+      "Địa danh": "Quận Dương Kinh",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Bạch Long Vĩ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Thủy Nguyên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Lãng",
+      "Địa danh": "Quận Đồ Sơn",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Cát Hải",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Vĩnh Bảo",
+      "Địa danh": "Quận Hải An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Kiến Thụy",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Quận Kiến An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Thủy Nguyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Quận Lê Chân",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Tiên Lãng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
+    },
+    {
+      "Địa danh": "Quận Ngô Quyền",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Vĩnh Bảo",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện An Dương",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "4. Thành phố Đà Nẵng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Quận Cẩm Lệ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Quận Sơn Trà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Quận Hải Châu",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Quận Thanh Khê",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "Quận Liên Chiểu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Hòa Vang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Quận Ngũ Hành Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Hoàng Sa (quần đảo Hoàng Sa)",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "5. Thành phố Cần Thơ",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Quận Sơn Trà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Quận Thanh Khê",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Hòa Vang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Hoàng Sa (quần đảo Hoàng Sa)",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Cờ Đỏ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Phong Điền",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Thới Lai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Thạnh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện An Phú",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Châu Phú",
+      "Địa danh": "Quận Bình Thủy",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Cờ Đỏ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
-      "Địa danh": "Huyện Châu Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tri Tôn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tịnh Biên",
+      "Địa danh": "Quận Cái Răng",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Phong Điền",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Đất Đỏ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Long Điền",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Xuyên Mộc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,06×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Hồng Dân",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Phước Long",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Lợi",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Sơn Động",
+      "Địa danh": "Quận Ninh Kiều",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,12×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Thới Lai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
-      "Địa danh": "Huyện Tân Yên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
+      "Địa danh": "Quận Ô Môn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Vĩnh Thạnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
-      "Địa danh": "Huyện Việt Yên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
+      "Địa danh": "Quận Thốt Nốt",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Yên Dũng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Thế",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "",
+      "Địa danh": "6. An Giang",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Long Xuyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện An Phú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thành phố Châu Đốc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Châu Phú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Tân Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
       "Địa danh": "Huyện Chợ Mới",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Na Rì",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Ngân Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Pác Nặm",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Thị xã Từ Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Thuận Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Du",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Phong",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Giồng Trôm",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Mỏ Cày Bắc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Mỏ Cày Nam",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Thạnh Phú",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Bàu Bàng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Bắc Tân Uyên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Dầu Tiếng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Giáo",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Phù Mỹ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,20×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,20×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Tuy Phước",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Vân Canh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Thạnh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,21×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Bù Đăng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Bù Đốp",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Bù Gia Mập",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Hớn Quản",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Lộc Ninh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Hàm Thuận Nam",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Hàm Thuận Bắc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Quý",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Tánh Linh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tuy Phong",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tri Tôn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
       "Địa danh": "Huyện Phú Tân",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện U Minh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Trần Văn Thời",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Thới Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Phục Hòa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Quảng Uyên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Thạch An",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,17×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Thông Nông",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Trà Lĩnh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Trùng Khánh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Cư Kuin",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Cư M'gar",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Ea H'leo",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Krông Năng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Krông Pắc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Lắk",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện M'Đrắk",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Đắk Song",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Đắk Glong",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Krông Nô",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tuy Đức",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Mường Chà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,61×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,30×g"
-    },
-    {
-      "Địa danh": "Huyện Mường Nhé",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,60×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,23×g"
-    },
-    {
-      "Địa danh": "Huyện Nậm Pồ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,60×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,24×g"
-    },
-    {
-      "Địa danh": "Huyện Tuần Giáo",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,31×g"
-    },
-    {
-      "Địa danh": "Huyện Tủa Chùa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,31×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Tân Phú",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Thống Nhất",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Trảng Bom",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Cửu",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Xuân Lộc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Thị xã Hồng Ngự",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Cao Lãnh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tam Nông",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Hồng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tháp Mười",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Đắk Đoa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Krông Pa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Kông Chro",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện KBang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Ia Grai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Ia Pa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Mang Yang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Thiện",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Quang Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Quản Bạ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Vị Xuyên",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tịnh Biên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Xín Mần",
+      "Địa danh": "Huyện Thoại Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "7. Bà Rịa - Vũng Tàu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vũng Tàu",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Đất Đỏ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Yên Minh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,20×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
+      "Địa danh": "Thành phố Bà Rịa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Long Điền",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "Huyện Châu Đức",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tân Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Côn Đảo",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Xuyên Mộc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,06×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "8. Bạc Liêu",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "",
+      "Địa danh": "Thành phố Bạc Liêu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Hồng Dân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Hải",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Phước Long",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Giá Rai",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Vĩnh Lợi",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Hòa Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "9. Bắc Giang",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Kim Bảng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,22×g"
+      "Địa danh": "Thành phố Bắc Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,14×g",
+      "Địa danh_2": "Huyện Sơn Động",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,12×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Lý Nhân",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,20×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Liêm",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,21×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Hương Sơn",
+      "Địa danh": "Huyện Hiệp Hòa",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,11×g",
+      "Địa danh_2": "Huyện Tân Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
     },
     {
-      "Địa danh": "Huyện Hương Khê",
+      "Địa danh": "Huyện Lạng Giang",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Việt Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
     },
     {
-      "Địa danh": "Huyện Lộc Hà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Nghi Xuân",
+      "Địa danh": "Huyện Lục Nam",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Yên Dũng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
     },
     {
-      "Địa danh": "Huyện Thạch Hà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
+      "Địa danh": "Huyện Lục Ngạn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Yên Thế",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
     },
     {
-      "Địa danh": "Huyện Vũ Quang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "",
+      "Địa danh": "10. Bắc Kạn",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Kim Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,20×g"
+      "Địa danh": "Thành phố Bắc Kạn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Chợ Mới",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
     },
     {
-      "Địa danh": "Huyện Ninh Giang",
+      "Địa danh": "Huyện Ba Bể",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,10×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,10×g",
+      "Địa danh_2": "Huyện Na Rì",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Nam Sách",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,21×g"
+      "Địa danh": "Huyện Bạch Thông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,13×g",
+      "Địa danh_2": "Huyện Ngân Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Thanh Hà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,22×g"
+      "Địa danh": "Huyện Chợ Đồn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Pác Nặm",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
     },
     {
-      "Địa danh": "Huyện Thanh Miện",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
+      "Địa danh": "11. Bắc Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Tứ Kỳ",
+      "Địa danh": "Thành phố Bắc Ninh",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Thị xã Từ Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
     },
     {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Địa danh": "Huyện Gia Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "Huyện Thuận Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
     },
     {
-      "Địa danh": "Huyện Long Mỹ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Phụng Hiệp",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Vị Thủy",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Lạc Thủy",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Lương Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,24×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Mai Châu",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,60×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,24×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Lạc",
+      "Địa danh": "Huyện Lương Tài",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Tiên Du",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
     },
     {
-      "Địa danh": "Huyện Yên Thủy",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,20×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Phù Cừ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,27×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Lữ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Giang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,28×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Lâm",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Mỹ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,24×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Khánh Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Khánh Vĩnh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Trường Sa (quần đảo Trường Sa)",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Vạn Ninh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Giang Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Gò Quao",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Hòn Đất",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Kiên Hải",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Kiên Lương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Hiệp",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Thuận",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Kon Plông",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Ngọc Hồi",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Sa Thầy",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tu Mơ Rông",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Ia H’Drai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Sìn Hồ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,54×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,28×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Uyên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,32×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Tam Đường",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,32×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Than Uyên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,16×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Hữu Lũng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,13×g"
-    },
-    {
-      "Địa danh": "Huyện Lộc Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tràng Định",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Lãng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,18×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Quan",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Bát Xát",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Mường Khương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Si Ma Cai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Bàn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Đơn Dương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Đức Trọng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Đạ Huoai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Đạ Tẻh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Lâm Hà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,07×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Lạc Dương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Mộc Hóa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Hưng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Thạnh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Trụ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Thạnh Hóa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Thủ Thừa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Hưng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Nghĩa Hưng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,21×g"
-    },
-    {
-      "Địa danh": "Huyện Trực Ninh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,22×g"
-    },
-    {
-      "Địa danh": "Huyện Vụ Bản",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,21×g"
-    },
-    {
-      "Địa danh": "Huyện Xuân Trường",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,22×g"
-    },
-    {
-      "Địa danh": "Huyện Ý Yên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Nam Đàn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Nghĩa Đàn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
-    },
-    {
-      "Địa danh": "Huyện Quế Phong",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Quỳ Hợp",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,26×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Quỳnh Lưu",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Quỳ Châu",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,11×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Kỳ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Chương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Tương Dương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Kim Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Nho Quan",
+      "Địa danh": "Huyện Quế Võ",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Yên Phong",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
     },
     {
-      "Địa danh": "Huyện Yên Khánh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Mô",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "",
+      "Địa danh": "12. Bến Tre",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Ninh Sơn",
+      "Địa danh": "Thành phố Bến Tre",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Giồng Trôm",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
-      "Địa danh": "Huyện Thuận Bắc",
+      "Địa danh": "Huyện Ba Tri",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Mỏ Cày Bắc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
-      "Địa danh": "Huyện Thuận Nam",
+      "Địa danh": "Huyện Bình Đại",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Tam Nông",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Ba",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,22×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,26×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Thủy",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,29×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,13×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Lập",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,28×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Sông Hinh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Hòa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Hòa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tuy An",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,18×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Minh Hóa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Quảng Ninh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Quảng Trạch",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,11×g"
-    },
-    {
-      "Địa danh": "Huyện Tuyên Hóa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Nam Giang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Nông Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Núi Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Ninh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Phước Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Quế Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Giang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Thăng Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Phước",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Nghĩa Hành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Hà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Tây",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Tịnh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Trà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Trà Bồng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tư Nghĩa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Thành phố Móng Cái",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Thành phố Uông Bí",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Đông Triều",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Hải Hà",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Yên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,20×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Vân Đồn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Gio Linh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Hướng Hóa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Hải Lăng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Triệu Phong",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Linh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Long Phú",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Mỹ Tú",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Mỹ Xuyên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Thạnh Trị",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Trần Đề",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Quỳnh Nhai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Sông Mã",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,20×g"
-    },
-    {
-      "Địa danh": "Huyện Sốp Cộp",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,40×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Thuận Châu",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,83×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,32×g"
-    },
-    {
-      "Địa danh": "Huyện Vân Hồ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,31×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Châu",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,28×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Hòa Thành",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Biên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Châu",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Trảng Bàng",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,12×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Quỳnh Phụ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,21×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Thái Thụy",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Tiền Hải",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,13×g"
-    },
-    {
-      "Địa danh": "Huyện Vũ Thư",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Đồng Hỷ",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Lương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,15×g"
-    },
-    {
-      "Địa danh": "Huyện Võ Nhai",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Hậu Lộc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,30×g"
-    },
-    {
-      "Địa danh": "Huyện Hoằng Hóa",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,32×g"
-    },
-    {
-      "Địa danh": "Huyện Lang Chánh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Mường Lát",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,22×g"
-    },
-    {
-      "Địa danh": "Huyện Nga Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,60×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,25×g"
-    },
-    {
-      "Địa danh": "Huyện Ngọc Lặc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Như Thanh",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Như Xuân",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,16×g"
-    },
-    {
-      "Địa danh": "Huyện Triệu Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Thường Xuân",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,19×g"
-    },
-    {
-      "Địa danh": "Huyện Thọ Xuân",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Lộc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,83×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,32×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Định",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,68×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,27×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Phong Điền",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Lộc",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Vang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Quảng Điền",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Chợ Gạo",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Gò Công Tây",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Gò Công Đông",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Phước",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Phú Đông",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Cầu Ngang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Mỏ Cày Nam",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
       "Địa danh": "Huyện Châu Thành",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thạnh Phú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
     },
     {
-      "Địa danh": "Huyện Trà Cú",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tiểu Cần",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Na Hang",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Dương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,09×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Sơn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,27×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Tam Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Trà Ôn",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Vũng Liêm",
+      "Địa danh": "Huyện Chợ Lách",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,03×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Bình Tân",
+      "Địa danh": "13. Bình Dương",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Thủ Dầu Một",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,06×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Bàu Bàng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "Thị xã Bến Cát",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,12×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Bắc Tân Uyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Dĩ An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Dầu Tiếng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Tân Uyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Phú Giáo",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Thuận An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "14. Bình Định",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "Huyện Tam Dương",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,29×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,13×g"
+      "Địa danh": "Thành phố Quy Nhơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Phù Mỹ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,20×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
     },
     {
-      "Địa danh": "Huyện Tam Đảo",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,13×g"
+      "Địa danh": "Thị xã An Nhơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,18×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Tây Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,20×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
     },
     {
-      "Địa danh": "Huyện Vĩnh Tường",
+      "Địa danh": "Huyện An Lão",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Huyện Tuy Phước",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Hoài Ân",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Vân Canh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Hoài Nhơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Vĩnh Thạnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,21×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Phù Cát",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "15. Bình Phước",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Đồng Xoài",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Bù Đăng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Bình Long",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Bù Đốp",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Phước Long",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Bù Gia Mập",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Chơn Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Hớn Quản",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đồng Phú",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Lộc Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "16. Bình Thuận",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Phan Thiết",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Hàm Thuận Nam",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã La Gi",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Hàm Thuận Bắc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Phú Quý",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Linh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tánh Linh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Hàm Tân",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tuy Phong",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "17. Cà Mau",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Cà Mau",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Phú Tân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cái Nước",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện U Minh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đầm Dơi",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Trần Văn Thời",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Năm Căn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thới Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Ngọc Hiển",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "18. Cao Bằng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Cao Bằng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,17×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Phục Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Lạc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Quảng Uyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Lâm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Thạch An",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,17×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hạ Lang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thông Nông",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hà Quảng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Trà Lĩnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hòa An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,17×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Trùng Khánh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Nguyên Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "19. Đăk Lăk",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Buôn Ma Thuột",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Cư Kuin",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Buôn Hồ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Cư M'gar",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Buôn Đôn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Ea H'leo",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Ea Kar",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Krông Năng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Ea Súp",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Krông Pắc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Krông A Na",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Lắk",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Krông Bông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện M'Đrắk",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Krông Búk",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "20. Đăk Nông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Gia Nghĩa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Đắk Song",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cư Jút",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Đắk Glong",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Mil",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Krông Nô",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk R'Lấp",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tuy Đức",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "21. Điện Biên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Điện Biên Phủ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,68×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,26×g",
+      "Địa danh_2": "Huyện Mường Chà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,61×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,30×g"
+    },
+    {
+      "Địa danh": "Thị xã Mường Lay",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,61×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,31×g",
+      "Địa danh_2": "Huyện Mường Nhé",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,60×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,23×g"
+    },
+    {
+      "Địa danh": "Huyện Điện Biên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,47×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Nậm Pồ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,60×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,24×g"
+    },
+    {
+      "Địa danh": "Huyện Điện Biên Đông",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,21×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Tuần Giáo",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,31×g"
     },
     {
-      "Địa danh": "Huyện Yên Lạc",
+      "Địa danh": "Huyện Mường Ảng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,43×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "Huyện Tủa Chùa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,31×g"
+    },
+    {
+      "Địa danh": "22. Đồng Nai",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Biên Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tân Phú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Long Khánh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thống Nhất",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Mỹ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Trảng Bom",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Định Quán",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Vĩnh Cửu",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Long Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Xuân Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Nhơn Trạch",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "23. Đồng Tháp",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Cao Lãnh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Thị xã Hồng Ngự",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thành phố Sa Đéc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Cao Lãnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tam Nông",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Hồng Ngự",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tân Hồng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Lai Vung",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Thanh Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Lấp Vò",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tháp Mười",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "24. Gia Lai",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Pleiku",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Đắk Đoa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã An Khê",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Krông Pa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Ayun Pa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Kông Chro",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Sê",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện KBang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Pưh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Ia Grai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Prông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Ia Pa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Păh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Mang Yang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Pơ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Phú Thiện",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Cơ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "25. Hà Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hà Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Quang Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Mê",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Quản Bạ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Quang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Vị Xuyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đồng Văn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Xín Mần",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hoàng Su Phì",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Yên Minh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,20×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Mèo Vạc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "26. Hà Nam",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Phủ Lý",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "Huyện Kim Bảng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Thị xã Duy Tiên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Lý Nhân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Lục",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Thanh Liêm",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,21×g"
+    },
+    {
+      "Địa danh": "27. Hà Tĩnh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hà Tĩnh",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,17×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Hương Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "Thị xã Hồng Lĩnh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Hương Khê",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Kỳ Anh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Lộc Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Huyện Can Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Nghi Xuân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Xuyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Thạch Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Thọ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Vũ Quang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
+    },
+    {
+      "Địa danh": "28. Hải Dương",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     },
     {
-      "Địa danh": "",
-      "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
-    },
-    {
-      "Địa danh": "Huyện Trấn Yên",
+      "Địa danh": "Thành phố Hải Dương",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,20×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Kim Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,20×g"
     },
     {
-      "Địa danh": "Huyện Văn Chấn",
+      "Địa danh": "Thành phố Chí Linh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Ninh Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Thị xã Kinh Môn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Nam Sách",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,21×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Thanh Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Giàng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,14×g",
+      "Địa danh_2": "Huyện Thanh Miện",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Gia Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Tứ Kỳ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "29. Hậu Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vị Thanh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Long Mỹ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Ngã Bảy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Phụng Hiệp",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Vị Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành A",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "30. Hòa Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hòa Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Lạc Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Cao Phong",
       "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,12×g"
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Lương Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,24×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Văn Yên",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,22×g"
+      "Địa danh": "Huyện Đà Bắc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,27×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Mai Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,60×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,24×g"
     },
     {
-      "Địa danh": "Huyện Yên Bình",
-      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
-      "Phổ gia tốc chu kỳ dài S1": "0,20×g"
+      "Địa danh": "Huyện Kim Bôi",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Tân Lạc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
     },
     {
-      "Địa danh": "",
+      "Địa danh": "Huyện Lạc Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,60×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,24×g",
+      "Địa danh_2": "Huyện Yên Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,20×g"
+    },
+    {
+      "Địa danh": "31. Hưng Yên",
       "Phổ gia tốc chu kỳ ngắn Ss": "",
-      "Phổ gia tốc chu kỳ dài S1": ""
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hưng Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "Huyện Phù Cừ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,27×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Ân Thi",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,28×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,11×g",
+      "Địa danh_2": "Huyện Tiên Lữ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Kim Động",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Văn Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,28×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Khoái Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Văn Lâm",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Mỹ Hào",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Yên Mỹ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,24×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "32. Khánh Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Nha Trang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Khánh Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thành phố Cam Ranh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Khánh Vĩnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Ninh Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Trường Sa (quần đảo Trường Sa)",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cam Lâm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Vạn Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Diên Khánh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "33. Kiên Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Rạch Giá",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Giang Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thành phố Phú Quốc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Gò Quao",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Hà Tiên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Hòn Đất",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện An Biên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Kiên Hải",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện An Minh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Kiên Lương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tân Hiệp",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Giồng Riềng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Vĩnh Thuận",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "34. Kon Tum",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Kon Tum",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Kon Plông",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Ngọc Hồi",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Tô",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Sa Thầy",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Glei",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tu Mơ Rông",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Kon Rẫy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Ia H’Drai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "35. Lai Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Lai Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Sìn Hồ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,54×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,28×g"
+    },
+    {
+      "Địa danh": "Huyện Mường Tè",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Tân Uyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,32×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Nậm Nhùn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,51×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,24×g",
+      "Địa danh_2": "Huyện Tam Đường",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,32×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Phong Thổ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Than Uyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,16×g"
+    },
+    {
+      "Địa danh": "36. Lạng Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Lạng Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,16×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Hữu Lũng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,13×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Gia",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Lộc Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tràng Định",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Cao Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,17×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Văn Lãng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,18×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Chi Lăng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Văn Quan",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đình Lập",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,17×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "37. Lào Cai",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Lào Cai",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Bát Xát",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Thị xã Sa Pa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Mường Khương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,21×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Si Ma Cai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Văn Bàn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Thắng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "38. Lâm Đồng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Đà Lạt",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Đơn Dương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thành phố Bảo Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Đức Trọng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Lâm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Đạ Huoai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cát Tiên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Đạ Tẻh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Di Linh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Lâm Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,07×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đam Rông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Lạc Dương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "39. Long An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tân An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Mộc Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Kiến Tường",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tân Hưng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Bến Lức",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tân Thạnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cần Đước",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tân Trụ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Cần Giuộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Thạnh Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thủ Thừa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Vĩnh Hưng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Huệ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "40. Nam Định",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Nam Định",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Nghĩa Hưng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,21×g"
+    },
+    {
+      "Địa danh": "Huyện Giao Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Trực Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Hải Hậu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "Huyện Vụ Bản",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,21×g"
+    },
+    {
+      "Địa danh": "Huyện Mỹ Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Xuân Trường",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Nam Trực",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Ý Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "41. Nghệ An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vinh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Nam Đàn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Thị xã Cửa Lò",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Nghĩa Đàn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
+    },
+    {
+      "Địa danh": "Thị xã Hoàng Mai",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,33×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Quế Phong",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Thái Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Quỳ Hợp",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,26×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Anh Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,14×g",
+      "Địa danh_2": "Huyện Quỳnh Lưu",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Con Cuông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Quỳ Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,11×g"
+    },
+    {
+      "Địa danh": "Huyện Diễn Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,35×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,14×g",
+      "Địa danh_2": "Huyện Tân Kỳ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
+    },
+    {
+      "Địa danh": "Huyện Đô Lương",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Thanh Chương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Hưng Nguyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Tương Dương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Kỳ Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Yên Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Nghi Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "42. Ninh Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Ninh Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Kim Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Thị xã Tam Điệp",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Nho Quan",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Huyện Gia Viễn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,11×g",
+      "Địa danh_2": "Huyện Yên Khánh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Huyện Hoa Lư",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Yên Mô",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "43. Ninh Thuận",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Phan Rang- Tháp Chàm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Ninh Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Bác ái",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thuận Bắc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Ninh Hải",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thuận Nam",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Ninh Phước",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "44. Phú Thọ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Việt Trì",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Tam Nông",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Thị xã Phú Thọ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "Huyện Tân Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Khê",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Thanh Ba",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Đoan Hùng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Thanh Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,26×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Hạ Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Thanh Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,29×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,13×g"
+    },
+    {
+      "Địa danh": "Huyện Lâm Thao",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,21×g",
+      "Địa danh_2": "Huyện Yên Lập",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,28×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Phù Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "45. Phú Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tuy Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Sông Hinh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Sông Cầu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,18×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Sơn Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tây Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đồng Xuân",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,20×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Tuy An",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,18×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Phú Hòa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "46. Quảng Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Đồng Hới",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Minh Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Thị xã Ba Đồn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Quảng Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bố Trạch",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Quảng Trạch",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,11×g"
+    },
+    {
+      "Địa danh": "Huyện Lệ Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tuyên Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "47. Quảng Nam",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tam Kỳ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Nam Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thành phố Hội An",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Nông Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Điện Bàn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Núi Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Trà My",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Phú Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Duy Xuyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Phước Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Đại Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Quế Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tây Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hiệp Đức",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Thăng Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Nam Trà My",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Tiên Phước",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "48. Quảng Ngãi",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Quảng Ngãi",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Nghĩa Hành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Ba Tơ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,16×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Sơn Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Sơn Tây",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Phổ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,18×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Sơn Tịnh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Lý Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,07×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tây Trà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Minh Long",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Trà Bồng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Mộ Đức",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tư Nghĩa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "49. Quảng Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hạ Long",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Thành phố Móng Cái",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Thành phố Cẩm Phả",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,13×g",
+      "Địa danh_2": "Thành phố Uông Bí",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Thị xã Quảng Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Đông Triều",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Ba Chẽ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Hải Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Liêu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tiên Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,20×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Cô Tô",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Vân Đồn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Đầm Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "50. Quảng Trị",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Đông Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Gio Linh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Quảng Trị",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Hướng Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Cam Lộ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Hải Lăng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Cồn Cỏ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Triệu Phong",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đa Krông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Vĩnh Linh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "51. Sóc Trăng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Sóc Trăng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Long Phú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Vĩnh Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,06×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Mỹ Tú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Ngã Năm",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Mỹ Xuyên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Thạnh Trị",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cù Lao Dung",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Trần Đề",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Kế Sách",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "52. Sơn La",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Sơn La",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,68×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,26×g",
+      "Địa danh_2": "Huyện Quỳnh Nhai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,26×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Sông Mã",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Huyện Mai Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,68×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,25×g",
+      "Địa danh_2": "Huyện Sốp Cộp",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,40×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Huyện Mộc Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,83×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,35×g",
+      "Địa danh_2": "Huyện Thuận Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,83×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,32×g"
+    },
+    {
+      "Địa danh": "Huyện Mường La",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Vân Hồ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,31×g"
+    },
+    {
+      "Địa danh": "Huyện Phù Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,13×g",
+      "Địa danh_2": "Huyện Yên Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,28×g"
+    },
+    {
+      "Địa danh": "53. Tây Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tây Ninh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Hòa Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bến Cầu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Huyện Tân Biên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tân Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Dương Minh Châu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Trảng Bàng",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,12×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Gò Dầu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "54. Thái Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Thái Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Quỳnh Phụ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,21×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Hưng",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,27×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Thái Thụy",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Hưng Hà",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Tiền Hải",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,13×g"
+    },
+    {
+      "Địa danh": "Huyện Kiến Xương",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,14×g",
+      "Địa danh_2": "Huyện Vũ Thư",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "55. Thái Nguyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Thái Nguyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,11×g",
+      "Địa danh_2": "Huyện Đồng Hỷ",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Thành phố Phổ Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,26×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,13×g",
+      "Địa danh_2": "Huyện Phú Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Thị xã Sông Công",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,26×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Phú Lương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,15×g"
+    },
+    {
+      "Địa danh": "Huyện Đại Từ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,45×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Võ Nhai",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Định Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "56. Thanh Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Thanh Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Hậu Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,30×g"
+    },
+    {
+      "Địa danh": "Thành phố Sầm Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,17×g",
+      "Địa danh_2": "Huyện Hoằng Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,32×g"
+    },
+    {
+      "Địa danh": "Thị xã Bỉm Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,68×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,28×g",
+      "Địa danh_2": "Huyện Lang Chánh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Thị xã Nghi Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Mường Lát",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Bá Thước",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,68×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,25×g",
+      "Địa danh_2": "Huyện Nga Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,60×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,25×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,30×g",
+      "Địa danh_2": "Huyện Ngọc Lặc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Như Thanh",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Hà Trung",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,83×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,33×g",
+      "Địa danh_2": "Huyện Như Xuân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,16×g"
+    },
+    {
+      "Địa danh": "Huyện Nông Cống",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,39×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,18×g",
+      "Địa danh_2": "Huyện Triệu Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Huyện Quan Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,43×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "Huyện Thường Xuân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,19×g"
+    },
+    {
+      "Địa danh": "Huyện Quan Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,35×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Thọ Xuân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Huyện Quảng Xương",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "Huyện Vĩnh Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,83×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,32×g"
+    },
+    {
+      "Địa danh": "Huyện Thạch Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,75×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,30×g",
+      "Địa danh_2": "Huyện Yên Định",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,68×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,27×g"
+    },
+    {
+      "Địa danh": "Huyện Thiệu Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,22×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "57. Thừa Thiên Huế",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Huế",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Phong Điền",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Thị xã Hương Thủy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Phú Lộc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Hương Trà",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Phú Vang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện A Lưới",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Quảng Điền",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Nam Đông",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "58. Tiền Giang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Mỹ Tho",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Chợ Gạo",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã Cai Lậy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Gò Công Tây",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Gò Công",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Gò Công Đông",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Cái Bè",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tân Phước",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Cai Lậy",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tân Phú Đông",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "59. Trà Vinh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Trà Vinh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Cầu Ngang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Thị xã, huyện Duyên Hải",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Châu Thành",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Càng Long",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Trà Cú",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Cầu Kè",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Tiểu Cần",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "60. Tuyên Quang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tuyên Quang",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,19×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,09×g",
+      "Địa danh_2": "Huyện Na Hang",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,14×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Chiêm Hóa",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Sơn Dương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,09×g"
+    },
+    {
+      "Địa danh": "Huyện Hàm Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,23×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,08×g",
+      "Địa danh_2": "Huyện Yên Sơn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,27×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Lâm Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,12×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "61. Vĩnh Long",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vĩnh Long",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Tam Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Bình Minh",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,06×g",
+      "Địa danh_2": "Huyện Trà Ôn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,13×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Long Hồ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Vũng Liêm",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,03×g"
+    },
+    {
+      "Địa danh": "Huyện Mang Thít",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,08×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,03×g",
+      "Địa danh_2": "Huyện Bình Tân",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,15×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,06×g"
+    },
+    {
+      "Địa danh": "62. Vĩnh Phúc",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vĩnh Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,15×g",
+      "Địa danh_2": "Huyện Tam Dương",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,29×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,13×g"
+    },
+    {
+      "Địa danh": "Thành phố Phúc Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,25×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Tam Đảo",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,13×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Xuyên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,27×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,12×g",
+      "Địa danh_2": "Huyện Vĩnh Tường",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,21×g"
+    },
+    {
+      "Địa danh": "Huyện Lập Thạch",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,36×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Yên Lạc",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,17×g"
+    },
+    {
+      "Địa danh": "Huyện Sông Lô",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,38×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,19×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "63. Yên Bái",
+      "Phổ gia tốc chu kỳ ngắn Ss": "",
+      "Phổ gia tốc chu kỳ dài S1": "",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Yên Bái",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,20×g",
+      "Địa danh_2": "Huyện Trấn Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Thị xã Nghĩa Lộ",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,29×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,13×g",
+      "Địa danh_2": "Huyện Văn Chấn",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Lục Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,37×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,16×g",
+      "Địa danh_2": "Huyện Văn Yên",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Mù Cang Chải",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,27×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,11×g",
+      "Địa danh_2": "Huyện Yên Bình",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "0,53×g",
+      "Phổ gia tốc chu kỳ dài S1_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Huyện Trạm Tấu",
+      "Phổ gia tốc chu kỳ ngắn Ss": "0,30×g",
+      "Phổ gia tốc chu kỳ dài S1": "0,13×g",
+      "Địa danh_2": "",
+      "Phổ gia tốc chu kỳ ngắn Ss_2": "",
+      "Phổ gia tốc chu kỳ dài S1_2": ""
     }
   ],
   "footnotes": []

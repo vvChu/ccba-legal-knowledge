@@ -85,7 +85,7 @@ Cửa hàng xăng dầu trên mặt nước là cửa hàng xăng dầu xây c�
 2. Dịch vụ tiện ích là các dịch vụ phục vụ cho hoạt động của người và phương tiện tham gia giao thông như: rửa xe, sửa chữa, bảo dưỡng xe, bãi đỗ xe, dịch vụ dừng nghỉ, cửa hàng bách hóa, máy rút tiền tự động, trạm nạp, thay thế pin cho các phương tiện chạy bằng điện.
 
 
-<a id="muc-3"></a>
+<a id="muc-3-dup2"></a>
 ## 3  KHU BÁN HÀNG
 
 Là nơi bố trí cột bơm xăng dầu và các gian bán hàng (dầu mỡ nhờn, khí dầu mỏ hóa lỏng đóng trong chai...).
@@ -195,7 +195,7 @@ Cửa hàng xăng dầu được phân cấp theo tổng dung tích chứa xăng
 5. Tuân thủ các yêu cầu về phòng cháy, chữa cháy theo quy định cùa pháp luật về phòng cháy, chữa cháy.
 
 
-<a id="muc-6"></a>
+<a id="muc-6-dup2"></a>
 ## 6  QUY ĐỊNH ĐỐI VỚI VỚI CỬA HÀNG XĂNG DẦU TRÊN MẶT ĐẤT
 
 Ngoài các yêu cầu từ Khoản 1 đến Khoản 5 Điều này, cửa hàng xăng dầu trên mặt đất phải đáp ứng các yêu cầu sau:
@@ -230,7 +230,7 @@ d) Cửa hàng xăng dầu tiếp giáp với công trình xây dựng khác ph�
 đ) Khu vực đặt cột bơm xăng dầu nếu có mái che bán hàng, chiều cao của mái che không nhỏ hơn 4,75 m.
 
 
-<a id="muc-7"></a>
+<a id="muc-7-dup2"></a>
 ## 7  QUY ĐỊNH ĐỐI VỚI CỬA HÀNG XĂNG DẦU TRÊN MẶT NƯỚC
 
 Ngoài các yêu cầu từ Khoản 1 đến Khoản 5 Điều này, cửa hàng xăng dầu trên mặt nước phải đáp ứng các yêu cầu sau:
@@ -355,8 +355,8 @@ b) Đảm bảo các phương tiện có thể dừng đỗ dễ dàng dọc the
 
 | Hạng mục xây dựng | Hạng mục xây dựng | Hạng mục xây dựng | Khoảng cách an toàn tối thiểu (m) — Cửa hàng cấp 1 | Khoảng cách an toàn tối thiểu (m) — Cửa hàng cấp 2 | Khoảng cách an toàn tối thiểu (m) — Cửa hàng cấp 3 |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| 1. Bến đò, bến phà, cảng, cầu, khu nuôi trồng thủy sản, chợ | 1. Bến đò, bến phà, cảng, cầu, khu nuôi trồng thủy sản, chợ | 1. Bến đò, bến phà, cảng, cầu, khu nuôi trồng thủy sản, chợ | 100 | 100 | 70 |
-| 2. Nơi sản xuất có phát hỏa hoặc tia lửa | 2. Nơi sản xuất có phát hỏa hoặc tia lửa | 2. Nơi sản xuất có phát hỏa hoặc tia lửa | 50 | 50 | 30 |
+| **1. Bến đò, bến phà, cảng, cầu, khu nuôi trồng thủy sản, chợ** |  |  | 100 | 100 | 70 |
+| **2. Nơi sản xuất có phát hỏa hoặc tia lửa** |  |  | 50 | 50 | 30 |
 | Công trình dân dụng và các công trình xây dựng khác | Bậc chịu lửa | I, II | 15 | 12 | 5 |
 | Công trình dân dụng và các công trình xây dựng khác | Bậc chịu lửa | III | 20 | 15 | 10 |
 | Công trình dân dụng và các công trình xây dựng khác | Bậc chịu lửa | IV, V | 25 | 20 | 12 |
@@ -368,8 +368,7 @@ b) Đảm bảo các phương tiện có thể dừng đỗ dễ dàng dọc the
 1. Đường ống công nghệ trong cửa hàng xăng dầu phải được chế tạo từ vật liệu chịu xăng dầu và không cháy. Đường kính trong của ống ít nhất phải bằng 32mm. Đối với đường ống thép phải có biện pháp bảo vệ chống ăn mòn. Đối với đường ống bằng vật liệu không dẫn điện phải tính đến biện pháp triệt tiêu tĩnh điện trong quá trình xuất, nhập xăng dầu.
 
 
-<a id="muc-2"></a>
-## 2  CÁC MỐI LIÊN KẾT TRÊN ĐƯỜNG ỐNG CÔNG NGHỆ PHẢI ĐẢM BẢO KÍN, BỀN CƠ HỌC VÀ HÓA HỌC
+**2.** CÁC MỐI LIÊN KẾT TRÊN ĐƯỜNG ỐNG CÔNG NGHỆ PHẢI ĐẢM BẢO KÍN, BỀN CƠ HỌC VÀ HÓA HỌC
 
 3. Các đường ống công nghệ đi song song với nhau phải đặt cách nhau ít nhất bằng một lần đường kính ống lớn hơn. Đối với ống có kiên kết bằng mặt bích đặt song song, khoảng cách giữa các ống ít nhất bằng đường kính mặt bích cộng thêm 3 cm. Đối với ống có liên kết bằng mặt bích đặt so le, khoảng cách giữa mép ngoài của mặt bích đến mép ngoài của ống gần nhất tối thiểu 3 cm.
 
@@ -486,8 +485,7 @@ d) Đối với các đường dây cáp sử dụng cho thiết bị tự độ
 3. Căn cứ vào tính chất nguy hiểm cháy của các chất, vật liệu trong từng hạng mục của cửa hàng xăng dầu để trang bị, bố trí phương tiện chữa cháy phù hợp.
 
 
-<a id="muc-4"></a>
-## 4  SỐ LƯỢNG PHƯƠNG TIỆN, DỤNG CỤ CHỮA CHÁY BAN ĐẦU ĐƯỢC QUY ĐỊNH TRONG BẢNG 6
+**4.** SỐ LƯỢNG PHƯƠNG TIỆN, DỤNG CỤ CHỮA CHÁY BAN ĐẦU ĐƯỢC QUY ĐỊNH TRONG BẢNG 6
 
 
 <a id="bang-bang-06"></a>
@@ -511,8 +509,7 @@ b) Số lượng bình chữa cháy trong ngoặc đơn () là số lượng bì
 c) Tại cửa hàng phải bố trí phương tiện chứa nước phù hợp để thấm ướt chăn sợi kịp thời khi xảy ra sự cố cháy.
 
 
-<a id="muc-5"></a>
-## 5  BỐ TRÍ PHƯƠNG TIỆN DỤNG CỤ CHỮA CHÁY PHẢI ĐẢM BẢO:
+**5.** BỐ TRÍ PHƯƠNG TIỆN DỤNG CỤ CHỮA CHÁY PHẢI ĐẢM BẢO:
 
 a) Dễ thấy.
 
@@ -523,8 +520,7 @@ c) Không cản trở lối thoát nạn, lối đi và các hoạt động khá
 d) Tránh mưa, nắng và sự phá hủy môi trường.
 
 
-<a id="muc-6"></a>
-## 6  CHỈ ĐƯỢC PHÉP BỐ TRÍ CÁC PHƯƠNG TIỆN, DỤNG CỤ CHỮA CHÁY ĐẢM BẢO QUY ĐỊNH VỀ CHẤT LƯỢNG
+**6.** CHỈ ĐƯỢC PHÉP BỐ TRÍ CÁC PHƯƠNG TIỆN, DỤNG CỤ CHỮA CHÁY ĐẢM BẢO QUY ĐỊNH VỀ CHẤT LƯỢNG
 
 7. Các bình chữa cháy được treo trên tường, cột hoặc đặt trên nền, sàn nhà...Trường hợp các bình chữa cháy được treo trên tường, cột thì khoảng cách từ mặt nền, sàn đến tay cầm của bình không lớn hơn 1,25 m. Trường hợp đặt trên nền và sàn nhà, các bình chữa cháy phải được để nơi khô ráo, nếu có giá đỡ, chiều cao của giá đỡ không lớn hơn 2/3 chiều cao của bình. Trường hợp đề bình chữa cháy gần cửa ra vào thì bình phải được treo hoặc đặt cách mép cửa 1 m.
 
@@ -561,8 +557,7 @@ c) Khi bơm rót nhiên liệu phải có công cụ để hứng xăng dầu th
 3. Các thiết bị sử dụng trong hệ thống thu hồi hơi phải làm bằng vật liệu chịu xăng dầu và không cháy.
 
 
-<a id="muc-4"></a>
-## 4  YÊU CẦU CHUNG ĐỐI VỚI HỆ THỐNG THU HỒI HƠI:
+**4.** YÊU CẦU CHUNG ĐỐI VỚI HỆ THỐNG THU HỒI HƠI:
 
 a) Hệ thống van thở của các bể chứa phải đáp ứng các quy định tại Quy chuẩn này.
 
@@ -591,20 +586,17 @@ QUY ĐỊNH QUẢN LÝ
 1. Phải đảm bảo cửa hàng xăng dầu phù hợp với các quy định trong Quy chuẩn kỹ thuật này và báo cáo Sở Công Thương nơi có cửa hàng xăng dầu.
 
 
-<a id="muc-2"></a>
-## 2  CHỊU SỰ KIỂM TRA, GIÁM SÁT CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC CÓ THẨM QUYỀN THEO QUY ĐỊNH
+**2.** CHỊU SỰ KIỂM TRA, GIÁM SÁT CỦA CƠ QUAN QUẢN LÝ NHÀ NƯỚC CÓ THẨM QUYỀN THEO QUY ĐỊNH
 
 Điều 18. Tổ chức thực hiện
 
 1. Trường hợp các văn bản viện dẫn trong Quy chuẩn này có sửa đổi, bổ sung hoặc thay thế thì áp dụng theo quy định của văn bản mới.
 
 
-<a id="muc-2"></a>
-## 2  QUY CHUẨN NÀY CÓ HIỆU LỰC THI HÀNH KỂ TỪ NGÀY 01 THÁNG 01 NĂM 2021
+**2.** QUY CHUẨN NÀY CÓ HIỆU LỰC THI HÀNH KỂ TỪ NGÀY 01 THÁNG 01 NĂM 2021
 
 
-<a id="muc-3"></a>
-## 3  QUY CHUẨN NÀY THAY THẾ CHO CÁC QUY CHUẨN KỸ THUẬT QUỐC GIA:
+**3.** QUY CHUẨN NÀY THAY THẾ CHO CÁC QUY CHUẨN KỸ THUẬT QUỐC GIA:
 
 a) QCVN 01:2013/BCT Quy chuẩn kỹ thuật quốc gia về yêu cầu thiết kế cửa hàng xăng dầu;
 
@@ -629,4 +621,4 @@ Toàn bộ 2 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
 - **Tra cứu 6 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

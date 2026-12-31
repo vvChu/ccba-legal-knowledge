@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_p07_09",
   "table_number": "9",
-  "table_title": "Bảng 9 - Yêu cầu độ rọi đường hầm dành cho người đi bộ và xe đạp",
+  "part_id": "p07",
+  "title": "Bảng 9 - Yêu cầu độ rọi đường hầm dành cho người đi bộ và xe đạp",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 6,
   "headers": [
     "Ban ngày — $E_{n,tb}$, lx",
     "Ban ngày — $E_{n,min}$, lx",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ban ngày — $E_{n,tb}$, lx": "100",
       "Ban ngày — $E_{n,min}$, lx": "50",
       "Ban ngày — $E_{bt}$, lx": "25",
@@ -22,6 +27,5 @@
       "Ban đêm — $E_{bt}$, lx": "10"
     }
   ],
-  "footnotes": [],
-  "part_id": "p07"
+  "footnotes": []
 }

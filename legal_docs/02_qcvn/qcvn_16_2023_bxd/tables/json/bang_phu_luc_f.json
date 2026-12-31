@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_f",
   "table_number": "PLF",
-  "table_title": "Bảng Phụ lục F",
+  "part_id": null,
+  "title": "Bảng Phụ lục F",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 6,
   "headers": [
     "TT",
     "Chỉ tiêu kỹ thuật",
@@ -13,16 +19,14 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "TT": "1",
       "Chỉ tiêu kỹ thuật": "Cường độ nén và uốn",
       "Mức yêu cầu — Gạch đặc": "Bảng F",
       "Mức yêu cầu — Gạch rỗng": "Bảng F",
-      "Phương pháp thử": "TCVN 6355-2:2009\nTCVN 6355-3:2009",
+      "Phương pháp thử": "TCVN 6355-2:2009<br>TCVN 6355-3:2009",
       "Quy cách mẫu": "Lấy 15 viên bất kỳ từ mỗi lô"
     },
     {
-      "_row_id": 2,
       "TT": "2",
       "Chỉ tiêu kỹ thuật": "Độ hút nước, %, không lớn hơn",
       "Mức yêu cầu — Gạch đặc": "16",

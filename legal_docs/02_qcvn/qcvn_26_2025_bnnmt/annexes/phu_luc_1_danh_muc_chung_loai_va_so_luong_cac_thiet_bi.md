@@ -107,11 +107,11 @@ QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ ĐỘ RUNG
 National Technical Regulation on Vibration
 
 
-<a id="phu-luc-1-muc-1"></a>
+<a id="phu-luc-1-muc-1-dup2"></a>
 ## 1  QUY ĐỊNH CHUNG
 
 
-<a id="muc-1-1"></a>
+<a id="phu-luc-1-muc-1-1"></a>
 ### 1.1  Phạm vi điều chỉnh
 
 Quy chuẩn này quy định giới hạn tối đa cho phép mức gia tốc rung (mức rung) tại các khu vực bị ảnh hưởng có con người sinh sống, hoạt động và làm việc nhằm ngăn chặn các ảnh hưởng có thể xảy ra của rung động tới sức khỏe, sự tiện nghi, mức độ cảm nhận của con người.
@@ -121,41 +121,41 @@ Quy chuẩn này quy định mức rung phát sinh từ các cơ sở sản xu�
 Quy chuẩn này không áp dụng để đánh giá mức rung trong môi trường lao động, làm việc; bên trong khuôn viên của các cơ sở sản xuất, xây dựng, thương mại, dịch vụ bị tác động bởi độ rung do chính các cơ sở tự gây ra.
 
 
-<a id="muc-1-2"></a>
+<a id="phu-luc-1-muc-1-2"></a>
 ### 1.2  Đối tượng áp dụng
 
 Quy chuẩn này áp dụng đối với cơ quan quản lý nhà nước về môi trường và các tổ chức, cá nhân liên quan tới việc phát sinh rung động trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam.
 
 
-<a id="muc-1-3"></a>
+<a id="phu-luc-1-muc-1-3"></a>
 ### 1.3  Giải thích thuật ngữ
 
 
-<a id="muc-1-3-1"></a>
+<a id="phu-luc-1-muc-1-3-1"></a>
 ### 1.3.1  Độ rung trong quy chuẩn này là việc rung lắc mạnh phát sinh từ các thiết bị, máy móc, công cụ, dụng cụ và các nguồn khác tới khu vực bị ảnh hưởng gây cảm giác khó chịu cho con người.
 
 
-<a id="muc-1-3-2"></a>
+<a id="phu-luc-1-muc-1-3-2"></a>
 ### 1.3.2  Khu vực bị ảnh hưởng là khu vực thực hiện việc đo đạc, quan trắc và kiểm soát độ rung.
 
 
-<a id="muc-1-3-3"></a>
+<a id="phu-luc-1-muc-1-3-3"></a>
 ### 1.3.3  Cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh có khả năng gây rung động bao gồm:
 
 
-<a id="muc-1-3-3-1"></a>
+<a id="phu-luc-1-muc-1-3-3-1"></a>
 ### 1.3.3.1  Các cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh có sử dụng thiết bị, máy móc, công cụ, dụng cụ tạo rung theo công suất, chủng loại và số lượng quy định tại Phụ lục kèm theo Quy chuẩn này.
 
 
-<a id="muc-1-3-3-2"></a>
+<a id="phu-luc-1-muc-1-3-3-2"></a>
 ### 1.3.3.2  Cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh khác không sử dụng thiết bị, máy móc, công cụ, dụng cụ phát ra rung động theo công suất, chủng loại và số lượng quy định tại Phụ lục kèm theo Quy chuẩn này.
 
 
-<a id="muc-1-3-4"></a>
+<a id="phu-luc-1-muc-1-3-4"></a>
 ### 1.3.4  Mức rung nền là mức rung đo được tại vị trí đo của khu vực bị ảnh hưởng khi không có độ rung phát sinh từ nguồn gây rung cần đo.
 
 
-<a id="muc-1-3-5"></a>
+<a id="phu-luc-1-muc-1-3-5"></a>
 ### 1.3.5  Phân loại độ rung
 
 &nbsp;&nbsp;\- Rung liên tục (Continuous vibration) là rung được phát ra liên tục từ một nguồn xác định trong một khoảng thời gian mà không bị ngắt quãng;
@@ -165,15 +165,15 @@ Quy chuẩn này áp dụng đối với cơ quan quản lý nhà nước về m
 &nbsp;&nbsp;\- Rung ngắt quãng (Intermittent vibration) là rung phát ra liên tục từ một nguồn rung xác định nhưng bị ngắt quãng trong một khoảng thời gian và mỗi lần xuất hiện độ rung kéo dài tối thiểu 2 giây. Rung ngắt quãng có thể là tập hợp của nhiều rung xung.
 
 
-<a id="muc-1-3-6"></a>
+<a id="phu-luc-1-muc-1-3-6"></a>
 ### 1.3.6  Khoảng thời gian đo là khoảng thời gian mà phép đo được thực hiện liên tục và được sử dụng làm khoảng thời gian phát ra độ rung.
 
 
-<a id="muc-1-3-7"></a>
+<a id="phu-luc-1-muc-1-3-7"></a>
 ### 1.3.7  Gia tốc rung A: là đạo hàm theo thời gian của vận tốc rung
 
 
-<a id="muc-1-3-8"></a>
+<a id="phu-luc-1-muc-1-3-8"></a>
 ### 1.3.8  Giá trị hiệu dụng của gia tốc rung r.m.s: là giá trị gia tốc trung bình bình phương được đo trực tiếp trên thiết bị đo rung hoặc xác định theo công thức sau:
 
 
@@ -186,11 +186,11 @@ a(t): gia tốc rung (m/s2)
 T: khoảng thời gian đo (s)
 
 
-<a id="muc-1-3-9"></a>
+<a id="phu-luc-1-muc-1-3-9"></a>
 ### 1.3.9  Giá trị đỉnh tương đương (EQ peak): là giá trị trung bình của các giá trị cực đại của gia tốc rung trong một khoảng thời gian.
 
 
-<a id="muc-1-3-10"></a>
+<a id="phu-luc-1-muc-1-3-10"></a>
 ### 1.3.10  Mức gia tốc rung ($VL_{A}$): đơn vị tính bằng dB, được tính theo công thức sau:
 
 
@@ -208,11 +208,11 @@ $a_{n}$: là hệ số theo dải tần số n(Hz) lấy theo hướng dẫn t�
 $A_{0}$ = 10$^{-5}$ m/$s^{2}$.
 
 
-<a id="muc-1-3-11"></a>
+<a id="phu-luc-1-muc-1-3-11"></a>
 ### 1.3.11  Mức gia tốc rung hiệu chỉnh ($VL_{w}$): là mức gia tốc rung sau khi đã hiệu chỉnh các nhân tố ảnh hưởng theo từng dải tần số.
 
 
-<a id="muc-1-3-12"></a>
+<a id="phu-luc-1-muc-1-3-12"></a>
 ### 1.3.12  Mức gia tốc rung tương đương tích phân ($VL_{eq}$): là giá trị trung bình của mức gia tốc rung hiệu chỉnh trong một khoảng thời gian nhất định. Mức gia tốc rung tương đương được đo trực tiếp trên máy đo tích phân hoặc được xác định theo công thức:
 
 
@@ -225,25 +225,25 @@ Trong đó:
 &nbsp;&nbsp;&nbsp;&nbsp;\- T: Khoảng thời gian đo.
 
 
-<a id="muc-1-3-13"></a>
+<a id="phu-luc-1-muc-1-3-13"></a>
 ### 1.3.13  Mức gia tốc rung vượt 90 phần trăm (VL90) là mức gia tốc rung mà tại đó giá trị quan trắc vượt quá chiếm 90% khoảng thời gian đo.
 
 
-<a id="muc-1-3-14"></a>
+<a id="phu-luc-1-muc-1-3-14"></a>
 ### 1.3.14  Mức gia tốc rung tương đương tích phân lớn nhất (VLmax) là giá trị lớn nhất của mức rung tương đương trong một khoảng thời gian xác định.
 
 
-<a id="phu-luc-1-muc-2"></a>
+<a id="phu-luc-1-muc-2-dup2"></a>
 ## 2  QUY ĐỊNH KỸ THUẬT
 
 
-<a id="muc-2-1"></a>
+<a id="phu-luc-1-muc-2-1"></a>
 ### 2.1  Phân loại khu vực bị ảnh hưởng
 
 Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này được thực hiện như sau:
 
 
-<a id="muc-2-1-1"></a>
+<a id="phu-luc-1-muc-2-1-1"></a>
 ### 2.1.1  Khu vực A bao gồm các cơ sở, công trình sau đây:
 
 &nbsp;&nbsp;\- Các cơ sở giáo dục theo quy định của Luật Giáo dục và cơ sở giáo dục nghề nghiệp theo quy định của Luật Giáo dục nghề nghiệp;
@@ -257,7 +257,7 @@ Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này đ
 &nbsp;&nbsp;\- Nhà làm việc của các cơ quan của Đảng, Quốc hội, Chính phủ, Chủ tịch nước, nhà làm việc của các Bộ, ngành, Ủy ban nhân dân và cơ quan chuyên môn trực thuộc các cấp; trụ sở tổ chức chính trị, tổ chức chính trị - xã hội, trụ sở làm việc của các tổ chức xã hội - nghề nghiệp và trụ sở, văn phòng làm việc của các tổ chức, cá nhân.
 
 
-<a id="muc-2-1-2"></a>
+<a id="phu-luc-1-muc-2-1-2"></a>
 ### 2.1.2  Khu vực B bao gồm các công trình sau đây:
 
 &nbsp;&nbsp;\- Nhà ở: nhà chung cư và các loại nhà ở tập thể khác; nhà ở riêng lẻ;
@@ -265,7 +265,7 @@ Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này đ
 &nbsp;&nbsp;\- Khách sạn, nhà khách, nhà nghỉ và các cơ sở dịch vụ lưu trú khác.
 
 
-<a id="muc-2-1-3"></a>
+<a id="phu-luc-1-muc-2-1-3"></a>
 ### 2.1.3  Khu vực C bao gồm các công trình sau đây:
 
 &nbsp;&nbsp;\- Công trình thể thao ngoài trời và trong nhà;
@@ -279,7 +279,7 @@ Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này đ
 &nbsp;&nbsp;\- Trung tâm thương mại, siêu thị, chợ, cửa hàng, nhà hàng ăn uống, giải khát và các công trình tương tự khác.
 
 
-<a id="muc-2-1-4"></a>
+<a id="phu-luc-1-muc-2-1-4"></a>
 ### 2.1.4  Khu vực D bao gồm các công trình sau đây:
 
 &nbsp;&nbsp;\- Nhà ga (hàng không, đường thủy, đường sắt); bến xe ô tô, bãi đỗ xe;
@@ -291,7 +291,7 @@ Việc phân loại các khu vực bị ảnh hưởng trong Quy chuẩn này đ
 &nbsp;&nbsp;\- Các công trình khác.
 
 
-<a id="muc-2-2"></a>
+<a id="phu-luc-1-muc-2-2"></a>
 ### 2.2  Giá trị tối đa cho phép đối với mức rung phát sinh từ cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh quy định tại mục 1.3.3.1 được đo tại khu vực bị ảnh hưởng
 
 Giá trị tối đa cho phép đối với mức rung phát sinh từ các cơ sở sản xuất, kinh doanh, dịch vụ và hoạt động dân sinh quy định tại mục 1.3.3.1 được đo tại khu vực bị ảnh hưởng quy định tại Bảng 1.
@@ -324,7 +324,7 @@ Cho phép điều chỉnh ngưỡng giá trị tối đa cho phép đối với 
 | Một trong các trường hợp sau:<br>> 4 giờ vào ban ngày<br>> 1,5 giờ vào buổi đêm | Áp dụng quy định tại Bảng 1 |
 
 
-<a id="muc-2-3"></a>
+<a id="phu-luc-1-muc-2-3"></a>
 ### 2.3  Giá trị tối đa cho phép đối với mức rung phát sinh từ các nguồn khác
 
 Giá trị tối đa cho phép đối với mức rung từ các nguồn khác được quy định tại Bảng 3.
@@ -355,7 +355,7 @@ Trong trường hợp độ rung phát sinh vào ban ngày đối với công tr
 | > 4 giờ vào ban ngày | Áp dụng quy định tại Bảng 3 |
 
 
-<a id="muc-2-4"></a>
+<a id="phu-luc-1-muc-2-4"></a>
 ### 2.4  Giá trị tối đa cho phép đối với mức rung phát sinh từ phương tiện giao thông
 
 Giá trị tối đa cho phép đối với mức rung phát sinh từ phương tiện giao thông được quy định tại Bảng 5.
@@ -372,7 +372,7 @@ Giá trị tối đa cho phép đối với mức rung phát sinh từ phương 
 | Khu vực B, C, D | 70 | 65 |
 
 
-<a id="muc-2-5"></a>
+<a id="phu-luc-1-muc-2-5"></a>
 ### 2.5  Giá trị hiệu chỉnh theo mức rung nền
 
 Tiến hành đo mức rung nền liên tục tại khu vực bị ảnh hưởng trong thời gian tối thiểu 5 phút và lấy kết quả $VL_{eq}$ làm mức rung nền.
@@ -390,11 +390,11 @@ Tiến hành đo mức rung nền liên tục tại khu vực bị ảnh hưởn
 | Giá trị hiệu chỉnh kết quả đo mức rung (dB) | -3 | -2 | -1 |
 
 
-<a id="phu-luc-1-muc-3"></a>
+<a id="phu-luc-1-muc-3-dup2"></a>
 ## 3  PHƯƠNG PHÁP XÁC ĐỊNH
 
 
-<a id="muc-3-1"></a>
+<a id="phu-luc-1-muc-3-1"></a>
 ### 3.1  Vị trí đo mức rung
 
 &nbsp;&nbsp;\- Vị trí đo mức rung là các vị trí nằm bên trong ranh giới của khu vực bị ảnh hưởng;
@@ -404,7 +404,7 @@ Tiến hành đo mức rung nền liên tục tại khu vực bị ảnh hưởn
 &nbsp;&nbsp;\- Vị trí đo phải có tính đại diện chung, cho các kết quả đo chính xác và phản ánh đúng tình trạng độ rung phát ra.
 
 
-<a id="muc-3-2"></a>
+<a id="phu-luc-1-muc-3-2"></a>
 ### 3.2  Thiết bị đo mức rung
 
 &nbsp;&nbsp;\- Thiết bị đo phải đáp ứng các đặc tính kỹ thuật cho việc thực hiện đo mức rung; dải tần số đo của thiết bị đảm bảo đo đạc được các mức rung phát sinh từ hoạt động của các cơ sở sản xuất, kinh doanh, dịch vụ, các hoạt động gây rung trong sinh hoạt thông thường và mức rung từ các phương tiện giao thông;
@@ -412,7 +412,7 @@ Tiến hành đo mức rung nền liên tục tại khu vực bị ảnh hưởn
 &nbsp;&nbsp;\- Thiết bị đo rung phải hiển thị được gia tốc rung A, mức gia tốc rung tương đương tích phân ($VL_{eq}$), mức gia tốc rung vượt 90% ($VL_{90}$), mức gia tốc rung tương đương tích phân lớn nhất ($VL_{max}$).
 
 
-<a id="muc-3-3"></a>
+<a id="phu-luc-1-muc-3-3"></a>
 ### 3.3  Điều kiện đo mức rung
 
 &nbsp;&nbsp;\- Khi đo đạc phải tránh các tác động của các nguồn rung động khác ngoài đối tượng gây rung cần đo như từ trường, gió mạnh, động đất hoặc các nguồn khác;
@@ -420,7 +420,7 @@ Tiến hành đo mức rung nền liên tục tại khu vực bị ảnh hưởn
 &nbsp;&nbsp;\- Bề mặt đo rung phải đảm bảo chắc chắn như bê tông, nền đất, nhựa đường hoặc các bề mặt tương tự khác;
 
 
-<a id="muc-3-4"></a>
+<a id="phu-luc-1-muc-3-4"></a>
 ### 3.4  Thời gian đo mức rung
 
 &nbsp;&nbsp;\- Thời gian đo cần phải đủ để đảm bảo tính chính xác thống kê và đảm bảo rằng rung động đo được là điển hình cho đối tượng bị ảnh hưởng được đánh giá. Khoảng thời gian đo mức rung cần phải được ghi trong báo cáo.
@@ -430,7 +430,7 @@ Tiến hành đo mức rung nền liên tục tại khu vực bị ảnh hưởn
 &nbsp;&nbsp;\- Đối với rung xung, thời gian đo mức rung phải được thực hiện tối thiểu 15 phút. Trường hợp đo 15 phút chưa có đủ 10 giá trị đo thì phải tiếp tục đo để có tối thiểu 10 giá trị.
 
 
-<a id="muc-3-5"></a>
+<a id="phu-luc-1-muc-3-5"></a>
 ### 3.5  Phương pháp đo mức rung
 
 Rung động phải được đo đồng thời theo cả 3 phương vuông góc, xác định phương đo có mức rung lớn nhất và sử dụng giá trị thu được theo phương này để đánh giá. Phương pháp đo mức rung, chấn động thực hiện theo các tiêu chuẩn:
@@ -442,17 +442,17 @@ Rung động phải được đo đồng thời theo cả 3 phương vuông góc
 &nbsp;&nbsp;\- TCVN 6964-2:2008 - Rung động cơ học và chấn động - Đánh giá sự tiếp xúc của con người với rung động toàn thân. Phần 2: Rung động trong công trình xây dựng (từ 1 Hz đến 80 Hz).
 
 
-<a id="muc-3-6"></a>
+<a id="phu-luc-1-muc-3-6"></a>
 ### 3.6  Kết quả đo và đánh giá sự phù hợp
 
 
-<a id="muc-3-6-1"></a>
+<a id="phu-luc-1-muc-3-6-1"></a>
 ### 3.6.1  Đối với rung liên tục
 
 Sử dụng kết quả đo là mức gia tốc rung tương đương tích phân VLeq trong khoảng thời gian đo để tính toán, đánh giá sự phù hợp với quy định của quy chuẩn này.
 
 
-<a id="muc-3-6-2"></a>
+<a id="phu-luc-1-muc-3-6-2"></a>
 ### 3.6.2  Đối với rung ngắt quãng và rung xung
 
 Kết quả đo được tính toán thông qua trung bình số học của các giá trị rung lớn nhất của từng lần xuất hiện đối với rung ngắt quãng hoặc của từng xung, cụ thể như sau:
@@ -470,19 +470,19 @@ Kết quả tính toán được sử dụng để đánh giá sự phù hợp v
 ## 4  QUY ĐỊNH QUẢN LÝ
 
 
-<a id="muc-4-1"></a>
+<a id="phu-luc-1-muc-4-1"></a>
 ### 4.1  Việc quan trắc mức rung và sử dụng kết quả quan trắc để phục vụ các mục tiêu quản lý nhà nước về bảo vệ môi trường phải được thực hiện bởi tổ chức đáp ứng các yêu cầu, điều kiện về năng lực quan trắc môi trường theo quy định của pháp luật.
 
 
-<a id="muc-4-2"></a>
+<a id="phu-luc-1-muc-4-2"></a>
 ### 4.2  Khi tiến hành đo đạc, đánh giá mức rung nền, trường hợp mức rung nền đo được tại khu vực bị ảnh hưởng có giá trị VLeq lớn hơn mức quy định tương ứng trong Quy chuẩn này thì không tiến hành đánh giá mức rung phát sinh từ nguồn rung cần đo và cần thực hiện các biện pháp để giảm thiểu độ rung tới khu vực bị ảnh hưởng. Việc phát sinh độ rung được đánh giá là tuân thủ và phù hợp với Quy chuẩn này khi kết quả đo đạc, quan trắc mức rung tại khu vực bị ảnh hưởng không vượt quá giá trị cho phép tương ứng quy định tại mục 2 về quy định kỹ thuật.
 
 
-<a id="muc-4-3"></a>
+<a id="phu-luc-1-muc-4-3"></a>
 ### 4.3  Khi mức rung tại các khu vực bị ảnh hưởng vượt quá giá trị cho phép tương ứng quy định tại Quy chuẩn này thì các cơ quan quản lý nhà nước, các tổ chức, cá nhân cần thực hiện các biện pháp để giảm thiểu tác động của độ rung tới khu vực bị ảnh hưởng.
 
 
-<a id="muc-4-4"></a>
+<a id="phu-luc-1-muc-4-4"></a>
 ### 4.4  Kết quả đánh giá sự tuân thủ và phù hợp so với Quy chuẩn này là cơ sở để cơ quan quản lý nhà nước xem xét, xử lý theo quy định của pháp luật.
 
 
@@ -490,11 +490,11 @@ Kết quả tính toán được sử dụng để đánh giá sự phù hợp v
 ## 5  TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN
 
 
-<a id="muc-5-1"></a>
+<a id="phu-luc-1-muc-5-1"></a>
 ### 5.1  Các tổ chức, cá nhân có khả năng gây ra độ rung có trách nhiệm bảo đảm mức rung phát sinh tới các khu vực bị ảnh hưởng không vượt quá giá trị giới hạn cho phép quy định tại Quy chuẩn này.
 
 
-<a id="muc-5-2"></a>
+<a id="phu-luc-1-muc-5-2"></a>
 ### 5.2  Cơ quan quản lý nhà nước có trách nhiệm đo đạc, quan trắc mức rung tại các khu vực bị ảnh hưởng và xây dựng các kế hoạch tổng thể kiểm soát độ rung, đảm bảo đáp ứng giới hạn cho phép quy định tại Quy chuẩn này.
 
 
@@ -502,9 +502,9 @@ Kết quả tính toán được sử dụng để đánh giá sự phù hợp v
 ## 6  TỔ CHỨC THỰC HIỆN
 
 
-<a id="muc-6-1"></a>
+<a id="phu-luc-1-muc-6-1"></a>
 ### 6.1  Cơ quan quản lý nhà nước về môi trường có trách nhiệm hướng dẫn, kiểm tra, giám sát việc thực hiện Quy chuẩn này.
 
 
-<a id="muc-6-2"></a>
+<a id="phu-luc-1-muc-6-2"></a>
 ### 6.2  Trường hợp các văn bản, quy định được viện dẫn trong Quy chuẩn này sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản, quy định mới./.

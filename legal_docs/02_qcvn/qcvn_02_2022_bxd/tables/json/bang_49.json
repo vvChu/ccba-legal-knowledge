@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_49",
+  "table_number": "49",
+  "part_id": null,
+  "title": "Bang 49",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 589,
   "columns_count": 4,
   "headers": [
@@ -8,7 +15,7 @@
     "Sông",
     "Thời gian bắt đầu"
   ],
-  "records": [
+  "rows": [
     {
       "Tỉnh, thành phố trực thuộc Trung ương": "Bắc Giang",
       "TP/Huyện/Thị xã (hoặc tương đương)": "Yên Thế",

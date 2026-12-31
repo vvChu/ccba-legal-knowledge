@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_11",
+  "table_number": "11",
+  "part_id": null,
   "title": "Bảng 11 - Số tia phun chữa cháy và lưu lượng nước tối thiểu đối với hệ thống họng nước chữa cháy trong nhà",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 20,
+  "columns_count": 3,
   "headers": [
     "Nhà ở và công trình công cộng",
     "Số tia phun chữa cháy trên 1 tầng nhà",
@@ -8,9 +16,9 @@
   ],
   "rows": [
     {
-      "Nhà ở và công trình công cộng": "1. Nhà ở, nhà chung cư",
-      "Số tia phun chữa cháy trên 1 tầng nhà": "1. Nhà ở, nhà chung cư",
-      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": "1. Nhà ở, nhà chung cư"
+      "Nhà ở và công trình công cộng": "**1. Nhà ở, nhà chung cư**",
+      "Số tia phun chữa cháy trên 1 tầng nhà": "",
+      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": ""
     },
     {
       "Nhà ở và công trình công cộng": "≤ 16 tầng, khi hành lang chung dài ≤ 10 m",
@@ -33,9 +41,9 @@
       "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": "2,5"
     },
     {
-      "Nhà ở và công trình công cộng": "2. Nhà hành chính 1)",
-      "Số tia phun chữa cháy trên 1 tầng nhà": "2. Nhà hành chính 1)",
-      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": "2. Nhà hành chính 1)"
+      "Nhà ở và công trình công cộng": "**2. Nhà hành chính 1)**",
+      "Số tia phun chữa cháy trên 1 tầng nhà": "",
+      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": ""
     },
     {
       "Nhà ở và công trình công cộng": "≤ 10 tầng và khối tích ≤ 25 000 m3",
@@ -68,9 +76,9 @@
       "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": "5,0"
     },
     {
-      "Nhà ở và công trình công cộng": "4. Ký túc xá và nhà công cộng (ngoại trừ mục 2) 2)",
-      "Số tia phun chữa cháy trên 1 tầng nhà": "4. Ký túc xá và nhà công cộng (ngoại trừ mục 2) 2)",
-      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": "4. Ký túc xá và nhà công cộng (ngoại trừ mục 2) 2)"
+      "Nhà ở và công trình công cộng": "**4. Ký túc xá và nhà công cộng (ngoại trừ mục 2) 2)**",
+      "Số tia phun chữa cháy trên 1 tầng nhà": "",
+      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": ""
     },
     {
       "Nhà ở và công trình công cộng": "≤ 10 tầng và khối tích ≤ 25 000 m3",
@@ -93,9 +101,9 @@
       "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": "2,5"
     },
     {
-      "Nhà ở và công trình công cộng": "5. Nhà hành chính - phụ trợ của công trình công nghiệp có khối tích",
-      "Số tia phun chữa cháy trên 1 tầng nhà": "5. Nhà hành chính - phụ trợ của công trình công nghiệp có khối tích",
-      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": "5. Nhà hành chính - phụ trợ của công trình công nghiệp có khối tích"
+      "Nhà ở và công trình công cộng": "**5. Nhà hành chính - phụ trợ của công trình công nghiệp có khối tích**",
+      "Số tia phun chữa cháy trên 1 tầng nhà": "",
+      "Lưu lượng tối thiểu cho chữa cháy trong nhà, L/s, đối với một tia phun": ""
     },
     {
       "Nhà ở và công trình công cộng": "≤ 25 000 m3",

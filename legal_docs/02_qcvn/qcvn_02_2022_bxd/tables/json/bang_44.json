@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_44",
+  "table_number": "44",
+  "part_id": null,
+  "title": "Bang 44",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 6,
   "columns_count": 13,
   "headers": [
@@ -17,7 +24,7 @@
     "Tháng 11",
     "Tháng 12"
   ],
-  "records": [
+  "rows": [
     {
       "Vùng bờ biển": "Quảng Ninh - Thanh Hóa",
       "Tháng 1": "0,00",

@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
+  "table_number": "02",
+  "part_id": null,
   "title": "Bảng 2 - Giới hạn chịu lửa của các bộ phận chèn bịt của bộ phận ngăn cháy",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 3,
   "headers": [
     "Các bộ phận chèn bịt lỗ mở của bộ phận ngăn cháy",
     "Loại bộ phận chèn bịt của bộ phận ngăn cháy",

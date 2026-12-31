@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
+  "table_number": "10",
+  "part_id": null,
   "title": "Bảng 10 - Lưu lượng nước cho chữa cháy ngoài nhà cho nhà nhóm F5 không có lỗ mở trên mái có chiều rộng trên 60 m",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 12,
   "headers": [
     "Bậc chịu lửa của nhà",
     "Cấp nguy hiểm cháy kết cấu của nhà",

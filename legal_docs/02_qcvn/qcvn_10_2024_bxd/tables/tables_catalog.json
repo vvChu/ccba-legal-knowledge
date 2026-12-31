@@ -20,12 +20,15 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 4,
-      "pdf_page_end": 8,
+      "footnotes_count": 3,
+      "footnotes": [
+        "Diện tích chỗ đỗ xe bao gồm đường nội bộ trong gara/bãi đỗ xe, tuân thủ quy định tại QCVN 01:2021/BXD.",
+        "Nếu bãi đỗ xe có không quá 5 chỗ thì không cần thiết kế chỗ đỗ xe cho người gặp khó khăn khi tiếp cận.",
+        "Bên cạnh chỗ đỗ xe ô tô dành cho người gặp khó khăn khi tiếp cận phải có khoảng không gian có chiều rộng thông thủy đảm bảo: - Không nhỏ hơn 1 200 mm đối với chỗ đỗ xe ô tô dưới 24 chỗ; (Xem hình 1a) - Không nhỏ hơn 2 500 mm đối với chỗ đỗ xe ô tô trên 24 chỗ. (Xem hình 1b)"
+      ],
+      "pdf_page_start": 9,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-2-1-1"
       ],
       "unit": "Đơn vị tính bằng Chỗ"
@@ -48,10 +51,9 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 8,
-      "pdf_page_end": 18,
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-2-5-2-4"
       ],
       "unit": "Đơn vị tính bằng Chỗ"

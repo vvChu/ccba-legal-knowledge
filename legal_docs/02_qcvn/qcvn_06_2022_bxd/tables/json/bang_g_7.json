@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_7",
+  "table_number": "g_7",
+  "part_id": null,
   "title": "Bảng G.7 - số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn từ một gian phòng của nhà sản xuất",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 22,
+  "columns_count": 5,
   "headers": [
     "Khối tích của gian phòng, 1 000 m3",
     "Hạng của gian phòng",

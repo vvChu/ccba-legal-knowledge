@@ -23,21 +23,31 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 16,
-      "pdf_page_end": 26,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-p02-01",
-        "bang-bang-p04-01",
-        "bang-bang-p06-01",
-        "bang-bang-p07-01",
-        "bang-bang-p09-01",
-        "muc-2-10-3-1",
-        "muc-2-10-3-2",
-        "muc-2-2-14-1",
-        "muc-2-3-2-2-2",
-        "muc-2-3-5-7",
-        "muc-2-3-7-2",
-        "muc-2-3-7-6",
-        "muc-2-7-2-3"
+        "muc-p02-2-2-14",
+        "muc-p02-2-2-14-1",
+        "muc-p04-2-10-3-1",
+        "muc-p04-2-10-3-2",
+        "muc-p04-2-2-1-1",
+        "muc-p04-2-2-1-2",
+        "muc-p04-2-2-2-3",
+        "muc-p04-2-2-2-4",
+        "muc-p04-2-2-2-8",
+        "muc-p04-2-3-2-2-2",
+        "muc-p04-2-3-3-2",
+        "muc-p06-2-3-7-2",
+        "muc-p07-2-2-2-1",
+        "muc-p07-2-3-5",
+        "muc-p07-2-6-2",
+        "muc-p07-2-7-2-3",
+        "muc-p09-2-3-1",
+        "muc-p09-2-3-4-3",
+        "muc-p09-2-3-5-7",
+        "muc-p09-2-3-6-4",
+        "muc-p09-2-3-7-6",
+        "muc-p09-2-3-8-5",
+        "muc-p09-2-3-9-3"
       ]
     },
     {
@@ -62,11 +72,21 @@
       ],
       "csv_path": "tables/csv/bang_p04_01.csv",
       "json_path": "tables/json/bang_p04_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 7,
+      "footnotes": [
+        "CHÚ THÍCH 1: Bán kính đường cong nằm ghi trong Bảng 1 chỉ áp dụng đối với các đoạn đường vòng, không áp dụng ở các nút giao nhau.",
+        "CHÚ THÍCH 2: Tầm nhìn hai chiều lấy bằng 2 lần tầm nhìn dừng xe.",
+        "CHÚ THÍCH 3: Tầm nhìn vượt xe không yêu cầu đối với đường cao tốc, đường có dải phân cách giữa, đường một chiều.",
+        "CHÚ THÍCH 4: Độ dốc dọc lớn nhất ở các địa hình khó khăn (vùng núi) cho phép tăng lên 2 % so với quy định ghi trong bảng đối với đường cấp khu vực, cấp nội bộ và 1 % đối với đường cấp đô thị.",
+        "CHÚ THÍCH 5: Đối với các nút giao đơn giản cho phép không bố trí siêu cao hoặc độ dốc siêu cao bằng độ dốc ngang mặt đường.",
+        "CHÚ THÍCH 6: Đối với các đường cải tạo nâng cấp dùng trị số trong ngoặc đơn ().",
+        "CHÚ THÍCH 7: Bán kính đường cong nằm và đường cong đứng quy định hai giá trị: bán kính giới hạn là bán kính nhỏ nhất và được dùng ở những địa hình khó khăn đặc biệt; bán kính thông thường là bán kính tối thiểu, khuyến cáo sử dụng trong trường hợp địa hình không quá phức tạp. Trong mọi trường hợp sử dụng bán kính càng lớn càng tốt."
+      ],
       "pdf_page_start": 26,
-      "pdf_page_end": 28,
-      "referenced_by_clauses": []
+      "pdf_page_end": 29,
+      "referenced_by_clauses": [
+        "muc-p04-2-2-1-1"
+      ]
     },
     {
       "table_id": "bang_p04_02",
@@ -91,12 +111,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 28,
-      "pdf_page_end": 28,
+      "pdf_page_end": 29,
       "referenced_by_clauses": [
-        "bang-bang-p04-02",
-        "bang-bang-p07-02",
-        "bang-bang-p09-02",
-        "muc-2-3-5-4"
+        "muc-p04-2-2-2-4",
+        "muc-p07-2-3-2",
+        "muc-p09-2-3-5-4"
       ]
     },
     {
@@ -120,21 +139,23 @@
       ],
       "csv_path": "tables/csv/bang_p04_03.csv",
       "json_path": "tables/json/bang_p04_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Tốc độ thiết kế 60 km/h đối với cấp đường là cấp đô thị được sử dụng đối với địa hình vùng núi.",
+        "CHÚ THÍCH 2: Chiều rộng tối thiểu dài an toàn cho đường cao tốc đô thị trong Bảng 3 là chiều rộng áp dụng cho dải an toàn của dải giữa. Chiều rộng tối thiểu của dài dừng xe khẩn cấp (lề gia cố) đối với đường cao tốc đô thị có tốc độ thiết kế nhỏ hơn hoặc bằng 80 km/h là 2,5 m, tốc độ thiết kế bằng 100 km/h là 3 m; chiều rộng phần lề trồng cỏ là 0,75 m."
+      ],
       "pdf_page_start": 28,
       "pdf_page_end": 29,
       "referenced_by_clauses": [
-        "bang-bang-p04-03",
-        "bang-bang-p07-03",
-        "muc-2-10-3-3-1",
-        "muc-2-2-3-2-1",
-        "muc-2-2-3-2-2",
-        "muc-2-2-3-2-3",
-        "muc-2-2-3-2-4",
-        "muc-2-2-3-2-6",
-        "muc-2-2-3-4-1",
-        "muc-2-2-3-5-5"
+        "muc-p04-2-10-3-3-1",
+        "muc-p04-2-2-3-2-1",
+        "muc-p04-2-2-3-2-2",
+        "muc-p04-2-2-3-2-3",
+        "muc-p04-2-2-3-2-4",
+        "muc-p04-2-2-3-2-6",
+        "muc-p04-2-2-3-4-1",
+        "muc-p04-2-2-3-5-5",
+        "muc-p07-2-3-2"
       ]
     },
     {
@@ -157,11 +178,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 29,
-      "pdf_page_end": 30,
+      "pdf_page_end": 29,
       "referenced_by_clauses": [
-        "bang-bang-p04-04",
-        "bang-bang-p07-04",
-        "muc-2-2-3-2-6"
+        "muc-p04-2-2-3-2-6",
+        "muc-p07-2-3-3-2"
       ]
     },
     {
@@ -186,13 +206,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 30,
-      "pdf_page_end": 30,
+      "pdf_page_end": 31,
       "referenced_by_clauses": [
-        "bang-bang-p04-05",
-        "bang-bang-p07-05",
-        "muc-2-10-3-3-1",
-        "muc-2-2-3-2-6",
-        "muc-2-3-4-2-2"
+        "muc-p04-2-10-3-3-1",
+        "muc-p04-2-2-3-2-6",
+        "muc-p07-2-3-4-2-2"
       ]
     },
     {
@@ -211,16 +229,17 @@
       ],
       "csv_path": "tables/csv/bang_p04_06.csv",
       "json_path": "tables/json/bang_p04_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trị số ghi trong dấu ngoặc () áp dụng đối với trường hợp đặc biệt khó khăn về điều kiện xây dựng."
+      ],
       "pdf_page_start": 30,
-      "pdf_page_end": 30,
+      "pdf_page_end": 32,
       "referenced_by_clauses": [
-        "bang-bang-p04-06",
-        "bang-bang-p07-06",
-        "muc-2-2-3-2-6",
-        "muc-2-2-3-3-2",
-        "muc-2-3-4-4-1"
+        "muc-p04-2-2-3-2-6",
+        "muc-p04-2-2-3-3-2",
+        "muc-p04-2-2-3-3-6",
+        "muc-p07-2-3-4-4-1"
       ]
     },
     {
@@ -244,10 +263,8 @@
       "pdf_page_start": 30,
       "pdf_page_end": 31,
       "referenced_by_clauses": [
-        "bang-bang-p04-07",
-        "bang-bang-p07-07",
-        "muc-2-2-3-3-7",
-        "muc-2-3-4-4-2"
+        "muc-p04-2-2-3-3-7",
+        "muc-p07-2-3-4-4-2"
       ]
     },
     {
@@ -269,13 +286,20 @@
       ],
       "csv_path": "tables/csv/bang_p04_08.csv",
       "json_path": "tables/json/bang_p04_08.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 31,
-      "pdf_page_end": 37,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Giao nhau khác mức có thể có hoặc không có các nhánh nối liên thông tùy theo cách tổ chức giao thông.",
+        "CHÚ THÍCH 2: Với các đô thị loại II trở xuống và khu đô thị cải tạo, tùy theo điều kiện giao thông và điều kiện xây dựng để chọn loại hình giao nhau phù hợp."
+      ],
+      "pdf_page_start": 32,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
-        "bang-bang-p04-08",
-        "bang-bang-p07-08"
+        "muc-p04-2-3-1-1",
+        "muc-p04-2-3-1-2",
+        "muc-p04-2-3-1-3-4",
+        "muc-p04-2-3-3-1",
+        "muc-p07-2-4-2",
+        "muc-p07-2-8-2"
       ]
     },
     {
@@ -297,11 +321,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 46,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
-        "bang-bang-p04-09",
-        "bang-bang-p07-09",
-        "muc-2-10-6-1"
+        "muc-p04-2-10-6-1",
+        "muc-p07-2-5-2"
       ]
     },
     {
@@ -326,8 +349,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 46,
-      "pdf_page_end": 51,
-      "referenced_by_clauses": []
+      "pdf_page_end": 46,
+      "referenced_by_clauses": [
+        "muc-p06-2-3-7-2"
+      ]
     },
     {
       "table_id": "bang_p07_01",
@@ -353,8 +378,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 51,
-      "pdf_page_end": 52,
-      "referenced_by_clauses": []
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "muc-p07-2-2-2-1"
+      ]
     },
     {
       "table_id": "bang_p07_02",
@@ -377,11 +404,15 @@
       ],
       "csv_path": "tables/csv/bang_p07_02.csv",
       "json_path": "tables/json/bang_p07_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Dấu (x) thể hiện cấp chiếu sáng tương ứng với đặc điểm và lưu lượng giao thông."
+      ],
       "pdf_page_start": 52,
-      "pdf_page_end": 52,
-      "referenced_by_clauses": []
+      "pdf_page_end": 54,
+      "referenced_by_clauses": [
+        "muc-p07-2-3-2"
+      ]
     },
     {
       "table_id": "bang_p07_03",
@@ -400,11 +431,16 @@
       ],
       "csv_path": "tables/csv/bang_p07_03.csv",
       "json_path": "tables/json/bang_p07_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Số lượng xe theo giờ trên mỗi làn trong giờ cao điểm.",
+        "CHÚ THÍCH: Trên các đường không phân làn, số lượng phương tiện mỗi giờ trên mỗi làn có thể được tính bằng cách chia giá trị giờ cao điểm cho tổng số làn. Nếu phân chia hướng giao thông thực tế không được biết trên các tuyến đường hai chiều, có thể giả định rằng trường hợp xấu nhất, chiều lớn chiếm hai phần ba lưu lượng giao thông. Lưu lượng xe sau đó được chia cho số làn đường của con đường này."
+      ],
       "pdf_page_start": 52,
-      "pdf_page_end": 53,
-      "referenced_by_clauses": []
+      "pdf_page_end": 52,
+      "referenced_by_clauses": [
+        "muc-p07-2-3-2"
+      ]
     },
     {
       "table_id": "bang_p07_04",
@@ -422,11 +458,16 @@
       ],
       "csv_path": "tables/csv/bang_p07_04.csv",
       "json_path": "tables/json/bang_p07_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Tốc độ thiết kế là tốc độ khi đường hầm sử dụng bình thường. Trong trường hợp bất thường, ví dụ khi ùn tắc giao thông, tốc độ thiết kế không áp dụng.",
+        "CHÚ THÍCH 2: Trường hợp tốc độ thiết kế dưới 50 km/h, lấy SD = 50 m."
+      ],
       "pdf_page_start": 53,
-      "pdf_page_end": 53,
-      "referenced_by_clauses": []
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "muc-p07-2-3-3-2"
+      ]
     },
     {
       "table_id": "bang_p07_05",
@@ -446,11 +487,15 @@
       ],
       "csv_path": "tables/csv/bang_p07_05.csv",
       "json_path": "tables/json/bang_p07_05.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trường hợp tốc độ giới hạn dưới 50 km/h lấy giá trị k như tốc độ (50 ÷ 70) km/h"
+      ],
       "pdf_page_start": 53,
-      "pdf_page_end": 54,
-      "referenced_by_clauses": []
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "muc-p07-2-3-4-2-2"
+      ]
     },
     {
       "table_id": "bang_p07_06",
@@ -470,11 +515,15 @@
       ],
       "csv_path": "tables/csv/bang_p07_06.csv",
       "json_path": "tables/json/bang_p07_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trường hợp tốc độ giới hạn dưới 50 km/h lấy giá trị $L_{tr}$ như tốc độ (50 ÷ 70) km/h"
+      ],
       "pdf_page_start": 54,
-      "pdf_page_end": 55,
-      "referenced_by_clauses": []
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "muc-p07-2-3-4-4-1"
+      ]
     },
     {
       "table_id": "bang_p07_07",
@@ -496,8 +545,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 55,
-      "pdf_page_end": 55,
-      "referenced_by_clauses": []
+      "pdf_page_end": 56,
+      "referenced_by_clauses": [
+        "muc-p07-2-3-4-4-2"
+      ]
     },
     {
       "table_id": "bang_p07_08",
@@ -520,8 +571,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 55,
-      "pdf_page_end": 56,
-      "referenced_by_clauses": []
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "muc-p07-2-4-2"
+      ]
     },
     {
       "table_id": "bang_p07_09",
@@ -546,8 +599,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 56,
-      "pdf_page_end": 56,
-      "referenced_by_clauses": []
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "muc-p07-2-5-2"
+      ]
     },
     {
       "table_id": "bang_p07_10",
@@ -570,10 +625,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 56,
-      "pdf_page_end": 56,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-p07-10",
-        "muc-2-7-2-2"
+        "muc-p07-2-6-4",
+        "muc-p07-2-6-5",
+        "muc-p07-2-7-2-2"
       ]
     },
     {
@@ -599,7 +655,7 @@
       "pdf_page_start": 56,
       "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-p07-11"
+        "muc-p07-2-9"
       ]
     },
     {
@@ -624,9 +680,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 57,
-      "pdf_page_end": 62,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-p07-12"
+        "muc-p07-2-10"
       ]
     },
     {
@@ -645,11 +701,16 @@
       ],
       "csv_path": "tables/csv/bang_p09_01.csv",
       "json_path": "tables/json/bang_p09_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Yêu cầu tại Bảng 1 được áp dụng đối với các dự án đầu tư, xây dựng mới. Đối với các dự án cải tạo, nâng cấp hoặc đầu tư xây dựng tại các cơ sở xử lý hiện hữu có thể sử dụng để tham khảo, áp dụng.",
+        "CHÚ THÍCH 2: Không yêu cầu bố trí dải cây xanh cách ly như quy định tại QCVN 01:2021/BXD giữa các cơ sở xử lý bãi chôn lấp trong khu xử lý chất thải rắn tập trung."
+      ],
       "pdf_page_start": 62,
-      "pdf_page_end": 64,
-      "referenced_by_clauses": []
+      "pdf_page_end": 69,
+      "referenced_by_clauses": [
+        "muc-p09-2-3-1"
+      ]
     },
     {
       "table_id": "bang_p09_02",
@@ -671,8 +732,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 64,
-      "pdf_page_end": 71,
-      "referenced_by_clauses": []
+      "pdf_page_end": 65,
+      "referenced_by_clauses": [
+        "muc-p09-2-3-5-4"
+      ]
     }
   ]
 }

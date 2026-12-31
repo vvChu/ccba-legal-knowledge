@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_12",
+  "table_number": "12",
+  "part_id": null,
   "title": "Bảng 12 - Số tia phun chữa cháy và lưu lượng nước tối thiểu cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 5,
   "headers": [
     "Bậc chịu lửa của nhà",
     "Hạng nguy hiểm cháy và cháy nổ của nhà",

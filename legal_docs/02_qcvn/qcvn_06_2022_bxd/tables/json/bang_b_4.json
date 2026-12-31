@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_4",
+  "table_number": "b_4",
+  "part_id": null,
   "title": "Bảng B.4 - Nhóm vật liệu cháy theo khả năng sinh khói",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 2,
   "headers": [
     "Nhóm sinh khói của vật liệu",
     "Giá trị hệ số sinh khói của vật liệu, m2/kg"

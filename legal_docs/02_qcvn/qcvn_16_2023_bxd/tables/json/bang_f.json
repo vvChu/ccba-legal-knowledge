@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f",
   "table_number": "F",
-  "table_title": "Bảng F - Cường độ nén và uốn của gạch đất sét nung",
+  "part_id": null,
+  "title": "Bảng F - Cường độ nén và uốn của gạch đất sét nung",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": "Đơn vị tính bằng MPa",
+  "rows_count": 6,
+  "columns_count": 10,
   "headers": [
     "Gạch rỗng — Mác gạch",
     "Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử",
@@ -17,7 +23,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Gạch rỗng — Mác gạch": "M 125",
       "Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử": "12,5",
       "Gạch rỗng — Cường độ nén — Nhỏ nhất cho 1 mẫu thử": "10,0",
@@ -30,7 +35,6 @@
       "Gạch đặc — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử": "1,7"
     },
     {
-      "_row_id": 2,
       "Gạch rỗng — Mác gạch": "M 100",
       "Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử": "10,0",
       "Gạch rỗng — Cường độ nén — Nhỏ nhất cho 1 mẫu thử": "7,5",
@@ -43,7 +47,6 @@
       "Gạch đặc — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử": "1,4"
     },
     {
-      "_row_id": 3,
       "Gạch rỗng — Mác gạch": "M 75",
       "Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử": "7,5",
       "Gạch rỗng — Cường độ nén — Nhỏ nhất cho 1 mẫu thử": "5,0",
@@ -56,7 +59,6 @@
       "Gạch đặc — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử": "1,2"
     },
     {
-      "_row_id": 4,
       "Gạch rỗng — Mác gạch": "M 50",
       "Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử": "5,0",
       "Gạch rỗng — Cường độ nén — Nhỏ nhất cho 1 mẫu thử": "3,5",
@@ -69,7 +71,6 @@
       "Gạch đặc — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử": "1,1"
     },
     {
-      "_row_id": 5,
       "Gạch rỗng — Mác gạch": "M 35",
       "Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử": "3,5",
       "Gạch rỗng — Cường độ nén — Nhỏ nhất cho 1 mẫu thử": "2,5",
@@ -82,7 +83,6 @@
       "Gạch đặc — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử": "0,9"
     },
     {
-      "_row_id": 6,
       "Gạch rỗng — Mác gạch": "",
       "Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử": "",
       "Gạch rỗng — Cường độ nén — Nhỏ nhất cho 1 mẫu thử": "",
@@ -95,6 +95,5 @@
       "Gạch đặc — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử": "0,8"
     }
   ],
-  "footnotes": [],
-  "unit": "Đơn vị tính bằng MPa"
+  "footnotes": []
 }

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_p04_05",
   "table_number": "5",
-  "table_title": "Bảng 5 - Độ dốc ngang phần xe chạy",
+  "part_id": "p04",
+  "title": "Bảng 5 - Độ dốc ngang phần xe chạy",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 5,
   "headers": [
     "Loại mặt đường",
     "Độ dốc ngang phần xe chạy, % — Đường đô thị — Nhỏ nhất",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại mặt đường": "1. Bê tông asphalt, bê tông ximăng",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Nhỏ nhất": "1,5",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Lớn nhất": "2,5",
@@ -20,7 +25,6 @@
       "Độ dốc ngang phần xe chạy, % — Quảng trường, bến xe — Lớn nhất": "2,5"
     },
     {
-      "_row_id": 2,
       "Loại mặt đường": "2. Bê tông xi măng lắp ghép",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Nhỏ nhất": "2,0",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Lớn nhất": "3,0",
@@ -28,7 +32,6 @@
       "Độ dốc ngang phần xe chạy, % — Quảng trường, bến xe — Lớn nhất": "2,5"
     },
     {
-      "_row_id": 3,
       "Loại mặt đường": "3. Các loại mặt đường nhựa khác",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Nhỏ nhất": "2,0",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Lớn nhất": "3,0",
@@ -36,7 +39,6 @@
       "Độ dốc ngang phần xe chạy, % — Quảng trường, bến xe — Lớn nhất": "3,0"
     },
     {
-      "_row_id": 4,
       "Loại mặt đường": "4. Mặt đường lát đá tốt, phẳng",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Nhỏ nhất": "2,0",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Lớn nhất": "3,0",
@@ -44,7 +46,6 @@
       "Độ dốc ngang phần xe chạy, % — Quảng trường, bến xe — Lớn nhất": "3,0"
     },
     {
-      "_row_id": 5,
       "Loại mặt đường": "5. Đá dăm, cấp phối",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Nhỏ nhất": "2,5",
       "Độ dốc ngang phần xe chạy, % — Đường đô thị — Lớn nhất": "3,5",
@@ -52,6 +53,5 @@
       "Độ dốc ngang phần xe chạy, % — Quảng trường, bến xe — Lớn nhất": "-"
     }
   ],
-  "footnotes": [],
-  "part_id": "p04"
+  "footnotes": []
 }

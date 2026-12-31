@@ -84,7 +84,7 @@ QCVN 18:2021/BXD thay thế QCVN 18:2014/BXD ban hành kèm theo Thông tư số
 
 QCVN 18:2021/BXD
 
-Mục lục
+## MỤC LỤC
 
 QUY CHUẨN KỸ THUẬT QUỐC GIA
 
@@ -3200,7 +3200,7 @@ Làm việc trong cốp-phơ-đem và cai-sờn
 ### 2.9.2.2  Để ngăn ngừa nguy hiểm, các cai-sờn và giếng chìm phải được chống đỡ vững chắc và giữ ở đúng vị trí.
 
 
-<a id="muc-2-9-2-2"></a>
+<a id="muc-2-9-2-2-dup2"></a>
 ### 2.9.2.2  Trước khi đưa vào sử dụng, các cai-sờn và giếng chìm phải trải qua thử nghiệm áp lực thủy tĩnh theo quy định của chỉ dẫn kỹ thuật và (hoặc) tiêu chuẩn áp dụng.
 
 
@@ -3330,7 +3330,7 @@ b) Nếu áp suất vượt quá 1,0 bar, ghi vào sổ (hoặc thiết bị lư
 ### 2.9.2.10.1  Phải cung cấp đầy đủ ánh sáng cho các thiết bị điều áp, buồng điều áp và khoang làm việc.
 
 
-<a id="muc-2-9-2-9-2"></a>
+<a id="muc-2-9-2-9-2-dup2"></a>
 ### 2.9.2.9.2  Phải có hai hệ thống chiếu sáng riêng biệt được cấp điện từ các nguồn cấp độc lập.
 
 

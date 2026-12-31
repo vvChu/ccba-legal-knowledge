@@ -1,13 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
-  "rows_count": 127,
+  "table_number": "01",
+  "part_id": null,
+  "title": "Bang 01",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 126,
   "columns_count": 3,
   "headers": [
     "Tỉnh, Thành phố",
     "Thành phố, Thị xã, Quận, Huyện",
     "Mật độ sét đánh (số lần/km2/năm)"
   ],
-  "records": [
+  "rows": [
     {
       "Tỉnh, Thành phố": "1. An Giang",
       "Thành phố, Thị xã, Quận, Huyện": "TP. Long Xuyên, TP. Châu Đốc, TX. Tân Châu, H. An Phú, H. Châu Phú, H. Châu Thành, H. Chợ Mới, H. Tân Phú, H. Thoại Sơn, H. Tri Tôn, H. Tịnh Biên",

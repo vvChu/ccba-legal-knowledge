@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_l_1",
   "table_number": "L.1",
-  "table_title": "Bảng L.1 - Điện áp chịu xung yêu cầu của thiết bị",
+  "part_id": null,
+  "title": "Bảng L.1 - Điện áp chịu xung yêu cầu của thiết bị",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 6,
   "headers": [
     "Điện áp danh định của hệ thống điện nhàV — Hệ thống ba pha",
     "Điện áp danh định của hệ thống điện nhàV — Hệ thống một pha có điểm giữa",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống ba pha": "-",
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống một pha có điểm giữa": "120-240",
       "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp IV": "4",
@@ -22,7 +27,6 @@
       "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp I": "0,8"
     },
     {
-      "_row_id": 2,
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống ba pha": "230/400",
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống một pha có điểm giữa": "-",
       "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp IV": "6",
@@ -31,7 +35,6 @@
       "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp I": "1,5"
     },
     {
-      "_row_id": 3,
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống ba pha": "400/690",
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống một pha có điểm giữa": "-",
       "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp IV": "8",
@@ -40,7 +43,6 @@
       "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp I": "2,5"
     },
     {
-      "_row_id": 4,
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống ba pha": "1000",
       "Điện áp danh định của hệ thống điện nhàV — Hệ thống một pha có điểm giữa": "-",
       "Điện áp chịu xung yêu cầu (a)kV — Quá điện áp cấp IV": "12",
@@ -50,6 +52,7 @@
     }
   ],
   "footnotes": [
-    "(a) Điện áp chịu xung này được áp dụng giữa các dây tải điện và dây PE."
+    "(a) Điện áp chịu xung này được áp dụng giữa các dây tải điện và dây PE.",
+    "CHÚ THÍCH: <sup>(a)</sup> Điện áp chịu xung này được áp dụng giữa các dây tải điện và dây PE."
   ]
 }
