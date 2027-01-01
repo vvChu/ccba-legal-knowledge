@@ -1,0 +1,9 @@
+# Verified Ground-Truth Formula & Media Overrides for TCVN 13967:2024 (OKF v2.5)
+"4ad1597d":
+  formula_id: "F_TCVN_13967_2024_BIB_16"
+  sha256: "4ad1597d888797e90453f5b94ef385aeea5a72c55eefbdfdd86cf1480bd075fb"
+  latex: "TEXT:[16] SP 486.1311500.2020 Перечень зданий, сооружений, помещений и оборудования, подлежащих защите автоматическими установками пожаротушения и системами пожарной сигнализации (Danh mục nhà, công trình, gian phòng và thiết bị phải được bảo vệ bằng các thiết bị chữa cháy tự động và hệ thống báo cháy)"
+"43f7b133":
+  formula_id: "F_TCVN_13967_2024_FORMULA_1"
+  sha256: "43f7b133c9bb1d1dc39188acfa5312c23c064d094dcd50076559136ef596d8ff"
+  latex: 'T = \frac{A_0}{A_1}'

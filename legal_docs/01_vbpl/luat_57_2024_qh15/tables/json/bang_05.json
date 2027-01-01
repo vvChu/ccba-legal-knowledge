@@ -1,31 +1,38 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "05",
+  "part_id": null,
   "title": "Bảng 05 (Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 5,
   "columns_count": 2,
   "headers": [
-    "115",
-    "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn"
+    "Mã / STT",
+    "Nội dung"
   ],
-  "records": [
+  "rows": [
     {
-      "115": "193",
-      "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn": "Kinh doanh dịch vụ giám định di vật, cổ vật"
+      "Mã / STT": "115",
+      "Nội dung": "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn"
     },
     {
-      "115": "194",
-      "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn": "Kinh doanh dịch vụ lập quy hoạch, dự án, thiết kế, tổ chức thi công, tư vấn giám sát thi công dự án bảo quản, tu bổ và phục hồi di tích"
+      "Mã / STT": "193",
+      "Nội dung": "Kinh doanh dịch vụ giám định di vật, cổ vật"
     },
     {
-      "115": "201",
-      "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn": "Kinh doanh di vật, cổ vật, trừ kinh doanh xuất khẩu di vật, cổ vật; kinh doanh dịch vụ bảo quản, phục chế, số hóa, xây dựng cơ sở dữ liệu di vật, cổ vật"
+      "Mã / STT": "194",
+      "Nội dung": "Kinh doanh dịch vụ lập quy hoạch, dự án, thiết kế, tổ chức thi công, tư vấn giám sát thi công dự án bảo quản, tu bổ và phục hồi di tích"
     },
     {
-      "115": "202",
-      "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn": "Nhập khẩu hàng hóa văn hóa thuộc diện quản lý chuyên ngành của Bộ Văn hóa, Thể thao và Du lịch"
+      "Mã / STT": "201",
+      "Nội dung": "Kinh doanh di vật, cổ vật, trừ kinh doanh xuất khẩu di vật, cổ vật; kinh doanh dịch vụ bảo quản, phục chế, số hóa, xây dựng cơ sở dữ liệu di vật, cổ vật"
+    },
+    {
+      "Mã / STT": "202",
+      "Nội dung": "Nhập khẩu hàng hóa văn hóa thuộc diện quản lý chuyên ngành của Bộ Văn hóa, Thể thao và Du lịch"
     }
   ],
   "footnotes": []

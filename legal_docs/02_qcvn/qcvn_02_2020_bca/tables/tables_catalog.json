@@ -23,10 +23,10 @@
       "json_path": "tables/json/bang_2_4_1.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-2-4-1"
+        "muc-2-4-1-2"
       ]
     },
     {
@@ -53,9 +53,11 @@
       "json_path": "tables/json/bang_phu_luc_a.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
+      "referenced_by_clauses": [
+        "phu-luc-a"
+      ]
     },
     {
       "table_id": "bang_phu_luc_b",
@@ -81,9 +83,11 @@
       "json_path": "tables/json/bang_phu_luc_b.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": [
+        "phu-luc-b"
+      ]
     },
     {
       "table_id": "bang_phu_luc_b_2",
@@ -109,9 +113,11 @@
       "json_path": "tables/json/bang_phu_luc_b_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": [
+        "phu-luc-b"
+      ]
     },
     {
       "table_id": "bang_phu_luc_b_3",
@@ -137,9 +143,11 @@
       "json_path": "tables/json/bang_phu_luc_b_3.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": [
+        "phu-luc-b"
+      ]
     },
     {
       "table_id": "bang_phu_luc_b_4",
@@ -165,9 +173,11 @@
       "json_path": "tables/json/bang_phu_luc_b_4.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": [
+        "phu-luc-b"
+      ]
     }
   ]
 }

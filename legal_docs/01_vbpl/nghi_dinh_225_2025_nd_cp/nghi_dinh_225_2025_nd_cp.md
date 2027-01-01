@@ -28,7 +28,6 @@ pdf_anchor:
   pdf_origin: gazette_scan_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án thuộc trường hợp phải tổ chức đấu thầu theo quy định của pháp luật quản lý ngành, lĩnh vực
 
@@ -173,7 +172,6 @@ d) Sửa đổi, bổ sung khoản 9 như sau:
 
 __“Điều 55. Trách nhiệm của cơ quan, tổ chức, đơn vị thuộc, trực thuộc bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh; Ủy ban nhân dân cấp xã”.__
 
-<a id="dieu-1-khoan-16"></a>
 **16.** Sửa đổi, bổ sung, bãi bỏ một số khoản Điều 56 như sau:
 
 a) Bãi bỏ khoản 1;
@@ -397,16 +395,12 @@ __“Điều 44a. Dự án áp dụng hình thức lựa chọn nhà đầu tư 
 
 Các dự án áp dụng hình thức lựa chọn nhà đầu tư trong trường hợp đặc biệt được quy định tại khoản 1 Điều 34a của Luật Đấu thầu gồm:
 
-<a id="dieu-2-khoan-1"></a>
 **1.** Dự án có yêu cầu bảo đảm quốc phòng, an ninh, đối ngoại, biên giới lãnh thổ theo ý kiến của Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao quy định tại điểm a khoản 1 Điều 34a của Luật Đấu thầu.
 
-<a id="dieu-2-khoan-2"></a>
 **2.** Dự án có yêu cầu bảo đảm lợi ích quốc gia, thực hiện nhiệm vụ chính trị của quốc gia theo quy định tại điểm a khoản 1 Điều 34a của Luật Đấu thầu là dự án được thực hiện theo chỉ đạo tại nghị quyết, kết luận, văn bản chỉ đạo của Ban Chấp hành Trung ương Đảng, Bộ Chính trị, Ban Bí thư, lãnh đạo chủ chốt của Đảng và Nhà nước.
 
-<a id="dieu-2-khoan-3"></a>
 **3.** Dự án theo quy định tại điểm b khoản 1 Điều 34a của Luật Đấu thầu là dự án thuộc lĩnh vực chiến lược, dự án đầu tư phát triển trọng điểm, quan trọng quốc gia trong lĩnh vực khoa học, công nghệ và đổi mới sáng tạo có yêu cầu thực hiện đặt hàng, giao nhiệm vụ.
 
-<a id="dieu-2-khoan-4"></a>
 **4.** Dự án có yêu cầu đặc thù về thủ tục đầu tư, lựa chọn nhà đầu tư, thủ tục giao đất, cho thuê đất, giao khu vực biển hoặc có điều kiện đặc thù theo quy định tại điểm c khoản 1 Điều 34a của Luật Đấu thầu gồm:
 
 a) Dự án có yêu cầu cấp bách phải thực hiện ngay để bảo đảm hoàn thành tiến độ theo chỉ đạo tại Nghị quyết của Chính phủ, Quyết định, Chỉ thị, văn bản thông báo ý kiến của lãnh đạo Chính phủ, Nghị quyết của Ban Chấp hành đảng bộ tỉnh, thành phố trực thuộc trung ương, văn bản thông báo ý kiến, kết luận của Ban Thường vụ các tỉnh, thành phố trực thuộc trung ương, Nghị quyết của Hội đồng nhân dân cấp tỉnh;
@@ -424,10 +418,8 @@ d) Dự án điện gió ngoài khơi theo quy định của pháp luật về �
 
 __“Điều 44b. Quy trình, thủ tục lựa chọn nhà đầu tư trong trường hợp đặc biệt__
 
-<a id="dieu-2-khoan-1"></a>
 **1.** Trong quá trình tổ chức lập hồ sơ đề nghị chấp thuận chủ trương đầu tư theo pháp luật về đầu tư hoặc lập hồ sơ đề xuất dự án theo quy định tại Điều 11 của Nghị định này (đối với dự án không thuộc diện chấp thuận chủ trương đầu tư), bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh (sau đây gọi là cơ quan có thẩm quyền) hoặc nhà đầu tư đề xuất áp dụng hình thức lựa chọn nhà đầu tư trong trường hợp đặc biệt theo quy định tại Điều 44a của Nghị định này và đề xuất nhà đầu tư thực hiện dự án (nếu có).
 
-<a id="dieu-2-khoan-2"></a>
 **2.** Thủ tục lựa chọn nhà đầu tư trong trường hợp đặc biệt được thực hiện như sau:
 
 a) Đối với dự án thuộc thẩm quyền chấp thuận chủ trương đầu tư của Quốc hội, Thủ tướng Chính phủ, sau khi dự án được chấp thuận chủ trương đầu tư, cơ quan có thẩm quyền giao một cơ quan, tổ chức, đơn vị thuộc, trực thuộc (sau đây gọi là cơ quan chuyên môn) xem xét, đánh giá năng lực tài chính và điều kiện thực hiện dự án của nhà đầu tư theo chủ trương đầu tư dự án đã được phê duyệt. Nội dung đánh giá được quy định tại điểm c khoản này. Căn cứ báo cáo đánh giá của cơ quan chuyên môn, cơ quan có thẩm quyền quyết định nhà đầu tư được lựa chọn trong trường hợp đặc biệt;
@@ -442,12 +434,10 @@ c.2) Khả năng triển khai phương án xây dựng, vận hành, kinh doanh,
 
 c.3) Các yêu cầu khác do cơ quan có thẩm quyền xác định.
 
-<a id="dieu-2-khoan-3"></a>
 **3.** Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh tổ chức đàm phán, hoàn thiện và ký kết hợp đồng với nhà đầu tư được lựa chọn nếu cần thiết. Đối với dự án quy định tại các khoản 1, khoản 2, điểm a và điểm b khoản 4 Điều 44a của Nghị định này, nhà đầu tư tổ chức triển khai đầu tư xây dựng công trình dự án đồng thời với thủ tục đàm phán, hoàn thiện và ký kết hợp đồng.
 
 Trường hợp không ký kết hợp đồng thì quyết định lựa chọn nhà đầu tư trong trường hợp đặc biệt quy định tại khoản 2 Điều này đồng thời là quyết định chấp thuận nhà đầu tư theo quy định của pháp luật về đầu tư.
 
-<a id="dieu-2-khoan-4"></a>
 **4.** Đối với dự án phải triển khai ngay để đáp ứng yêu cầu cấp bách, quan trọng về phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh theo chỉ đạo tại nghị quyết, kết luận, văn bản chỉ đạo của Ban Chấp hành Trung ương Đảng, Bộ Chính trị, Ban Bí thư, lãnh đạo chủ chốt của Đảng và Nhà nước thì việc lựa chọn nhà đầu tư được thực hiện như sau:
 
 a) Nhà đầu tư lập hồ sơ dự án gồm những nội dung quy định tại điểm b khoản này, gửi cơ quan, tổ chức, đơn vị thuộc, trực thuộc Bộ Quốc phòng, Bộ Công an để xem xét, đánh giá theo quy định tại điểm c khoản này. Trường hợp nhà đầu tư đã lập hồ sơ đề nghị chấp thuận chủ trương đầu tư theo pháp luật về đầu tư thì gửi hồ sơ này thay cho hồ sơ quy định tại điểm b khoản này;
@@ -458,16 +448,12 @@ c) Nội dung đánh giá gồm: sự phù hợp của đề xuất sơ bộ d�
 
 d) Sau khi có quyết định lựa chọn nhà đầu tư, nhà đầu tư lập hồ sơ đề nghị chấp thuận chủ trương đầu tư hoặc hồ sơ đề xuất thực hiện dự án và thực hiện các thủ tục liên quan theo quy định của pháp luật về đầu tư.
 
-<a id="dieu-2-khoan-5"></a>
 **5.** Đối với dự án đã được cấp có thẩm quyền quyết định chấp thuận chủ trương đầu tư hoặc phê duyệt thông tin dự án nhưng phát sinh các điều kiện đặc thù quy định tại Điều 44a của Nghị định này, cơ quan có thẩm quyền quyết định áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt và phê duyệt nhà đầu tư được lựa chọn theo quy định tại điểm a và điểm c khoản 2 Điều này.
 
-<a id="dieu-2-khoan-6"></a>
 **6.** Trường hợp áp dụng quy trình, thủ tục quy định tại khoản 1, 2, 3 và 4 Điều này mà không đáp ứng được yêu cầu đặc thù của dự án, trong quá trình thực hiện thủ tục chấp thuận chủ trương đầu tư theo pháp luật về đầu tư hoặc phê duyệt thông tin dự án theo quy định tại Điều 11 của Nghị định này, cơ quan có thẩm quyền được xây dựng phương án lựa chọn nhà đầu tư trong trường hợp đặc biệt, bảo đảm lựa chọn được nhà đầu tư thực hiện đáp ứng yêu cầu đặc thù của dự án.
 
-<a id="dieu-2-khoan-7"></a>
 **7.** Đối với dự án thuộc trường hợp giao đất, cho thuê đất không thông qua đấu giá, đấu thầu mà có các điều kiện đặc thù quy định tại Điều 44a của Nghị định này, bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh xem xét áp dụng quy trình, thủ tục tương ứng tại các khoản 1, 2, 3, 4 và 5 Điều này. Quyết định áp dụng hình thức lựa chọn nhà đầu tư trong trường hợp đặc biệt và phê duyệt nhà đầu tư đồng thời là quyết định chấp thuận nhà đầu tư theo quy định của pháp luật về đầu tư.
 
-<a id="dieu-2-khoan-8"></a>
 **8.** Hằng năm, cơ quan có thẩm quyền báo cáo kết quả triển khai dự án do nhà đầu tư được lựa chọn thực hiện, bảo đảm dự án được thực hiện đáp ứng yêu cầu về tiến độ, chất lượng, hiệu quả, gửi Bộ Tài chính để tổng hợp, báo cáo Thủ tướng Chính phủ tại báo cáo tình hình thực hiện hoạt động đấu thầu.”.
 
 <a id="dieu-2-khoan-18"></a>
@@ -478,10 +464,8 @@ __“Chương IVb__
 __CHỈ ĐỊNH NHÀ ĐẦU TƯ__
 
 
-<a id="dieu-44c"></a>
 ### Điều 44c. Dự án áp dụng hình thức chỉ định nhà đầu tư
 
-<a id="dieu-44c-khoan-1"></a>
 **1.** Các dự án áp dụng hình thức chỉ định nhà đầu tư được quy định tại khoản 2a Điều 34 của Luật Đấu thầu, gồm:
 
 a) Dự án do nhà đầu tư đề xuất mà nhà đầu tư đó có quyền sở hữu hoặc quyền sử dụng đối với công nghệ thuộc danh mục công nghệ chiến lược và sản phẩm công nghệ chiến lược theo quy định của pháp luật về khoa học, công nghệ và đổi mới sáng tạo, pháp luật về công nghệ cao;
@@ -502,21 +486,17 @@ c.5) Dự án có hoạt động lấn biển nhằm tạo động lực phát t
 
 c.6) Dự án phát triển đô thị theo mô hình TOD thuộc phạm vi dự án đường sắt quốc gia theo quy định của pháp luật về đường sắt.
 
-<a id="dieu-44c-khoan-2"></a>
 **2.** Hằng năm, cơ quan có thẩm quyền báo cáo kết quả triển khai dự án do nhà đầu tư được chỉ định thực hiện, bảo đảm dự án được thực hiện đáp ứng yêu cầu về tiến độ, chất lượng, hiệu quả, gửi Bộ Tài chính để tổng hợp, báo cáo Thủ tướng Chính phủ tại báo cáo tình hình thực hiện hoạt động đấu thầu.
 
 
-<a id="dieu-44d"></a>
 ### Điều 44d. Quy trình chỉ định nhà đầu tư
 
-<a id="dieu-44d-khoan-1"></a>
 **1.** Quy trình chỉ định nhà đầu tư
 
 a) Quy trình thông thường được áp dụng đối với dự án do cơ quan có thẩm quyền lập hồ sơ đề nghị chấp thuận chủ trương đầu tư (đối với dự án thuộc diện chấp thuận chủ trương đầu tư theo quy định của pháp luật về đầu tư) hoặc hồ sơ đề xuất thực hiện dự án (đối với dự án không thuộc diện chấp thuận chủ trương đầu tư);
 
 b) Quy trình chỉ định rút gọn được áp dụng đối với dự án do nhà đầu tư đề xuất.
 
-<a id="dieu-44d-khoan-2"></a>
 **2.** Quy trình chỉ định nhà đầu tư thông thường theo quy định tại điểm a khoản 1 Điều này được thực hiện như sau:
 
 a) Căn cứ quyết định chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư, cơ quan, tổ chức, đơn vị thuộc, trực thuộc báo cáo cơ quan có thẩm quyền xem xét, quyết định áp dụng hình thức chỉ định nhà đầu tư;
@@ -555,7 +535,6 @@ Bên mời thầu và nhà đầu tư tổ chức đàm phán, hoàn thiện h�
 
 Trường hợp đàm phán, hoàn thiện hợp đồng với nhà đầu tư không thành công, bên mời thầu báo cáo người có thẩm quyền xem xét, quyết định hủy thầu theo quy định tại điểm a khoản 2 Điều 17 của Luật Đấu thầu.
 
-<a id="dieu-44d-khoan-3"></a>
 **3.** Quy trình chỉ định nhà đầu tư rút gọn theo quy định tại điểm b khoản 1 Điều này được thực hiện như sau:
 
 a) Sau khi có quyết định chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án, bên mời thầu trình cơ quan có thẩm quyền dự thảo quyết định phê duyệt kết quả lựa chọn nhà đầu tư kèm theo dự thảo hợp đồng, trong đó thuyết minh căn cứ áp dụng hình thức chỉ định nhà đầu tư;
@@ -568,13 +547,11 @@ Trường hợp nhà đầu tư đáp ứng đầy đủ theo yêu cầu, bên m
 
 d) Căn cứ kết quả đàm phán, việc ký kết và đăng tải thông tin chủ yếu của hợp đồng được thực hiện theo quy định tại Điều 31 của Nghị định này.
 
-<a id="dieu-44d-khoan-4"></a>
 **4.** Đối với dự án quy định tại điểm c khoản 1 Điều 44c của Nghị định này có yêu cầu đẩy nhanh tiến độ, nhà đầu tư tổ chức triển khai đầu tư xây dựng công trình dự án đồng thời với thủ tục đàm phán, hoàn thiện và ký kết hợp đồng.
 
-<a id="dieu-44d-khoan-5"></a>
 **5.** Đối với dự án quy định tại khoản 1 Điều 44c của Nghị định này phát sinh yêu cầu về bảo đảm quốc phòng, an ninh theo chỉ đạo tại nghị quyết, kết luận, văn bản chỉ đạo của Ban Chấp hành Trung ương Đảng, Bộ Chính trị, Ban Bí thư, lãnh đạo chủ chốt của Đảng và Nhà nước thì việc lựa chọn nhà đầu tư thực hiện theo quy định tại khoản 4 Điều 44b của Nghị định này.”.
 
-<a id="dieu-44d-khoan-19"></a>
+<a id="dieu-2-khoan-19"></a>
 **19.** Sửa đổi, bổ sung một số khoản của Điều 46 như sau:
 
 a) Sửa đổi tên Điều như sau:
@@ -589,14 +566,14 @@ Trường hợp pháp luật quản lý ngành, lĩnh vực quy định nhà đ�
 
 c) Bãi bỏ khoản 3 và khoản 4.
 
-<a id="dieu-44d-khoan-20"></a>
+<a id="dieu-2-khoan-20"></a>
 **20.** Bổ sung điểm e vào sau điểm đ khoản 2 Điều 47 như sau:
 
 “e) Đối với dự án đầu tư dự kiến triển khai trên quỹ đất có tài sản gắn liền với đất, hồ sơ mời thầu quy định giá trị của tài sản gắn liền với đất (trường hợp bán tài sản) hoặc giá trị còn của tài sản (trường hợp tài sản bị phá dỡ, hủy bỏ) theo quy định của pháp luật về quản lý, sử dụng tài sản công.
 
 Nhà đầu tư phải cam kết trong hồ sơ dự thầu việc nộp số tiền với giá trị của tài sản được xác định tại hồ sơ mời thầu. Giá trị này độc lập với nghĩa vụ nộp ngân sách nhà nước nhà đầu tư đề xuất theo quy định tại Điều 48 hoặc Điều 49 Nghị định này, nghĩa vụ nộp tiền sử dụng đất, tiền thuê đất và các nghĩa vụ tài chính khác của nhà đầu tư đối với ngân sách nhà nước theo quy định của pháp luật.”.
 
-<a id="dieu-44d-khoan-21"></a>
+<a id="dieu-2-khoan-21"></a>
 **21.** Sửa đổi, bổ sung một số khoản của Điều 48 như sau:
 
 a) Sửa đổi, bổ sung điểm a khoản 4 như sau:
@@ -631,7 +608,7 @@ d) Sửa đổi, bổ sung khoản 6 như sau:
 
 Trường hợp được ủy quyền phê duyệt hồ sơ mời thầu, Chủ tịch Ủy ban nhân dân cấp xã hoặc người đứng đầu cơ quan, tổ chức, đơn vị thuộc, trực thuộc Ủy ban nhân dân cấp tỉnh giao đơn vị có chức năng quản lý về đất đai chủ trì thống kê khu đất, quỹ đất tham chiếu quy định tại khoản 4 và khoản 5 Điều này làm cơ sở xác định giá trị m trong hồ sơ mời thầu.”.
 
-<a id="dieu-44d-khoan-22"></a>
+<a id="dieu-2-khoan-22"></a>
 **22.** Sửa đổi, bổ sung một số khoản của Điều 52 như sau:
 
 a) Sửa đổi, bổ sung điểm b khoản 4 như sau:
@@ -654,17 +631,16 @@ d) Sửa đổi, bổ sung khoản 9 như sau:
 
 “9. Trong quá trình thực hiện dự án đầu tư, trường hợp có yêu cầu phải điều chỉnh dự án đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư theo quy định tại điểm a khoản 1 Điều 76 của Luật Đấu thầu (trừ trường hợp quy định tại khoản 3 và khoản 4 Điều này) hoặc điều chỉnh dự án đầu tư đối với dự án không thuộc diện chấp thuận chủ trương đầu tư dẫn đến thay đổi nội dung hợp đồng dự án, người có thẩm quyền giao bên mời thầu phối hợp với cơ quan đăng ký đầu tư tại địa phương hướng dẫn nhà đầu tư, tổ chức kinh tế do nhà đầu tư trúng thầu thành lập thực hiện thủ tục điều chỉnh dự án đầu tư theo quy định của pháp luật về đầu tư, đồng thời giao bên mời thầu yêu cầu nhà đầu tư cập nhật, cam kết bảo đảm đáp ứng năng lực kỹ thuật, tài chính để thực hiện dự án, rà soát nội dung hợp đồng để sửa đổi, bổ sung sau khi dự án đầu tư được điều chỉnh.”.
 
-<a id="dieu-44d-khoan-23"></a>
+<a id="dieu-2-khoan-23"></a>
 **23.** Sửa đổi, bổ sung khoản 3 Điều 56 như sau:
 
 “3. Phê duyệt hồ sơ mời thầu hoặc ủy quyền cho người đứng đầu cơ quan, tổ chức, đơn vị thuộc, trực thuộc bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh, Ban quản lý khu kinh tế; Chủ tịch Ủy ban nhân dân cấp xã phê duyệt hồ sơ mời thầu.”.
 
-<a id="dieu-44d-khoan-24"></a>
+<a id="dieu-2-khoan-24"></a>
 **24.** Sửa đổi tên Điều 57 như sau:
 
 __“Điều 57. Trách nhiệm của cơ quan, tổ chức, đơn vị thuộc, trực thuộc bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh; Ủy ban nhân dân cấp xã”.__
 
-<a id="dieu-44d-khoan-25"></a>
 **25.** Sửa đổi, bổ sung, bãi bỏ một số khoản Điều 58 như sau:
 
 a) Bãi bỏ khoản 1;
@@ -679,7 +655,7 @@ b) Sở Tài chính các tỉnh, thành phố trực thuộc trung ương đối
 
 Trường hợp cần thiết, người có thẩm quyền xem xét, quyết định thành lập tổ thẩm định gồm các cá nhân có năng lực, kinh nghiệm thuộc cơ quan, tổ chức, đơn vị trực thuộc.”.
 
-<a id="dieu-44d-khoan-26"></a>
+<a id="dieu-2-khoan-26"></a>
 **26.** Sửa đổi, bổ sung một số khoản của Điều 59 như sau:
 
 a) Sửa đổi, bổ sung khoản 5 như sau:
@@ -692,7 +668,7 @@ b) Bổ sung khoản 10a vào sau khoản 10 như sau:
 
 c) Bãi bỏ các khoản 11, khoản 12, khoản 13.
 
-<a id="dieu-44d-khoan-27"></a>
+<a id="dieu-2-khoan-27"></a>
 **27.** Sửa đổi, bổ sung khoản 1 của Điều 60 như sau:
 
 “1. Thẩm quyền kiểm tra hoạt động đấu thầu lựa chọn nhà đầu tư:
@@ -705,7 +681,7 @@ c) Đối với dự án do bộ, cơ quan ngang bộ là cơ quan quyết đị
 
 d) Đối với dự án thuộc phạm vi quản lý của địa phương, Sở Tài chính tổ chức kiểm tra hoạt động lựa chọn nhà đầu tư.”.
 
-<a id="dieu-44d-khoan-28"></a>
+<a id="dieu-2-khoan-28"></a>
 **28.** Sửa đổi, bổ sung một số khoản của Điều 61 như sau:
 
 a) Sửa đổi, bổ sung điểm b khoản 2 như sau:
@@ -732,12 +708,11 @@ d) Bảo mật thông tin theo quy định của pháp luật;
 
 e) Thực hiện các trách nhiệm khác theo quy định của pháp luật về đấu thầu và pháp luật khác có liên quan.”.
 
-<a id="dieu-44d-khoan-29"></a>
+<a id="dieu-2-khoan-29"></a>
 **29.** Bổ sung Điều 61a vào sau Điều 61 như sau:
 
 __“Điều 61a. Xử lý vi phạm trong hoạt động đấu thầu lựa chọn nhà đầu tư__
 
-<a id="dieu-44d-khoan-1"></a>
 **1.** Thời gian cấm tham gia hoạt động đấu thầu đối với tổ chức, cá nhân có hành vi vi phạm, bao gồm cả cá nhân thuộc cơ quan có thẩm quyền, bên mời quan tâm, bên mời thầu, tổ chuyên gia, tổ thẩm định:
 
 a) Cấm tham gia hoạt động đấu thầu từ 03 năm đến 05 năm đối với một trong các hành vi vi phạm các khoản 1, 2, 4 và điểm a khoản 3 Điều 16 của Luật Đấu thầu;
@@ -746,17 +721,14 @@ b) Cấm tham gia hoạt động đấu thầu từ 01 năm đến 03 năm đố
 
 c) Cấm tham gia hoạt động đấu thầu từ 06 tháng đến 01 năm đối với một trong các hành vi vi phạm các điểm a, b, c, d, đ, e khoản 6 và khoản 7 Điều 16 của Luật Đấu thầu.
 
-<a id="dieu-44d-khoan-2"></a>
 **2.** Đối với nhà đầu tư liên danh, việc cấm tham gia hoạt động đấu thầu lựa chọn nhà đầu tư quy định tại khoản 1 Điều này được thực hiện như sau:
 
 a) Chỉ cấm tham gia hoạt động đối với thành viên liên danh có hành vi vi phạm thuộc trường hợp quy định tại các điểm c khoản 3, khoản 4, các điểm b, c, d, đ khoản 5, các điểm a, b, c, d, đ, e khoản 6, khoản 7 Điều 16 của Luật Đấu thầu;
 
 b) Cấm tham gia với tất cả thành viên liên danh khi một hoặc một số thành viên có hành vi vi phạm không thuộc trường hợp quy định tại điểm a khoản này.
 
-<a id="dieu-44d-khoan-3"></a>
 **3.** Thời hiệu áp dụng biện pháp cấm tham gia hoạt động đấu thầu lựa chọn nhà đầu tư quy định tại khoản 1 Điều này là 10 năm tính từ ngày xảy ra hành vi vi phạm.
 
-<a id="dieu-44d-khoan-4"></a>
 **4.** Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh xem xét, ban hành quyết định cấm tham gia hoạt động đấu thầu trong phạm vi quản lý của bộ, ngành, địa phương trong thời hạn 15 ngày kể từ ngày nhận được một trong các tài liệu sau:
 
 a) Văn bản đề nghị của bên mời thầu kèm theo các tài liệu chứng minh hành vi vi phạm;
@@ -767,7 +739,6 @@ c) Kết quả giải quyết kiến nghị của Hội đồng giải quyết k
 
 d) Các văn bản khác của cơ quan nhà nước có thẩm quyền trong đó xác định hành vi vi phạm.
 
-<a id="dieu-44d-khoan-5"></a>
 **5.** Quyết định cấm tham gia hoạt động đấu thầu bao gồm các nội dung:
 
 a) Tên tổ chức, cá nhân vi phạm;
@@ -776,7 +747,6 @@ b) Nội dung vi phạm, căn cứ pháp lý để xử lý vi phạm và thời
 
 c) Hiệu lực thi hành quyết định.
 
-<a id="dieu-44d-khoan-30"></a>
 **30.** Bổ sung Chương VIIIa gồm các Điều 61b, 61c và 61d vào sau Chương VIII như sau:
 
 __“Chương VIIIa__
@@ -784,10 +754,8 @@ __“Chương VIIIa__
 __GIẢI QUYẾT KIẾN NGHỊ TRONG ĐẤU THẦU LỰA CHỌN NHÀ ĐẦU TƯ__
 
 
-<a id="dieu-61b"></a>
 ### Điều 61b. Điều kiện xem xét, giải quyết kiến nghị
 
-<a id="dieu-61b-khoan-1"></a>
 **1.** Đối với kiến nghị về các vấn đề trước khi có thông báo kết quả lựa chọn nhà đầu tư, để được xem xét, giải quyết thì đơn kiến nghị phải đáp ứng đủ các điều kiện sau đây:
 
 a) Đối với kiến nghị về nội dung hồ sơ mời thầu, đơn kiến nghị là đơn của các cơ quan, tổ chức quan tâm đến dự án; đối với các nội dung khác về quá trình tổ chức lựa chọn nhà đầu tư, đơn kiến nghị phải là của nhà đầu tư tham dự thầu;
@@ -796,7 +764,6 @@ b) Đơn kiến nghị phải có chữ ký, đóng dấu (nếu có) được �
 
 c) Nhà đầu tư phải gửi đơn kiến nghị đến bên mời thầu, người có thẩm quyền trong thời hạn quy định tại khoản 1 Điều 61c của Nghị định này.
 
-<a id="dieu-61b-khoan-2"></a>
 **2.** Đối với kiến nghị về kết quả lựa chọn nhà đầu tư, để được xem xét, giải quyết kiến nghị, nhà đầu tư phải đáp ứng đủ các điều kiện sau đây:
 
 a) Đơn kiến nghị phải là của nhà đầu tư tham dự thầu;
@@ -811,14 +778,11 @@ d) Nội dung kiến nghị liên quan đến kết quả đánh giá hồ sơ d
 
 e) Nhà đầu tư phải gửi đơn kiến nghị đến người có thẩm quyền, bộ phận thường trực trong thời hạn quy định tại khoản 2 Điều 61c của Nghị định này.
 
-<a id="dieu-61b-khoan-3"></a>
 **3.** Trường hợp kiến nghị của nhà đầu tư, cơ quan, tổ chức không đáp ứng điều kiện quy định tại khoản 1 và khoản 2 Điều này, người có trách nhiệm giải quyết kiến nghị thông báo bằng văn bản cho nhà đầu tư, cơ quan, tổ chức về việc không xem xét, giải quyết kiến nghị.
 
 
-<a id="dieu-61c"></a>
 ### Điều 61c. Quy trình giải quyết kiến nghị
 
-<a id="dieu-61c-khoan-1"></a>
 **1.** Việc giải quyết kiến nghị về các vấn đề trước khi có thông báo kết quả lựa chọn nhà đầu tư được thực hiện theo quy trình sau đây:
 
 a) Nhà đầu tư, cơ quan, tổ chức gửi đơn kiến nghị về hồ sơ mời thầu đến bên mời thầu trước thời điểm đóng thầu. Nhà đầu tư gửi đơn kiến nghị các nội dung khác về quá trình tổ chức lựa chọn nhà đầu tư đến bên mời thầu trước khi có thông báo kết quả lựa chọn nhà đầu tư.
@@ -829,7 +793,6 @@ c) Trường hợp nhà đầu tư, cơ quan, tổ chức không đồng ý vớ
 
 d) Người có thẩm quyền có văn bản giải quyết kiến nghị gửi đến nhà đầu tư, cơ quan, tổ chức trong thời hạn 07 ngày làm việc kể từ ngày nhận được đơn kiến nghị của nhà đầu tư, cơ quan, tổ chức.
 
-<a id="dieu-61c-khoan-2"></a>
 **2.** Việc giải quyết kiến nghị về kết quả lựa chọn nhà đầu tư được thực hiện theo quy trình sau đây:
 
 a) Nhà đầu tư gửi đơn kiến nghị đến bên mời thầu trong thời hạn 10 ngày kể từ ngày kết quả lựa chọn nhà đầu tư được đăng tải lên Hệ thống mạng đấu thầu quốc gia;
@@ -844,24 +807,19 @@ d) Hội đồng giải quyết kiến nghị xem xét đơn của nhà đầu t
 
 e) Trường hợp cần thiết, Hội đồng giải quyết kiến nghị báo cáo người có thẩm quyền xem xét tạm dừng việc ký kết, thực hiện hợp đồng. Trường hợp chấp thuận đề xuất của Hội đồng giải quyết kiến nghị, trong thời hạn 05 ngày làm việc kể từ ngày nhận được báo cáo của Hội đồng, người có thẩm quyền có văn bản thông báo cho bên mời thầu tạm dừng việc ký kết, thực hiện hợp đồng, trong đó xác định rõ thời gian tạm dừng.
 
-<a id="dieu-61c-khoan-3"></a>
 **3.** Văn bản giải quyết kiến nghị được gửi đến nhà đầu tư, cơ quan, tổ chức có đơn kiến nghị trong thời hạn 05 ngày làm việc kể từ ngày bên mời thầu, người có thẩm quyền. Văn bản giải quyết kiến nghị phải có kết luận về nội dung mà nhà đầu tư kiến nghị, trong đó:
 
 a) Trường hợp kiến nghị được kết luận là đúng thì trong văn bản giải quyết kiến nghị phải nêu rõ biện pháp, cách thức và thời gian để khắc phục hậu quả (nếu có);
 
 b) Trường hợp kiến nghị của nhà đầu tư được kết luận là không đúng thì văn bản trả lời phải giải thích rõ lý do.
 
-<a id="dieu-61c-khoan-4"></a>
 **4.** Trường hợp không đồng ý với quyết định giải quyết kiến nghị của bên mời thầu, người có thẩm quyền, Hội đồng giải quyết kiến nghị, nhà đầu tư có quyền khởi kiện ra Tòa án.
 
-<a id="dieu-61c-khoan-5"></a>
 **5.** Nhà đầu tư được quyền rút đơn kiến nghị trong quá trình giải quyết kiến nghị. Văn bản đề nghị rút đơn kiến nghị phải được đại diện hợp pháp của nhà đầu tư hoặc người ký đơn dự thầu ký tên, đóng dấu (nếu có).
 
 
-<a id="dieu-61d"></a>
 ### Điều 61d. Thành phần, trách nhiệm và hoạt động của Hội đồng giải quyết kiến nghị
 
-<a id="dieu-61d-khoan-1"></a>
 **1.** Hội đồng giải quyết kiến nghị và bộ phận thường trực được quy định như sau:
 
 a) Hội đồng giải quyết kiến nghị do Bộ trưởng Bộ Tài chính thành lập có trách nhiệm giải quyết kiến nghị trong trường hợp Thủ tướng Chính phủ yêu cầu;
@@ -872,7 +830,6 @@ c) Hội đồng giải quyết kiến nghị do Chủ tịch Ủy ban nhân dâ
 
 Bộ phận thường trực thực hiện các nhiệm vụ về hành chính do Chủ tịch Hội đồng giải quyết kiến nghị quy định; tiếp nhận và quản lý chi phí do nhà thầu có kiến nghị nộp.
 
-<a id="dieu-61d-khoan-2"></a>
 **2.** Thành phần Hội đồng giải quyết kiến nghị
 
 a) Hội đồng giải quyết kiến nghị gồm Chủ tịch, Phó Chủ tịch (nếu cần thiết), bộ phận thường trực, đại diện của cơ quan có liên quan và đại diện của hiệp hội nghề nghiệp, chuyên gia, nhà khoa học (nếu có);
@@ -881,7 +838,6 @@ b) Chủ tịch Hội đồng giải quyết kiến nghị quy định tại đi
 
 c) Thành viên Hội đồng giải quyết kiến nghị không được là người có quan hệ gia đình theo quy định của Luật Doanh nghiệp với người ký đơn kiến nghị, cá nhân thuộc tổ chuyên gia, tổ thẩm định và người ký quyết định phê duyệt kết quả lựa chọn nhà đầu tư.
 
-<a id="dieu-61d-khoan-3"></a>
 **3.** Hoạt động của Hội đồng giải quyết kiến nghị được quy định như sau:
 
 a) Hội đồng giải quyết kiến nghị được thành lập trong thời hạn 05 ngày làm việc kể từ ngày bộ phận thường trực nhận được đơn kiến nghị do nhà đầu tư nộp theo quy định tại điểm đ khoản 2 Điều 61b của Nghị định này;
@@ -892,7 +848,7 @@ c) Hội đồng giải quyết kiến nghị có quyền yêu cầu nhà đầu
 
 d) Hội đồng giải quyết kiến nghị tự giải thể sau khi hoàn thành nhiệm vụ.”.
 
-<a id="dieu-61d-khoan-31"></a>
+<a id="dieu-2-khoan-31"></a>
 **31.** Sửa đổi, bổ sung một số khoản của Điều 62 như sau:
 
 a) Sửa đổi, bổ sung khoản 1 như sau:
@@ -903,19 +859,19 @@ b) Sửa đổi, bổ sung khoản 2 như sau:
 
 “2. Từ ngày 01 tháng 01 năm 2027: Thực hiện lựa chọn nhà đầu tư qua mạng đối với dự án đầu tư có sử dụng đất áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế trong nước theo phương thức một giai đoạn một túi hồ sơ, một giai đoạn hai túi hồ sơ theo quy định tại Điều 64 của Nghị định này lên Hệ thống.”.
 
-<a id="dieu-61d-khoan-32"></a>
+<a id="dieu-2-khoan-32"></a>
 **32.** Bãi bỏ Điều 67.
 
-<a id="dieu-61d-khoan-33"></a>
+<a id="dieu-2-khoan-33"></a>
 **33.** Bãi bỏ cụm từ “kinh nghiệm”, “và kinh nghiệm”, “tài liệu chứng minh kinh nghiệm thực hiện dự án tương tự” tại các điều, khoản sau: khoản 4 Điều 18; khoản 1 Điều 20; Điều 21; điểm b khoản 1 Điều 22; điểm b khoản 1 và điểm b khoản 4 Điều 24; điểm đ khoản 2, khoản 3, khoản 6 Điều 39; khoản 2 và khoản 4 Điều 41; khoản 2, khoản 3, khoản 4 Điều 45; khoản 6 Điều 46; điểm b và điểm e khoản 1 Điều 50; khoản 10 Điều 59; điểm b khoản 3 Điều 63; điểm b khoản 3 Điều 64; điểm b khoản 1 Điều 65.
 
-<a id="dieu-61d-khoan-34"></a>
+<a id="dieu-2-khoan-34"></a>
 **34.** Thay thế cụm từ “dự án đầu tư xây dựng công trình năng lượng” bằng cụm từ “dự án đầu tư kinh doanh điện lực” tại các điều, khoản sau: điểm i khoản 2 Điều 4, khoản 1 Điều 14; điểm d khoản 2 Điều 19; khoản 4 Điều 45; điểm m khoản 1 và điểm b khoản 3 Điều 47; khoản 2 Điều 49.
 
-<a id="dieu-61d-khoan-35"></a>
+<a id="dieu-2-khoan-35"></a>
 **35.** Thay thế cụm từ “Bộ Kế hoạch và Đầu tư” bằng cụm từ “Bộ Tài chính” tại điểm a khoản 1 Điều 60; thay thế cụm từ “Sở Kế hoạch và Đầu tư” bằng cụm từ “Sở Tài chính” tại điểm b khoản 2 Điều 11.
 
-<a id="dieu-61d-khoan-36"></a>
+<a id="dieu-2-khoan-36"></a>
 **36.** Thay thế cụm từ “Hội đồng tư vấn” bằng cụm từ “Hội đồng giải quyết kiến nghị” tại Điều 8.
 
 

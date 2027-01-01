@@ -26,7 +26,6 @@ pdf_anchor:
   pdf_origin: gazette_scan_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng
 
@@ -146,3 +145,14 @@ b) Việc điều chỉnh thiết kế xây dựng làm thay đổi các tiêu c
 
 <a id="dieu-5-khoan-2"></a>
 **2.** Trong quá trình thực hiện nếu có vướng mắc đề nghị tổ chức, cá nhân gửi ý kiến về Bộ Xây dựng để xem xét, giải quyết./.
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./tables/`](./tables/):
+
+- 📊 **[Phụ lục I: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT](./annexes/phu_luc_i_phan_cap_cong_trinh_xay_dung_theo_muc_do.md)**
+- 📊 **[Phụ lục II: PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU](./annexes/phu_luc_ii_phan_cap_cong_trinh_xay_dung_theo_quy_mo.md)**
+- 📊 **[Phụ lục III: VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH](./annexes/phu_luc_iii_vi_du_xac_dinh_cap_cong_trinh.md)**

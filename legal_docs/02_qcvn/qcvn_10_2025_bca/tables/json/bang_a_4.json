@@ -1,80 +1,84 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_a_4",
   "table_number": "A.4",
-  "table_title": "Bảng A.4 - Đối với thiết bị",
+  "part_id": null,
+  "title": "Bảng A.4 - Đối với thiết bị",
+  "title_source": "caption",
   "archetype": "2d_matrix",
-  "columns": [
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 4,
+  "headers": [
     "STT",
     "Đối tượng bảo vệ",
     "Hệ thống báo cháy tự động",
     "Hệ thống chữa cháy tự động"
   ],
-  "row_count": 10,
-  "col_count": 4,
+  "rows": [
+    {
+      "STT": "1",
+      "Đối tượng bảo vệ": "Buồng sơn sử dụng chất lỏng dễ cháy hoặc chất lỏngcháy(1)",
+      "Hệ thống báo cháy tự động": "-",
+      "Hệ thống chữa cháy tự động": "Không phụ thuộc vào quy mô"
+    },
+    {
+      "STT": "2",
+      "Đối tượng bảo vệ": "Tháp thu hồi chất thải (ví dụ: bụi, than, mùn)dễ cháy(1)",
+      "Hệ thống báo cháy tự động": "-",
+      "Hệ thống chữa cháy tự động": "Không phụ thuộc vào quy mô"
+    },
+    {
+      "STT": "3",
+      "Đối tượng bảo vệ": "Máybiến áplàm mát bằngdầu:",
+      "Hệ thống báo cháy tự động": "",
+      "Hệ thống chữa cháy tự động": ""
+    },
+    {
+      "STT": "3.1",
+      "Đối tượng bảo vệ": "Điện áp 110 kV được đặt trong gian phòngcủa trạm biến áp",
+      "Hệ thống báo cháy tự động": "Không phụ thuộc công suất",
+      "Hệ thống chữa cháy tự động": "Công suất từ 63 MVA trở lên"
+    },
+    {
+      "STT": "3.2",
+      "Đối tượng bảo vệ": "Điện áp 110 kV lắp đặt trong các nhà máyđiện",
+      "Hệ thống báo cháy tự động": "Công suất từ 63 MVA trở lên",
+      "Hệ thống chữa cháy tự động": "Công suất từ 63 MVA trở lên"
+    },
+    {
+      "STT": "3.3",
+      "Đối tượng bảo vệ": "Điện áp 220 kV",
+      "Hệ thống báo cháy tự động": "Không phụ thuộc công suất",
+      "Hệ thống chữa cháy tự động": "Công suất từ 200 MVA trở lên"
+    },
+    {
+      "STT": "3.4",
+      "Đối tượng bảo vệ": "Điện áp 500 kV trở lên",
+      "Hệ thống báo cháy tự động": "Không phụ thuộc công suất",
+      "Hệ thống chữa cháy tự động": "Không phụ thuộc công suất"
+    },
+    {
+      "STT": "4",
+      "Đối tượng bảo vệ": "Máy biến áp của trạm biến áp không người trực",
+      "Hệ thống báo cháy tự động": "Không phụ thuộc công suất",
+      "Hệ thống chữa cháy tự động": "Công suất từ 125 MVA trở lên"
+    },
+    {
+      "STT": "5",
+      "Đối tượng bảo vệ": "Máy biến áp đặt trong gian phòng của nhà có công năng khác (không bao gồm mục 3 của bảngnày)",
+      "Hệ thống báo cháy tự động": "Không phụ thuộc công suất",
+      "Hệ thống chữa cháy tự động": "Công suất từ 63 MVA trở lên hoặc điện áp từ 110 kV trở lên"
+    },
+    {
+      "STT": "6",
+      "Đối tượng bảo vệ": "Các trạm điện thử nghiệm dùng máy phát điện diezel, xăng thiết kế trên xe ô tô hoặc rơ moóc",
+      "Hệ thống báo cháy tự động": "-",
+      "Hệ thống chữa cháy tự động": "Không phụ thuộc vào diện tích"
+    }
+  ],
   "footnotes": [
     "(1) Cho phép sử dụng thiết bị chữa cháy tự động thay thế hệ thống chữa cháy tự động.",
     "CHÚ THÍCH: Dấu “-” trong các bảng tại Phụ lục A được hiểu là không bắt buộc phải trang bị hệ thống báo cháy tự động/chữa cháy tự động."
-  ],
-  "rows": [
-    [
-      "1",
-      "Buồng sơn sử dụng chất lỏng dễ cháy hoặc chất lỏngcháy(1)",
-      "-",
-      "Không phụ thuộc vào quy mô"
-    ],
-    [
-      "2",
-      "Tháp thu hồi chất thải (ví dụ: bụi, than, mùn)dễ cháy(1)",
-      "-",
-      "Không phụ thuộc vào quy mô"
-    ],
-    [
-      "3",
-      "Máybiến áplàm mát bằngdầu:",
-      "",
-      ""
-    ],
-    [
-      "3.1",
-      "Điện áp 110 kV được đặt trong gian phòngcủa trạm biến áp",
-      "Không phụ thuộc công suất",
-      "Công suất từ 63 MVA trở lên"
-    ],
-    [
-      "3.2",
-      "Điện áp 110 kV lắp đặt trong các nhà máyđiện",
-      "Công suất từ 63 MVA trở lên",
-      "Công suất từ 63 MVA trở lên"
-    ],
-    [
-      "3.3",
-      "Điện áp 220 kV",
-      "Không phụ thuộc công suất",
-      "Công suất từ 200 MVA trở lên"
-    ],
-    [
-      "3.4",
-      "Điện áp 500 kV trở lên",
-      "Không phụ thuộc công suất",
-      "Không phụ thuộc công suất"
-    ],
-    [
-      "4",
-      "Máy biến áp của trạm biến áp không người trực",
-      "Không phụ thuộc công suất",
-      "Công suất từ 125 MVA trở lên"
-    ],
-    [
-      "5",
-      "Máy biến áp đặt trong gian phòng của nhà có công năng khác (không bao gồm mục 3 của bảngnày)",
-      "Không phụ thuộc công suất",
-      "Công suất từ 63 MVA trở lên hoặc điện áp từ 110 kV trở lên"
-    ],
-    [
-      "6",
-      "Các trạm điện thử nghiệm dùng máy phát điện diezel, xăng thiết kế trên xe ô tô hoặc rơ moóc",
-      "-",
-      "Không phụ thuộc vào diện tích"
-    ]
   ]
 }

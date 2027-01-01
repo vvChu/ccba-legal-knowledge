@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_40_2026_tt_bxd",
+  "total_annexes": 4,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_tong_hop_chi_phi_bao_tri_cong_trinh_xay_dung",
+      "code": "Phụ lục I",
+      "title": "TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_tong_hop_chi_phi_bao_tri_cong_trinh_xay_dung.md",
+      "sha256": "de08864771084be071fe207a2625a10b9f7f66a7738c922a5da02f4a9c63c84d",
+      "clauses_count": 1,
+      "pdf_page_start": 5,
+      "pdf_page_end": 5,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-3",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh",
+      "code": "Phụ lục II",
+      "title": "DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh.md",
+      "sha256": "8d9cad8a4bb9a5ecd3955adf259ac22fcaa44f09085eb984ef7ef9e4cdb1ea69",
+      "clauses_count": 1,
+      "pdf_page_start": 6,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-1",
+        "dieu-3-khoan-2",
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung",
+      "code": "Phụ lục III",
+      "title": "DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung.md",
+      "sha256": "8323fc92ce45f87911b8cd33aa86d9502918b5657f579e7458031a543e00f65d",
+      "clauses_count": 1,
+      "pdf_page_start": 11,
+      "pdf_page_end": 14,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-1",
+        "dieu-4-khoan-3",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iv_chi_phi_quan_ly_cua_chu_so_huu_chu_su_dung",
+      "code": "Phụ lục IV",
+      "title": "CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iv_chi_phi_quan_ly_cua_chu_so_huu_chu_su_dung.md",
+      "sha256": "8fdfd0b28822966cf0f4788dea6f438afbbe8fc072044cd0412404c222ca67e7",
+      "clauses_count": 1,
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "dieu-5-khoan-3",
+        "phu-luc-iv"
+      ]
+    }
+  ]
+}

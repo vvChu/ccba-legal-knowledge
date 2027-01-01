@@ -13,7 +13,7 @@
       "title": "Bang 01",
       "title_source": "caption",
       "rows_count": 126,
-      "columns_count": 4,
+      "columns_count": 3,
       "headers": [
         "Tỉnh, Thành phố",
         "Thành phố, Thị xã, Quận, Huyện",
@@ -23,8 +23,8 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 94,
-      "pdf_page_end": 619,
+      "pdf_page_start": 31,
+      "pdf_page_end": 31,
       "referenced_by_clauses": []
     },
     {
@@ -48,8 +48,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 43,
+      "pdf_page_end": 43,
       "referenced_by_clauses": []
     },
     {
@@ -61,7 +61,7 @@
       "title": "Bang 03",
       "title_source": "caption",
       "rows_count": 1,
-      "columns_count": 9,
+      "columns_count": 8,
       "headers": [
         "T, năm",
         "5",
@@ -76,8 +76,8 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 65,
+      "pdf_page_end": 65,
       "referenced_by_clauses": []
     },
     {
@@ -89,7 +89,7 @@
       "title": "Bang 04",
       "title_source": "caption",
       "rows_count": 1,
-      "columns_count": 10,
+      "columns_count": 9,
       "headers": [
         "T, năm",
         "1",
@@ -105,8 +105,8 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 65,
+      "pdf_page_end": 65,
       "referenced_by_clauses": []
     },
     {
@@ -129,8 +129,8 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 71,
+      "pdf_page_end": 71,
       "referenced_by_clauses": []
     },
     {
@@ -141,7 +141,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bang 06",
       "title_source": "caption",
-      "rows_count": 433,
+      "rows_count": 432,
       "columns_count": 6,
       "headers": [
         "Địa danh",
@@ -155,8 +155,8 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 88,
+      "pdf_page_end": 88,
       "referenced_by_clauses": []
     },
     {
@@ -167,17 +167,19 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bang 07",
       "title_source": "caption",
-      "rows_count": 3,
-      "columns_count": 7,
+      "rows_count": 2,
+      "columns_count": 1,
       "headers": [
         "I. Kiểu công trình (Nhà xây dựng thiếu biện pháp kháng chấn) Kiểu A: Nhà xây tường bằng đá có độ cứng kém, kiến trúc nông thôn; nhà xây tường bằng đất phiến, bằng đất sét. Kiểu B: Nhà gạch thông thường, nhà kiểu khối lớn và bằng vật liệu đúc sẵn, nhà kiến trúc nửa gỗ, nhà xây bằng đá đẽo cứng. Kiểu C: Nhà bằng bê tông cốt sắt, nhà bằng gỗ tốt."
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 1,
+      "footnotes": [
+        "1) Nguồn: Phụ lục VIII, A., Quyết định số 18/2021/QĐ-TTg của TTCP ngày 22/4/2021."
+      ],
+      "pdf_page_start": 105,
+      "pdf_page_end": 105,
       "referenced_by_clauses": []
     },
     {
@@ -189,7 +191,7 @@
       "title": "Bang 08",
       "title_source": "caption",
       "rows_count": 6,
-      "columns_count": 4,
+      "columns_count": 3,
       "headers": [
         "Cường độ chấn động bề mặt (hay cấp động đất), I",
         "Đỉnh gia tốc nền tham chiếu, agR",
@@ -202,8 +204,8 @@
         "1) Nguồn: Phụ lục VIII, B., Quyết định số 18/2021/QĐ-TTg của TTCP ngày 22/4/2021.",
         "CHÚ THÍCH: Trong Bảng 6.4, trị số agR là đỉnh gia tốc nền tham chiếu xác định cho nền loại A (đá, đá cứng), chu kỳ lặp 500 năm, khi chuyển đổi thì cường độ chấn động bề mặt trong Bảng 6.4 là cấp động đất theo thang MSK -64 cũng tương ứng với nền loại A, chu kỳ lặp 500 năm; g = 9,81 m/s2 (gia tốc trọng trường)."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 106,
+      "pdf_page_end": 106,
       "referenced_by_clauses": []
     },
     {
@@ -228,8 +230,8 @@
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 112,
+      "pdf_page_end": 112,
       "referenced_by_clauses": []
     },
     {
@@ -262,8 +264,8 @@
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 118,
+      "pdf_page_end": 118,
       "referenced_by_clauses": []
     },
     {
@@ -296,8 +298,8 @@
       "json_path": "tables/json/bang_11.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 122,
+      "pdf_page_end": 122,
       "referenced_by_clauses": []
     },
     {
@@ -330,8 +332,8 @@
       "json_path": "tables/json/bang_12.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 126,
+      "pdf_page_end": 126,
       "referenced_by_clauses": []
     },
     {
@@ -364,8 +366,8 @@
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 130,
+      "pdf_page_end": 130,
       "referenced_by_clauses": []
     },
     {
@@ -398,8 +400,8 @@
       "json_path": "tables/json/bang_14.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 134,
+      "pdf_page_end": 134,
       "referenced_by_clauses": []
     },
     {
@@ -432,8 +434,8 @@
       "json_path": "tables/json/bang_15.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 138,
+      "pdf_page_end": 138,
       "referenced_by_clauses": []
     },
     {
@@ -465,8 +467,8 @@
       "json_path": "tables/json/bang_16.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 142,
+      "pdf_page_end": 142,
       "referenced_by_clauses": []
     },
     {
@@ -499,8 +501,8 @@
       "json_path": "tables/json/bang_17.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 174,
+      "pdf_page_end": 174,
       "referenced_by_clauses": []
     },
     {
@@ -533,8 +535,8 @@
       "json_path": "tables/json/bang_18.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 178,
+      "pdf_page_end": 178,
       "referenced_by_clauses": []
     },
     {
@@ -567,8 +569,8 @@
       "json_path": "tables/json/bang_19.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 182,
+      "pdf_page_end": 182,
       "referenced_by_clauses": []
     },
     {
@@ -601,8 +603,8 @@
       "json_path": "tables/json/bang_20.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 186,
+      "pdf_page_end": 186,
       "referenced_by_clauses": []
     },
     {
@@ -634,8 +636,8 @@
       "json_path": "tables/json/bang_21.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 190,
+      "pdf_page_end": 190,
       "referenced_by_clauses": []
     },
     {
@@ -647,7 +649,7 @@
       "title": "Bang 22",
       "title_source": "caption",
       "rows_count": 1320,
-      "columns_count": 23,
+      "columns_count": 22,
       "headers": [
         "Nhiệt độ, ºC",
         "> 20; ≤ 24",
@@ -676,8 +678,8 @@
       "json_path": "tables/json/bang_22.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 222,
+      "pdf_page_end": 222,
       "referenced_by_clauses": []
     },
     {
@@ -710,8 +712,8 @@
       "json_path": "tables/json/bang_23.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 273,
+      "pdf_page_end": 273,
       "referenced_by_clauses": []
     },
     {
@@ -744,8 +746,8 @@
       "json_path": "tables/json/bang_24.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 279,
+      "pdf_page_end": 279,
       "referenced_by_clauses": []
     },
     {
@@ -780,8 +782,8 @@
       "json_path": "tables/json/bang_25.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 314,
+      "pdf_page_end": 314,
       "referenced_by_clauses": []
     },
     {
@@ -814,8 +816,8 @@
       "json_path": "tables/json/bang_26.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 317,
+      "pdf_page_end": 317,
       "referenced_by_clauses": []
     },
     {
@@ -848,8 +850,8 @@
       "json_path": "tables/json/bang_27.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 318,
+      "pdf_page_end": 318,
       "referenced_by_clauses": []
     },
     {
@@ -883,8 +885,8 @@
       "json_path": "tables/json/bang_28.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 319,
+      "pdf_page_end": 319,
       "referenced_by_clauses": []
     },
     {
@@ -918,8 +920,8 @@
       "json_path": "tables/json/bang_29.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 341,
+      "pdf_page_end": 341,
       "referenced_by_clauses": []
     },
     {
@@ -952,8 +954,8 @@
       "json_path": "tables/json/bang_30.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 363,
+      "pdf_page_end": 363,
       "referenced_by_clauses": []
     },
     {
@@ -985,8 +987,8 @@
       "json_path": "tables/json/bang_31.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 369,
+      "pdf_page_end": 369,
       "referenced_by_clauses": []
     },
     {
@@ -1016,8 +1018,8 @@
       "json_path": "tables/json/bang_32.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 402,
+      "pdf_page_end": 402,
       "referenced_by_clauses": []
     },
     {
@@ -1050,8 +1052,8 @@
       "json_path": "tables/json/bang_33.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 445,
+      "pdf_page_end": 445,
       "referenced_by_clauses": []
     },
     {
@@ -1084,8 +1086,8 @@
       "json_path": "tables/json/bang_34.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 451,
+      "pdf_page_end": 451,
       "referenced_by_clauses": []
     },
     {
@@ -1115,8 +1117,8 @@
       "json_path": "tables/json/bang_35.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 457,
+      "pdf_page_end": 457,
       "referenced_by_clauses": []
     },
     {
@@ -1149,8 +1151,8 @@
       "json_path": "tables/json/bang_36.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 462,
+      "pdf_page_end": 462,
       "referenced_by_clauses": []
     },
     {
@@ -1183,8 +1185,8 @@
       "json_path": "tables/json/bang_37.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 466,
+      "pdf_page_end": 466,
       "referenced_by_clauses": []
     },
     {
@@ -1218,8 +1220,8 @@
       "json_path": "tables/json/bang_38.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 495,
+      "pdf_page_end": 495,
       "referenced_by_clauses": []
     },
     {
@@ -1252,8 +1254,8 @@
       "json_path": "tables/json/bang_39.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 557,
+      "pdf_page_end": 557,
       "referenced_by_clauses": []
     },
     {
@@ -1286,8 +1288,8 @@
       "json_path": "tables/json/bang_40.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 561,
+      "pdf_page_end": 561,
       "referenced_by_clauses": []
     },
     {
@@ -1320,8 +1322,8 @@
       "json_path": "tables/json/bang_41.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 565,
+      "pdf_page_end": 565,
       "referenced_by_clauses": []
     },
     {
@@ -1354,8 +1356,8 @@
       "json_path": "tables/json/bang_42.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 569,
+      "pdf_page_end": 569,
       "referenced_by_clauses": []
     },
     {
@@ -1388,8 +1390,8 @@
       "json_path": "tables/json/bang_43.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 573,
+      "pdf_page_end": 573,
       "referenced_by_clauses": []
     },
     {
@@ -1421,8 +1423,8 @@
       "json_path": "tables/json/bang_44.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 580,
+      "pdf_page_end": 580,
       "referenced_by_clauses": []
     },
     {
@@ -1446,8 +1448,8 @@
       "json_path": "tables/json/bang_45.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 581,
+      "pdf_page_end": 581,
       "referenced_by_clauses": []
     },
     {
@@ -1470,8 +1472,8 @@
       "json_path": "tables/json/bang_46.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 582,
+      "pdf_page_end": 582,
       "referenced_by_clauses": []
     },
     {
@@ -1506,8 +1508,8 @@
       "json_path": "tables/json/bang_47.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 590,
+      "pdf_page_end": 590,
       "referenced_by_clauses": []
     },
     {
@@ -1543,8 +1545,8 @@
       "json_path": "tables/json/bang_48.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 600,
+      "pdf_page_end": 600,
       "referenced_by_clauses": []
     },
     {
@@ -1556,7 +1558,7 @@
       "title": "Bang 49",
       "title_source": "caption",
       "rows_count": 589,
-      "columns_count": 5,
+      "columns_count": 4,
       "headers": [
         "Tỉnh, thành phố trực thuộc Trung ương",
         "TP/Huyện/Thị xã (hoặc tương đương)",
@@ -1567,8 +1569,8 @@
       "json_path": "tables/json/bang_49.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 603,
+      "pdf_page_end": 603,
       "referenced_by_clauses": []
     }
   ]

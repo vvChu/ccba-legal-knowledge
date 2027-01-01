@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_5",
+  "table_number": "f_5",
+  "part_id": null,
   "title": "Bảng F.5 - Cột bê tông cốt thép (có 4 mặt đều tiếp xúc với lửa)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 7,
   "headers": [
     "Đặc điểm",
     "Giá trị nhỏ nhất của thông số, mm, để bảo đảm giới hạn chịu lửa - R 240",
@@ -76,7 +84,7 @@
     }
   ],
   "footnotes": [
-    "1) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1",
-    "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2 CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời."
+    "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2 CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời.",
+    "1) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1"
   ]
 }

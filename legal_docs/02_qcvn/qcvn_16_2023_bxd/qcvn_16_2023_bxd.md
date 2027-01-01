@@ -829,19 +829,19 @@ Hiệu lực của Giấy chứng nhận hợp quy chỉ có giá trị cho lô 
 <a id="muc-3-3-1"></a>
 ### 3.3.1  Đối với hàng hóa vật liệu xây dựng nhập khẩu quy định tại Phần 2 của Quy chuẩn, người nhập khẩu phải thực hiện:
 
-a) \- Đăng ký kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu thực hiện tại Cơ quan kiểm tra tại địa phương nơi nhập khẩu sản phẩm, hàng hóa.
+a) Đăng ký kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu thực hiện tại Cơ quan kiểm tra tại địa phương nơi nhập khẩu sản phẩm, hàng hóa.
 
-b) \- Khi đăng ký kiểm tra nhà nước, phải xác định tên Tổ chức chứng nhận hợp quy, tên Tổ chức thử nghiệm thực hiện việc thử nghiệm, đánh giá chứng nhận chất lượng hàng hóa nhập khẩu trên Bản đăng ký theo Mẫu số 01-Nghị định số 74/2018/NĐ-CP ngày 15/5/2018 của Chính phủ, được sửa đổi, bổ sung theo khoản 9 Điều 4 của Nghị định số 154/2018/NĐ-CP ngày 09/11/2018 của Chính phủ. Cơ quan kiểm tra xác nhận người nhập khẩu đã đăng ký kiểm tra chất lượng hàng hóa nhập khẩu trên bản đăng ký.
+b) Khi đăng ký kiểm tra nhà nước, phải xác định tên Tổ chức chứng nhận hợp quy, tên Tổ chức thử nghiệm thực hiện việc thử nghiệm, đánh giá chứng nhận chất lượng hàng hóa nhập khẩu trên Bản đăng ký theo Mẫu số 01-Nghị định số 74/2018/NĐ-CP ngày 15/5/2018 của Chính phủ, được sửa đổi, bổ sung theo khoản 9 Điều 4 của Nghị định số 154/2018/NĐ-CP ngày 09/11/2018 của Chính phủ. Cơ quan kiểm tra xác nhận người nhập khẩu đã đăng ký kiểm tra chất lượng hàng hóa nhập khẩu trên bản đăng ký.
 
-c) \- Người nhập khẩu nộp bản đăng ký có xác nhận của Cơ quan kiểm tra cho Cơ quan hải quan để được phép thông quan hàng hóa;
+c) Người nhập khẩu nộp bản đăng ký có xác nhận của Cơ quan kiểm tra cho Cơ quan hải quan để được phép thông quan hàng hóa;
 
-d) \- Trong thời hạn 15 ngày làm việc (đối với nhóm sản phẩm xi măng, phụ gia cho xi măng, bê tông và vữa là 35 ngày làm việc) kể từ ngày thông quan hàng hóa, người nhập khẩu phải nộp bản sao y bản chính (có ký tên và đóng dấu của người nhập khẩu), Giấy chứng nhận hợp quy và kết quả kiểm tra chất lượng hàng hóa (được thực hiện bởi tổ chức chứng nhận hợp quy và tổ chức thử nghiệm đã có tên trong bản đăng ký nộp cho Cơ quan kiểm tra trước đó) phù hợp với Bảng 1 của quy chuẩn này cho Cơ quan kiểm tra.
+d) Trong thời hạn 15 ngày làm việc (đối với nhóm sản phẩm xi măng, phụ gia cho xi măng, bê tông và vữa là 35 ngày làm việc) kể từ ngày thông quan hàng hóa, người nhập khẩu phải nộp bản sao y bản chính (có ký tên và đóng dấu của người nhập khẩu), Giấy chứng nhận hợp quy và kết quả kiểm tra chất lượng hàng hóa (được thực hiện bởi tổ chức chứng nhận hợp quy và tổ chức thử nghiệm đã có tên trong bản đăng ký nộp cho Cơ quan kiểm tra trước đó) phù hợp với Bảng 1 của quy chuẩn này cho Cơ quan kiểm tra.
 
-đ) \- Trường hợp, hàng hóa đã được Tổ chức chứng nhận đánh giá tại nước xuất khẩu, trong thời hạn 03 ngày làm việc kể từ ngày thông quan, người nhập khẩu phải nộp bản sao y bản chính (có ký tên và đóng dấu của người nhập khẩu), Giấy chứng nhận hợp quy cho Cơ quan kiểm tra.
+đ) Trường hợp, hàng hóa đã được Tổ chức chứng nhận đánh giá tại nước xuất khẩu, trong thời hạn 03 ngày làm việc kể từ ngày thông quan, người nhập khẩu phải nộp bản sao y bản chính (có ký tên và đóng dấu của người nhập khẩu), Giấy chứng nhận hợp quy cho Cơ quan kiểm tra.
 
-e) \- Trường hợp, người nhập khẩu thực hiện đăng ký kiểm tra chất lượng trên Cổng thông tin một cửa quốc gia thì thực hiện đăng ký kiểm tra và trả kết quả kiểm tra chất lượng thông qua Cổng thông tin một cửa quốc gia.
+e) Trường hợp, người nhập khẩu thực hiện đăng ký kiểm tra chất lượng trên Cổng thông tin một cửa quốc gia thì thực hiện đăng ký kiểm tra và trả kết quả kiểm tra chất lượng thông qua Cổng thông tin một cửa quốc gia.
 
-g) \- Người nhập khẩu hoàn toàn chịu trách nhiệm trước pháp luật về chất lượng hàng hóa do mình nhập khẩu.
+g) Người nhập khẩu hoàn toàn chịu trách nhiệm trước pháp luật về chất lượng hàng hóa do mình nhập khẩu.
 
 
 <a id="muc-3-3-2"></a>
@@ -972,7 +972,6 @@ Toàn bộ 12 Phụ lục kỹ thuật chuyên đề đã được module hóa t
 
 | Ký hiệu | Tên Phụ Lục | Tính chất | Liên kết Tập tin |
 | :---: | :--- | :---: | :---: |
-| **Phụ lục 1** |  | Quy định | [📑 **Xem Phụ lục**](annexes/phu_luc_1.md#phu-luc-1) |
 | **Phụ lục A** | Xi măng poóc lăng bền sun phát | Quy định | [📑 **Xem Phụ lục**](annexes/phu_luc_a_xi_mang_pooc_lang_ben_sun_phat.md#phu-luc-a) |
 | **Phụ lục B** | Tro bay dùng cho bê tông, vữa xây và xi măng | Quy định | [📑 **Xem Phụ lục**](annexes/phu_luc_b_tro_bay_dung_cho_be_tong_vua_xay_va_xi_mang.md#phu-luc-b) |
 | **Phụ lục C** | Gạch gốm ốp lát | Quy định | [📑 **Xem Phụ lục**](annexes/phu_luc_c_gach_gom_op_lat.md#phu-luc-c) |
@@ -990,4 +989,3 @@ Toàn bộ 12 Phụ lục kỹ thuật chuyên đề đã được module hóa t
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
 - **Tra cứu 25 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).

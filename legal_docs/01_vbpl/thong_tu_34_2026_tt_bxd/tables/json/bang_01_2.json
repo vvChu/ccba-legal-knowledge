@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_2",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 1.2 Phân cấp công trình sử dụng cho mục đích sản xuất công nghiệp (công trình công nghiệp)",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 144,
+  "unit": null,
+  "rows_count": 143,
   "columns_count": 8,
   "headers": [
     "STT",
@@ -16,7 +19,7 @@
     "Cấp công trình — III",
     "Cấp công trình — IV"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1.2.1",
       "Loại công trình": "Công trình sản xuất vật liệu xây dựng, sản phẩm xây dựng",
@@ -1449,7 +1452,6 @@
     }
   ],
   "footnotes": [
-    "Ghi chú:",
     "- Công trình công nghiệp khác có mục đích sử dụng phù hợp với loại công trình nêu trong Bảng 1.2 thì sử dụng Bảng 1.2 để xác định cấp theo mức độ quan trọng hoặc quy mô công suất.",
     "- Các chữ viết tắt trong Bảng 1.2: QTC là quy tiêu chuẩn; TCS là Tổng công suất, TSL là Tổng sản lượng, Tổng công suất (hoặc Tổng sản lượng) được tính cho toàn bộ các dây chuyền công nghệ thuộc dự án.",
     "- Tham khảo các ví dụ xác định cấp công trình công nghiệp trong Phụ lục III."

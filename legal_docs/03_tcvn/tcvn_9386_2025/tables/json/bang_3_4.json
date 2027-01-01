@@ -1,31 +1,35 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_4",
   "table_number": "3.4",
-  "table_title": "Bảng 3.4 - Giá trị các tham số mô tả phổ phản ứng đàn hồi theo phương đứng",
+  "part_id": null,
+  "title": "Bảng 3.4 - Giá trị các tham số mô tả phổ phản ứng đàn hồi theo phương đứng",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 5,
   "headers": [
     "Loại phổ",
     "$a_{vg}$/$a_{g}$",
-    "TB(S)",
-    "TC(S)",
-    "TD(S)"
+    "TB<br>(S)",
+    "TC<br>(S)",
+    "TD<br>(S)"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại phổ": "Loại 1",
       "$a_{vg}$/$a_{g}$": "0,90",
-      "TB(S)": "0,05",
-      "TC(S)": "0,15",
-      "TD(S)": "1,0"
+      "TB<br>(S)": "0,05",
+      "TC<br>(S)": "0,15",
+      "TD<br>(S)": "1,0"
     },
     {
-      "_row_id": 2,
       "Loại phổ": "Loại 2",
       "$a_{vg}$/$a_{g}$": "0,45",
-      "TB(S)": "0,05",
-      "TC(S)": "0,15",
-      "TD(S)": "1,0"
+      "TB<br>(S)": "0,05",
+      "TC<br>(S)": "0,15",
+      "TD<br>(S)": "1,0"
     }
   ],
   "footnotes": []

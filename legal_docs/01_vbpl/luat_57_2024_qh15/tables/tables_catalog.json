@@ -15,8 +15,8 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "26.",
-        "Quy hoạch tổng thể hệ thống đô thị và nông thôn"
+        "Mã / STT",
+        "Nội dung"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
@@ -37,8 +37,8 @@
       "rows_count": 3,
       "columns_count": 2,
       "headers": [
-        "29.",
-        "Quy hoạch điều tra cơ bản địa chất, khoáng sản"
+        "Mã / STT",
+        "Nội dung"
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
@@ -59,9 +59,9 @@
       "rows_count": 1,
       "columns_count": 3,
       "headers": [
-        "11.",
-        "Quy hoạch đô thị và nông thôn",
-        "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH15"
+        "Mã / STT",
+        "Nội dung",
+        "Ghi chú / Tham chiếu"
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
@@ -82,8 +82,8 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "50",
-        "Hoạt động phát điện, truyền tải điện, phân phối điện, bán buôn điện, bán lẻ điện"
+        "Mã / STT",
+        "Nội dung"
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
@@ -104,8 +104,8 @@
       "rows_count": 5,
       "columns_count": 2,
       "headers": [
-        "115",
-        "Kinh doanh dịch vụ tư vấn lập quy hoạch đô thị và nông thôn"
+        "Mã / STT",
+        "Nội dung"
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
@@ -126,8 +126,8 @@
       "rows_count": 6,
       "columns_count": 2,
       "headers": [
-        "90a",
-        "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
+        "Mã / STT",
+        "Nội dung"
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
@@ -148,8 +148,8 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "E-pas: 113577",
-        "CHỦ TỊCH QUỐC HỘI\nTrần Thanh Mẫn"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",

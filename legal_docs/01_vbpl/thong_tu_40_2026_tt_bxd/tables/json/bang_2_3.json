@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_2_3",
   "table_number": "2.3",
+  "part_id": null,
   "title": "Bảng 2.3. ĐỊNH MỨC THU NHẬP CHỊU THUẾ TÍNH TRƯỚC",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 6,
+  "unit": null,
+  "rows_count": 5,
   "columns_count": 3,
   "headers": [
     "STT",
     "Loại công trình[1]",
     "Thu nhập chịu thuế tính trước"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Loại công trình[1]": "Công trình dân dụng",

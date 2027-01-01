@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_33",
+  "table_number": "33",
+  "part_id": null,
+  "title": "Bảng 33 (PHỤ LỤC VI)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 5,
+  "headers": [
+    "Mã hiệu",
+    "Loại công trình/dự án (Bao gồm thông tin cơ bản về quy mô, thông số kỹ thuật… của công trình/dự án)",
+    "Suất vốn đầu tư",
+    "Trong đó — Suất chi phí xây dựng",
+    "Trong đó — Suất chi phí thiết bị"
+  ],
+  "rows": [
+    {
+      "Mã hiệu": "(1)",
+      "Loại công trình/dự án (Bao gồm thông tin cơ bản về quy mô, thông số kỹ thuật… của công trình/dự án)": "(2)",
+      "Suất vốn đầu tư": "(3)",
+      "Trong đó — Suất chi phí xây dựng": "(4)",
+      "Trong đó — Suất chi phí thiết bị": "(5)"
+    }
+  ],
+  "footnotes": [
+    "Ghi chú (nếu có): Bảng số…: Suất chi phí của… Đơn vị tính:"
+  ]
+}

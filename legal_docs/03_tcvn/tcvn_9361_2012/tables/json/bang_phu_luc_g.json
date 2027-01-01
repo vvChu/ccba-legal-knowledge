@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_g",
   "table_number": "PLG",
-  "table_title": "Bảng Phụ lục G",
+  "part_id": null,
+  "title": "Bảng Phụ lục G",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 12,
   "headers": [
     "Ngày tháng/ ca kíp",
     "Giờ đo",
@@ -19,7 +25,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ngày tháng/ ca kíp": "1",
       "Giờ đo": "2",
       "$N^{o}$ lỗ khoan": "3",

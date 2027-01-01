@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_11",
-  "title": "Bảng 11",
+  "table_number": "11",
+  "part_id": null,
+  "title": "Bảng 11 (Phụ lục III)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "Tên dự án:",
-    "______________________________"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "Tên dự án:",
+      "Cột 2": "______________________________"
+    }
+  ],
   "footnotes": []
 }

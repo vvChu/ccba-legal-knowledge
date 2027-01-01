@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_2",
   "table_number": "3.2",
+  "part_id": null,
   "title": "Bảng 3.2: ĐỊNH MỨC CHI PHÍ CHUNG TRONG GIAI ĐOẠN LẬP TỔNG MỨC ĐẦU TƯ XÂY DỰNG",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 10,
+  "unit": null,
+  "rows_count": 9,
   "columns_count": 3,
   "headers": [
     "TT",
     "Loại công trình[1] thuộc dự án",
     "Tỷ lệ (%)"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "1",
       "Loại công trình[1] thuộc dự án": "Công trình dân dụng",

@@ -15,14 +15,14 @@
       "rows_count": 1,
       "columns_count": 1,
       "headers": [
-        "GQLDA (CĐT) = GQLDA + GTV + GK - GT"
+        "Cột 1"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 4,
+      "pdf_page_end": 4,
       "referenced_by_clauses": []
     },
     {
@@ -33,7 +33,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 02 (Điều 17. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 3,
       "headers": [
         "Số TT",
@@ -44,8 +44,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 14,
+      "pdf_page_end": 17,
       "referenced_by_clauses": []
     },
     {
@@ -59,15 +59,15 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "Mẫu số: 01(i)/DT-QLDA\n(Lập riêng cho từng dự án)"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
       "referenced_by_clauses": []
     },
     {
@@ -78,7 +78,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 04 (Điều 17. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 12,
+      "rows_count": 11,
       "columns_count": 3,
       "headers": [
         "Số TT",
@@ -89,8 +89,8 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 32,
+      "pdf_page_end": 33,
       "referenced_by_clauses": []
     },
     {
@@ -101,7 +101,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 05 (Điều 17. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 4,
       "headers": [
         "Năm",
@@ -113,8 +113,8 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 32,
+      "pdf_page_end": 32,
       "referenced_by_clauses": []
     },
     {
@@ -125,7 +125,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 06 (Điều 17. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 11,
       "headers": [
         "Số TT",
@@ -144,8 +144,8 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 17,
+      "pdf_page_end": 17,
       "referenced_by_clauses": []
     },
     {
@@ -156,27 +156,25 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 07 (Điều 17. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 27,
-      "columns_count": 11,
+      "rows_count": 25,
+      "columns_count": 9,
       "headers": [
         "Số TT",
         "Danh mục dự án",
         "Tổng nguồn thu theo dự án",
         "Lũy kế nguồn đã thu các năm trước",
         "Nguồn thu năm kế hoạch — Tổng số",
-        "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm",
-        "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm",
+        "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Số tiền",
+        "Nguồn thu năm kế hoạch — Nguồn thu được sử dụng trong năm — Tỷ lệ (%)",
         "Nguồn thu năm kế hoạch — Nguồn thu chuyển sang năm sau tiếp tục sử dụng",
-        "Nguồn còn lại thu các năm sau",
-        "col_10",
-        "col_11"
+        "Nguồn còn lại thu các năm sau"
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -187,43 +185,35 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 08 (Điều 17. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 26,
-      "columns_count": 20,
+      "rows_count": 23,
+      "columns_count": 13,
       "headers": [
         "Số TT",
         "Nội dung",
-        "Năm báo cáo — Dự toán được duyệt (điều chỉnh, bổ sung, nếu có)",
-        "Năm báo cáo — Dự toán được duyệt (điều chỉnh, bổ sung, nếu có)",
-        "Năm báo cáo — Dự toán được duyệt (điều chỉnh, bổ sung, nếu có)",
-        "Năm báo cáo — Ước thực hiện",
-        "Năm báo cáo — Ước thực hiện",
-        "Năm báo cáo — Ước thực hiện",
-        "Dự kiến mức chi năm kế hoạch",
-        "Dự kiến mức chi năm kế hoạch",
-        "Dự kiến mức chi năm kế hoạch",
-        "Ghi chú",
-        "Ghi chú",
-        "col_14",
-        "col_15",
-        "col_16",
-        "col_17",
-        "col_18",
-        "col_19",
-        "col_20"
+        "Năm báo cáo — Dự toán được duyệt (điều chỉnh, bổ sung, nếu có) — Tổng số",
+        "Năm báo cáo — Dự toán được duyệt (điều chỉnh, bổ sung, nếu có) — Trong đó — Chi từ dự án được giao quản lý",
+        "Năm báo cáo — Dự toán được duyệt (điều chỉnh, bổ sung, nếu có) — Trong đó — Chi từ nguồn hợp pháp khác của đơn vị",
+        "Năm báo cáo — Ước thực hiện — Tổng số",
+        "Năm báo cáo — Ước thực hiện — Trong đó — Chi từ dự án được giao quản lý",
+        "Năm báo cáo — Ước thực hiện — Trong đó — Chi tư Chi từ nguồn hợp pháp khác của đơn vị",
+        "Dự kiến mức chi năm kế hoạch — Tổng số",
+        "Dự kiến mức chi năm kế hoạch — Trong đó — Chi từ dự án được giao quản lý",
+        "Dự kiến mức chi năm kế hoạch — Trong đó — Chi từ nguồn hợp pháp khác của đơn vị",
+        "Ghi chú — Trong đó — Chi từ nguồn hợp pháp khác của đơn vị",
+        "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_08.csv",
       "json_path": "tables/json/bang_08.json",
-      "footnotes_count": 6,
+      "footnotes_count": 5,
       "footnotes": [
-        "Ghi chú:",
         "- Chi khen thưởng (STT 5 Mục I phần B): Thực hiện theo quy định của pháp luật về thi đua khen thưởng.",
         "- Chi phúc lợi tập thể (STT 6 Mục I phần B): Thực hiện theo pháp luật về phúc lợi tập thể.",
         "- Chi mua sắm tài sản phục vụ quản lý (STT 16 Mục I phần B) chỉ có ở BQLDA nhóm I và BQLDA nhóm II chưa có Quỹ phát triển hoạt động sự nghiệp.",
         "- NSNN cấp cho chi thường xuyên (Mục II phần B) chỉ có ở BQLDA nhóm II.",
-        "- NSNN cấp cho chi không thường xuyên (Mục III phần B) chỉ có ở BQLDA nhóm II."
+        "- NSNN cấp cho chi không thường xuyên (Mục III phần B) chỉ có ở BQLDA nhóm II. NGƯỜI LẬP BIỂU (Ký, ghi rõ họ tên) THỦ TRƯỞNG (Ký, đóng dấu, ghi rõ họ tên) ______________________________ 1 Quy định tại điểm a khoản 1 Điều 2 Thông tư 2 Quy định tại điểm b khoản 1 Điều 2 Thông tư 3 Quy định tại điểm c khoản 1 Điều 2 Thông tư Mẫu số: 01/QĐ-QLDA CHỦ ĐẦU TƯ/BQLDA ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: /QĐ-... ............, ngày tháng năm QUYẾT ĐỊNH V/v Phê duyệt dự toán thu, chi năm... THỦ TRƯỞNG CƠ QUAN, ĐƠN VỊ ĐƯỢC GIAO LÀM CHỦ ĐẦU TƯ PHÊ DUYỆT Căn cứ .......... Căn cứ Thông tư số 79/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính quy định về thu, chi của chủ đầu tư, ban quản lý dự án có dự án sử dụng vốn ngân sách nhà nước; Theo đề nghị của .... QUYẾT ĐỊNH:"
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 19,
+      "pdf_page_end": 25,
       "referenced_by_clauses": []
     },
     {
@@ -234,8 +224,8 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 09 (Điều 1: Duyệt dự toán thu, chi năm....)",
       "title_source": "section_context",
-      "rows_count": 29,
-      "columns_count": 8,
+      "rows_count": 28,
+      "columns_count": 7,
       "headers": [
         "Số TT",
         "Nội dung",
@@ -243,15 +233,14 @@
         "Trong đó — Dự án được giao quản lý",
         "Trong đó — Thu hợp pháp khác của đơn vị",
         "Trong đó",
-        "Ghi chú",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_09.csv",
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 25,
+      "pdf_page_end": 31,
       "referenced_by_clauses": []
     },
     {
@@ -262,8 +251,8 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 10 (Điều 1: Duyệt dự toán thu, chi của Ban quản lý dự án ... năm... như sau:)",
       "title_source": "section_context",
-      "rows_count": 36,
-      "columns_count": 8,
+      "rows_count": 35,
+      "columns_count": 7,
       "headers": [
         "Số TT",
         "Nội dung",
@@ -271,15 +260,14 @@
         "Trong đó — Dự án được giao quản lý",
         "Trong đó — Nguồn hợp pháp khác của đơn vị",
         "Trong đó",
-        "Ghi chú",
         "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_10.csv",
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 25,
+      "pdf_page_end": 33,
       "referenced_by_clauses": []
     },
     {
@@ -290,7 +278,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 11 (Điều 2: Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi tiết các tên)",
       "title_source": "section_context",
-      "rows_count": 29,
+      "rows_count": 28,
       "columns_count": 11,
       "headers": [
         "Số TT",
@@ -309,8 +297,8 @@
       "json_path": "tables/json/bang_11.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 35,
+      "pdf_page_end": 41,
       "referenced_by_clauses": []
     },
     {
@@ -321,7 +309,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 12 (Điều 2: Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi tiết các tên)",
       "title_source": "section_context",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -334,8 +322,8 @@
       "json_path": "tables/json/bang_12.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 42,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -346,7 +334,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 13 (Điều 1: Duyệt quyết toán thu, chi năm....)",
       "title_source": "section_context",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 10,
       "headers": [
         "Số TT",
@@ -364,8 +352,8 @@
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 31,
+      "pdf_page_end": 34,
       "referenced_by_clauses": []
     },
     {
@@ -376,7 +364,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 14 (Điều 1: Duyệt quyết toán thu, chi năm....)",
       "title_source": "section_context",
-      "rows_count": 21,
+      "rows_count": 20,
       "columns_count": 8,
       "headers": [
         "Số TT",
@@ -392,8 +380,8 @@
       "json_path": "tables/json/bang_14.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -404,7 +392,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 15 (Điều 2: Phân bổ giá trị quyết toán thu, chi năm.... cho các dự án được giao quản lý cụ thể như sau:)",
       "title_source": "section_context",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -417,8 +405,8 @@
       "json_path": "tables/json/bang_15.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 33,
+      "pdf_page_end": 35,
       "referenced_by_clauses": []
     },
     {
@@ -429,7 +417,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 16 (Điều 3: Chủ đầu tư, Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi )",
       "title_source": "section_context",
-      "rows_count": 13,
+      "rows_count": 12,
       "columns_count": 11,
       "headers": [
         "Số TT",
@@ -448,8 +436,8 @@
       "json_path": "tables/json/bang_16.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 34,
+      "pdf_page_end": 37,
       "referenced_by_clauses": []
     },
     {
@@ -460,7 +448,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 17 (Điều 3: Chủ đầu tư, Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi )",
       "title_source": "section_context",
-      "rows_count": 23,
+      "rows_count": 22,
       "columns_count": 11,
       "headers": [
         "Số TT",
@@ -479,8 +467,8 @@
       "json_path": "tables/json/bang_17.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -491,7 +479,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 18 (Điều 3: Chủ đầu tư, Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi )",
       "title_source": "section_context",
-      "rows_count": 7,
+      "rows_count": 6,
       "columns_count": 6,
       "headers": [
         "Số TT",
@@ -505,8 +493,8 @@
       "json_path": "tables/json/bang_18.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 37,
+      "pdf_page_end": 40,
       "referenced_by_clauses": []
     },
     {
@@ -517,7 +505,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 19 (Điều 3: Chủ đầu tư, Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi )",
       "title_source": "section_context",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 5,
       "headers": [
         "Số TT",
@@ -530,8 +518,8 @@
       "json_path": "tables/json/bang_19.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
       "referenced_by_clauses": []
     },
     {
@@ -542,7 +530,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 20 (Điều 1: Duyệt quyết toán thu, chi năm....)",
       "title_source": "section_context",
-      "rows_count": 13,
+      "rows_count": 12,
       "columns_count": 8,
       "headers": [
         "Số TT",
@@ -558,8 +546,8 @@
       "json_path": "tables/json/bang_20.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 41,
       "referenced_by_clauses": []
     },
     {
@@ -570,7 +558,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 21 (Điều 1: Duyệt quyết toán thu, chi năm....)",
       "title_source": "section_context",
-      "rows_count": 23,
+      "rows_count": 22,
       "columns_count": 14,
       "headers": [
         "TT",
@@ -592,8 +580,8 @@
       "json_path": "tables/json/bang_21.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 35,
+      "pdf_page_end": 40,
       "referenced_by_clauses": []
     },
     {
@@ -604,7 +592,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 22 (Điều 1: Duyệt quyết toán thu, chi năm....)",
       "title_source": "section_context",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -615,8 +603,8 @@
       "json_path": "tables/json/bang_22.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 41,
+      "pdf_page_end": 42,
       "referenced_by_clauses": []
     },
     {
@@ -627,7 +615,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 23 (Điều 2: Phân bổ giá trị quyết toán chi phí quản lý dự án năm.... cho các dự án được giao quản lý; cụ thể như sau:)",
       "title_source": "section_context",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 5,
       "headers": [
         "TT",
@@ -640,8 +628,8 @@
       "json_path": "tables/json/bang_23.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
       "referenced_by_clauses": []
     }
   ]

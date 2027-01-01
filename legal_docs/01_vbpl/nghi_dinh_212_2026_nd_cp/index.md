@@ -12,17 +12,19 @@
 
 - [Toàn văn Quy phạm](./nghi_dinh_212_2026_nd_cp.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `292` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `292` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `295` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `295` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `3` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `16` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `13` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `3` phụ lục quy phạm độc lập.
+- [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - `nghi_dinh_212_2026_nd_cp.md` `[L316–L319]`: **Chương II.**
 - `nghi_dinh_212_2026_nd_cp.md` `[L320–L388]`: **Mục 1. CƠ SỞ DỮ LIỆU, MÃ ĐỊNH DANH, QUY TRÌNH TẠO LẬP DỮ LIỆU QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN**
 - `nghi_dinh_212_2026_nd_cp.md` `[L389–L447]`: **Mục 2. CƠ SỞ DỮ LIỆU, MÃ ĐỊNH DANH, QUY TRÌNH TẠO LẬP DỮ LIỆU DỰ ÁN ĐẦU TƯ XÂY DỰNG, CÔNG TRÌNH XÂY DỰNG**
-- `nghi_dinh_212_2026_nd_cp.md` `[L448–L516]`: **Mục 3. CƠ SỞ DỮ LIỆU, QUY TRÌNH, TRÁCH NHIỆM CẬP NHẬT CƠ SỞ DỮ LIỆU ĐỊNH MỨC XÂY DỰNG, GIÁ XÂY DỰNG, CHỈ SỐ GI**
+- `nghi_dinh_212_2026_nd_cp.md` `[L448–L516]`: **Mục 3. CƠ SỞ DỮ LIỆU, QUY TRÌNH, TRÁCH NHIỆM CẬP NHẬT CƠ SỞ DỮ LIỆU ĐỊNH MỨC XÂY DỰNG, GIÁ XÂY DỰNG, CHỈ SỐ GI…**
 - `nghi_dinh_212_2026_nd_cp.md` `[L517–L594]`: **Mục 4. CƠ SỞ DỮ LIỆU, MÃ ĐỊNH DANH, QUY TRÌNH TẠO LẬP DỮ LIỆU NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG**
 - `nghi_dinh_212_2026_nd_cp.md` `[L595–L716]`: **Chương III.**
 - `nghi_dinh_212_2026_nd_cp.md` `[L717–L720]`: **Chương IV.**
@@ -34,23 +36,23 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`3` bảng)
 
-- [`bang_01_dieu_kien_cap_chung_chi_hanh_nghe`](./tables/csv/bang_01_dieu_kien_cap_chung_chi_hanh_nghe.csv): Bang 01 Dieu Kien Cap Chung Chi Hanh Nghe
-- [`bang_02_pham_vi_hoat_dong_chung_chi_hanh_nghe`](./tables/csv/bang_02_pham_vi_hoat_dong_chung_chi_hanh_nghe.csv): Bang 02 Pham Vi Hoat Dong Chung Chi Hanh Nghe
-- [`bang_03_tong_hop_nang_luc_to_chuc`](./tables/csv/bang_03_tong_hop_nang_luc_to_chuc.csv): Bang 03 Tong Hop Nang Luc To Chuc
+- [`bang_pl_i`](./tables/csv/bang_pl_i.csv): Phụ lục I — CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
+- [`bang_pl_ii`](./tables/csv/bang_pl_ii.csv): Phụ lục II — LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
+- [`bang_pl_iv`](./tables/csv/bang_pl_iv.csv): Phụ lục IV — KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
 
-## 4. Biểu Mẫu Hành Chính (`16` mẫu)
+## 4. Biểu Mẫu Hành Chính (`13` mẫu)
 
-- [Phụ lục I](./templates/phu_luc_i_chuyen_mon_va_linh_vuc_cap_chung_chi_hanh.md): CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
-- [Phụ lục II](./templates/phu_luc_ii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md): LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
-- [Mẫu số 01](./templates/phu_luc_iii/mau_01_don_de_nghi_cap_chung_chi_hanh_nghe.md): ĐƠN ĐỀ NGHỊ CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
-- [Mẫu số 02](./templates/phu_luc_iii/mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh_nghe.md): ĐƠN ĐỀ NGHỊ CẤP CHUYỂN ĐỔI CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
-- [Mẫu số 03](./templates/phu_luc_iii/mau_03_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung.md): MẪU CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
-- [Mẫu số 04](./templates/phu_luc_iii/mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_to_chuc.md): ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG (Đối với nhà thầu là tổ chức)
-- [Mẫu số 05](./templates/phu_luc_iii/mau_05_bao_cao_cong_viec_du_an_3_nam_gan_nhat.md): BÁO CÁO CÁC CÔNG VIỆC/DỰ ÁN ĐÃ THỰC HIỆN TRONG 3 NĂM GẦN NHẤT
-- [Mẫu số 06](./templates/phu_luc_iii/mau_06_giay_uy_quyen.md): GIẤY ỦY QUYỀN
-- [Mẫu số 07](./templates/phu_luc_iii/mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_ca_nhan.md): ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG (Đối với nhà thầu là cá nhân)
-- [Mẫu số 08](./templates/phu_luc_iii/mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay_dung_nha_thau_nuoc_ngoai.md): QUYẾT ĐỊNH CẤP GIẤY PHÉP HOẠT ĐỘNG XÂY DỰNG CHO NHÀ THẦU NƯỚC NGOÀI
-- *(Xem đầy đủ `16` biểu mẫu tại [templates_catalog.json](./templates/templates_catalog.json))*
+- [Mẫu số 01](./templates/phu_luc_iii/mau_01_don_de_nghi_cap_chung_chi_hanh_nghe_hoat.md): Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng
+- [Mẫu số 02](./templates/phu_luc_iii/mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh.md): Đơn đề nghị cấp chuyển đổi chứng chỉ hành nghề hoạt động xây dựng
+- [Mẫu số 03](./templates/phu_luc_iii/mau_03_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung.md): Mẫu chứng chỉ hành nghề hoạt động xây dựng
+- [Mẫu số 04](./templates/phu_luc_iii/mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay.md): Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là tổ chức)
+- [Mẫu số 05](./templates/phu_luc_iii/mau_05_bao_cao_cac_cong_viec_du_an_da_thuc_hien.md): Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất
+- [Mẫu số 06](./templates/phu_luc_iii/mau_06_giay_uy_quyen.md): Giấy ủy quyền
+- [Mẫu số 07](./templates/phu_luc_iii/mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay.md): Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là cá nhân)
+- [Mẫu số 08](./templates/phu_luc_iii/mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay.md): Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+- [Mẫu số 09](./templates/phu_luc_iii/mau_09_quyet_dinh_cap_giay_phep_hoat_dong_xay.md): Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân
+- [Mẫu số 10](./templates/phu_luc_iii/mau_10_quyet_dinh_dieu_chinh_giay_phep_hoat_dong.md): Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+- *(Xem đầy đủ `13` biểu mẫu tại [templates_catalog.json](./templates/templates_catalog.json))*
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

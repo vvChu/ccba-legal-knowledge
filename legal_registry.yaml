@@ -1336,14 +1336,14 @@ laws:
       sha256: e1d0d1961ef9bd97ce4ded969ac84a91b24be0e73fdaf0c9da18027426a1387f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_03_2023_bca/qcvn_03_2023_bca.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
   relations:
     replaces: QCVN-03-2021-BCA
   okf_spec: v2.4 Universal
   converter_version: 0.4.0
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-09-14T15:12:00.000000+00:00'
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: QCVN-07-2023-BXD
   document_number: QCVN 07:2023/BXD
   title: QCVN 07:2023/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ
@@ -1454,14 +1454,14 @@ laws:
       sha256: 68f56e36b6ce9d5f4244154249db15e62eaae32bcaaa29013b47d5305dfddcba
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_10_2025_bca/qcvn_10_2025_bca.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
   relations:
     replaces: TCVN-3890-2023
   okf_spec: v2.4 Universal
   converter_version: 0.4.0
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-09-05T17:30:00.000000+00:00'
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: QCVN-13-2018-BXD
   document_number: QCVN 13:2018/BXD
   title: QCVN 13:2018/BXD — Quy chuẩn kỹ thuật quốc gia về Gara ô tô
@@ -2215,12 +2215,12 @@ standards:
       sha256: ec8a1fa7e5a02a286c9908c5a0d4163bc0f9e9d578b9499266dc2da9a5dc2723
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5687_2024/tcvn_5687_2024.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: 4c88fc26a87dd4f58d009d9960be404f0f6491d0126c8594f09d0a50bc25a9cd
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5687_2024/tcvn_5687_2024.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-9385-2012
   document_number: TCVN 9385:2012
   title: TCVN 9385:2012 Chống sét cho công trình xây dựng - Hướng dẫn thiết kế, kiểm
@@ -2243,12 +2243,12 @@ standards:
       sha256: c70245de52d83f842f5dbb424810be53edf3793580ef1cbad8c6ce2027751145
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9385_2012/tcvn_9385_2012.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: 9eee614cbf5ef79b034e78ad1558ac25dc30bc47a4c3ffae190ce423479d9d9b
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9385_2012/tcvn_9385_2012.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-5575-2024
   document_number: TCVN 5575:2024
   title: TCVN 5575:2024 Thiết kế kết cấu thép
@@ -2270,12 +2270,12 @@ standards:
       sha256: d3e647a3e9282c1761d6bcd407bedf2dbe7096760ef5473b4c8ab15ed72cb3ae
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5575_2024/tcvn_5575_2024.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: 283d169ee622a0d50143df62224c9cd3235511b2b4c2ef5f9b2d764c902594aa
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5575_2024/tcvn_5575_2024.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-9386-2025
   document_number: TCVN 9386:2025
   title: 'TCVN 9386:2025 Thiết kế kết cấu chịu động đất - Phần 1: Quy định chung,
@@ -2298,12 +2298,12 @@ standards:
       sha256: 726a43400d4ccbbffae2d163df58843eec9d06a222f835c4439bb40f36e3c689
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9386_2025/tcvn_9386_2025.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: 9018c5d7864c7c101b61ed087499f2ee4e85e624859af5b65620d8ec55538018
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9386_2025/tcvn_9386_2025.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-4513-1988
   document_number: TCVN 4513:1988
   title: TCVN 4513:1988 Cấp nước bên trong - Tiêu chuẩn thiết kế
@@ -2325,12 +2325,12 @@ standards:
       sha256: 3e14f31c27ca71cd5caa6326ec22b6f90f467c751ccc8a7108885db2811f7f4c
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4513_1988/tcvn_4513_1988.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: a63eaf24b0efc957d03faf532bdfa8ad18dd130f368b5aaf88394349a53c9ca5
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4513_1988/tcvn_4513_1988.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-4474-1987
   document_number: TCVN 4474:1987
   title: TCVN 4474:1987 Thoát nước bên trong - Tiêu chuẩn thiết kế
@@ -2352,12 +2352,12 @@ standards:
       sha256: 784ffaa13b597ba0a9d3c2f086ed2f3b511edbdfc61e81911a952e48db60cc0c
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4474_1987/tcvn_4474_1987.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: e76b6def0e2db544525a6151170b11926006ba4998f0eeb654dbc2bc63e2bc13
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_4474_1987/tcvn_4474_1987.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-10304-2014
   document_number: TCVN 10304:2014
   title: TCVN 10304:2014 Móng cọc - Tiêu chuẩn thiết kế
@@ -2379,12 +2379,12 @@ standards:
       sha256: 6aa781e27949748eb06ea62962c5bd4c7f3f8e8e73d35dda02c5457e5b21c31e
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_10304_2014/tcvn_10304_2014.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: e93bbb4b82732aefcc1ee5b6f7cfca56401486da440daa408b04595613820a75
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_10304_2014/tcvn_10304_2014.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-9362-2012
   document_number: TCVN 9362:2012
   title: TCVN 9362:2012 Tiêu chuẩn thiết kế nền nhà và công trình
@@ -2406,12 +2406,12 @@ standards:
       sha256: bcb96afacabb51b0b17d3e9033d94219491ae9a9ef5efb8a643dfbd0491971df
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9362_2012/tcvn_9362_2012.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: 177dfb1e776428514f12d8d0d0cf454ed39d7c576b50d9dbffd0b0e52f9cf983
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_9362_2012/tcvn_9362_2012.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: TCVN-4601-2012
   document_number: TCVN 4601:2012
   title: TCVN 4601:2012 Công sở cơ quan hành chính nhà nước - Yêu cầu thiết kế
@@ -2679,13 +2679,13 @@ standards:
       sha256: 1a9772549507c803f865be36bf350aef8960f50b270810f9f658a5d6a9bfdfcf
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5065_1990/tcvn_5065_1990.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: 6cd3188c288bf01f875ccc2946f2b5ae401652542bc996862173dc0610279525
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5065_1990/tcvn_5065_1990.docx
       status: verified
   relations: {}
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: tcvn_8793_2011
   document_number: TCVN 8793:2011
   title: Tiêu chuẩn quốc gia TCVN 8793:2011 về Trường tiểu học - Yêu cầu thiết kế
@@ -2708,13 +2708,13 @@ standards:
       sha256: a13628d29cdf5b7bc781e3ef96fafbf71bd9f738c4f46612599c8b4278fef126
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_8793_2011/tcvn_8793_2011.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: 0be095ac55e8e487f6672e1d7fb914c4593c12d9400dc228e34151eb5a19dcf0
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_8793_2011/tcvn_8793_2011.docx
       status: verified
   relations: {}
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: qcvn_02_2020_bca
   document_number: QCVN 02:2020/BCA
   type: Quy chuẩn kỹ thuật
@@ -2741,12 +2741,12 @@ standards:
       sha256: 4a3da1f3731afa58741b02600a2f747e0629f6320c8458052249c436d9c8fd6f
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_02_2020_bca/qcvn_02_2020_bca.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
     docx:
       sha256: d21aeef240cdea2cd2b258ec828e82864035310242921f3e6f4e2c077073e2de
       vault_path: CCBA_Legal_Vault/02_qcvn/qcvn_02_2020_bca/qcvn_02_2020_bca.docx
       status: verified
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: tcvn_13456_2022
   document_number: TCVN 13456:2022
   type: Tiêu chuẩn quốc gia
@@ -3039,7 +3039,7 @@ standards:
       sha256: a161bb397542f3a29ea1c9233e0dc0dccbd7030ad9eb1fe8bc7e638e6c45ebf7
       vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_14176_2_2024/tcvn_14176_2_2024.pdf
       status: verified
-      origin: born_digital_vector_pdf
+      origin: docx_vector_rendered
   relations:
     references:
     - ISO 12006-2:2015
@@ -3050,7 +3050,7 @@ standards:
   schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
   extracted_at: '2026-10-11T08:19:44.000000+00:00'
   published_date: '2024-05-15'
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 - id: tcvn_7114_1_2008
   document_number: TCVN 7114-1:2008
   type: Tiêu chuẩn quốc gia

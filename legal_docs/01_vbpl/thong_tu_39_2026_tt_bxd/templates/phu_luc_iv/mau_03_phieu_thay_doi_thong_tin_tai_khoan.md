@@ -1,51 +1,50 @@
 ---
-title: Mẫu số 03 - PHIẾU THAY ĐỔI THÔNG TIN TÀI KHOẢN
+title: Mẫu số 03 - Phiếu thay đổi thông tin tài khoản
 document: 39/2026/TT-BXD
 appendix: Phụ lục IV
 form_number: Mẫu số 03
 type: form_template
-usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu số 03 — PHIẾU THAY ĐỔI THÔNG TIN TÀI KHOẢN
-*(Kèm theo Phụ lục IV 39/2026/TT-BXD)*
+# Mẫu số 03 — Phiếu thay đổi thông tin tài khoản
+*(Kèm theo 39/2026/TT-BXD)*
 ---
 
-__Mẫu số 03. Phiếu thay đổi thông tin tài khoản__
+**Mẫu số 03. Phiếu thay đổi thông tin tài khoản**
 
-__TÊN CƠ QUAN/TỔ CHỨC  
-…….  
--------__
+**TÊN CƠ QUAN/TỔ CHỨC
+…….
+-------**
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc   
----------------__
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc 
+---------------**
 
 ………………
 
 *……………, ngày … tháng … năm ……*
 
-__PHIẾU THAY ĐỔI THÔNG TIN TÀI KHOẢN__
+**PHIẾU THAY ĐỔI THÔNG TIN TÀI KHOẢN**
 
 Kính gửi: *(tên cơ quan quản lý, vận hành hệ thống)*
 
 ......................... *(tên Cơ quan/Tổ chức)* kính đề nghị *(tên cơ quan quản lý, vận hành hệ thống)* thay đổi thông tin tài khoản cung cấp, cập nhật thông tin, dữ liệu lên Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng và chỉ số giá xây dựng với các thông tin như sau:
 
-__1. Tên tài khoản yêu cầu thay đổi thông tin:__
+**1. Tên tài khoản yêu cầu thay đổi thông tin:**
 
 ............................................................
 
-__2. Thông tin đề nghị thay đổi:__
+**2. Thông tin đề nghị thay đổi:**
 
-__2.1. Khóa tài khoản__ □
+**2.1. Khóa tài khoản** □
 
-__2.2. Mở khóa tài khoản__ □
+**2.2. Mở khóa tài khoản** □
 
-__2.3. Xóa tài khoản__ □
+**2.3. Xóa tài khoản** □
 
-__2.4. Thay đổi thông tin tài khoản__ □
+**2.4. Thay đổi thông tin tài khoản** □
 
-__2.4.1. Thông tin cơ quan/tổ chức__
+**2.4.1. Thông tin cơ quan/tổ chức**
 
 - Tên cơ quan/tổ chức:
 
@@ -65,7 +64,7 @@ __2.4.1. Thông tin cơ quan/tổ chức__
 
 ......................................................................................................
 
-__2.4.2. Thông tin về người quản lý, sử dụng tài khoản__
+**2.4.2. Thông tin về người quản lý, sử dụng tài khoản**
 
 - Họ và tên: ....................................................................... Giới tính: ..........
 
@@ -83,24 +82,24 @@ __2.4.2. Thông tin về người quản lý, sử dụng tài khoản__
 
 - Địa chỉ email: ............................................................................................
 
-__2.4.3. Thông tin, dữ liệu đăng ký cung cấp, cập nhật__
+**2.4.3. Thông tin, dữ liệu đăng ký cung cấp, cập nhật**
 
-□ Định mức xây dựng         □ Giá xây dựng
+□ Định mức xây dựng □ Giá xây dựng
 
-□ Giá các yếu tố chi phí      □ Chỉ số giá xây dựng
+□ Giá các yếu tố chi phí □ Chỉ số giá xây dựng
 
-__2.4.4. Phần mềm đăng ký sử dụng__
+**2.4.4. Phần mềm đăng ký sử dụng**
 
-□ Phần mềm lập dự toán                         □ Phần mềm tính chỉ số giá
+□ Phần mềm lập dự toán □ Phần mềm tính chỉ số giá
 
-□ Phần mềm tính suất vốn đầu tư           □ Tra cứu CSDL - Cổng thông tin điện tử
+□ Phần mềm tính suất vốn đầu tư □ Tra cứu CSDL - Cổng thông tin điện tử
 
-__*Ghi chú:*__ Sau khi hoàn thiện đề nghị gửi Phiếu thay đổi thông tin tài khoản về *(tên cơ quan quản lý, vận hành hệ thống)* – 80 Trần Hưng Đạo, phường Cửa Nam, thành phố Hà Nội và bản chụp Phiếu thay đổi thông tin tài khoản về email csdl.cuckinhtexaydung@moc.gov.vn
+***Ghi chú:*** Sau khi hoàn thiện đề nghị gửi Phiếu thay đổi thông tin tài khoản về *(tên cơ quan quản lý, vận hành hệ thống)* – 80 Trần Hưng Đạo, phường Cửa Nam, thành phố Hà Nội và bản chụp Phiếu thay đổi thông tin tài khoản về email csdl.cuckinhtexaydung@moc.gov.vn
 
-__*  
-Nơi nhận:  
-*__- Như kính gửi;  
+***
+Nơi nhận:
+***- Như kính gửi;
 - Lưu….
 
-__THỦ TRƯỞNG CƠ QUAN/TỔ CHỨC  
-__*(Ký tên, đóng dấu)*
+**THỦ TRƯỞNG CƠ QUAN/TỔ CHỨC
+***(Ký tên, đóng dấu)*

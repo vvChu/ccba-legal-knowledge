@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tccs_41_2022_tcdbvn",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan",
+      "code": "PHỤ LỤC E",
+      "title": "Các giải pháp kỹ thuật công nghệ đối với đoạn đường chuyển tiếp giữa",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_cac_giai_phap_ky_thuat_cong_nghe_doi_voi_doan.md",
+      "sha256": "3e17703973683a5d4c888c60e97d577bd3694b30e1c06777efea282165ce7239",
+      "clauses_count": 70,
+      "pdf_page_start": 78,
+      "pdf_page_end": 97,
+      "referenced_by_clauses": []
+    }
+  ]
+}

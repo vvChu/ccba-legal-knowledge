@@ -44,26 +44,18 @@ n  là hệ số phụ thuộc vào tổng chiều rộng các cánh lớn của
 
 Khối lượng khói đối với các phòng có diện tích dưới 1 600 $m^{2}$ hay đối với bể khói cho phòng có diện tích lớn hơn cần được xác định theo công thức:
 
-G = 678,8 $P_{f}$  · $Y^{1,5}$ · $K_{s}$
-
-
 <a id="formula-h_3"></a>
-$$\dots \qquad (H.3)$$
+$$G = 678,8 P_{f} \cdot Y^{1,5} \cdot K_{s} \qquad (H.3)$$
 <!-- formula_id: "F_TCVN_5687_2024_FORMULA_H_3" -->
-
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $P_{f}$  là chu vi đám cháy giai đoạn đầu, tính bằng mét (m), lấy bằng giá trị lớn nhất của chu vi thùng chứa nhiên liệu hở hoặc không đóng kín, hoặc chỗ chứa nhiên liệu đặt trong vỏ bao từ vật liệu cháy. Đối với các phòng có trang bị hệ thống phun nước chữa cháy (sprinkler) thì lấy giá trị $P_{f}$ = 12 m. Nếu chu vi đám cháy giai đoạn đầu không thể xác định được thì cho phép xác định chu vi này theo công thức:
 
 
 <a id="phu-luc-h-muc-4"></a>
-## 4  ≤ $P_{F}$ = 0,38$A^{0,5}$ ≤ 12
-
-
 <a id="formula-h_4"></a>
-$$\dots \qquad (H.4)$$
+$$4 \le P_{F} = 0,38A^{0,5} \le 12 \qquad (H.4)$$
 <!-- formula_id: "F_TCVN_5687_2024_FORMULA_H_4" -->
-
 với A là diện tích của gian phòng hay của bể khói, tính bằng mét vuông ($m^{2}$);
 
 Y  là khoảng cách, tính bằng mét (m), từ mép dưới của vùng khói đến sàn nhà; đối với gian phòng lấy bằng 2,5 m, hoặc đo từ mép dưới của vách lửng hình thành bể khói đến sàn nhà;
@@ -108,14 +100,9 @@ trong đó:
 Diện tích tương đương của các cửa $A_{d}$ được tính toán theo công thức:
 
 
-$$or$$
-<!-- formula_id: "F_TCVN_5687_2024_RID14" -->
-
-
 <a id="formula-h_6"></a>
-$$\dots \qquad (H.6)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_H_6" -->
-
+$$A_d = \left(\sum A_1 + K_1 \sum A_2 + K_2 \sum A_3\right) K_3 \qquad (H.6)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID14" -->
 trong đó:
 
 | $\sum A_i$ | là tổng diện tích các cửa đơn mở ra bên ngoài nhà; |
@@ -125,23 +112,12 @@ trong đó:
 | $K_{1}$, $K_{2}$ | là các hệ số để xác định diện tích tương đương của các cửa mở kế tiếp trên lối thoát nạn và được xác định theo các công thức: |
 
 
-$$K_1 = \left( 1 + \frac{1}{c^2} \right)^{-0,5}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID18" -->
-
-
 <a id="formula-h_7"></a>
-$$\dots \qquad (H.7)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_H_7" -->
-
-
-$$K_2 = \left( 1 + \frac{1}{c_1^2} + \frac{1}{c_2^2} \right)^{-0,5}$$
-<!-- formula_id: "F_TCVN_5687_2024_RID19" -->
-
-
+$$K_1 = \left( 1 + \frac{1}{c^2} \right)^{-0,5} \qquad (H.7)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID18" -->
 <a id="formula-h_8"></a>
-$$\dots \qquad (H.8)$$
-<!-- formula_id: "F_TCVN_5687_2024_FORMULA_H_8" -->
-
+$$K_2 = \left( 1 + \frac{1}{c_1^2} + \frac{1}{c_2^2} \right)^{-0,5} \qquad (H.8)$$
+<!-- formula_id: "F_TCVN_5687_2024_RID19" -->
 với
 
 
@@ -162,23 +138,13 @@ $$C_2 = \frac{\sum A_3^n}{\sum A_3} \qquad (H.11)$$
 &nbsp;&nbsp;&nbsp;&nbsp;\- $K_{3}$  là hệ số liên quan đến thời gian mở cửa thoát nạn ra khỏi phòng, được xác định theo các công thức:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đối với cửa đi đơn:
-
-&nbsp;&nbsp;&nbsp;&nbsp;\- $K_{3}$ = 0,03N ≤ 1
-
-
 <a id="formula-h_12"></a>
-$$\dots \qquad (H.12)$$
+$$K_{3} = 0,03N \le 1 \qquad (H.12)$$
 <!-- formula_id: "F_TCVN_5687_2024_FORMULA_H_12" -->
-
 &nbsp;&nbsp;&nbsp;&nbsp;\- Đối với cửa đi kép khi thoát qua buồng đệm:
-
-&nbsp;&nbsp;&nbsp;&nbsp;\- $K_{3}$ = 0,05N ≤ 1
-
-
 <a id="formula-h_13"></a>
-$$\dots \qquad (H.13)$$
+$$K_{3} = 0,05N \le 1 \qquad (H.13)$$
 <!-- formula_id: "F_TCVN_5687_2024_FORMULA_H_13" -->
-
 trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- N là số người trung bình thoát ra từ gian phòng qua mỗi cửa;
@@ -197,6 +163,6 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Diện tích tương đương của các lối thoát nạn $A_{d}$ từ phòng được xác định như sau cho vùng có vận tốc gió tính toán:
 
-a) \- nhỏ hơn hoặc bằng 1 m/s - bằng tổng tất cả các lối thoát;
+a) nhỏ hơn hoặc bằng 1 m/s - bằng tổng tất cả các lối thoát;
 
-b) \- lớn hơn 1 m/s - tính riêng cho tất cả những của thoát ra từ mặt chính (diện tích tương đương lớn nhất, được nhận như tổng tất cả các lối thoát trên mặt chịu áp suất gió) và tổng cho tất cả các cửa thoát còn lại.
+b) lớn hơn 1 m/s - tính riêng cho tất cả những của thoát ra từ mặt chính (diện tích tương đương lớn nhất, được nhận như tổng tất cả các lối thoát trên mặt chịu áp suất gió) và tổng cho tất cả các cửa thoát còn lại.

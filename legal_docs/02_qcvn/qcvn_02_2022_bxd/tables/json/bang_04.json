@@ -1,6 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
-  "rows_count": 2,
+  "table_number": "04",
+  "part_id": null,
+  "title": "Bang 04",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 9,
   "headers": [
     "T, năm",
@@ -13,7 +20,7 @@
     "50",
     "100"
   ],
-  "records": [
+  "rows": [
     {
       "T, năm": "Km,T",
       "1": "0,75",

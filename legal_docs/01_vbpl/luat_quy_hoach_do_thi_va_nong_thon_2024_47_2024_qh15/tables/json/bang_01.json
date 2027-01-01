@@ -1,0 +1,25 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_01",
+  "table_number": "01",
+  "part_id": null,
+  "title": "Bảng 01 (Điều 57. Sửa đổi, bổ sung, bãi bỏ một số điều, khoản của các luật có liên quan đến hoạt động quy hoạch đô thị và nông th)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 3,
+  "headers": [
+    "Mã / STT",
+    "Nội dung",
+    "Ghi chú / Tham chiếu"
+  ],
+  "rows": [
+    {
+      "Mã / STT": "3.2",
+      "Nội dung": "Phí thẩm định quy hoạch đô thị và nông thôn",
+      "Ghi chú / Tham chiếu": "Bộ Tài chính"
+    }
+  ],
+  "footnotes": []
+}

@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_18",
   "table_number": "18",
+  "part_id": null,
   "title": "Bảng 18 (Điều 3: Chủ đầu tư, Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi )",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 7,
+  "unit": null,
+  "rows_count": 6,
   "columns_count": 6,
   "headers": [
     "Số TT",
@@ -14,7 +17,7 @@
     "Số sử dụng năm báo cáo",
     "Số dư chuyển sang năm sau"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Nội dung": "2",

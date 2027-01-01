@@ -245,3 +245,13 @@ __ĐIỀU KHOẢN THI HÀNH__
 *(Đơn vị tính: đồng)*
 
 *(Chi tiết định dạng bảng biểu tra cứu tại `tables/csv/bang_04.csv`)*
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./tables/`](./tables/):
+
+- 📊 **[Phụ lục I: KẾ HOẠCH THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC GIA](./annexes/phu_luc_i_ke_hoach_thu_va_ke_hoach_chi_cac_noi_dung.md)**
+- 📊 **[Phụ lục II: QUYẾT TOÁN THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC GIA](./annexes/phu_luc_ii_quyet_toan_thu_va_ke_hoach_chi_cac_noi.md)**

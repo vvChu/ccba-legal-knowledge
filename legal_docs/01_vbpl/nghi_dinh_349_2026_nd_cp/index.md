@@ -12,11 +12,11 @@
 
 - [Toàn văn Quy phạm](./nghi_dinh_349_2026_nd_cp.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `88` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `88` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `85` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `85` cặp đối soát.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- `nghi_dinh_349_2026_nd_cp.md` `[L31–L504]`: **Chương I**
-- `nghi_dinh_349_2026_nd_cp.md` `[L505–L584]`: **Chương II**
-- `nghi_dinh_349_2026_nd_cp.md` `[L585–L619]`: **Chương III**
+- `nghi_dinh_349_2026_nd_cp.md` `[L31–L501]`: **Chương I**
+- `nghi_dinh_349_2026_nd_cp.md` `[L502–L581]`: **Chương II**
+- `nghi_dinh_349_2026_nd_cp.md` `[L582–L616]`: **Chương III**

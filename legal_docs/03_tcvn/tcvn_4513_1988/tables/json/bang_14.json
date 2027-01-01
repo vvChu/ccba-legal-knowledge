@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_14",
   "table_number": "14",
-  "table_title": "Bảng 14",
+  "part_id": null,
+  "title": "Bảng 14",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 4,
   "headers": [
     "Đường kính ống mm",
     "A",
@@ -11,54 +17,64 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Đường kính ống mm": "3",
-      "A": "4"
+      "Đường kính ống mm": "1",
+      "A": "2",
+      "Đường kính ống mm_2": "3",
+      "A_2": "4"
     },
     {
-      "_row_id": 2,
-      "Đường kính ống mm": "",
-      "A": ""
+      "Đường kính ống mm": "**a) Lưu lượng tính bằng 1/s**",
+      "A": "",
+      "Đường kính ống mm_2": "",
+      "A_2": ""
     },
     {
-      "_row_id": 3,
-      "Đường kính ống mm": "50",
-      "A": "0,001108"
+      "Đường kính ống mm": "10",
+      "A": "32,95",
+      "Đường kính ống mm_2": "50",
+      "A_2": "0,001108"
     },
     {
-      "_row_id": 4,
-      "Đường kính ống mm": "70",
-      "A": "0,002993"
+      "Đường kính ống mm": "15",
+      "A": "8,809",
+      "Đường kính ống mm_2": "70",
+      "A_2": "0,002993"
     },
     {
-      "_row_id": 5,
-      "Đường kính ống mm": "80",
-      "A": "0,001168"
+      "Đường kính ống mm": "20",
+      "A": "1,643",
+      "Đường kính ống mm_2": "80",
+      "A_2": "0,001168"
     },
     {
-      "_row_id": 6,
-      "Đường kính ống mm": "100",
-      "A": "0,000267"
+      "Đường kính ống mm": "25",
+      "A": "0,4367",
+      "Đường kính ống mm_2": "100",
+      "A_2": "0,000267"
     },
     {
-      "_row_id": 7,
-      "Đường kính ống mm": "125",
-      "A": "0,00008623"
+      "Đường kính ống mm": "32",
+      "A": "0,09386",
+      "Đường kính ống mm_2": "125",
+      "A_2": "0,00008623"
     },
     {
-      "_row_id": 8,
-      "Đường kính ống mm": "150",
-      "A": "0,00003395"
+      "Đường kính ống mm": "40",
+      "A": "0,04453",
+      "Đường kính ống mm_2": "150",
+      "A_2": "0,00003395"
     },
     {
-      "_row_id": 9,
-      "Đường kính ống mm": "",
-      "A": ""
+      "Đường kính ống mm": "**b) Lưu lượng tính bằng m3/s**",
+      "A": "",
+      "Đường kính ống mm_2": "",
+      "A_2": ""
     },
     {
-      "_row_id": 10,
-      "Đường kính ống mm": "300\n325\n350\n400",
-      "A": "0,9392\n0,6088\n0,4078\n0,2062"
+      "Đường kính ống mm": "175<br>200<br>225<br>250",
+      "A": "18,96<br>9,273<br>4,822<br>2,583",
+      "Đường kính ống mm_2": "300<br>325<br>350<br>400",
+      "A_2": "0,9392<br>0,6088<br>0,4078<br>0,2062"
     }
   ],
   "footnotes": []

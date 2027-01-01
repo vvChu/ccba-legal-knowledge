@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./nghi_dinh_214_2025_nd_cp.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `799` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `799` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `806` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `806` cặp đối soát.
 - [Ma Trận So Sánh Hợp Nhất VBHN](./bang_so_sanh_thay_doi.md) — Đối chiếu điều khoản sửa đổi/bổ sung.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)

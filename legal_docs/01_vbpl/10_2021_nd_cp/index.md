@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > **Văn bản:** Nghị định 10/2021/NĐ-CP quản lý chi phí đầu tư xây dựng (Hết hiệu lực)
-> **Cơ quan ban hành:** CHÍNH PHỦ (Người ký: Nguyễn Xuân Phúc).
+> **Cơ quan ban hành:** Chính phủ (Người ký: Nguyễn Xuân Phúc).
 > **Hiệu lực:** 2021-02-09 (`status: expired`).
 > **Mỏ neo PDF Công báo Scan (`gazette_scan_pdf`):** [10_2021_nd_cp.pdf](./sources/10_2021_nd_cp.pdf) *(SHA-256: `4bfc31972c1bf9222365fa5b6e30769cf4e8bab77b2ed9c664b1306fbb7b9ff9`)*. 
 

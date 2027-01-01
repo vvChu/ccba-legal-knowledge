@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "2",
-  "table_title": "Bảng 2",
+  "part_id": null,
+  "title": "Bảng 2",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 4,
   "headers": [
     "Loại trường đại học",
     "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Dưới 2000",
@@ -11,12 +17,13 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Loại trường đại học": "Tổng hợp\nBách khoa và kĩ thuật\nNông nghiệp\nSư phạm\nKinh tế\nY dược\nVăn hoá, nghệ thuật\nThể dục thể thao",
-      "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Dưới 2000": "4\n4\n4\n3\n20",
-      "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Từ 2000 đến 4000": "5\n5.5\n5.0\n5.0\n3\n3",
-      "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Từ 4000 đến 6000": "4.5\n5\n4.5\n2.5"
+      "Loại trường đại học": "Tổng hợp<br>Bách khoa và kĩ thuật<br>Nông nghiệp<br>Sư phạm<br>Kinh tế<br>Y dược<br>Văn hoá, nghệ thuật<br>Thể dục thể thao",
+      "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Dưới 2000": "4<br>4<br>4<br>3<br>20",
+      "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Từ 2000 đến 4000": "5<br>5.5<br>5.0<br>5.0<br>3<br>3",
+      "Diện tích đất, tính bằng ha/100 học sinh với các quy mô — Từ 4000 đến 6000": "4.5<br>5<br>4.5<br>2.5"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: Diện tích đất xây dựng cho các cơ sở thực tập hoặc thí nghiệm lớn như bãi nghiệm vật liệu xây dựng, trại chân nuôi, ruộng vườn thí nghiệm, bãi tập lái xe v.v... không vào tiêu chuẩn đất xây dựng."
+  ]
 }

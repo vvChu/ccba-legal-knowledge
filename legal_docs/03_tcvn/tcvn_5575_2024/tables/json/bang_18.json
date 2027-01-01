@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_18",
   "table_number": "18",
-  "table_title": "Bảng 18 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện chữ I không đối xứng với cánh chịu nén mở rộng khi $\\sigma_{loc}$ = 0",
+  "part_id": null,
+  "title": "Bảng 18 - Hệ số $c_{cr}$ cho dầm cấp 1 có tiết diện chữ I không đối xứng với cánh chịu nén mở rộng khi $\\sigma_{loc}$ = 0",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 7,
   "headers": [
     "α",
     "1,0",
@@ -14,7 +20,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "α": "$c_{cr}$",
       "1,0": "10,2",
       "1,2": "12,7",
@@ -24,7 +29,7 @@
       "2,0": "30,0"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Với các giá trị trung gian của α thì giá trị $c_{cr}$ được xác định bằng nội suy tuyến tính."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Với các giá trị trung gian của α thì giá trị $c_{cr}$ được xác định bằng nội suy tuyến tính."
+  ]
 }

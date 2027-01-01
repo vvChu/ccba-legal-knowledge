@@ -286,3 +286,13 @@ Hồ sơ thiết kế kiến trúc của các dự án đầu tư xây dựng đ
 ### Điều 12. Hiệu lực thi hành
 
 Thông tư này có hiệu lực thi hành từ ngày 15/9/2020^y
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
+
+- 📊 **[Phụ lục I: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC](./annexes/phu_luc_i_ky_hieu_noi_cap_chung_chi_hanh_nghe_kien.md)**
+- 📄 **[Phụ lục II: MẪU CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC](./templates/phu_luc_ii_mau_chung_chi_hanh_nghe_kien_truc.md)**

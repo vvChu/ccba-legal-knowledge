@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_9386_2025
 standard: TCVN 9386 2025
 total_figures: 46
+total_supporting_media: 1
 figures:
 - figure_id: FIG_3_1
   slug: '3_1'
@@ -11,6 +13,13 @@ figures:
   anchor: hinh-3_1
   image_relpath: figures/images/hinh_3_1.png
   has_image: true
+  source_media:
+  - word/media/image7.png
+  source_rids:
+  - rId10
+  role: standalone_figure
+  pdf_page_start: 20
+  pdf_page_end: 20
 - figure_id: FIG_3_2
   slug: '3_2'
   tag: '3.2'
@@ -19,6 +28,13 @@ figures:
   anchor: hinh-3_2
   image_relpath: figures/images/hinh_3_2.png
   has_image: true
+  source_media:
+  - word/media/image8.png
+  source_rids:
+  - rId11
+  role: standalone_figure
+  pdf_page_start: 21
+  pdf_page_end: 22
 - figure_id: FIG_3_3
   slug: '3_3'
   tag: '3.3'
@@ -27,6 +43,13 @@ figures:
   anchor: hinh-3_3
   image_relpath: figures/images/hinh_3_3.png
   has_image: true
+  source_media:
+  - word/media/image9.png
+  source_rids:
+  - rId12
+  role: standalone_figure
+  pdf_page_start: 21
+  pdf_page_end: 22
 - figure_id: FIG_4_1
   slug: '4_1'
   tag: '4.1'
@@ -35,6 +58,13 @@ figures:
   anchor: hinh-4_1
   image_relpath: figures/images/hinh_4_1.png
   has_image: true
+  source_media:
+  - word/media/image23.png
+  source_rids:
+  - rId26
+  role: standalone_figure
+  pdf_page_start: 29
+  pdf_page_end: 30
 - figure_id: FIG_5_1
   slug: '5_1'
   tag: '5.1'
@@ -43,6 +73,13 @@ figures:
   anchor: hinh-5_1
   image_relpath: figures/images/hinh_5_1.png
   has_image: true
+  source_media:
+  - word/media/image40.png
+  source_rids:
+  - rId43
+  role: standalone_figure
+  pdf_page_start: 53
+  pdf_page_end: 53
 - figure_id: FIG_5_2
   slug: '5_2'
   tag: '5.2'
@@ -51,6 +88,13 @@ figures:
   anchor: hinh-5_2
   image_relpath: figures/images/hinh_5_2.png
   has_image: true
+  source_media:
+  - word/media/image42.png
+  source_rids:
+  - rId45
+  role: standalone_figure
+  pdf_page_start: 54
+  pdf_page_end: 54
 - figure_id: FIG_5_3
   slug: '5_3'
   tag: '5.3'
@@ -59,6 +103,13 @@ figures:
   anchor: hinh-5_3
   image_relpath: figures/images/hinh_5_3.png
   has_image: true
+  source_media:
+  - word/media/image43.png
+  source_rids:
+  - rId46
+  role: standalone_figure
+  pdf_page_start: 55
+  pdf_page_end: 55
 - figure_id: FIG_5_4
   slug: '5_4'
   tag: '5.4'
@@ -67,6 +118,13 @@ figures:
   anchor: hinh-5_4
   image_relpath: figures/images/hinh_5_4.png
   has_image: true
+  source_media:
+  - word/media/image44.png
+  source_rids:
+  - rId47
+  role: standalone_figure
+  pdf_page_start: 55
+  pdf_page_end: 55
 - figure_id: FIG_5_5
   slug: '5_5'
   tag: '5.5'
@@ -75,6 +133,13 @@ figures:
   anchor: hinh-5_5
   image_relpath: figures/images/hinh_5_5.png
   has_image: true
+  source_media:
+  - word/media/image46.png
+  source_rids:
+  - rId49
+  role: standalone_figure
+  pdf_page_start: 56
+  pdf_page_end: 57
 - figure_id: FIG_5_6
   slug: '5_6'
   tag: '5.6'
@@ -83,6 +148,13 @@ figures:
   anchor: hinh-5_6
   image_relpath: figures/images/hinh_5_6.png
   has_image: true
+  source_media:
+  - word/media/image56.png
+  source_rids:
+  - rId59
+  role: standalone_figure
+  pdf_page_start: 57
+  pdf_page_end: 58
 - figure_id: FIG_5_7
   slug: '5_7'
   tag: '5.7'
@@ -91,6 +163,13 @@ figures:
   anchor: hinh-5_7
   image_relpath: figures/images/hinh_5_7.png
   has_image: true
+  source_media:
+  - word/media/image77.png
+  source_rids:
+  - rId80
+  role: standalone_figure
+  pdf_page_start: 59
+  pdf_page_end: 59
 - figure_id: FIG_5_8
   slug: '5_8'
   tag: '5.8'
@@ -99,6 +178,13 @@ figures:
   anchor: hinh-5_8
   image_relpath: figures/images/hinh_5_8.png
   has_image: true
+  source_media:
+  - word/media/image101.png
+  source_rids:
+  - rId104
+  role: standalone_figure
+  pdf_page_start: 61
+  pdf_page_end: 61
 - figure_id: FIG_5_9
   slug: '5_9'
   tag: '5.9'
@@ -107,6 +193,13 @@ figures:
   anchor: hinh-5_9
   image_relpath: figures/images/hinh_5_9.png
   has_image: true
+  source_media:
+  - word/media/image104.png
+  source_rids:
+  - rId107
+  role: standalone_figure
+  pdf_page_start: 62
+  pdf_page_end: 62
 - figure_id: FIG_5_10
   slug: '5_10'
   tag: '5.10'
@@ -115,6 +208,13 @@ figures:
   anchor: hinh-5_10
   image_relpath: figures/images/hinh_5_10.png
   has_image: true
+  source_media:
+  - word/media/image105.png
+  source_rids:
+  - rId108
+  role: standalone_figure
+  pdf_page_start: 62
+  pdf_page_end: 63
 - figure_id: FIG_5_11
   slug: '5_11'
   tag: '5.11'
@@ -124,6 +224,13 @@ figures:
   anchor: hinh-5_11
   image_relpath: figures/images/hinh_5_11.png
   has_image: true
+  source_media:
+  - word/media/image172.png
+  source_rids:
+  - rId175
+  role: standalone_figure
+  pdf_page_start: 71
+  pdf_page_end: 71
 - figure_id: FIG_5_12
   slug: '5_12'
   tag: '5.12'
@@ -132,6 +239,13 @@ figures:
   anchor: hinh-5_12
   image_relpath: figures/images/hinh_5_12.png
   has_image: true
+  source_media:
+  - word/media/image181.png
+  source_rids:
+  - rId184
+  role: standalone_figure
+  pdf_page_start: 72
+  pdf_page_end: 72
 - figure_id: FIG_5_13
   slug: '5_13'
   tag: '5.13'
@@ -140,6 +254,13 @@ figures:
   anchor: hinh-5_13
   image_relpath: figures/images/hinh_5_13.png
   has_image: true
+  source_media:
+  - word/media/image189.png
+  source_rids:
+  - rId192
+  role: standalone_figure
+  pdf_page_start: 74
+  pdf_page_end: 74
 - figure_id: FIG_5_14
   slug: '5_14'
   tag: '5.14'
@@ -148,6 +269,13 @@ figures:
   anchor: hinh-5_14
   image_relpath: figures/images/hinh_5_14.png
   has_image: true
+  source_media:
+  - word/media/image200.png
+  source_rids:
+  - rId203
+  role: standalone_figure
+  pdf_page_start: 78
+  pdf_page_end: 79
 - figure_id: FIG_5_15
   slug: '5_15'
   tag: '5.15'
@@ -156,6 +284,13 @@ figures:
   anchor: hinh-5_15
   image_relpath: figures/images/hinh_5_15.png
   has_image: true
+  source_media:
+  - word/media/image204.png
+  source_rids:
+  - rId207
+  role: standalone_figure
+  pdf_page_start: 81
+  pdf_page_end: 82
 - figure_id: FIG_5_16
   slug: '5_16'
   tag: '5.16'
@@ -164,6 +299,13 @@ figures:
   anchor: hinh-5_16
   image_relpath: figures/images/hinh_5_16.png
   has_image: true
+  source_media:
+  - word/media/image206.png
+  source_rids:
+  - rId209
+  role: standalone_figure
+  pdf_page_start: 82
+  pdf_page_end: 82
 - figure_id: FIG_6_1
   slug: '6_1'
   tag: '6.1'
@@ -173,6 +315,13 @@ figures:
   anchor: hinh-6_1
   image_relpath: figures/images/hinh_6_1.png
   has_image: true
+  source_media:
+  - word/media/image207.png
+  source_rids:
+  - rId210
+  role: standalone_figure
+  pdf_page_start: 85
+  pdf_page_end: 86
 - figure_id: FIG_6_2
   slug: '6_2'
   tag: '6.2'
@@ -182,6 +331,13 @@ figures:
   anchor: hinh-6_2
   image_relpath: figures/images/hinh_6_2.png
   has_image: true
+  source_media:
+  - word/media/image208.png
+  source_rids:
+  - rId211
+  role: standalone_figure
+  pdf_page_start: 85
+  pdf_page_end: 86
 - figure_id: FIG_6_3
   slug: '6_3'
   tag: '6.3'
@@ -191,6 +347,13 @@ figures:
   anchor: hinh-6_3
   image_relpath: figures/images/hinh_6_3.png
   has_image: true
+  source_media:
+  - word/media/image209.png
+  source_rids:
+  - rId212
+  role: standalone_figure
+  pdf_page_start: 85
+  pdf_page_end: 86
 - figure_id: FIG_6_10
   slug: '6_10'
   tag: '6.10'
@@ -199,6 +362,13 @@ figures:
   anchor: hinh-6_10
   image_relpath: figures/images/hinh_6_10.png
   has_image: true
+  source_media:
+  - word/media/image216.png
+  source_rids:
+  - rId219
+  role: standalone_figure
+  pdf_page_start: 89
+  pdf_page_end: 89
 - figure_id: FIG_6_11
   slug: '6_11'
   tag: '6.11'
@@ -207,6 +377,13 @@ figures:
   anchor: hinh-6_11
   image_relpath: figures/images/hinh_6_11.png
   has_image: true
+  source_media:
+  - word/media/image218.png
+  source_rids:
+  - rId221
+  role: standalone_figure
+  pdf_page_start: 89
+  pdf_page_end: 89
 - figure_id: FIG_6_12
   slug: '6_12'
   tag: '6.12'
@@ -215,6 +392,13 @@ figures:
   anchor: hinh-6_12
   image_relpath: figures/images/hinh_6_12.png
   has_image: true
+  source_media:
+  - word/media/image220.png
+  source_rids:
+  - rId223
+  role: standalone_figure
+  pdf_page_start: 90
+  pdf_page_end: 90
 - figure_id: FIG_6_13
   slug: '6_13'
   tag: '6.13'
@@ -223,6 +407,15 @@ figures:
   anchor: hinh-6_13
   image_relpath: figures/images/hinh_6_13.png
   has_image: true
+  source_media:
+  - word/media/image225.png
+  - word/media/image226.png
+  source_rids:
+  - rId228
+  - rId229
+  role: standalone_figure
+  pdf_page_start: 92
+  pdf_page_end: 93
 - figure_id: FIG_6_14
   slug: '6_14'
   tag: '6.14'
@@ -231,6 +424,15 @@ figures:
   anchor: hinh-6_14
   image_relpath: figures/images/hinh_6_14.png
   has_image: true
+  source_media:
+  - word/media/image230.png
+  - word/media/image231.png
+  source_rids:
+  - rId233
+  - rId234
+  role: standalone_figure
+  pdf_page_start: 93
+  pdf_page_end: 94
 - figure_id: FIG_7_1
   slug: '7_1'
   tag: '7.1'
@@ -239,6 +441,15 @@ figures:
   anchor: hinh-7_1
   image_relpath: figures/images/hinh_7_1.png
   has_image: true
+  source_media:
+  - word/media/image235.png
+  - word/media/image236.png
+  source_rids:
+  - rId238
+  - rId239
+  role: standalone_figure
+  pdf_page_start: 98
+  pdf_page_end: 99
 - figure_id: FIG_7_2
   slug: '7_2'
   tag: '7.2'
@@ -248,6 +459,13 @@ figures:
   anchor: hinh-7_2
   image_relpath: figures/images/hinh_7_2.png
   has_image: true
+  source_media:
+  - word/media/image237.png
+  source_rids:
+  - rId240
+  role: standalone_figure
+  pdf_page_start: 98
+  pdf_page_end: 99
 - figure_id: FIG_7_3
   slug: '7_3'
   tag: '7.3'
@@ -256,6 +474,13 @@ figures:
   anchor: hinh-7_3
   image_relpath: figures/images/hinh_7_3.png
   has_image: true
+  source_media:
+  - word/media/image238.png
+  source_rids:
+  - rId241
+  role: standalone_figure
+  pdf_page_start: 102
+  pdf_page_end: 103
 - figure_id: FIG_7_4
   slug: '7_4'
   tag: '7.4'
@@ -264,6 +489,13 @@ figures:
   anchor: hinh-7_4
   image_relpath: figures/images/hinh_7_4.png
   has_image: true
+  source_media:
+  - word/media/image239.png
+  source_rids:
+  - rId242
+  role: standalone_figure
+  pdf_page_start: 103
+  pdf_page_end: 103
 - figure_id: FIG_7_5
   slug: '7_5'
   tag: '7.5'
@@ -272,6 +504,13 @@ figures:
   anchor: hinh-7_5
   image_relpath: figures/images/hinh_7_5.png
   has_image: true
+  source_media:
+  - word/media/image241.png
+  source_rids:
+  - rId244
+  role: standalone_figure
+  pdf_page_start: 104
+  pdf_page_end: 105
 - figure_id: FIG_7_6
   slug: '7_6'
   tag: '7.6'
@@ -280,6 +519,13 @@ figures:
   anchor: hinh-7_6
   image_relpath: figures/images/hinh_7_6.png
   has_image: true
+  source_media:
+  - word/media/image242.png
+  source_rids:
+  - rId245
+  role: standalone_figure
+  pdf_page_start: 104
+  pdf_page_end: 105
 - figure_id: FIG_7_7
   slug: '7_7'
   tag: '7.7'
@@ -288,6 +534,13 @@ figures:
   anchor: hinh-7_7
   image_relpath: figures/images/hinh_7_7.png
   has_image: true
+  source_media:
+  - word/media/image243.png
+  source_rids:
+  - rId246
+  role: standalone_figure
+  pdf_page_start: 105
+  pdf_page_end: 105
 - figure_id: FIG_7_8
   slug: '7_8'
   tag: '7.8'
@@ -297,6 +550,13 @@ figures:
   anchor: hinh-7_8
   image_relpath: figures/images/hinh_7_8.png
   has_image: true
+  source_media:
+  - word/media/image247.png
+  source_rids:
+  - rId250
+  role: standalone_figure
+  pdf_page_start: 108
+  pdf_page_end: 108
 - figure_id: FIG_7_9A
   slug: 7_9a
   tag: 7.9a
@@ -306,6 +566,13 @@ figures:
   anchor: hinh-7_9a
   image_relpath: figures/images/hinh_7_9a.png
   has_image: true
+  source_media:
+  - word/media/image251.png
+  source_rids:
+  - rId254
+  role: standalone_figure
+  pdf_page_start: 110
+  pdf_page_end: 110
 - figure_id: FIG_7_9B
   slug: 7_9b
   tag: 7.9b
@@ -315,6 +582,13 @@ figures:
   anchor: hinh-7_9b
   image_relpath: figures/images/hinh_7_9b.png
   has_image: true
+  source_media:
+  - word/media/image252.png
+  source_rids:
+  - rId255
+  role: standalone_figure
+  pdf_page_start: 111
+  pdf_page_end: 112
 - figure_id: FIG_7_10
   slug: '7_10'
   tag: '7.10'
@@ -323,6 +597,13 @@ figures:
   anchor: hinh-7_10
   image_relpath: figures/images/hinh_7_10.png
   has_image: true
+  source_media:
+  - word/media/image253.png
+  source_rids:
+  - rId256
+  role: standalone_figure
+  pdf_page_start: 111
+  pdf_page_end: 112
 - figure_id: FIG_A_1
   slug: a_1
   tag: A.1
@@ -331,6 +612,13 @@ figures:
   anchor: hinh-a_1
   image_relpath: figures/images/hinh_a_1.png
   has_image: true
+  source_media:
+  - word/media/image261.png
+  source_rids:
+  - rId264
+  role: standalone_figure
+  pdf_page_start: 127
+  pdf_page_end: 127
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1
@@ -339,6 +627,13 @@ figures:
   anchor: hinh-b_1
   image_relpath: figures/images/hinh_b_1.png
   has_image: true
+  source_media:
+  - word/media/image270.png
+  source_rids:
+  - rId273
+  role: standalone_figure
+  pdf_page_start: 129
+  pdf_page_end: 130
 - figure_id: FIG_B_2
   slug: b_2
   tag: B.2
@@ -347,6 +642,15 @@ figures:
   anchor: hinh-b_2
   image_relpath: figures/images/hinh_b_2.png
   has_image: true
+  source_media:
+  - word/media/image282.png
+  - word/media/image283.png
+  source_rids:
+  - rId285
+  - rId286
+  role: standalone_figure
+  pdf_page_start: 130
+  pdf_page_end: 131
 - figure_id: FIG_B_2
   slug: b_2
   tag: B.2
@@ -355,6 +659,15 @@ figures:
   anchor: hinh-b_2
   image_relpath: figures/images/hinh_b_2.png
   has_image: true
+  source_media:
+  - word/media/image282.png
+  - word/media/image283.png
+  source_rids:
+  - rId285
+  - rId286
+  role: standalone_figure
+  pdf_page_start: 130
+  pdf_page_end: 131
 - figure_id: FIG_C_1
   slug: c_1
   tag: C.1
@@ -364,6 +677,15 @@ figures:
   anchor: hinh-c_1
   image_relpath: figures/images/hinh_c_1.png
   has_image: true
+  source_media:
+  - word/media/image285.png
+  - word/media/image286.png
+  source_rids:
+  - rId288
+  - rId289
+  role: standalone_figure
+  pdf_page_start: 132
+  pdf_page_end: 133
 - figure_id: FIG_C_2
   slug: c_2
   tag: C.2
@@ -373,6 +695,15 @@ figures:
   anchor: hinh-c_2
   image_relpath: figures/images/hinh_c_2.png
   has_image: true
+  source_media:
+  - word/media/image288.png
+  - word/media/image289.png
+  source_rids:
+  - rId291
+  - rId292
+  role: standalone_figure
+  pdf_page_start: 134
+  pdf_page_end: 135
 - figure_id: FIG_C_3
   slug: c_3
   tag: C.3
@@ -383,3 +714,23 @@ figures:
   anchor: hinh-c_3
   image_relpath: figures/images/hinh_c_3.png
   has_image: true
+  source_media:
+  - word/media/image292.png
+  - word/media/image293.png
+  source_rids:
+  - rId295
+  - rId296
+  role: standalone_figure
+  pdf_page_start: 137
+  pdf_page_end: 137
+- figure_id: MEDIA_diagram_image178
+  tag: diagram_image178
+  slug: diagram_image178
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image178)
+  image_relpath: figures/images/diagram_image178.png
+  has_image: true
+  referenced_in:
+  - tcvn_9386_2025.md
+  pdf_page_start: 72
+  pdf_page_end: 72

@@ -1,88 +1,92 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_6",
   "table_number": "H.6",
-  "table_title": "Bảng H.6 - Số tia phun chữa cháy và lưu lượng nước tối thiểu cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho",
+  "part_id": null,
+  "title": "Bảng H.6 - Số tia phun chữa cháy và lưu lượng nước tối thiểu cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho",
+  "title_source": "caption",
   "archetype": "2d_matrix",
-  "columns": [
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 5,
+  "headers": [
     "Bậc chịu lửa của nhà",
     "Hạng nguy hiểm cháy và cháy nổ của nhà",
     "Cấp nguy hiểm cháy của kết cấu",
     "Khối tích ≤ 150 000 m3 (L/s)",
     "Khối tích > 150 000 m3 (L/s)"
   ],
-  "row_count": 10,
-  "col_count": 5,
-  "footnotes": [],
   "rows": [
-    [
-      "I, II",
-      "A,B,C",
-      "S0,S1",
-      "2 x 2,5",
-      "3 x 2,5"
-    ],
-    [
-      "",
-      "D,E",
-      "Không quyđịnh",
-      "1 x 2,5",
-      "1 x 2,5"
-    ],
-    [
-      "III",
-      "A,B,C",
-      "S0",
-      "2 x 2,5",
-      "3 x 2,5"
-    ],
-    [
-      "",
-      "D,E",
-      "S0,S1",
-      "1 x 2,5",
-      "2 x 2,5"
-    ],
-    [
-      "IV",
-      "A,B",
-      "S0",
-      "2 x 2,5",
-      "3 x 2,5"
-    ],
-    [
-      "",
-      "C",
-      "S0,S1",
-      "2 x 2,5",
-      "2 x 5"
-    ],
-    [
-      "",
-      "C",
-      "S2,S3",
-      "3 x 2,5",
-      "4 x 2,5"
-    ],
-    [
-      "",
-      "D,E",
-      "S0,S1,S2,S3",
-      "1 x 2,5",
-      "2 x 2,5"
-    ],
-    [
-      "V",
-      "C",
-      "Không quyđịnh",
-      "2 x 2,5",
-      "2 x 5"
-    ],
-    [
-      "",
-      "D,E",
-      "Không quyđịnh",
-      "1 x 2,5",
-      "2 x 2,5"
-    ]
-  ]
+    {
+      "Bậc chịu lửa của nhà": "I, II",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "A,B,C",
+      "Cấp nguy hiểm cháy của kết cấu": "S0,S1",
+      "Khối tích ≤ 150 000 m3 (L/s)": "2 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "3 x 2,5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "D,E",
+      "Cấp nguy hiểm cháy của kết cấu": "Không quyđịnh",
+      "Khối tích ≤ 150 000 m3 (L/s)": "1 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "1 x 2,5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "III",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "A,B,C",
+      "Cấp nguy hiểm cháy của kết cấu": "S0",
+      "Khối tích ≤ 150 000 m3 (L/s)": "2 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "3 x 2,5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "D,E",
+      "Cấp nguy hiểm cháy của kết cấu": "S0,S1",
+      "Khối tích ≤ 150 000 m3 (L/s)": "1 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "2 x 2,5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "IV",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "A,B",
+      "Cấp nguy hiểm cháy của kết cấu": "S0",
+      "Khối tích ≤ 150 000 m3 (L/s)": "2 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "3 x 2,5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "C",
+      "Cấp nguy hiểm cháy của kết cấu": "S0,S1",
+      "Khối tích ≤ 150 000 m3 (L/s)": "2 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "2 x 5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "C",
+      "Cấp nguy hiểm cháy của kết cấu": "S2,S3",
+      "Khối tích ≤ 150 000 m3 (L/s)": "3 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "4 x 2,5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "D,E",
+      "Cấp nguy hiểm cháy của kết cấu": "S0,S1,S2,S3",
+      "Khối tích ≤ 150 000 m3 (L/s)": "1 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "2 x 2,5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "V",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "C",
+      "Cấp nguy hiểm cháy của kết cấu": "Không quyđịnh",
+      "Khối tích ≤ 150 000 m3 (L/s)": "2 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "2 x 5"
+    },
+    {
+      "Bậc chịu lửa của nhà": "",
+      "Hạng nguy hiểm cháy và cháy nổ của nhà": "D,E",
+      "Cấp nguy hiểm cháy của kết cấu": "Không quyđịnh",
+      "Khối tích ≤ 150 000 m3 (L/s)": "1 x 2,5",
+      "Khối tích > 150 000 m3 (L/s)": "2 x 2,5"
+    }
+  ],
+  "footnotes": []
 }

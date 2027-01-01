@@ -2,7 +2,7 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "tcvn_7161_1_2022",
-  "total_tables": 18,
+  "total_tables": 16,
   "tables": [
     {
       "table_id": "bang_01",
@@ -28,7 +28,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-1",
         "muc-3"
       ]
@@ -51,12 +50,13 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Mục đích của Bảng này là tránh sự tiếp xúc của người với các khí chữa cháy được phun ra. Các yếu tố như thời gian thoát nhiệt và rủi ro đối với người đi vào vùng có sự cố cháy do đám cháy nên được xem xét khi xác định thời gian trễ cho việc phun khí chữa cháy của hệ thống."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-5-2-2",
         "muc-5-2-3"
       ]
@@ -85,10 +85,9 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-03",
-        "formula-2",
-        "formula-c_2",
-        "muc-7-6-1"
+        "muc-5-2-2",
+        "muc-7-6-1",
+        "muc-c-4-1"
       ]
     },
     {
@@ -113,7 +112,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-5-4",
         "muc-7-6-1"
       ]
@@ -139,7 +137,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-05",
         "muc-6-3-4"
       ]
     },
@@ -151,7 +148,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 6 - Hệ số hiệu chỉnh",
       "title_source": "caption",
-      "rows_count": 3,
+      "rows_count": 10,
       "columns_count": 2,
       "headers": [
         "Độ cao tương đương<br>m",
@@ -164,7 +161,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-7-7",
         "muc-g-5-2-5"
       ]
@@ -192,7 +188,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-c-1",
         "muc-c-2-1"
       ]
     },
@@ -224,8 +219,8 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-c-2",
-        "muc-c-6-3-2-2"
+        "muc-c-6-3-2-2",
+        "muc-c-6-3-4-dup2"
       ]
     },
     {
@@ -250,7 +245,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-e-1",
         "muc-e-2-8-2"
       ]
     },
@@ -276,8 +270,7 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-e-2",
-        "formula-e_10"
+        "muc-e-2-8-4"
       ]
     },
     {
@@ -298,13 +291,17 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: LC50 là nồng độ gây chết đến 50 % đám chuột trong thời gian tiếp xúc 4h. ALC là nồng độ xấp xỉ gây chết.",
+        "CHÚ THÍCH 2: Các mức nhạy cảm của tim dựa trên sự tuân thủ hoặc không tuân thủ nhịp tim nghiêm trọng của một con chó. Biên bản thông thường là 5 min tiếp xúc theo sau là một thử thách với epinephrin.",
+        "CHÚ THÍCH 3: Các giá trị nồng độ cao được xác định với sự bổ sung thêm oxy để ngăn ngừa sự ngạt thở."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-g-1",
         "muc-g-4-1-1",
+        "muc-g-4-1-2",
         "muc-g-4-3-2",
         "muc-g-4-3-3",
         "muc-g-4-3-4"
@@ -327,12 +324,14 @@
       ],
       "csv_path": "tables/csv/bang_g_2.csv",
       "json_path": "tables/json/bang_g_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Số liệu được rút ra từ mô hình PBPK đã được kiểm tra kỹ về mặt sinh lý và được EPA phê duyệt dựa trên cơ sở dược động học và các giá trị tương đương của nó.",
+        "CHÚ THÍCH 2: Dựa trên LOAEL 10% cho các con chó."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-g-2",
         "muc-g-4-2-3",
         "muc-g-4-2-5",
         "muc-g-4-3-3",
@@ -357,12 +356,15 @@
       ],
       "csv_path": "tables/csv/bang_g_3.csv",
       "json_path": "tables/json/bang_g_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Số liệu được rút ra từ mô hình PBPK đã được kiểm tra kỹ về mặt sinh lý và được EPA phê duyệt hoặc giá trị tương đương của nó.",
+        "CHÚ THÍCH 2: Dựa trên LOAEL 10,5% cho các con chó."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-g-3"
+        "muc-g-4-3-5"
       ]
     },
     {
@@ -382,12 +384,15 @@
       ],
       "csv_path": "tables/csv/bang_g_4.csv",
       "json_path": "tables/json/bang_g_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Số liệu được rút ra từ mô hình PBPK đã được kiểm tra kỹ về mặt sinh lý và được EPA phê duyệt hoặc giá trị tương đương của nó.",
+        "CHÚ THÍCH 2: Dựa trên LOAEL 15% cho các con chó."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-g-4"
+        "muc-g-4-3-5"
       ]
     },
     {
@@ -407,15 +412,18 @@
       ],
       "csv_path": "tables/csv/bang_g_5.csv",
       "json_path": "tables/json/bang_g_5.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Số liệu được rút ra từ mô hình PBPK đã được kiểm tra kỹ về mặt sinh lý và được EPA phê duyệt hoặc giá trị tương đương của nó.",
+        "CHÚ THÍCH 2: Dựa trên LOAEL 0,4% cho các con chó."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-g-5",
         "muc-g-4-2-5",
         "muc-g-4-3-3",
-        "muc-g-4-3-4"
+        "muc-g-4-3-4",
+        "muc-g-4-3-5"
       ]
     },
     {
@@ -440,53 +448,8 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-g-6",
         "muc-g-5-1-1"
       ]
-    },
-    {
-      "table_id": "bang_phu_luc_1",
-      "file_stem": "bang_phu_luc_1",
-      "table_number": "PL1",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng Phụ lục 1",
-      "title_source": "caption",
-      "rows_count": 0,
-      "columns_count": 2,
-      "headers": [
-        "a) Lò nung và tủ chứa nhiên liệu",
-        "b) Chi tiết của chén nung"
-      ],
-      "csv_path": "tables/csv/bang_phu_luc_1.csv",
-      "json_path": "tables/json/bang_phu_luc_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_phu_luc_1_2",
-      "file_stem": "bang_phu_luc_1_2",
-      "table_number": "PL1_2",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng Phụ lục 1 (Phần 2)",
-      "title_source": "caption",
-      "rows_count": 0,
-      "columns_count": 2,
-      "headers": [
-        "1  Giắc chỉnh cao độ<br>2  Thiết bị đo lưu lượng<br>3  Không khí<br>4  Chất chữa cháy",
-        "5  Dây làm nóng giữa lớp vách bên trong và lớp vách bên ngoài<br>6  Cặp nhiệt điện<br>7  Đầu cấp nhiệt"
-      ],
-      "csv_path": "tables/csv/bang_phu_luc_1_2.csv",
-      "json_path": "tables/json/bang_phu_luc_1_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
     }
   ]
 }

@@ -1,34 +1,47 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
   "table_number": "10",
-  "table_title": "Bảng 10 - Giá trị các hệ số cho các dạng địa hình",
+  "part_id": null,
+  "title": "Bảng 10 - Giá trị các hệ số cho các dạng địa hình",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 6,
+  "headers": [
+    "Dạng địa hình",
+    "c<sub>r</sub>",
+    "$\\ell$ , m",
+    "$\\bar{\\epsilon}$",
+    "$\\bar{b}$",
+    "ᾱ"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Dạng địa hình": "A",
-      "$c_{r}$": "0,15",
-      "$\\ell$, m": "198,12",
+      "c<sub>r</sub>": "0,15",
+      "$\\ell$ , m": "198,12",
       "$\\bar{\\epsilon}$": "1/8",
       "$\\bar{b}$": "0,80",
       "ᾱ": "1/9"
     },
     {
-      "_row_id": 2,
       "Dạng địa hình": "B",
-      "$c_{r}$": "0,20",
-      "$\\ell$, m": "152,40",
+      "c<sub>r</sub>": "0,20",
+      "$\\ell$ , m": "152,40",
       "$\\bar{\\epsilon}$": "1/5",
       "$\\bar{b}$": "0,65",
       "ᾱ": "1/6,5"
     },
     {
-      "_row_id": 3,
       "Dạng địa hình": "C",
-      "$c_{r}$": "0,30",
-      "$\\ell$, m": "97,54",
+      "c<sub>r</sub>": "0,30",
+      "$\\ell$ , m": "97,54",
       "$\\bar{\\epsilon}$": "1/3",
       "$\\bar{b}$": "0,45",
       "ᾱ": "1/4"
     }
-  ]
+  ],
+  "footnotes": []
 }

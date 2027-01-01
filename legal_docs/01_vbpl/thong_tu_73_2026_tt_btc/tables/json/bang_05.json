@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "05",
+  "part_id": null,
   "title": "Bảng 05 (Điều 5. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 20,
+  "unit": null,
+  "rows_count": 19,
   "columns_count": 6,
   "headers": [
     "Số TT",
@@ -14,7 +17,7 @@
     "Giá trị đề nghị quyết toán",
     "Nguyên nhân tăng, giảm"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Nội dung chi phí": "2",

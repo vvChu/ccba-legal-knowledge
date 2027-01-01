@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_14",
   "table_number": "14",
-  "table_title": "Bảng 14 - Hệ số β",
+  "part_id": null,
+  "title": "Bảng 14 - Hệ số β",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 3,
   "headers": [
     "Dầm",
     "Điều kiện làm việc của cánh chịu nén",
@@ -10,31 +16,27 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Dầm": "1. Dầm đỡ cầu trục",
       "Điều kiện làm việc của cánh chịu nén": "Ray cầu trục không hàn",
       "β": "2,0"
     },
     {
-      "_row_id": 2,
       "Dầm": "1. Dầm đỡ cầu trục",
       "Điều kiện làm việc của cánh chịu nén": "Ray cầu trục hàn",
       "β": "$\\infty$"
     },
     {
-      "_row_id": 3,
       "Dầm": "2. Dầm khác",
       "Điều kiện làm việc của cánh chịu nén": "Khi có bản sàn đặt liên tục trên cánh chịu nén",
       "β": "$\\infty$"
     },
     {
-      "_row_id": 4,
       "Dầm": "2. Dầm khác",
       "Điều kiện làm việc của cánh chịu nén": "Các trường hợp khác",
       "β": "0,8"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Đối với các ô bản của dầm đỡ cầu trục, nơi tải trọng tập trung đặt ở cánh chịu kéo, khi tính hệ số δ thì lấy β = 0,8."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Đối với các ô bản của dầm đỡ cầu trục, nơi tải trọng tập trung đặt ở cánh chịu kéo, khi tính hệ số δ thì lấy β = 0,8."
+  ]
 }

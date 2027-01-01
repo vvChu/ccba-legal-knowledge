@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_1",
   "table_number": "H.1",
-  "table_title": "Bảng H.1 - Các giá trị của hệ số k đối với dây dẫn",
+  "part_id": null,
+  "title": "Bảng H.1 - Các giá trị của hệ số k đối với dây dẫn",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 7,
   "headers": [
     "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$",
     "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — ≤ 300",
@@ -14,8 +20,7 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$": "Nhiệt độ ban đầu\n$^{o}$C",
+      "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$": "Nhiệt độ ban đầu<br>$^{o}$C",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — ≤ 300": "70",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — >300": "70",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo 90 °C — ≤ 300": "90",
@@ -24,8 +29,7 @@
       "Loại cách điện của dây dẫn — Cao su 60 °C Nhựa nhiệt cứng": "60"
     },
     {
-      "_row_id": 2,
-      "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$": "Nhiệt độ cuối cùng\n$^{o}$C",
+      "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$": "Nhiệt độ cuối cùng<br>$^{o}$C",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — ≤ 300": "160",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — >300": "140",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo 90 °C — ≤ 300": "160",
@@ -34,7 +38,6 @@
       "Loại cách điện của dây dẫn — Cao su 60 °C Nhựa nhiệt cứng": "200"
     },
     {
-      "_row_id": 3,
       "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$": "1. Dây đồng",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — ≤ 300": "115",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — >300": "103",
@@ -44,7 +47,6 @@
       "Loại cách điện của dây dẫn — Cao su 60 °C Nhựa nhiệt cứng": "141"
     },
     {
-      "_row_id": 4,
       "Đặc tính/Điều kiện — Tiết diện dây$mm^{2}$": "2. Mối hàn thiếc trên dây dẫn bằng đồng",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — ≤ 300": "115",
       "Loại cách điện của dây dẫn — PVCNhựa nhiệt dẻo — >300": "-",
@@ -54,7 +56,9 @@
       "Loại cách điện của dây dẫn — Cao su 60 °C Nhựa nhiệt cứng": "-"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:**\n\n&nbsp;&nbsp;\\- Các giá trị của hệ số k nêu trên không áp dụng cho: &nbsp;&nbsp;\\- các dây dẫn nhỏ (đặc biệt là dây có tiết diện nhỏ hơn 10 $mm^{2}$);\n\n&nbsp;&nbsp;\\- các mối hàn loại khác trong dây dẫn;\n\n&nbsp;&nbsp;\\- các dây dẫn trần."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: &nbsp;&nbsp;\\- Các giá trị của hệ số k nêu trên không áp dụng cho: &nbsp;&nbsp;\\- các dây dẫn nhỏ (đặc biệt là dây có tiết diện nhỏ hơn 10 $mm^{2}$);",
+    "&nbsp;&nbsp;\\- các mối hàn loại khác trong dây dẫn;",
+    "&nbsp;&nbsp;\\- các dây dẫn trần."
+  ]
 }

@@ -26,7 +26,6 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-10"
       ]
     },
@@ -48,12 +47,15 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Không quy định khoảng cách an toàn giữa các bể chứa với gian bán hàng phía tường không có cửa sổ, cửa đi.",
+        "CHÚ THÍCH 2: Không quy định khoảng cách an toàn giữa cột bơm với tường nhà nhưng phải đảm bảo thuận tiện cho việc lắp đặt, thao tác và sửa chữa."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-02"
+        "muc-6-dup2"
       ]
     },
     {
@@ -72,12 +74,14 @@
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Định nghĩa vùng nguy hiểm cháy nổ, chi tiết các hình vẽ về phân cấp vùng nguy hiểm cháy nổ xem tại Phụ lục 1 ban hành kèm theo Quy chuẩn này."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-03"
+        "muc-7-dup2"
       ]
     },
     {
@@ -100,13 +104,18 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 5,
+      "footnotes": [
+        "CHÚ THÍCH 1: Bậc chịu lửa của công trình theo QCVN 06:2020/BXD Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình .",
+        "CHÚ THÍCH 2: Khoảng cách đối với bể tính từ mép hố thao tác (cổ bể).",
+        "CHÚ THÍCH 3: Khoảng cách đối với cột bơm tính từ tâm cột bơm.",
+        "CHÚ THÍCH 4: Nơi tập trung đông người bao gồm: trường học, bệnh viện, sân vận động, chợ, trung tâm thương mại, siêu thị, triển lãm quốc gia, nhà ga, bến xe, bến tàu.",
+        "CHÚ THÍCH 5: Khoảng cách đối với công trình dân dụng tính đến ranh giới công trình."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-03",
-        "bang-bang-04"
+        "muc-7-dup2"
       ]
     },
     {
@@ -129,12 +138,14 @@
       ],
       "csv_path": "tables/csv/bang_05.csv",
       "json_path": "tables/json/bang_05.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trường hợp công trình dân dụng và các công trình xây dựng khác trong bảng có bậc chịu lửa tối thiểu cấp I, II, III và mặt tường về phía cửa hàng xăng dầu là tường ngăn cháy thì không quy định khoảng cách"
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-05"
+        "muc-7-dup2"
       ]
     },
     {
@@ -160,7 +171,7 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-06"
+        "muc-7-dup2"
       ]
     }
   ]

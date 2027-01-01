@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_10_2024_bxd",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_mot_so_bieu_tuong_quy_uoc_ho_tro_nguoi_gap_kh",
+      "code": "PHỤ LỤC A",
+      "title": "Một số biểu tượng quy ước hỗ trợ người gặp khó khăn khi tiếp cận",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_mot_so_bieu_tuong_quy_uoc_ho_tro_nguoi_gap_kh.md",
+      "sha256": "5c815c56c3f5fc3a10fada664f6d3784757a975bcb64a784d0b52184e2e2e8aa",
+      "clauses_count": 1,
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_dac_diem_ky_thuat_cua_cac_tam_lat_noi_tro_giu",
+      "code": "PHỤ LỤC B",
+      "title": "Đặc điểm kỹ thuật của các tấm lát nổi trợ giúp cho người khiếm thị",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_dac_diem_ky_thuat_cua_cac_tam_lat_noi_tro_giu.md",
+      "sha256": "29a43591aac84b6985afbdad7f4813957736b386649fff07e6ff828ad3f90b94",
+      "clauses_count": 5,
+      "pdf_page_start": 16,
+      "pdf_page_end": 18,
+      "referenced_by_clauses": []
+    }
+  ]
+}

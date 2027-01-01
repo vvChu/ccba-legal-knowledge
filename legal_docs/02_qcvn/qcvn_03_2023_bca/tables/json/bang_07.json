@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
   "table_number": "07",
+  "part_id": null,
   "title": "Bảng 07 (Phần 4. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 19,
+  "unit": null,
+  "rows_count": 18,
   "columns_count": 7,
   "headers": [
     "STT",
@@ -15,7 +18,7 @@
     "Phương pháp lấy mẫu, quy cách mẫu",
     "Mã hàng hóa xuất khẩu, nhập khẩu (HS)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "2.7.1.",
       "Tên sản phẩm": "Chiếu sáng thoát hiểm khẩn cấp (Đèn chỉ dẫn thoát nạn)",
@@ -179,7 +182,5 @@
       "Mã hàng hóa xuất khẩu, nhập khẩu (HS)": "9405.40.99"
     }
   ],
-  "footnotes": [
-    "GHI CHÚ:"
-  ]
+  "footnotes": []
 }

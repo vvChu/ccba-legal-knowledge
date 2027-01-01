@@ -1,20 +1,30 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
-  "title": "Bảng 04",
-  "rows_count": 2,
-  "columns_count": 4,
+  "table_number": "04",
+  "part_id": null,
+  "title": "Bảng 04 (PHỤ LỤC VII)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 6,
   "headers": [
-    "TT",
-    "Tên chỉ tiêu thí nghiệm bổ sung, sửa đổi",
-    "Tiêu chuẩn kỹ thuật",
-    "Máy móc, thiết bị"
+    "STT",
+    "Lĩnh vực hoạt động xây dựng",
+    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I",
+    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II",
+    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III",
+    "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
-      "TT": "(1)",
-      "Tên chỉ tiêu thí nghiệm bổ sung, sửa đổi": "(2)",
-      "Tiêu chuẩn kỹ thuật": "(3)",
-      "Máy móc, thiết bị": "(4)"
+      "STT": "3.5",
+      "Lĩnh vực hoạt động xây dựng": "3.5.1. Đường bộ",
+      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế tất cả các cấp công trình thuộc lĩnh vực được ghi trong chứng chỉ hành nghề và công trình khu bay.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các công trình thuộc lĩnh vực được ghi trong chứng chỉ hành nghề và công trình khu bay từ cấp II trở xuống.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các công trình thuộc lĩnh vực được ghi trong chứng chỉ hành nghề và công trình khu bay từ cấp III trở xuống.",
+      "Ghi chú": ""
     }
   ],
   "footnotes": []

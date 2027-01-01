@@ -1,0 +1,276 @@
+{
+  "schema": "okf_v25_visual_punchlist_v1",
+  "bundle": "tcvn_5575_2024",
+  "exported_at": "2026-12-30T08:09:08.054Z",
+  "total_reviewed": 15,
+  "flagged_count": 10,
+  "verdicts": {
+    "table::bang_32": {
+      "uid": "table::bang_32",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_32",
+      "title": "Bảng 32 - Hệ số chiều dài tính toán µ của cột tiết diện không đổi trong mặt phẳng khung với tải trọng tác dụng như nhau vào các nút nằm trên cùng một mức cao độ",
+      "primary_pages": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "source_file": "tables/csv/bang_32.csv",
+      "status": "flagged",
+      "category": "dropped_text",
+      "note": "thiếu nội dung chú thích của bảng 32 \"CHÚ THÍCH: Đối với cột biên của khung tự do nhiều nhịp thì ....\"",
+      "updated_at": "2026-12-30T07:44:05.046Z"
+    },
+    "table::bang_g_7": {
+      "uid": "table::bang_g_7",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_g_7",
+      "title": "Bảng G.7 - Hệ số chiều dài tính toán của cột tiết diện không đổi với liên kết đàn hồi hai đầu",
+      "primary_pages": [
+        129,
+        130
+      ],
+      "source_file": "tables/csv/bang_g_7.csv",
+      "status": "passed",
+      "category": "",
+      "note": "",
+      "updated_at": "2026-12-30T07:46:29.298Z"
+    },
+    "table::bang_g_8": {
+      "uid": "table::bang_g_8",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_g_8",
+      "title": "Bảng G.8 - Các hệ số $C_{m}$ và $C_{n}$ của cột khung",
+      "primary_pages": [
+        130,
+        131
+      ],
+      "source_file": "tables/csv/bang_g_8.csv",
+      "status": "flagged",
+      "category": "other",
+      "note": "Làm rõ nội dung \"G5 Các thanh giằng giao nhau\" ngay dưới Bảng G.8",
+      "updated_at": "2026-12-30T07:49:09.097Z"
+    },
+    "table::bang_h": {
+      "uid": "table::bang_h",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_h",
+      "title": "Bảng H - 1 (tiếp theo)",
+      "primary_pages": [
+        132,
+        133
+      ],
+      "source_file": "tables/csv/bang_h.csv",
+      "status": "passed",
+      "category": "",
+      "note": "",
+      "updated_at": "2026-12-30T07:54:51.134Z"
+    },
+    "table::bang_h_1": {
+      "uid": "table::bang_h_1",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_h_1",
+      "title": "Bảng H.1 - Nhóm cấu kiện và liên kết kết cấu khi tính toán chịu mỏi",
+      "primary_pages": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145
+      ],
+      "source_file": "tables/csv/bang_h_1.csv",
+      "status": "passed",
+      "category": "",
+      "note": "",
+      "updated_at": "2026-12-30T07:54:15.059Z"
+    },
+    "table::bang_07": {
+      "uid": "table::bang_07",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_07",
+      "title": "Bảng 7 - Các hệ số α và β",
+      "primary_pages": [
+        19,
+        20,
+        21
+      ],
+      "source_file": "tables/csv/bang_07.csv",
+      "status": "passed",
+      "category": "",
+      "note": "",
+      "updated_at": "2026-12-30T07:55:27.398Z"
+    },
+    "table::bang_d_2": {
+      "uid": "table::bang_d_2",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_d_2",
+      "title": "Bảng D.2 - Hệ số ảnh hưởng của hình dạng tiết diện η",
+      "primary_pages": [
+        112,
+        113
+      ],
+      "source_file": "tables/csv/bang_d_2.csv",
+      "status": "flagged",
+      "category": "other",
+      "note": "lỗi đánh số thứ tự CHÚ THÍCH",
+      "updated_at": "2026-12-30T07:56:47.898Z"
+    },
+    "table::bang_f_1": {
+      "uid": "table::bang_f_1",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_f_1",
+      "title": "Bảng F.1 - Hệ số Ψ cho dầm tiết diện chữ I có hai trục đối xứng",
+      "primary_pages": [
+        122,
+        123
+      ],
+      "source_file": "tables/csv/bang_f_1.csv",
+      "status": "flagged",
+      "category": "other",
+      "note": "Lỗi đánh số thứ tự cho CHÚ THÍCH 1",
+      "updated_at": "2026-12-30T07:57:43.150Z"
+    },
+    "table::bang_01": {
+      "uid": "table::bang_01",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_01",
+      "title": "Bảng 1 - Hệ số điều kiện làm việc $\\gamma_{c}$",
+      "primary_pages": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "source_file": "tables/csv/bang_01.csv",
+      "status": "flagged",
+      "category": "other",
+      "note": "Lỗi đánh số thứ tự cho CHÚ THÍCH 1",
+      "updated_at": "2026-12-30T07:58:06.537Z"
+    },
+    "table::bang_m_3": {
+      "uid": "table::bang_m_3",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_m_3",
+      "title": "Bảng M.3 - Tính chất cơ học của thép cán tấm, cán dải rộng đa năng và phôi làm định hình uốn theo GOST 27772-2021",
+      "primary_pages": [
+        172,
+        173
+      ],
+      "source_file": "tables/csv/bang_m_3.csv",
+      "status": "flagged",
+      "category": "other",
+      "note": "Lỗi đánh số thứ tự cho CHÚ THÍCH 1",
+      "updated_at": "2026-12-30T07:58:33.453Z"
+    },
+    "table::bang_08": {
+      "uid": "table::bang_08",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_08",
+      "title": "Bảng 8 - Độ mảnh quy đổi của cấu kiện tiết diện rỗng $\\lambda_{ef}$",
+      "primary_pages": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "source_file": "tables/csv/bang_08.csv",
+      "status": "flagged",
+      "category": "table_grid",
+      "note": "",
+      "updated_at": "2026-12-30T08:00:39.451Z"
+    },
+    "table::bang_09": {
+      "uid": "table::bang_09",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_09",
+      "title": "Bảng 9 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén đúng tâm có tiết diện đặc $\\bar{\\lambda}_{uw}$",
+      "primary_pages": [
+        24,
+        25,
+        26
+      ],
+      "source_file": "tables/csv/bang_09.csv",
+      "status": "flagged",
+      "category": "dropped_text",
+      "note": "",
+      "updated_at": "2026-12-30T08:01:19.330Z"
+    },
+    "table::bang_10": {
+      "uid": "table::bang_10",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_10",
+      "title": "Bảng 10 - Độ mảnh quy ước giới hạn của phần vươn cánh cấu kiện chịu nén đúng tâm có tiết diện đặc $\\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$",
+      "primary_pages": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "source_file": "tables/csv/bang_10.csv",
+      "status": "flagged",
+      "category": "dropped_text",
+      "note": "",
+      "updated_at": "2026-12-30T08:01:42.599Z"
+    },
+    "table::bang_22": {
+      "uid": "table::bang_22",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_22",
+      "title": "Bảng 22 - Các hệ số α và β",
+      "primary_pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "source_file": "tables/csv/bang_22.csv",
+      "status": "passed",
+      "category": "",
+      "note": "",
+      "updated_at": "2026-12-30T08:02:20.029Z"
+    },
+    "table::bang_23": {
+      "uid": "table::bang_23",
+      "bundle": "tcvn_5575_2024",
+      "tab": "tables",
+      "item_id": "bang_23",
+      "title": "Bảng 23 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén lệch tâm (hoặc nén uốn) $\\lambda _{uw}$",
+      "primary_pages": [
+        49,
+        50,
+        51
+      ],
+      "source_file": "tables/csv/bang_23.csv",
+      "status": "flagged",
+      "category": "other",
+      "note": "trùng lặp thông tin dòng 1",
+      "updated_at": "2026-12-30T08:04:04.506Z"
+    }
+  }
+}

@@ -1,0 +1,733 @@
+rId162:
+  formula_id: F_TCVN_5575_2024_RID162
+  latex: \frac{V_x}{A_w f_v \gamma_c} \le 1
+rId163:
+  formula_id: F_TCVN_5575_2024_RID163
+  latex: \frac{V_y}{2 A_f f_v \gamma_c} \le 1
+rId208:
+  formula_id: F_TCVN_5575_2024_RID208
+  latex: \tau = \frac{V}{h_w t_w}
+rId219:
+  formula_id: F_TCVN_5575_2024_RID219
+  latex: \delta = \beta \frac{b_f}{h_{ef}} \left(\frac{t_f}{t_w}\right)^3
+rId331:
+  formula_id: F_TCVN_5575_2024_RID331
+  latex: m_x = \frac{e_x A}{W_{cx}}
+rId332:
+  formula_id: F_TCVN_5575_2024_RID332
+  latex: m_y = \frac{e_y A}{W_{cy}}
+rId333:
+  formula_id: F_TCVN_5575_2024_RID333
+  latex: \frac{N}{\varphi_{ey} A f_{yd} \gamma_c} + \frac{M_x}{c_x \delta_x W_{x,\min}
+    f_{yd} \gamma_c} \le 1
+rId482:
+  formula_id: F_TCVN_5575_2024_RID482
+  latex: L_{ef} = (0,17 \alpha^3 + 0,83) L \ge 0,8 L \qquad (135)
+rId484:
+  formula_id: F_TCVN_5575_2024_RID484
+  latex: L_{ef} = L \sqrt{0,36 + 0,59 \alpha^3} \ge 0,6 L \qquad (137)
+rId485:
+  formula_id: F_TCVN_5575_2024_RID485
+  latex: L_{ef,1} = (0,6 \sqrt{k} + 0,54 \beta) \frac{L_1}{k} \ge 0,5 L_1 \qquad (138)
+rId638:
+  formula_id: F_TCVN_5575_2024_RID638
+  latex: \frac{N}{\varphi_e A f_{yd,ef} \gamma_c} \le 1 \qquad (218)
+rId705:
+  formula_id: F_TCVN_5575_2024_RID705
+  latex: \delta = \frac{4\rho}{\mu};
+rId707:
+  formula_id: F_TCVN_5575_2024_RID707
+  latex: a_y = \frac{4\eta_1 b (3\eta_1 + 1)}{(2\eta_1 + 1)(6\eta_1 + 1)};
+rId740:
+  formula_id: F_TCVN_5575_2024_RID740
+  latex: \alpha = k \frac{I_t}{I_y} \left(\frac{L_{ef}}{h}\right)^2 \qquad (F.4)
+rId776:
+  formula_id: F_TCVN_5575_2024_RID776
+  latex: \psi_a = \left(B + \sqrt{B^2 + C}\right) D \qquad (F.9)
+rId780:
+  formula_id: F_TCVN_5575_2024_RID780
+  latex: \mu = n + 1,145\beta \qquad (F.11)
+rId896:
+  formula_id: F_TCVN_5575_2024_RID896
+  latex: P_1 \le t^2 f_{yd} \gamma_c \left(7,4 + 0,93 \sqrt{\frac{z}{t}}\right) \qquad
+    (I.1)
+rId902:
+  formula_id: F_TCVN_5575_2024_RID902
+  latex: P_2 \le 5 \cdot 10^{-3} t^2 f_{yd} \gamma_c \left(3050 + 23\frac{z}{t} -
+    0,09\frac{zh}{t^2} - 5\frac{h}{t}\right)\rho_2 \qquad (I.4)
+rId953:
+  formula_id: F_TCVN_5575_2024_RID953
+  latex: S_{wt} = \left(t_d L_{wat} f_w \gamma_{wc} + h_f L_{wft} f_{wd}\right)\gamma_c
+    \qquad (I.39)
+formula_I_21:
+  formula_id: F_TCVN_5575_2024_FORMULA_I_21
+  latex: \frac{|N|}{A f_{yd} \gamma_c} + \frac{|M|}{W f_{yd} \gamma_c} \le 1,3 \qquad
+    (I.21)
+formula_K_20:
+  formula_id: F_TCVN_5575_2024_FORMULA_K_20
+  latex: \left. \begin{aligned} \beta &= 0,1 + 3\alpha \\ \beta &\ge 0,15 \end{aligned}
+    \right\} \qquad (K.20)
+rId660:
+  formula_id: F_TCVN_5575_2024_RID660
+  sha256: 2db39bbceaf4
+  latex: \bar{\varepsilon} = \frac{\varepsilon E}{f_y}
+rId661:
+  formula_id: F_TCVN_5575_2024_RID661
+  sha256: 1afaf543622e
+  latex: \bar{\sigma} = \frac{\sigma}{f_y}
+rId662:
+  formula_id: F_TCVN_5575_2024_RID662
+  sha256: ed600a6351db
+  latex: \bar{\varepsilon}_{pr}
+rId663:
+  formula_id: F_TCVN_5575_2024_RID663
+  sha256: e88c8a75efe3
+  latex: \bar{\sigma}_{pr}
+rId664:
+  formula_id: F_TCVN_5575_2024_RID664
+  sha256: 3daf56e9393a
+  latex: \bar{\varepsilon}_{yL}
+rId665:
+  formula_id: F_TCVN_5575_2024_RID665
+  sha256: 65f2d441321c
+  latex: \bar{\varepsilon}_{yH}
+rId666:
+  formula_id: F_TCVN_5575_2024_RID666
+  sha256: 7b6da42ab1a1
+  latex: \bar{\sigma}_y
+rId667:
+  formula_id: F_TCVN_5575_2024_RID667
+  sha256: 6af4fff3d074
+  latex: \bar{\varepsilon}_u
+rId668:
+  formula_id: F_TCVN_5575_2024_RID668
+  sha256: 6a414489e164
+  latex: \bar{\sigma}_u
+rId669:
+  formula_id: F_TCVN_5575_2024_RID669
+  sha256: 2449a9b9c34e
+  latex: \bar{\varepsilon}_{u,\max}
+rId670:
+  formula_id: F_TCVN_5575_2024_RID670
+  sha256: 079b39061690
+  latex: \bar{\sigma}_{u,\max}
+rId87:
+  formula_id: F_TCVN_5575_2024_RID87
+  sha256: cc4343213341
+  latex: \bar{\lambda}_{uw}
+rId88:
+  formula_id: F_TCVN_5575_2024_RID88
+  sha256: 1c80f9de62f4
+  latex: \bar{\lambda}
+rId89:
+  formula_id: F_TCVN_5575_2024_RID89
+  sha256: f622681b8def
+  latex: \bar{\lambda}_{uw}
+rId119:
+  formula_id: F_TCVN_5575_2024_RID119
+  sha256: 5fec10e4e997
+  latex: \bar{\lambda} = \bar{\lambda}_x
+rId120:
+  formula_id: F_TCVN_5575_2024_RID120
+  sha256: 38fc1bd8fa27
+  latex: \bar{\lambda}_{uw}
+rId124:
+  formula_id: F_TCVN_5575_2024_RID124
+  sha256: 2bd3ef505850
+  latex: \bar{\lambda}_{uf}
+rId191:
+  formula_id: F_TCVN_5575_2024_RID191
+  sha256: 24b9bd6f1a38
+  latex: \bar{\lambda}_{ub}
+rId202:
+  formula_id: F_TCVN_5575_2024_RID202
+  latex: \delta\bar{\lambda}_{ub}
+rId204:
+  formula_id: F_TCVN_5575_2024_RID204
+  sha256: a0c7ec519e5e
+  latex: \bar{\lambda}_w = (h_{ef} / t_w)\sqrt{f_{yd} / E}
+rId205:
+  formula_id: F_TCVN_5575_2024_RID205
+  sha256: 93183c0331f4
+  latex: \bar{\lambda}_{uw}
+rId206:
+  formula_id: F_TCVN_5575_2024_RID206
+  sha256: ddad72947921
+  latex: \tau
+rId209:
+  formula_id: F_TCVN_5575_2024_RID209
+  sha256: 4139a5d1ccf9
+  latex: \tau
+rId216:
+  formula_id: F_TCVN_5575_2024_RID216
+  sha256: 09671a063e70
+  latex: \bar{\lambda}_d = (d/t_w)\sqrt{f_{yd}/E};
+rId286:
+  formula_id: F_TCVN_5575_2024_RID286
+  sha256: a93fc7a14f90
+  latex: \bar{\lambda}_{uw}
+rId287:
+  formula_id: F_TCVN_5575_2024_RID287
+  sha256: 2bb56cba0954
+  latex: \bar{\lambda}_{uw}
+rId301:
+  formula_id: F_TCVN_5575_2024_RID301
+  sha256: f2bb020e14d9
+  latex: \bar{\lambda}
+rId302:
+  formula_id: F_TCVN_5575_2024_RID302
+  sha256: 207f11087647
+  latex: m_{ef} = \eta m
+rId335:
+  formula_id: F_TCVN_5575_2024_RID335
+  sha256: b21cc63b77dd
+  latex: \delta_x = 1 - \frac{0,1 N \bar{\lambda}_x^2}{A f_{yd}}
+rId336:
+  formula_id: F_TCVN_5575_2024_RID336
+  sha256: 6618f3f0932c
+  latex: \delta_y = 1 - \frac{0,1 N \bar{\lambda}_y^2}{A f_{yd}}
+rId337:
+  formula_id: F_TCVN_5575_2024_RID337
+  sha256: 558234c7317a
+  latex: \bar{\lambda}_x
+rId338:
+  formula_id: F_TCVN_5575_2024_RID338
+  sha256: ed891320da07
+  latex: \bar{\lambda}_y
+rId349:
+  formula_id: F_TCVN_5575_2024_RID349
+  sha256: d34b02c1b927
+  latex: \bar{\lambda}_{uw}
+rId351:
+  formula_id: F_TCVN_5575_2024_RID351
+  sha256: d39b0cee32c5
+  latex: \bar{\lambda}_{uw}
+rId417:
+  formula_id: F_TCVN_5575_2024_RID417
+  sha256: e4046110762b
+  latex: \bar{\lambda}_{uf}
+rId419:
+  formula_id: F_TCVN_5575_2024_RID419
+  sha256: ebe42f9e2c59
+  latex: \bar{\lambda}_{uf,1}
+rId639:
+  formula_id: F_TCVN_5575_2024_RID639
+  sha256: 62550e4d3c2c
+  latex: \bar{\lambda}
+rId671:
+  formula_id: F_TCVN_5575_2024_RID671
+  sha256: 6c34ca38b1cd
+  latex: \bar{\lambda}
+rId672:
+  formula_id: F_TCVN_5575_2024_RID672
+  sha256: 82fdac28dadd
+  latex: \frac{A_f}{A_w}
+rId673:
+  formula_id: F_TCVN_5575_2024_RID673
+  sha256: 0d811665ffaf
+  latex: \bar{\lambda}
+rId815:
+  formula_id: F_TCVN_5575_2024_RID815
+  sha256: 32a15aa6535e
+  latex: \sqrt{\frac{n_1(0,25n + 1,2) + 5,4(n + 4)}{n_1(n + 2,4) + 5,4(n + 1)}};
+rId816:
+  formula_id: F_TCVN_5575_2024_RID816
+  sha256: 4212045ee1c7
+  latex: \infty
+rId818:
+  formula_id: F_TCVN_5575_2024_RID818
+  sha256: 332985c88064
+  latex: \sqrt{\frac{n_1 + 18}{2n_1 + 4,5}};
+rId820:
+  formula_id: F_TCVN_5575_2024_RID820
+  sha256: 8e9eb509b6ff
+  latex: \sqrt{\frac{0,25n_1 + 5,4}{n_1 + 5,4}};
+rId822:
+  formula_id: F_TCVN_5575_2024_RID822
+  sha256: 1ebefb1978e4
+  latex: \sqrt{\frac{n + 4}{n + 1}};
+rId824:
+  formula_id: F_TCVN_5575_2024_RID824
+  sha256: 2fb8aa45111c
+  latex: 0,5\sqrt{\frac{n + 4,8}{n + 2,4}};
+rId826:
+  formula_id: F_TCVN_5575_2024_RID826
+  sha256: 26b030614c6c
+  latex: 0,5 \cdot \sqrt{\frac{(n + 4,8)(\psi n + 4,8)}{(n + 2,4)(\psi n + 2,4)}};
+rId828:
+  formula_id: F_TCVN_5575_2024_RID828
+  sha256: 429a9e42dde4
+  latex: \frac{n + 4,8}{2n + 4,8};
+rId830:
+  formula_id: F_TCVN_5575_2024_RID830
+  sha256: 69a9fcc760be
+  latex: \sqrt{\frac{n + 4,8}{2n + 4,8}};
+rId832:
+  formula_id: F_TCVN_5575_2024_RID832
+  sha256: ecf89dfdcfa4
+  latex: \pi\sqrt{\frac{3 + 1,3n}{n n_1 + 3(n + n_1)}};
+rId834:
+  formula_id: F_TCVN_5575_2024_RID834
+  sha256: 4e69cb1c827b
+  latex: \pi\sqrt{\frac{1,3}{n_1 + 3}};
+rId836:
+  formula_id: F_TCVN_5575_2024_RID836
+  sha256: fdad7cf25061
+  latex: \frac{\pi}{\sqrt{n_1}}
+rId837:
+  formula_id: F_TCVN_5575_2024_RID837
+  sha256: 5067ac473e23
+  latex: n = \frac{C_m L}{EI};
+rId838:
+  formula_id: F_TCVN_5575_2024_RID838
+  sha256: 1ba7f8082f58
+  latex: n_1 = \frac{C_n L^3}{EI};
+rId1005:
+  formula_id: F_TCVN_5575_2024_RID1005
+  sha256: a4789528fd52
+  latex: \bar{\lambda}_w
+rId1006:
+  formula_id: F_TCVN_5575_2024_RID1006
+  sha256: 2906911fdfdd
+  latex: \alpha = 1,2 - 0,033\bar{\lambda}_w - h_w / L
+rId215:
+  formula_id: F_TCVN_5575_2024_RID215
+  sha256: aa68de4f4854
+  latex: \tau_{cr} = 10,3 \left(1 + \frac{0,76}{\mu^2}\right) \frac{f_v}{\bar{\lambda}_d^2}
+rId342:
+  formula_id: F_TCVN_5575_2024_RID342
+  sha256: c71466ef3f29
+  latex: \begin{aligned} N_{ad} &= \frac{M_y}{b} && \text{- khi cấu kiện chịu uốn
+    trong mặt phẳng, vuông góc với trục } y\text{-}y\text{, đối với tiết diện loại
+    1 và 3 (xem Bảng 8);} \\ N_{ad} &= \frac{0,5 M_y}{b_1} && \text{- khi cấu kiện
+    chịu uốn trong mặt phẳng, vuông góc với trục } y\text{-}y\text{, đối với tiết
+    diện loại 2 (xem Bảng 8);} \\ N_{ad} &= \frac{1,16 M_x}{b} && \text{- khi cấu
+    kiện chịu uốn trong mặt phẳng, vuông góc với trục } x\text{-}x\text{, đối với
+    tiết diện loại 3 (xem Bảng 8);} \\ N_{ad} &= \frac{0,5 M_x}{b_2} && \text{- khi
+    cấu kiện chịu uốn trong mặt phẳng, vuông góc với trục } x\text{-}x\text{, đối
+    với tiết diện loại 2 (xem Bảng 8),} \end{aligned}
+rId535:
+  formula_id: F_TCVN_5575_2024_RID535
+  sha256: 70cb17d0cb73
+  latex: \begin{aligned} \sigma_1 &= \frac{F}{2\pi r t \cos\beta} \qquad (148) \\
+    \sigma_2 &= \left(\frac{p}{t} - \frac{\sigma_1}{r_1}\right) r_2 \qquad (149) \end{aligned}
+rId641:
+  formula_id: F_TCVN_5575_2024_RID641
+  sha256: f4733acf27e7
+  latex: e_f = e + f_{st} + k_w f_{ad} \qquad (220)
+rId690:
+  formula_id: F_TCVN_5575_2024_RID690
+  sha256: 09fadd7b7314
+  latex: \delta = \frac{M_2}{M_1}
+rId691:
+  formula_id: F_TCVN_5575_2024_RID691
+  sha256: 0a6d5d0d7953
+  latex: \bar{\lambda}
+rId698:
+  formula_id: F_TCVN_5575_2024_RID698
+  sha256: 70eb7060026e
+  latex: \begin{aligned} \delta &= \frac{4\rho}{\mu}; \\ B &= 1 + 2\frac{\beta}{\rho}\frac{e_x}{h};
+    \qquad (\text{D.2}) \\ \mu &= 8\omega + 0,156 \frac{I_t \lambda_y^2}{Ah^2} \end{aligned}
+rId699:
+  formula_id: F_TCVN_5575_2024_RID699
+  sha256: b2b96028056e
+  latex: \rho = \frac{I_x + I_y}{Ah^2} + \alpha^2;
+rId700:
+  formula_id: F_TCVN_5575_2024_RID700
+  sha256: 05f3ba7f932c
+  latex: \omega = \frac{I_\omega}{I_y h^2},
+rId701:
+  formula_id: F_TCVN_5575_2024_RID701
+  sha256: 59e96354ce57
+  latex: I_t = (k/3)\sum b_i t_i^3
+rId702:
+  formula_id: F_TCVN_5575_2024_RID702
+  sha256: 406fe3b7c87f
+  latex: A = h t_f (2 + \eta); \quad I_\omega = \frac{t_f h^3 b^2 (3 + 2\eta)}{12(6
+    + \eta)} = \frac{A h^2 b^2 (3 + 2\eta)}{12(6 + \eta)(2 + \eta)}; \quad I_y = \frac{h
+    t_f b^2 (6 + \eta)}{12} = \frac{A b^2 (6 + \eta)}{12(2 + \eta)};
+rId703:
+  formula_id: F_TCVN_5575_2024_RID703
+  sha256: 7c40096873da
+  latex: I_x = \frac{t_f h^3 (1 + 2\eta)}{3(2 + \eta)} = \frac{A h^2 (1 + 2\eta)}{3(2
+    + \eta)^2}.
+rId708:
+  formula_id: F_TCVN_5575_2024_RID708
+  sha256: 9374d8553207
+  latex: \rho = \frac{I_x + I_y}{Ab^2} + \alpha^2;
+rId710:
+  formula_id: F_TCVN_5575_2024_RID710
+  sha256: 274d81b2b8b7
+  latex: \omega = \frac{I_\omega}{I_x b^2}
+rId720:
+  formula_id: F_TCVN_5575_2024_RID720
+  sha256: 98d953e05f9e
+  latex: \frac{h_1}{h}
+rId727:
+  formula_id: F_TCVN_5575_2024_RID727
+  sha256: 0a696a857f55
+  latex: c_{\max} = \frac{1 + \frac{I_x}{I_y} + \frac{\alpha}{9,87}}{1 + 4 \left(\frac{i_x^2
+    + i_y^2}{h^2} + \frac{e_x}{h}\right)} \qquad (\text{D.4})
+rId954:
+  formula_id: F_TCVN_5575_2024_RID954
+  sha256: 9831f0fd3c72
+  latex: \theta = \arcsin\left(\beta_{in} \sin^2 \varphi_d + \cos\alpha \cdot \cos\varphi_d
+    \sqrt{1 - \beta_{in}^2 \sin^2 \varphi_d}\right) \qquad (\text{I.40})
+rId961:
+  formula_id: F_TCVN_5575_2024_RID961
+  sha256: db94262cab6a
+  latex: \mu_j = \frac{\gamma_{dj}}{\gamma_{zj}} + \frac{1,7 M_j}{N_j L_{zj} \sin\alpha_j}
+    \qquad (\text{I.43})
+rId901:
+  formula_id: F_TCVN_5575_2024_RID901
+  latex: P_1 \le 5 \cdot 10^{-3} t^2 f_{yd} \gamma_c \left(980 + 42\frac{z}{t} - 0,22\frac{zh}{t^2}
+    - 0,11\frac{h}{t}\right)\rho_1 \qquad (I.3)
+rId904:
+  formula_id: F_TCVN_5575_2024_RID904
+  latex: \rho_2 = \left(1,06 - 0,06\frac{r}{t}\right)\left(1,22 - 0,22\frac{f_{yd}}{230}\right)
+    \qquad (I.6)
+rId952:
+  formula_id: F_TCVN_5575_2024_RID952
+  latex: S_{wh} = \left(t_d L_{wah} f_w \gamma_{wc} + h_f L_{wfh} f_{wd}\right)\gamma_c
+    \qquad (I.38)
+rId18:
+  formula_id: F_TCVN_5575_2024_RID18
+  latex: 'DIAGRAM: word/media/image15.png'
+  sha256: 2fdabd10c5c5
+rId19:
+  formula_id: F_TCVN_5575_2024_RID19
+  latex: 'DIAGRAM: word/media/image16.png'
+  sha256: 5035a4730c73
+rId28:
+  formula_id: F_TCVN_5575_2024_RID28
+  latex: \text{(2)}
+  sha256: 22d6806adf12
+rId91:
+  formula_id: F_TCVN_5575_2024_RID91
+  latex: \bar{\lambda}^2
+  sha256: 8a1b64f7bf21
+rId92:
+  formula_id: F_TCVN_5575_2024_RID92
+  latex: \bar{\lambda}
+  sha256: 128bca267fee
+rId96:
+  formula_id: F_TCVN_5575_2024_RID96
+  latex: (0,40 + 0,07\bar{\lambda})\left(1 + 0,25\sqrt{2 - b_f / h_{ef}}\right)
+  sha256: 8d8fe8ed6768
+rId97:
+  formula_id: F_TCVN_5575_2024_RID97
+  latex: \bar{\lambda}_{uw}
+  sha256: 5daed4ffab26
+rId98:
+  formula_id: F_TCVN_5575_2024_RID98
+  latex: \bar{\lambda}
+  sha256: a576b209fc65
+rId105:
+  formula_id: F_TCVN_5575_2024_RID105
+  latex: \bar{\lambda}_{uw}
+  sha256: ac790b9d9384
+rId106:
+  formula_id: F_TCVN_5575_2024_RID106
+  latex: A_d = A - (h_{ef} - h_d) t_w
+  sha256: f7603b418ab1
+rId107:
+  formula_id: F_TCVN_5575_2024_RID107
+  latex: A_d = A - 2(h_{ef} - h_d) t_w - 2(b_{ef,1} - b_d) t_f
+  sha256: 909e3dbefb94
+rId108:
+  formula_id: F_TCVN_5575_2024_RID108
+  latex: A_d = A - 2(h_{ef} - h_d) t_w
+  sha256: 07e5fd29f50a
+rId109:
+  formula_id: F_TCVN_5575_2024_RID109
+  latex: h_d = t_w \left[ \bar{\lambda}_{uw} - \left(\frac{\bar{\lambda}_w}{\bar{\lambda}_{uw}}
+    - 1\right)(\bar{\lambda}_{uw} - 1,2 - 0,15\bar{\lambda}) \right] \sqrt{E / f_{yd}}
+  sha256: 04714e2d2194
+rId110:
+  formula_id: F_TCVN_5575_2024_RID110
+  latex: \bar{\lambda}
+  sha256: 7dd1991c1110
+rId123:
+  formula_id: F_TCVN_5575_2024_RID123
+  latex: \bar{\lambda}
+  sha256: ec10b049f815
+rId125:
+  formula_id: F_TCVN_5575_2024_RID125
+  latex: 'DIAGRAM: word/media/image122.png'
+  sha256: c3eebcbf618e
+rId126:
+  formula_id: F_TCVN_5575_2024_RID126
+  latex: 'DIAGRAM: word/media/image123.png'
+  sha256: fc15d191758e
+rId127:
+  formula_id: F_TCVN_5575_2024_RID127
+  latex: 'DIAGRAM: word/media/image124.png'
+  sha256: a4070d732c9f
+rId128:
+  formula_id: F_TCVN_5575_2024_RID128
+  latex: 'DIAGRAM: word/media/image125.png'
+  sha256: 0bdd35fc076b
+rId129:
+  formula_id: F_TCVN_5575_2024_RID129
+  latex: \bar{\lambda}_{uf}
+  sha256: 9b28db896b92
+rId131:
+  formula_id: F_TCVN_5575_2024_RID131
+  latex: \bar{\lambda}_{f,1} = (b_{ef,1} / t_f)\sqrt{f_{yd} / E}
+  sha256: a796f9abf696
+rId313:
+  formula_id: F_TCVN_5575_2024_RID313
+  latex: \bar{\lambda}_y
+  sha256: d704ee5020a1
+rId498:
+  formula_id: F_TCVN_5575_2024_RID498
+  latex: \frac{I_s L_c}{I_c L}
+  sha256: 182d27289cc7
+rId499:
+  formula_id: F_TCVN_5575_2024_RID499
+  latex: \mu = 2 \cdot \sqrt{1 + \frac{0,38}{n}} \qquad (140)
+  sha256: 6007175bdf47
+rId500:
+  formula_id: F_TCVN_5575_2024_RID500
+  latex: \frac{k(n_1 + n_2)}{k + 1} \quad (k \ge 2)
+  sha256: 424613bbfea4
+rId502:
+  formula_id: F_TCVN_5575_2024_RID502
+  latex: \frac{I_s L_c}{I_c L}
+  sha256: 3cc5002a6058
+rId503:
+  formula_id: F_TCVN_5575_2024_RID503
+  latex: \mu = \sqrt{\frac{n + 0,56}{n + 0,14}} \qquad (141)
+  sha256: 697605c57090
+rId504:
+  formula_id: F_TCVN_5575_2024_RID504
+  latex: \frac{k(n_1 + n_2)}{k + 1} \quad (k \ge 2)
+  sha256: 0360e2a9f6bd
+rId506:
+  formula_id: F_TCVN_5575_2024_RID506
+  latex: '\text{Khi } n \le 0,2: \mu = \frac{(p + 0,68)\sqrt{n + 0,22}}{\sqrt{0,68p(p
+    + 0,9)(n + 0,08) + 0,1n}} \qquad (142); \quad \text{Khi } n > 0,2: \mu = \frac{(p
+    + 0,63)\sqrt{n + 0,28}}{\sqrt{pn(p + 0,9) + 0,1n}} \qquad (143)'
+  sha256: 930fd1062225
+rId507:
+  formula_id: F_TCVN_5575_2024_RID507
+  latex: \frac{k(p_1 + p_2)}{k + 1}
+  sha256: 0b4927c2d26f
+rId509:
+  formula_id: F_TCVN_5575_2024_RID509
+  latex: \frac{k(n_1 + n_2)}{k + 1}
+  sha256: d539cfc020ee
+rId510:
+  formula_id: F_TCVN_5575_2024_RID510
+  latex: \frac{2k(p_1 + p_2)}{k + 1}
+  sha256: 7c1d37d458a5
+rId512:
+  formula_id: F_TCVN_5575_2024_RID512
+  latex: \mu = 2,15 \cdot \sqrt{\frac{n + 0,22}{n}}
+  sha256: 1ec5a9430822
+rId513:
+  formula_id: F_TCVN_5575_2024_RID513
+  latex: \mu = 2 \cdot \sqrt{\frac{n + 0,28}{n}}
+  sha256: 358bf76e9b98
+rId514:
+  formula_id: F_TCVN_5575_2024_RID514
+  latex: \mu = \frac{p + 0,63}{\sqrt{p(p + 0,9) + 0,1}}
+  sha256: 55c628fdb65c
+rId515:
+  formula_id: F_TCVN_5575_2024_RID515
+  latex: \mu = 1,21 \cdot \sqrt{\frac{n + 0,22}{n + 0,08}}
+  sha256: 9d9810b6a026
+rId516:
+  formula_id: F_TCVN_5575_2024_RID516
+  latex: \mu = \sqrt{\frac{n + 0,28}{n}}
+  sha256: c9118be78746
+rId518:
+  formula_id: F_TCVN_5575_2024_RID518
+  latex: \mu = \sqrt{\frac{1 + 0,46(p + n) + 0,18pn}{1 + 0,93(p + n) + 0,71pn}} \qquad
+    (144)
+  sha256: f95c9332065b
+rId521:
+  formula_id: F_TCVN_5575_2024_RID521
+  latex: \frac{I_s L_c}{I_c L}
+  sha256: ad34552dfabd
+rId522:
+  formula_id: F_TCVN_5575_2024_RID522
+  latex: \mu = \sqrt{\frac{1 + 0,46n}{1 + 0,93n}}
+  sha256: 378f13ad657d
+rId525:
+  formula_id: F_TCVN_5575_2024_RID525
+  latex: \frac{I_s L_c}{I_c L}
+  sha256: a1b4f7a0576a
+rId526:
+  formula_id: F_TCVN_5575_2024_RID526
+  latex: \mu = \sqrt{\frac{1 + 0,39n}{2 + 1,54n}}
+  sha256: e69db591f9a3
+rId527:
+  formula_id: F_TCVN_5575_2024_RID527
+  latex: n_1 = \frac{I_{s1}L_c}{I_c L_1}; \quad n_2 = \frac{I_{s2}L_c}{I_c L_2}; \quad
+    p_1 = \frac{I_{i1}L_c}{I_c L_1}; \quad p_2 = \frac{I_{i2}L_c}{I_c L_2}
+  sha256: bc7ef8a4b6c0
+rId508:
+  formula_id: F_TCVN_5575_2024_RID508
+  latex: \frac{2k(n_1 + n_2)}{k + 1}
+  sha256: c0ee825a7825
+rId840:
+  formula_id: F_TCVN_5575_2024_RID840
+  latex: C_m = \frac{3 E I_1}{L_1}
+  sha256: 78ea5b21fc46
+rId349:
+  formula_id: F_TCVN_5575_2024_RID349
+  latex: \bar{\lambda}_{uw}
+  sha256: d34b02c1b927
+rId354:
+  formula_id: F_TCVN_5575_2024_RID354
+  latex: \bar{\lambda}_x
+  sha256: f202aaf007a5
+rId357:
+  formula_id: F_TCVN_5575_2024_RID357
+  latex: \bar{\lambda}_x
+  sha256: 6cb6c834b36c
+rId369:
+  formula_id: F_TCVN_5575_2024_RID369
+  latex: \bar{\lambda}_x
+  sha256: 0017f517a6b4
+rId373:
+  formula_id: F_TCVN_5575_2024_RID373
+  latex: \bar{\lambda}_{uw}
+  sha256: 59c9659a61e4
+rId375:
+  formula_id: F_TCVN_5575_2024_RID375
+  latex: \bar{\lambda}_{uw}
+  sha256: 9daef435c534
+rId377:
+  formula_id: F_TCVN_5575_2024_RID377
+  latex: \bar{\lambda}_{uw}
+  sha256: 71bdd9636b49
+rId379:
+  formula_id: F_TCVN_5575_2024_RID379
+  latex: \bar{\lambda}_{uw}
+  sha256: f5493ce7ba52
+rId381:
+  formula_id: F_TCVN_5575_2024_RID381
+  latex: \bar{\lambda}
+  sha256: 39e9fd325606
+rId383:
+  formula_id: F_TCVN_5575_2024_RID383
+  latex: \bar{\lambda}
+  sha256: 1aafb3e68241
+rId387:
+  formula_id: F_TCVN_5575_2024_RID387
+  latex: \bar{\lambda}_{uw}
+  sha256: 4d474a7a100d
+rId389:
+  formula_id: F_TCVN_5575_2024_RID389
+  latex: \bar{\lambda}_{uw}
+  sha256: 4deafd6555a8
+rId417:
+  formula_id: F_TCVN_5575_2024_RID417
+  latex: \bar{\lambda}_{uf}
+  sha256: e4046110762b
+rId419:
+  formula_id: F_TCVN_5575_2024_RID419
+  latex: \bar{\lambda}_{uf,1}
+  sha256: ebe42f9e2c59
+rId421:
+  formula_id: F_TCVN_5575_2024_RID421
+  latex: \bar{\lambda}_{uf}
+  sha256: 29829c3ac6a0
+rId423:
+  formula_id: F_TCVN_5575_2024_RID423
+  latex: \bar{\lambda}_{uf,1}
+  sha256: 06fcac6699a1
+rId425:
+  formula_id: F_TCVN_5575_2024_RID425
+  latex: \bar{\lambda}_x
+  sha256: 93ca2f62dd14
+rId427:
+  formula_id: F_TCVN_5575_2024_RID427
+  latex: \bar{\lambda}_y
+  sha256: 5ba11fbd799c
+rId430:
+  formula_id: F_TCVN_5575_2024_RID430
+  latex: \bar{\lambda}_{uf,1}
+  sha256: 523c443c548d
+rId432:
+  formula_id: F_TCVN_5575_2024_RID432
+  latex: \bar{\lambda}_{ufc}
+  sha256: 54ac10850a56
+rId434:
+  formula_id: F_TCVN_5575_2024_RID434
+  latex: \bar{\lambda}_x
+  sha256: 49141beef812
+rId437:
+  formula_id: F_TCVN_5575_2024_RID437
+  latex: \bar{\lambda}_x
+  sha256: d2f70553967c
+rId439:
+  formula_id: F_TCVN_5575_2024_RID439
+  latex: \bar{\lambda}_{uf}
+  sha256: ecfdf00bdaa3
+rId441:
+  formula_id: F_TCVN_5575_2024_RID441
+  latex: \bar{\lambda}_x
+  sha256: 57ce2e106b69
+rId444:
+  formula_id: F_TCVN_5575_2024_RID444
+  latex: \bar{\lambda}_{uf}
+  sha256: 8eff78e04f64
+rId446:
+  formula_id: F_TCVN_5575_2024_RID446
+  latex: \bar{\lambda}_y
+  sha256: 11410fa3a0b2
+rId448:
+  formula_id: F_TCVN_5575_2024_RID448
+  latex: \bar{\lambda}_{ufc}
+  sha256: 0338978aab76
+rId450:
+  formula_id: F_TCVN_5575_2024_RID450
+  latex: \bar{\lambda}_{uf}
+  sha256: e2b9080ad463
+rId452:
+  formula_id: F_TCVN_5575_2024_RID452
+  latex: \bar{\lambda}_{uf,1}
+  sha256: 452571d831f3
+rId454:
+  formula_id: F_TCVN_5575_2024_RID454
+  latex: \bar{\lambda}_{uf}
+  sha256: 0e41090a3570
+rId456:
+  formula_id: F_TCVN_5575_2024_RID456
+  latex: \bar{\lambda}_{uf,1}
+  sha256: dec2dc5c06ce
+rId458:
+  formula_id: F_TCVN_5575_2024_RID458
+  latex: \bar{\lambda}_x
+  sha256: ff095d9b5168
+rId460:
+  formula_id: F_TCVN_5575_2024_RID460
+  latex: \bar{\lambda}_y
+  sha256: 040670b23b6f
+rId462:
+  formula_id: F_TCVN_5575_2024_RID462
+  latex: \bar{\lambda}_x
+  sha256: ea04bd2beaf5
+rId464:
+  formula_id: F_TCVN_5575_2024_RID464
+  latex: \bar{\lambda}_y
+  sha256: 59b7726115e6
+rId466:
+  formula_id: F_TCVN_5575_2024_RID466
+  latex: \bar{\lambda}_x
+  sha256: 9c7f50b1c441
+rId468:
+  formula_id: F_TCVN_5575_2024_RID468
+  latex: \bar{\lambda}_y
+  sha256: 277eda374033
+rId470:
+  formula_id: F_TCVN_5575_2024_RID470
+  latex: \bar{\lambda}_x
+  sha256: 913ae2166fd2
+rId472:
+  formula_id: F_TCVN_5575_2024_RID472
+  latex: \bar{\lambda}_y
+  sha256: d576f859f662

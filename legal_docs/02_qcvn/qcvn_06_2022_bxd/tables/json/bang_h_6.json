@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_6",
+  "table_number": "h_6",
+  "part_id": null,
   "title": "Bảng H.6 - Nhà của trường học phổ thông (nhóm F4.1) và nhà ngủ của các trường nội trú (nhóm F1.1)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 13,
+  "columns_count": 4,
   "headers": [
     "Số học sinh hoặc số chỗ trong nhà",
     "Cấp nguy hiểm cháy kết cấu",
@@ -45,10 +53,10 @@
       "Chiều cao PCCC lớn nhất cho phép của nhà, m (số tầng)": "19 (5)"
     },
     {
-      "Số học sinh hoặc số chỗ trong nhà": "Nhà ngủ",
-      "Cấp nguy hiểm cháy kết cấu": "Nhà ngủ",
-      "Bậc chịu lửa tối thiểu": "Nhà ngủ",
-      "Chiều cao PCCC lớn nhất cho phép của nhà, m (số tầng)": "Nhà ngủ"
+      "Số học sinh hoặc số chỗ trong nhà": "**Nhà ngủ**",
+      "Cấp nguy hiểm cháy kết cấu": "",
+      "Bậc chịu lửa tối thiểu": "",
+      "Chiều cao PCCC lớn nhất cho phép của nhà, m (số tầng)": ""
     },
     {
       "Số học sinh hoặc số chỗ trong nhà": "≤ 40",

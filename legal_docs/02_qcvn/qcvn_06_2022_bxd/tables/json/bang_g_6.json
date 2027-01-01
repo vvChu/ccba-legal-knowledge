@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_6",
+  "table_number": "g_6",
+  "part_id": null,
   "title": "Bảng G.6 - Số lượng người tối đa trên 1 m chiều rộng của đường thoát nạn từ khán đài của các công trình thể thao, biểu diễn ngoài trời",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 5,
   "headers": [
     "Bậc chịu lửa của công trình",
     "Số lượng người tối đa trên 1 m chiều rộng của đường thoát nạn",

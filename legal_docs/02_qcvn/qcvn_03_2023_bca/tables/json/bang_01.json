@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01 (Phần 4. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 18,
+  "unit": null,
+  "rows_count": 17,
   "columns_count": 7,
   "headers": [
     "STT",
@@ -15,7 +18,7 @@
     "Phương pháp lấy mẫu, quy cách mẫu",
     "Mã hàng hóa xuất khẩu, nhập khẩu (HS)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "2.1.1",
       "Tên sản phẩm": "Máy bơm ly tâm chữa cháy loại cố định dùng động cơ điện",
@@ -170,7 +173,5 @@
       "Mã hàng hóa xuất khẩu, nhập khẩu (HS)": "8413.70.11"
     }
   ],
-  "footnotes": [
-    "Chú thích:"
-  ]
+  "footnotes": []
 }

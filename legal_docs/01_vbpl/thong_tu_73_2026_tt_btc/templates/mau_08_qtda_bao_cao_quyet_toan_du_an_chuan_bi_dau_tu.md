@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 08/QTDA - Mẫu số 08/QTDA — Báo cáo quyết toán vốn đầu tư dự án (chuẩn
-  bị đầu tư / quy hoạch / dừng thực hiện)
+title: 'Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số
+  08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu
+  số 08/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 08/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 08/QTDA — Mẫu số 08/QTDA — Báo cáo quyết toán vốn đầu tư dự án (chuẩn bị đầu tư / quy hoạch / dừng thực hiện)
+# Mẫu số 08/QTDA — Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 
 ## BÁO CÁO QUYẾT TOÁN VỐN ĐẦU TƯ DỰ ÁN (CHUẨN BỊ ĐẦU TƯ / QUY HOẠCH / DỪNG THỰC HIỆN)
 
 > [!NOTE]

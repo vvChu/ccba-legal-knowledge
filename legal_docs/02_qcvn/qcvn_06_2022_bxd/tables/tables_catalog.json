@@ -30,9 +30,9 @@
       "pdf_page_start": 15,
       "pdf_page_end": 15,
       "referenced_by_clauses": [
-        "bang-1",
         "muc-2-3-2-1",
         "muc-2-3-3-3",
+        "muc-2-3-3-5",
         "muc-2-3-3-6"
       ]
     },
@@ -53,14 +53,14 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 1,
+      "footnotes_count": 2,
       "footnotes": [
-        "1) Giới hạn chịu lửa của van ngăn cháy được phép chỉ lấy theo tính toàn vẹn (E) nếu những van này lắp đặt bên trong các kênh, giếng và đường ống dẫn mà bảo đảm được khả năng chịu lửa yêu cầu đối với cả tính toàn vẹn (E) và tính cách nhiệt (I). 2) Đối với phân vật liệu khác kính áp dụng chỉ tiêu El, đối với phần kính áp dụng chỉ tiêu EW. Các cửa đi đã thử nghiệm đạt chỉ tiêu El đối với cả phần kính được xem là đạt chỉ tiêu EW."
+        "1) Giới hạn chịu lửa của van ngăn cháy được phép chỉ lấy theo tính toàn vẹn (E) nếu những van này lắp đặt bên trong các kênh, giếng và đường ống dẫn mà bảo đảm được khả năng chịu lửa yêu cầu đối với cả tính toàn vẹn (E) và tính cách nhiệt (I).",
+        "2) Đối với phân vật liệu khác kính áp dụng chỉ tiêu El, đối với phần kính áp dụng chỉ tiêu EW. Các cửa đi đã thử nghiệm đạt chỉ tiêu El đối với cả phần kính được xem là đạt chỉ tiêu EW."
       ],
       "pdf_page_start": 15,
       "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-2",
         "muc-2-3-2-2",
         "muc-2-3-3-5"
       ]
@@ -86,9 +86,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 16,
-      "pdf_page_end": 17,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-3",
         "muc-2-3-3-6"
       ]
     },
@@ -121,16 +120,15 @@
       "pdf_page_start": 17,
       "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-4",
-        "bang-a-1",
-        "bang-h-11",
-        "bang-h-9",
         "muc-2-3-2-2",
         "muc-2-5-3-3",
         "muc-4-11",
         "muc-4-3-2-1",
         "muc-4-3-3-1",
-        "muc-A-3-2-1"
+        "muc-A-2-2-4-1",
+        "muc-A-3-2-1",
+        "muc-H-4-1",
+        "muc-H-5-1"
       ]
     },
     {
@@ -156,10 +154,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 18,
-      "pdf_page_end": 19,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-5",
         "muc-2-5-4-3",
+        "muc-2-5-4-4",
         "muc-4-11"
       ]
     },
@@ -185,11 +183,11 @@
         "1) Bảng này áp dụng cho nhà, công trình, khoang cháy, gian phòng hoặc nhóm các phòng có công năng liên quan với nhau."
       ],
       "pdf_page_start": 19,
-      "pdf_page_end": 38,
+      "pdf_page_end": 21,
       "referenced_by_clauses": [
-        "bang-6",
         "muc-1-1-3",
-        "muc-2-5-5-1"
+        "muc-2-5-5-1",
+        "muc-2-5-5-3"
       ]
     },
     {
@@ -215,10 +213,10 @@
         "CHÚ THÍCH 1: Lưu lượng nước cho chữa cháy ngoài nhà trong khu dân cư phải không nhỏ hơn lưu lượng nước chữa cháy cho nhà theo Bảng 8. CHÚ THÍCH 2: Khi thực hiện cấp nước theo vùng, lưu lượng nước cho chữa cháy ngoài nhà và số đám cháy đồng thời theo từng vùng được lấy phụ thuộc vào số dân sống trong vùng. CHÚ THÍCH 3: Số đám cháy đồng thời và lưu lượng nước cho 1 đám cháy cho một vùng có số dân trên 1 triệu người thì tuân theo luận chứng của các yêu cầu kỹ thuật đặc biệt. CHÚ THÍCH 4: Đối với hệ thống các cụm đường ống nhóm (chung) số đám cháy đồng thời lấy phụ thuộc vào tổng số dân trong các cụm có kết nối với hệ thống đường ống. Lưu lượng nước để hồi phục lượng nước chữa cháy theo cụm đường ống nhóm được xác định bằng tổng lượng nước cho khu dân cư (tương ứng với số đám cháy đồng thời) tối đa để chữa cháy tuân theo quy định tại 5.1.3.3 và 5.1.3.4. CHÚ THÍCH 5: Số đám cháy tính toán đồng thời trong khu dân cư phải bao gồm cả các đám cháy của nhà sản xuất và nhà kho trong khu dân cư đó. Khi đó lưu lượng nước tính toán bao gồm cả lưu lượng nước để chữa cháy tương ứng cho các nhà đó, nhưng không nhỏ hơn giá trị trong Bảng 7."
       ],
       "pdf_page_start": 38,
-      "pdf_page_end": 39,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-7",
-        "muc-5-1-2-1"
+        "muc-5-1-2-1",
+        "muc-5-1-2-3"
       ]
     },
     {
@@ -243,14 +241,12 @@
       "json_path": "tables/json/bang_08.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) Đối với nhà thuộc khu vực làng, xã (nông thôn) lấy lưu lượng nước cho 1 đám cháy là 5 L/s.",
-        "CHÚ THÍCH 1: Nếu hiệu suất của mạng đường ống ngoài nhà không đủ để truyền lưu lượng nước tính toán cho chữa cháy hoặc khi liên kết ống vào với mạng đường ống cụt thì cần phải xem xét lắp đặt bồn, bể, với thể tích phải bảo đảm lưu lượng nước cho chữa cháy ngoài nhà trong 3 giờ. CHÚ THÍCH 2: Trong khu dân cư không có đường ống nước chữa cháy thì phải có bồn, bể nước bảo đảm chữa cháy trong 3 giờ."
+        "CHÚ THÍCH 1: Nếu hiệu suất của mạng đường ống ngoài nhà không đủ để truyền lưu lượng nước tính toán cho chữa cháy hoặc khi liên kết ống vào với mạng đường ống cụt thì cần phải xem xét lắp đặt bồn, bể, với thể tích phải bảo đảm lưu lượng nước cho chữa cháy ngoài nhà trong 3 giờ. CHÚ THÍCH 2: Trong khu dân cư không có đường ống nước chữa cháy thì phải có bồn, bể nước bảo đảm chữa cháy trong 3 giờ.",
+        "1) Đối với nhà thuộc khu vực làng, xã (nông thôn) lấy lưu lượng nước cho 1 đám cháy là 5 L/s."
       ],
       "pdf_page_start": 39,
-      "pdf_page_end": 39,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-7",
-        "bang-8",
         "muc-5-1-2-2",
         "muc-5-1-2-3",
         "muc-5-1-2-8",
@@ -287,7 +283,6 @@
       "pdf_page_start": 39,
       "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-9",
         "muc-5-1-2-3"
       ]
     },
@@ -322,9 +317,8 @@
         "CHÚ THÍCH: Lỗ mở trên mái là các lỗ mở để thông gió đặt trên kết cấu mái của nhà (nóc gió) có diện tích không nhỏ hơn 2,5 % diện tích xây dựng của nhà đó."
       ],
       "pdf_page_start": 40,
-      "pdf_page_end": 43,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-10",
         "muc-5-1-2-3"
       ]
     },
@@ -336,7 +330,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 11 - Số tia phun chữa cháy và lưu lượng nước tối thiểu đối với hệ thống họng nước chữa cháy trong nhà",
       "title_source": "caption",
-      "rows_count": 20,
+      "rows_count": 21,
       "columns_count": 3,
       "headers": [
         "Nhà ở và công trình công cộng",
@@ -347,13 +341,13 @@
       "json_path": "tables/json/bang_11.json",
       "footnotes_count": 2,
       "footnotes": [
-        "3. Phòng câu lạc bộ có sân khấu, nhà hát, rạp chiếu phim, phòng có trang bị thiết bị nghe nhìn (sinh hoạt, hội thảo và tương tự)",
-        "1) Trụ sở cơ quan nhà nước, nhà làm việc của các doanh nghiệp, tổ chức chính trị, xã hội, bưu điện, cơ sở truyền thanh, truyền hình, viễn thông, nhà lắp đặt thiết bị thông tin, trung tâm lưu trữ, quản lý dữ liệu... và các công trình có công năng tương tự. 2) Nhà công cộng và các công trình có công năng tương tự, như: - Nhà ở ký túc xá, nhà hỗn hợp, khách sạn, nhà ở riêng lẻ kết hợp công năng khác, nhà khách, nhà nghỉ, nhà trọ, cơ sở lưu trú khác được thành lập theo Luật Du lịch; - Cơ sở kinh doanh dịch vụ karaoke, vũ trường, quán bar, câu lạc bộ, thẩm mỹ viện, kinh doanh dịch vụ xoa bóp, công viên giải trí, vườn thú, thủy cung; - Cửa hàng điện máy, siêu thị, cửa hàng bách hoá; cửa hàng tiện ích, nhà hàng, cửa hàng ăn uống; - Phòng khám đa khoa, chuyên khoa; thẩm mỹ viện; - Bảo tàng, thư viện, nhà triển lãm, nhà trưng bày, nhà lưu trữ, nhà sách, nhà hội chợ; - Sân vận động, nhà thi đấu thể thao, cung thể thao trong nhà, trung tâm thể dục, thể thao, trường đua, trường bắn, cơ sở thể thao khác được thành lập theo Luật Thể dục, thể thao; - Cảng hàng không, đài kiểm soát không lưu, bến cảng biển, cảng cạn, cảng thủy nội địa, bến xe khách, trạm dừng nghỉ, nhà ga đường sắt, nhà chờ cáp treo vận chuyển người, công trình tàu điện ngầm, cơ sở đăng kiểm phương tiện giao thông cơ giới, cửa hàng kinh doanh, sửa chữa, bảo dưỡng ô tô, mô tô, xe gắn máy, Nhà trẻ, trường mẫu giáo, mầm non, trường tiểu học, trung học cơ sở, trung học phổ thông, trường phổ thông có nhiều cấp học, trường cao đẳng, đại học, học viện, trường trung cấp chuyên nghiệp, trường dạy nghề, cơ sở giáo dục thường xuyên, cơ sở giáo dục khác được thành lập theo Luật Giáo dục; - Nhà điều dưỡng, phục hồi chức năng, chỉnh hình, nhà dưỡng."
+        "1) Trụ sở cơ quan nhà nước, nhà làm việc của các doanh nghiệp, tổ chức chính trị, xã hội, bưu điện, cơ sở truyền thanh, truyền hình, viễn thông, nhà lắp đặt thiết bị thông tin, trung tâm lưu trữ, quản lý dữ liệu... và các công trình có công năng tương tự.",
+        "2) Nhà công cộng và các công trình có công năng tương tự, như: - Nhà ở ký túc xá, nhà hỗn hợp, khách sạn, nhà ở riêng lẻ kết hợp công năng khác, nhà khách, nhà nghỉ, nhà trọ, cơ sở lưu trú khác được thành lập theo Luật Du lịch; - Cơ sở kinh doanh dịch vụ karaoke, vũ trường, quán bar, câu lạc bộ, thẩm mỹ viện, kinh doanh dịch vụ xoa bóp, công viên giải trí, vườn thú, thủy cung; - Cửa hàng điện máy, siêu thị, cửa hàng bách hoá; cửa hàng tiện ích, nhà hàng, cửa hàng ăn uống; - Phòng khám đa khoa, chuyên khoa; thẩm mỹ viện; - Bảo tàng, thư viện, nhà triển lãm, nhà trưng bày, nhà lưu trữ, nhà sách, nhà hội chợ; - Sân vận động, nhà thi đấu thể thao, cung thể thao trong nhà, trung tâm thể dục, thể thao, trường đua, trường bắn, cơ sở thể thao khác được thành lập theo Luật Thể dục, thể thao; - Cảng hàng không, đài kiểm soát không lưu, bến cảng biển, cảng cạn, cảng thủy nội địa, bến xe khách, trạm dừng nghỉ, nhà ga đường sắt, nhà chờ cáp treo vận chuyển người, công trình tàu điện ngầm, cơ sở đăng kiểm phương tiện giao thông cơ giới, cửa hàng kinh doanh, sửa chữa, bảo dưỡng ô tô, mô tô, xe gắn máy, Nhà trẻ, trường mẫu giáo, mầm non, trường tiểu học, trung học cơ sở, trung học phổ thông, trường phổ thông có nhiều cấp học, trường cao đẳng, đại học, học viện, trường trung cấp chuyên nghiệp, trường dạy nghề, cơ sở giáo dục thường xuyên, cơ sở giáo dục khác được thành lập theo Luật Giáo dục; - Nhà điều dưỡng, phục hồi chức năng, chỉnh hình, nhà dưỡng."
       ],
       "pdf_page_start": 43,
       "pdf_page_end": 44,
       "referenced_by_clauses": [
-        "bang-11"
+        "muc-5-2-1"
       ]
     },
     {
@@ -380,7 +374,7 @@
       "pdf_page_start": 44,
       "pdf_page_end": 45,
       "referenced_by_clauses": [
-        "bang-12",
+        "muc-5-2-1",
         "muc-5-2-3"
       ]
     },
@@ -416,9 +410,9 @@
         "1) DN - Viết tắt của Diameter Nominal - Đường kính trong danh nghĩa, đơn vị tính bằng milimét (mm)."
       ],
       "pdf_page_start": 45,
-      "pdf_page_end": 48,
+      "pdf_page_end": 45,
       "referenced_by_clauses": [
-        "bang-13"
+        "muc-5-2-1"
       ]
     },
     {
@@ -444,9 +438,8 @@
         "1) Không yêu cầu có bãi đỗ xe chữa cháy đối vốn nhà có số người sử dụng trên mỗi tầng, tính theo Bảng G 9 (Phụ lục G), không vượt quá 50 người và khoảng cách từ đường cho xe chữa cháy đến họng tiếp nước vào nhà không được lớn hơn 18 m."
       ],
       "pdf_page_start": 48,
-      "pdf_page_end": 49,
+      "pdf_page_end": 48,
       "referenced_by_clauses": [
-        "bang-14",
         "muc-6-2-1-2",
         "muc-6-2-2-2"
       ]
@@ -475,8 +468,8 @@
       "pdf_page_start": 49,
       "pdf_page_end": 50,
       "referenced_by_clauses": [
-        "bang-14",
-        "bang-15",
+        "muc-6-2-1-2",
+        "muc-6-2-2-3",
         "muc-6-2-2-4"
       ]
     },
@@ -502,10 +495,10 @@
         "1) Cho phép không đi theo biên của mặt bằng nhưng phải bảo đảm quy định tại 6.2.3."
       ],
       "pdf_page_start": 50,
-      "pdf_page_end": 59,
+      "pdf_page_end": 50,
       "referenced_by_clauses": [
-        "bang-14",
-        "bang-16"
+        "muc-6-2-1-2",
+        "muc-6-2-2-3"
       ]
     },
     {
@@ -527,13 +520,12 @@
       "json_path": "tables/json/bang_a_1.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) Các bộ phận của nhà như các tường chịu lực, cột chịu lực, hệ giằng, vách cứng, các bộ phận của sàn (dầm xà hoặc tấm sàn) được xếp vào loại các bộ phận chịu lực của nhà nếu chúng tham gia vào việc bảo đảm sự ổn định tổng thể và sự bất biến hình của nhà khi có cháy. Các bộ phận chịu lực mà không tham gia vào việc bảo đảm ổn định tổng thể của nhà phải được đơn vị thiết kế chỉ dân trong tài liệu kỹ thuật của nhà.",
-        "CHÚ THÍCH 1: Giới hạn chịu lửa R của kết cấu chịu lực mà là gối tựa cho sàn ngăn cháy phải không nhỏ hơn giới hạn chịu lửa R của chính sàn ngăn cháy đó. CHÚ THÍCH 2: Cho phép áp dụng các quy định về giới hạn chịu lửa của tường ngoài không chịu lực theo chú thích 5, 6 của Bảng 4"
+        "CHÚ THÍCH 1: Giới hạn chịu lửa R của kết cấu chịu lực mà là gối tựa cho sàn ngăn cháy phải không nhỏ hơn giới hạn chịu lửa R của chính sàn ngăn cháy đó. CHÚ THÍCH 2: Cho phép áp dụng các quy định về giới hạn chịu lửa của tường ngoài không chịu lực theo chú thích 5, 6 của Bảng 4",
+        "1) Các bộ phận của nhà như các tường chịu lực, cột chịu lực, hệ giằng, vách cứng, các bộ phận của sàn (dầm xà hoặc tấm sàn) được xếp vào loại các bộ phận chịu lực của nhà nếu chúng tham gia vào việc bảo đảm sự ổn định tổng thể và sự bất biến hình của nhà khi có cháy. Các bộ phận chịu lực mà không tham gia vào việc bảo đảm ổn định tổng thể của nhà phải được đơn vị thiết kế chỉ dân trong tài liệu kỹ thuật của nhà."
       ],
       "pdf_page_start": 59,
-      "pdf_page_end": 67,
+      "pdf_page_end": 61,
       "referenced_by_clauses": [
-        "bang-a-1",
         "muc-4-3-2-1",
         "muc-4-3-3-1",
         "muc-A-2-2-4-1",
@@ -566,7 +558,7 @@
       "pdf_page_start": 67,
       "pdf_page_end": 67,
       "referenced_by_clauses": [
-        "bang-b-1"
+        "muc-B-1-2"
       ]
     },
     {
@@ -592,7 +584,7 @@
       "pdf_page_start": 67,
       "pdf_page_end": 67,
       "referenced_by_clauses": [
-        "bang-b-2"
+        "muc-B-1-3"
       ]
     },
     {
@@ -618,7 +610,7 @@
       "pdf_page_start": 67,
       "pdf_page_end": 68,
       "referenced_by_clauses": [
-        "bang-b-3"
+        "muc-B-1-4"
       ]
     },
     {
@@ -644,7 +636,7 @@
       "pdf_page_start": 68,
       "pdf_page_end": 68,
       "referenced_by_clauses": [
-        "bang-b-4"
+        "muc-B-1-5"
       ]
     },
     {
@@ -673,7 +665,7 @@
       "pdf_page_start": 68,
       "pdf_page_end": 68,
       "referenced_by_clauses": [
-        "bang-b-5"
+        "muc-B-1-6"
       ]
     },
     {
@@ -702,9 +694,9 @@
         "CHÚ THÍCH: Danh mục các chỉ tiêu về tính nguy hiểm cháy của vật liệu xây dựng đủ để xác định cấp nguy hiểm cháy của vật liệu từ CV0 đến CV5 được xác định theo Bảng B7."
       ],
       "pdf_page_start": 68,
-      "pdf_page_end": 68,
+      "pdf_page_end": 69,
       "referenced_by_clauses": [
-        "bang-b-6"
+        "muc-B-1-7"
       ]
     },
     {
@@ -734,8 +726,8 @@
       "pdf_page_start": 68,
       "pdf_page_end": 69,
       "referenced_by_clauses": [
-        "bang-b-7",
-        "muc-3-5-2"
+        "muc-3-5-2",
+        "muc-B-1-7"
       ]
     },
     {
@@ -763,7 +755,7 @@
       "pdf_page_start": 69,
       "pdf_page_end": 69,
       "referenced_by_clauses": [
-        "bang-b-8"
+        "muc-B-2"
       ]
     },
     {
@@ -789,9 +781,9 @@
       "pdf_page_start": 69,
       "pdf_page_end": 69,
       "referenced_by_clauses": [
-        "bang-b-9",
         "muc-3-5-3",
-        "muc-A-2-2-5-3"
+        "muc-A-2-2-5-3",
+        "muc-B-2"
       ]
     },
     {
@@ -812,11 +804,11 @@
       "json_path": "tables/json/bang_c_1.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 69,
-      "pdf_page_end": 79,
+      "pdf_page_start": 70,
+      "pdf_page_end": 71,
       "referenced_by_clauses": [
-        "bang-c-1",
         "muc-2-5-6-2-4",
+        "muc-C-1",
         "muc-c-3-2-2"
       ]
     },
@@ -847,7 +839,6 @@
       "pdf_page_start": 79,
       "pdf_page_end": 80,
       "referenced_by_clauses": [
-        "bang-e-1",
         "muc-E-1"
       ]
     },
@@ -874,9 +865,8 @@
         "CHÚ THÍCH 1: Khoảng cách nhỏ nhất giữa các nhà là khoảng cách thông thủy giữa các bức tường ngoài hoặc kết cấu bên ngoài của chúng. Trong trường hợp nhà hoặc công trình có phần kết cấu, cấu kiện làm bằng những vật liệu cháy vươn ra hơn 1 m thì khoảng cách nhỏ nhất phải lấy là khoảng cách giữa các kết cấu, cấu kiện này. CHÚ THÍCH 2: Không quy định khoảng cách giữa các nhà nhóm F5 trong những trường hợp sau a) Nếu tổng diện tích mặt sàn của từ 2 nhà trở lên có bậc chịu lửa III, IV không vượt quá diện tích lớn nhất cho phép của một tầng trong phạm vi một khoang cháy (Phụ lục H) tính theo hạng nguy hiểm cháy cao nhất, bậc chịu lửa và cấp nguy hiểm cháy thấp nhất. b) Nếu tường của nhà, công trình cao hơn hoặc rộng hơn quay về phía một công trình khác là tường ngăn cháy loại 1. c) Nếu các nhà và công trình có bậc chịu lửa III, không phụ thuộc vào tính nguy hiểm cháy của các gian phòng trong chúng, có các bức tường đứng đối diện là tường ngăn cháy loại 2 với các lỗ mở được chèn bịt bằng cửa ngăn cháy hoặc van ngăn cháy loại 2. Khoảng cách giữa các nhà phải bảo đảm các yêu cầu về khoảng cách phục vụ chữa cháy và cứu nạn cứu hộ. CHÚ THÍCH 3: Khoảng cách đã quy định trong bảng này đối với những nhà có bậc chịu lửa I, II, cũng như các nhà bậc III, IV với cấp S0 thuộc hạng A, B, C được giảm từ 9 m xuống còn 6 m khi các nhà đó được trang bị hệ thống chữa cháy tự động cho toàn nhà."
       ],
       "pdf_page_start": 80,
-      "pdf_page_end": 81,
+      "pdf_page_end": 80,
       "referenced_by_clauses": [
-        "bang-e-2",
         "muc-E-2"
       ]
     },
@@ -903,10 +893,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 81,
-      "pdf_page_end": 81,
+      "pdf_page_end": 82,
       "referenced_by_clauses": [
-        "bang-31",
-        "bang-e-3",
         "muc-e-3-3"
       ]
     },
@@ -1021,13 +1009,13 @@
       "json_path": "tables/json/bang_f_1.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) “Cốt liệu Nhóm 1” có nghĩa là xỉ bọt, pumice, xỉ lò cao, tro bay về viên, gạch và các sản phẩm đất sét nung nghiền nhỏ (bao gồm cả keramzit), clinker nung và đá vôi nghiền.  2) “Cốt liệu Nhóm 2” có nghĩa là: sỏi đá lửa, granite và tất cả các dạng đá tự nhiên nghiền ngoại trừ đá vôi.",
-        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2 CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng. CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời."
+        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2 CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng. CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời.",
+        "1) “Cốt liệu Nhóm 1” có nghĩa là xỉ bọt, pumice, xỉ lò cao, tro bay về viên, gạch và các sản phẩm đất sét nung nghiền nhỏ (bao gồm cả keramzit), clinker nung và đá vôi nghiền. 2) “Cốt liệu Nhóm 2” có nghĩa là: sỏi đá lửa, granite và tất cả các dạng đá tự nhiên nghiền ngoại trừ đá vôi."
       ],
       "pdf_page_start": 82,
-      "pdf_page_end": 89,
+      "pdf_page_end": 84,
       "referenced_by_clauses": [
-        "bang-f-1"
+        "muc-F-1"
       ]
     },
     {
@@ -1051,15 +1039,16 @@
       ],
       "csv_path": "tables/csv/bang_f_10.csv",
       "json_path": "tables/json/bang_f_10.json",
-      "footnotes_count": 2,
+      "footnotes_count": 3,
       "footnotes": [
-        "1) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần. 2) Có thể cộng thêm chiều dày của các lớp láng hoặc lớp hoàn thiện bằng vật liệu không cháy.",
-        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định Các kết cấu siêu tĩnh tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời."
+        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định Các kết cấu siêu tĩnh tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời.",
+        "1) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần.",
+        "2) Có thể cộng thêm chiều dày của các lớp láng hoặc lớp hoàn thiện bằng vật liệu không cháy."
       ],
       "pdf_page_start": 89,
-      "pdf_page_end": 89,
+      "pdf_page_end": 90,
       "referenced_by_clauses": [
-        "bang-f-10"
+        "muc-F-6"
       ]
     },
     {
@@ -1083,10 +1072,10 @@
         "1) Phải coi sự có mặt của màng ngăn các dạng hơi có thể cháy được trong phần chiều dày của những kết cấu này không có đóng góp gì cho khả năng chịu lửa của chúng.",
         "CHÚ THÍCH: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2."
       ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 84,
+      "pdf_page_end": 85,
       "referenced_by_clauses": [
-        "bang-f-2"
+        "muc-F-1"
       ]
     },
     {
@@ -1110,15 +1099,16 @@
       ],
       "csv_path": "tables/csv/bang_f_3.csv",
       "json_path": "tables/json/bang_f_3.json",
-      "footnotes_count": 2,
+      "footnotes_count": 3,
       "footnotes": [
-        "1) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần. 2) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1.",
-        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời."
+        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời.",
+        "1) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần.",
+        "2) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1."
       ],
       "pdf_page_start": 85,
       "pdf_page_end": 85,
       "referenced_by_clauses": [
-        "bang-f-3"
+        "muc-F-2"
       ]
     },
     {
@@ -1144,13 +1134,13 @@
       "json_path": "tables/json/bang_f_4.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần 2) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1.",
-        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng. CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời."
+        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng. CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời.",
+        "1) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần 2) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1."
       ],
       "pdf_page_start": 85,
       "pdf_page_end": 86,
       "referenced_by_clauses": [
-        "bang-f-4"
+        "muc-F-3"
       ]
     },
     {
@@ -1176,13 +1166,13 @@
       "json_path": "tables/json/bang_f_5.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1",
-        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2 CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời."
+        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2 CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời.",
+        "1) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1"
       ],
       "pdf_page_start": 86,
-      "pdf_page_end": 86,
+      "pdf_page_end": 87,
       "referenced_by_clauses": [
-        "bang-f-5"
+        "muc-F-4"
       ]
     },
     {
@@ -1208,13 +1198,13 @@
       "json_path": "tables/json/bang_f_6.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1.",
-        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời"
+        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh được tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời",
+        "1) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1."
       ],
       "pdf_page_start": 86,
       "pdf_page_end": 87,
       "referenced_by_clauses": [
-        "bang-f-6"
+        "muc-F-4"
       ]
     },
     {
@@ -1238,14 +1228,17 @@
       ],
       "csv_path": "tables/csv/bang_f_7.csv",
       "json_path": "tables/json/bang_f_7.json",
-      "footnotes_count": 1,
+      "footnotes_count": 4,
       "footnotes": [
-        "1) Lớp bảo vệ dạng đặc có nghĩa là một vỏ bên ngoài được gắn chặt vào cột thép, không tạo ra khe hở giữa bề mặt tiếp xúc và tất cả các mạch ghép nối trong phần vỏ đó đều kín và đặc. 2) Tỉ lệ 1:2:4 là tỉ lệ xi măng : cát : cốt liệu thô theo thể tích. Bê tông nặng có cấp cường độ tối thiểu B20 theo TCVN 5574:2018 được coi là đạt yêu cầu này. 3) Cốt thép phải là các sợi thép buộc có đường kính không nhỏ hơn 2,3 mm, hoặc là một lưới thép có khối lượng đơn vị không nhỏ hơn 0,48 kg/m2. Trong lớp bê tông bảo vệ, khoảng cách cốt thép, theo bất kỳ chiều nào không được lớn hơn 150 mm. 4) Lớp bảo vệ dạng rỗng có nghĩa là có một khoảng trống giữa vật liệu bảo vệ và thép. Tất cả các lớp bảo vệ dạng rỗng cho cột phải được chèn bít một cách có hiệu quả tại mỗi cao trình sàn."
+        "1) Lớp bảo vệ dạng đặc có nghĩa là một vỏ bên ngoài được gắn chặt vào cột thép, không tạo ra khe hở giữa bề mặt tiếp xúc và tất cả các mạch ghép nối trong phần vỏ đó đều kín và đặc.",
+        "2) Tỉ lệ 1:2:4 là tỉ lệ xi măng : cát : cốt liệu thô theo thể tích. Bê tông nặng có cấp cường độ tối thiểu B20 theo TCVN 5574:2018 được coi là đạt yêu cầu này.",
+        "3) Cốt thép phải là các sợi thép buộc có đường kính không nhỏ hơn 2,3 mm, hoặc là một lưới thép có khối lượng đơn vị không nhỏ hơn 0,48 kg/m2. Trong lớp bê tông bảo vệ, khoảng cách cốt thép, theo bất kỳ chiều nào không được lớn hơn 150 mm.",
+        "4) Lớp bảo vệ dạng rỗng có nghĩa là có một khoảng trống giữa vật liệu bảo vệ và thép. Tất cả các lớp bảo vệ dạng rỗng cho cột phải được chèn bít một cách có hiệu quả tại mỗi cao trình sàn."
       ],
       "pdf_page_start": 87,
-      "pdf_page_end": 87,
+      "pdf_page_end": 88,
       "referenced_by_clauses": [
-        "bang-f-7"
+        "muc-F-5"
       ]
     },
     {
@@ -1269,14 +1262,17 @@
       ],
       "csv_path": "tables/csv/bang_f_8.csv",
       "json_path": "tables/json/bang_f_8.json",
-      "footnotes_count": 1,
+      "footnotes_count": 4,
       "footnotes": [
-        "1) Lớp bảo vệ dạng đặc có nghĩa là một vỏ bên ngoài được gắn chặt vào thép, không tạo ra khe hở giữa bề mặt tiếp xúc và tất cả các mạch ghép nối trong phần vỏ đó đều kín và đặc. 2) Tỉ lệ 1:2:4 là tỉ lệ xi măng : cát : cốt liệu thô theo thể tích. Bê tông nặng có cấp cường độ tối thiểu B20 theo TCVN 5574:2018 được coi là đạt yêu cầu này. 3) Cốt thép phải là các sợi thép buộc có đường kính không nhỏ hơn 2,3 mm, hoặc là một lưới thép có khối lượng đơn vị không nhỏ hơn 0,48 kg/m2. Trong lớp bê tông bảo vệ, khoảng cách cốt thép, theo bất kỳ chiều nào không được lớn hơn 150 mm. 4) Lớp bảo vệ dạng rỗng có nghĩa là có một khoảng trống giữa vật liệu bảo vệ và thép. Tất cả các lớp bảo vệ dạng rỗng cho cột phải được chèn bịt một cách có hiệu quả tại mỗi cao trình sàn."
+        "1) Lớp bảo vệ dạng đặc có nghĩa là một vỏ bên ngoài được gắn chặt vào thép, không tạo ra khe hở giữa bề mặt tiếp xúc và tất cả các mạch ghép nối trong phần vỏ đó đều kín và đặc.",
+        "2) Tỉ lệ 1:2:4 là tỉ lệ xi măng : cát : cốt liệu thô theo thể tích. Bê tông nặng có cấp cường độ tối thiểu B20 theo TCVN 5574:2018 được coi là đạt yêu cầu này.",
+        "3) Cốt thép phải là các sợi thép buộc có đường kính không nhỏ hơn 2,3 mm, hoặc là một lưới thép có khối lượng đơn vị không nhỏ hơn 0,48 kg/m2. Trong lớp bê tông bảo vệ, khoảng cách cốt thép, theo bất kỳ chiều nào không được lớn hơn 150 mm.",
+        "4) Lớp bảo vệ dạng rỗng có nghĩa là có một khoảng trống giữa vật liệu bảo vệ và thép. Tất cả các lớp bảo vệ dạng rỗng cho cột phải được chèn bịt một cách có hiệu quả tại mỗi cao trình sàn."
       ],
       "pdf_page_start": 87,
       "pdf_page_end": 88,
       "referenced_by_clauses": [
-        "bang-f-8"
+        "muc-F-5"
       ]
     },
     {
@@ -1300,15 +1296,16 @@
       ],
       "csv_path": "tables/csv/bang_f_9.csv",
       "json_path": "tables/json/bang_f_9.json",
-      "footnotes_count": 2,
+      "footnotes_count": 3,
       "footnotes": [
-        "1) Có thể cộng thêm chiều dày của các lớp láng hoặc lớp hoàn thiện bằng vật liệu không cháy. 2) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần.",
-        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng. CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời."
+        "CHÚ THÍCH 1: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2. CHÚ THÍCH 2: Giới hạn chịu lửa trong bảng chỉ dùng cho kết cấu tĩnh định. Các kết cấu siêu tĩnh tính toán chịu lửa theo tiêu chuẩn lựa chọn áp dụng. CHÚ THÍCH 3: Các thông số của tiết diện cấu kiện phải xét đồng thời.",
+        "1) Có thể cộng thêm chiều dày của các lớp láng hoặc lớp hoàn thiện bằng vật liệu không cháy.",
+        "2) Có thể bổ sung cốt thép phụ để giữ lớp bê tông bảo vệ nếu cần."
       ],
       "pdf_page_start": 88,
-      "pdf_page_end": 91,
+      "pdf_page_end": 90,
       "referenced_by_clauses": [
-        "bang-f-9"
+        "muc-F-6"
       ]
     },
     {
@@ -1334,7 +1331,6 @@
       "pdf_page_start": 91,
       "pdf_page_end": 91,
       "referenced_by_clauses": [
-        "bang-g-1",
         "muc-G-1-1"
       ]
     },
@@ -1360,8 +1356,8 @@
       "json_path": "tables/json/bang_g_2a.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1. Từ gian phòng có cửa ra bố trí ở giữa các buồng thang bộ hoặc ở giữa các lối ra bên ngoài",
-        "CHÚ THÍCH 1: Mật độ dòng người thoát nạn được xác định bằng tỉ số giữa tổng số người phải thoát nạn theo đường thoát nạn và diện tích của đường thoát nạn đó. CHÚ THÍCH 2: Phải áp dụng những giá trị khoảng cách quy định tại Bảng G.2a như sau: Đối với trường mầm non lấy theo cột (6); Đối với các trường phổ thông, trường kỹ thuật dạy nghề, các trường cao đẳng, chuyên nghiệp và đại học lấy theo cột (3); Đối với các cơ sở điều trị nội trú lấy theo cột (5); Đối với khách sạn lấy theo cột (4) Đối với các nhà công cộng khác, mật độ dòng người thoát nạn trong hành lang được lấy cụ thể cho từng dự án."
+        "CHÚ THÍCH 1: Mật độ dòng người thoát nạn được xác định bằng tỉ số giữa tổng số người phải thoát nạn theo đường thoát nạn và diện tích của đường thoát nạn đó. CHÚ THÍCH 2: Phải áp dụng những giá trị khoảng cách quy định tại Bảng G.2a như sau: Đối với trường mầm non lấy theo cột (6); Đối với các trường phổ thông, trường kỹ thuật dạy nghề, các trường cao đẳng, chuyên nghiệp và đại học lấy theo cột (3); Đối với các cơ sở điều trị nội trú lấy theo cột (5); Đối với khách sạn lấy theo cột (4) Đối với các nhà công cộng khác, mật độ dòng người thoát nạn trong hành lang được lấy cụ thể cho từng dự án.",
+        "1. Từ gian phòng có cửa ra bố trí ở giữa các buồng thang bộ hoặc ở giữa các lối ra bên ngoài"
       ],
       "pdf_page_start": 91,
       "pdf_page_end": 92,
@@ -1422,9 +1418,9 @@
       "pdf_page_start": 92,
       "pdf_page_end": 93,
       "referenced_by_clauses": [
-        "bang-g-3",
         "muc-G-1-3-1",
-        "muc-G-1-3-2"
+        "muc-G-1-3-2",
+        "muc-G-1-3-4"
       ]
     },
     {
@@ -1452,9 +1448,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 93,
-      "pdf_page_end": 94,
+      "pdf_page_end": 93,
       "referenced_by_clauses": [
-        "bang-g-4"
+        "muc-G-1-3-4"
       ]
     },
     {
@@ -1483,7 +1479,6 @@
       "pdf_page_start": 94,
       "pdf_page_end": 94,
       "referenced_by_clauses": [
-        "bang-g-5",
         "muc-G-2-1-4"
       ]
     },
@@ -1511,9 +1506,8 @@
         "CHÚ THÍCH: Tổng số lượng người thoát nạn đi qua một lối ra thoát nạn không được vượt quá 1 500 người khi khán đài cố bậc chịu lửa I, II. Khi khán đài có bậc chịu lửa là bậc III thì tổng số người đi qua phải giảm xuống 30 % và khi bậc IV và bậc V thì phải giảm xuống 50 %."
       ],
       "pdf_page_start": 94,
-      "pdf_page_end": 95,
+      "pdf_page_end": 94,
       "referenced_by_clauses": [
-        "bang-g-6",
         "muc-G-2-1-6"
       ]
     },
@@ -1541,7 +1535,6 @@
       "pdf_page_start": 95,
       "pdf_page_end": 95,
       "referenced_by_clauses": [
-        "bang-g-7",
         "muc-G-2-2-1"
       ]
     },
@@ -1568,7 +1561,6 @@
       "pdf_page_start": 95,
       "pdf_page_end": 96,
       "referenced_by_clauses": [
-        "bang-g-8",
         "muc-G-2-2-2"
       ]
     },
@@ -1588,14 +1580,15 @@
       ],
       "csv_path": "tables/csv/bang_g_9.csv",
       "json_path": "tables/json/bang_g_9.json",
-      "footnotes_count": 1,
+      "footnotes_count": 3,
       "footnotes": [
-        "1) Nếu không sử dụng các giá trị trong bảng này thì có thể xác định hệ số không gian sàn theo số liệu thực tế lấy từ công trình tương tự. Trong trường hợp này, các số liệu cần phải phản ánh được mật độ sinh hoạt trung bình tại thời điểm cao nhất trong năm. 2) Khi một đối tượng không thuộc không gian sử dụng được nêu ở trên thì có thể lựa chọn giá trị phù hợp từ một đối tượng tương tự. 3) Nếu một khu vực nhà được sử dụng cho nhiều mục đích khác nhau thì cần áp dụng hệ số không gian sàn tính ra số lượng người lớn nhất. Nếu nhà có nhiều khu vực sử dụng khác nhau thì mỗi khu vực cần được tính toán với hệ số không gian tương ứng cho khu vực đó."
+        "1) Nếu không sử dụng các giá trị trong bảng này thì có thể xác định hệ số không gian sàn theo số liệu thực tế lấy từ công trình tương tự. Trong trường hợp này, các số liệu cần phải phản ánh được mật độ sinh hoạt trung bình tại thời điểm cao nhất trong năm.",
+        "2) Khi một đối tượng không thuộc không gian sử dụng được nêu ở trên thì có thể lựa chọn giá trị phù hợp từ một đối tượng tương tự.",
+        "3) Nếu một khu vực nhà được sử dụng cho nhiều mục đích khác nhau thì cần áp dụng hệ số không gian sàn tính ra số lượng người lớn nhất. Nếu nhà có nhiều khu vực sử dụng khác nhau thì mỗi khu vực cần được tính toán với hệ số không gian tương ứng cho khu vực đó."
       ],
       "pdf_page_start": 96,
-      "pdf_page_end": 97,
+      "pdf_page_end": 96,
       "referenced_by_clauses": [
-        "bang-g-9",
         "muc-3-4-7",
         "muc-6-1-7-1",
         "muc-A-2-2-9-9",
@@ -1628,9 +1621,8 @@
         "CHÚ THÍCH 1: Quy định về số tầng (chiều cao PCCC cho phép), diện tích khoang cháy của các nhà thuộc nhóm nguy hiểm cháy theo công năng F1.3 có chiều cao PCCC từ trên 75 m đến 150 m được quy định tại Phụ lục A. CHÚ THÍCH 2: Các bộ phận chịu lực của nhà hai tầng có bậc chịu lửa IV phải có giới hạn chịu lửa không thấp hơn R 30."
       ],
       "pdf_page_start": 97,
-      "pdf_page_end": 104,
+      "pdf_page_end": 97,
       "referenced_by_clauses": [
-        "bang-h-1",
         "muc-H-1"
       ]
     },
@@ -1657,13 +1649,12 @@
       "json_path": "tables/json/bang_h_10.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) Chiều cao nhà trong bảng này được tính từ sàn tầng 1 đến trần tầng trên cùng, bao gồm cả tầng kỹ thuật; với trần nhà có cao độ thay đổi thì lấy giá trị cao đỏ trung bình. Khi xác định số tầng nhà thì chỉ tính các tầng trên mặt đất. Không quy định chiều cao nhà một tầng có cáp nguy hiểm cháy S0 và S1.",
-        "CHÚ THÍCH 1: Cho phép tăng lên đến 1 800 m2 đối với diện tích tầng chứa chim và cừu giữa các tường ngăn cháy của nhà một tầng có bậc chịu lửa V và hạng C. CHÚ THÍCH 2: Dấu \"-\" nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng."
+        "CHÚ THÍCH 1: Cho phép tăng lên đến 1 800 m2 đối với diện tích tầng chứa chim và cừu giữa các tường ngăn cháy của nhà một tầng có bậc chịu lửa V và hạng C. CHÚ THÍCH 2: Dấu \"-\" nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng.",
+        "1) Chiều cao nhà trong bảng này được tính từ sàn tầng 1 đến trần tầng trên cùng, bao gồm cả tầng kỹ thuật; với trần nhà có cao độ thay đổi thì lấy giá trị cao đỏ trung bình. Khi xác định số tầng nhà thì chỉ tính các tầng trên mặt đất. Không quy định chiều cao nhà một tầng có cáp nguy hiểm cháy S0 và S1."
       ],
       "pdf_page_start": 104,
       "pdf_page_end": 105,
       "referenced_by_clauses": [
-        "bang-h-10",
         "muc-H-4-2"
       ]
     },
@@ -1690,13 +1681,12 @@
       "json_path": "tables/json/bang_h_11.json",
       "footnotes_count": 2,
       "footnotes": [
-        "1) Chiều cao nhà trong bảng này được tính từ sàn tầng 1 đến trần tầng trên cùng, bao gồm cả tầng kỹ thuật, với trần nhà có cao độ thay đổi thì lấy giá trị cao độ trung bình. Khi xác định số tầng nhà thì chỉ tính các tầng trên mặt đất. Không quy định chiều cao nhà một tầng có bậc chịu lửa I, II, III và cấp nguy hiểm cháy S0. Chiều cao nhà một tầng có bậc chịu lửa IV và cấp nguy hiểm cháy S0, S1 không được lớn hơn 25 m, đối với cấp S2, S3 - không lớn hơn 18 m (tính từ mặt sàn đến mép dưới của kết cấu chịu lực mái tại vị trí gối đỡ) 2) Nhà di động",
-        "CHÚ THÍCH 1: Dấu \"-\" nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng. CHÚ THÍCH 2: Đối với các nhà kho hạng C, E, trong trường hợp nhà bậc chịu lửa I, cấp S0 vẫn không thể đáp ứng yêu cầu về chiều cao hoặc diện tích khoang cháy phù hợp với quy mô cần thiết, cho phép áp dụng đồng bộ tiêu chuẩn NFPA 5000 phiên bản mới nhất hoặc tiêu chuẩn tương đương để xác định chiều cao và diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy tương ứng với giới hạn chịu lửa của các kết cấu, cấu kiện nhà và các điều kiện khác. Giới hạn chịu lửa của kết cấu, cấu kiện nhà trong trường hợp này không được thấp hơn quy định trong Bảng 4 đối với nhà có bậc chịu lửa I."
+        "CHÚ THÍCH 1: Dấu \"-\" nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng. CHÚ THÍCH 2: Đối với các nhà kho hạng C, E, trong trường hợp nhà bậc chịu lửa I, cấp S0 vẫn không thể đáp ứng yêu cầu về chiều cao hoặc diện tích khoang cháy phù hợp với quy mô cần thiết, cho phép áp dụng đồng bộ tiêu chuẩn NFPA 5000 phiên bản mới nhất hoặc tiêu chuẩn tương đương để xác định chiều cao và diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy tương ứng với giới hạn chịu lửa của các kết cấu, cấu kiện nhà và các điều kiện khác. Giới hạn chịu lửa của kết cấu, cấu kiện nhà trong trường hợp này không được thấp hơn quy định trong Bảng 4 đối với nhà có bậc chịu lửa I.",
+        "1) Chiều cao nhà trong bảng này được tính từ sàn tầng 1 đến trần tầng trên cùng, bao gồm cả tầng kỹ thuật, với trần nhà có cao độ thay đổi thì lấy giá trị cao độ trung bình. Khi xác định số tầng nhà thì chỉ tính các tầng trên mặt đất. Không quy định chiều cao nhà một tầng có bậc chịu lửa I, II, III và cấp nguy hiểm cháy S0. Chiều cao nhà một tầng có bậc chịu lửa IV và cấp nguy hiểm cháy S0, S1 không được lớn hơn 25 m, đối với cấp S2, S3 - không lớn hơn 18 m (tính từ mặt sàn đến mép dưới của kết cấu chịu lực mái tại vị trí gối đỡ) 2) Nhà di động"
       ],
       "pdf_page_start": 105,
       "pdf_page_end": 106,
       "referenced_by_clauses": [
-        "bang-h-11",
         "muc-H-5-1",
         "muc-H-5-2",
         "muc-H-5-3"
@@ -1723,9 +1713,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 106,
-      "pdf_page_end": 106,
+      "pdf_page_end": 107,
       "referenced_by_clauses": [
-        "bang-h-12",
         "muc-H-5-6"
       ]
     },
@@ -1759,7 +1748,6 @@
       "pdf_page_start": 97,
       "pdf_page_end": 98,
       "referenced_by_clauses": [
-        "bang-h-2",
         "muc-H-2-1-2-5",
         "muc-H-2-5-1",
         "muc-H-2-7-1",
@@ -1794,7 +1782,6 @@
       "pdf_page_start": 98,
       "pdf_page_end": 98,
       "referenced_by_clauses": [
-        "bang-h-3",
         "muc-H-2-2"
       ]
     },
@@ -1823,9 +1810,8 @@
         "CHÚ THÍCH 1: Dấu \"-\" nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng. CHÚ THÍCH 2: Trong các nhà của các cơ sở thương mại 1 tầng có bậc chịu lửa III, trừ các cơ sở kinh doanh sơn và véc ni, các vật liệu xây dựng hoàn thiện, phụ tùng, phụ kiện ô tô, thảm, đồ nội thất, cho phép tăng gấp đôi diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy với điều kiện phải ngăn cách gian bán hàng với các phòng khác bằng tường ngăn cháy loại 2. CHÚ THÍCH 3: Đối với nhà cửa hàng có bậc chịu lửa I và II, cho phép tăng chiều cao của nhà thêm 1 tầng nếu chỉ bố trí kho hàng, các gian phòng phục vụ, dịch vụ và phòng kỹ thuật ở tầng trên cùng. CHÚ THÍCH 4: Số tầng được tính bằng số các tầng trên mặt đất không kể tầng kỹ thuật trên cùng."
       ],
       "pdf_page_start": 98,
-      "pdf_page_end": 99,
+      "pdf_page_end": 98,
       "referenced_by_clauses": [
-        "bang-h-4",
         "muc-H-2-3"
       ]
     },
@@ -1852,7 +1838,6 @@
       "pdf_page_start": 99,
       "pdf_page_end": 99,
       "referenced_by_clauses": [
-        "bang-h-5",
         "muc-H-2-12-10",
         "muc-H-2-4-1"
       ]
@@ -1882,7 +1867,6 @@
       "pdf_page_start": 99,
       "pdf_page_end": 100,
       "referenced_by_clauses": [
-        "bang-h-6",
         "muc-H-2-5-1"
       ]
     },
@@ -1910,11 +1894,11 @@
         "CHÚ THÍCH 1: Trong các nhà nhóm F2.1 chiều cao lớn nhất được phép bố trí gian phòng, được xác định bởi cao độ của tầng tại vị trí hàng ghế đầu tiên, không được vượt quá 9 m đối với các gian có sức chứa trên 600 chỗ. Trong các nhà có bậc chịu lửa I và cáp nguy hiểm cháy kết cấu S0 cho phép bố trí các gian có sức chứa đến 300 chỗ ở chiều cao lớn hơn 28 m. CHÚ THÍCH 2: Trong các nhà nhóm F 2.2, không được bố trí các sàn nhảy có sức chứa lớn hơn 400 người cũng như các gian phòng có công năng khác với sức chứa lớn hơn 600 người ở chiều cao PCCC của tầng tương ứng lớn hơn 9 m Trong nhà có bậc chịu lửa I và cấp nguy hiểm cháy kết cấu S0, cho phép bố trí các gian sức chứa đến 300 chỗ ở chiều cao lớn hơn 28 m, nhưng phải tuân thủ yêu cầu tại A.2.4. CHÚ THÍCH 3: Khi kết hợp rạp chiếu phim hoạt động quanh năm với rạp chiếu phim hoạt động mùa vụ với bậc chịu lửa khác nhau thì các rạp này phải được ngăn cách với nhau bằng tường ngăn cháy loại 2."
       ],
       "pdf_page_start": 100,
-      "pdf_page_end": 103,
+      "pdf_page_end": 100,
       "referenced_by_clauses": [
-        "bang-h-7",
         "muc-H-2-6-1",
-        "muc-H-2-6-3"
+        "muc-H-2-6-3",
+        "muc-H-2-6-4"
       ]
     },
     {
@@ -1942,15 +1926,15 @@
       "pdf_page_start": 103,
       "pdf_page_end": 103,
       "referenced_by_clauses": [
-        "bang-h-1",
-        "bang-h-10",
-        "bang-h-11",
-        "bang-h-2",
-        "bang-h-4",
-        "bang-h-7",
-        "bang-h-8",
+        "muc-H-1",
         "muc-H-2-1-2-9",
-        "muc-H-3"
+        "muc-H-2-12-10",
+        "muc-H-2-3",
+        "muc-H-2-6-4",
+        "muc-H-3",
+        "muc-H-4-2",
+        "muc-H-5-1",
+        "muc-h-2-1"
       ]
     },
     {
@@ -1974,15 +1958,17 @@
       ],
       "csv_path": "tables/csv/bang_h_9.csv",
       "json_path": "tables/json/bang_h_9.json",
-      "footnotes_count": 2,
+      "footnotes_count": 5,
       "footnotes": [
-        "1) Chiều cao nhà trong bảng này được tính từ sàn tầng 1 đến trần tầng trên cùng, bao gồm cả tầng kỹ thuật; khí trần nhà có cao độ thay đổi thì lấy giá trị cao độ trung bình. Khi xác định số tầng nhà thì chỉ tính các tầng trên mặt đất. Không quy định chiều cao nhà một tầng có cấp nguy hiểm cháy S0 và S1. 2) Trong trường hợp nhà bậc chịu lửa I, cấp S0 vẫn không thể đáp ứng yêu cầu về chiều cao hoặc diện tích khoang cháy phù hợp với quy mô sản xuất, cho phép áp dụng đồng bộ tiêu chuẩn NFPA 5000 phiên bản mới nhất hoặc tiêu chuẩn tương đương để xác định chiều cao và diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy tương ứng với giới hạn chịu lửa của các kết cấu, cấu kiện nhà và các điều kiện khác. Giới hạn chịu lửa của kết cấu, cấu kiện nhà trong trường hợp này không được thấp hơn quy định trong Bảng 4 đối với nhà có bậc chịu lửa I. 3) Dành cho nhà sản xuất chế biến gỗ. 4) Dành cho các xưởng cưa (xẻ) có tối đa 4 khung nhà, các xưởng sản xuất chế biến gỗ sơ bộ và các trạm nghiền (băm) gỗ.",
+        "1) Chiều cao nhà trong bảng này được tính từ sàn tầng 1 đến trần tầng trên cùng, bao gồm cả tầng kỹ thuật; khí trần nhà có cao độ thay đổi thì lấy giá trị cao độ trung bình. Khi xác định số tầng nhà thì chỉ tính các tầng trên mặt đất. Không quy định chiều cao nhà một tầng có cấp nguy hiểm cháy S0 và S1.",
+        "2) Trong trường hợp nhà bậc chịu lửa I, cấp S0 vẫn không thể đáp ứng yêu cầu về chiều cao hoặc diện tích khoang cháy phù hợp với quy mô sản xuất, cho phép áp dụng đồng bộ tiêu chuẩn NFPA 5000 phiên bản mới nhất hoặc tiêu chuẩn tương đương để xác định chiều cao và diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy tương ứng với giới hạn chịu lửa của các kết cấu, cấu kiện nhà và các điều kiện khác. Giới hạn chịu lửa của kết cấu, cấu kiện nhà trong trường hợp này không được thấp hơn quy định trong Bảng 4 đối với nhà có bậc chịu lửa I.",
+        "3) Dành cho nhà sản xuất chế biến gỗ.",
+        "4) Dành cho các xưởng cưa (xẻ) có tối đa 4 khung nhà, các xưởng sản xuất chế biến gỗ sơ bộ và các trạm nghiền (băm) gỗ.",
         "CHÚ THÍCH: Dấu “-” nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng."
       ],
       "pdf_page_start": 103,
-      "pdf_page_end": 119,
+      "pdf_page_end": 104,
       "referenced_by_clauses": [
-        "bang-h-9",
         "muc-H-4-1",
         "muc-H-4-2"
       ]

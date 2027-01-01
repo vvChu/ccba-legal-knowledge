@@ -41,22 +41,12 @@ T1 nối đất móng;
 
 T2 điện cực nối đất chống sét, nếu cần;
 
+1 DÂY PE;
 
-<a id="phu-luc-e-muc-1"></a>
-## 1  DÂY PE;
+2 DÂY DẪN LIÊN KẾT BẢO VỆ;
 
+3 DÂY DẪN LIÊN KẾT BẢO VỆ BỔ SUNG;
 
-<a id="phu-luc-e-muc-2"></a>
-## 2  DÂY DẪN LIÊN KẾT BẢO VỆ;
+4 DÂY DẪN XUỐNG ĐẤT CỦA LPS;
 
-
-<a id="phu-luc-e-muc-3"></a>
-## 3  DÂY DẪN LIÊN KẾT BẢO VỆ BỔ SUNG;
-
-
-<a id="phu-luc-e-muc-4"></a>
-## 4  DÂY DẪN XUỐNG ĐẤT CỦA LPS;
-
-
-<a id="phu-luc-e-muc-5"></a>
-## 5  DÂY DẪN NỐI ĐẤT.
+5 DÂY DẪN NỐI ĐẤT.

@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_1",
+  "table_number": "g_1",
+  "part_id": null,
   "title": "Bảng G.1 - Khoảng cách giới hạn cho phép từ cửa ra vào của căn hộ hay của phòng ở đến lối ra thoát nạn gần nhất",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 4,
   "headers": [
     "Bậc chịu lửa của nhà",
     "Cấp nguy hiểm cháy kết cấu của nhà",

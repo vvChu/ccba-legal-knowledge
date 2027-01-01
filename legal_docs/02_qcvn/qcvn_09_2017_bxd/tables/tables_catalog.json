@@ -22,12 +22,16 @@
       ],
       "csv_path": "tables/csv/bang_2_1.csv",
       "json_path": "tables/json/bang_2_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- WWR tính cho từng mặt đứng, sau đó tính trung bình cho toàn bộ công trình;",
+        "&nbsp;&nbsp;\\- Khi WWR nằm giữa các trị số nêu trong bảng, cho phép nội suy tuyến tính SHGC;",
+        "&nbsp;&nbsp;\\- Giá trị SHGC của từng mặt đứng hoặc của toàn bộ công trình có thể xác định bằng giá trị trung bình theo tỷ trọng diện tích (Area-Weighted Average) của các phần xuyên sáng trên mặt đứng của công trình: $SHGC = \\frac{\\sum_{i = 1}^{n} \\left(SHGC_{i} \\times A_{i}\\right)}{A_{1} + A_{2} + ... + A_{n}}$",
+        "&nbsp;&nbsp;\\- trong đó: $SHGC_{i}$, $A_{i}$ là giá trị SHGC và diện tích của phần xuyên sáng thứ i (i=1, n)."
+      ],
       "pdf_page_start": 5,
       "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-2-1",
         "muc-2-1-2"
       ]
     },
@@ -49,13 +53,15 @@
       ],
       "csv_path": "tables/csv/bang_2_2a.csv",
       "json_path": "tables/json/bang_2_2a.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- PF (Projection Factor) = b/H, với các kích thước b là độ vươn xa của kết cấu che nắng so với mặt phẳng kính; H là chiều cao cửa kính tính từ mép dưới cửa đến mặt dưới kết cấu che nắng. Các kích thước b, H có cùng thứ nguyên;",
+        "&nbsp;&nbsp;\\- Kết cấu che nắng nằm ngang liên tục, đặt cách mép trên cửa kính một khoảng d với d/H ≤ 0,1 (sai số tính toán 10%)."
+      ],
       "pdf_page_start": 6,
-      "pdf_page_end": 6,
+      "pdf_page_end": 7,
       "referenced_by_clauses": [
-        "bang-bang-2-1",
-        "bang-bang-2-2a"
+        "muc-2-1-2"
       ]
     },
     {
@@ -76,12 +82,15 @@
       ],
       "csv_path": "tables/csv/bang_2_2b.csv",
       "json_path": "tables/json/bang_2_2b.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- PF (Projection Factor) = b/B, với các kích thước b là độ vươn xa của kết cấu che nắng so với mặt phẳng kính; B là chiều rộng cửa kính tính từ mép bên cửa đến mặt trong của kết cấu che nắng. Các kích thước b, B có cùng thứ nguyên;",
+        "&nbsp;&nbsp;\\- Kết cấu che nắng thẳng đứng liên tục, đặt cách đến mép bên cửa sổ một khoảng e với e/B ≤ 0,1 (sai số tính toán 10 %)."
+      ],
       "pdf_page_start": 6,
       "pdf_page_end": 7,
       "referenced_by_clauses": [
-        "bang-bang-2-2b"
+        "muc-2-1-2"
       ]
     },
     {
@@ -102,13 +111,14 @@
       ],
       "csv_path": "tables/csv/bang_2_3.csv",
       "json_path": "tables/json/bang_2_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- COP = Năng suất lạnh / Công suất tiêu thụ điện, kW/kW. Cụm ngưng tụ bao gồm máy nén và giàn ngưng;",
+        "&nbsp;&nbsp;\\- <sup>(*)</sup> Máy điều hòa không khí 1 cụm hoặc 2 cụm: hiệu suất năng lượng của thiết bị được đánh giá bằng hệ số hiệu quả mùa làm lạnh CSPF (Cooling Seasonal Performance Factor) thay cho COP. Quy trình kiểm tra, đánh giá hiệu suất năng lượng của thiết bị được thực hiện theo TCVN 7830:2015, TCVN 6576:2013 và TCVN 10273-1:2013 (ISO 5151:2000)."
+      ],
       "pdf_page_start": 7,
-      "pdf_page_end": 8,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-2-3",
-        "bang-bang-2-4",
         "muc-2-2-3"
       ]
     },
@@ -129,12 +139,15 @@
       ],
       "csv_path": "tables/csv/bang_2_4.csv",
       "json_path": "tables/json/bang_2_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 8,
-      "pdf_page_end": 9,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- (*) Đối với máy lạnh hấp thụ, COP = Năng suất lạnh / Công suất nhiệt tiêu thụ;",
+        "&nbsp;&nbsp;\\- Đánh giá tính năng của chiller hấp thụ, sử dụng tiêu chuẩn ARI 560;",
+        "&nbsp;&nbsp;\\- Tính năng bộ giải nhiệt bằng nước được đánh giá bằng tiêu chuẩn ARI 550 / 590."
+      ],
+      "pdf_page_start": 11,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-2-4",
         "muc-2-2-3"
       ]
     },
@@ -154,12 +167,17 @@
       ],
       "csv_path": "tables/csv/bang_2_5.csv",
       "json_path": "tables/json/bang_2_5.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 5,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- (*) Các hạng mục nằm trong các loại công trình thuộc phạm vi điều chỉnh của Quy chuẩn;",
+        "&nbsp;&nbsp;\\- Mật độ công suất chiếu sáng LPD được tính bằng tổng công suất chiếu sáng theo thiết kế chia cho tổng diện tích sàn sử dụng;",
+        "&nbsp;&nbsp;\\- Đối với công trình bao gồm nhiều loại công năng sử dụng (công trình hỗn hợp): LPD được xác định theo công suất chiếu sáng và diện tích sàn sử dụng cho mỗi loại;",
+        "&nbsp;&nbsp;\\- Đối với khu vực hoặc bộ phận có yêu cầu chiếu sáng đặc biệt trong các cơ sở giáo dục, y tế: LPD lấy theo các tiêu chuẩn thiết kế được áp dụng;",
+        "&nbsp;&nbsp;\\- Đối với chung cư, thay cho việc áp dụng quy định về LPD trong bảng, phải sử dụng các thiết bị chiếu sáng được dán nhãn năng lượng theo quy định hiện hành."
+      ],
       "pdf_page_start": 9,
       "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-2-5",
         "muc-2-3-2"
       ]
     },
@@ -189,7 +207,6 @@
       "pdf_page_start": 10,
       "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-2-6",
         "muc-2-4"
       ]
     },
@@ -209,13 +226,16 @@
       ],
       "csv_path": "tables/csv/bang_2_7.csv",
       "json_path": "tables/json/bang_2_7.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 11,
-      "pdf_page_end": 11,
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Hiệu suất tối thiểu của bộ đun nước nóng dùng khí đốt hoặc dầu được đưa ra dưới dạng hiệu suất nhiệt $E_{T}$ (Thermal Efficiency), trong đó bao gồm cả thất thoát nhiệt từ các ngăn của bộ đun;",
+        "&nbsp;&nbsp;\\- Hiệu suất tối thiểu của bộ đun nước nóng bằng điện trở được xác định từ lượng thất thoát ở trạng thái chờ tối đa (Stanby Loss, SL) khi chênh lệch nhiệt độ giữa nước đun và môi trường xung quanh là 40 °C. Trong công thức trên, V là dung tích đo bằng lít;",
+        "&nbsp;&nbsp;\\- Quy trình thử nghiệm được tiến hành theo tiêu chuẩn ANSI Z21.10.3 hoặc các tiêu chuẩn khác áp dụng cho công trình."
+      ],
+      "pdf_page_start": 12,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-2-6",
-        "bang-bang-2-7"
+        "muc-2-4"
       ]
     },
     {
@@ -237,10 +257,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 11,
-      "pdf_page_end": 16,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-2-6",
-        "bang-bang-2-8"
+        "muc-2-4"
       ]
     }
   ]

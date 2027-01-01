@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục II - Bảng phân cấp đất đá, rừng, bùn",
       "title_source": "caption",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 3,
       "headers": [
         "table_id",
@@ -23,8 +23,8 @@
       "json_path": "tables/json/pl2_phan_cap_dat_da_rung_bun.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 149,
+      "pdf_page_end": 153,
       "referenced_by_clauses": []
     },
     {
@@ -35,7 +35,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục VII - Định mức cấp phối vữa bê tông",
       "title_source": "caption",
-      "rows_count": 217,
+      "rows_count": 216,
       "columns_count": 8,
       "headers": [
         "ma_hieu",
@@ -51,8 +51,8 @@
       "json_path": "tables/json/pl7_cap_phoi_vua_be_tong.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 1670,
+      "pdf_page_end": 1687,
       "referenced_by_clauses": []
     },
     {
@@ -63,7 +63,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Phụ lục VIII - Định mức chi phí quản lý dự án và tư vấn đầu tư xây dựng",
       "title_source": "caption",
-      "rows_count": 146,
+      "rows_count": 145,
       "columns_count": 38,
       "headers": [
         "table_name",
@@ -109,8 +109,8 @@
       "json_path": "tables/json/pl8_dinh_muc_chi_phi_quan_ly_du_an_va_tu_van.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 1852,
+      "pdf_page_end": 1852,
       "referenced_by_clauses": []
     }
   ]

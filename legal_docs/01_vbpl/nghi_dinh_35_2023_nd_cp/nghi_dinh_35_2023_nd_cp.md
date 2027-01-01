@@ -26,7 +26,6 @@ pdf_anchor:
   pdf_origin: gazette_scan_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1. Sửa đổi, bổ sung một số khoản của Điều 14 Nghị định số 37/2010/NĐ-CP ngày 07 tháng 4 năm 2010 của Chính phủ về lập, thẩm định, phê duyệt và quản lý quy hoạch đô thị đã được sửa đổi, bổ sung tại Nghị định số 72/2019/NĐ-CP ngày 30 tháng 8 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 37/2010/NĐ-CP ngày 07 tháng 4 năm 2010 về lập, thẩm định, phê duyệt và quản lý quy hoạch đô thị và Nghị định số 44/2015/NĐ-CP ngày 06 tháng 5 năm 2015 quy định chi tiết một số nội dung về quy hoạch xây dựng
 
@@ -34,7 +33,6 @@ Sửa đổi, bổ sung khoản 3, khoản 4, bổ sung các khoản 4a, 4b, 4c 
 
 “3. Các khu vực trong phạm vi phát triển đô thị thuộc đối tượng phải lập quy hoạch chi tiết khi thực hiện đầu tư xây dựng theo quy định của Luật Quy hoạch đô thị thì phải lập quy hoạch chi tiết để cụ thể hóa quy hoạch chung, quy hoạch phân khu (đối với trường hợp quy định phải lập quy hoạch phân khu), làm cơ sở để lập dự án đầu tư xây dựng, cấp giấy phép xây dựng và triển khai các công việc khác theo quy định của pháp luật liên quan. Đối với các lô đất có quy mô nhỏ quy định tại khoản 4 Điều này thì được lập quy hoạch chi tiết theo quy trình rút gọn (gọi là quy trình lập quy hoạch tổng mặt bằng) theo quy định từ khoản 4a đến khoản 4d Điều này.
 
-<a id="dieu-1-khoan-4"></a>
 **4.** Các lô đất có quy mô nhỏ phải đáp ứng các điều kiện sau:
 
 a) Lô đất do một chủ đầu tư thực hiện hoặc cơ quan nhà nước có thẩm quyền tổ chức lập;
@@ -67,7 +65,6 @@ Sửa đổi, bổ sung khoản 4, khoản 5, bổ sung các khoản 5a, 5b, 5c,
 
 “4. Các khu vực trong khu chức năng thuộc đối tượng phải lập quy hoạch chi tiết xây dựng, khi thực hiện đầu tư xây dựng theo quy định của Luật Xây dựng thì phải lập quy hoạch chi tiết xây dựng để cụ thể hóa quy hoạch chung, quy hoạch phân khu xây dựng (đối với trường hợp quy định phải lập quy hoạch phân khu xây dựng), làm cơ sở để lập dự án đầu tư xây dựng, cấp giấy phép xây dựng và triển khai các công việc khác theo quy định của pháp luật liên quan. Đối với các lô đất có quy mô nhỏ quy định tại khoản 5 Điều này thì được lập quy hoạch chi tiết xây dựng theo quy trình rút gọn (gọi là quy trình lập quy hoạch tổng mặt bằng) theo quy định từ khoản 5a đến khoản 5đ Điều này.
 
-<a id="dieu-2-khoan-5"></a>
 **5.** Các lô đất có quy mô nhỏ phải đáp ứng các điều kiện sau:
 
 a) Lô đất do một chủ đầu tư thực hiện hoặc cơ quan nhà nước có thẩm quyền tổ chức lập;
@@ -169,7 +166,6 @@ c) Sửa đổi, bổ sung khoản 12 như sau:
 
 __“Điều 3a. Chương trình phát triển đô thị__
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Chương trình phát triển đô thị là tập hợp các nhiệm vụ, giải pháp, chương trình, đề án, dự án nhằm thực hiện các mục tiêu phát triển đô thị của từng giai đoạn theo quy hoạch tỉnh, quy hoạch chung đô thị, được lập cho các đối tượng sau:
 
 a) Tỉnh và thành phố trực thuộc trung ương;
@@ -178,14 +174,12 @@ b) Thành phố, thị xã thuộc tỉnh hoặc thuộc thành phố trực thu
 
 c) Khu vực dự kiến hình thành đô thị mới.
 
-<a id="dieu-4-khoan-2"></a>
 **2.** Chương trình phát triển đô thị phải đáp ứng các yêu cầu sau:
 
 a) Phù hợp với quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh, quy hoạch chung đô thị; chiến lược, chương trình, kế hoạch về phát triển đô thị cấp cao hơn được duyệt; các chương trình, kế hoạch đầu tư công trung hạn và khả năng huy động nguồn lực thực tế tại địa phương;
 
 b) Đồng bộ với quy hoạch có tính chất kỹ thuật, chuyên ngành, các định hướng, chiến lược, chương trình, kế hoạch của các ngành, lĩnh vực khác có liên quan đến phát triển đô thị.
 
-<a id="dieu-4-khoan-3"></a>
 **3.** Chương trình phát triển đô thị bao gồm một số hoặc toàn bộ các nội dung sau:
 
 a) Chỉ tiêu phát triển đô thị theo từng giai đoạn 05 năm và 10 năm; cụ thể hóa theo từng năm trong giai đoạn 05 năm đầu của chương trình;
@@ -200,28 +194,24 @@ d) Các chương trình, đề án trọng tâm để từng bước thực hi�
 
 e) Trách nhiệm tổ chức thực hiện, kiểm tra, giám sát việc thực hiện chương trình phát triển đô thị.
 
-<a id="dieu-4-khoan-4"></a>
 **4.** Nội dung chương trình phát triển đô thị tỉnh và thành phố trực thuộc trung ương
 
 a) Đối với tỉnh: nội dung quy định tại các điểm a, d, đ và e khoản 3 Điều này; danh mục, lộ trình và kế hoạch thực hiện phân loại đô thị, thành lập, điều chỉnh địa giới đơn vị hành chính đô thị để thực hiện phương án phát triển hệ thống đô thị tỉnh theo từng giai đoạn 05 năm và 10 năm, cụ thể hóa theo từng năm trong giai đoạn 05 năm đầu của chương trình;
 
 b) Đối với thành phố trực thuộc trung ương: nội dung quy định tại điểm a khoản này, điểm b khoản 3 Điều này; điểm c khoản 3 Điều này đối với các quận và các khu vực dự kiến mở rộng các quận hoặc thành lập quận mới.
 
-<a id="dieu-4-khoan-5"></a>
 **5.** Nội dung chương trình phát triển đô thị thành phố, thị xã thuộc tỉnh hoặc thuộc thành phố trực thuộc trung ương; thị trấn thuộc huyện
 
 a) Đối với thành phố, thị xã thuộc tỉnh hoặc thuộc thành phố trực thuộc trung ương: nội dung quy định tại khoản 3 Điều này;
 
 b) Đối với thị trấn: gồm một số hoặc toàn bộ nội dung quy định tại khoản 3 Điều này nhưng phải bảo đảm nội dung quy định tại các điểm a, b và e khoản 3 Điều này.
 
-<a id="dieu-4-khoan-6"></a>
 **6.** Nội dung chương trình phát triển đô thị khu vực dự kiến hình thành đô thị mới
 
 a) Đối với khu vực dự kiến thành lập thành phố trực thuộc trung ương: nội dung quy định tại điểm b khoản 3, điểm a khoản 4 Điều này; điểm b khoản 3 Điều này đối với khu vực dự kiến thành lập quận, phường trực thuộc quận theo quy hoạch đô thị được duyệt;
 
 b) Đối với khu vực dự kiến hình thành đô thị mới không thuộc trường hợp quy định tại điểm a khoản này: nội dung gồm một số hoặc toàn bộ nội dung quy định tại khoản 3 Điều này nhưng phải bảo đảm các nội dung quy định tại các điểm a, b và e khoản 3 Điều này.
 
-<a id="dieu-4-khoan-7"></a>
 **7.** Trình tự lập, thẩm định, phê duyệt chương trình phát triển đô thị
 
 a) Ủy ban nhân dân cấp tỉnh giao cơ quan chuyên môn thuộc Ủy ban nhân dân cấp tỉnh tổ chức lập, lấy ý kiến, gửi cơ quan quy định tại điểm c khoản này để thẩm định chương trình phát triển đô thị đối với tỉnh, thành phố trực thuộc trung ương, khu vực dự kiến thành lập thành phố trực thuộc trung ương;
@@ -234,10 +224,8 @@ d) Cơ quan tổ chức lập chương trình phát triển đô thị trình �
 
 đ) Ủy ban nhân dân cấp tỉnh, cấp huyện bố trí kinh phí lập, thẩm định chương trình phát triển đô thị từ nguồn ngân sách nhà nước hoặc các nguồn vốn hợp pháp khác.
 
-<a id="dieu-4-khoan-8"></a>
 **8.** Chương trình phát triển đô thị phải được rà soát, điều chỉnh hoặc lập mới trên cơ sở kết quả rà soát, tổng hợp đánh giá việc thực hiện sau từng giai đoạn 05 năm hoặc sau khi cấp có thẩm quyền ban hành mới các mục tiêu phát triển đô thị hoặc phê duyệt các quy hoạch, chiến lược, chương trình, kế hoạch quy định tại điểm a khoản 2 Điều này.
 
-<a id="dieu-4-khoan-9"></a>
 **9.** Bộ trưởng Bộ Xây dựng quy định chi tiết Điều này.”.
 
 <a id="dieu-4-khoan-4"></a>
@@ -259,10 +247,8 @@ b) Không thuộc khu vực có yêu cầu cao quản lý về kiến trúc cả
 
 __“Điều 13. Quản lý khu vực phát triển đô thị__
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Ủy ban nhân dân cấp tỉnh quyết định việc giữ nguyên hoặc tổ chức lại, giải thể Ban Quản lý khu vực phát triển đô thị hoặc giao đơn vị sự nghiệp công lập thuộc thẩm quyền quản lý để chủ trì thực hiện các nhiệm vụ quản lý khu vực phát triển đô thị quy định tại khoản 2 Điều này. Việc tổ chức lại, giải thể Ban Quản lý khu vực phát triển đô thị được thực hiện theo quy định của pháp luật về đơn vị sự nghiệp công lập.
 
-<a id="dieu-4-khoan-2"></a>
 **2.** Nhiệm vụ quản lý khu vực phát triển đô thị:
 
 a) Đề xuất các nội dung cụ thể hóa kế hoạch thực hiện khu vực phát triển đô thị trong hồ sơ đề xuất khu vực phát triển đô thị đã được phê duyệt và tổ chức thực hiện;
@@ -281,7 +267,6 @@ g) Xây dựng hệ thống cơ sở dữ liệu, cung cấp thông tin về khu
 
 h) Thực hiện nhiệm vụ, quyền hạn khác theo quy định của pháp luật.
 
-<a id="dieu-4-khoan-3"></a>
 **3.** Ủy ban nhân dân cấp tỉnh ban hành quy chế phối hợp giữa đơn vị được giao quản lý khu vực phát triển đô thị và các cơ quan chuyên môn trực thuộc.”.
 
 <a id="dieu-4-khoan-7"></a>
@@ -294,30 +279,24 @@ h) Thực hiện nhiệm vụ, quyền hạn khác theo quy định của pháp 
 
 __“Điều 38. Bàn giao quản lý trong khu đô thị__
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Bàn giao quản lý trong khu đô thị là việc bàn giao giữa chủ đầu tư và bên tiếp nhận bàn giao quy định tại khoản 4 Điều này về các nội dung sau:
 
 a) Các công trình, hạng mục công trình trong khu đô thị thuộc thẩm quyền quản lý của bên tiếp nhận bàn giao do chủ đầu tư thực hiện đầu tư xây dựng;
 
 b) Quyền, trách nhiệm, nghĩa vụ về: quản lý hoạt động xây dựng; quản lý trật tự xây dựng trong phạm vi dự án; cung cấp các dịch vụ đô thị.
 
-<a id="dieu-4-khoan-2"></a>
 **2.** Các khu vực trong dự án và toàn khu đô thị sau khi hoàn thành đầu tư xây dựng theo phân kỳ đầu tư phải được quản lý.
 
-<a id="dieu-4-khoan-3"></a>
 **3.** Dự án đầu tư xây dựng khu đô thị hoặc một số công trình trong dự án khi đưa vào khai thác sử dụng hoặc bàn giao quản lý phải bảo đảm tuân thủ quy định tại Điều 124 Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung tại khoản 46 Điều 1 Luật số 62/2020/QH14.
 
-<a id="dieu-4-khoan-4"></a>
 **4.** Ủy ban nhân dân cấp tỉnh là bên tiếp nhận bàn giao đối với các khu đô thị trên địa bàn trừ trường hợp bên tiếp nhận bàn giao được quy định theo pháp luật chuyên ngành hoặc là đơn vị có thẩm quyền quản lý được giao trong văn bản chấp thuận chủ trương đầu tư. Ủy ban nhân dân cấp tỉnh được phân cấp, ủy quyền việc tiếp nhận bàn giao quản lý theo quy định của pháp luật về tổ chức chính quyền địa phương.
 
-<a id="dieu-4-khoan-5"></a>
 **5.** Sơ bộ phương án và phương án bàn giao quản lý trong khu đô thị
 
 a) Sơ bộ phương án bàn giao quản lý trong khu đô thị là một nội dung của đề xuất dự án đầu tư hoặc báo cáo nghiên cứu tiền khả thi đầu tư xây dựng. Sơ bộ phương án bàn giao quản lý trong khu đô thị bao gồm: đề xuất sơ bộ phần hạ tầng đô thị mà nhà đầu tư giữ lại để đầu tư kinh doanh, phần hạ tầng đô thị mà nhà đầu tư có trách nhiệm bàn giao hoặc đề xuất bàn giao cho chính quyền địa phương; đề xuất việc quản lý đối với các nội dung quy định tại điểm b khoản 1 Điều này, các yêu cầu, điều kiện kèm theo (nếu có); đề xuất bên tiếp nhận bàn giao;
 
 b) Phương án bàn giao quản lý trong khu đô thị là một nội dung của báo cáo nghiên cứu khả thi đầu tư xây dựng. Phương án bàn giao quản lý trong khu đô thị bao gồm: đề xuất việc quản lý đối với các nội dung quy định tại khoản 1 Điều này, các yêu cầu, điều kiện kèm theo (nếu có); đề xuất thời điểm bàn giao, bên tiếp nhận bàn giao và ý kiến của bên dự kiến tiếp nhận bàn giao (nếu có); đề xuất các nội dung phối hợp với chính quyền địa phương về đầu tư xây dựng công trình hạ tầng kỹ thuật ngoài hàng rào và công trình hạ tầng kỹ thuật của Nhà nước đi qua khu vực dự án; đề xuất phương án phối hợp quản lý hành chính trước, trong và sau khi bàn giao.
 
-<a id="dieu-4-khoan-6"></a>
 **6.** Thực hiện bàn giao quản lý trong khu đô thị và quản lý, sử dụng tài sản sau bàn giao tiếp nhận
 
 a) Chủ đầu tư có trách nhiệm bàn giao theo phương án bàn giao trong báo cáo nghiên cứu khả thi đầu tư xây dựng đã được cơ quan chuyên môn về xây dựng thẩm định theo quy định của pháp luật về xây dựng; chịu trách nhiệm về chất lượng công trình, tổ chức thực hiện bảo hành, bảo trì theo quy định của pháp luật, quản lý và bảo đảm chất lượng vận hành đối với các công trình chưa bàn giao; cung cấp dịch vụ đô thị cho đến khi hoàn thành bàn giao và đối với phần hạ tầng đô thị chủ đầu tư giữ lại để đầu tư, kinh doanh;
@@ -328,7 +307,6 @@ c) Bên tiếp nhận bàn giao có trách nhiệm: tiếp nhận bàn giao theo
 
 d) Ủy ban nhân dân cấp tỉnh có trách nhiệm chỉ đạo và kiểm tra việc thực hiện các quyền và trách nhiệm của các bên liên quan khi bàn giao quản lý khu đô thị trên địa bàn.
 
-<a id="dieu-4-khoan-7"></a>
 **7.** Đối với công trình, hạng mục công trình trong khu đô thị do Nhà nước đầu tư thì việc quản lý, sử dụng thực hiện theo quy định của pháp luật về quản lý, sử dụng tài sản công.”.
 
 <a id="dieu-4-khoan-9"></a>
@@ -373,7 +351,6 @@ b) Thay thế cụm từ “quy hoạch tổng thể hệ thống đô thị qu�
 
 “1. Nhà đầu tư có đủ điều kiện quy định tại Điều 21 của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung tại khoản 1 Điều 75 của Luật Đầu tư số 61/2020/QH14, quy định tại khoản 2 Điều 119 của Luật Đất đai số 45/2013/QH13, pháp luật về kinh doanh bất động sản và trúng đấu thầu hoặc trúng đấu giá quyền sử dụng đất để thực hiện dự án đầu tư xây dựng nhà ở thương mại hoặc được chấp thuận nhà đầu tư theo quy định tại khoản 3 Điều 29 của Luật Đầu tư số 61/2020/QH14 thì nhà đầu tư đó được xác định là chủ đầu tư dự án đầu tư xây dựng nhà ở thương mại.
 
-<a id="dieu-5-khoan-2"></a>
 **2.** Nhà đầu tư có quyền sử dụng đất theo quy định tại khoản 1 Điều 23 của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung tại Điều 4 của Luật số 03/2022/QH15, khoản 4 Điều 23 của Luật Nhà ở số 65/2014/QH13, có đủ điều kiện theo Điều 21 của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung tại khoản 1 Điều 75 của Luật Đầu tư số 61/2020/QH14, pháp luật kinh doanh bất động sản, pháp luật có liên quan và được chấp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư thì nhà đầu tư đó được xác định là chủ đầu tư dự án đầu tư xây dựng nhà ở thương mại.”.
 
 <a id="dieu-5-khoan-2"></a>
@@ -473,7 +450,6 @@ __“Điều 2. Tiêu chuẩn của giám định viên tư pháp xây dựng, n
 
 Giám định viên tư pháp xây dựng, người giám định tư pháp xây dựng theo vụ việc phải đáp ứng tiêu chuẩn quy định tại khoản 1 Điều 7 và khoản 1, khoản 2 Điều 18 Luật Giám định tư pháp số 13/2012/QH13; trong đó, tiêu chuẩn hoạt động chuyên môn phù hợp được quy định như sau:
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Trường hợp giám định tư pháp về sự tuân thủ các quy định của pháp luật
 
 a) Đối với giám định sự tuân thủ các quy định của pháp luật về quy hoạch xây dựng: phải có chứng chỉ hành nghề thiết kế quy hoạch xây dựng theo quy định của pháp luật về xây dựng hoặc có kinh nghiệm quản lý nhà nước đủ 05 năm trở lên về quy hoạch xây dựng, phù hợp với đối tượng và nội dung giám định;
@@ -482,14 +458,12 @@ b) Đối với giám định sự tuân thủ các quy định của pháp lu�
 
 c) Đối với giám định sự tuân thủ các quy định của pháp luật về nhà ở và kinh doanh bất động sản: phải có kinh nghiệm quản lý nhà nước đủ 05 năm trở lên về nhà ở và thị trường bất động sản, phù hợp với đối tượng và nội dung giám định.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Trường hợp giám định tư pháp về chất lượng xây dựng công trình
 
 a) Đối với giám định chất lượng khảo sát xây dựng hoặc thiết kế xây dựng: phải có chứng chỉ hành nghề khảo sát xây dựng hoặc thiết kế xây dựng theo quy định của pháp luật về xây dựng, phù hợp với đối tượng và nội dung giám định;
 
 b) Đối với giám định chất lượng công trình xây dựng, bộ phận công trình xây dựng; giám định nguyên nhân sự cố công trình xây dựng, nguyên nhân hư hỏng công trình xây dựng: phải đáp ứng điều kiện hành nghề kiểm định xây dựng theo quy định của pháp luật về xây dựng, phù hợp với đối tượng và nội dung giám định.
 
-<a id="dieu-8-khoan-3"></a>
 **3.** Trường hợp giám định chi phí xây dựng công trình, giá trị nhà ở và bất động sản: phải có chứng chỉ hành nghề định giá xây dựng theo quy định của pháp luật về xây dựng hoặc có kinh nghiệm quản lý nhà nước đủ 05 năm trở lên, phù hợp với đối tượng và nội dung giám định.”.
 
 <a id="dieu-8-khoan-2"></a>
@@ -499,14 +473,12 @@ __“Điều 3. Điều kiện của tổ chức giám định tư pháp xây d�
 
 Tổ chức giám định tư pháp xây dựng theo vụ việc phải đáp ứng quy định tại Điều 19 Luật Giám định tư pháp số 13/2012/QH13 đã được sửa đổi, bổ sung tại khoản 28 Điều 1 Luật số 56/2020/QH14; trong đó, điều kiện hoạt động chuyên môn phù hợp được quy định như sau:
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Trường hợp giám định tư pháp về sự tuân thủ các quy định của pháp luật
 
 a) Đối với giám định sự tuân thủ các quy định của pháp luật về quy hoạch xây dựng: phải đáp ứng điều kiện năng lực của tổ chức lập thiết kế quy hoạch xây dựng theo quy định của pháp luật về xây dựng, phù hợp với đối tượng và nội dung giám định; cá nhân chủ trì giám định phải đáp ứng tiêu chuẩn quy định tại điểm a khoản 1 Điều 2 Nghị định này;
 
 b) Đối với giám định sự tuân thủ các quy định của pháp luật về hoạt động đầu tư xây dựng: phải đáp ứng điều kiện năng lực hoạt động xây dựng theo quy định của pháp luật về xây dựng để thực hiện một trong các công việc khảo sát xây dựng, thiết kế xây dựng, quản lý dự án đầu tư xây dựng, giám sát thi công xây dựng công trình, kiểm định xây dựng, quản lý chi phí đầu tư xây dựng, phù hợp với đối tượng và nội dung giám định; cá nhân chủ trì giám định phải đáp ứng tiêu chuẩn quy định tại điểm b khoản 1 Điều 2 Nghị định này.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Trường hợp giám định tư pháp về chất lượng xây dựng công trình
 
 a) Đối với giám định chất lượng khảo sát xây dựng hoặc thiết kế xây dựng: phải đáp ứng điều kiện năng lực của tổ chức khảo sát xây dựng hoặc thiết kế xây dựng theo quy định của pháp luật về xây dựng, phù hợp với đối tượng và nội dung giám định;
@@ -515,7 +487,6 @@ b) Đối với việc giám định về chất lượng công trình xây dự
 
 c) Cá nhân chủ trì thực hiện giám định các nội dung quy định tại điểm a, điểm b khoản này phải đáp ứng tiêu chuẩn tương ứng quy định tại khoản 2 Điều 2 Nghị định này.
 
-<a id="dieu-8-khoan-3"></a>
 **3.** Trường hợp giám định chi phí xây dựng công trình, giá trị nhà ở và bất động sản: phải đáp ứng điều kiện năng lực của tổ chức tư vấn quản lý chi phí đầu tư xây dựng theo quy định của pháp luật về xây dựng, phù hợp với đối tượng và nội dung giám định; cá nhân chủ trì giám định phải đáp ứng tiêu chuẩn quy định tại khoản 3 Điều 2 Nghị định này.”.
 
 <a id="dieu-8-khoan-3"></a>
@@ -523,10 +494,8 @@ c) Cá nhân chủ trì thực hiện giám định các nội dung quy định 
 
 __“Điều 4. Điều kiện năng lực của văn phòng giám định tư pháp xây dựng__
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Được thành lập và cấp giấy đăng ký hoạt động theo quy định tại các Điều 14, 15, 16 và 17 Luật Giám định tư pháp số 13/2012/QH13 đã được sửa đổi, bổ sung tại Luật số 56/2020/QH14 và các quy định của pháp luật có liên quan.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Đáp ứng các yêu cầu về điều kiện tương ứng của tổ chức giám định tư pháp xây dựng theo vụ việc quy định tại Điều 3 Nghị định này và phù hợp với nội dung đăng ký giám định tư pháp xây dựng. Cá nhân chủ trì giám định phải đáp ứng tiêu chuẩn tương ứng nội dung quy định tại Điều 2 Nghị định này.”.
 
 <a id="dieu-8-khoan-4"></a>
@@ -536,36 +505,28 @@ a) Bổ sung Điều 5a như sau:
 
 __“Điều 5a. Phạm vi và lĩnh vực thí nghiệm chuyên ngành xây dựng__
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Thí nghiệm chuyên ngành xây dựng bao gồm các hoạt động đo lường xác định đặc tính về cơ, lý, hóa, hình học của các lĩnh vực thí nghiệm: vật liệu và sản phẩm vật liệu xây dựng; kết cấu và cấu kiện xây dựng; môi trường trong xây dựng; địa kỹ thuật; thí nghiệm hiện trường; thí nghiệm khác.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Thí nghiệm chuyên ngành xây dựng có thể được thực hiện trong phòng thí nghiệm hoặc ngoài hiện trường.”.
 
 b) Bổ sung Điều 5b như sau:
 
 __“Điều 5b. Phòng thí nghiệm chuyên ngành xây dựng và trạm thí nghiệm hiện trường__
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Phòng thí nghiệm chuyên ngành xây dựng là một bộ phận trực thuộc tổ chức hoạt động thí nghiệm chuyên ngành xây dựng, bao gồm: nhân lực (trưởng, phó phòng thí nghiệm, các thí nghiệm viên) và các máy móc, thiết bị, dụng cụ phục vụ cho việc thí nghiệm được bố trí trong một không gian riêng nhằm cung cấp các điều kiện để thực hiện các thí nghiệm chuyên ngành xây dựng. Phòng thí nghiệm chuyên ngành xây dựng được cấp mã số và có địa chỉ cố định ghi trong Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Mã số phòng thí nghiệm chuyên ngành xây dựng dùng để quản lý Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng của tổ chức. Mã số phòng thí nghiệm chuyên ngành xây dựng không thay đổi khi tổ chức đề nghị cấp lại hoặc bổ sung, sửa đổi nội dung Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng đã được cấp, trừ trường hợp đề nghị cấp lại hoặc bổ sung, sửa đổi nội dung Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng đã được Bộ Xây dựng cấp thì thực hiện việc cấp lại mã số phòng thí nghiệm chuyên ngành xây dựng theo quy định tại Nghị định này. Mã số phòng thí nghiệm chuyên ngành xây dựng bao gồm 02 nhóm ký hiệu được nối với nhau bằng dấu chấm (.), quy định như sau:
 
 a) Nhóm thứ nhất: mã định danh phòng thí nghiệm chuyên ngành xây dựng quy định tại Phụ lục V Nghị định này bao gồm tên viết tắt phòng thí nghiệm chuyên ngành xây dựng là LAS-XD và các ký tự thể hiện địa phương cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng.
 
 b) Nhóm thứ hai: số hiệu phòng thí nghiệm chuyên ngành xây dựng gồm 3 chữ số được cấp theo thứ tự số tự nhiên.
 
-<a id="dieu-8-khoan-3"></a>
 **3.** Trạm thí nghiệm hiện trường là một bộ phận trực thuộc phòng thí nghiệm chuyên ngành xây dựng, do tổ chức hoạt động thí nghiệm chuyên ngành xây dựng thành lập để phục vụ hoạt động thí nghiệm cho dự án, công trình xây dựng cụ thể trong khoảng thời gian thi công xây dựng đối với dự án, công trình đó. Trạm thí nghiệm hiện trường được bố trí nhân lực, máy móc, thiết bị, dụng cụ, đáp ứng các yêu cầu về không gian và điều kiện thí nghiệm như phòng thí nghiệm chuyên ngành xây dựng, tương ứng với các phép thử được thực hiện.
 
-<a id="dieu-8-khoan-4"></a>
 **4.** Căn cứ yêu cầu thực tế của từng dự án, công trình xây dựng cụ thể, tổ chức hoạt động thí nghiệm chuyên ngành xây dựng ban hành Quyết định thành lập trạm thí nghiệm hiện trường. Quyết định thành lập trạm thí nghiệm hiện trường phải ghi rõ địa chỉ, kèm theo danh mục phép thử, nhân sự, thiết bị được điều chuyển. Quyết định thành lập trạm thí nghiệm hiện trường được gửi cho chủ đầu tư hoặc cá nhân, tổ chức được chủ đầu tư ủy quyền kiểm tra xác nhận phù hợp với các phép thử thực hiện cho công trình. Quá trình kiểm tra được lập thành biên bản trước khi tiến hành các hoạt động thí nghiệm, trường hợp một trạm thí nghiệm hiện trường phục vụ cho nhiều dự án, công trình cùng thời điểm thì phải được ghi rõ trong Quyết định thành lập trạm thí nghiệm hiện trường hoặc phải ban hành Quyết định bổ sung.
 
-<a id="dieu-8-khoan-5"></a>
 **5.** Trạm thí nghiệm hiện trường được sử dụng mã số LAS-XD của phòng thí nghiệm được ghi trong Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng của tổ chức hoạt động thí nghiệm chuyên ngành xây dựng.
 
-<a id="dieu-8-khoan-6"></a>
 **6.** Các thiết bị thí nghiệm đặt tại trạm thí nghiệm hiện trường phải được kiểm định, hiệu chuẩn lại tại địa điểm đặt trạm thí nghiệm hiện trường theo quy định của pháp luật về đo lường trước khi tiến hành các thí nghiệm.”.
 
 <a id="dieu-8-khoan-5"></a>
@@ -573,7 +534,6 @@ b) Nhóm thứ hai: số hiệu phòng thí nghiệm chuyên ngành xây dựng 
 
 __“Điều 6. Hồ sơ, trình tự, thẩm quyền cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng__
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng được cấp cho tổ chức thuộc một trong các trường hợp sau đây:
 
 a) Cấp mới Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng trong trường hợp: Cấp lần đầu hoặc trường hợp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng hết hạn mà tổ chức hoạt động thí nghiệm chuyên ngành xây dựng có nhu cầu tiếp tục hoạt động;
@@ -584,7 +544,6 @@ c) Bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt đ�
 
 d) Cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng còn thời hạn nhưng bị mất hoặc hư hỏng hoặc bị ghi sai thông tin hoặc tổ chức hoạt động thí nghiệm chuyên ngành xây dựng xin dừng thực hiện một số chỉ tiêu trong Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Hồ sơ đăng ký cấp mới, bổ sung, sửa đổi, cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng, bao gồm:
 
 a) Đơn đăng ký cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng theo Mẫu số 01 của Phụ lục I kèm theo Nghị định này (đối với trường hợp đề nghị cấp mới, cấp lại), hoặc đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng theo Mẫu số 02 của Phụ lục I kèm theo Nghị định này (đối với trường hợp đề nghị cấp bổ sung, sửa đổi);
@@ -595,7 +554,6 @@ c) Các tài liệu chứng minh năng lực hoạt động thí nghiệm đáp 
 
 d) Các hồ sơ liên quan đến nội dung thay đổi trong trường hợp quy định tại điểm c khoản 1 Điều này (nếu có).
 
-<a id="dieu-8-khoan-3"></a>
 **3.** Trình tự cấp mới, bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng đối với các trường hợp quy định tại các điểm a, b khoản 1 Điều này:
 
 a) Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng nộp 01 bộ hồ sơ trực tiếp hoặc thông qua dịch vụ bưu chính đến Bộ phận một cửa của Sở Xây dựng hoặc nộp trực tuyến trên Hệ thống thông tin giải quyết thủ tục hành chính Sở Xây dựng;
@@ -608,7 +566,6 @@ Trường hợp tổ chức đăng ký hoạt động thí nghiệm chuyên ngà
 
 d) Trong thời hạn 05 ngày làm việc, kể từ ngày có biên bản đánh giá thực tế và kết quả khắc phục (nếu có) đạt yêu cầu, Sở Xây dựng có trách nhiệm cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng quy định tại Phụ lục II kèm theo Nghị định này.
 
-<a id="dieu-8-khoan-4"></a>
 **4.** Trình tự bổ sung, sửa đổi, cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng đối với các trường hợp quy định tại các điểm c, d khoản 1 Điều này:
 
 a) Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng nộp 01 bộ hồ sơ trực tiếp hoặc thông qua dịch vụ bưu chính đến Bộ phận một cửa của Sở Xây dựng hoặc nộp trực tuyến trên Hệ thống thông tin giải quyết thủ tục hành chính Sở Xây dựng;
@@ -617,17 +574,14 @@ b) Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được hồ
 
 c) Trong thời hạn 05 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ, Sở Xây dựng có trách nhiệm cấp bổ sung, sửa đổi, cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng.
 
-<a id="dieu-8-khoan-5"></a>
 **5.** Thẩm quyền cấp, đình chỉ hiệu lực, hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng
 
 a) Sở Xây dựng cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng cho tổ chức hoạt động thí nghiệm chuyên ngành xây dựng đăng ký kinh doanh trên địa bàn tỉnh, thành phố trực thuộc trung ương;
 
 b) Cơ quan có thẩm quyền cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng là cơ quan có thẩm quyền đình chỉ hiệu lực, hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng.
 
-<a id="dieu-8-khoan-6"></a>
 **6.** Trường hợp cấp bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng quy định tại các điểm b, c và d khoản 1 Điều này thì ghi thời hạn hiệu lực theo Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng đã được cấp trước đó.
 
-<a id="dieu-8-khoan-7"></a>
 **7.** Chi phí phục vụ hoạt động đánh giá do tổ chức đăng ký hoạt động thí nghiệm chuyên ngành xây dựng bảo đảm theo quy định của pháp luật.”.
 
 <a id="dieu-8-khoan-6"></a>
@@ -635,7 +589,6 @@ b) Cơ quan có thẩm quyền cấp Giấy chứng nhận đủ điều kiện 
 
 __“Điều 7. Đình chỉ hiệu lực, hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng__
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Đình chỉ hiệu lực Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng khi tổ chức hoạt động thí nghiệm chuyên ngành xây dựng có một trong các hành vi sau đây:
 
 a) Thông báo tạm dừng hoạt động thí nghiệm chuyên ngành xây dựng;
@@ -652,7 +605,6 @@ e) Không thực hiện các yêu cầu của các cơ quan quản lý nhà nư�
 
 g) Không thực hiện các quy định khi đặt trạm thí nghiệm hiện trường.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng khi tổ chức hoạt động thí nghiệm chuyên ngành xây dựng có một trong các hành vi sau đây:
 
 a) Bị giải thể, phá sản hoặc vi phạm nghiêm trọng quy định của pháp luật;
@@ -665,10 +617,8 @@ d) Cung cấp các số liệu kết quả thí nghiệm giả; sai lệch so v�
 
 đ) Thay đổi địa điểm đặt phòng thí nghiệm so với địa điểm ghi trong Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng được cấp.
 
-<a id="dieu-8-khoan-3"></a>
 **3.** Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng bị đình chỉ hiệu lực Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng theo quyết định của cơ quan có thẩm quyền chỉ được xem xét ban hành quyết định khôi phục hiệu lực khi đã thực hiện khắc phục đầy đủ các lỗi vi phạm trong thời gian tối đa 03 tháng kể từ ngày có quyết định đình chỉ. Sau thời gian này, tổ chức hoạt động thí nghiệm chuyên ngành xây dựng không thực hiện khắc phục các lỗi vi phạm thì cơ quan có thẩm quyền ban hành quyết định hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng.
 
-<a id="dieu-8-khoan-4"></a>
 **4.** Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng bị hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng theo quy định tại khoản 2 Điều này được đăng ký cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng sau 06 tháng kể từ ngày có quyết định hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng. Trình tự, thủ tục cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng được thực hiện như trường hợp cấp mới Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng quy định tại điểm a khoản 1 Điều 6 Nghị định này.”.
 
 <a id="dieu-8-khoan-7"></a>
@@ -676,7 +626,6 @@ d) Cung cấp các số liệu kết quả thí nghiệm giả; sai lệch so v�
 
 __“Điều 8a. Trách nhiệm của các cơ quan, tổ chức, cá nhân trong hoạt động thí nghiệm chuyên ngành xây dựng__
 
-<a id="dieu-8-khoan-1"></a>
 **1.** Trách nhiệm của các cơ quan quản lý nhà nước:
 
 a) Bộ Xây dựng thống nhất quản lý hoạt động thí nghiệm chuyên ngành xây dựng với mã số LAS-XD và xây dựng cơ sở dữ liệu quản lý hoạt động thí nghiệm chuyên ngành xây dựng; kiểm tra định kỳ hoặc đột xuất tổ chức hoạt động thí nghiệm chuyên ngành xây dựng; kiểm tra định kỳ hoặc đột xuất việc cấp mới, cấp lại, cấp bổ sung, sửa đổi, đình chỉ hiệu lực, hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng của Sở Xây dựng;
@@ -685,7 +634,6 @@ b) Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương có
 
 c) Sở Xây dựng có trách nhiệm cấp Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng theo quy định tại khoản 5 Điều 6 Nghị định này; thực hiện kiểm tra định kỳ hoặc đột xuất hoạt động của phòng thí nghiệm chuyên ngành xây dựng, trạm thí nghiệm hiện trường tại địa phương, tổ chức hoạt động thí nghiệm chuyên ngành xây dựng (nếu có); cập nhật số liệu cấp mới, cấp lại, cấp bổ sung, sửa đổi, đình chỉ hiệu lực, hủy bỏ Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng lên trang thông tin điện tử quản lý hoạt động thí nghiệm chuyên ngành xây dựng của Bộ Xây dựng; định kỳ trước ngày 25 tháng 12 hàng năm, báo cáo việc thực hiện quản lý nhà nước các hoạt động thí nghiệm chuyên ngành xây dựng tại địa phương về Bộ Xây dựng.
 
-<a id="dieu-8-khoan-2"></a>
 **2.** Trách nhiệm của tổ chức hoạt động thí nghiệm chuyên ngành xây dựng
 
 a) Bảo đảm và duy trì các điều kiện về cơ sở vật chất, trang thiết bị, thí nghiệm viên và hệ thống quản lý chất lượng đáp ứng yêu cầu quy định tại Điều 5 và Điều 5b Nghị định này;
@@ -843,7 +791,6 @@ b) Sửa đổi, bổ sung điểm b khoản 4 như sau:
 
 “4. Người đề nghị thẩm định có trách nhiệm chuẩn bị hồ sơ trình thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, trình hồ sơ đến cơ quan chủ trì thẩm định theo quy định tại khoản 3 Điều này để tổ chức thẩm định. Kết quả thực hiện thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng tham khảo theo Mẫu số 02a Phụ lục I Nghị định này. Quyết định phê duyệt dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công thực hiện theo Mẫu số 03a Phụ lục I Nghị định này.
 
-<a id="dieu-12-khoan-5"></a>
 **5.** Theo yêu cầu riêng của từng dự án, chủ đầu tư hoặc cơ quan được giao nhiệm vụ chuẩn bị dự án phải thực hiện các thủ tục, yêu cầu theo quy định của pháp luật có liên quan ở giai đoạn chuẩn bị dự án, trình cơ quan chủ trì thẩm định làm cơ sở xem xét, thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, gồm: ”.
 
 <a id="dieu-12-khoan-5"></a>
@@ -913,7 +860,6 @@ a) Đối với dự án sử dụng vốn đầu tư công, Ban quản lý dự
 
 b) Đối với dự án sử dụng vốn nhà nước ngoài đầu tư công, vốn khác, người đại diện có thẩm quyền của cơ quan, tổ chức, doanh nghiệp thành lập Ban quản lý dự án chuyên ngành, Ban quản lý dự án khu vực theo yêu cầu quản lý và điều kiện cụ thể của dự án.
 
-<a id="dieu-12-khoan-3"></a>
 **3.** Số lượng Ban quản lý dự án chuyên ngành, Ban quản lý dự án khu vực là đơn vị sự nghiệp công lập do người quyết định thành lập xem xét quyết định, cụ thể như sau:
 
 a) Đối với Ban quản lý dự án chuyên ngành, Ban quản lý dự án khu vực thuộc thẩm quyền quản lý của bộ, cơ quan ở trung ương: được thành lập phù hợp với các chuyên ngành thuộc lĩnh vực quản lý hoặc theo yêu cầu về xây dựng cơ sở vật chất, hạ tầng tại các vùng, khu vực để quản lý các dự án đầu tư xây dựng thuộc thẩm quyền quản lý của bộ, cơ quan trung ương;
@@ -969,17 +915,14 @@ b) Đối với khu vực chưa có quy hoạch xây dựng thì quy hoạch có
 
 __“Điều 41a. Thẩm quyền cấp giấy phép xây dựng__
 
-<a id="dieu-12-khoan-1"></a>
 **1.** Thẩm quyền cấp, điều chỉnh, gia hạn, cấp lại và thu hồi giấy phép xây dựng (sau đây gọi tắt là thẩm quyền cấp giấy phép xây dựng) thực hiện theo quy định tại Điều 103 Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung tại khoản 37 Điều 1 Luật số 62/2020/QH14.
 
-<a id="dieu-12-khoan-2"></a>
 **2.** Xác định thẩm quyền cấp giấy phép xây dựng trong một số trường hợp:
 
 a) Đối với dự án có nhiều công trình với loại và cấp công trình khác nhau thì thẩm quyền cấp giấy phép xây dựng được xác định theo công trình có cấp cao nhất của dự án;
 
 b) Khi điều chỉnh thiết kế xây dựng hoặc sửa chữa, cải tạo công trình làm thay đổi cấp của công trình thì thẩm quyền cấp giấy phép xây dựng được xác định theo cấp của công trình sau điều chỉnh thiết kế hoặc công trình sửa chữa, cải tạo.
 
-<a id="dieu-12-khoan-3"></a>
 **3.** Ủy ban nhân dân cấp tỉnh quy định về phân cấp, ủy quyền về thẩm quyền cấp giấy phép xây dựng theo quy định tại khoản 2 Điều 103 Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung tại khoản 37 Điều 1 Luật số 62/2020/QH14.”.
 
 <a id="dieu-12-khoan-15"></a>
@@ -1025,7 +968,6 @@ b) Sửa đổi, bổ sung khoản 4 như sau:
 
 “1. Hạng I: Đã làm giám sát trưởng hoặc chỉ huy trưởng công trường hoặc phụ trách lĩnh vực chuyên môn về giám sát thi công xây dựng của Ban quản lý dự án chuyên ngành, Ban quản lý dự án khu vực hoặc chủ trì thiết kế xây dựng phần việc thuộc nội dung đề nghị cấp chứng chỉ hành nghề của ít nhất 01 công trình từ cấp I trở lên hoặc 02 công trình từ cấp II trở lên thuộc lĩnh vực đề nghị cấp chứng chỉ hành nghề.
 
-<a id="dieu-12-khoan-2"></a>
 **2.** Hạng II: Đã làm giám sát trưởng hoặc chỉ huy trưởng công trường hoặc phụ trách lĩnh vực chuyên môn về giám sát thi công xây dựng của Ban quản lý dự án chuyên ngành, Ban quản lý dự án khu vực hoặc chủ trì thiết kế xây dựng phần việc thuộc nội dung đề nghị cấp chứng chỉ hành nghề của ít nhất 01 công trình từ cấp II trở lên hoặc 02 công trình từ cấp III trở lên thuộc lĩnh vực đề nghị cấp chứng chỉ hành nghề.”.
 
 <a id="dieu-12-khoan-22"></a>
@@ -1140,7 +1082,6 @@ b) Sửa đổi, bổ sung khoản 2, khoản 3 như sau:
 
 Hồ sơ đề nghị cấp lại chứng chỉ năng lực bao gồm đơn đề nghị cấp chứng chỉ năng lực theo Mẫu số 04 Phụ lục IV Nghị định này và bản gốc chứng chỉ năng lực đã được cấp trong trường hợp chứng chỉ năng lực ghi sai thông tin. Trường hợp bị hư hỏng, mất chứng chỉ năng lực thì phải có cam kết của tổ chức đề nghị cấp lại.
 
-<a id="dieu-12-khoan-3"></a>
 **3.** Hồ sơ đề nghị điều chỉnh, bổ sung nội dung chứng chỉ năng lực bao gồm đơn đề nghị cấp chứng chỉ năng lực theo Mẫu số 04 Phụ lục IV Nghị định này và các tài liệu liên quan đến nội dung đề nghị điều chỉnh, bổ sung theo quy định tại khoản 1 Điều này.”.
 
 <a id="dieu-12-khoan-30"></a>
@@ -1182,17 +1123,14 @@ Sở Xây dựng cấp giấy phép hoạt động xây dựng (bao gồm cả g
 
 __“Điều 104a. Điều chỉnh giấy phép hoạt động xây dựng__
 
-<a id="dieu-12-khoan-1"></a>
 **1.** Sau khi được cấp giấy phép hoạt động xây dựng, nếu có những thay đổi về tên, địa chỉ của nhà thầu, thay đổi về thành viên trong liên danh nhà thầu hoặc nhà thầu phụ hoặc các nội dung khác đã ghi trong giấy phép hoạt động xây dựng được cấp, nhà thầu nước ngoài phải nộp trực tiếp hoặc gửi qua đường bưu điện 01 bộ hồ sơ đến cơ quan cấp giấy phép hoạt động xây dựng để được xem xét điều chỉnh giấy phép hoạt động xây dựng đã cấp. Giấy phép điều chỉnh hoạt động xây dựng được quy định theo Mẫu số 7 Phụ lục III Nghị định này.
 
-<a id="dieu-12-khoan-2"></a>
 **2.** Hồ sơ đề nghị điều chỉnh giấy phép hoạt động xây dựng gồm:
 
 a) Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng được quy định theo Mẫu số 8 Phụ lục III Nghị định này;
 
 b) Các tài liệu chứng minh cho những nội dung đề nghị điều chỉnh. Các tài liệu phải được dịch ra tiếng Việt và được chứng thực theo quy định của pháp luật Việt Nam.
 
-<a id="dieu-12-khoan-3"></a>
 **3.** Thời gian điều chỉnh giấy phép hoạt động xây dựng được thực hiện trong thời hạn 20 ngày, kể từ ngày nhận đủ hồ sơ hợp lệ.”.
 
 <a id="dieu-12-khoan-35"></a>
@@ -1462,3 +1400,22 @@ k) Đối với công trình xây dựng thuộc dự án đầu tư xây dựng
 
 <a id="dieu-17-khoan-2"></a>
 **2.** Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
+
+- 📄 **[Phụ lục I - Mẫu số 01: Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng](./templates/phu_luc_i/mau_01_don_dang_ky_cap_cap_lai_giay_chung_nhan_du.md)**
+- 📄 **[Phụ lục I - Mẫu số 02: Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng](./templates/phu_luc_i/mau_02_don_dang_ky_bo_sung_sua_doi_giay_chung.md)**
+- 📄 **[Phụ lục II: GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG](./templates/phu_luc_ii_giay_chung_nhan_du_dieu_kien_hoat_dong_thi.md)**
+- 📊 **[Phụ lục III: NỘI DUNG ĐÁNH GIÁ PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG](./annexes/phu_luc_iii_noi_dung_danh_gia_phong_thi_nghiem_chuyen.md)**
+- 📊 **[Phụ lục IV: MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ](./annexes/phu_luc_iv_ma_dinh_danh_phong_thi_nghiem_chuyen_nganh.md)**
+- 📄 **[Phụ lục V: THÔNG BÁO](./templates/phu_luc_v_thong_bao.md)**
+- 📄 **[Phụ lục VI - Mẫu số 02: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng](./templates/phu_luc_vi/mau_02_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
+- 📄 **[Phụ lục VI - Mẫu số 02a: Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng](./templates/phu_luc_vi/mau_02a_thong_bao_ket_qua_tham_dinh_bao_cao_kinh.md)**
+- 📄 **[Phụ lục VI - Mẫu số 03: Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng](./templates/phu_luc_vi/mau_03_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md)**
+- 📄 **[Phụ lục VI - Mẫu số 03a: Quyết định phê duyệt dự án đối với dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng](./templates/phu_luc_vi/mau_03a_quyet_dinh_phe_duyet_du_an_doi_voi_du_an.md)**
+- 📄 **[Phụ lục VII: 1. Sửa đổi, bổ sung mục 1 phần Điều chỉnh/Gia hạn giấy phép tại trang 2 các Mẫu số 03, 04, 05, 06, 07, 08, 09, 10, 11 và 12 Phụ lục II kèm theo Nghị định số 15/](./templates/phu_luc_vii_1_sua_doi_bo_sung_muc_1_phan_dieu_chinh.md)**

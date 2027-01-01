@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_02_2020_bca",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_kich_thuoc_toi_thieu_cua_thiet_bi_phu_kien_tr",
+      "code": "PHỤ LỤC A",
+      "title": "Kích thước tối thiểu của thiết bị, phụ kiện trạm bơm nước chữa cháy",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_kich_thuoc_toi_thieu_cua_thiet_bi_phu_kien_tr.md",
+      "sha256": "b168bd0a2fef949eabd291d990fd785c6b553b4e985865dd375d71953877702d",
+      "clauses_count": 1,
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_cong_tac_kiem_tra_va_bao_duong_may_bom_nuoc_c",
+      "code": "PHỤ LỤC B",
+      "title": "Công tác kiểm tra và bảo dưỡng máy bơm nước chữa cháy",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_cong_tac_kiem_tra_va_bao_duong_may_bom_nuoc_c.md",
+      "sha256": "d01b9b4e473ad9db7905fa13451cbd8c352f9d717df81e48056ed9a9bfd6db3a",
+      "clauses_count": 7,
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
+      "referenced_by_clauses": []
+    }
+  ]
+}

@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_e_1",
+  "table_number": "e_1",
+  "part_id": null,
   "title": "Bảng E.1 - Khoảng cách phòng cháy chống cháy giữa các nhà ở, nhà và công trình công cộng và khoảng cách từ các nhà ở, nhà và công trình công cộng đến nhà và công trình sản xuất, nhà kho",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 6,
   "headers": [
     "Bậc chịu lửa của nhà thứ nhất",
     "Cấp nguy hiểm cháy kết cấu của nhà thứ nhất",
@@ -11,12 +19,12 @@
   ],
   "rows": [
     {
-      "Bậc chịu lửa của nhà thứ nhất": "1. Nhà ở và nhà công cộng",
-      "Cấp nguy hiểm cháy kết cấu của nhà thứ nhất": "1. Nhà ở và nhà công cộng",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - I, II, III S0": "1. Nhà ở và nhà công cộng",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - II, III  S1": "1. Nhà ở và nhà công cộng",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV S0, S1": "1. Nhà ở và nhà công cộng",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV, V  S2, S3": "1. Nhà ở và nhà công cộng"
+      "Bậc chịu lửa của nhà thứ nhất": "**1. Nhà ở và nhà công cộng**",
+      "Cấp nguy hiểm cháy kết cấu của nhà thứ nhất": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - I, II, III S0": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - II, III  S1": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV S0, S1": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV, V  S2, S3": ""
     },
     {
       "Bậc chịu lửa của nhà thứ nhất": "I, II, III",
@@ -51,12 +59,12 @@
       "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV, V  S2, S3": "15"
     },
     {
-      "Bậc chịu lửa của nhà thứ nhất": "2. Nhà sản xuất và nhà kho",
-      "Cấp nguy hiểm cháy kết cấu của nhà thứ nhất": "2. Nhà sản xuất và nhà kho",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - I, II, III S0": "2. Nhà sản xuất và nhà kho",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - II, III  S1": "2. Nhà sản xuất và nhà kho",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV S0, S1": "2. Nhà sản xuất và nhà kho",
-      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV, V  S2, S3": "2. Nhà sản xuất và nhà kho"
+      "Bậc chịu lửa của nhà thứ nhất": "**2. Nhà sản xuất và nhà kho**",
+      "Cấp nguy hiểm cháy kết cấu của nhà thứ nhất": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - I, II, III S0": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - II, III  S1": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV S0, S1": "",
+      "Khoảng cách phòng cháy chống cháy tối thiểu, m, đến nhà ở và nhà công cộng thứ hai với bậc chịu lửa và cấp nguy hiểm cháy kết cấu - IV, V  S2, S3": ""
     },
     {
       "Bậc chịu lửa của nhà thứ nhất": "I, II, III",

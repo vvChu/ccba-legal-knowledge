@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_19",
+  "table_number": "19",
+  "part_id": null,
+  "title": "Bảng 19 (PHỤ LỤC III)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
+  "headers": [
+    "Cột 1",
+    "Cột 2"
+  ],
+  "rows": [
+    {
+      "Cột 1": "ĐƠN VỊ KHẢO SÁT",
+      "Cột 2": "ĐẠI DIỆN CƠ QUAN ĐƯỢC PHÂN CÔNG THỰC HIỆN NHIỆM VỤ XÂY DỰNG"
+    }
+  ],
+  "footnotes": []
+}

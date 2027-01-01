@@ -21,13 +21,22 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 2,
+      "footnotes_count": 8,
+      "footnotes": [
+        "CHÚ THÍCH: 1. Đối với các nhà ở, nước sinh hoạt dùng hàng ngày lấy ở vòi công cộng của đường phố, tiểu khu, thì tiêu chuẩn dùng nước trung bình mỗi người lấy từ 40đến 60 l/ngày.",
+        "2. Tiêu chuẩn dùng nước cho một giường bệnh trong bệnh viện, nhà an dưỡng, nhà nghỉ và cho một chỗ trong trường nội trú đã tính đến lượng nước dùng trong nhà ăn, nhà giặt.",
+        "3. Tiêu chuẩn dùng nước của một cán bộ làm việc ở trụ sở, cơ quan hành chính gồm cả lượng nước cho khách. Nước dùng cho nhà ăn cần tính bổ sung.",
+        "4. Tiêu chuẩn dùng nước của các thiết bị máy móc đặt bên trong các nhà giặt bằng máy, các công ty ăn uống, cửa hàng ăn uống và các nhà khác thì quy định theo đồ án thiết kế kĩ thuật",
+        "5. Nước làm nguội máy của các thiết bị lạnh và điều hòa không khí nêu trong tiêu chuẩn dùng nước trên và cần tính nêng.",
+        "6. Khi lấy nước nóng trực tiếp từ mạng lưới cấp nhiệt cũng như từ trạm nồi hơi khu vực, thì khi tính toán đường ống, lưu lượng nước lạnh phải tính với hệ số 0,7.",
+        "7. Tiêu chuẩn nước tưới đường nêu trong bảng 1 đượctính cho 1 lần tưới trong ngày phụ thuộc vào điều kiện khí hậu.",
+        "8. Lưu lượng nước cho thiết bị công nghệ của các cơ sở điều trị không được nêu trong bảng 1 thì lấy theo quy định của thiết kế công nghệ."
+      ],
+      "pdf_page_start": 3,
       "pdf_page_end": 4,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "muc-3-1"
+        "muc-3-1",
+        "muc-3-2"
       ]
     },
     {
@@ -48,13 +57,15 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trường hợp không có vòi nước, phụ tùng và ống thép tráng kẽm có đường kính D = 10mm thì cho phép sử dụng ống có đường kính D = 15 mm."
+      ],
       "pdf_page_start": 4,
       "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-02",
-        "muc-3-5"
+        "muc-3-5",
+        "muc-6-7"
       ]
     },
     {
@@ -74,12 +85,15 @@
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: Khi tính toán sử dụng các thiết bị chữa cháy cần áp dụng :",
+        "1. Nếu ống vòi rồng bằng vải bạt đường kính từ 66mm dài 125m và đường kính đầu phun của lăng là 19mm thì lưu lượng nước là 5 l/s.",
+        "2. ở những khu dân dụng hay ở các ga xe lửa phụ, trong trường hợp đặc biệt thì ở vị trí bất lợi nhất áp lực nước tự do có thể hạ thấp xuống 7m."
+      ],
       "pdf_page_start": 5,
       "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-3-7"
       ]
     },
@@ -99,12 +113,15 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Khi tính toán áp lực nước ở đầu lăng phun nước, phải tính đến tổn thất áp lực trong ống vòi rồng bằng vải bạt dài 10 hay 20 m, đường kính miệng lăng phun nước là 13 ; 16 ; 19 ; 22 mm.",
+        "CHÚ THÍCH 2: Đối với lưu lượng 2,5 l/s, ống vòi rồng dẫn nước phải có đường kính 50 mm và đường kính đầu phun của lăng ít nhất 13mm. Đối với lưu lượng 5 l/s phải dùng ống vòi rồng có đường kính 65mm và đường kính đầu phun của lăng ít nhất 16mm.",
+        "CHÚ THÍCH 3: Đối với các ngôi nhà mà áp lực nước bên ngoài thường xuyên không đủ để cung cấp nước cho các họng chữa cháy trong nhà thì cần phải đặt máy bơm để tăng áp và có bộ phận điều khiển máy từ xa, bố trí ở ngay cạnh họng chữa cháy."
+      ],
       "pdf_page_start": 6,
-      "pdf_page_end": 7,
+      "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-3-10"
       ]
     },
@@ -129,10 +146,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 7,
-      "pdf_page_end": 9,
+      "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-05",
-        "muc-4-11"
+        "muc-4-11",
+        "muc-4-12"
       ]
     },
     {
@@ -143,7 +160,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 6",
       "title_source": "caption",
-      "rows_count": 2,
+      "rows_count": 12,
       "columns_count": 5,
       "headers": [
         "Kiểu đồng hồ đo nước",
@@ -154,12 +171,13 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với nước có nhiệt độ lớn hơn 30oC thì dùng loại đồng hồ đặc biệt"
+      ],
       "pdf_page_start": 9,
       "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-5-2"
       ]
     },
@@ -187,13 +205,14 @@
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Tổn thất áp lực khi lưu lượng nước sinh hoạt, sản xuất qua đồng hồ kiểu cánh quạt không được vượt quá 2,5m, qua đồng hồ kiểu tuốc bin không quá 1m và khi có cháy tương ứng là 5m và 2,5m."
+      ],
       "pdf_page_start": 10,
-      "pdf_page_end": 11,
+      "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-07",
-        "formula-1"
+        "muc-5-3"
       ]
     },
     {
@@ -221,7 +240,6 @@
       "pdf_page_start": 11,
       "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-08",
         "muc-6-6"
       ]
     },
@@ -253,7 +271,6 @@
       "pdf_page_start": 11,
       "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-09",
         "muc-6-7"
       ]
     },
@@ -277,12 +294,13 @@
       ],
       "csv_path": "tables/csv/bang_10.csv",
       "json_path": "tables/json/bang_10.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trong nhà ở có cấp nước nóng tập trung lưu lượng tính toán (l/s) của nước trong mạng lưới cấp nước nóng và lạnh xác định theo công thức (2) nhân với hệ số 0,7."
+      ],
       "pdf_page_start": 11,
       "pdf_page_end": 11,
       "referenced_by_clauses": [
-        "bang-bang-10",
         "muc-6-7"
       ]
     },
@@ -307,12 +325,13 @@
       ],
       "csv_path": "tables/csv/bang_11.csv",
       "json_path": "tables/json/bang_11.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: 1. Lưu lượng nước tính toán trong một giây dùng cho nhu cầu sinh hoạt trong các loại nhà"
+      ],
       "pdf_page_start": 11,
-      "pdf_page_end": 12,
+      "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-11",
         "muc-6-9"
       ]
     },
@@ -324,7 +343,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 12",
       "title_source": "caption",
-      "rows_count": 1,
+      "rows_count": 7,
       "columns_count": 10,
       "headers": [
         "Loại dụng cụ vệ sinh",
@@ -340,14 +359,18 @@
       ],
       "csv_path": "tables/csv/bang_12.csv",
       "json_path": "tables/json/bang_12.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: 1. Khi xác định lưu lượng nước tính toán trong 1 giây không tính lưu lượng nước ở vòi tưới, vòi phun nước uống biđê",
+        "2. Hệ số hoạt động đồng thời của các chậu rửa và các dụng cụ khác không có trong bảng lấy theo số liệu ở phần công nghệ của thiết kế.",
+        "**3.** MỘT BÌNH XẢ DÙNG ĐỀ RỬA TỰ ĐỘNG CHO 3 ĐẾN 4 CHẬU TIỂU"
+      ],
       "pdf_page_start": 12,
-      "pdf_page_end": 12,
+      "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-12",
         "muc-6-10",
-        "muc-6-11"
+        "muc-6-11",
+        "muc-6-13"
       ]
     },
     {
@@ -370,12 +393,12 @@
       "json_path": "tables/json/bang_13.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 12,
+      "pdf_page_start": 13,
       "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-13",
         "muc-6-10",
-        "muc-6-12"
+        "muc-6-12",
+        "muc-6-14"
       ]
     },
     {
@@ -401,7 +424,6 @@
       "pdf_page_start": 13,
       "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-14",
         "muc-6-15"
       ]
     },
@@ -434,9 +456,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 13,
-      "pdf_page_end": 14,
+      "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-15",
         "muc-6-15"
       ]
     },
@@ -467,13 +488,15 @@
       ],
       "csv_path": "tables/csv/bang_16.csv",
       "json_path": "tables/json/bang_16.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: áp lực vòi chữa cháy được tính với sức cản trong ống vòi rồng bằng vải bạt."
+      ],
       "pdf_page_start": 14,
-      "pdf_page_end": 18,
+      "pdf_page_end": 15,
       "referenced_by_clauses": [
-        "bang-bang-16",
-        "muc-6-18"
+        "muc-6-18",
+        "muc-6-19"
       ]
     },
     {
@@ -498,9 +521,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 18,
-      "pdf_page_end": 23,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-17",
         "muc-8-10"
       ]
     },
@@ -523,9 +545,11 @@
       "json_path": "tables/json/bang_phu_luc_1.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 19,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "phu-luc-1"
+      ]
     },
     {
       "table_id": "bang_phu_luc_2",
@@ -551,9 +575,11 @@
       "json_path": "tables/json/bang_phu_luc_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 20,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "phu-luc-2"
+      ]
     },
     {
       "table_id": "bang_phu_luc_3",
@@ -578,9 +604,11 @@
       "json_path": "tables/json/bang_phu_luc_3.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "phu-luc-3"
+      ]
     },
     {
       "table_id": "bang_phu_luc_3_2",
@@ -590,7 +618,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng Phụ lục 3 (Phần 2)",
       "title_source": "caption",
-      "rows_count": 1,
+      "rows_count": 11,
       "columns_count": 7,
       "headers": [
         "1",
@@ -605,9 +633,11 @@
       "json_path": "tables/json/bang_phu_luc_3_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "phu-luc-3"
+      ]
     }
   ]
 }

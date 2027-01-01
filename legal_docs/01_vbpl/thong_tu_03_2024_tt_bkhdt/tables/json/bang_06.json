@@ -1,12 +1,31 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
-  "title": "Bảng 06",
-  "rows_count": 1,
+  "table_number": "06",
+  "part_id": null,
+  "title": "Bảng 06 — [ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thô",
+  "title_source": "banner_row",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 3,
   "columns_count": 2,
   "headers": [
-    "Người được ủy quyền [Ghi tên, chức danh, ký tên và đóng dấu (nếu có)(2)]",
-    "Người ủy quyền [Ghi tên người đại diện theo pháp luật của nhà đầu tư, chức danh, ký tên và đóng dấu (nếu có)(3)]"
+    "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:",
+    "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________"
   ],
-  "records": [],
+  "rows": [
+    {
+      "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:": "[ghi ngày bắt đầu phát hành hồ sơ mời thầu cho nhà đầu tư]",
+      "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________": "[ghi ngày bắt đầu phát hành hồ sơ mời thầu cho nhà đầu tư]"
+    },
+    {
+      "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:": "Ban hành kèm theo Quyết định:",
+      "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________": "______________________________"
+    },
+    {
+      "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — Phát hành ngày:": "[ghi số và ngày quyết định phê duyệt hồ sơ mời thầu]",
+      "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt thông tin dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư] — ______________________________": "[ghi số và ngày quyết định phê duyệt hồ sơ mời thầu]"
+    }
+  ],
   "footnotes": []
 }

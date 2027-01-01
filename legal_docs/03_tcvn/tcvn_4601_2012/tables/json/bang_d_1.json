@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_d_1",
   "table_number": "D.1",
-  "table_title": "Bảng D.1 - Các thông số về chỉ tiêu nhiệt độ, độ ẩm trong phòng và tiếng ồn cho phép",
+  "part_id": null,
+  "title": "Bảng D.1 - Các thông số về chỉ tiêu nhiệt độ, độ ẩm trong phòng và tiếng ồn cho phép",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 6,
+  "columns_count": 6,
   "headers": [
     "Tên phòng",
     "Mùa hè — Nhiệt độ $^{o}$C",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Tên phòng": "1. Phòng làm việc thông thường",
       "Mùa hè — Nhiệt độ $^{o}$C": "Từ 26 đến 28",
       "Mùa hè — Độ ẩm tương đối %": "< 60",
@@ -22,7 +27,6 @@
       "Tiêu chuẩn tiếng ồn cấp âm (A) dB": "Từ 40 đến 55"
     },
     {
-      "_row_id": 2,
       "Tên phòng": "2. Phòng làm việc cao cấp",
       "Mùa hè — Nhiệt độ $^{o}$C": "Từ 24 đến 27",
       "Mùa hè — Độ ẩm tương đối %": "< 60",
@@ -31,7 +35,6 @@
       "Tiêu chuẩn tiếng ồn cấp âm (A) dB": "Từ 30 đến 40"
     },
     {
-      "_row_id": 3,
       "Tên phòng": "3. Phòng khách, phòng họp",
       "Mùa hè — Nhiệt độ $^{o}$C": "Từ 25 đến 27",
       "Mùa hè — Độ ẩm tương đối %": "< 65",
@@ -40,7 +43,6 @@
       "Tiêu chuẩn tiếng ồn cấp âm (A) dB": "Từ 40 đến 50"
     },
     {
-      "_row_id": 4,
       "Tên phòng": "4. Phòng tổng đài điện thoại",
       "Mùa hè — Nhiệt độ $^{o}$C": "Từ 25 đến 27",
       "Mùa hè — Độ ẩm tương đối %": "< 65",
@@ -49,7 +51,6 @@
       "Tiêu chuẩn tiếng ồn cấp âm (A) dB": "Từ 55 đến 60"
     },
     {
-      "_row_id": 5,
       "Tên phòng": "5. Phòng máy tính",
       "Mùa hè — Nhiệt độ $^{o}$C": "Từ 24 đến 28",
       "Mùa hè — Độ ẩm tương đối %": "≤ 60",
@@ -58,7 +59,6 @@
       "Tiêu chuẩn tiếng ồn cấp âm (A) dB": "Từ 55 đến 65"
     },
     {
-      "_row_id": 6,
       "Tên phòng": "6. Phòng in ấn",
       "Mùa hè — Nhiệt độ $^{o}$C": "Từ 24 đến 28",
       "Mùa hè — Độ ẩm tương đối %": "≤ 55",

@@ -12,8 +12,8 @@
 
 - [Toàn văn Quy phạm](./tcvn_9377_1_2012.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `81` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `81` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `77` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `77` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `4` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -26,16 +26,16 @@
 - [4.1  Yêu cầu kỹ thuật](./tcvn_9377_1_2012.md#muc-4-1) `[L144–L145]`
 - [4.1.1  Vật liệu](./tcvn_9377_1_2012.md#muc-4-1-1) `[L148–L149]`
 - [4.1.1.1  Gạch lát, tấm lát phải đạt yêu cầu kỹ thuật về chất lượng, chủng loại, kích thước, màu sắc.](./tcvn_9377_1_2012.md#muc-4-1-1-1) `[L152–L153]`
-- [4.1.1.2  Vật liệu gắn kết phải đảm bảo chất lượng, nếu thiết kế không quy định thì thực hiện theo yêu cầu](./tcvn_9377_1_2012.md#muc-4-1-1-2) `[L156–L157]`
+- [4.1.1.2  Vật liệu gắn kết phải đảm bảo chất lượng, nếu thiết kế không quy định thì thực hiện theo yêu cầu…](./tcvn_9377_1_2012.md#muc-4-1-1-2) `[L156–L157]`
 - [4.1.2  Lớp nền](./tcvn_9377_1_2012.md#muc-4-1-2) `[L160–L161]`
-- [4.1.2.1  Mặt lớp nền phải đảm bảo phẳng, chắc chắn, ổn định, có độ bám dính với vật liệu gắn kết và được ](./tcvn_9377_1_2012.md#muc-4-1-2-1) `[L164–L165]`
+- [4.1.2.1  Mặt lớp nền phải đảm bảo phẳng, chắc chắn, ổn định, có độ bám dính với vật liệu gắn kết và được…](./tcvn_9377_1_2012.md#muc-4-1-2-1) `[L164–L165]`
 - [4.1.2.2  Cao độ lớp nền phù hợp với vật liệu lát phủ bên trên. Độ dốc của lớp nền theo yêu cầu kỹ thuật.](./tcvn_9377_1_2012.md#muc-4-1-2-2) `[L168–L169]`
-- [4.1.2.3  Với vật liệu gắn kết là keo, nhựa hoặc tấm lát đặt trực tiếp lên lớp nền thì mặt lớp nền phải đả](./tcvn_9377_1_2012.md#muc-4-1-2-3) `[L172–L173]`
-- [4.1.2.4  Trước khi lát phải kiểm tra và nghiệm thu lớp nền và các bộ phận bị che khuất (chi tiết chôn sẵn](./tcvn_9377_1_2012.md#muc-4-1-2-4) `[L176–L177]`
+- [4.1.2.3  Với vật liệu gắn kết là keo, nhựa hoặc tấm lát đặt trực tiếp lên lớp nền thì mặt lớp nền phải đả…](./tcvn_9377_1_2012.md#muc-4-1-2-3) `[L172–L173]`
+- [4.1.2.4  Trước khi lát phải kiểm tra và nghiệm thu lớp nền và các bộ phận bị che khuất (chi tiết chôn sẵn…](./tcvn_9377_1_2012.md#muc-4-1-2-4) `[L176–L177]`
 - [4.1.3  Chất lượng lớp lát](./tcvn_9377_1_2012.md#muc-4-1-3) `[L180–L181]`
-- [4.1.3.1  Mặt lát phải đảm bảo các yêu cầu về độ cao, độ phẳng, độ dốc, độ dính kết với lớp nền, chiều dày](./tcvn_9377_1_2012.md#muc-4-1-3-1) `[L184–L185]`
-- [4.1.3.2  Nếu mặt lát là các viên đá thiên nhiên, nên chọn đá để các viên kề nhau có màu sắc và đường vân ](./tcvn_9377_1_2012.md#muc-4-1-3-2) `[L188–L189]`
-- *(… và 65 điều/mục khác trong `clauses.json`)*
+- [4.1.3.1  Mặt lát phải đảm bảo các yêu cầu về độ cao, độ phẳng, độ dốc, độ dính kết với lớp nền, chiều dày…](./tcvn_9377_1_2012.md#muc-4-1-3-1) `[L184–L185]`
+- [4.1.3.2  Nếu mặt lát là các viên đá thiên nhiên, nên chọn đá để các viên kề nhau có màu sắc và đường vân…](./tcvn_9377_1_2012.md#muc-4-1-3-2) `[L188–L189]`
+- *(… và 61 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 

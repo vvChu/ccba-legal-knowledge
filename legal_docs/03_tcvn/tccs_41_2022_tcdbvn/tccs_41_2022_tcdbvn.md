@@ -6,7 +6,7 @@ description: Tiêu chuẩn khảo sát, thiết kế nền đường ô tô trê
 tags:
 - tcvn
 - tieu_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2022-10-01'
 resource: legal_docs/03_tcvn/tccs_41_2022_tcdbvn/tccs_41_2022_tcdbvn.md
 id: tccs_41_2022_tcdbvn
 doc_id: tccs_41_2022_tcdbvn
@@ -791,7 +791,7 @@ n là số xe tối đa có thể xếp được trên phạm vi bề rộng n�
 
 Hình 2);
 
-y_ là trọng lượng thé tích của đất đắp nền đường (kN/m$);
+y_ là trọng lượng thể tích của đất đắp nền đường (kN/m³);
 
 &#124; là phạm vi phân bố tải trong xe theo hướng dọc (m).
 
@@ -2997,7 +2997,7 @@ Lấy lốc hai về đối với mỗi biểu thức của (D.3) sẽ tính ng�
 
 và S.., t„ theo Sa và S.. rồi thay vào (D.1) sẽ tìm được:
 
-s.- S2*81-Ss__ Ss (Sz —S¡)~ $2 (Sạ—2) (D4)
+s.- S2*81-Ss__ Ss (Sz —S¡)~ S2 (Sạ—2) (D4)
 
 7 28,-S2-Ss (Sa- S¡)- (Sa— Sa)
 
@@ -3196,5 +3196,4 @@ Toàn bộ 1 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
-- **Tra cứu 0 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

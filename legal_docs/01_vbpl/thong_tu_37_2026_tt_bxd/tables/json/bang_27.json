@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_27",
+  "table_number": "27",
+  "part_id": null,
+  "title": "Bảng 27 (PHỤ LỤC V)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 5,
+  "headers": [
+    "Cột 1",
+    "Cột 2",
+    "Cột 3",
+    "Cột 4",
+    "Cột 5"
+  ],
+  "rows": [
+    {
+      "Cột 1": "Giá trị chỉ số giá kỳ công bố theo năm gốc cũ",
+      "Cột 2": "=",
+      "Cột 3": "Giá trị chỉ số giá xây dựng kỳ công bố theo năm gốc mới",
+      "Cột 4": "x",
+      "Cột 5": "Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc cũ — Giá trị chỉ số giá của năm công bố đầu tiên khi thay đổi thời điểm gốc theo giá năm gốc mới”"
+    }
+  ],
+  "footnotes": []
+}

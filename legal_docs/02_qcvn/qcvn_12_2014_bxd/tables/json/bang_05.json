@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "5",
-  "table_title": "Bảng 5 - Mã IP thấp nhất cho phép của thiết bị điện",
+  "part_id": null,
+  "title": "Bảng 5 - Mã IP thấp nhất cho phép của thiết bị điện",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 5,
   "headers": [
     "Vùng",
     "Ngoài trời có phun nước khi làm vệ sinh",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Vùng": "0",
       "Ngoài trời có phun nước khi làm vệ sinh": "IPX5 và IPX8",
       "Ngoài trời không phun nước": "IPX8",
@@ -20,7 +25,6 @@
       "Trong nhà, không phun nước": "IPX8"
     },
     {
-      "_row_id": 2,
       "Vùng": "1",
       "Ngoài trời có phun nước khi làm vệ sinh": "IPX5",
       "Ngoài trời không phun nước": "IPX4",
@@ -28,7 +32,6 @@
       "Trong nhà, không phun nước": "IPX4"
     },
     {
-      "_row_id": 3,
       "Vùng": "2",
       "Ngoài trời có phun nước khi làm vệ sinh": "IPX5",
       "Ngoài trời không phun nước": "IPX4",

@@ -1,35 +1,42 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
   "table_number": "06",
+  "part_id": null,
   "title": "Bảng 06 (Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 6,
   "columns_count": 2,
   "headers": [
-    "90a",
-    "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
+    "Mã / STT",
+    "Nội dung"
   ],
-  "records": [
+  "rows": [
     {
-      "90a": "90b",
-      "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác": "Kinh doanh tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
+      "Mã / STT": "90a",
+      "Nội dung": "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
     },
     {
-      "90a": "90c",
-      "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác": "Nghiên cứu chế tạo, thử nghiệm, sửa chữa, bảo dưỡng tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
+      "Mã / STT": "90b",
+      "Nội dung": "Kinh doanh tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
     },
     {
-      "90a": "230",
-      "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác": "Kinh doanh sản phẩm, dịch vụ trung gian dữ liệu"
+      "Mã / STT": "90c",
+      "Nội dung": "Nghiên cứu chế tạo, thử nghiệm, sửa chữa, bảo dưỡng tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác"
     },
     {
-      "90a": "231",
-      "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác": "Kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu"
+      "Mã / STT": "230",
+      "Nội dung": "Kinh doanh sản phẩm, dịch vụ trung gian dữ liệu"
     },
     {
-      "90a": "232",
-      "Nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập tàu bay không người lái, phương tiện bay khác, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị của tàu bay không người lái, phương tiện bay khác": "Kinh doanh dịch vụ sàn dữ liệu"
+      "Mã / STT": "231",
+      "Nội dung": "Kinh doanh sản phẩm, dịch vụ phân tích, tổng hợp dữ liệu"
+    },
+    {
+      "Mã / STT": "232",
+      "Nội dung": "Kinh doanh dịch vụ sàn dữ liệu"
     }
   ],
   "footnotes": []

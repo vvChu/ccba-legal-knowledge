@@ -1,26 +1,31 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_14",
   "table_number": "F.14",
-  "table_title": "Bảng F.14 - Hệ số $k_1$",
-  "columns": [
+  "part_id": null,
+  "title": "Bảng F.14 - Hệ số $k_{1}$",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 2,
+  "headers": [
     "Dạng đường bao tiết diện ngang và hướng gió",
-    "Giá trị $k_1$"
+    "Giá trị k<sub>1</sub>"
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Dạng đường bao tiết diện ngang và hướng gió": "Tháp/giàn tiết diện vuông — Hướng gió vuông góc mặt bên",
-      "Giá trị $k_1$": "1,0"
+      "Dạng đường bao tiết diện ngang và hướng gió": "[Sơ đồ: figures/images/tbl_f_14_a998d29146.png]",
+      "Giá trị k<sub>1</sub>": "1,0"
     },
     {
-      "_row_id": 2,
-      "Dạng đường bao tiết diện ngang và hướng gió": "Tháp/giàn tiết diện tam giác đều — Hướng gió bất kỳ",
-      "Giá trị $k_1$": "0,9"
+      "Dạng đường bao tiết diện ngang và hướng gió": "[Sơ đồ: figures/images/tbl_f_14_a15a2d1cf0.png]",
+      "Giá trị k<sub>1</sub>": "0,9"
     },
     {
-      "_row_id": 3,
-      "Dạng đường bao tiết diện ngang và hướng gió": "Tháp/giàn tiết diện vuông — Hướng gió theo đường chéo góc",
-      "Giá trị $k_1$": "1,2"
+      "Dạng đường bao tiết diện ngang và hướng gió": "[Sơ đồ: figures/images/tbl_f_14_916995b346.png]",
+      "Giá trị k<sub>1</sub>": "1,2"
     }
-  ]
+  ],
+  "footnotes": []
 }

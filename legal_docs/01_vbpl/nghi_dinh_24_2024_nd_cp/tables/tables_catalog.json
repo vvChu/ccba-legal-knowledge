@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_24_2024_nd_cp",
+  "total_tables": 1,
+  "tables": [
+    {
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 01 (Điều 61. Lập hồ sơ mời thầu)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Cột 1",
+        "Cột 2"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 40,
+      "pdf_page_end": 40,
+      "referenced_by_clauses": []
+    }
+  ]
+}

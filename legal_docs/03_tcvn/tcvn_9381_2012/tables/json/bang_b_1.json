@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_1",
   "table_number": "B.1",
-  "table_title": "Bảng B.1 - Vết nứt do tác động của lực trong kết cấu bê tông cốt thép",
+  "part_id": null,
+  "title": "Bảng B.1 - Vết nứt do tác động của lực trong kết cấu bê tông cốt thép",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 3,
   "headers": [
     "Loại vết nứt",
     "Hình dáng vết nứt",
@@ -10,27 +16,23 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại vết nứt": "Vết nứt xuyên suốt.",
-      "Hình dáng vết nứt": "",
+      "Hình dáng vết nứt": "[Sơ đồ: figures/images/tbl_b_1_4e28a0d5c5.png]",
       "Cấu kiện bê tông cốt thép": "Cấu kiện chịu kéo lệch tâm"
     },
     {
-      "_row_id": 2,
       "Loại vết nứt": "Vết nứt không xuên suốt",
-      "Hình dáng vết nứt": "",
+      "Hình dáng vết nứt": "[Sơ đồ: figures/images/tbl_b_1_031036ed04.png]",
       "Cấu kiện bê tông cốt thép": "Cấu kiện chịu uốn và cấu kiện chịu nén lệch tâm"
     },
     {
-      "_row_id": 3,
       "Loại vết nứt": "Vết nứt có dạng đường khép kín",
-      "Hình dáng vết nứt": "",
+      "Hình dáng vết nứt": "[Sơ đồ: figures/images/tbl_b_1_c304ea0214.png]",
       "Cấu kiện bê tông cốt thép": "Vùng gối tựa của cấu kiện chịu uốn"
     },
     {
-      "_row_id": 4,
       "Loại vết nứt": "Vết nứt dọc không xuyên suốt",
-      "Hình dáng vết nứt": "",
+      "Hình dáng vết nứt": "[Sơ đồ: figures/images/tbl_b_1_4680afa7a1.png]",
       "Cấu kiện bê tông cốt thép": "Cấu kiện chịu nén."
     }
   ],

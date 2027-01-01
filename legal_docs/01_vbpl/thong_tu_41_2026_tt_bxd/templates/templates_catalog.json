@@ -2,62 +2,15 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_41_2026_tt_bxd",
-  "total_templates": 4,
+  "total_templates": 1,
   "templates": [
-    {
-      "template_id": "phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung",
-      "code": "Phụ lục I",
-      "title": "DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung.md",
-      "sha256": "8fe96d5e53c2c667b3e048bc8959722af1a06f4bc51ef93e6b0df0e01383a13e",
-      "pdf_page_start": 12,
-      "pdf_page_end": 20,
-      "referenced_by_clauses": [
-        "dieu-3-khoan-1"
-      ]
-    },
-    {
-      "template_id": "phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay",
-      "code": "Phụ lục II",
-      "title": "DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO",
-      "appendix_id": "phu_luc_ii",
-      "rel_path": "templates/phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md",
-      "sha256": "c5633bab9b20732e49b88bc7d949eb79efe251329e69e0d88149fa2e84ebf0f5",
-      "pdf_page_start": 20,
-      "pdf_page_end": 21,
-      "referenced_by_clauses": [
-        "dieu-12-khoan-1",
-        "dieu-17-khoan-3",
-        "dieu-17-khoan-4",
-        "dieu-18-khoan-2",
-        "dieu-3-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay",
-      "code": "Phụ lục III",
-      "title": "DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH",
-      "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md",
-      "sha256": "60b571d3858e52c032404db20ac03cda9fbadf708b109cd6716de20237588fc9",
-      "pdf_page_start": 21,
-      "pdf_page_end": 23,
-      "referenced_by_clauses": [
-        "dieu-12-khoan-1",
-        "dieu-17-khoan-3",
-        "dieu-17-khoan-4",
-        "dieu-18-khoan-2",
-        "dieu-3-khoan-2"
-      ]
-    },
     {
       "template_id": "phu_luc_iv_bao_cao_tinh_hinh_kiem_tra_chat_luong_san",
       "code": "Phụ lục IV",
       "title": "BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv_bao_cao_tinh_hinh_kiem_tra_chat_luong_san.md",
-      "sha256": "0f3cc80d8f078336f8704da5c33e565581e030175825a511534371f028997f4f",
+      "sha256": "9a3224880d9a66dea766d6c57a5894d9da053419299f02bc97a02681936c0209",
       "pdf_page_start": 23,
       "pdf_page_end": 24,
       "referenced_by_clauses": [

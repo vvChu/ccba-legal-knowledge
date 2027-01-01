@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
   "table_number": "10",
+  "part_id": null,
   "title": "Bảng 10 (Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký. [Người đứng đầu cơ quan chủ đầu tư hoặc đơn vị được giao trác)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 4,
+  "unit": null,
+  "rows_count": 3,
   "columns_count": 13,
   "headers": [
     "Stt",
@@ -21,7 +24,7 @@
     "Thời gian thực hiện gói thầu",
     "Tùy chọn mua thêm"
   ],
-  "records": [
+  "rows": [
     {
       "Stt": "1",
       "Tên chủ đầu tư": "",

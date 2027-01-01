@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_14",
+  "table_number": "14",
+  "part_id": null,
   "title": "Bảng 14 - Kích thước bãi đỗ xe chữa cháy",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 6,
+  "columns_count": 4,
   "headers": [
     "Nhóm nguy hiểm cháy theo công năng của nhà / Chỉ tiêu kích thước bãi đỗ",
     "Kích thước bãi đỗ xe chữa cháy, m, tương ứng theo chiều cao PCCC của nhà, m - ≤ 15",

@@ -4,11 +4,11 @@
 
 Các hệ số dùng để tính theo công thức (28) ở 4.7.7 về sức chịu tải của nền đất đồng nhất không phải đá ở trạng thái ổn định như sau:
 
-a) \- , $_{q}$ và $_{c}$ là các hệ số sức chịu tải theo biểu đồ Hình E.1 Phụ Iục E phụ thuộc vào $tg_{1}$, trong đó $_{1}$ là trị tính toán góc ma sát trong, xác định theo 4.3.4, 4.3.5 và 4.3.6;
+a) , $_{q}$ và $_{c}$ là các hệ số sức chịu tải theo biểu đồ Hình E.1 Phụ Iục E phụ thuộc vào $tg_{1}$, trong đó $_{1}$ là trị tính toán góc ma sát trong, xác định theo 4.3.4, 4.3.5 và 4.3.6;
 
-b) \- i, $i_{q}$ và $i_{c}$ là các hệ số ảnh hưởng độ nghiêng của tải trọng theo biểu đồ Hình E.2, phụ thuộc vào $tg_{1}$ và tg (trong đó  là góc nghiêng so với phương thẳng đứng của hợp lực các Iực tác dụng lên đáy móng);
+b) i, $i_{q}$ và $i_{c}$ là các hệ số ảnh hưởng độ nghiêng của tải trọng theo biểu đồ Hình E.2, phụ thuộc vào $tg_{1}$ và tg (trong đó  là góc nghiêng so với phương thẳng đứng của hợp lực các Iực tác dụng lên đáy móng);
 
-c) \- n, $n_{q}$ và $n_{c}$ là các hệ số ảnh hưởng tỷ lệ các cạnh của móng theo các công thức:
+c) n, $n_{q}$ và $n_{c}$ là các hệ số ảnh hưởng tỷ lệ các cạnh của móng theo các công thức:
 
 
 $$\begin{aligned}

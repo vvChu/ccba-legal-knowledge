@@ -55,7 +55,7 @@ Trong các công thức (B.3) và (B.5), lấy dấu “cộng” đối với b
 ### B.2  Khi nén một trục và nén thuần túy đối với bê tông thì biểu đồ biến dạng ban đầu của bê tông (Hình B.1a) được mô tả bằng các quan hệ từ (B.1) đến (B.5), trong đó các đại lượng được lấy như sau:
 
 
-<!-- DIAGRAM: word/media/image248.png -->
+
 
 
 <a id="hinh-b_1"></a>

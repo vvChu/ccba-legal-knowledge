@@ -1,10 +1,27 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
   "table_number": "8",
-  "table_title": "Bảng 8 - Cường độ chịu kéo tính toán của bê tông đối với các trạng thái giới hạn thứ nhất $R_{bt}$",
+  "part_id": null,
+  "title": "Bảng 8 - Cường độ chịu kéo tính toán của bê tông đối với các trạng thái giới hạn thứ nhất $R_{bt}$",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": "Đơn vị tính bằng megapascan",
+  "rows_count": 2,
+  "columns_count": 9,
+  "headers": [
+    "Cường độ",
+    "Bê tông",
+    "Giá trị của $R_{bt}$ khi cấp cường độ chịu kéo của bê tông bằng",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Cường độ": "Cường độ",
       "Bê tông": "Bê tông",
       "Giá trị của $R_{bt}$ khi cấp cường độ chịu kéo của bê tông bằng": "$B_{t}$0,8",
@@ -16,7 +33,6 @@
       "col_9": "$B_{t}$3,2"
     },
     {
-      "_row_id": 2,
       "Cường độ": "Chịu kéo dọc trục $R_{bt}$",
       "Bê tông": "Bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất",
       "Giá trị của $R_{bt}$ khi cấp cường độ chịu kéo của bê tông bằng": "0,62",
@@ -27,5 +43,6 @@
       "col_8": "2,15",
       "col_9": "2,45"
     }
-  ]
+  ],
+  "footnotes": []
 }

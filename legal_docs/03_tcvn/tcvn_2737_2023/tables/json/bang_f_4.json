@@ -1,10 +1,24 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_4",
   "table_number": "F.4",
-  "table_title": "Bảng F.4 - Hệ số $c_{e}$ cho tường thẳng đứng của nhà có mặt bằng chữ nhật",
+  "part_id": null,
+  "title": "Bảng F.4 - Hệ số $c_{e}$ cho tường thẳng đứng của nhà có mặt bằng chữ nhật",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 6,
+  "headers": [
+    "h/d",
+    "Vùng",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "h/d": "h/d",
       "Vùng": "A",
       "col_3": "B",
@@ -13,7 +27,6 @@
       "col_6": "E"
     },
     {
-      "_row_id": 2,
       "h/d": "5",
       "Vùng": "&nbsp;&nbsp;\\- 1,2",
       "col_3": "&nbsp;&nbsp;\\- 0,8",
@@ -22,7 +35,6 @@
       "col_6": "&nbsp;&nbsp;\\- 0,7"
     },
     {
-      "_row_id": 3,
       "h/d": "1",
       "Vùng": "&nbsp;&nbsp;\\- 1,2",
       "col_3": "&nbsp;&nbsp;\\- 0,8",
@@ -31,7 +43,6 @@
       "col_6": "&nbsp;&nbsp;\\- 0,5"
     },
     {
-      "_row_id": 4,
       "h/d": "≤ 0,25",
       "Vùng": "&nbsp;&nbsp;\\- 1,2",
       "col_3": "&nbsp;&nbsp;\\- 0,8",
@@ -39,5 +50,8 @@
       "col_5": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
       "col_6": "&nbsp;&nbsp;\\- 0,3"
     }
+  ],
+  "footnotes": [
+    "CHÚ THÍCH: Sử dụng nội suy tuyến tính cho các giá trị trung gian của tỷ lệ $h/d$."
   ]
 }

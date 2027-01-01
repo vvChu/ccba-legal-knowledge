@@ -17,6 +17,8 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `742` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `742` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -39,6 +41,10 @@
 - `nghi_dinh_24_2024_nd_cp.md` `[L3169–L3204]`: **Mục 2. MUA SẮM THUỘC DỰ TOÁN MUA SẮM**
 - `nghi_dinh_24_2024_nd_cp.md` `[L3205–L3324]`: **Mục 3. MUA THUỐC, HÓA CHẤT, VẬT TƯ XÉT NGHIỆM, THIẾT BỊ Y TẾ**
 - *(… và 12 đề mục cấu trúc khác trong `nghi_dinh_24_2024_nd_cp.md`)*
+
+## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
+
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 61. Lập hồ sơ mời thầu)
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_14",
   "table_number": "14",
+  "part_id": null,
   "title": "Bảng 14 (Điều 2. Kết quả đầu tư)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 15,
+  "unit": null,
+  "rows_count": 14,
   "columns_count": 4,
   "headers": [
     "Số TT",
@@ -12,7 +15,7 @@
     "Tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập) hoặc dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối",
     "Giá trị quyết toán được phê duyệt"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Nội dung": "2",

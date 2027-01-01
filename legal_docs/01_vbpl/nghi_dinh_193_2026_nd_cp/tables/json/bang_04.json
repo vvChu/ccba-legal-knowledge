@@ -1,16 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
   "table_number": "04",
+  "part_id": null,
   "title": "Bảng 04 (Điều 31. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 3,
+  "unit": null,
+  "rows_count": 2,
   "columns_count": 2,
   "headers": [
     "STT",
     "Nội dung"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "Mẫu số 01/QTDA",
       "Nội dung": "Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)"

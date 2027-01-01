@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_1",
   "table_number": "3.1",
+  "part_id": null,
   "title": "Bảng 3.1. TỔNG HỢP DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 13,
+  "unit": null,
+  "rows_count": 12,
   "columns_count": 6,
   "headers": [
     "TT",
@@ -14,7 +17,7 @@
     "Giá trị sau thuế",
     "Ký hiệu"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "[1]",
       "Nội dung chi phí": "[2]",

@@ -1,57 +1,53 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_9_2",
   "table_number": "9.2",
-  "table_title": "Bảng 9.2 - Các yêu cầu hình học khuyến nghị cho tường",
+  "part_id": null,
+  "title": "Bảng 9.2 - Các yêu cầu hình học khuyến nghị cho tường",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 4,
   "headers": [
     "Loại khối xây",
-    "$t_{ef.min}$mm",
+    "$t_{ef.min}$<br>mm",
     "($h_{ef}$/$t_{ef}$)​$_{max}$",
     "(L/h)$_{min}$​"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại khối xây": "Khối xây đá tự nhiên không có cốt thép",
-      "$t_{ef.min}$mm": "350",
+      "$t_{ef.min}$<br>mm": "350",
       "($h_{ef}$/$t_{ef}$)​$_{max}$": "9",
       "(L/h)$_{min}$​": "0,5"
     },
     {
-      "_row_id": 2,
       "Loại khối xây": "Khối xây bằng các vật liệu khác không có cốt thép",
-      "$t_{ef.min}$mm": "240",
+      "$t_{ef.min}$<br>mm": "240",
       "($h_{ef}$/$t_{ef}$)​$_{max}$": "12",
       "(L/h)$_{min}$​": "0,4"
     },
     {
-      "_row_id": 3,
       "Loại khối xây": "Khối xây bằng các vật liệu khác không có cốt thép, trong trường hợp động đất yếu",
-      "$t_{ef.min}$mm": "170",
+      "$t_{ef.min}$<br>mm": "170",
       "($h_{ef}$/$t_{ef}$)​$_{max}$": "15",
       "(L/h)$_{min}$​": "0,35"
     },
     {
-      "_row_id": 4,
       "Loại khối xây": "Khối xây bị hạn chế biến dạng",
-      "$t_{ef.min}$mm": "240",
+      "$t_{ef.min}$<br>mm": "240",
       "($h_{ef}$/$t_{ef}$)​$_{max}$": "15",
       "(L/h)$_{min}$​": "0,3"
     },
     {
-      "_row_id": 5,
       "Loại khối xây": "Khối xây có cốt thép",
-      "$t_{ef.min}$mm": "240",
+      "$t_{ef.min}$<br>mm": "240",
       "($h_{ef}$/$t_{ef}$)​$_{max}$": "15",
       "(L/h)$_{min}$​": "không hạn chế"
-    },
-    {
-      "_row_id": 6,
-      "Loại khối xây": "**Các ký hiệu trong bảng:\n$t_{ef}$  là chiều dày hữu hiệu của tường (xem EN 1996-1-1: 2005);\n$h_{ef}$  là chiều cao hữu hiệu của tường (xem EN 1996-1-1: 2005);\nh  là chiều cao thông thủy lớn nhất của các lỗ mở liền kề với tường;\nL  là chiều dài tường**",
-      "$t_{ef.min}$mm": "",
-      "($h_{ef}$/$t_{ef}$)​$_{max}$": "",
-      "(L/h)$_{min}$​": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Các ký hiệu trong bảng: $t_{ef}$ là chiều dày hữu hiệu của tường (xem EN 1996-1-1: 2005); $h_{ef}$ là chiều cao hữu hiệu của tường (xem EN 1996-1-1: 2005); h là chiều cao thông thủy lớn nhất của các lỗ mở liền kề với tường; L là chiều dài tường (6) Các tường chịu cắt không phù hợp với các yêu cầu hình học tối thiểu của (5) của mục này có thể được xem là cấu kiện kháng chấn phụ. Chúng cần phù hợp với các yêu cầu trong 9.5.2(1) và (2)."
+  ]
 }

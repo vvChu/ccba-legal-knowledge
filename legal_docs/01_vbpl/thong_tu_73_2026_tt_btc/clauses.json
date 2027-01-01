@@ -9,10 +9,13 @@
     "line_start": 47,
     "line_end": 50,
     "pdf_page_start": 1,
-    "pdf_page_end": 1,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_193_2026_nd_cp"
@@ -29,11 +32,14 @@
     "jurisdiction": "CQXD",
     "line_start": 52,
     "line_end": 55,
-    "pdf_page_start": 1,
+    "pdf_page_start": 2,
     "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -53,6 +59,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -74,6 +83,9 @@
       "templates": [
         "mau_01_qtda_bao_cao_tong_hop_quyet_toan_von_dau_tu_du_an"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -95,6 +107,9 @@
       "templates": [
         "mau_02_qtda_danh_muc_van_ban"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -116,6 +131,9 @@
       "templates": [
         "mau_03_qtda_bang_doi_chieu_so_lieu"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -137,6 +155,9 @@
       "templates": [
         "mau_04_qtda_chi_tiet_chi_phi_dau_tu_de_nghi_quyet_toan"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -158,6 +179,9 @@
       "templates": [
         "mau_05_qtda_chi_tiet_gia_tri_tai_san_hinh_thanh"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -179,6 +203,9 @@
       "templates": [
         "mau_06_qtda_chi_tiet_gia_tri_vat_tu_vat_lieu_thiet_bi_ton_dong"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -200,6 +227,9 @@
       "templates": [
         "mau_07_qtda_tinh_hinh_cong_no_cua_du_an"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -221,6 +251,9 @@
       "templates": [
         "mau_08_qtda_bao_cao_quyet_toan_du_an_chuan_bi_dau_tu"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -242,6 +275,9 @@
       "templates": [
         "mau_09_qtda_bao_cao_ket_qua_phe_duyet_tong_quyet_toan_du_an_quan_trong_quoc_gia"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -263,6 +299,9 @@
       "templates": [
         "mau_10_qtda_quyet_dinh_phe_duyet_quyet_toan_von_dau_tu"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -284,6 +323,9 @@
       "templates": [
         "mau_11_qtda_bao_cao_tinh_hinh_quyet_toan_von_dau_tu_cong_trong_nam"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -305,6 +347,9 @@
       "templates": [
         "mau_12_qtda_phieu_giao_nhan_ho_so_quyet_toan_von_dau_tu_du_an"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -324,6 +369,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -351,6 +399,9 @@
         "mau_06_qtda_chi_tiet_gia_tri_vat_tu_vat_lieu_thiet_bi_ton_dong",
         "mau_07_qtda_tinh_hinh_cong_no_cua_du_an"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_193_2026_nd_cp"
@@ -376,6 +427,9 @@
         "mau_07_qtda_tinh_hinh_cong_no_cua_du_an",
         "mau_08_qtda_bao_cao_quyet_toan_du_an_chuan_bi_dau_tu"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_193_2026_nd_cp"
@@ -399,6 +453,9 @@
       "templates": [
         "mau_09_qtda_bao_cao_ket_qua_phe_duyet_tong_quyet_toan_du_an_quan_trong_quoc_gia"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-5-khoan-1"
       ],
@@ -424,6 +481,9 @@
       "templates": [
         "mau_10_qtda_quyet_dinh_phe_duyet_quyet_toan_von_dau_tu"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_193_2026_nd_cp"
@@ -447,6 +507,9 @@
       "templates": [
         "mau_11_qtda_bao_cao_tinh_hinh_quyet_toan_von_dau_tu_cong_trong_nam"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_193_2026_nd_cp"
@@ -470,6 +533,9 @@
       "templates": [
         "mau_12_qtda_phieu_giao_nhan_ho_so_quyet_toan_von_dau_tu_du_an"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -489,6 +555,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -508,6 +577,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -527,6 +599,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "27/2025/TT-BTC"
@@ -548,6 +623,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-1",
         "dieu-4",
@@ -573,6 +651,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-2"
       ],
@@ -596,6 +677,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-4-khoan-6"
       ],
@@ -617,6 +701,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -632,10 +719,13 @@
     "line_start": 146,
     "line_end": 149,
     "pdf_page_start": 4,
-    "pdf_page_end": 31,
+    "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

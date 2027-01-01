@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_l",
   "table_number": "L",
-  "table_title": "Bảng L - Chiều dày danh nghĩa và sai lệch cho phép",
+  "part_id": null,
+  "title": "Bảng L - Chiều dày danh nghĩa và sai lệch cho phép",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": "Đơn vị tính bằng milimet",
+  "rows_count": 11,
+  "columns_count": 6,
   "headers": [
     "Loại kính",
     "Chiều dày danh nghĩa",
@@ -13,77 +19,95 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Loại kính": "",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": ""
+      "Loại kính": "Kính vân hoa tôi nhiệt *",
+      "Chiều dày danh nghĩa": "3",
+      "Sai lệch cho phép": "± 0,3",
+      "Loại kính_2": "",
+      "Chiều dày danh nghĩa_2": "",
+      "Sai lệch cho phép_2": ""
     },
     {
-      "_row_id": 2,
-      "Loại kính": "",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": ""
+      "Loại kính": "Kính vân hoa tôi nhiệt *",
+      "Chiều dày danh nghĩa": "4",
+      "Sai lệch cho phép": "± 0,3",
+      "Loại kính_2": "",
+      "Chiều dày danh nghĩa_2": "",
+      "Sai lệch cho phép_2": ""
     },
     {
-      "_row_id": 3,
-      "Loại kính": "",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": ""
+      "Loại kính": "Kính vân hoa tôi nhiệt *",
+      "Chiều dày danh nghĩa": "5",
+      "Sai lệch cho phép": "± 0,4",
+      "Loại kính_2": "",
+      "Chiều dày danh nghĩa_2": "",
+      "Sai lệch cho phép_2": ""
     },
     {
-      "_row_id": 4,
-      "Loại kính": "",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": ""
+      "Loại kính": "Kính vân hoa tôi nhiệt *",
+      "Chiều dày danh nghĩa": "6",
+      "Sai lệch cho phép": "± 0,5",
+      "Loại kính_2": "",
+      "Chiều dày danh nghĩa_2": "",
+      "Sai lệch cho phép_2": ""
     },
     {
-      "_row_id": 5,
-      "Loại kính": "",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": ""
+      "Loại kính": "Kính vân hoa tôi nhiệt *",
+      "Chiều dày danh nghĩa": "8",
+      "Sai lệch cho phép": "± 0,8",
+      "Loại kính_2": "",
+      "Chiều dày danh nghĩa_2": "",
+      "Sai lệch cho phép_2": ""
     },
     {
-      "_row_id": 6,
-      "Loại kính": "",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": ""
+      "Loại kính": "Kính vân hoa tôi nhiệt *",
+      "Chiều dày danh nghĩa": "10",
+      "Sai lệch cho phép": "± 0,8",
+      "Loại kính_2": "",
+      "Chiều dày danh nghĩa_2": "",
+      "Sai lệch cho phép_2": ""
     },
     {
-      "_row_id": 7,
-      "Loại kính": "Kính phản quang tôi nhiệt",
-      "Chiều dày danh nghĩa": "3\n4\n5\n6",
-      "Sai lệch cho phép": "± 0,2"
+      "Loại kính": "Kính nổi tôi nhiệt",
+      "Chiều dày danh nghĩa": "3<br>4<br>5<br>6",
+      "Sai lệch cho phép": "± 0,2",
+      "Loại kính_2": "Kính phản quang tôi nhiệt",
+      "Chiều dày danh nghĩa_2": "3<br>4<br>5<br>6",
+      "Sai lệch cho phép_2": "± 0,2"
     },
     {
-      "_row_id": 8,
-      "Loại kính": "Kính phản quang tôi nhiệt",
-      "Chiều dày danh nghĩa": "8\n10",
-      "Sai lệch cho phép": "± 0,3"
+      "Loại kính": "Kính nổi tôi nhiệt",
+      "Chiều dày danh nghĩa": "8<br>10",
+      "Sai lệch cho phép": "± 0,3",
+      "Loại kính_2": "Kính phản quang tôi nhiệt",
+      "Chiều dày danh nghĩa_2": "8<br>10",
+      "Sai lệch cho phép_2": "± 0,3"
     },
     {
-      "_row_id": 9,
-      "Loại kính": "Kính phản quang tôi nhiệt",
-      "Chiều dày danh nghĩa": "12\n15",
-      "Sai lệch cho phép": "± 0,5"
+      "Loại kính": "Kính nổi tôi nhiệt",
+      "Chiều dày danh nghĩa": "12<br>15",
+      "Sai lệch cho phép": "± 0,5",
+      "Loại kính_2": "Kính phản quang tôi nhiệt",
+      "Chiều dày danh nghĩa_2": "12<br>15",
+      "Sai lệch cho phép_2": "± 0,5"
     },
     {
-      "_row_id": 10,
-      "Loại kính": "Kính phản quang tôi nhiệt",
+      "Loại kính": "Kính nổi tôi nhiệt",
       "Chiều dày danh nghĩa": "19",
-      "Sai lệch cho phép": "± 1,0"
+      "Sai lệch cho phép": "± 1,0",
+      "Loại kính_2": "Kính phản quang tôi nhiệt",
+      "Chiều dày danh nghĩa_2": "19",
+      "Sai lệch cho phép_2": "± 1,0"
     },
     {
-      "_row_id": 11,
-      "Loại kính": "Kính phản quang tôi nhiệt",
-      "Chiều dày danh nghĩa": "19",
-      "Sai lệch cho phép": "± 1,0"
-    },
-    {
-      "_row_id": 12,
-      "Loại kính": "",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": ""
+      "Loại kính": "Kính nổi tôi nhiệt",
+      "Chiều dày danh nghĩa": "25",
+      "Sai lệch cho phép": "± 1,0",
+      "Loại kính_2": "Kính phản quang tôi nhiệt",
+      "Chiều dày danh nghĩa_2": "19",
+      "Sai lệch cho phép_2": "± 1,0"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "*** Chiều dày của kính vân hoa tôi nhiệt được tính từ đỉnh cao nhất của mặt có hoa văn tới mặt đối diện**"
+  ]
 }

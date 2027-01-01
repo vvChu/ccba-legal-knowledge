@@ -3,78 +3,71 @@ title: BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, C
 document: 207/2026/NĐ-CP
 appendix: Phụ lục VI
 type: form_template
-usage: Biểu mẫu / Phụ lục chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
 # Phụ lục VI — BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
 *(Kèm theo 207/2026/NĐ-CP)*
 ---
 
-__PHỤ LỤC VI__
+**PHỤ LỤC VI**
 
 BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG  
 *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*
 
-.........(1).........__  
-__-------
+.........(1).........**
+**-------
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc  
----------------__
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+---------------**
 
 Số: ..................
 
 *..........., ngày....... tháng....... năm .........*
 
- 
-
-__BÁO CÁO__  
-__HOÀN THÀNH THI CÔNG XÂY DỰNG__  
-__HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG__
+**BÁO CÁO**  
+**HOÀN THÀNH THI CÔNG XÂY DỰNG**  
+**HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG**
 
 Kính gửi: .........(2)..............
 
 .......(1)........ báo cáo kết quả nghiệm thu hoàn thành thi công xây dựng hạng mục công trình, công trình xây dựng với các nội dung sau:
 
-**1.** Tên hạng mục công trình, công trình xây dựng:..(3)... thuộc dự án.........
+1. Tên hạng mục công trình, công trình xây dựng:..(3)... thuộc dự án.........
 
-**2.** Mã định danh dự án... (4).. Mã định danh công trình xây dựng..(5)..
+2. Mã định danh dự án... (4).. Mã định danh công trình xây dựng..(5)..
 
-**3.** Địa điểm xây dựng: ...................................................................................................
+3. Địa điểm xây dựng: ...................................................................................................
 
-**4.** Tên và số điện thoại liên lạc của cá nhân phụ trách trực tiếp: ...................................
+4. Tên và số điện thoại liên lạc của cá nhân phụ trách trực tiếp: ...................................
 
-**5.** Quy mô hạng mục công trình, công trình xây dựng: (nêu tóm tắt về các thông số kỹ thuật chủ yếu của công trình).
+5. Quy mô hạng mục công trình, công trình xây dựng: (nêu tóm tắt về các thông số kỹ thuật chủ yếu của công trình).
 
-**6.** Danh sách các nhà thầu chính: khảo sát xây dựng, thiết kế xây dựng công trình, thi công xây dựng, giám sát thi công xây dựng.
+6. Danh sách các nhà thầu chính: khảo sát xây dựng, thiết kế xây dựng công trình, thi công xây dựng, giám sát thi công xây dựng.
 
-**7.** Ngày khởi công và ngày hoàn thành (dự kiến).
+7. Ngày khởi công và ngày hoàn thành (dự kiến).
 
-**8.** Khối lượng của các loại công việc xây dựng chủ yếu đã được thực hiện.
+8. Khối lượng của các loại công việc xây dựng chủ yếu đã được thực hiện.
 
-**9.** Đánh giá về chất lượng hạng mục công trình, công trình xây dựng so với yêu cầu của thiết kế.
+9. Đánh giá về chất lượng hạng mục công trình, công trình xây dựng so với yêu cầu của thiết kế.
 
-**10.** Báo cáo về các điều kiện để đưa hạng mục công trình, công trình xây dựng vào sử dụng.
+10. Báo cáo về các điều kiện để đưa hạng mục công trình, công trình xây dựng vào sử dụng.
 
-**11.** Kèm theo báo cáo là danh mục hồ sơ hoàn thành hạng mục công trình, công trình xây dựng.
+11. Kèm theo báo cáo là danh mục hồ sơ hoàn thành hạng mục công trình, công trình xây dựng.
 
 Chủ đầu tư cam kết đã tổ chức thi công xây dựng theo đúng hồ sơ thiết kế đã được thẩm định, phê duyệt, giấy phép xây dựng (hoặc căn cứ miễn phép theo quy định của pháp luật về xây dựng); tập hợp hồ sơ hoàn thành công trình đầy đủ và tổ chức nghiệm thu hạng mục công trình, công trình xây dựng theo đúng quy định của pháp luật. Đề nghị ....(2)... tổ chức kiểm tra công tác nghiệm thu hạng mục công trình, công trình xây dựng theo thẩm quyền.
 
- 
-
-__*Nơi nhận:*__  
-- Như trên;  
+***Nơi nhận:***
+- Như trên;
 - Lưu: ...
 
-__NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT__  
-__CỦA CHỦ ĐẦU TƯ  
-__*(Ký, ghi rõ họ tên, chức vụ và đóng dấu pháp nhân)*
-
- 
+**NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT**
+**CỦA CHỦ ĐẦU TƯ
+***(Ký, ghi rõ họ tên, chức vụ và đóng dấu pháp nhân)*
 
 ______________________________
 
-__*Ghi chú:*__
+***Ghi chú:***
 
 (1) Tên của chủ đầu tư.
 

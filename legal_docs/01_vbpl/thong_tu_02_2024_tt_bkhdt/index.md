@@ -12,10 +12,11 @@
 
 - [Toàn văn Quy phạm](./thong_tu_02_2024_tt_bkhdt.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `159` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `159` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `4` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `2` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `160` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `160` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `3` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `7` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -24,25 +25,29 @@
 - `thong_tu_02_2024_tt_bkhdt.md` `[L151–L156]`: **Chương III**
 - `thong_tu_02_2024_tt_bkhdt.md` `[L157–L198]`: **Mục 1**
 - `thong_tu_02_2024_tt_bkhdt.md` `[L199–L204]`: **1. Cơ quan cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu:**
-- `thong_tu_02_2024_tt_bkhdt.md` `[L205–L225]`: **2. Cơ quan cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu quy định tại khoản 1 Điều này giao đơn vị s**
+- `thong_tu_02_2024_tt_bkhdt.md` `[L205–L225]`: **2. Cơ quan cấp, thu hồi chứng chỉ nghiệp vụ chuyên môn về đấu thầu quy định tại khoản 1 Điều này giao đơn vị s…**
 - `thong_tu_02_2024_tt_bkhdt.md` `[L226–L322]`: **Mục 2**
 - `thong_tu_02_2024_tt_bkhdt.md` `[L323–L550]`: **Mục 3**
 - `thong_tu_02_2024_tt_bkhdt.md` `[L551–L622]`: **Mục 4**
 - `thong_tu_02_2024_tt_bkhdt.md` `[L623–L724]`: **Chương IV**
 - `thong_tu_02_2024_tt_bkhdt.md` `[L725–L815]`: **Chương V**
-- `thong_tu_02_2024_tt_bkhdt.md` `[L816–L863]`: **Chương VI**
+- `thong_tu_02_2024_tt_bkhdt.md` `[L816–L879]`: **Chương VI**
 
-## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`3` bảng)
 
 - [`bang_01`](./tables/csv/bang_01.csv): Bảng 01
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 02
 - [`bang_03`](./tables/csv/bang_03.csv): Bảng 03
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 — Đại diện hợp pháp của cơ quan, đơn vị [Ghi tên, chức danh, ký tên và đóng dấu]
 
-## 4. Biểu Mẫu Hành Chính (`2` mẫu)
+## 4. Biểu Mẫu Hành Chính (`7` mẫu)
 
-- [phu_luc_1](./templates/phu_luc_1.md): CHƯƠNG TRÌNH KHUNG ĐÀO TẠO, BỒI DƯỠNG NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU
-- [phu_luc_2](./templates/phu_luc_2.md): CHỨNG CHỈ NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU ĐỐI VỚI [CƠ QUAN CẤP CHỨNG CHỈ]
+- [Phụ lục 2](./templates/phu_luc_2_mau_chung_chi_nghiep_vu_chuyen_mon_ve_dau.md): Mẫu chứng chỉ nghiệp vụ chuyên môn về đấu thầu
+- [Mẫu số 01](./templates/phu_luc_3/mau_01_webform_tren_he_thong.md): (webform trên Hệ thống)
+- [Mẫu số 02](./templates/phu_luc_3/mau_02_webform_tren_he_thong.md): (webform trên Hệ thống)
+- [Mẫu số 03](./templates/phu_luc_3/mau_03_webform_tren_he_thong.md): (webform trên Hệ thống)
+- [Mẫu số 04](./templates/phu_luc_3/mau_04_webform_tren_he_thong.md): (webform trên Hệ thống)
+- [Mẫu số 05](./templates/phu_luc_3/mau_05_webform_tren_he_thong.md): (webform trên Hệ thống)
+- [Mẫu số 06](./templates/phu_luc_3/mau_06_webform_tren_he_thong.md): (webform trên Hệ thống)
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

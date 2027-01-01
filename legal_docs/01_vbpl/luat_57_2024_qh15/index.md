@@ -12,27 +12,18 @@
 
 - [Toàn văn Quy phạm](./luat_57_2024_qh15.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `122` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `122` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `87` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `87` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `7` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch](./luat_57_2024_qh15.md#dieu-1) `[L30–L31]`
-- [Điều 9. Chi phí cho hoạt động quy hoạch](./luat_57_2024_qh15.md#dieu-9) `[L50–L51]`
-- [Điều 45. Kế hoạch thực hiện quy hoạch](./luat_57_2024_qh15.md#dieu-45) `[L166–L167]`
-- [Điều 51. Nguyên tắc điều chỉnh quy hoạch](./luat_57_2024_qh15.md#dieu-51) `[L200–L201]`
-- [Điều 54a. Điều chỉnh quy hoạch theo trình tự, thủ tục rút gọn](./luat_57_2024_qh15.md#dieu-54a) `[L219–L220]`
-- [Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư](./luat_57_2024_qh15.md#dieu-2) `[L313–L314]`
-- [Điều 18a. Quỹ Hỗ trợ đầu tư](./luat_57_2024_qh15.md#dieu-18a) `[L332–L333]`
-- [Điều 3. Sửa đổi, bổ sung một số điều của Luật Đầu tư theo phương thức đối tác công tư](./luat_57_2024_qh15.md#dieu-3) `[L510–L511]`
-- [Điều 4. Lĩnh vực đầu tư theo phương thức PPP và phân loại dự án PPP](./luat_57_2024_qh15.md#dieu-4) `[L522–L523]`
-- [Điều 86. Giám sát của cơ quan quản lý nhà nước về đầu tư theo phương thức PPP](./luat_57_2024_qh15.md#dieu-86) `[L908–L909]`
-- [Điều 29. Lựa chọn nhà thầu trong trường hợp đặc biệt](./luat_57_2024_qh15.md#dieu-29) `[L1014–L1015]`
-- [Điều 34a. Lựa chọn nhà đầu tư trong trường hợp đặc biệt](./luat_57_2024_qh15.md#dieu-34a) `[L1042–L1043]`
-- [Điều 42. Đấu thầu trước](./luat_57_2024_qh15.md#dieu-42) `[L1060–L1061]`
-- [Điều 5. Điều khoản thi hành](./luat_57_2024_qh15.md#dieu-5) `[L1149–L1150]`
-- [Điều 6. Quy định chuyển tiếp](./luat_57_2024_qh15.md#dieu-6) `[L1165–L1166]`
+- [Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch](./luat_57_2024_qh15.md#dieu-1) `[L29–L30]`
+- [Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư](./luat_57_2024_qh15.md#dieu-2) `[L290–L291]`
+- [Điều 3. Sửa đổi, bổ sung một số điều của Luật Đầu tư theo phương thức đối tác công tư](./luat_57_2024_qh15.md#dieu-3) `[L472–L473]`
+- [Điều 4. Sửa đổi, bổ sung một số điều của Luật Đấu thầu](./luat_57_2024_qh15.md#dieu-4) `[L882–L883]`
+- [Điều 5. Điều khoản thi hành](./luat_57_2024_qh15.md#dieu-5) `[L1086–L1087]`
+- [Điều 6. Quy định chuyển tiếp](./luat_57_2024_qh15.md#dieu-6) `[L1102–L1103]`
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`7` bảng)
 

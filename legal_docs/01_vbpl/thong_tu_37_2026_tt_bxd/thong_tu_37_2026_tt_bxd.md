@@ -93,11 +93,11 @@ artifacts:
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC](./templates/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md)**
-- 📄 **[Phụ lục II: HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG](./templates/phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_gia_vlxd.md)**
-- 📄 **[Phụ lục III: PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG](./templates/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md)**
-- 📄 **[Phụ lục IV: PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG](./templates/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet_bi_thi_cong.md)**
-- 📄 **[Phụ lục V: PHƯƠNG PHÁP XÁC ĐỊNH CHỈ SỐ GIÁ XÂY DỰNG](./templates/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md)**
-- 📄 **[Phụ lục VI: PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ](./templates/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va_suat_chi_phi.md)**
+- 📊 **[Phụ lục I: PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC](./annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md)**
+- 📊 **[Phụ lục II: HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG](./annexes/phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_thong.md)**
+- 📊 **[Phụ lục III: PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG](./annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md)**
+- 📊 **[Phụ lục IV: PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG](./annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md)**
+- 📊 **[Phụ lục V: PHƯƠNG PHÁP XÁC ĐỊNH CHỈ SỐ GIÁ XÂY DỰNG](./annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md)**
+- 📊 **[Phụ lục VI: PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ](./annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md)**

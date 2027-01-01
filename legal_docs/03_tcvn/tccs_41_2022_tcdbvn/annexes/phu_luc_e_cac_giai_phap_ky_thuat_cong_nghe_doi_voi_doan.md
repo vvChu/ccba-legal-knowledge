@@ -187,7 +187,7 @@ lớn nhất là 1/125 nhằm dự phòng bù lún trước.
 <a id="muc-e-3-2-2-2"></a>
 ### E.3.2.2.2  Xác định chiều dài đoạn chuyển tiếp giữa đường và cầu (cống)
 
-a) \- Trường hợp xây dựng ở nơi đất yếu, chiều dài đoạn chuyển tiếp giữa đường và cầu, cống được xác
+a) Trường hợp xây dựng ở nơi đất yếu, chiều dài đoạn chuyển tiếp giữa đường và cầu, cống được xác
 
 định từ mép về phía đường của tường đỉnh mố cầu hoặc mép ngoài cùng của thân cống về mỗi phía
 
@@ -243,7 +243,7 @@ hoặc 30 năm đối với nền đường dưới mặt đường BTXM, (m);
 
 —i: Độ bằng phẳng theo phương dọc tim đường lấy theo Bảng E.1.
 
-b) \- Trường hợp công trình xây dựng ở nơi không có dat yếu: Chiều dài đoạn chuyển tiếp giữa đường và
+b) Trường hợp công trình xây dựng ở nơi không có dat yếu: Chiều dài đoạn chuyển tiếp giữa đường và
 
 cầu (cống) là Le = L¡ lấy bằng phạm vi đoạn tiếp giáp giữa đường và cầu (cống) theo 7.6.1 của TCVN
 
@@ -589,7 +589,7 @@ Y Mô đun 5
 ## 7  MÔ ĐUN 4
 
 
-<a id="phu-luc-e-muc-7"></a>
+<a id="phu-luc-e-muc-7-dup2"></a>
 ## 7  MÔ ĐUN 3
 
 
@@ -942,11 +942,11 @@ quả tính toán hợp lý, phù hợp với trạng thái làm việc thực t
 
 toán sau:
 
-a) \- Mô hình 1: Khi độ lún nền đường là nhỏ, bản quá độ xem như dầm trên nền đàn hồi với một dau là
+a) Mô hình 1: Khi độ lún nền đường là nhỏ, bản quá độ xem như dầm trên nền đàn hồi với một dau là
 
 gối cứng cố định.
 
-b) \- Mô hình 2: Khi độ lún nền đường lớn hơn hoặc dat đắp dưới bản quá độ bị mat hạt, bản quá độ
+b) Mô hình 2: Khi độ lún nền đường lớn hơn hoặc dat đắp dưới bản quá độ bị mat hạt, bản quá độ
 
 không còn tiếp xúc hoàn toàn với đất nền, do chiều dày bản quá độ mỏng nên bản sẽ bị uốn cong
 
@@ -956,7 +956,7 @@ võng xuống và tỳ lên đất một đoạn sát phần gối đàn hồi, 
 
 dài bản quá độ với một dau là gối cố định và dau kia là gối đàn hồi.
 
-c) \- _ Mô hình 3: Khi độ lún nền đường lớn, khi đó bản quá độ có thể được mô hình tính với dầm giản đơn
+c) _ Mô hình 3: Khi độ lún nền đường lớn, khi đó bản quá độ có thể được mô hình tính với dầm giản đơn
 
 với 2 gối tựa 2 đầu, chuyển vị của gối “mềm” có thể bỏ qua vì tải trọng tác dụng chính cần xem xét
 

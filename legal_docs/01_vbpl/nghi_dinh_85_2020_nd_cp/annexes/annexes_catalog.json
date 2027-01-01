@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_85_2020_nd_cp",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_01_bang_tinh_diem",
+      "code": "Phụ lục I",
+      "title": "BẢNG TÍNH ĐIỂM ĐÁNH GIÁ CÔNG TRÌNH KIẾN TRÚC CÓ GIÁ TRỊ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_01_bang_tinh_diem.md",
+      "sha256": "b7a9207ea883388a6c6760607e379e075a491136abed12a24d5b7003098ee0b8",
+      "clauses_count": 0,
+      "pdf_page_start": 25,
+      "pdf_page_end": 25,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_02_mau_quy_che_quan_ly_kien_truc",
+      "code": "Phụ lục II",
+      "title": "MẪU HƯỚNG DẪN LẬP QUY CHẾ QUẢN LÝ KIẾN TRÚC",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_02_mau_quy_che_quan_ly_kien_truc.md",
+      "sha256": "1625a0a6ca4eafe9481eba632919508cdb65bd2aaecfb66f0226f47549770241",
+      "clauses_count": 0,
+      "pdf_page_start": 26,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_04_danh_muc_trang_bi_co_so_vat_chat",
+      "code": "Phụ lục IV",
+      "title": "DANH MỤC TRANG BỊ CƠ SỞ VẬT CHẤT YÊU CẦU ĐỐI VỚI TỔ CHỨC THỰC HIỆN SÁT HẠCH CẤP CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_04_danh_muc_trang_bi_co_so_vat_chat.md",
+      "sha256": "691e3fd34b8057bff0fcfe0aec7eb214c87782df1c0d589bef881635daa693ba",
+      "clauses_count": 0,
+      "pdf_page_start": 46,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": []
+    }
+  ]
+}

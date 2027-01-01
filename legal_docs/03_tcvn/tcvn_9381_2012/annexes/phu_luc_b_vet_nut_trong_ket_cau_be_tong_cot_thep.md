@@ -10,7 +10,7 @@
 <a id="muc-b-1-1"></a>
 ### B.1.1  Vết nứt trong kết cấu bê tông cốt thép do nhiều nguyên nhân gây nên như do tác động của lực hoặc do ứng suất nhiệt và ứng suất co ngót. Thông thường phân loại vết nứt như sau:
 
-a) \- Theo nguyên nhân xuất hiện:
+a) Theo nguyên nhân xuất hiện:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Vết nứt do tác động của ngoại lực trong quá trình sử dụng;
 
@@ -20,7 +20,7 @@ a) \- Theo nguyên nhân xuất hiện:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Vết nứt hình thành do cốt thép bị ăn mòn.
 
-b) \- Theo mức độ nguy hiểm:
+b) Theo mức độ nguy hiểm:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Vết nứt chứng tỏ tình trạng nguy hiểm của kết cấu;
 
@@ -52,10 +52,10 @@ Vết nứt do co ngót bê tông trong các kết cấu phẳng thường phân
 
 | Loại vết nứt | Hình dáng vết nứt | Cấu kiện bê tông cốt thép |
 | :--- | :--- | :--- |
-| Vết nứt xuyên suốt. |  | Cấu kiện chịu kéo lệch tâm |
-| Vết nứt không xuên suốt |  | Cấu kiện chịu uốn và cấu kiện chịu nén lệch tâm |
-| Vết nứt có dạng đường khép kín |  | Vùng gối tựa của cấu kiện chịu uốn |
-| Vết nứt dọc không xuyên suốt |  | Cấu kiện chịu nén. |
+| Vết nứt xuyên suốt. | ![Sơ đồ](../figures/images/tbl_b_1_4e28a0d5c5.png) | Cấu kiện chịu kéo lệch tâm |
+| Vết nứt không xuên suốt | ![Sơ đồ](../figures/images/tbl_b_1_031036ed04.png) | Cấu kiện chịu uốn và cấu kiện chịu nén lệch tâm |
+| Vết nứt có dạng đường khép kín | ![Sơ đồ](../figures/images/tbl_b_1_c304ea0214.png) | Vùng gối tựa của cấu kiện chịu uốn |
+| Vết nứt dọc không xuyên suốt | ![Sơ đồ](../figures/images/tbl_b_1_4680afa7a1.png) | Cấu kiện chịu nén. |
 
 
 <a id="bang-bang-phu-luc-b"></a>
@@ -105,48 +105,26 @@ Vết nứt do co ngót bê tông trong các kết cấu phẳng thường phân
 <a id="muc-b-4"></a>
 ### B.4  Vết nứt trong dầm có đặt cốt thép thường.
 
-
 <a id="muc-b-4-1"></a>
 ### B.4.1  Trong dầm thường xuất hiện những vết nứt thẳng góc hoặc vết nứt xiên với trục dọc cấu kiện. Những vết nứt thẳng góc thường xuất hiện ở vùng chịu mô men uốn lớn nhất, còn những vết nứt xiên  - ở vùng chịu ứng suất tiếp lớn nhất, gần gối tựa.
-
 
 <a id="muc-b-4-2"></a>
 ### B.4.2  Sự hình thành vết nứt trong dầm chủ yếu phụ thuộc vào sơ đồ tính của dầm, tiết diện ngang và trạng thái ứng suất trong dầm. Trên Hình B.3 thể hiện các vết nứt do tác động của lực trong dầm đơn giản và liên tục có tiết diện chữ nhật. Đặc điểm điển hình  là những vết nứt thẳng góc có bề rộng lớn nhất ở biên chịu kéo, trong khi những vết nứt xiên - ở gần trọng tâm tiết diện.
 
-
 <a id="muc-b-4-3"></a>
 ### B.4.3  Những vết nứt thẳng góc có bề rộng lớn hơn 0,5 mm thường chứng tỏ dầm bị quá tải hoặc không bố trí đủ cốt thép chịu lực.
-
 
 <a id="muc-b-4-4"></a>
 ### B.4.4  Những vết nứt xiên, đặc biệt ở vùng neo cốt thép dọc chịu lực, được cho là nguy hiểm vì chúng có thể làm cho dầm gãy bất ngờ. Nguyên nhân gây nên sự hình thành và mở rộng vết nứt xiên thường là chất lượng bê tông kém, bước cốt đai thưa, chất lượng hàn cốt thép dọc và cốt đai kém.
 
-
 <a id="muc-b-5"></a>
 ### B.5  Vết nứt trong dầm ứng lực trước.
-
 
 <a id="muc-b-5-1"></a>
 ### B.5.1  Các dầm ứng lực trước thường phải tuân theo yêu cầu cao về khả năng chống nứt. Vì vậy, sự xuất hiện các vết nứt có bề rộng lớn thường chứng tỏ dầm bị quá tải, hoặc sai sót nghiêm trọng trong công nghệ chế tạo dầm.
 
-
 <a id="muc-b-5-2"></a>
 ### B.5.2  Trên hình B.2 thể hiện những vết nứt đặc trưng trong dầm ứng lực trước. Trong Bảng B.2 thể hiện những nguyên nhân có thể gây nên những vết nứt có bề rộng đáng kể.
-
-
-<!-- DIAGRAM: word/media/image47.png -->
-
-a) \- Dầm đặt cốt thép thường
-
-
-<!-- DIAGRAM: word/media/image48.png -->
-
-b) \- Dầm đặt cốt thép thường
-
-
-<!-- DIAGRAM: word/media/image49.png -->
-
-c) \- Dầm ứng lực trước
 
 
 <a id="hinh-b_3"></a>

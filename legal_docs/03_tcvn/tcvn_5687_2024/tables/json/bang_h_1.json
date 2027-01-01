@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_1",
   "table_number": "H.1",
-  "table_title": "Bảng H.1 - Hệ số phụ thuộc vào chiều rộng của cánh cửa đi",
+  "part_id": null,
+  "title": "Bảng H.1 - Hệ số phụ thuộc vào chiều rộng của cánh cửa đi",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 6,
   "headers": [
     "Loại công trình",
     "Hệ số n tương ứng với chiều rộng B, m — 0,6",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại công trình": "Nhà ở",
       "Hệ số n tương ứng với chiều rộng B, m — 0,6": "1,00",
       "Hệ số n tương ứng với chiều rộng B, m — 0,9": "0,82",
@@ -22,7 +27,6 @@
       "Hệ số n tương ứng với chiều rộng B, m — 2,4": "0,41"
     },
     {
-      "_row_id": 2,
       "Loại công trình": "Nhà công cộng",
       "Hệ số n tương ứng với chiều rộng B, m — 0,6": "1,05",
       "Hệ số n tương ứng với chiều rộng B, m — 0,9": "0,91",
@@ -31,7 +35,7 @@
       "Hệ số n tương ứng với chiều rộng B, m — 2,4": "0,50"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Với các giá trị trung gian của chiều rộng cánh cửa đi thì hệ số n được xác định bằng nội suy tuyến tính."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Với các giá trị trung gian của chiều rộng cánh cửa đi thì hệ số n được xác định bằng nội suy tuyến tính."
+  ]
 }

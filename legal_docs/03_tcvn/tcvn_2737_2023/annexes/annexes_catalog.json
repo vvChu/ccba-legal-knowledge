@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_2737_2023",
+  "total_annexes": 8,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_trong_luong_don_vi_cua_vat_lieu",
+      "code": "Phụ lục A",
+      "title": "PHỤ LỤC A  (Tham khảo)  TRỌNG LƯỢNG ĐƠN VỊ CỦA VẬT LIỆU",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_trong_luong_don_vi_cua_vat_lieu.md",
+      "sha256": "837aebbd9f983f7e4aca81a23d29ee34b08cec41b929c8c839a71a45062c4e9a",
+      "clauses_count": 3,
+      "pdf_page_start": 21,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v",
+      "code": "Phụ lục B",
+      "title": "PHỤ LỤC B  (Quy định)  DANH MỤC CẦN TRỤC THEO NHÓM CHẾ ĐỘ LÀM VIỆC VÀ TẢI TRỌNG VA CHẠM CỦA CẦN TRỤC VỚI GỐI CHẶN CUỐI ĐƯỜNG RAY",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_danh_muc_can_truc_theo_nhom_che_do_lam_viec_v.md",
+      "sha256": "2ed2a15f8584d4f52eab4dfc2b35320a3d8e0a55a87e011598f391c8813e74b1",
+      "clauses_count": 5,
+      "pdf_page_start": 21,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_phuong_phap_xac_dinh_moc_chuan",
+      "code": "Phụ lục C",
+      "title": "PHỤ LỤC C  (Quy định)  PHƯƠNG PHÁP XÁC ĐỊNH MỐC CHUẨN",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_c_phuong_phap_xac_dinh_moc_chuan.md",
+      "sha256": "014947687423476d93b59760f8f5a33c854882a9e6ff6b7bf54ac04083df2709",
+      "clauses_count": 2,
+      "pdf_page_start": 23,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "muc-10-2-4",
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_minh_hoa_cac_dang_dia_hinh",
+      "code": "Phụ lục D",
+      "title": "PHỤ LỤC D  (Tham khảo)  MINH HỌA CÁC DẠNG ĐỊA HÌNH",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_minh_hoa_cac_dang_dia_hinh.md",
+      "sha256": "11d0d956b3635f566894241fc61de67849ce965ca04c4189fb016ed3e6e53359",
+      "clauses_count": 1,
+      "pdf_page_start": 24,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": [
+        "muc-10-2-5",
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung",
+      "code": "Phụ lục E",
+      "title": "PHỤ LỤC E  (Tham khảo)  MỘT SỐ CÔNG THỨC ĐƠN GIẢN TÍNH HỆ SỐ HIỆU ỨNG GIẬT $G_f$ VÀ KÍCH THƯỚC TƯƠNG ĐƯƠNG CHO MỘT SỐ MẶT BẰNG PHỨC TẠP CỦA CÔNG TRÌNH",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_e_mot_so_cong_thuc_don_gian_tinh_he_so_hieu_ung.md",
+      "sha256": "5ffb4ef3b9f47607a6563dcdf71f11d476d7d549f846c4af88155b6ffb804102",
+      "clauses_count": 3,
+      "pdf_page_start": 25,
+      "pdf_page_end": 26,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_f_he_so_khi_dong",
+      "code": "Phụ lục F",
+      "title": "PHỤ LỤC F  (Quy định)  HỆ SỐ KHÍ ĐỘNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_f_he_so_khi_dong.md",
+      "sha256": "81e653a6c3664fb30f10056bf62bc9589588ac74b2f9542ae0b4ca8c303e8b89",
+      "clauses_count": 68,
+      "pdf_page_start": 27,
+      "pdf_page_end": 48,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_do_vong_va_chuyen_vi",
+      "code": "Phụ lục G",
+      "title": "PHỤ LỤC G  (Quy định)  ĐỘ VÕNG VÀ CHUYỂN VỊ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_g_do_vong_va_chuyen_vi.md",
+      "sha256": "c149e95d64b6746df4e77444eb5b7dc6708e839739d3fd427d29fed6793bd8ee",
+      "clauses_count": 27,
+      "pdf_page_start": 49,
+      "pdf_page_end": 55,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_he_so_tam_quan_trong_cua_cong_trinh",
+      "code": "Phụ lục H",
+      "title": "PHỤ LỤC H  (Quy định)  HỆ SỐ TẦM QUAN TRỌNG CỦA CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_h_he_so_tam_quan_trong_cua_cong_trinh.md",
+      "sha256": "28fc9d728ea1060a3b45f77cddf0a1247d623fbc4d02f303d2bf32212c8e53c7",
+      "clauses_count": 4,
+      "pdf_page_start": 56,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": []
+    }
+  ]
+}

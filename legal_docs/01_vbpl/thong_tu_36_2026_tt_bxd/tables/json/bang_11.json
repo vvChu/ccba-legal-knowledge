@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_11",
   "table_number": "11",
-  "title": "Bảng 11 (MỤC 1)",
+  "part_id": null,
+  "title": "Bảng 11 (PHỤ LỤC III)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 7,
+  "unit": null,
+  "rows_count": 8,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,54 +17,70 @@
     "GIÁ TRỊ SAU THUẾ",
     "KÝ HIỆU"
   ],
-  "records": [
+  "rows": [
     {
-      "STT": "[1]",
-      "NỘI DUNG CHI PHÍ": "[2]",
-      "GIÁ TRỊ TRƯỚC THUẾ": "[3]",
-      "THUẾ GTGT": "[4]",
-      "GIÁ TRỊ SAU THUẾ": "[5]",
-      "KÝ HIỆU": "[6]"
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": "GXD"
     },
     {
       "STT": "1",
-      "NỘI DUNG CHI PHÍ": "Chi phí thiết kế xây dựng công trình",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GTK"
-    },
-    {
-      "STT": "2",
-      "NỘI DUNG CHI PHÍ": "Chi phí giám sát thi công xây dựng",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GGS"
-    },
-    {
-      "STT": "...",
-      "NỘI DUNG CHI PHÍ": "...",
+      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng của công trình thuộc dự án",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
       "KÝ HIỆU": ""
     },
     {
-      "STT": "...",
-      "NỘI DUNG CHI PHÍ": "Chi phí tư vấn khác có liên quan đến công trình (nếu có)",
+      "STT": "2",
+      "NỘI DUNG CHI PHÍ": "Chi phí xây dựng công trình, hạng mục công trình tạm, phụ trợ phục vụ thi công thuộc công trình:",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GTVK"
+      "KÝ HIỆU": ""
     },
     {
-      "STT": "",
-      "NỘI DUNG CHI PHÍ": "TỔNG CỘNG",
+      "STT": "2.1",
+      "NỘI DUNG CHI PHÍ": "Kho bãi chứa vật liệu (nếu có)",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GTV"
+      "KÝ HIỆU": ""
+    },
+    {
+      "STT": "2.2",
+      "NỘI DUNG CHI PHÍ": "Nhà bao che cho máy (nếu có)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
+    },
+    {
+      "STT": "…",
+      "NỘI DUNG CHI PHÍ": "…..",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
+    },
+    {
+      "STT": "3",
+      "NỘI DUNG CHI PHÍ": "Chi phí nhà tạm để ở và điều hành thi công",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
+    },
+    {
+      "STT": "4",
+      "NỘI DUNG CHI PHÍ": "Chi phí phá dỡ (nếu có)",
+      "GIÁ TRỊ TRƯỚC THUẾ": "",
+      "THUẾ GTGT": "",
+      "GIÁ TRỊ SAU THUẾ": "",
+      "KÝ HIỆU": ""
     }
   ],
   "footnotes": []

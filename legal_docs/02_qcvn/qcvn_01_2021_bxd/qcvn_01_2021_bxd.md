@@ -11,7 +11,7 @@ tags:
 - khoang_lui
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2021-05-19'
 resource: legal_docs/02_qcvn/qcvn_01_2021_bxd/qcvn_01_2021_bxd.md
 id: QCVN-01-2021-BXD
 doc_id: QCVN-01-2021-BXD
@@ -50,98 +50,75 @@ QCVN 01:2021/BXD do Viện Quy hoạch đô thị và nông thôn quốc gia bi�
 
 QCVN 01:2021/BXD thay thế cho QCVN 01:2019/BXD ban hành kèm theo Thông tư số 22/2019/TT-BXD ngày 31 tháng 12 năm 2019.
 
-MỤC LỤC
+## MỤC LỤC
 
 
-<a id="muc-1"></a>
 ## 1  QUY ĐỊNH CHUNG
 
 
-<a id="muc-1-1"></a>
 ### 1.1  Phạm vi điều chỉnh
 
 
-<a id="muc-1-2"></a>
 ### 1.2  Đối tượng áp dụng
 
 
-<a id="muc-1-3"></a>
 ### 1.3  Tài liệu viện dẫn
 
 
-<a id="muc-1-4"></a>
 ### 1.4  Giải thích từ ngữ
 
 
-<a id="muc-1-5"></a>
 ### 1.5  Yêu cầu chung
 
 
-<a id="muc-2"></a>
 ## 2  QUY ĐỊNH KỸ THUẬT
 
 
-<a id="muc-2-1"></a>
 ### 2.1  Yêu cầu về đất dân dụng
 
 
-<a id="muc-2-2"></a>
 ### 2.2  Yêu cầu về đơn vị ở
 
 
-<a id="muc-2-3"></a>
 ### 2.3  Yêu cầu về các công trình dịch vụ - công cộng
 
 
-<a id="muc-2-4"></a>
 ### 2.4  Yêu cầu về đất cây xanh
 
 
-<a id="muc-2-5"></a>
 ### 2.5  Yêu cầu về khu công nghiệp, khu chế xuất và khu công nghệ cao
 
 
-<a id="muc-2-6"></a>
 ### 2.6  Yêu cầu về kiến trúc cảnh quan, thiết kế đô thị và bố cục các công trình đối với các khu vực phát triển mới
 
 
-<a id="muc-2-7"></a>
 ### 2.7  Yêu cầu về không gian và sử dụng đất các khu vực hiện hữu trong đô thị
 
 
-<a id="muc-2-8"></a>
 ### 2.8  Yêu cầu về cao độ nền và thoát nước mặt
 
 
-<a id="muc-2-9"></a>
 ### 2.9  Yêu cầu về giao thông
 
 
-<a id="muc-2-10"></a>
 ### 2.10  Yêu cầu về cấp nước
 
 
-<a id="muc-2-11"></a>
 ### 2.11  Yêu cầu về thoát nước và xử lý nước thải (XLNT)
 
 
-<a id="muc-2-12"></a>
 ### 2.12  Yêu cầu về thu gom, vận chuyển và xử lý chất thải rắn (CTR)
 
 
-<a id="muc-2-13"></a>
 ### 2.13  Yêu cầu về nhà tang lễ, nghĩa trang và cơ sở hỏa táng
 
 
-<a id="muc-2-14"></a>
 ### 2.14  Yêu cầu về cấp điện
 
 
-<a id="muc-2-15"></a>
 ### 2.15  Yêu cầu về bố trí công trình hạ tầng kỹ thuật ngầm
 
 
-<a id="muc-2-16"></a>
 ### 2.16  Yêu cầu về quy hoạch xây dựng nông thôn
 
 3. Quy định về quản lý
@@ -160,7 +137,8 @@ QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ QUY HOẠCH XÂY DỰNG
 
 National technical regulation on construction planning
 
-1. QUY ĐỊNH CHUNG
+<a id="muc-1"></a>
+## 1  QUY ĐỊNH CHUNG
 
 
 <a id="muc-1-1"></a>

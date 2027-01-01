@@ -1,23 +1,20 @@
 ---
-title: Mẫu số 03 - Công bố giá ca máy và thiết bị thi công năm trên địa bàn tỉnh/thành
-  phố
+title: Mẫu số 03 - Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành
+  phố......
 document: 36/2026/TT-BXD
 appendix: Phụ lục VII
 form_number: Mẫu số 03
 type: form_template
-usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu số 03 — Công bố giá ca máy và thiết bị thi công năm trên địa bàn tỉnh/thành phố
-*(Kèm theo Phụ lục VII Thông tư số 36/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)*
+# Mẫu số 03 — Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......
+*(Kèm theo 36/2026/TT-BXD)*
 ---
 
+**Mẫu số 03: Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......**
 
-Mẫu số 03: Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......
-
-| STT | Mã hiệu | Loại máy và thiết bị | Số ca năm | Định mức (%) | Định mức tiêu hao nhiên liệu, năng lượng (1 ca) | Nhân công điều khiển máy | Nguyên giá tham khảo (1000 VNĐ) | Chi phí nhiên liệu (đồng/ ca) | Chi phí nhân công điều khiển máy vùng/ khu vực... (đồng/ca) | Giá ca máy vùng/ khu vực... (đồng/ ca) | &nbsp; | &nbsp; |
+| STT | Mã hiệu | Loại máy và thiết bị | Số ca năm | Định mức (%) — Khấu hao | Định mức (%) — Sửa chữa | Định mức (%) — Chi phí khác | Định mức tiêu hao nhiên liệu, năng lượng (1 ca) | Nhân công điều khiển máy | Nguyên giá tham khảo (1000 VNĐ) | Chi phí nhiên liệu (đồng/ ca) | Chi phí nhân công điều khiển máy vùng/ khu vực... (đồng/ca) | Giá ca máy vùng/ khu vực... (đồng/ ca) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| STT | Mã hiệu | Loại máy và thiết bị | Số ca năm | Khấu hao | Sửa chữa | Chi phí khác | Định mức tiêu hao nhiên liệu, năng lượng (1 ca) | Nhân công điều khiển máy | Nguyên giá tham khảo (1000 VNĐ) | Chi phí nhiên liệu (đồng/ ca) | Chi phí nhân công điều khiển máy vùng/ khu vực... (đồng/ca) | Giá ca máy vùng/ khu vực... (đồng/ ca) |
 | [1] | [2] | [3] | [4] | [5] | [6] | [7] | [8] | [9] | [10] | [11] | [...] | [...] |
 | A |  | MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG |  |  |  |  |  |  |  |  |  |  |
 | I |  | MÁY THI CÔNG ĐẤT VÀ LU LÈN |  |  |  |  |  |  |  |  |  |  |
@@ -65,7 +62,6 @@ Mẫu số 03: Công bố giá ca máy và thiết bị thi công năm.... trên
 | ... |  | ... | ... | ... |  |  |  |  |  |  |  |  |
 | III |  | MÁY VÀ THIẾT BỊ THÍ NGHIỆM ĐIỆN, ĐƯỜNG DÂY VÀ TRẠM BIẾN ÁP |  |  |  |  |  |  |  |  |  |  |
 | 3.1 |  | Bộ tạo nguồn 3 pha |  |  |  |  |  |  |  |  |  |  |
-| ... |  | ... | ... | ... |  |  |  |  |  |  |  |  |
-
+| ... |  | ... |  |  | ... | ... |  |  |  |  |  |  |
 
 Ghi chú: Chi phí nhân công điều khiển máy và thiết bị theo vùng/khu vực công bố theo đặc điểm của địa phương.

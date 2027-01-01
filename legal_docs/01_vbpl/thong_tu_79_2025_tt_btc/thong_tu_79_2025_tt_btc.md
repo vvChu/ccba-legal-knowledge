@@ -195,41 +195,29 @@ Trường hợp cần điều chỉnh một số nội dung thuộc kế hoạch
 <a id="dieu-4-khoan-3"></a>
 **3.** Đối với gói thầu xây lắp:
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Mẫu số 3A được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ;
-<a id="dieu-4-khoan-2"></a>
 **2.** Mẫu số 3B được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
-<a id="dieu-4-khoan-3"></a>
 **3.** Mẫu số 3C được sử dụng để lập E-HSMST.
 
 <a id="dieu-4-khoan-4"></a>
 **4.** Đối với gói thầu mua sắm hàng hóa (bao gồm cả trường hợp mua sắm tập trung):
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Mẫu số 4A được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ;
-<a id="dieu-4-khoan-2"></a>
 **2.** Mẫu số 4B được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
-<a id="dieu-4-khoan-3"></a>
 **3.** Mẫu số 4C được sử dụng để lập E-HSMST.
 
 <a id="dieu-4-khoan-5"></a>
 **5.** Đối với gói thầu dịch vụ phi tư vấn:
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Mẫu số 5A được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh theo phương thức một giai đoạn một túi hồ sơ;
-<a id="dieu-4-khoan-2"></a>
 **2.** Mẫu số 5B được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
-<a id="dieu-4-khoan-3"></a>
 **3.** Mẫu số 5C được sử dụng để lập E-HSMST.
 
 <a id="dieu-4-khoan-6"></a>
 **6.** Đối với gói thầu dịch vụ tư vấn:
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Mẫu số 6A được sử dụng để lập E-HSMT áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế theo phương thức một giai đoạn hai túi hồ sơ;
-<a id="dieu-4-khoan-2"></a>
 **2.** Mẫu số 6B được sử dụng để lập E-HSMQT;
-<a id="dieu-4-khoan-3"></a>
 **3.** Mẫu số 6C được sử dụng để lập các biểu mẫu dành cho tư vấn cá nhân.
 
 <a id="dieu-4-khoan-7"></a>
@@ -298,13 +286,9 @@ e) Mẫu số 12G được sử dụng để lập mẫu mời chào giá trực
 <a id="dieu-4-khoan-14"></a>
 **14.** Đối với Mẫu báo cáo đánh giá:
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Mẫu số 14A được sử dụng để lập báo cáo đánh giá E-HSDT theo quy trình 01 quy định tại điểm a khoản 1 Điều 30 của Thông tư này cho gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn, chào giá trực tuyến quy trình thông thường theo phương thức một giai đoạn một túi hồ sơ;
-<a id="dieu-4-khoan-2"></a>
 **2.** Mẫu số 14B được sử dụng để lập báo cáo đánh giá E-HSDT theo quy trình 02 quy định tại điểm b khoản 1 Điều 30 của Thông tư này cho gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, máy đặt, máy mượn theo phương thức một giai đoạn một túi hồ sơ;
-<a id="dieu-4-khoan-3"></a>
 **3.** Mẫu số 14C được sử dụng để lập báo cáo đánh giá E-HSDT cho gói thầu dịch vụ phi tư vấn, mua sắm hàng hóa, xây lắp, EPC, EP, EC, PC, máy đặt, máy mượn theo phương thức một giai đoạn hai túi hồ sơ;
-<a id="dieu-4-khoan-4"></a>
 **4.** Mẫu số 14D được sử dụng để lập báo cáo đánh giá E-HSDT cho gói thầu dịch vụ tư vấn theo phương thức một giai đoạn hai túi hồ sơ.
 
 <a id="dieu-4-khoan-15"></a>
@@ -905,24 +889,19 @@ __TỔ CHỨC THỰC HIỆN__
 **1.** Sửa đổi, bổ sung Điều 4 như sau:
 
 
-<a id="dieu-4"></a>
 ### Điều 4. Mức thu các loại chi phí
 
-<a id="dieu-4-khoan-1"></a>
 **1.** Chi phí duy trì tên và hồ sơ năng lực của nhà thầu trên Hệ thống thực hiện theo quy định tại điểm a khoản 9 Điều 14 của Nghị định số 214/2025/NĐ-CP.
 
 Chi phí trong lựa chọn nhà đầu tư trên Hệ thống thực hiện theo quy định tại Nghị định của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đầu tư theo phương thức đối tác công tư.
 
-<a id="dieu-4-khoan-2"></a>
 **2.** Chi phí nộp hồ sơ dự thầu trên Hệ thống thực hiện theo quy định tại điểm b khoản 9 Điều 14 của Nghị định số 214/2025/NĐ-CP.
 
-<a id="dieu-4-khoan-3"></a>
 **3.** Chi phí đối với nhà thầu trúng thầu của gói thầu đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, chào giá trực tuyến theo quy trình thông thường áp dụng đấu thầu qua mạng thực hiện theo quy định tại điểm c khoản 9 Điều 14 của Nghị định số 214/2025/NĐ-CP.
 
-<a id="dieu-4-khoan-4"></a>
 **4.** Chi phí kết nối chức năng bảo lãnh dự thầu điện tử giữa Hệ thống với các tổ chức tín dụng trong nước, chi nhánh ngân hàng nước ngoài được thành lập theo pháp luật Việt Nam, doanh nghiệp bảo hiểm phi nhân thọ trong nước, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài được thành lập theo pháp luật Việt Nam thực hiện theo quy định tại điểm d khoản 9 Điều 14 của Nghị định số 214/2025/NĐ-CP.”
 
-<a id="dieu-4-khoan-2"></a>
+<a id="dieu-33-khoan-2"></a>
 **2.** Sửa đổi, bổ sung khoản 3 Điều 7 như sau:
 
 “3. Tổ chức lập, phê duyệt, điều chỉnh kế hoạch, quyết toán thu chi hằng năm:
@@ -933,12 +912,12 @@ b) Trường hợp phát sinh nhiệm vụ, Trung tâm Đấu thầu qua mạng 
 
 c) Trung tâm Đấu thầu qua mạng quốc gia có trách nhiệm lập quyết toán thu, chi theo các nội dung tại Phụ lục II ban hành kèm theo Thông tư này và quyết toán theo quy định.”.
 
-<a id="dieu-4-khoan-3"></a>
+<a id="dieu-33-khoan-3"></a>
 **3.** Sửa đổi, bổ sung điểm a khoản 2 Điều 8 như sau:
 
 “a) Có ý kiến đối với kế hoạch thu và kế hoạch chi hằng năm của Trung tâm Đấu thầu qua mạng quốc gia (trong trường hợp Trung tâm Đấu thầu qua mạng quốc gia chưa thành lập Hội đồng quản lý) theo quy định tại điểm a khoản 3 Điều 7 của Thông tư này;”.
 
-<a id="dieu-4-khoan-4"></a>
+<a id="dieu-33-khoan-4"></a>
 **4.** Bổ sung điểm c1 vào sau điểm c khoản 3 Điều 8 như sau:
 
 “c1) Phê duyệt, điều chỉnh kế hoạch thu và kế hoạch chi hằng năm của Trung tâm Đấu thầu qua mạng quốc gia (trong trường hợp Trung tâm Đấu thầu qua mạng quốc gia chưa thành lập Hội đồng quản lý) theo quy định tại điểm a khoản 3 Điều 7 của Thông tư này.”.

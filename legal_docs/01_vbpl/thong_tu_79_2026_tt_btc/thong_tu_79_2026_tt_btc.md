@@ -105,35 +105,35 @@ __QUY ĐỊNH CỤ THỂ__
 ### Mục 1. LẬP DỰ TOÁN THU, CHI CỦA CHỦ ĐẦU TƯ, BAN QUẢN LÝ DỰ ÁN
 
 
-<a id="dieu-5"></a>
+<a id="quy-dinh-dieu-5"></a>
 ### Điều 5. Căn cứ lập dự toán thu, chi
 
-<a id="dieu-5-khoan-1"></a>
+<a id="quy-dinh-dieu-5-khoan-1"></a>
 **1.** Quyết định thành lập BQLDA theo quy định của pháp luật.
 
-<a id="dieu-5-khoan-2"></a>
+<a id="quy-dinh-dieu-5-khoan-2"></a>
 **2.** Quyết định phê duyệt chủ trương đầu tư, quyết định phê duyệt dự án, quyết định phê duyệt dự toán và các Quyết định điều chỉnh (nếu có).
 
-<a id="dieu-5-khoan-3"></a>
+<a id="quy-dinh-dieu-5-khoan-3"></a>
 **3.** Dự toán chi phí cho công tác chuẩn bị đầu tư (đối với các khoản thu và chi phí quản lý dự án trong giai đoạn chuẩn bị đầu tư).
 
-<a id="dieu-5-khoan-4"></a>
+<a id="quy-dinh-dieu-5-khoan-4"></a>
 **4.** Nguồn thu và phân chia nguồn thu quản lý dự án theo quy định tại Điều 2, lập dự toán thu theo quy định tại Điều 6 Thông tư này. Trường hợp đến thời điểm lập dự toán chưa xác định được cụ thể, chủ đầu tư, BQLDA căn cứ vào tình hình thực tế để dự kiến nguồn thu và chịu trách nhiệm về nội dung này.
 
-<a id="dieu-5-khoan-5"></a>
+<a id="quy-dinh-dieu-5-khoan-5"></a>
 **5.** Bảng tính tiền lương năm của từng người lao động tham gia quản lý dự án theo Mẫu số 02/DT-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-5-khoan-6"></a>
+<a id="quy-dinh-dieu-5-khoan-6"></a>
 **6.** Các quy định về trích chi phí và quản lý tài chính đối với chủ đầu tư, BQLDA theo pháp luật hiện hành.
 
-<a id="dieu-5-khoan-7"></a>
+<a id="quy-dinh-dieu-5-khoan-7"></a>
 **7.** Quy chế chi tiêu nội bộ của đơn vị được xây dựng, ban hành theo đúng quy định của pháp luật.
 
-<a id="dieu-5-khoan-8"></a>
+<a id="quy-dinh-dieu-5-khoan-8"></a>
 **8.** Các căn cứ khác của dự án (nếu có).
 
 
-<a id="dieu-6"></a>
+<a id="quy-dinh-dieu-6"></a>
 ### Điều 6. Lập dự toán thu
 
 Dự toán thu bao gồm các khoản thu theo quy định tại Điều 2 Thông tư này; trong đó nguồn thu từ chi phí của từng dự án được giao quản lý được thực hiện như sau:
@@ -153,50 +153,50 @@ __GK__: chi phí khác do chủ đầu tư, BQLDA được phép thực hiện t
 __GT__: chi phí mà chủ đầu tư, BQLDA cần phải thuê để thực hiện trong quá trình quản lý dự án.
 
 
-<a id="dieu-7"></a>
+<a id="quy-dinh-dieu-7"></a>
 ### Điều 7. Dự toán thu, chi hằng năm của chủ đầu tư, BQLDA
 
-<a id="dieu-7-khoan-1"></a>
+<a id="quy-dinh-dieu-7-khoan-1"></a>
 **1.** Căn cứ điều kiện cụ thể của dự án, chủ đầu tư quyết định việc lập và phê duyệt 01 dự toán chung cho cả chủ đầu tư và BQLDA sử dụng hoặc lập và duyệt 02 dự toán riêng cho chủ đầu tư và BQLDA để thuận lợi trong công tác quản lý, sử dụng. Trường hợp lập dự toán chung cho cả chủ đầu tư và BQLDA sử dụng, cần xác định rõ các nội dung chi của chủ đầu tư và các nội dung chi của BQLDA.
 
-<a id="dieu-7-khoan-2"></a>
+<a id="quy-dinh-dieu-7-khoan-2"></a>
 **2.** Hằng năm, chủ đầu tư, BQLDA căn cứ thời gian thực hiện dự án, hình thức tổ chức quản lý dự án, quy mô và đặc điểm nhiệm vụ công việc quản lý dự án, các chế độ chính sách có liên quan để xác định chi phí quản lý dự án của từng dự án cho phù hợp với khối lượng nhiệm vụ, công việc quản lý dự án trong năm và chịu trách nhiệm về nội dung này. Các khoản thu từ chi phí của dự án được giao quản lý theo quyết định của cấp có thẩm quyền được hạch toán vào vốn của dự án đó. Chủ đầu tư, BQLDA có trách nhiệm đảm bảo đủ chi phí quản lý dự án để tổ chức, thực hiện quản lý dự án cho đến khi dự án được phê duyệt quyết toán vốn đầu tư dự án theo quy định.
 
-<a id="dieu-7-khoan-3"></a>
+<a id="quy-dinh-dieu-7-khoan-3"></a>
 **3.** Dự toán thu, chi hằng năm được lập theo quy định tại Mẫu số 03/DT-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-7-khoan-4"></a>
+<a id="quy-dinh-dieu-7-khoan-4"></a>
 **4.** Dự toán chi của Chủ đầu tư, BQLDA bao gồm chi phí giám sát, đánh giá đầu tư theo quy định tại Nghị định số 19/2026/NĐ-CP ngày 14 tháng 01 năm 2026 của Chính phủ quy định về trình tự, thủ tục thẩm định dự án quan trọng quốc gia và giám sát, đánh giá đầu tư. Trường hợp chủ đầu tư, BQLDA thuê đơn vị tư vấn độc lập thực hiện công tác giám sát, đánh giá đầu tư theo quy định, chi phí thuê tư vấn giám sát, đánh giá đầu tư phải được hạch toán vào khoản mục chi phí thuê tư vấn ngoài (__GT__) và không được tính vào dự toán chi thường xuyên tự thực hiện của chủ đầu tư, BQLDA.
 
 ### Mục 2. BAN QUẢN LÝ DỰ ÁN NHÓM I
 
 
-<a id="dieu-8"></a>
+<a id="quy-dinh-dieu-8"></a>
 ### Điều 8. Nội dung dự toán chi
 
-<a id="dieu-8-khoan-1"></a>
+<a id="quy-dinh-dieu-8-khoan-1"></a>
 **1.** Nội dung chi theo quy định tại khoản 2 Điều 25 Nghị định số 206/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ quy định chi tiết về quản lý chi phí đầu tư xây dựng, Điều 83 Nghị định số 19/2026/NĐ-CP và pháp luật khác có liên quan.
 
-<a id="dieu-8-khoan-2"></a>
+<a id="quy-dinh-dieu-8-khoan-2"></a>
 **2.** Đối với chủ đầu tư, BQLDA có dự án sử dụng vốn ngân sách nhà nước thuộc cơ quan hành chính nhà nước: Cơ chế tài chính thực hiện theo quy định của đơn vị được giao nhiệm vụ làm chủ đầu tư.
 
-<a id="dieu-8-khoan-3"></a>
+<a id="quy-dinh-dieu-8-khoan-3"></a>
 **3.** Đối với chủ đầu tư, BQLDA có dự án sử dụng vốn ngân sách nhà nước thuộc doanh nghiệp: cơ chế tài chính thực hiện theo quy định của doanh nghiệp được giao nhiệm vụ làm chủ đầu tư.
 
-<a id="dieu-8-khoan-4"></a>
+<a id="quy-dinh-dieu-8-khoan-4"></a>
 **4.** Đối với chủ đầu tư, BQLDA có dự án sử dụng vốn ngân sách nhà nước không thuộc khoản 2, 3 Điều này: cơ chế tài chính theo quy định của đơn vị được giao nhiệm vụ làm chủ đầu tư.
 
-<a id="dieu-8-khoan-5"></a>
+<a id="quy-dinh-dieu-8-khoan-5"></a>
 **5.** Chi phí quản lý dự án đã bao gồm chi phí giám sát, đánh giá đầu tư theo quy định tại khoản 3 Điều 82 Nghị định số 19/2026/NĐ-CP.
 
-<a id="dieu-8-khoan-6"></a>
+<a id="quy-dinh-dieu-8-khoan-6"></a>
 **6.** Việc chi phải trong phạm vi dự toán được duyệt, đúng tiêu chuẩn, định mức, chế độ tài chính hiện hành và quy chế chi tiêu nội bộ hợp pháp.
 
 
-<a id="dieu-9"></a>
+<a id="quy-dinh-dieu-9"></a>
 ### Điều 9. Thẩm định, phê duyệt dự toán hằng năm
 
-<a id="dieu-9-khoan-1"></a>
+<a id="quy-dinh-dieu-9-khoan-1"></a>
 **1.** Thẩm quyền thẩm định, phê duyệt
 
 a) Đối với chủ đầu tư, BQLDA thuộc cơ quan hành chính nhà nước: thủ trưởng cơ quan, đơn vị được giao nhiệm vụ làm chủ đầu tư tổ chức thẩm định và phê duyệt dự toán.
@@ -205,7 +205,7 @@ b) Đối với chủ đầu tư, BQLDA thuộc doanh nghiệp: thẩm quyền t
 
 c) Đối với chủ đầu tư, BQLDA không thuộc điểm a, b khoản 1 Điều này: thẩm quyền thẩm định, phê duyệt dự toán theo quy định của đơn vị được giao nhiệm vụ làm chủ đầu tư.
 
-<a id="dieu-9-khoan-2"></a>
+<a id="quy-dinh-dieu-9-khoan-2"></a>
 **2.** Hồ sơ đề nghị thẩm định, phê duyệt dự toán
 
 a) Quyết định phê duyệt chủ trương đầu tư, Quyết định phê duyệt dự án, Quyết định phê duyệt dự toán, Quyết định thành lập BQLDA (trường hợp có thành lập BQLDA) và các Quyết định điều chỉnh, bổ sung khác nếu có.
@@ -216,21 +216,21 @@ c) Bảng tính lương năm theo Mẫu số 02/DT-QLDA ban hành kèm theo Thô
 
 d) Dự toán thu, chi quản lý dự án năm theo Mẫu số 03/DT-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-9-khoan-3"></a>
+<a id="quy-dinh-dieu-9-khoan-3"></a>
 **3.** Nội dung thẩm định dự toán
 
 a) Thẩm định nội dung công việc, phương pháp tính toán, tiêu chuẩn, định mức, sự phù hợp trong việc phân bổ nguồn chi phí cho các năm trong Bảng tính nguồn thu từ hoạt động quản lý dự án theo Mẫu số 01(i)/DT-QLDA ban hành kèm theo Thông tư này đối với nhiệm vụ được giao năm kế hoạch.
 
 b) Thẩm định sự phù hợp của dự toán thu và nội dung chi trong dự toán theo Mẫu số 03/DT-QLDA với các tiêu chuẩn, định mức và chế độ tài chính hiện hành của nhà nước.
 
-<a id="dieu-9-khoan-4"></a>
+<a id="quy-dinh-dieu-9-khoan-4"></a>
 **4.** Thời hạn thẩm định và phê duyệt dự toán
 
 a) Thời hạn thẩm định, phê duyệt dự toán: tối đa 10 ngày làm việc kể từ ngày nhận hồ sơ đủ điều kiện thẩm định, phê duyệt dự toán theo quy định tại khoản 2 Điều này.
 
 b) Thời gian phê duyệt dự toán: chậm nhất đến ngày 31 tháng 12 năm trước năm kế hoạch, dự toán năm kế hoạch phải được phê duyệt theo Mẫu số 01/QĐ-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-9-khoan-5"></a>
+<a id="quy-dinh-dieu-9-khoan-5"></a>
 **5.** Điều chỉnh dự toán năm
 
 a) Trong quá trình sử dụng, BQLDA nhóm I được chủ động điều chỉnh và chịu trách nhiệm về việc điều chỉnh số tiền giữa các nội dung chi trong phạm vi dự toán năm đã được duyệt. Trường hợp thu không đạt dự toán thì BQLDA nhóm I phải điều chỉnh dự toán chi cho phù hợp, đảm bảo dự toán chi không được vượt dự toán thu. Trường hợp dự toán thu hoặc dự toán chi hoặc cả dự toán thu và dự toán chi vượt dự toán thì phải thẩm định và phê duyệt điều chỉnh, bổ sung.
@@ -239,17 +239,17 @@ b) BQLDA nhóm I chịu trách nhiệm rà soát, lập dự toán thu, chi đi�
 
 c) Hồ sơ đề nghị thẩm định, phê duyệt, nội dung thẩm định, thời gian thẩm định: thực hiện theo quy định tại khoản 2, 3, điểm a khoản 4 Điều này.
 
-<a id="dieu-9-khoan-6"></a>
+<a id="quy-dinh-dieu-9-khoan-6"></a>
 **6.** Dự toán sau khi được duyệt hoặc điều chỉnh, BQLDA nhóm I phải gửi đến người quyết định phê duyệt dự án đầu tư để theo dõi, kiểm tra việc thực hiện; cơ quan thanh toán để thực hiện thanh toán; các đơn vị có liên quan để thực hiện.
 
 
-<a id="dieu-10"></a>
+<a id="quy-dinh-dieu-10"></a>
 ### Điều 10. Quyết toán thu, chi hằng năm
 
-<a id="dieu-10-khoan-1"></a>
+<a id="quy-dinh-dieu-10-khoan-1"></a>
 **1.** Kết thúc năm kế hoạch, BQLDA nhóm I lấy ý kiến xác nhận của cơ quan thanh toán để lập báo cáo quyết toán thu, chi chậm nhất là ngày 28 tháng 02 năm sau theo Mẫu số 01/QT-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-10-khoan-2"></a>
+<a id="quy-dinh-dieu-10-khoan-2"></a>
 **2.** Thẩm quyền thẩm tra, phê duyệt quyết toán thu, chi hằng năm
 
 a) Đối với chủ đầu tư, BQLDA thuộc cơ quan hành chính nhà nước: Thủ trưởng cơ quan, đơn vị được giao nhiệm vụ làm chủ đầu tư tổ chức thẩm tra và phê duyệt quyết toán.
@@ -260,7 +260,7 @@ b) Đối với chủ đầu tư, BQLDA thuộc doanh nghiệp: thẩm quyền t
 
 c) Đối với chủ đầu tư, BQLDA không thuộc điểm a, b khoản 2 Điều này: thẩm quyền thẩm tra, phê duyệt quyết toán theo quy định của đơn vị được giao nhiệm vụ làm chủ đầu tư.
 
-<a id="dieu-10-khoan-3"></a>
+<a id="quy-dinh-dieu-10-khoan-3"></a>
 **3.** Phân bổ chi phí cho các dự án được giao quản lý hằng năm
 
 Trường hợp BQLDA nhóm I trực tiếp quản lý từ 02 dự án trở lên, hằng năm BQLDA nhóm I thực hiện phân bổ chi phí cho các dự án được giao quản lý theo nguyên tắc:
@@ -269,7 +269,7 @@ a) Chi phí đã xác định để chi cho dự án cụ thể: phân bổ tr�
 
 b) Chi phí không xác định được chi cho dự án cụ thể: phân bổ theo tỷ lệ chi phí tương ứng với giá trị khối lượng nhiệm vụ, công việc trong năm của dự án do BQLDA nhóm I chịu trách nhiệm xác định.
 
-<a id="dieu-10-khoan-4"></a>
+<a id="quy-dinh-dieu-10-khoan-4"></a>
 **4.** Hồ sơ báo cáo quyết toán năm
 
 a) Tờ trình phê duyệt quyết toán thu, chi.
@@ -280,10 +280,10 @@ c) Bảng kê các chứng từ chi phát sinh trong năm do BQLDA nhóm I lập
 
 d) Quyết định phê duyệt dự toán hằng năm, quyết định điều chỉnh, bổ sung dự toán năm (nếu có), Quyết định phê duyệt quyết toán của năm trước (nếu có).
 
-<a id="dieu-10-khoan-5"></a>
+<a id="quy-dinh-dieu-10-khoan-5"></a>
 **5.** Thời gian thẩm tra và phê duyệt báo cáo quyết toán thu, chi: tối đa 15 ngày làm việc kể từ ngày nhận đủ hồ sơ báo cáo quyết toán năm hợp pháp, hợp lệ.
 
-<a id="dieu-10-khoan-6"></a>
+<a id="quy-dinh-dieu-10-khoan-6"></a>
 **6.** Nội dung thẩm tra
 
 a) Thẩm tra việc sử dụng các khoản thu trong năm kế hoạch.
@@ -294,13 +294,13 @@ c) Thẩm tra về tính hợp pháp, hợp lệ của các nội dung thu, chi 
 
 d) Thẩm tra sự phù hợp của phân bổ giá trị quyết toán cho các dự án cụ thể thực hiện trong năm kế hoạch.
 
-<a id="dieu-10-khoan-7"></a>
+<a id="quy-dinh-dieu-10-khoan-7"></a>
 **7.** Mẫu biểu phê duyệt quyết toán thu, chi theo Mẫu số 01.QĐ/QT-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-10-khoan-8"></a>
+<a id="quy-dinh-dieu-10-khoan-8"></a>
 **8.** Khoản chênh lệch nguồn thu được quyết toán lớn hơn số đã chi được quyết toán được chuyển sang thực hiện chi ở các năm sau.
 
-<a id="dieu-10-khoan-9"></a>
+<a id="quy-dinh-dieu-10-khoan-9"></a>
 **9.** Quyết toán chi phí do BQLDA nhóm I tự thực hiện của dự án được giao quản lý
 
 a) Chi phí được quyết toán tối đa không vượt chi phí được duyệt (hoặc điều chỉnh) trong tổng mức đầu tư (hoặc dự toán) của dự án và được phê duyệt chung trong quyết định phê duyệt quyết toán vốn đầu tư dự án.
@@ -314,22 +314,22 @@ d) Đối với dự án dừng thực hiện: chi phí quản lý dự án, chi
 ### Mục 3. BAN QUẢN LÝ DỰ ÁN NHÓM II
 
 
-<a id="dieu-11"></a>
+<a id="quy-dinh-dieu-11"></a>
 ### Điều 11. Nguồn thu và giao quyền tự chủ tài chính
 
-<a id="dieu-11-khoan-1"></a>
+<a id="quy-dinh-dieu-11-khoan-1"></a>
 **1.** Nguồn thu của BQLDA nhóm II: gồm các nguồn thu quy định tại Điều 2 Thông tư này. Nguồn thu quy định tại điểm a, b khoản 1 Điều 2 là nguồn thu xác định mức tự chủ tài chính của đơn vị.
 
 Đối với hoạt động cung cấp dịch vụ tư vấn đầu tư xây dựng của BQLDA nhóm II cho các chủ đầu tư, BQLDA khác phải phù hợp với chức năng, nhiệm vụ được giao, phù hợp với khả năng chuyên môn và tài chính của đơn vị, đảm bảo hoàn thành nhiệm vụ quản lý các dự án đã được giao và không làm ảnh hưởng đến nhiệm vụ chính của đơn vị.
 
-<a id="dieu-11-khoan-2"></a>
+<a id="quy-dinh-dieu-11-khoan-2"></a>
 **2.** Giao quyền tự chủ tài chính và xác định kinh phí hỗ trợ từ ngân sách nhà nước (nếu có), quy chế chi tiêu nội bộ và phân phối kết quả tài chính trong năm: thực hiện theo quy định của pháp luật về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập.
 
 
-<a id="dieu-12"></a>
+<a id="quy-dinh-dieu-12"></a>
 ### Điều 12. Lập và chấp hành dự toán hằng năm
 
-<a id="dieu-12-khoan-1"></a>
+<a id="quy-dinh-dieu-12-khoan-1"></a>
 **1.** Lập, phân bổ, giao dự toán và thực hiện dự toán: thực hiện theo quy định của pháp luật về ngân sách nhà nước, pháp luật về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập; trong đó lưu ý một số nội dung sau:
 
 a) Về nguồn thu và nhiệm vụ chi: trên cơ sở nguồn thu và nhiệm vụ chi thực hiện tương ứng theo từng dự án, BQLDA nhóm II chịu trách nhiệm xác định nguồn thu được sử dụng trong năm (khoản để sử dụng, đảm bảo dự toán chi trong năm). Khoản thu chưa thực hiện nhiệm vụ chi trong năm kế hoạch và nguồn thu tương ứng với nhiệm vụ chi chưa hoàn thành trong năm được duyệt trong dự toán năm được chuyển sang năm sau tiếp tục sử dụng theo quy định của Luật Ngân sách nhà nước và các văn bản hướng dẫn hiện hành.
@@ -340,14 +340,14 @@ c) Về thời hạn phê duyệt: chậm nhất đến ngày 31 tháng 12 năm 
 
 d) Đối với BQLDA có sử dụng kinh phí ngân sách nhà nước cấp: việc lập, phân bổ, giao dự toán, thời hạn phê duyệt và thực hiện dự toán được thực hiện theo quy định pháp luật về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập, ngân sách nhà nước và các quy định khác có liên quan.
 
-<a id="dieu-12-khoan-2"></a>
+<a id="quy-dinh-dieu-12-khoan-2"></a>
 **2.** Dự toán thu, chi sau khi được duyệt hoặc điều chỉnh, BQLDA nhóm II phải gửi đến cơ quan quản lý cấp trên, cơ quan tài chính cùng cấp để theo dõi, kiểm tra và giám sát việc thực hiện; cơ quan thanh toán để thực hiện thanh toán; các đơn vị có liên quan để thực hiện.
 
-<a id="dieu-12-khoan-3"></a>
+<a id="quy-dinh-dieu-12-khoan-3"></a>
 **3.** Chi phí quản lý dự án đã bao gồm chi phí giám sát, đánh giá đầu tư theo quy định tại khoản 3 Điều 82 Nghị định số 19/2026/NĐ-CP.
 
 
-<a id="dieu-13"></a>
+<a id="quy-dinh-dieu-13"></a>
 ### Điều 13. Quyết toán thu, chi hằng năm của BQLDA
 
 Kết thúc năm kế hoạch, BQLDA nhóm II lập báo cáo quyết toán thu, chi gửi cơ quan tài chính cùng cấp.
@@ -356,7 +356,7 @@ Kết thúc năm kế hoạch, BQLDA nhóm II lập báo cáo quyết toán thu,
 
 Đối với BQLDA nhóm II thuộc phạm vi quản lý của Ủy ban nhân dân cấp tỉnh, cấp xã: cơ quan tài chính cùng cấp là Sở Tài chính cấp tỉnh, Phòng có chức năng quản lý tài chính cấp xã.
 
-<a id="dieu-13-khoan-1"></a>
+<a id="quy-dinh-dieu-13-khoan-1"></a>
 **1.** Hồ sơ báo cáo quyết toán năm
 
 a) Văn bản đề nghị phê duyệt quyết toán thu, chi.
@@ -367,7 +367,7 @@ c) Bảng kê các chứng từ chi phát sinh trong năm.
 
 d) Quyết định phê duyệt dự toán năm, quyết định điều chỉnh dự toán năm (nếu có).
 
-<a id="dieu-13-khoan-2"></a>
+<a id="quy-dinh-dieu-13-khoan-2"></a>
 **2.** Phân bổ chi phí cho các dự án được giao quản lý hằng năm
 
 Trường hợp BQLDA nhóm II trực tiếp quản lý từ 02 dự án trở lên, hằng năm BQLDA nhóm II thực hiện phân bổ chi phí cho các dự án được giao quản lý theo nguyên tắc:
@@ -376,7 +376,7 @@ a) Chi phí đã xác định để chi cho dự án cụ thể: phân bổ tr�
 
 b) Chi phí không xác định được chi cho dự án cụ thể: phân bổ theo tỷ lệ chi phí tương ứng với giá trị khối lượng nhiệm vụ, công việc trong năm của dự án do BQLDA nhóm II chịu trách nhiệm xác định.
 
-<a id="dieu-13-khoan-3"></a>
+<a id="quy-dinh-dieu-13-khoan-3"></a>
 **3.** Thẩm tra, phê duyệt quyết toán hằng năm
 
 a) Cơ quan tài chính cùng cấp tổ chức thẩm tra và phê duyệt quyết toán thu, chi.
@@ -389,10 +389,10 @@ Thẩm tra việc phân bổ chi phí quản lý dự án, các khoản chi phí
 
 Thẩm tra về tính hợp pháp, hợp lệ các nội dung thu, chi theo dự toán được duyệt hoặc điều chỉnh.
 
-<a id="dieu-13-khoan-4"></a>
+<a id="quy-dinh-dieu-13-khoan-4"></a>
 **4.** Thời hạn thẩm tra và phê duyệt quyết toán: tối đa 15 ngày làm việc kể từ ngày nhận đủ hồ sơ báo cáo quyết toán năm hợp pháp, hợp lệ, cơ quan tài chính cùng cấp thẩm tra và Quyết định phê duyệt quyết toán thu, chi theo Mẫu số 02.QĐ/QT-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-13-khoan-5"></a>
+<a id="quy-dinh-dieu-13-khoan-5"></a>
 **5.** Quyết toán chi phí do BQLDA nhóm II tự thực hiện của dự án được giao quản lý
 
 a) Chi phí được quyết toán tối đa không vượt chi phí được duyệt (hoặc điều chỉnh) trong tổng mức đầu tư (hoặc dự toán) của dự án và được phê duyệt chung trong quyết định phê duyệt quyết toán vốn đầu tư dự án.
@@ -408,10 +408,10 @@ d) Đối với dự án dừng thực hiện: chi phí quản lý dự án, chi
 __TỔ CHỨC THỰC HIỆN__
 
 
-<a id="dieu-14"></a>
+<a id="quy-dinh-dieu-14"></a>
 ### Điều 14. Trách nhiệm của các đơn vị liên quan
 
-<a id="dieu-14-khoan-1"></a>
+<a id="quy-dinh-dieu-14-khoan-1"></a>
 **1.** Trách nhiệm của thủ trưởng chủ đầu tư, BQLDA nhóm I
 
 a) Chủ đầu tư: chỉ đạo cơ quan chuyên môn của chủ đầu tư, BQLDA lập dự toán, quyết toán thu, chi để trình thẩm tra, phê duyệt, tổ chức thẩm định, thẩm tra và phê duyệt dự toán, quyết toán thu, chi đúng thời gian, nội dung quy định tại Thông tư này.
@@ -420,7 +420,7 @@ b) BQLDA nhóm I: chịu trách nhiệm toàn diện về việc quản lý, s�
 
 c) Chịu trách nhiệm về tính chính xác, hợp pháp, hợp lệ của chứng từ thu, chi; cung cấp kịp thời các tài liệu khác có liên quan để phục vụ công tác thẩm tra quyết toán thu, chi quản lý dự án khi được cơ quan thẩm tra quyết toán đề nghị bằng văn bản.
 
-<a id="dieu-14-khoan-2"></a>
+<a id="quy-dinh-dieu-14-khoan-2"></a>
 **2.** Trách nhiệm của Giám đốc BQLDA nhóm II
 
 a) Chịu trách nhiệm toàn diện về việc quản lý, sử dụng các khoản thu, chi của BQLDA.
@@ -437,21 +437,21 @@ e) Thực hiện quy chế dân chủ cơ sở, quy chế công khai tài chính
 
 g) Chịu trách nhiệm về tính chính xác, hợp pháp, hợp lệ của chứng từ thu, chi; cung cấp kịp thời các tài liệu khác có liên quan để phục vụ công tác thẩm tra quyết toán thu, chi quản lý dự án khi được cơ quan thẩm tra quyết toán đề nghị bằng văn bản.
 
-<a id="dieu-14-khoan-3"></a>
+<a id="quy-dinh-dieu-14-khoan-3"></a>
 **3.** Trách nhiệm của cơ quan thanh toán
 
 a) Thanh toán việc sử dụng các khoản thu, chi của các chủ đầu tư, BQLDA theo đề nghị của Chủ đầu tư, BQLDA đảm bảo trong phạm vi dự toán được cấp có thẩm quyền duyệt và theo các quy định cụ thể tại Thông tư này.
 
 b) Đối chiếu, xác nhận số liệu đã thực hiện thanh toán thuộc trách nhiệm của cơ quan thanh toán theo Mẫu số 01/QT-QLDA, Mẫu số 02/QT-QLDA ban hành kèm theo Thông tư này.
 
-<a id="dieu-14-khoan-4"></a>
+<a id="quy-dinh-dieu-14-khoan-4"></a>
 **4.** Trách nhiệm của các Bộ, cơ quan trung ương và địa phương
 
 a) Quyết định phê duyệt phương án tự chủ về tài chính đối với các BQLDA nhóm II theo quy định của pháp luật về cơ chế tự chủ của đơn vị sự nghiệp công lập và các văn bản hướng dẫn.
 
 b) Định kỳ hoặc đột xuất kiểm tra tình hình quản lý, sử dụng các khoản thu, chi của các chủ đầu tư, BQLDA có dự án sử dụng vốn ngân sách nhà nước thuộc phạm vi quản lý; có biện pháp xử lý theo quy định của pháp luật đối với các cá nhân, đơn vị có hành vi vi phạm trong quản lý, sử dụng các khoản thu, chi của các chủ đầu tư, BQLDA có dự án sử dụng vốn ngân sách nhà nước.
 
-<a id="dieu-14-khoan-5"></a>
+<a id="quy-dinh-dieu-14-khoan-5"></a>
 **5.** Trách nhiệm của cơ quan tài chính các cấp
 
 a) Kiểm tra, hướng dẫn chủ đầu tư, BQLDA tổ chức thực hiện quản lý, sử dụng các khoản thu, chi theo quy định. Trường hợp phát hiện có sai sót, vi phạm trong quản lý, sử dụng các khoản thu, chi cơ quan kiểm tra xử lý theo thẩm quyền hoặc báo cáo cơ quan có thẩm quyền xử lý theo quy định.
@@ -459,33 +459,33 @@ a) Kiểm tra, hướng dẫn chủ đầu tư, BQLDA tổ chức thực hiện 
 b) Có ý kiến tham gia bằng văn bản với chủ đầu tư về quyết toán của BQLDA nhóm I và thực hiện thẩm tra, phê duyệt quyết toán thu, chi của BQLDA nhóm II theo đúng quy định; trường hợp cần thiết được kiểm tra hồ sơ, chứng từ thu, chi của chủ đầu tư, BQLDA.
 
 
-<a id="dieu-15"></a>
+<a id="quy-dinh-dieu-15"></a>
 ### Điều 15. Hiệu lực thi hành
 
-<a id="dieu-15-khoan-1"></a>
+<a id="quy-dinh-dieu-15-khoan-1"></a>
 **1.** Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2026.
 
-<a id="dieu-15-khoan-2"></a>
+<a id="quy-dinh-dieu-15-khoan-2"></a>
 **2.** Bãi bỏ Thông tư số 70/2024/TT-BTC ngày 01 tháng 10 năm 2024 của Bộ trưởng Bộ Tài chính quy định về quản lý, sử dụng các khoản thu từ hoạt động tư vấn, quản lý dự án của các chủ đầu tư, ban quản lý dự án sử dụng vốn ngân sách nhà nước, trừ trường hợp quy định tại khoản 1 Điều 16 Thông tư này.
 
 
-<a id="dieu-16"></a>
+<a id="quy-dinh-dieu-16"></a>
 ### Điều 16. Quy định chuyển tiếp
 
-<a id="dieu-16-khoan-1"></a>
+<a id="quy-dinh-dieu-16-khoan-1"></a>
 **1.** Trường hợp chủ đầu tư, BQLDA thực hiện dự toán thu, chi năm 2026 theo quy định tại Thông tư số 70/2024/TT-BTC, việc quyết toán thu, chi thực hiện theo quy định tại Thông tư số 70/2024/TT-BTC.
 
-<a id="dieu-16-khoan-2"></a>
+<a id="quy-dinh-dieu-16-khoan-2"></a>
 **2.** Trường hợp chủ đầu tư, BQLDA điều chỉnh dự toán thu, chi năm 2026 thì việc thẩm định, phê duyệt điều chỉnh dự toán thu, chi, quyết toán thu, chi thực hiện theo quy định tại Thông tư này.
 
 
-<a id="dieu-17"></a>
+<a id="quy-dinh-dieu-17"></a>
 ### Điều 17. Tổ chức thực hiện
 
-<a id="dieu-17-khoan-1"></a>
+<a id="quy-dinh-dieu-17-khoan-1"></a>
 **1.** Trường hợp các văn bản quy phạm pháp luật được dẫn chiếu để áp dụng tại Thông tư này được sửa đổi, bổ sung, thay thế thì áp dụng theo các văn bản sửa đổi, bổ sung, thay thế đó.
 
-<a id="dieu-17-khoan-2"></a>
+<a id="quy-dinh-dieu-17-khoan-2"></a>
 **2.** Trong quá trình thực hiện, trường hợp có vướng mắc, đề nghị các đơn vị phản ánh kịp thời để Bộ Tài chính nghiên cứu hướng dẫn hoặc sửa đổi, bổ sung cho phù hợp./.
 
 ---

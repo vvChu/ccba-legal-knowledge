@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_e_2",
   "table_number": "E.2",
-  "table_title": "Bảng E.2 - Các hệ số $\\alpha_{1}$, $\\alpha_{2}$, $\\alpha_{3}$ để tính uốn bản chữ nhật kê bốn cạnh và ba cạnh",
+  "part_id": null,
+  "title": "Bảng E.2 - Các hệ số $\\alpha_{1}$, $\\alpha_{2}$, $\\alpha_{3}$ để tính uốn bản chữ nhật kê bốn cạnh và ba cạnh",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 14,
   "headers": [
     "Bản — Kê bốn cạnh",
     "Bản — $\\alpha_{1}$ — $\\alpha_{2}$",
@@ -21,7 +27,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Bản — Kê bốn cạnh": "Kê ba cạnh",
       "Bản — $\\alpha_{1}$ — $\\alpha_{2}$": "$\\alpha_{3}$",
       "Khi b/a bằng — 1,0 — 0,048": "Khi $a_{1}$/$d_{1}$ bằng",
@@ -38,7 +43,6 @@
       "Khi b/a bằng — > 2,0 — 0,125 — 0,037": ""
     },
     {
-      "_row_id": 2,
       "Bản — Kê bốn cạnh": "Kê ba cạnh",
       "Bản — $\\alpha_{1}$ — $\\alpha_{2}$": "$\\alpha_{3}$",
       "Khi b/a bằng — 1,0 — 0,048": "0,5",
@@ -55,7 +59,6 @@
       "Khi b/a bằng — > 2,0 — 0,125 — 0,037": ""
     },
     {
-      "_row_id": 3,
       "Bản — Kê bốn cạnh": "Kê ba cạnh",
       "Bản — $\\alpha_{1}$ — $\\alpha_{2}$": "$\\alpha_{3}$",
       "Khi b/a bằng — 1,0 — 0,048": "0,060",
@@ -70,24 +73,9 @@
       "Khi b/a bằng — 1,9 — 0,098 — 0,047": "0,133",
       "Khi b/a bằng — 2,0 — 0,100 — 0,046": "",
       "Khi b/a bằng — > 2,0 — 0,125 — 0,037": ""
-    },
-    {
-      "_row_id": 4,
-      "Bản — Kê bốn cạnh": "**Các ký hiệu trong Bảng E.2:\nb là cạnh dài;\na là cạnh ngắn;\n$d_{1}$ là cạnh tự do;\n$a_{1}$ là cạnh vuông góc với cạnh tự do.**",
-      "Bản — $\\alpha_{1}$ — $\\alpha_{2}$": "",
-      "Khi b/a bằng — 1,0 — 0,048": "",
-      "Khi b/a bằng — 1,1 — 0,055 — 0,049": "",
-      "Khi b/a bằng — 1,2 — 0,063 — 0,050": "",
-      "Khi b/a bằng — 1,3 — 0,069 — 0,050": "",
-      "Khi b/a bằng — 1,4 — 0,075 — 0,050": "",
-      "Khi b/a bằng — 1,5 — 0,081 — 0,050": "",
-      "Khi b/a bằng — 1,6 — 0,086 — 0,049": "",
-      "Khi b/a bằng — 1,7 — 0,091 — 0,048": "",
-      "Khi b/a bằng — 1,8 — 0,094 — 0,048": "",
-      "Khi b/a bằng — 1,9 — 0,098 — 0,047": "",
-      "Khi b/a bằng — 2,0 — 0,100 — 0,046": "",
-      "Khi b/a bằng — > 2,0 — 0,125 — 0,037": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "Các ký hiệu trong Bảng E.2: b là cạnh dài; a là cạnh ngắn; $d_{1}$ là cạnh tự do; $a_{1}$ là cạnh vuông góc với cạnh tự do."
+  ]
 }

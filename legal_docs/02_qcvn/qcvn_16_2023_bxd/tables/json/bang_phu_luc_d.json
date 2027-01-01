@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_d",
   "table_number": "PLD",
-  "table_title": "Bảng Phụ lục D",
+  "part_id": null,
+  "title": "Bảng Phụ lục D",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 20,
   "headers": [
     "TT",
     "Chỉ tiêu kỹ thuật",
@@ -27,7 +33,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "TT": "1",
       "Chỉ tiêu kỹ thuật": "Độ hút nước, %, không lớn hơn",
       "Mức yêu cầu — Nhóm đá granit": "0,4",
@@ -46,11 +51,10 @@
       "Mức yêu cầu — Nhóm khác — Serpentin — I": "0,2",
       "Mức yêu cầu — Nhóm khác — Serpentin — II": "0,6",
       "Mức yêu cầu — Nhóm khác — Travertin": "2,5",
-      "Phương pháp thử": "TCVN 6415-3: 2016\n(ISO 10545-3:1995)",
+      "Phương pháp thử": "TCVN 6415-3: 2016<br>(ISO 10545-3:1995)",
       "Quy cách mẫu": "7 mẫu thử kích thước (100 x 200) mm"
     },
     {
-      "_row_id": 2,
       "TT": "2",
       "Chỉ tiêu kỹ thuật": "Độ bền uốn, MPa, không nhỏ hơn",
       "Mức yêu cầu — Nhóm đá granit": "10,3",
@@ -69,11 +73,10 @@
       "Mức yêu cầu — Nhóm khác — Serpentin — I": "6,9",
       "Mức yêu cầu — Nhóm khác — Serpentin — II": "6,9",
       "Mức yêu cầu — Nhóm khác — Travertin": "-",
-      "Phương pháp thử": "TCVN 6415-4:2016\n(ISO 10545-4:2014)",
+      "Phương pháp thử": "TCVN 6415-4:2016<br>(ISO 10545-4:2014)",
       "Quy cách mẫu": "7 mẫu thử kích thước (100 x 200) mm"
     },
     {
-      "_row_id": 3,
       "TT": "3",
       "Chỉ tiêu kỹ thuật": "Độ chịu mài mòn bề mặt - $H_{a}$, không nhỏ hơn (*)",
       "Mức yêu cầu — Nhóm đá granit": "25",
@@ -96,7 +99,8 @@
       "Quy cách mẫu": "5 mẫu thử kích thước (47 x 47) mm"
     }
   ],
-  "footnotes": {
-    "(*)": "**CHÚ THÍCH:**\n\n&nbsp;&nbsp;\\- (*) Chỉ áp dụng đối với các loại đá có bề mặt phẳng\n\n&nbsp;&nbsp;\\- (**) Đối với đá phiến, có thể sử dụng trong môi trường chứa axit. Loại I được dùng cho ngoại thất, loại II được dùng cho nội thất."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: &nbsp;&nbsp;\\- (*) Chỉ áp dụng đối với các loại đá có bề mặt phẳng",
+    "&nbsp;&nbsp;\\- () Đối với đá phiến, có thể sử dụng trong môi trường chứa axit. Loại I được dùng cho ngoại thất, loại II được dùng cho nội thất."
+  ]
 }

@@ -1,23 +1,31 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
-  "title": "Bảng 07",
-  "rows_count": 2,
-  "columns_count": 6,
+  "table_number": "07",
+  "part_id": null,
+  "title": "Bảng 07 (PHỤ LỤC VII)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 7,
   "headers": [
     "STT",
     "Lĩnh vực hoạt động xây dựng",
-    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I",
-    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II",
-    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng I",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
-      "STT": "3.1",
-      "Lĩnh vực hoạt động xây dựng": "Thiết kế kết cấu công trình",
-      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các kết cấu dạng nhà, cột, trụ, tháp, bể chứa, si lô, tuyến ống/cống, tuyến cáp treo vận chuyển người và các dạng kết cấu khác của tất cả các cấp công trình.",
-      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các kết cấu dạng nhà, cột, trụ, tháp, bể chứa, si lô, tuyến ống/cống, tuyến cáp treo vận chuyển người và các dạng kết cấu khác của công trình từ cấp II trở xuống",
-      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các kết cấu dạng nhà, cột, trụ, tháp, bể chứa, si lô, tuyến ống/cống, tuyến cáp treo vận chuyển người và các dạng kết cấu khác của công trình từ cấp III trở xuống",
+      "STT": "5.5",
+      "Lĩnh vực hoạt động xây dựng": "Thi công công tác xây dựng công trình công nghiệp năng lượng (không bao gồm các nội dung về công nghệ thuộc chuyên ngành điện), gồm:\n5.5.1. Nhiệt điện, điện địa nhiệt\n5.5.2. Điện hạt nhân\n5.5.3. Thủy điện\n5.5.4. Điện gió, điện mặt trời, điện thủy triều\n5.5.5. Điện sinh khối, điện rác, điện khí biogas\n5.5.6. Đường dây và trạm biến áp",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng I": "Được thi công công tác xây dựng tất cả các cấp công trình cùng loại.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II": "Được thi công công tác xây dựng công trình cùng loại từ cấp II trở xuống.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III": "Được thi công công tác xây dựng công trình cùng loại từ cấp III trở xuống.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực": "",
       "Ghi chú": ""
     }
   ],

@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
+  "table_number": "01",
+  "part_id": null,
+  "title": "Bang 01",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 8,
   "columns_count": 8,
   "headers": [
@@ -12,7 +19,7 @@
     "Thời gian phun tối thiểu (min)",
     "Khoảng cách tối đa giữa các đầu phun (1) (m)"
   ],
-  "records": [
+  "rows": [
     {
       "Nhóm nguy cơ phát sinh cháy": "1",
       "Cường độ phun tối thiểu (l/s.m2) — Bằng nước": "0,08",

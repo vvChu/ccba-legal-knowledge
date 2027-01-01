@@ -1,19 +1,25 @@
-# Phụ lục I — Mẫu số 02: ĐƠN ĐĂNG KÝ BỔ SUNG, SỬA ĐỔI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
-
-> [!NOTE]
-> **Văn bản ban hành:** 35/2023/NĐ-CP
-> **Biểu mẫu:** Mẫu số 02 thuộc Phụ lục I
+---
+title: Mẫu số 02 - Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt
+  động thí nghiệm chuyên ngành xây dựng
+document: 35/2023/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 02
+type: form_template
 ---
 
-__Mẫu số 02. Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng__
+# Mẫu số 02 — Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng
+*(Kèm theo 35/2023/NĐ-CP)*
+---
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc   
----------------__
+**Mẫu số 02. Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng**
+
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM**  
+**Độc lập - Tự do - Hạnh phúc**  
+**---------------**
 
 *…., ngày ... tháng ... năm ...*
 
-__ĐƠN ĐĂNG KÝ BỔ SUNG, SỬA ĐỔI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG__
+**ĐƠN ĐĂNG KÝ BỔ SUNG, SỬA ĐỔI GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG**
 
 Kính gửi: Sở Xây dựng.
 
@@ -41,37 +47,9 @@ Mã số thuế: ………………………………………………………
 
 a) Bổ sung, sửa đổi chỉ tiêu thí nghiệm
 
-__TT__
-
-__Tên chỉ tiêu thí nghiệm bổ sung, sửa đổi__
-
-__Tiêu chuẩn kỹ thuật__
-
-__Máy móc, thiết bị__
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+| TT | Tên chỉ tiêu thí nghiệm bổ sung, sửa đổi | Tiêu chuẩn kỹ thuật | Máy móc, thiết bị |
+| --- | --- | --- | --- |
+| (1) | (2) | (3) | (4) |
 
 b) Thay đổi địa chỉ đặt phòng thí nghiệm
 
@@ -85,13 +63,8 @@ c) Thay đổi địa chỉ, tên, thông tin của tổ chức hoạt động t
 
 - Địa chỉ, tên, thông tin của tổ chức đề nghị thay đổi:
 
-(__*Ghi chú: *__Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng chịu trách nhiệm về tính chính xác, hợp pháp của hồ sơ và nội dung kê khai trong đơn).
+(***Ghi chú:*** Tổ chức hoạt động thí nghiệm chuyên ngành xây dựng chịu trách nhiệm về tính chính xác, hợp pháp của hồ sơ và nội dung kê khai trong đơn).
 
- 
-
- 
-
-__ĐẠI DIỆN  
-TỔ CHỨC HOẠT ĐỘNG  
-THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG  
-__*(Ký tên, đóng dấu)*
+| Cột 1 | Cột 2 |
+| --- | --- |
+|  | ĐẠI DIỆN<br>TỔ CHỨC HOẠT ĐỘNG<br>THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG<br>(Ký tên, đóng dấu) |

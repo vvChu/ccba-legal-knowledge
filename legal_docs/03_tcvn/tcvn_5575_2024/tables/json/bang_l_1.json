@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_l_1",
   "table_number": "L.1",
-  "table_title": "Bảng L.1 - Các thông số tính toán",
+  "part_id": null,
+  "title": "Bảng L.1 - Các thông số tính toán",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 6,
   "headers": [
     "Các thông số",
     "Bu lông — chữ L",
@@ -13,8 +19,7 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Các thông số": "1. Đường kính bu lông (theo ren), $d_{b}$, mm",
+      "Các thông số": "1. Đường kính bu lông (theo ren), d<sub>b</sub>, mm",
       "Bu lông — chữ L": "≥ 12; ≤ 48",
       "Bu lông — không tháo được có bản neo": "≥ 12; ≤ 140",
       "Bu lông — tháo được có bản neo": "≥ 56; ≤ 125",
@@ -22,43 +27,38 @@
       "Bu lông — đầu côn": "≥ 6; ≤ 48"
     },
     {
-      "_row_id": 2,
       "Các thông số": "2. Sơ đồ",
-      "Bu lông — chữ L": "",
-      "Bu lông — không tháo được có bản neo": "",
-      "Bu lông — tháo được có bản neo": "",
-      "Bu lông — thẳng": "$H$",
-      "Bu lông — đầu côn": "$H$"
+      "Bu lông — chữ L": "[Sơ đồ: figures/images/tbl_l_1_2d8f57e71b.png]",
+      "Bu lông — không tháo được có bản neo": "[Sơ đồ: figures/images/tbl_l_1_4bc8936c38.png]",
+      "Bu lông — tháo được có bản neo": "[Sơ đồ: figures/images/tbl_l_1_08d85748f9.png]",
+      "Bu lông — thẳng": "[Sơ đồ: figures/images/tbl_l_1_0333d33b77.png]",
+      "Bu lông — đầu côn": "[Sơ đồ: figures/images/tbl_l_1_3ef8896157.png]"
     },
     {
-      "_row_id": 3,
       "Các thông số": "3. Chiều sâu ngàm tối thiểu, H",
-      "Bu lông — chữ L": "25$d_{b}$",
-      "Bu lông — không tháo được có bản neo": "15$d_{b}$",
-      "Bu lông — tháo được có bản neo": "30$d_{b}$",
-      "Bu lông — thẳng": "10$d_{b}$",
-      "Bu lông — đầu côn": "10$d_{b}$ (8$d_{b}$)1)"
+      "Bu lông — chữ L": "25d<sub>b</sub>",
+      "Bu lông — không tháo được có bản neo": "15d<sub>b</sub>",
+      "Bu lông — tháo được có bản neo": "30d<sub>b</sub>",
+      "Bu lông — thẳng": "10d<sub>b</sub>",
+      "Bu lông — đầu côn": "10d<sub>b</sub> (8d<sub>b</sub>)<sup>1)</sup>"
     },
     {
-      "_row_id": 4,
       "Các thông số": "4. Khoảng cách tối thiểu giữa các bu lông",
-      "Bu lông — chữ L": "6$d_{b}$",
-      "Bu lông — không tháo được có bản neo": "8$d_{b}$",
-      "Bu lông — tháo được có bản neo": "10$d_{b}$",
-      "Bu lông — thẳng": "5$d_{b}$",
-      "Bu lông — đầu côn": "8$d_{b}$"
+      "Bu lông — chữ L": "6d<sub>b</sub>",
+      "Bu lông — không tháo được có bản neo": "8d<sub>b</sub>",
+      "Bu lông — tháo được có bản neo": "10d<sub>b</sub>",
+      "Bu lông — thẳng": "5d<sub>b</sub>",
+      "Bu lông — đầu côn": "8d<sub>b</sub>"
     },
     {
-      "_row_id": 5,
       "Các thông số": "5. Khoảng cách tối thiểu từ trục bu lông đến mép móng",
-      "Bu lông — chữ L": "4$d_{b}$",
-      "Bu lông — không tháo được có bản neo": "6$d_{b}$",
-      "Bu lông — tháo được có bản neo": "6$d_{b}$",
-      "Bu lông — thẳng": "5$d_{b}$",
-      "Bu lông — đầu côn": "8$d_{b}$"
+      "Bu lông — chữ L": "4d<sub>b</sub>",
+      "Bu lông — không tháo được có bản neo": "6d<sub>b</sub>",
+      "Bu lông — tháo được có bản neo": "6d<sub>b</sub>",
+      "Bu lông — thẳng": "5d<sub>b</sub>",
+      "Bu lông — đầu côn": "8d<sub>b</sub>"
     },
     {
-      "_row_id": 6,
       "Các thông số": "6. Hệ số tải trọng χ",
       "Bu lông — chữ L": "0,4",
       "Bu lông — không tháo được có bản neo": "0,4",
@@ -67,31 +67,15 @@
       "Bu lông — đầu côn": "0,55"
     },
     {
-      "_row_id": 7,
       "Các thông số": "7. Hệ số ổn định lực siết k",
-      "Bu lông — chữ L": "1,9 (1,3) 2)",
-      "Bu lông — không tháo được có bản neo": "1,9 (1,3) 2)",
+      "Bu lông — chữ L": "1,9 (1,3) <sup>2)</sup>",
+      "Bu lông — không tháo được có bản neo": "1,9 (1,3) <sup>2)</sup>",
       "Bu lông — tháo được có bản neo": "1,5",
-      "Bu lông — thẳng": "2,5 (2,0) 2)",
-      "Bu lông — đầu côn": "2,3 (1,8) 2)"
-    },
-    {
-      "_row_id": 8,
-      "Các thông số": "**1) Trong ngoặc đơn là giá trị chiều sâu ngàm tối thiểu đối với bu lông có đường kính nhỏ hơn 16 mm.\n2) Trong ngoặc đơn là giá trị hệ số k cho tải trọng tĩnh.**",
-      "Bu lông — chữ L": "",
-      "Bu lông — không tháo được có bản neo": "",
-      "Bu lông — tháo được có bản neo": "",
-      "Bu lông — thẳng": "",
-      "Bu lông — đầu côn": ""
+      "Bu lông — thẳng": "2,5 (2,0) <sup>2)</sup>",
+      "Bu lông — đầu côn": "2,3 (1,8) <sup>2)</sup>"
     }
   ],
-  "footnotes": {
-    "fn_1": "CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.",
-    "fn_2": "CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.",
-    "fn_3": "CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.",
-    "fn_4": "CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.",
-    "fn_5": "CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.",
-    "fn_6": "CHÚ THÍCH 2: Trường hợp các neo được kết hợp thành nhóm neo thông qua bản neo chung thì cho phép giảm khoảng cách giữa các neo và giảm chiều sâu ngàm chúng vào bê tông dựa vào kết quả tính toán chịu nhổ của toàn bộ nhóm neo.",
-    "fn_7": "**CHÚ THÍCH:** Chiều sâu ngàm tối thiểu H trong Bảng L.1 được tính với bê tông có cấp cường độ chịu nén B12,5 (theo TCVN 5574:2018) và thép mác S235C (theo TCVN 9986-2:2013 (ISO 630-2:2011) hoặc tương đương."
-  }
+  "footnotes": [
+    "<sup>1)</sup> Trong ngoặc đơn là giá trị chiều sâu ngàm tối thiểu đối với bu lông có đường kính nhỏ hơn 16 mm. <sup>2)</sup> Trong ngoặc đơn là giá trị hệ số k cho tải trọng tĩnh."
+  ]
 }

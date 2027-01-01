@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
-  "title": "Bảng 01",
+  "table_number": "01",
+  "part_id": null,
+  "title": "Bảng 01 (Điều 73. Quy định chuyển tiếp)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "",
-    "CHỦ TỊCH QUỐC HỘITrần Thanh Mẫn"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "",
+      "Cột 2": "CHỦ TỊCH QUỐC HỘI\nTrần Thanh Mẫn"
+    }
+  ],
   "footnotes": []
 }

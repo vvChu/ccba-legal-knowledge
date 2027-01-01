@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_pl_i",
+  "table_number": "pl_i",
+  "part_id": null,
+  "title": "Phụ lục I — [3]",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 17,
+  "columns_count": 6,
+  "headers": [
+    "STT",
+    "Nơi cấp",
+    "Ký hiệu",
+    "STT",
+    "Nơi cấp",
+    "Ký hiệu"
+  ],
+  "rows": [
+    {
+      "STT": "1",
+      "Nơi cấp": "An Giang",
+      "Ký hiệu": "ANG",
+      "STT_2": "18",
+      "Nơi cấp_2": "Lâm Đồng",
+      "Ký hiệu_2": "LAD"
+    },
+    {
+      "STT": "2",
+      "Nơi cấp": "Bắc Ninh",
+      "Ký hiệu": "BAN",
+      "STT_2": "19",
+      "Nơi cấp_2": "Lạng Sơn",
+      "Ký hiệu_2": "LAS"
+    },
+    {
+      "STT": "3",
+      "Nơi cấp": "Cà Mau",
+      "Ký hiệu": "CAM",
+      "STT_2": "20",
+      "Nơi cấp_2": "Lào Cai",
+      "Ký hiệu_2": "LCA"
+    },
+    {
+      "STT": "4",
+      "Nơi cấp": "Cao Bằng",
+      "Ký hiệu": "CAB",
+      "STT_2": "21",
+      "Nơi cấp_2": "Nghệ An",
+      "Ký hiệu_2": "NGA"
+    },
+    {
+      "STT": "5",
+      "Nơi cấp": "Cần Thơ",
+      "Ký hiệu": "CAT",
+      "STT_2": "22",
+      "Nơi cấp_2": "Ninh Bình",
+      "Ký hiệu_2": "NIB"
+    },
+    {
+      "STT": "6",
+      "Nơi cấp": "Đà Nẵng",
+      "Ký hiệu": "DNA",
+      "STT_2": "23",
+      "Nơi cấp_2": "Phú Thọ",
+      "Ký hiệu_2": "PHT"
+    },
+    {
+      "STT": "7",
+      "Nơi cấp": "Đắk Lắk",
+      "Ký hiệu": "DAL",
+      "STT_2": "24",
+      "Nơi cấp_2": "Quảng Ngãi",
+      "Ký hiệu_2": "QNG"
+    },
+    {
+      "STT": "8",
+      "Nơi cấp": "Điện Biên",
+      "Ký hiệu": "DIB",
+      "STT_2": "25",
+      "Nơi cấp_2": "Quảng Ninh",
+      "Ký hiệu_2": "QNI"
+    },
+    {
+      "STT": "9",
+      "Nơi cấp": "Đồng Nai",
+      "Ký hiệu": "DON",
+      "STT_2": "26",
+      "Nơi cấp_2": "Quảng Trị",
+      "Ký hiệu_2": "QTR"
+    },
+    {
+      "STT": "10",
+      "Nơi cấp": "Đồng Tháp",
+      "Ký hiệu": "DOT",
+      "STT_2": "27",
+      "Nơi cấp_2": "Sơn La",
+      "Ký hiệu_2": "SOL"
+    },
+    {
+      "STT": "11",
+      "Nơi cấp": "Gia Lai",
+      "Ký hiệu": "GIL",
+      "STT_2": "28",
+      "Nơi cấp_2": "Tây Ninh",
+      "Ký hiệu_2": "TAN"
+    },
+    {
+      "STT": "12",
+      "Nơi cấp": "Hà Nội",
+      "Ký hiệu": "HAN",
+      "STT_2": "29",
+      "Nơi cấp_2": "Thái Nguyên",
+      "Ký hiệu_2": "THN"
+    },
+    {
+      "STT": "13",
+      "Nơi cấp": "Hà Tĩnh",
+      "Ký hiệu": "HAT",
+      "STT_2": "30",
+      "Nơi cấp_2": "Thanh Hóa",
+      "Ký hiệu_2": "THH"
+    },
+    {
+      "STT": "14",
+      "Nơi cấp": "Hải Phòng",
+      "Ký hiệu": "HAP",
+      "STT_2": "31",
+      "Nơi cấp_2": "Huế",
+      "Ký hiệu_2": "HUE"
+    },
+    {
+      "STT": "15",
+      "Nơi cấp": "Hưng Yên",
+      "Ký hiệu": "HUY",
+      "STT_2": "32",
+      "Nơi cấp_2": "TP. Hồ Chí Minh",
+      "Ký hiệu_2": "HCM"
+    },
+    {
+      "STT": "16",
+      "Nơi cấp": "Khánh Hòa",
+      "Ký hiệu": "KHH",
+      "STT_2": "33",
+      "Nơi cấp_2": "Tuyên Quang",
+      "Ký hiệu_2": "TUQ"
+    },
+    {
+      "STT": "17",
+      "Nơi cấp": "Lai Châu",
+      "Ký hiệu": "LAC",
+      "STT_2": "34",
+      "Nơi cấp_2": "Vĩnh Long",
+      "Ký hiệu_2": "VIL"
+    }
+  ],
+  "footnotes": []
+}

@@ -1,32 +1,34 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
   "table_number": "8",
-  "table_title": "Bảng 8 - Phân loại đất sét theo sức kháng xuyên",
+  "part_id": null,
+  "title": "Bảng 8 - Phân loại đất sét theo sức kháng xuyên",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 2,
   "headers": [
     "Tên đất sét theo sức kháng xuyên đơn vị",
-    "Sức kháng xuyên $p_{x}$MPa"
+    "Sức kháng xuyên $p_{x}$<br>MPa"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Tên đất sét theo sức kháng xuyên đơn vị": "Rất bền",
-      "Sức kháng xuyên $p_{x}$MPa": "$p_{x}$ ≥ 0,2"
+      "Sức kháng xuyên $p_{x}$<br>MPa": "$p_{x}$ ≥ 0,2"
     },
     {
-      "_row_id": 2,
       "Tên đất sét theo sức kháng xuyên đơn vị": "Bền",
-      "Sức kháng xuyên $p_{x}$MPa": "0,2 > $p_{x}$ > 0,1"
+      "Sức kháng xuyên $p_{x}$<br>MPa": "0,2 > $p_{x}$ > 0,1"
     },
     {
-      "_row_id": 3,
       "Tên đất sét theo sức kháng xuyên đơn vị": "Bền vừa",
-      "Sức kháng xuyên $p_{x}$MPa": "0,1 > $p_{x}$ ≥ 0,05"
+      "Sức kháng xuyên $p_{x}$<br>MPa": "0,1 > $p_{x}$ ≥ 0,05"
     },
     {
-      "_row_id": 4,
       "Tên đất sét theo sức kháng xuyên đơn vị": "Yếu",
-      "Sức kháng xuyên $p_{x}$MPa": "$p_{x}$ < 0,05"
+      "Sức kháng xuyên $p_{x}$<br>MPa": "$p_{x}$ < 0,05"
     }
   ],
   "footnotes": []

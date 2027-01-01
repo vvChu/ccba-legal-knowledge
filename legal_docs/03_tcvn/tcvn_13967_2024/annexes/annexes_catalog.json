@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_13967_2024",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_cac_hinh_minh_hoa",
+      "code": "PHỤ LỤC A",
+      "title": "Các hình minh họa",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_cac_hinh_minh_hoa.md",
+      "sha256": "5362122b20d80610695a0084ec2936e9895e502b721bb21829ce0d5c3cd5bb94",
+      "clauses_count": 10,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    }
+  ]
+}

@@ -45,7 +45,7 @@ Nghị định này quy định chi tiết thi hành một số nội dung của
 **1.** Nghị định này áp dụng đối với cơ quan, tổ chức, cá nhân trong nước; tổ chức, cá nhân nước ngoài hoạt động đầu tư xây dựng trên lãnh thổ Việt Nam.
 
 <a id="dieu-2-khoan-2"></a>
-**2.** Các tổ chức, cá nhân trong nước hoạt động đầu tư xây dựng tại nước ngoài thực hiện theo quy định riêng tại Mục 2 Chương V Nghị định này và các quy định pháp luật có liên quan.
+**2.** Các tổ chức, cá nhân trong nước hoạt động đầu tư xây dựng tại nước ngoài thực hiện theo quy định riêng tại Mục 2 Chương V Nghị định này và các quy định pháp luật có liên quan.
 
 <a id="dieu-2-khoan-3"></a>
 **3.** Đối với dự án sử dụng vốn hỗ trợ phát triển chính thức (ODA), vốn vay ưu đãi của nhà tài trợ nước ngoài thực hiện theo quy định của Nghị định này và pháp luật về quản lý sử dụng vốn ODA và vốn vay ưu đãi của các nhà tài trợ nước ngoài; trường hợp quy định của điều ước quốc tế về vốn ODA đã được ký kết có quy định khác quy định của Nghị định này thì áp dụng theo Điều ước quốc tế.
@@ -213,7 +213,7 @@ b) Việc công bố các tiêu chuẩn cơ sở phải tuân thủ chặt chẽ
 
 # __Chương II__
 
-__    LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN, QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG__
+__    LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN, QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG__
 
 ## __Mục 1. LẬP, THẨM ĐỊNH, PHÊ DUYỆT DỰ ÁN ĐẦU TƯ XÂY DỰNG__
 
@@ -3038,3 +3038,56 @@ Trường hợp công trình xây dựng đã cấp giấy phép xây dựng, vi
 
 <a id="dieu-111-khoan-2"></a>
 **2.** Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
+
+- 📄 **[Phụ lục I - Mẫu số 01: Tờ trình thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md)**
+- 📄 **[Phụ lục I - Mẫu số 02: Thông báo kết quả thẩm định báo cáo nghiên cứu khả thi đầu tư xây dựng](./templates/phu_luc_i/mau_02_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
+- 📄 **[Phụ lục I - Mẫu số 03: Quyết định phê duyệt dự án](./templates/phu_luc_i/mau_03_quyet_dinh_phe_duyet_du_an.md)**
+- 📄 **[Phụ lục I - Mẫu số 04: Tờ trình thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở](./templates/phu_luc_i/mau_04_to_trinh_tham_dinh_thiet_ke_xay_dung_trien.md)**
+- 📄 **[Phụ lục I - Mẫu số 05: Báo cáo kết quả thẩm tra thiết kế xây dựng](./templates/phu_luc_i/mau_05_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu số 06: Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở](./templates/phu_luc_i/mau_06_thong_bao_ket_qua_tham_dinh_thiet_ke_xay.md)**
+- 📄 **[Phụ lục I - Mẫu số 07: Quyết định phê duyệt thiết kế xây dựng triển khai sau thiết kế cơ sở](./templates/phu_luc_i/mau_07_quyet_dinh_phe_duyet_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu số 08: Mẫu dấu thẩm định, thẩm tra, phê duyệt thiết kế xây dựng](./templates/phu_luc_i/mau_08_mau_dau_tham_dinh_tham_tra_phe_duyet_thiet.md)**
+- 📄 **[Phụ lục II - Mẫu số 01: Đơn đề nghị cấp giấy phép xây dựng (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/ Tượng đài, tranh hoành tráng/Nhà ở ri](./templates/phu_luc_ii/mau_01_don_de_nghi_cap_giay_phep_xay_dung_su_dung.md)**
+- 📄 **[Phụ lục II - Mẫu số 02: Đơn đề nghị điều chỉnh/gia hạn/cấp lại giấy phép xây dựng (Sử dụng cho: Công trình/Nhà ở riêng lẻ)](./templates/phu_luc_ii/mau_02_don_de_nghi_dieu_chinh_gia_han_cap_lai.md)**
+- 📄 **[Phụ lục II - Mẫu số 03: Giấy phép xây dựng (Sử dụng cho công trình không theo tuyến)](./templates/phu_luc_ii/mau_03_giay_phep_xay_dung_su_dung_cho_cong_trinh.md)**
+- 📄 **[Phụ lục II - Mẫu số 04: Giấy phép xây dựng (Sử dụng cho công trình ngầm)](./templates/phu_luc_ii/mau_04_giay_phep_xay_dung_su_dung_cho_cong_trinh.md)**
+- 📄 **[Phụ lục II - Mẫu số 05: Giấy phép xây dựng (Sử dụng cho công trình theo tuyến)](./templates/phu_luc_ii/mau_05_giay_phep_xay_dung_su_dung_cho_cong_trinh.md)**
+- 📄 **[Phụ lục II - Mẫu số 06: Giấy phép xây dựng (Sử dụng cấp theo giai đoạn của công trình không theo tuyến)](./templates/phu_luc_ii/mau_06_giay_phep_xay_dung_su_dung_cap_theo_giai.md)**
+- 📄 **[Phụ lục II - Mẫu số 07: Giấy phép xây dựng (Sử dụng cấp theo giai đoạn của công trình theo tuyến)](./templates/phu_luc_ii/mau_07_giay_phep_xay_dung_su_dung_cap_theo_giai.md)**
+- 📄 **[Phụ lục II - Mẫu số 08: Giấy phép xây dựng (Sử dụng cấp cho dự án)](./templates/phu_luc_ii/mau_08_giay_phep_xay_dung_su_dung_cap_cho_du_an.md)**
+- 📄 **[Phụ lục II - Mẫu số 09: Giấy phép xây dựng (Sử dụng cho nhà ở riêng lẻ)](./templates/phu_luc_ii/mau_09_giay_phep_xay_dung_su_dung_cho_nha_o_rieng.md)**
+- 📄 **[Phụ lục II - Mẫu số 10: Giấy phép sửa chữa, cải tạo công trình](./templates/phu_luc_ii/mau_10_giay_phep_sua_chua_cai_tao_cong_trinh.md)**
+- 📄 **[Phụ lục II - Mẫu số 11: Giấy phép di dời công trình](./templates/phu_luc_ii/mau_11_giay_phep_di_doi_cong_trinh.md)**
+- 📄 **[Phụ lục II - Mẫu số 12: Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, nhà ở riêng lẻ)](./templates/phu_luc_ii/mau_12_giay_phep_xay_dung_co_thoi_han_su_dung_cho.md)**
+- 📄 **[Phụ lục II - Mẫu số 13: Mẫu dấu của cơ quan thực hiện cấp giấy phép xây dựng](./templates/phu_luc_ii/mau_13_mau_dau_cua_co_quan_thuc_hien_cap_giay.md)**
+- 📄 **[Phụ lục III - Mẫu số 01: Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là tổ chức)](./templates/phu_luc_iii/mau_01_don_de_nghi_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 02: Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất](./templates/phu_luc_iii/mau_02_bao_cao_cac_cong_viec_du_an_da_thuc_hien.md)**
+- 📄 **[Phụ lục III - Mẫu số 03: Giấy ủy quyền](./templates/phu_luc_iii/mau_03_giay_uy_quyen.md)**
+- 📄 **[Phụ lục III - Mẫu số 04: Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là cá nhân)](./templates/phu_luc_iii/mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 05: Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài](./templates/phu_luc_iii/mau_05_quyet_dinh_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 06: Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân](./templates/phu_luc_iii/mau_06_quyet_dinh_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 07: Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài](./templates/phu_luc_iii/mau_07_quyet_dinh_dieu_chinh_giay_phep_hoat_dong.md)**
+- 📄 **[Phụ lục III - Mẫu số 08: Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng](./templates/phu_luc_iii/mau_08_don_de_nghi_dieu_chinh_giay_phep_hoat_dong.md)**
+- 📄 **[Phụ lục III - Mẫu số 09: Báo cáo tình hình hoạt động của nhà thầu nước ngoài (Định kỳ và khi hoàn thành công trình)](./templates/phu_luc_iii/mau_09_bao_cao_tinh_hinh_hoat_dong_cua_nha_thau.md)**
+- 📄 **[Phụ lục III - Mẫu số 10: Thông báo văn phòng điều hành của nhà thầu nước ngoài](./templates/phu_luc_iii/mau_10_thong_bao_van_phong_dieu_hanh_cua_nha_thau.md)**
+- 📄 **[Phụ lục IV - Mẫu số 01: Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iv/mau_01_don_de_nghi_cap_chung_chi_hanh_nghe_hoat.md)**
+- 📄 **[Phụ lục IV - Mẫu số 02: Tờ khai đăng ký sát hạch cấp chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iv/mau_02_to_khai_dang_ky_sat_hach_cap_chung_chi.md)**
+- 📄 **[Phụ lục IV - Mẫu số 03: Đơn đề nghị chuyển đổi chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iv/mau_03_don_de_nghi_chuyen_doi_chung_chi_hanh_nghe.md)**
+- 📄 **[Phụ lục IV - Mẫu số 04: Đơn đề nghị cấp chứng chỉ năng lực hoạt động xây dựng](./templates/phu_luc_iv/mau_04_don_de_nghi_cap_chung_chi_nang_luc_hoat.md)**
+- 📄 **[Phụ lục IV - Mẫu số 05: Bản khai kinh nghiệm công tác chuyên môn và xác định hạng của chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iv/mau_05_ban_khai_kinh_nghiem_cong_tac_chuyen_mon.md)**
+- 📄 **[Phụ lục IV - Mẫu số 06: Mẫu chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iv/mau_06_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung.md)**
+- 📄 **[Phụ lục IV - Mẫu số 07: Mẫu chứng chỉ năng lực hoạt động xây dựng](./templates/phu_luc_iv/mau_07_mau_chung_chi_nang_luc_hoat_dong_xay_dung.md)**
+- 📄 **[Phụ lục V - Mẫu số 01: Đơn đề nghị công nhận tổ chức xã hội nghề nghiệp đủ điều kiện cấp chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_v/mau_01_don_de_nghi_cong_nhan_to_chuc_xa_hoi_nghe.md)**
+- 📄 **[Phụ lục V - Mẫu số 02: Đơn đề nghị công nhận tổ chức xã hội nghề nghiệp đủ điều kiện cấp chứng chỉ năng lực hoạt động xây dựng](./templates/phu_luc_v/mau_02_don_de_nghi_cong_nhan_to_chuc_xa_hoi_nghe.md)**
+- 📊 **[Phụ lục VI: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./annexes/phu_luc_vi_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md)**
+- 📊 **[Phụ lục VII: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG](./annexes/phu_luc_vii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md)**
+- 📊 **[Phụ lục VIII: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG, CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG](./annexes/phu_luc_viii_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat.md)**
+- 📊 **[Phụ lục IX: PHÂN LOẠI DỰ ÁN ĐẦU TƯ XÂY DỰNG THEO CÔNG NĂNG PHỤC VỤ VÀ TÍNH CHẤT CHUYÊN NGÀNH CỦA CÔNG TRÌNH](./annexes/phu_luc_ix_phan_loai_du_an_dau_tu_xay_dung_theo_cong.md)**
+- 📊 **[Phụ lục X: DANH MỤC CÔNG TRÌNH ẢNH HƯỞNG LỚN ĐẾN AN TOÀN, LỢI ÍCH CỘNG ĐỒNG](./annexes/phu_luc_x_danh_muc_cong_trinh_anh_huong_lon_den_an.md)**

@@ -1,32 +1,39 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_a_1",
   "table_number": "A.1",
-  "table_title": "Bảng A.1 - Trọng lượng đơn vị của một số vật liệu",
+  "part_id": null,
+  "title": "Bảng A.1 - Trọng lượng đơn vị của một số vật liệu",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": "Đơn vị tính bằng kilôniutơn trên mét khối",
+  "rows_count": 5,
+  "columns_count": 2,
+  "headers": [
+    "Vật liệu",
+    "Giá trị"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Vật liệu": "1. Nhôm",
       "Giá trị": "27,0"
     },
     {
-      "_row_id": 2,
       "Vật liệu": "2. Thép",
       "Giá trị": "78,5"
     },
     {
-      "_row_id": 3,
       "Vật liệu": "3. Bê tông nặng không có cốt thép",
       "Giá trị": "24,0"
     },
     {
-      "_row_id": 4,
       "Vật liệu": "4. Bê tông nặng có cốt thép",
       "Giá trị": "25,0"
     },
     {
-      "_row_id": 5,
       "Vật liệu": "5. Kính tấm",
       "Giá trị": "25,0"
     }
-  ]
+  ],
+  "footnotes": []
 }

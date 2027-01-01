@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
+  "table_number": "06",
+  "part_id": null,
+  "title": "Bang 06",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 10,
   "columns_count": 5,
   "headers": [
@@ -9,7 +16,7 @@
     "Sức cản đơn vị A (s2/l6) — Độ nhám vừa",
     "Sức cản đơn vị A (s2/l6) — Độ nhám nhỏ nhất"
   ],
-  "records": [
+  "rows": [
     {
       "Đường kính danh định DN": "20",
       "Đường kính tính toán (mm)": "20,25",

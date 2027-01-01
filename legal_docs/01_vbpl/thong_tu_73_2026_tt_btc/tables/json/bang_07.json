@@ -1,11 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
   "table_number": "07",
+  "part_id": null,
   "title": "Bảng 07 (Điều 5. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 9,
-  "columns_count": 8,
+  "unit": null,
+  "rows_count": 8,
+  "columns_count": 7,
   "headers": [
     "Số TT",
     "Danh mục",
@@ -13,10 +16,9 @@
     "Số lượng",
     "Giá đơn vị (đồng)",
     "Giá trị còn lại (đồng)",
-    "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)",
-    "col_8"
+    "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "I",
       "Danh mục": "Vật tư, vật liệu, thiết bị tồn đọng giao cho đơn vị tiếp nhận",
@@ -24,8 +26,7 @@
       "Số lượng": "Vật tư, vật liệu, thiết bị tồn đọng giao cho đơn vị tiếp nhận",
       "Giá đơn vị (đồng)": "Vật tư, vật liệu, thiết bị tồn đọng giao cho đơn vị tiếp nhận",
       "Giá trị còn lại (đồng)": "Vật tư, vật liệu, thiết bị tồn đọng giao cho đơn vị tiếp nhận",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "Vật tư, vật liệu, thiết bị tồn đọng giao cho đơn vị tiếp nhận",
-      "col_8": "Vật tư, vật liệu, thiết bị tồn đọng giao cho đơn vị tiếp nhận"
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "Vật tư, vật liệu, thiết bị tồn đọng giao cho đơn vị tiếp nhận"
     },
     {
       "Số TT": "1",
@@ -34,8 +35,7 @@
       "Số lượng": "",
       "Giá đơn vị (đồng)": "",
       "Giá trị còn lại (đồng)": "",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "",
-      "col_8": ""
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": ""
     },
     {
       "Số TT": "2",
@@ -44,8 +44,7 @@
       "Số lượng": "",
       "Giá đơn vị (đồng)": "",
       "Giá trị còn lại (đồng)": "",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "",
-      "col_8": ""
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": ""
     },
     {
       "Số TT": "...",
@@ -54,8 +53,7 @@
       "Số lượng": "",
       "Giá đơn vị (đồng)": "",
       "Giá trị còn lại (đồng)": "",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "",
-      "col_8": ""
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": ""
     },
     {
       "Số TT": "II",
@@ -64,8 +62,7 @@
       "Số lượng": "Vật tư, vật liệu, thiết bị tồn đọng xử lý theo quy định",
       "Giá đơn vị (đồng)": "Vật tư, vật liệu, thiết bị tồn đọng xử lý theo quy định",
       "Giá trị còn lại (đồng)": "Vật tư, vật liệu, thiết bị tồn đọng xử lý theo quy định",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "Vật tư, vật liệu, thiết bị tồn đọng xử lý theo quy định",
-      "col_8": "Vật tư, vật liệu, thiết bị tồn đọng xử lý theo quy định"
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "Vật tư, vật liệu, thiết bị tồn đọng xử lý theo quy định"
     },
     {
       "Số TT": "1",
@@ -74,8 +71,7 @@
       "Số lượng": "",
       "Giá đơn vị (đồng)": "",
       "Giá trị còn lại (đồng)": "",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "",
-      "col_8": ""
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": ""
     },
     {
       "Số TT": "2",
@@ -84,8 +80,7 @@
       "Số lượng": "",
       "Giá đơn vị (đồng)": "",
       "Giá trị còn lại (đồng)": "",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "",
-      "col_8": ""
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": ""
     },
     {
       "Số TT": "...",
@@ -94,8 +89,7 @@
       "Số lượng": "",
       "Giá đơn vị (đồng)": "",
       "Giá trị còn lại (đồng)": "",
-      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": "",
-      "col_8": ""
+      "Đơn vị tiếp nhận hoặc xử lý theo quy định (nếu có)": ""
     }
   ],
   "footnotes": []

@@ -81,7 +81,7 @@ trong đó:
 &nbsp;&nbsp;&nbsp;&nbsp;\- là hệ số phụ thuộc vào đặc điểm lớp đất nằm trên lớp dính, loại cọc và phương pháp hạ cọc, cố kết của đất trong quá trình thi công và phương pháp xác định $c_{u}$. Khi không đầy đủ những thông tin này có thể tra  trên biểu đồ Hình G.1 (theo Phụ lục A của tiêu chuẩn AS 2159 -1978).
 
 
-<!-- DIAGRAM: word/media/image59.png -->
+
 
 Sức kháng cắt không thoát nước $C_{u}$, kPa
 
@@ -107,13 +107,13 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $k_{i}$ là hệ số áp lực ngang của đất lên cọc, phụ thuộc vào loại cọc: cọc chuyển vị (đóng, ép) hay cọc thay thế (khoan nhồi hoặc barrette);
 
-&nbsp;&nbsp;&nbsp;&nbsp;\- $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là ứng suất pháp hiệu quả theo phương đứng trung bình trong lớp đất thứ “i”;
+&nbsp;&nbsp;&nbsp;&nbsp;\- $\sigma _{v,z}$ là ứng suất pháp hiệu quả theo phương đứng trung bình trong lớp đất thứ “i”;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $_{i}$ là góc ma sát giữa đất và cọc, thông thường đối với cọc bê tông $_{i}$ lấy bằng góc ma sát trong của đất $_{i}$, đối với cọc thép $_{i}$ lấy bằng 2$_{i}$/3.
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Theo công thức (G.6) thì càng xuống sâu, cường độ sức kháng trên thân cọc càng tăng. Tuy nhiên nó chỉ tăng đến độ sâu giới hạn $Z_{L}$ nào đó bằng khoảng 15 lần đến 20 lần đường kính cọc, d, rồi thôi không tăng nữa. Vì vậy cường độ sức kháng trên thân cọc trong đất rời có thể tính như sau:
 
-&nbsp;&nbsp;&nbsp;&nbsp;\- Trên đoạn cọc có độ sâu nhỏ hơn $Z_{L}$ , fi = k $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$
+&nbsp;&nbsp;&nbsp;&nbsp;\- Trên đoạn cọc có độ sâu nhỏ hơn $Z_{L}$ , fi = k $\sigma '_{V,Z}$
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Trên đoạn cọc có độ sâu bằng và lớn hơn $Z_{L}$ , fi = k $\sigma '_{V,ZL}_{.}$
 
@@ -223,13 +223,6 @@ d là đường kính tiết diện cọc tròn, hoặc cạnh tiết diện c�
 1) Đối với các loại đất cát, nếu trị số $N_{P}$ > 50 thì chỉ lấy $N_{P}$ = 50; nếu trị số $N_{S,i}$ lớn hơn 50 thì lấy $N_{S,i}$ = 50.
 
 2) Đối với nền đá và nền ít bị nén như sỏi cuội ở trạng thái chặt, khi trị số $N_{P}$ > 100 có thể lấy $q_{b}$ = 20 Mpa cho trường hợp cọc đóng. Riêng đối với cọc khoan nhồi và barrette thì sức kháng mũi phụ thuộc chủ yếu vào chất lượng thi công cọc, nếu có biện pháp tin cậy làm sạch mũi cọc và bơm vữa xi măng gia cường đất dưới mũi cọc thì có thể lấy giá trị $q_{b}$ như trường hợp cọc đóng.
-
-
-$$\begin{aligned}
-\text{a) Hệ số } \alpha_p: \quad & (1,0 \text{ , } 0,35) \text{ và } (0,5 \text{ , } 0,8) \\
-\text{b) Hệ số } f_L: \quad & (1,0 \text{ , } 50) \text{ và } (0,7 \text{ , } 120)
-\end{aligned}$$
-<!-- formula_id: "F_TCVN_10304_2014_RID134" -->
 
 
 <a id="bang-bang-phu-luc-g"></a>
@@ -402,27 +395,27 @@ Lời nói đầu
 ## 7  THIẾT KẾ MÓNG CỌC
 
 
-<a id="muc-7-1"></a>
+<a id="phu-luc-g-muc-7-1"></a>
 ### 7.1  Những chỉ dẫn cơ bản về tính toán
 
 
-<a id="muc-7-2"></a>
+<a id="phu-luc-g-muc-7-2"></a>
 ### 7.2  Xác định sức chịu tải của cọc theo các chỉ tiêu cơ lý đất đá
 
 
-<a id="muc-7-3"></a>
+<a id="phu-luc-g-muc-7-3"></a>
 ### 7.3  Xác định sức chịu tải của cọc theo kết quả thí nghiệm hiện trường
 
 
-<a id="muc-7-4"></a>
+<a id="phu-luc-g-muc-7-4"></a>
 ### 7.4  Tính toán cọc và móng cọc theo biến dạng
 
 
-<a id="muc-7-5"></a>
+<a id="phu-luc-g-muc-7-5"></a>
 ### 7.5  Đặc điểm thiết kế nhóm cọc kích thước lớn và đài dạng tấm
 
 
-<a id="muc-7-6"></a>
+<a id="phu-luc-g-muc-7-6"></a>
 ### 7.6  Đặc điểm thiết kế móng cọc khi cải tạo xây dựng lại nhà và công trình
 
 

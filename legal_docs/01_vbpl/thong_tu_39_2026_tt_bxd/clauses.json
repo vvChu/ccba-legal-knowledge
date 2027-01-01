@@ -13,6 +13,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +35,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-12",
         "dieu-15-khoan-3",
@@ -60,6 +66,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -75,10 +84,13 @@
     "line_start": 77,
     "line_end": 80,
     "pdf_page_start": 2,
-    "pdf_page_end": 3,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -98,6 +110,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -117,6 +132,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-3-khoan-7"
       ],
@@ -140,6 +158,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -159,6 +180,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -177,10 +201,14 @@
     "pdf_page_end": 3,
     "adjacency": {
       "tables": [
-        "bang_01",
         "bang_02"
       ],
       "templates": [],
+      "annexes": [
+        "phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-14-khoan-1",
         "dieu-6"
@@ -203,10 +231,13 @@
     "pdf_page_start": 3,
     "pdf_page_end": 4,
     "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
+      "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-7"
       ],
@@ -230,6 +261,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -249,6 +283,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -268,6 +305,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -286,9 +326,12 @@
     "pdf_page_end": 4,
     "adjacency": {
       "tables": [],
-      "templates": [
+      "templates": [],
+      "annexes": [
         "phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -308,6 +351,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -327,6 +373,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -346,6 +395,11 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -365,6 +419,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -384,6 +441,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -402,9 +462,12 @@
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
-      "templates": [
+      "templates": [],
+      "annexes": [
         "phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -424,6 +487,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -443,6 +509,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -461,12 +530,15 @@
     "pdf_page_end": 5,
     "adjacency": {
       "tables": [
-        "bang_01",
         "bang_02"
       ],
-      "templates": [
-        "phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon"
+      "templates": [],
+      "annexes": [
+        "phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon",
+        "phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -486,6 +558,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -505,6 +580,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -524,6 +602,11 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [
+        "phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -543,6 +626,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-5-khoan-2",
         "dieu-5-khoan-3"
@@ -565,6 +651,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -584,6 +673,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-5-khoan-4"
       ],
@@ -605,6 +697,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -624,6 +719,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -643,6 +741,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-3-khoan-3"
       ],
@@ -664,6 +765,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -683,6 +787,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -702,6 +809,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -721,6 +831,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -740,6 +853,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -759,6 +875,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -781,8 +900,11 @@
         "phu_luc_iv_mau_01_phieu_de_nghi_dang_tai_thong_tin",
         "phu_luc_iv_mau_02_phieu_dang_ky_tai_khoan",
         "phu_luc_iv_mau_03_phieu_thay_doi_thong_tin_tai_khoan",
-        "phu_luc_v_mau_02_van_ban_dien_tu_cung_cap_thong_tin_trong"
+        "phu_luc_v_mau_02_van_ban_dien_tu_cung_cap_thong_tin"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -802,6 +924,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -821,6 +946,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_212_2026_nd_cp"
@@ -842,6 +970,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -861,6 +992,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_212_2026_nd_cp"
@@ -882,6 +1016,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-10",
         "dieu-11-khoan-1",
@@ -905,6 +1042,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -927,8 +1067,11 @@
         "phu_luc_iv_mau_01_phieu_de_nghi_dang_tai_thong_tin",
         "phu_luc_iv_mau_02_phieu_dang_ky_tai_khoan",
         "phu_luc_iv_mau_03_phieu_thay_doi_thong_tin_tai_khoan",
-        "phu_luc_v_mau_01_ngay_thang_nam"
+        "phu_luc_v_mau_01_van_ban_dien_tu_de_nghi_cung_cap_thong_tin"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-10-khoan-3",
         "dieu-7-khoan-2"
@@ -953,6 +1096,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -972,6 +1118,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-10-khoan-3"
       ],
@@ -993,6 +1142,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-11"
       ],
@@ -1014,6 +1166,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1033,6 +1188,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-11-khoan-1"
       ],
@@ -1054,6 +1212,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-7-khoan-4"
       ],
@@ -1077,6 +1238,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-13"
       ],
@@ -1098,6 +1262,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1117,6 +1284,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1136,6 +1306,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1155,6 +1328,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_212_2026_nd_cp"
@@ -1176,6 +1352,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_212_2026_nd_cp"
@@ -1197,9 +1376,12 @@
     "adjacency": {
       "tables": [],
       "templates": [
-        "phu_luc_v_mau_01_ngay_thang_nam",
-        "phu_luc_v_mau_02_van_ban_dien_tu_cung_cap_thong_tin_trong"
+        "phu_luc_v_mau_01_van_ban_dien_tu_de_nghi_cung_cap_thong_tin",
+        "phu_luc_v_mau_02_van_ban_dien_tu_cung_cap_thong_tin"
       ],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "nghi_dinh_212_2026_nd_cp"
@@ -1221,6 +1403,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1240,6 +1425,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1259,6 +1447,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "24/2025/TT-BXD"
@@ -1276,10 +1467,13 @@
     "line_start": 378,
     "line_end": 379,
     "pdf_page_start": 11,
-    "pdf_page_end": 12,
+    "pdf_page_end": 11,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1295,12 +1489,104 @@
     "line_start": 381,
     "line_end": 384,
     "pdf_page_start": 12,
-    "pdf_page_end": 68,
+    "pdf_page_end": 12,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-i",
+    "anchor": "phu-luc-i",
+    "title": "Phụ lục I — DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+    "breadcrumb": "39/2026/TT-BXD > Phụ lục (phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon) > Phụ lục I — DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+    "source_file": "annexes/phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 141,
+    "pdf_page_start": 13,
+    "pdf_page_end": 25,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-ii",
+    "anchor": "phu-luc-ii",
+    "title": "Phụ lục II — DỮ LIỆU VỀ DỰ ÁN ĐẦU TƯ XÂY DỰNG, CÔNG TRÌNH XÂY DỰNG, NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG ĐƯỢC THU THẬP, CẬP NHẬT ĐỂ TẠO LẬP CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰ",
+    "breadcrumb": "39/2026/TT-BXD > Phụ lục (phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong) > Phụ lục II — DỮ LIỆU VỀ DỰ ÁN ĐẦU TƯ XÂY DỰNG, CÔNG TRÌNH XÂY DỰNG, NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG ĐƯỢC",
+    "source_file": "annexes/phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 194,
+    "pdf_page_start": 26,
+    "pdf_page_end": 51,
+    "adjacency": {
+      "tables": [
+        "bang_02"
+      ],
+      "templates": [],
+      "annexes": [
+        "phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong",
+        "phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [
+        "dieu-3-khoan-4",
+        "dieu-3-khoan-5"
+      ],
+      "external_refs": [
+        "Luat-Xay-dung-2025-135-2025-QH15",
+        "nghi_dinh_207_2026_nd_cp",
+        "nghi_dinh_217_2026_nd_cp"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-iii",
+    "anchor": "phu-luc-iii",
+    "title": "Phụ lục III — THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG",
+    "breadcrumb": "39/2026/TT-BXD > Phụ lục (phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung) > Phụ lục III — THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG",
+    "source_file": "annexes/phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 46,
+    "pdf_page_start": 52,
+    "pdf_page_end": 58,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon",
+        "phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [
+        "dieu-15-khoan-3",
+        "dieu-3-khoan-7"
+      ],
+      "external_refs": [
+        "nghi_dinh_212_2026_nd_cp",
+        "nghi_dinh_217_2026_nd_cp"
+      ]
     },
     "cong_bao_number": "Đang cập nhật"
   }

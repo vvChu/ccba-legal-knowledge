@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_12",
   "table_number": "12",
+  "part_id": null,
   "title": "Bảng 12 (Điều 2: Giám đốc Ban quản lý dự án, cơ quan thanh toán (cụ thể tên cơ quan) và các đơn vị có liên quan (chi tiết các tên)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 5,
+  "unit": null,
+  "rows_count": 4,
   "columns_count": 5,
   "headers": [
     "Số TT",
@@ -13,7 +16,7 @@
     "Giá trị phân bổ (đồng)",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "",
       "Tên dự án được giao quản lý": "Tổng cộng",

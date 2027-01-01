@@ -959,5 +959,3 @@ __ĐIỀU KHOẢN THI HÀNH__
 
 <a id="dieu-38-khoan-3"></a>
 **3.** Nghị định số 10/2021/NĐ-CP ngày 09 tháng 02 năm 2021 của Chính phủ về quản lý chi phí đầu tư xây dựng hết hiệu lực kể từ ngày Nghị định này có hiệu lực.
-
-

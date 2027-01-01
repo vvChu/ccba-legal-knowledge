@@ -8,7 +8,7 @@ description: QCVN 10:2024/BXD — Quy chuẩn kỹ thuật quốc gia về Xây 
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2024-08-01'
 resource: legal_docs/02_qcvn/qcvn_10_2024_bxd/qcvn_10_2024_bxd.md
 id: QCVN-10-2024-BXD
 doc_id: QCVN-10-2024-BXD
@@ -110,9 +110,9 @@ National technical regulation on constructions accessibility
 <a id="muc-1-1-2"></a>
 ### 1.1.2  Các công trình xây dựng phải đảm bảo tiếp cận sử dụng cho người gặp khó khăn khi tiếp cận bao gồm:
 
-a) \- Nhà chung cư;
+a) Nhà chung cư;
 
-b) \- Công trình công cộng:
+b) Công trình công cộng:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Công trình giáo dục, đào tạo, nghiên cứu;
 
@@ -126,7 +126,7 @@ b) \- Công trình công cộng:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Công trình thương mại, dịch vụ.
 
-c) \- Công trình hạ tầng kỹ thuật đô thị:
+c) Công trình hạ tầng kỹ thuật đô thị:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Công trình giao thông đô thị: nhà ga, bến tàu, bến xe, đường và hè phố, hầm đi bộ, cầu vượt bộ hành;
 
@@ -952,4 +952,4 @@ Toàn bộ 2 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
 - **Tra cứu 2 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

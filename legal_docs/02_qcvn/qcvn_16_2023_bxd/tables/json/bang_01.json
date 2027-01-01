@@ -1,13 +1,18 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "1",
-  "table_title": "Bảng 1 - Danh mục sản phẩm, hàng hóa vật liệu xây dựng",
+  "part_id": null,
+  "title": "Bảng 1 - Danh mục sản phẩm, hàng hóa vật liệu xây dựng",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 7,
   "headers": [
     "TT",
     "Tên sản phẩm",
     "Chỉ tiêu kỹ thuật",
-    "Mức yêu cầu",
     "Mức yêu cầu",
     "Phương pháp thử",
     "Quy cách mẫu",
@@ -15,7 +20,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "TT": "I",
       "Tên sản phẩm": "Xi măng, phụ gia cho xi măng và bê tông",
       "Chỉ tiêu kỹ thuật": "Xi măng, phụ gia cho xi măng và bê tông",
@@ -25,37 +29,33 @@
       "Mã HS": "Xi măng, phụ gia cho xi măng và bê tông"
     },
     {
-      "_row_id": 2,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "1. Cường độ nén, MPa, không nhỏ hơn:",
-      "Mức yêu cầu": "PC 50",
+      "Mức yêu cầu": "PC 40",
       "Phương pháp thử": "TCVN 6016:2011",
       "Quy cách mẫu": "Lấy mẫu ở 10 vị trí khác nhau trong cùng lô sản phẩm, mỗi vị trí lấy khoảng 4 kg. Lấy mẫu trung bình khoảng 20 kg",
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 3,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "&nbsp;&nbsp;\\- 3 ngày ± 45 min",
-      "Mức yêu cầu": "25",
+      "Mức yêu cầu": "21",
       "Phương pháp thử": "TCVN 6016:2011",
       "Quy cách mẫu": "Lấy mẫu ở 10 vị trí khác nhau trong cùng lô sản phẩm, mỗi vị trí lấy khoảng 4 kg. Lấy mẫu trung bình khoảng 20 kg",
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 4,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "&nbsp;&nbsp;\\- 28 ngày ± 8 h",
-      "Mức yêu cầu": "50",
+      "Mức yêu cầu": "40",
       "Phương pháp thử": "TCVN 6016:2011",
       "Quy cách mẫu": "Lấy mẫu ở 10 vị trí khác nhau trong cùng lô sản phẩm, mỗi vị trí lấy khoảng 4 kg. Lấy mẫu trung bình khoảng 20 kg",
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 5,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "2. Độ ổn định thể tích, xác định theo Le chatelier, mm, không lớn hơn",
@@ -65,7 +65,6 @@
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 6,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "3. Hàm lượng anhydric sunphuric ($SO_{3}$), %, không lớn hơn",
@@ -75,7 +74,6 @@
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 7,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "4. Hàm lượng magiê oxit (MgO), %, không lớn hơn",
@@ -85,17 +83,15 @@
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 8,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
-      "Chỉ tiêu kỹ thuật": "5. Hàm lượng mất khi nung (MKN), %, không lớn hơn\n&nbsp;&nbsp;\\- Khi không sử dụng phụ gia đá vôi\n&nbsp;&nbsp;\\- Khi sử dụng phụ gia đá vôi",
-      "Mức yêu cầu": "3,0\n3,5",
+      "Chỉ tiêu kỹ thuật": "5. Hàm lượng mất khi nung (MKN), %, không lớn hơn<br>&nbsp;&nbsp;\\- Khi không sử dụng phụ gia đá vôi<br>&nbsp;&nbsp;\\- Khi sử dụng phụ gia đá vôi",
+      "Mức yêu cầu": "3,0<br>3,5",
       "Phương pháp thử": "TCVN 141:2023",
       "Quy cách mẫu": "Lấy mẫu ở 10 vị trí khác nhau trong cùng lô sản phẩm, mỗi vị trí lấy khoảng 4 kg. Lấy mẫu trung bình khoảng 20 kg",
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 9,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "6. Hàm lượng cặn không tan (CKT), %, không lớn hơn",
@@ -105,7 +101,6 @@
       "Mã HS": "2523.29.90"
     },
     {
-      "_row_id": 10,
       "TT": "1",
       "Tên sản phẩm": "Xi măng poóc lăng",
       "Chỉ tiêu kỹ thuật": "(*) Cho phép hàm lượng MgO tới 6% nếu độ nở autoclave (xác định theo TCVN 8877:2011) của xi măng không lớn hơn 0,8%.",

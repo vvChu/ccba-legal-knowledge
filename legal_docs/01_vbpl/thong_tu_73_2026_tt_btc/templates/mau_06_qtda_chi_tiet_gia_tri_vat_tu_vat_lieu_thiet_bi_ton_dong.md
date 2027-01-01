@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 06/QTDA - Mẫu số 06/QTDA — Chi tiết giá trị vật tư, vật liệu, thiết
-  bị tồn đọng
+title: 'Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số
+  06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu
+  số 06/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 06/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 06/QTDA — Mẫu số 06/QTDA — Chi tiết giá trị vật tư, vật liệu, thiết bị tồn đọng
+# Mẫu số 06/QTDA — Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 
 ## CHI TIẾT GIÁ TRỊ VẬT TƯ, VẬT LIỆU, THIẾT BỊ TỒN ĐỌNG
 
 > [!NOTE]

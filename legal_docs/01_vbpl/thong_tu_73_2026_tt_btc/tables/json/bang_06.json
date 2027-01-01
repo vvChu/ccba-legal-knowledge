@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
   "table_number": "06",
+  "part_id": null,
   "title": "Bảng 06 (Điều 5. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 2,
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 8,
   "headers": [
     "Số TT",
@@ -16,7 +19,7 @@
     "Ngày đưa tài sản vào sử dụng",
     "Đơn vị tiếp nhận sử dụng (nếu có)"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1\n2\n…",
       "Tên và ký hiệu tài sản; quy mô, công suất (riêng đối với thiết bị ghi rõ thêm chủng loại, xuất xứ, năm sản xuất)": "...\n…\n…",

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
   "table_number": "8",
-  "table_title": "Bảng 8",
+  "part_id": null,
+  "title": "Bảng 8",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 3,
   "headers": [
     "Tên phòng",
     "Đơn vị tính",
@@ -10,10 +16,9 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Tên phòng": "1- Phòng học đặt các thiết bị phụ thuộc vào việc bố trí và chức năng thiết bị song không được nhỏ hơn\n2- Các phòng vẽ kĩ thuật, phòng thiết kế bài tập môn học và thiết kế tốt nghiệp\n3- Các phòng như trên (số 20) của các trường đại học kiến trúc và nghệ thuật cũng như các phòng mĩ thuật, hội hoạ, điêu khắc, các lớp sân khấu, âm nhạc và diễn tập.\n4- Phòng lưu trữ thuộc các phòng thiết kế bài tập môn học và thiết kế tốt nghiệp (phục vụ 2 phòng)\n&nbsp;&nbsp;\\- Trong các trường đại học kiến trúc nghệ thuật\n&nbsp;&nbsp;\\- Trong các trường đại học khác\n5- Phòng mô hình thuộc các phòng vẽ kĩ thuật\n&nbsp;&nbsp;\\- Trong các trường đại học kĩ thuật\n&nbsp;&nbsp;\\- Trong các trờng đại học kiến trúc xây dựng và mỹ thuật",
-      "Đơn vị tính": "cho một chỗ\n-\n-\nphòng\n-\n-\n-\n-",
-      "Diện tích ($m^{2}$)": "2,2\n3,6\n6,0\n36\n18\n36\n72"
+      "Tên phòng": "1- Phòng học đặt các thiết bị phụ thuộc vào việc bố trí và chức năng thiết bị song không được nhỏ hơn<br>2- Các phòng vẽ kĩ thuật, phòng thiết kế bài tập môn học và thiết kế tốt nghiệp<br>3- Các phòng như trên (số 20) của các trường đại học kiến trúc và nghệ thuật cũng như các phòng mĩ thuật, hội hoạ, điêu khắc, các lớp sân khấu, âm nhạc và diễn tập.<br>4- Phòng lưu trữ thuộc các phòng thiết kế bài tập môn học và thiết kế tốt nghiệp (phục vụ 2 phòng)<br>&nbsp;&nbsp;\\- Trong các trường đại học kiến trúc nghệ thuật<br>&nbsp;&nbsp;\\- Trong các trường đại học khác<br>5- Phòng mô hình thuộc các phòng vẽ kĩ thuật<br>&nbsp;&nbsp;\\- Trong các trường đại học kĩ thuật<br>&nbsp;&nbsp;\\- Trong các trờng đại học kiến trúc xây dựng và mỹ thuật",
+      "Đơn vị tính": "cho một chỗ<br>-<br>-<br>phòng<br>-<br>-<br>-<br>-",
+      "Diện tích ($m^{2}$)": "2,2<br>3,6<br>6,0<br>36<br>18<br>36<br>72"
     }
   ],
   "footnotes": []

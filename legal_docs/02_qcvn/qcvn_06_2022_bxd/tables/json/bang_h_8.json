@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_8",
+  "table_number": "h_8",
+  "part_id": null,
   "title": "Bảng H.8 - Chiều cao PCCC lớn nhất cho phép bố trí một số gian phòng",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 6,
+  "columns_count": 4,
   "headers": [
     "Bậc chịu lửa của nhà",
     "Cấp nguy hiểm cháy kết cấu của nhà",

@@ -1,55 +1,53 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_13",
   "table_number": "13",
-  "table_title": "Bảng 13 - Năng lượng tính toán tương đương một nhát búa của máy rung",
+  "part_id": null,
+  "title": "Bảng 13 - Năng lượng tính toán tương đương một nhát búa của máy rung",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 8,
+  "columns_count": 2,
   "headers": [
-    "Lực xung kích của máy rungkN",
-    "Năng lượng tính toán tương đương một nhát búa của máy rungkJ"
+    "Lực xung kích của máy rung<br>kN",
+    "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ"
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Lực xung kích của máy rungkN": "100",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "45"
+      "Lực xung kích của máy rung<br>kN": "100",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "45"
     },
     {
-      "_row_id": 2,
-      "Lực xung kích của máy rungkN": "200",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "90"
+      "Lực xung kích của máy rung<br>kN": "200",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "90"
     },
     {
-      "_row_id": 3,
-      "Lực xung kích của máy rungkN": "300",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "130"
+      "Lực xung kích của máy rung<br>kN": "300",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "130"
     },
     {
-      "_row_id": 4,
-      "Lực xung kích của máy rungkN": "400",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "175"
+      "Lực xung kích của máy rung<br>kN": "400",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "175"
     },
     {
-      "_row_id": 5,
-      "Lực xung kích của máy rungkN": "500",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "220"
+      "Lực xung kích của máy rung<br>kN": "500",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "220"
     },
     {
-      "_row_id": 6,
-      "Lực xung kích của máy rungkN": "600",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "265"
+      "Lực xung kích của máy rung<br>kN": "600",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "265"
     },
     {
-      "_row_id": 7,
-      "Lực xung kích của máy rungkN": "700",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "310"
+      "Lực xung kích của máy rung<br>kN": "700",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "310"
     },
     {
-      "_row_id": 8,
-      "Lực xung kích của máy rungkN": "800",
-      "Năng lượng tính toán tương đương một nhát búa của máy rungkJ": "350"
+      "Lực xung kích của máy rung<br>kN": "800",
+      "Năng lượng tính toán tương đương một nhát búa của máy rung<br>kJ": "350"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Khi đóng cọc qua tầng đất sẽ bị đào đi để tạo hố móng hay đóng qua lớp đất có thể bị xói dưới đáy hố nước, độ chối tính toán phải được xác định theo sức chịu tải của cọc đã trừ đi các lớp đất đó, còn những nơi có thể xuất hiện lực ma sát âm - phải kể đến ma sát âm này."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Khi đóng cọc qua tầng đất sẽ bị đào đi để tạo hố móng hay đóng qua lớp đất có thể bị xói dưới đáy hố nước, độ chối tính toán phải được xác định theo sức chịu tải của cọc đã trừ đi các lớp đất đó, còn những nơi có thể xuất hiện lực ma sát âm - phải kể đến ma sát âm này."
+  ]
 }

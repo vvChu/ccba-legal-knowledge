@@ -1,10 +1,42 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
   "table_number": "6",
-  "table_title": "Bảng 6 - Các cường độ tiêu chuẩn của bê tông, $R_{b,n}$ và $ R_{bt,n}$, và các cường độ tính toán của bê tông đối với các trạng thái giới hạn thứ hai, $ R_{b,ser}$ và $ R_{bt,ser}$",
+  "part_id": null,
+  "title": "Bảng 6 - Các cường độ tiêu chuẩn của bê tông, $R_{b,n}$ và $ R_{bt,n}$, và các cường độ tính toán của bê tông đối với các trạng thái giới hạn thứ hai, $ R_{b,ser}$ và $ R_{bt,ser}$",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": "Đơn vị tính bằng megapascan",
+  "rows_count": 7,
+  "columns_count": 24,
+  "headers": [
+    "Cường độ",
+    "Bê tông",
+    "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Cường độ": "Cường độ",
       "Bê tông": "Bê tông",
       "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng": "B1,5",
@@ -31,7 +63,6 @@
       "col_24": "B100"
     },
     {
-      "_row_id": 2,
       "Cường độ": "Chịu nén dọc trục (cường độ lăng trụ) $R_{b,n}$ và $ R_{b,ser}$",
       "Bê tông": "Bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất",
       "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -58,7 +89,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 3,
       "Cường độ": "Chịu nén dọc trục (cường độ lăng trụ) $R_{b,n}$ và $ R_{b,ser}$",
       "Bê tông": "Bê tông nhẹ",
       "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -85,7 +115,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 4,
       "Cường độ": "Chịu nén dọc trục (cường độ lăng trụ) $R_{b,n}$ và $ R_{b,ser}$",
       "Bê tông": "Bê tông tổ ong",
       "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng": "1,4",
@@ -112,7 +141,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 5,
       "Cường độ": "Chịu kéo dọc trục $R_{bt,n}$ và $ R_{bt,ser}$",
       "Bê tông": "Bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất",
       "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -139,7 +167,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 6,
       "Cường độ": "Chịu kéo dọc trục $R_{bt,n}$ và $ R_{bt,ser}$",
       "Bê tông": "Bê tông nhẹ",
       "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -166,7 +193,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 7,
       "Cường độ": "Chịu kéo dọc trục $R_{bt,n}$ và $ R_{bt,ser}$",
       "Bê tông": "Bê tông tổ ong",
       "Các giá trị $R_{b,n}$, $ R_{bt,n}$, $ R_{b,ser}$ và $ R_{bt,ser}$ khi cấp cường độ chịu nén của bê tông bằng": "0,22",
@@ -192,5 +218,11 @@
       "col_23": "",
       "col_24": ""
     }
+  ],
+  "footnotes": [
+    "CHÚ THÍCH 1: Các giá trị cường độ của bê tông tổ ong ghi trong bảng này áp dụng cho bê tông tổ ong có độ ẩm trung bình 10 %.",
+    "CHÚ THÍCH 2: Đối với bê tông hạt nhỏ dùng cát có mô đun độ lớn bằng 2,0 và nhỏ hơn, cũng như đối với bê tông nhẹ dùng cốt liệu nhỏ rỗng thì các giá trị $R_{bt,n}$, $ R_{bt,ser}$ trong bảng cần được nhân thêm với hệ số 0,8.",
+    "CHÚ THÍCH 3: Đối với bê tông rỗng, cũng như đối với bê tông keramzit-perlit dùng cát perlit phún xuất thì các giá trị $R_{bt,n}$, $ R_{bt,ser}$ lấy như đối với bê tông nhẹ rồi nhân thêm với hệ số 0,7.",
+    "CHÚ THÍCH 4: Đối với bê tông tự ứng suất thì giá trị $R_{bt,n}$, $ R_{bt,ser}$ trong bảng cần được nhân thêm với hệ số 1,2."
   ]
 }

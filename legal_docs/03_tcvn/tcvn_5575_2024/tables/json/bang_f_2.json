@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_2",
   "table_number": "F.2",
-  "table_title": "Bảng F.2 - Hệ số Ψ cho công xôn ngàm cứng có tiết diện chữ I với hai trục đối xứng",
+  "part_id": null,
+  "title": "Bảng F.2 - Hệ số Ψ cho công xôn ngàm cứng có tiết diện chữ I với hai trục đối xứng",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 4,
   "headers": [
     "Loại tải trọng",
     "Cánh được chất tải",
@@ -11,28 +17,25 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Loại tải trọng": "$P$",
+      "Loại tải trọng": "[Sơ đồ: figures/images/tbl_f_2_5b7bf7e31d.png]",
       "Cánh được chất tải": "Chịu kéo",
       "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — ≥ 4; ≤ 28": "1,0 + 0,16α",
       "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — > 28; ≤ 100": "4,0 + 0, 05α"
     },
     {
-      "_row_id": 2,
-      "Loại tải trọng": "$P$",
+      "Loại tải trọng": "[Sơ đồ: figures/images/tbl_f_2_5b7bf7e31d.png]",
       "Cánh được chất tải": "Chịu nén",
       "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — ≥ 4; ≤ 28": "6,2 + 0, 08α",
       "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — > 28; ≤ 100": "7,0 + 0, 05α"
     },
     {
-      "_row_id": 3,
-      "Loại tải trọng": "$q$",
+      "Loại tải trọng": "[Sơ đồ: figures/images/tbl_f_2_283a6b37ea.png]",
       "Cánh được chất tải": "Chịu kéo",
       "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — ≥ 4; ≤ 28": "$1,42\\sqrt{\\alpha}$",
       "Giá trị Ψ khi cánh chịu nén không được liên kết chặn chuyển vị ngang và với α — > 28; ≤ 100": "$1,42\\sqrt{\\alpha}$"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Hệ số α lấy theo các công thức (F.4) và (F.5) với các giá trị k như đối với các sơ đồ có các liên kết cánh chịu nén trong nhịp: k = 1,54 và k = 8 ứng với $h_{m}$ tương ứng."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Hệ số α lấy theo các công thức (F.4) và (F.5) với các giá trị k như đối với các sơ đồ có các liên kết cánh chịu nén trong nhịp: k = 1,54 và k = 8 ứng với $h_{m}$ tương ứng."
+  ]
 }

@@ -161,9 +161,9 @@ artifacts:
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_i_tong_hop_chi_phi_bao_tri_cong_trinh_xay_dung.md)**
-- 📄 **[Phụ lục II: DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH](./templates/phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh.md)**
-- 📄 **[Phụ lục III: DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung.md)**
-- 📄 **[Phụ lục IV: CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH](./templates/phu_luc_iv_chi_phi_quan_ly_cua_chu_so_huu_chu_su_dung.md)**
+- 📊 **[Phụ lục I: TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG](./annexes/phu_luc_i_tong_hop_chi_phi_bao_tri_cong_trinh_xay_dung.md)**
+- 📊 **[Phụ lục II: DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH](./annexes/phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh.md)**
+- 📊 **[Phụ lục III: DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH XÂY DỰNG](./annexes/phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung.md)**
+- 📊 **[Phụ lục IV: CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH](./annexes/phu_luc_iv_chi_phi_quan_ly_cua_chu_so_huu_chu_su_dung.md)**

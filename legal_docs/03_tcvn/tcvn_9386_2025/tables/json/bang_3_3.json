@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_3_3",
   "table_number": "3.3",
-  "table_title": "Bảng 3.3 - Giá trị của các tham số mô tả phổ phản ứng đàn hồi Loại 2",
+  "part_id": null,
+  "title": "Bảng 3.3 - Giá trị của các tham số mô tả phổ phản ứng đàn hồi Loại 2",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 5,
   "headers": [
     "Loại nền đất",
     "S",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại nền đất": "A",
       "S": "1,0",
       "$T_{B}$ (s)": "0,05",
@@ -20,7 +25,6 @@
       "$T_{D}$ (s)": "1,2"
     },
     {
-      "_row_id": 2,
       "Loại nền đất": "B",
       "S": "1,35",
       "$T_{B}$ (s)": "0,05",
@@ -28,7 +32,6 @@
       "$T_{D}$ (s)": "1,2"
     },
     {
-      "_row_id": 3,
       "Loại nền đất": "C",
       "S": "1,5",
       "$T_{B}$ (s)": "0,10",
@@ -36,7 +39,6 @@
       "$T_{D}$ (s)": "1,2"
     },
     {
-      "_row_id": 4,
       "Loại nền đất": "D",
       "S": "1,8",
       "$T_{B}$ (s)": "0,10",
@@ -44,7 +46,6 @@
       "$T_{D}$ (s)": "1,2"
     },
     {
-      "_row_id": 5,
       "Loại nền đất": "E",
       "S": "1,6",
       "$T_{B}$ (s)": "0,05",

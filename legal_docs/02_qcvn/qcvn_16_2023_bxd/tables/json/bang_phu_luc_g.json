@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_g",
   "table_number": "PLG",
-  "table_title": "Bảng Phụ lục G",
+  "part_id": null,
+  "title": "Bảng Phụ lục G",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 5,
   "headers": [
     "TT",
     "Chỉ tiêu kỹ thuật",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "TT": "1.",
       "Chỉ tiêu kỹ thuật": "Cường độ chịu nén",
       "Mức yêu cầu": "Bảng G",
@@ -20,7 +25,6 @@
       "Quy cách mẫu": "Lấy 10 viên bất kỳ từ mỗi lô"
     },
     {
-      "_row_id": 2,
       "TT": "2.",
       "Chỉ tiêu kỹ thuật": "Độ thấm nước",
       "Mức yêu cầu": "Bảng G",
@@ -28,7 +32,6 @@
       "Quy cách mẫu": "Lấy 10 viên bất kỳ từ mỗi lô"
     },
     {
-      "_row_id": 3,
       "TT": "3.",
       "Chỉ tiêu kỹ thuật": "Độ hút nước",
       "Mức yêu cầu": "Bảng G",

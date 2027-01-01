@@ -4436,17 +4436,17 @@ c) Danh mục dịch vụ sự nghiệp công có tính đặc thù do liên qua
 
 d) Điều kiện đặt hàng khác theo quy định của pháp luật liên quan (nếu có).”.
 
-<a id="dieu-143-khoan-2"></a>
+<a id="dieu-143-khoan-2-dup2"></a>
 **2.** Bổ sung Điều 13a vào sau Điều 13 như sau: “Điều 13a. Quy trình đặt hàng cung cấp dịch vụ sự nghiệp công
 
-<a id="dieu-143-khoan-1"></a>
+<a id="dieu-143-khoan-1-dup2"></a>
 **1.** Trường hợp đặt hàng cung cấp dịch vụ sự nghiệp công đối với đơn vị sự nghiệp công lập trực thuộc, quy trình đặt hàng như sau:
 
 a) Xác định đơn giá, giá đặt hàng: Đơn giá, giá đặt hàng do cơ quan có thẩm quyền theo quy định của pháp luật về giá quyết định để làm cơ sở phê duyệt quyết định đặt hàng;
 
 b) Cơ quan đặt hàng phê duyệt quyết định đặt hàng đối với đơn vị sự nghiệp công lập trực thuộc.
 
-<a id="dieu-143-khoan-2"></a>
+<a id="dieu-143-khoan-2-dup3"></a>
 **2.** Trường hợp đặt hàng cung cấp dịch vụ sự nghiệp công đối với nhà cung cấp dịch vụ sự nghiệp công khác, quy trình đặt hàng như sau:
 
 a) Lập và phê duyệt phương án đặt hàng: Cơ quan đặt hàng lập, ban hành quyết định phê duyệt phương án đặt hàng. Phương án đặt hàng bao gồm các nội dung cơ bản sau: tên dịch vụ sự nghiệp công đặt hàng; dự kiến số lượng, khối lượng dịch vụ; chất lượng dịch vụ; thời gian triển khai và thời gian hoàn thành; dự toán đặt hàng; các yêu cầu cụ thể tại khoản 2 Điều 12 của Nghị định này đối với nhà cung cấp; nội dung khác về đặt hàng để phù hợp với yêu cầu quản lý đối với từng ngành, lĩnh vực cụ thể hoặc nội dung đặt hàng theo quy định của pháp luật quản lý ngành, lĩnh vực (nếu có). Nội dung cụ thể của phương án đặt hàng do cơ quan đặt hàng quyết định đảm bảo đáp ứng được chất lượng, tiến độ và hiệu quả đặt hàng;
@@ -4472,10 +4472,10 @@ c) Danh mục sản phẩm, dịch vụ công ích có tính đặc thù do liê
 <a id="dieu-143-khoan-5"></a>
 **5.** Bổ sung Điều 18a vào sau Điều 18 như sau: “Điều 18a. Quy trình đặt hàng cung cấp sản phẩm, dịch vụ công ích
 
-<a id="dieu-143-khoan-1"></a>
+<a id="dieu-143-khoan-1-dup3"></a>
 **1.** Lập và phê duyệt phương án đặt hàng: Cơ quan đặt hàng lập, ban hành quyết định phê duyệt phương án đặt hàng. Phương án đặt hàng bao gồm các nội dung cơ bản sau: tên sản phẩm, dịch vụ công ích đặt hàng; dự kiến số lượng, khối lượng sản phẩm, dịch vụ; chất lượng sản phẩm, dịch vụ; thời gian triển khai và thời gian hoàn thành; dự toán đặt hàng; các yêu cầu cụ thể tại khoản 1 Điều 17 của Nghị định này đối với nhà cung cấp; nội dung khác về đặt hàng để phù hợp với yêu cầu quản lý đối với từng ngành, lĩnh vực cụ thể hoặc nội dung đặt hàng theo quy định của pháp luật quản lý ngành, lĩnh vực (nếu có). Nội dung cụ thể của phương án đặt hàng do cơ quan đặt hàng quyết định đảm bảo đáp ứng được chất lượng, tiến độ và hiệu quả đặt hàng.
 
-<a id="dieu-143-khoan-2"></a>
+<a id="dieu-143-khoan-2-dup4"></a>
 **2.** Xác định nhà sản xuất, cung ứng sản phẩm, dịch vụ công ích nhận đặt hàng:
 
 a) Cơ quan đặt hàng xác định một nhà sản xuất, cung ứng sản phẩm, dịch vụ công ích nhận phương án đặt hàng; không phải đánh giá các yêu cầu cụ thể đối với nhà sản xuất, cung ứng sản phẩm, dịch vụ công ích theo phương án đặt hàng trước khi gửi phương án đặt hàng cho đơn vị này;
@@ -4484,10 +4484,10 @@ b) Nhà sản xuất, cung ứng sản phẩm, dịch vụ công ích gửi văn
 
 c) Cơ quan đặt hàng chịu trách nhiệm xác định nhà sản xuất, cung ứng sản phẩm, dịch vụ công ích nhận đặt hàng đáp ứng phương án đặt hàng.
 
-<a id="dieu-143-khoan-3"></a>
+<a id="dieu-143-khoan-3-dup2"></a>
 **3.** Xác định đơn giá, giá đặt hàng: Đơn giá, giá đặt hàng do cơ quan có thẩm quyền theo quy định của pháp luật về giá quyết định để làm cơ sở ký hợp đồng đặt hàng.
 
-<a id="dieu-143-khoan-4"></a>
+<a id="dieu-143-khoan-4-dup2"></a>
 **4.** Cơ quan đặt hàng và nhà sản xuất, cung ứng sản phẩm, dịch vụ công ích ký kết hợp đồng đặt hàng.”.
 
 <a id="dieu-143-khoan-6"></a>

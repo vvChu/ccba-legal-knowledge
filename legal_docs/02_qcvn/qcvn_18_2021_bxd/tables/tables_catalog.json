@@ -23,10 +23,10 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 20,
-      "pdf_page_end": 21,
+      "pdf_page_start": 69,
+      "pdf_page_end": 69,
       "referenced_by_clauses": [
-        "bang-bang-01"
+        "muc-2-6-1"
       ]
     },
     {
@@ -49,10 +49,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 21,
-      "pdf_page_end": 154,
+      "pdf_page_end": 21,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "bang-bang-02"
+        "muc-2-6-1"
       ]
     }
   ]

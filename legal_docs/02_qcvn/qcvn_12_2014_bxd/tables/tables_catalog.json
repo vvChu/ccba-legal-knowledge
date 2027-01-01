@@ -24,9 +24,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 16,
-      "pdf_page_end": 17,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-2-2-4"
       ]
     },
@@ -50,9 +49,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 17,
-      "pdf_page_end": 23,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-2-2-5-1",
         "muc-2-2-5-2"
       ]
@@ -79,9 +77,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 23,
-      "pdf_page_end": 31,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-2-2-5-4",
         "muc-2-4-2-7"
       ]
@@ -105,14 +102,14 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 1,
+      "footnotes_count": 2,
       "footnotes": [
-        "(a) Cấp của LPS được xác định theo mức bảo vệ quy định tại mục 8.2 của TCVN 9888-1:2013"
+        "(a) Cấp của LPS được xác định theo mức bảo vệ quy định tại mục 8.2 của TCVN 9888-1:2013",
+        "CHÚ THÍCH: <sup>(a)</sup> Cấp của LPS được xác định theo mức bảo vệ quy định tại mục 8.2 của TCVN 9888-1:2013."
       ],
       "pdf_page_start": 31,
-      "pdf_page_end": 35,
+      "pdf_page_end": 31,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-2-8-2-5"
       ]
     },
@@ -138,9 +135,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 35,
-      "pdf_page_end": 42,
+      "pdf_page_end": 35,
       "referenced_by_clauses": [
-        "bang-bang-05",
         "muc-2-10-3-7"
       ]
     },
@@ -164,9 +160,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 42,
-      "pdf_page_end": 47,
+      "pdf_page_end": 42,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-3-3-4",
         "muc-3-3-5"
       ]
@@ -190,15 +185,15 @@
       ],
       "csv_path": "tables/csv/bang_c_1.csv",
       "json_path": "tables/json/bang_c_1.json",
-      "footnotes_count": 1,
+      "footnotes_count": 2,
       "footnotes": [
-        "Khi có yêu cầu về vệ sinh hoặc chuyên ngành (như phòng ăn, bếp, gian bán hàng của cửa hàng, phòng mổ, gian khán giả, phòng máy, v.v...), được phép tăng trị số độ rọi lên một bậc theo thang độ rọi quy định."
+        "Khi có yêu cầu về vệ sinh hoặc chuyên ngành (như phòng ăn, bếp, gian bán hàng của cửa hàng, phòng mổ, gian khán giả, phòng máy, v.v...), được phép tăng trị số độ rọi lên một bậc theo thang độ rọi quy định.",
+        "CHÚ THÍCH: Khi có yêu cầu về vệ sinh hoặc chuyên ngành (như phòng ăn, bếp, gian bán hàng của cửa hàng, phòng mổ, gian khán giả, phòng máy, v.v...), được phép tăng trị số độ rọi lên một bậc theo thang độ rọi sau:"
       ],
       "pdf_page_start": 47,
       "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-c-1",
-        "bang-bang-c-2"
+        "phu-luc-c"
       ]
     },
     {
@@ -221,12 +216,18 @@
       ],
       "csv_path": "tables/csv/bang_c_2.csv",
       "json_path": "tables/json/bang_c_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 5,
+      "footnotes": [
+        "CHÚ THÍCH 1: Đối với những phòng thuộc nhóm 1 và nhóm 2 không nêu trong Bảng C.2 được phép lấy trị số độ rọi theo Bảng C.1;",
+        "CHÚ THÍCH 2: Trong các phòng tắm phải đảm bảo chiếu sáng tại chỗ để tạo ra độ rọi tại mặt phẳng đứng; trên chậu rửa mặt ít nhất là 75 lx khi dùng đèn huỳnh quang và tương đương khi sử dụng loại đèn khác.",
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Ký hiệu KL là viết tắt của cụm từ “Không lâu”;",
+        "&nbsp;&nbsp;\\- Ký hiệu TCK là viết tắt của cụm từ ”Theo chu kỳ”;",
+        "&nbsp;&nbsp;\\- Ký hiệu TX là viết tắt của cụm từ “Thường xuyên”."
+      ],
       "pdf_page_start": 47,
-      "pdf_page_end": 55,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
-        "bang-bang-c-2"
+        "phu-luc-c"
       ]
     },
     {
@@ -250,9 +251,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 55,
-      "pdf_page_end": 56,
+      "pdf_page_end": 55,
       "referenced_by_clauses": [
-        "bang-bang-c-3"
+        "phu-luc-c"
       ]
     },
     {
@@ -280,9 +281,9 @@
         "Để chiếu sáng tại chỗ cần sử dụng các bóng đèn hoặc đèn phản xạ gương."
       ],
       "pdf_page_start": 56,
-      "pdf_page_end": 64,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
-        "bang-bang-d-1"
+        "phu-luc-d"
       ]
     },
     {
@@ -307,12 +308,20 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 7,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- <sup>(a)</sup> Cũng có thể dùng được cho điện cực đặt trong bê tông;",
+        "&nbsp;&nbsp;\\- <sup>(b)</sup> Không có lớp phủ;",
+        "&nbsp;&nbsp;\\- <sup>(c)</sup> Lá thép dẹt dạng cuộn hoặc xẻ rãnh lượn tròn ở mép;",
+        "&nbsp;&nbsp;\\- <sup>(d)</sup> Điện cực được coi như đặt trên mặt đất nếu được lắp đặt ở độ sâu không quá 0,5 m;",
+        "&nbsp;&nbsp;\\- $^{(đ)}$ Trường hợp mạ nhúng liên tục, hiện tại về kỹ thuật chỉ đạt được chiều dày 50 µm;",
+        "&nbsp;&nbsp;\\- <sup>(e)</sup> Nếu nguy cơ ăn mòn và hỏng về mặt cơ học thấp thì có thể dùng tiết diện 16 $mm^{2}$;",
+        "&nbsp;&nbsp;\\- <sup>(g)</sup> Dẹt có lượn tròn ở mép."
+      ],
       "pdf_page_start": 64,
-      "pdf_page_end": 65,
+      "pdf_page_end": 64,
       "referenced_by_clauses": [
-        "bang-bang-g-1"
+        "phu-luc-g"
       ]
     },
     {
@@ -336,12 +345,16 @@
       ],
       "csv_path": "tables/csv/bang_h_1.csv",
       "json_path": "tables/json/bang_h_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Các giá trị của hệ số k nêu trên không áp dụng cho: &nbsp;&nbsp;\\- các dây dẫn nhỏ (đặc biệt là dây có tiết diện nhỏ hơn 10 $mm^{2}$);",
+        "&nbsp;&nbsp;\\- các mối hàn loại khác trong dây dẫn;",
+        "&nbsp;&nbsp;\\- các dây dẫn trần."
+      ],
       "pdf_page_start": 65,
-      "pdf_page_end": 67,
+      "pdf_page_end": 65,
       "referenced_by_clauses": [
-        "bang-bang-h-1"
+        "phu-luc-h"
       ]
     },
     {
@@ -369,10 +382,9 @@
         "(b) Khi tồn tại sự cố chạm đất tại thiết bị điện."
       ],
       "pdf_page_start": 67,
-      "pdf_page_end": 68,
+      "pdf_page_end": 67,
       "referenced_by_clauses": [
-        "bang-bang-i-1",
-        "hinh-i_1"
+        "phu-luc-i"
       ]
     },
     {
@@ -397,11 +409,11 @@
         "Dòng thứ nhất của Bảng liên quan đến hệ thống có thời gian cắt dài, ví dụ hệ thống cao áp trung tính cách đất hoặc nối đất qua cuộn kháng (cuộn dập hồ quang); Dòng thứ hai của Bảng liên quan đến hệ thống có thời gian cắt ngắn, ví dụ hệ thống cao áp nối đất trực tiếp hoặc qua tổng trở nhỏ; Cả hai dòng đều liên quan đến tiêu chuẩn thiết kế cách điện của thiết bị hạ áp khi có quá áp tạm thời."
       ],
       "pdf_page_start": 68,
-      "pdf_page_end": 69,
+      "pdf_page_end": 68,
       "referenced_by_clauses": [
-        "bang-bang-k-1",
         "muc-2-7-1-3",
-        "muc-2-7-1-4"
+        "muc-2-7-1-4",
+        "phu-luc-k"
       ]
     },
     {
@@ -429,9 +441,9 @@
         "(a) Điện áp chịu xung này được áp dụng giữa các dây tải điện và dây PE."
       ],
       "pdf_page_start": 69,
-      "pdf_page_end": 70,
+      "pdf_page_end": 69,
       "referenced_by_clauses": [
-        "bang-bang-l-1"
+        "phu-luc-l"
       ]
     },
     {
@@ -458,9 +470,9 @@
         "(c) Nếu các yêu cầu về nhiệt và cơ là quan trọng thì phải tăng các trị số này lên thành 75 mm²."
       ],
       "pdf_page_start": 70,
-      "pdf_page_end": 71,
+      "pdf_page_end": 70,
       "referenced_by_clauses": [
-        "bang-bang-m-1"
+        "phu-luc-m"
       ]
     },
     {
@@ -489,9 +501,9 @@
         "(c) Sâu 50 mm ngầm trong bê tông."
       ],
       "pdf_page_start": 71,
-      "pdf_page_end": 76,
+      "pdf_page_end": 71,
       "referenced_by_clauses": [
-        "bang-bang-m-2"
+        "phu-luc-m"
       ]
     }
   ]

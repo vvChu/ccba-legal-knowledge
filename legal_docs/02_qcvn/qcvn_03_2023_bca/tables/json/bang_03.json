@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
   "table_number": "03",
+  "part_id": null,
   "title": "Bảng 03 (Phần 4. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 22,
+  "unit": null,
+  "rows_count": 21,
   "columns_count": 7,
   "headers": [
     "STT",
@@ -15,7 +18,7 @@
     "Phương pháp lấy mẫu, quy cách mẫu",
     "Mã hàng hóa xuất khẩu, nhập khẩu (HS)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "2.3.1.",
       "Tên sản phẩm": "Chất bột chữa cháy",

@@ -1,13 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
-  "title": "Bảng 02",
-  "rows_count": 6,
+  "table_number": "02",
+  "part_id": null,
+  "title": "Bảng 02 (Phụ lục này bao gồm:)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
   "columns_count": 2,
   "headers": [
     "Tên dự án:",
     "______________________________"
   ],
-  "records": [
+  "rows": [
     {
       "Tên dự án:": "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt dự án đầu tư đối với dự án không thuộc diện chấp thuận chủ trương đầu tư]",
       "______________________________": "[ghi tên dự án theo quyết định chấp thuận chủ trương đầu tư đối với dự án thuộc diện chấp thuận chủ trương đầu tư hoặc văn bản phê duyệt dự án đầu tư đối với dự án không thuộc diện chấp thuận chủ trương đầu tư]"

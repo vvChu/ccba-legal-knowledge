@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02 (Phần này giới thiệu khái quát thông tin về dự án như sau:)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 10,
+  "unit": null,
+  "rows_count": 9,
   "columns_count": 7,
   "headers": [
     "Nội dung thống kê",
@@ -15,7 +18,7 @@
     "Tư vấn",
     "Hỗn hợp"
   ],
-  "records": [
+  "rows": [
     {
       "Nội dung thống kê": "Tổng số gói thầu",
       "Tổng số": "",

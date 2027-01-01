@@ -13,20 +13,16 @@ Nhật ký hạ cọc ván
 Bắt đầu .................................. kết thúc ............................
 
 
-<a id="phu-luc-n-muc-1"></a>
-## 1  HỆ THỐNG MÁY ĐÓNG (CẦN TRỤC):         5. VẬT LIỆU VÀ LOẠI CỌC VÁN:
+**1.** HỆ THỐNG MÁY ĐÓNG (CẦN TRỤC):         5. VẬT LIỆU VÀ LOẠI CỌC VÁN:
 
 
-<a id="phu-luc-n-muc-2"></a>
-## 2  LOẠI BÚA (MÁY RUNG):                 6. CHIỀU DÀI CỌC VÁN:
+**2.** LOẠI BÚA (MÁY RUNG):                 6. CHIỀU DÀI CỌC VÁN:
 
 
-<a id="phu-luc-n-muc-3"></a>
-## 3  TRỌNG LƯỢNG PHẦN ĐẬP CỦA BÚA:         7. ĐỘ CAO TUYỆT ĐỐI MẶT ĐẤT:
+**3.** TRỌNG LƯỢNG PHẦN ĐẬP CỦA BÚA:         7. ĐỘ CAO TUYỆT ĐỐI MẶT ĐẤT:
 
 
-<a id="phu-luc-n-muc-4"></a>
-## 4  LOẠI CỌC VÀ TRỌNG LƯỢNG MŨI CỌC:         8. ĐỘ CAO TUYỆT ĐỐI CỦA MỰC NƯỚC NGẦM:
+**4.** LOẠI CỌC VÀ TRỌNG LƯỢNG MŨI CỌC:         8. ĐỘ CAO TUYỆT ĐỐI CỦA MỰC NƯỚC NGẦM:
 
 
 <a id="bang-bang-phu-luc-n"></a>

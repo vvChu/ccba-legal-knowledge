@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_41_2026_tt_bxd",
+  "total_annexes": 4,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung",
+      "code": "Phụ lục I",
+      "title": "DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_danh_muc_san_pham_hang_hoa_vat_lieu_xay_dung.md",
+      "sha256": "0371d1c35900966c984635ba6abe03dbb6991e6a1b6f7ce66157df86d0b036bd",
+      "clauses_count": 1,
+      "pdf_page_start": 12,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-1",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay",
+      "code": "Phụ lục II",
+      "title": "DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO CAO",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md",
+      "sha256": "9ea082fcb7397a13b61ccd74bcb37e03cfa1965902ffcee2e7e39c93349c5088",
+      "clauses_count": 1,
+      "pdf_page_start": 20,
+      "pdf_page_end": 20,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-1",
+        "dieu-17-khoan-3",
+        "dieu-17-khoan-4",
+        "dieu-18-khoan-2",
+        "dieu-3-khoan-2",
+        "phu-luc-ii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay",
+      "code": "Phụ lục III",
+      "title": "DANH MỤC SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG THUỘC NHÓM RỦI RO TRUNG BÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_danh_muc_san_pham_hang_hoa_vat_lieu_xay.md",
+      "sha256": "bee78d2d1d9df762680be4d8b94213efad916f7bf633d0be4a7d0f68481fa5af",
+      "clauses_count": 1,
+      "pdf_page_start": 21,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-1",
+        "dieu-17-khoan-3",
+        "dieu-17-khoan-4",
+        "dieu-18-khoan-2",
+        "dieu-3-khoan-2",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ban_hanh_kem_theo_thong_tu_so_41_2026_tt",
+      "code": "Phụ lục BAN",
+      "title": "Phụ lục — (Ban hành kèm theo Thông tư số 41/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ban_hanh_kem_theo_thong_tu_so_41_2026_tt.md",
+      "sha256": "3da2ca99eabc7963afd9412adbba95171a72d85c5f50af9e6d46afb5ec10d12e",
+      "clauses_count": 1,
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
+      "referenced_by_clauses": []
+    }
+  ]
+}

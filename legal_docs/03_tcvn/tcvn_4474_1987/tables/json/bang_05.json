@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "5",
-  "table_title": "Bảng 5",
+  "part_id": null,
+  "title": "Bảng 5",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 10,
   "headers": [
     "Loại dụng cụ vệ sinh",
     "Số lượng dụng cụ vệ sinh — 1",
@@ -17,21 +23,20 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Loại dụng cụ vệ sinh": "Chậu rửa các loại, hương sen tắm\nTiểu treo có bình rửa tự động\nTiểu treo có vòi xả\nChậu xí có vòi xả hay bình xả",
-      "Số lượng dụng cụ vệ sinh — 1": "100\n100\n100\n100",
-      "Số lượng dụng cụ vệ sinh — 3": "100\n100\n70\n30",
-      "Số lượng dụng cụ vệ sinh — 6": "100\n60\n50\n25",
-      "Số lượng dụng cụ vệ sinh — 10": "100\n40\n40\n20",
-      "Số lượng dụng cụ vệ sinh — 20": "100\n15\n35\n15",
-      "Số lượng dụng cụ vệ sinh — 40": "100\n10\n30\n10",
-      "Số lượng dụng cụ vệ sinh — 60": "100\n10\n30\n10",
-      "Số lượng dụng cụ vệ sinh — 100": "100\n10\n25\n10",
-      "Số lượng dụng cụ vệ sinh — 200": "100\n10\n25\n5"
+      "Loại dụng cụ vệ sinh": "Chậu rửa các loại, hương sen tắm<br>Tiểu treo có bình rửa tự động<br>Tiểu treo có vòi xả<br>Chậu xí có vòi xả hay bình xả",
+      "Số lượng dụng cụ vệ sinh — 1": "100<br>100<br>100<br>100",
+      "Số lượng dụng cụ vệ sinh — 3": "100<br>100<br>70<br>30",
+      "Số lượng dụng cụ vệ sinh — 6": "100<br>60<br>50<br>25",
+      "Số lượng dụng cụ vệ sinh — 10": "100<br>40<br>40<br>20",
+      "Số lượng dụng cụ vệ sinh — 20": "100<br>15<br>35<br>15",
+      "Số lượng dụng cụ vệ sinh — 40": "100<br>10<br>30<br>10",
+      "Số lượng dụng cụ vệ sinh — 60": "100<br>10<br>30<br>10",
+      "Số lượng dụng cụ vệ sinh — 100": "100<br>10<br>25<br>10",
+      "Số lượng dụng cụ vệ sinh — 200": "100<br>10<br>25<br>5"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH 1:** Khi xác đinh lưu lượng nước thải sinh họat trong nhà sản xuất không xét đến lượng nước thải từ các chậu vệ sinh phụ nữ (biđê)",
-    "fn_2": "**CHÚ THÍCH 2:** Số phần trăm hoạt động đồng thời của chậu rửa và các dụng cụ thu nước thải khác không có trong bảng 5 lấy theo thiết kế công nghệ."
-  }
+  "footnotes": [
+    "CHÚ THÍCH 1: Khi xác đinh lưu lượng nước thải sinh họat trong nhà sản xuất không xét đến lượng nước thải từ các chậu vệ sinh phụ nữ (biđê)",
+    "CHÚ THÍCH 2: Số phần trăm hoạt động đồng thời của chậu rửa và các dụng cụ thu nước thải khác không có trong bảng 5 lấy theo thiết kế công nghệ."
+  ]
 }

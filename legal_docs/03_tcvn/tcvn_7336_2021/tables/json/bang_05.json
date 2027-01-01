@@ -1,12 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
-  "rows_count": 9,
+  "table_number": "05",
+  "part_id": null,
+  "title": "Bang 05",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 8,
   "columns_count": 2,
   "headers": [
     "Nhóm nguy cơ phát sinh cháy",
     "Danh sách các cơ sở đặc trưng, ngành công nghiệp và quy trình công nghệ"
   ],
-  "records": [
+  "rows": [
     {
       "Nhóm nguy cơ phát sinh cháy": "1",
       "Danh sách các cơ sở đặc trưng, ngành công nghiệp và quy trình công nghệ": "- Nhà văn phòng, làm việc; - Nhà ở: nhà chung cư, nhà tập thể, ký túc xá; - Trường học: nhà trẻ, trường mẫu giáo, mầm non; trường tiểu học, trung học cơ sở, trung học phổ thông, trường nhiều cấp học; trường đại học và cao đẳng, trường trung học chuyên nghiệp; trường dạy nghề, trường công nhân kỹ thuật, trường nghiệp vụ và các loại trường hoặc trung tâm đào tạo khác; - Bệnh viện, phòng khám (đa khoa, chuyên khoa), trạm y tế, nhà hộ sinh, nhà điều dưỡng, phục hồi chức năng, chỉnh hình, nhà dưỡng lão, cơ sở phòng chống dịch bệnh, cơ sở nghiên cứu, thí nghiệm chuyên ngành y tế, trung tâm y tế, cơ sở y tế khác; - Khu vui chơi, giải trí, thẩm mỹ, kinh doanh xoa bóp; - Nhà hàng, cửa hàng ăn uống, giải khát, tiện ích; - Khách sạn, nhà khách, nhà nghỉ, nhà trọ; - Bảo tàng, thư viện, triển lãm, nhà trưng bày, nhà sách, nhà hội chợ; - Nhà thể dục, thể thao; - Nhà ga hành khách (hàng không, đường sắt), nhà chờ bến xe ô tô, trạm dừng nghỉ, bến tàu, nhà chờ cáp treo."

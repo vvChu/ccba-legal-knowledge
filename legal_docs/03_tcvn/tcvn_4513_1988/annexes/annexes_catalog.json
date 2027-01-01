@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_4513_1988",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_1_tieu_chuan_dung_nuoc_cho_mot_lan_hay_cua_mot",
+      "code": "PHỤ LỤC 1",
+      "title": "Tiêu chuẩn dùng nước cho một lần hay của một dụng cụ vệ sinh",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_1_tieu_chuan_dung_nuoc_cho_mot_lan_hay_cua_mot.md",
+      "sha256": "ba041bdff178f36ecf91031c6ac3b608bac60fcf20029e6d74e26edb694b89e4",
+      "clauses_count": 1,
+      "pdf_page_start": 19,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": [
+        "muc-3-1",
+        "phu-luc-1"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_2_luu_luong_nuoc_1_s_trong_nha_o_phu_thuoc_vao",
+      "code": "PHỤ LỤC 2",
+      "title": "Lưu lượng nước 1/s trong nhà ở phụ thuộc vào số đơn vị đương lượng của thiết bị vệ sinh",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_2_luu_luong_nuoc_1_s_trong_nha_o_phu_thuoc_vao.md",
+      "sha256": "2ee4bd4f5519dbc96bc594eb823ac281eee0220a4fa9a94547913550c7886751",
+      "clauses_count": 1,
+      "pdf_page_start": 20,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": [
+        "phu-luc-2"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_3_luu_luong_nuoc_1_s_cho_nhu_cau_an_uong_sinh_h",
+      "code": "PHỤ LỤC 3",
+      "title": "Lưu lượng nước 1/s cho nhu cầu ăn uống sinh hoạt trong nhà phụ thuộc vào số đơn vị đương lượng của các loại nhà công cộng",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_3_luu_luong_nuoc_1_s_cho_nhu_cau_an_uong_sinh_h.md",
+      "sha256": "9743f1e297cd19b41776140c90b5bcf7bc072475e3f8b590e9cac64e9034206d",
+      "clauses_count": 1,
+      "pdf_page_start": 21,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": [
+        "muc-6-9",
+        "phu-luc-3"
+      ]
+    }
+  ]
+}

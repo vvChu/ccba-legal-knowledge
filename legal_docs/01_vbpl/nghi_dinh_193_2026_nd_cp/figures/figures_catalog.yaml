@@ -1,0 +1,17 @@
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: nghi_dinh_193_2026_nd_cp
+total_figures: 0
+total_supporting_media: 1
+figures:
+- figure_id: MEDIA_nghi_dinh_193_2026_nd_cp_inline_01
+  tag: nghi_dinh_193_2026_nd_cp_inline_01
+  slug: nghi_dinh_193_2026_nd_cp_inline_01
+  role: inline_asset
+  title: Hình minh họa nội tuyến (nghi_dinh_193_2026_nd_cp_inline_01)
+  image_relpath: figures/images/nghi_dinh_193_2026_nd_cp_inline_01.png
+  has_image: true
+  referenced_in:
+  - nghi_dinh_193_2026_nd_cp.md
+  pdf_page_start: 9
+  pdf_page_end: 9

@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_35",
+  "table_number": "35",
+  "part_id": null,
+  "title": "Bang 35",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 147,
   "columns_count": 11,
   "headers": [
@@ -15,7 +22,7 @@
     "720 phút",
     "1440 phút"
   ],
-  "records": [
+  "rows": [
     {
       "Trạm": "1. Lai Châu",
       "Đặc trưng": "Trung bình",

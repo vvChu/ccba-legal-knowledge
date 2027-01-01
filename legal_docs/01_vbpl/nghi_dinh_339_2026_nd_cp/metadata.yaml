@@ -13,7 +13,7 @@ replaces: 16/2022/NĐ-CP
 okf_spec: v2.5 Universal
 converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-12-28T05:44:43.595613+00:00'
+extracted_at: '2026-12-30T02:36:37.270584+00:00'
 source_assets:
   pdf:
     sha256: 24842822059419ff9dc97b08bb35a0a118e89cd72201f4719e07a526011feb0b
@@ -26,3 +26,4 @@ source_assets:
     status: verified
 okf_version: '2.5'
 pdf_origin: gazette_scan_pdf
+issued_by: Chính phủ

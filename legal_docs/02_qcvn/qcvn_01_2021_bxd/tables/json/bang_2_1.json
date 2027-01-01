@@ -1,25 +1,35 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_2_1",
   "table_number": "2.1",
-  "table_title": "Bảng 2.1 - Chỉ tiêu đất dân dụng bình quân toàn đô thị (tương ứng với mật độ dân số bình quân toàn đô thị/diện tích đất dân dụng)",
+  "part_id": null,
+  "title": "Bảng 2.1 - Chỉ tiêu đất dân dụng bình quân toàn đô thị (tương ứng với mật độ dân số bình quân toàn đô thị/diện tích đất dân dụng)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 3,
+  "headers": [
+    "Loại đô thị",
+    "Đất bình quân ($m^{2}$/người)",
+    "Mật độ dân số (người/ha)"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại đô thị": "I - II",
       "Đất bình quân ($m^{2}$/người)": "45 - 60",
       "Mật độ dân số (người/ha)": "220 - 165"
     },
     {
-      "_row_id": 2,
       "Loại đô thị": "III - IV",
       "Đất bình quân ($m^{2}$/người)": "50 - 80",
       "Mật độ dân số (người/ha)": "200 - 125"
     },
     {
-      "_row_id": 3,
       "Loại đô thị": "V",
       "Đất bình quân ($m^{2}$/người)": "70 - 100",
       "Mật độ dân số (người/ha)": "145 - 100"
     }
-  ]
+  ],
+  "footnotes": []
 }

@@ -1,34 +1,281 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_d",
   "table_number": "D",
-  "table_title": "Bảng D - 4 (kết thúc)",
+  "part_id": null,
+  "title": "Bảng D - 4 (kết thúc)",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 43,
+  "columns_count": 4,
   "headers": [
-    "$\\bar{\\lambda}_{\\text{ef}}$",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 7,0",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 8,0",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 9,0",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 10",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 12",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 14",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 17",
-    "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 20"
+    "Độ mảnh quy ước $\\bar{\\lambda}$",
+    "Giá trị φ đối với loại tiết diện — a",
+    "Giá trị φ đối với loại tiết diện — b",
+    "Giá trị φ đối với loại tiết diện — c"
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "$\\bar{\\lambda}_{\\text{ef}}$": "0,5\n1,0\n1,5\n2,0\n2,5\n3,0\n3,5\n4,0\n4,5",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 7,0": "0,125\n0,121\n0,119\n0,117\n0,113\n0,110\n0,106\n0,100\n0,096",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 8,0": "0,111\n0,109\n0,108\n0,106\n0,103\n0,100\n0,096\n0,093\n0,089",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 9,0": "0,100\n0,098\n0,096\n0,095\n0,093\n0,091\n0,088\n0,084\n0,079",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 10": "0,091\n0,090\n0,088\n0,086\n0,083\n0,081\n0,078\n0,076\n0,073",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 12": "0,077\n0,077\n0,077\n0,076\n0,074\n0,071\n0,069\n0,067\n0,065",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 14": "0,067\n0,066\n0,065\n0,064\n0,062\n0,061\n0,059\n0,057\n0,055",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 17": "0,058\n0,055\n0,053\n0,052\n0,051\n0,051\n0,050\n0,049\n0,048",
-      "Giá trị $\\varphi_{e}$ khi độ lệch tâm tương đối m bằng — 20": "0,048\n0,046\n0,045\n0,045\n0,044\n0,043\n0,042\n0,041\n0,040"
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "0,4",
+      "Giá trị φ đối với loại tiết diện — a": "1,000",
+      "Giá trị φ đối với loại tiết diện — b": "1,000",
+      "Giá trị φ đối với loại tiết diện — c": "0,984"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "0,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,994",
+      "Giá trị φ đối với loại tiết diện — b": "0,986",
+      "Giá trị φ đối với loại tiết diện — c": "0,956"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "0,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,981",
+      "Giá trị φ đối với loại tiết diện — b": "0,967",
+      "Giá trị φ đối với loại tiết diện — c": "0,929"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "1,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,968",
+      "Giá trị φ đối với loại tiết diện — b": "0,948",
+      "Giá trị φ đối với loại tiết diện — c": "0,901"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "1,2",
+      "Giá trị φ đối với loại tiết diện — a": "0,953",
+      "Giá trị φ đối với loại tiết diện — b": "0,927",
+      "Giá trị φ đối với loại tiết diện — c": "0,872"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "1,4",
+      "Giá trị φ đối với loại tiết diện — a": "0,938",
+      "Giá trị φ đối với loại tiết diện — b": "0,905",
+      "Giá trị φ đối với loại tiết diện — c": "0,842"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "1,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,920",
+      "Giá trị φ đối với loại tiết diện — b": "0,881",
+      "Giá trị φ đối với loại tiết diện — c": "0,811"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "1,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,900",
+      "Giá trị φ đối với loại tiết diện — b": "0,855",
+      "Giá trị φ đối với loại tiết diện — c": "0,778"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "2,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,877",
+      "Giá trị φ đối với loại tiết diện — b": "0,826",
+      "Giá trị φ đối với loại tiết diện — c": "0,744"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "2,2",
+      "Giá trị φ đối với loại tiết diện — a": "0,851",
+      "Giá trị φ đối với loại tiết diện — b": "0,794",
+      "Giá trị φ đối với loại tiết diện — c": "0,709"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "2,4",
+      "Giá trị φ đối với loại tiết diện — a": "0,821",
+      "Giá trị φ đối với loại tiết diện — b": "0,760",
+      "Giá trị φ đối với loại tiết diện — c": "0,672"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "2,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,786",
+      "Giá trị φ đối với loại tiết diện — b": "0,723",
+      "Giá trị φ đối với loại tiết diện — c": "0,635"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "2,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,747",
+      "Giá trị φ đối với loại tiết diện — b": "0,683",
+      "Giá trị φ đối với loại tiết diện — c": "0,598"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "3,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,704",
+      "Giá trị φ đối với loại tiết diện — b": "0,643",
+      "Giá trị φ đối với loại tiết diện — c": "0,562"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "3,2",
+      "Giá trị φ đối với loại tiết diện — a": "0,660",
+      "Giá trị φ đối với loại tiết diện — b": "0,602",
+      "Giá trị φ đối với loại tiết diện — c": "0,527"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "3,4",
+      "Giá trị φ đối với loại tiết diện — a": "0,616",
+      "Giá trị φ đối với loại tiết diện — b": "0,562",
+      "Giá trị φ đối với loại tiết diện — c": "0,493"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "3,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,572",
+      "Giá trị φ đối với loại tiết diện — b": "0,524",
+      "Giá trị φ đối với loại tiết diện — c": "0,460"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "3,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,526",
+      "Giá trị φ đối với loại tiết diện — b": "0,487",
+      "Giá trị φ đối với loại tiết diện — c": "0,430"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "4,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,475",
+      "Giá trị φ đối với loại tiết diện — b": "0,453",
+      "Giá trị φ đối với loại tiết diện — c": "0,402"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "4,2",
+      "Giá trị φ đối với loại tiết diện — a": "0,431",
+      "Giá trị φ đối với loại tiết diện — b": "0,422",
+      "Giá trị φ đối với loại tiết diện — c": "0,375"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "4,4",
+      "Giá trị φ đối với loại tiết diện — a": "0,393",
+      "Giá trị φ đối với loại tiết diện — b": "0,392",
+      "Giá trị φ đối với loại tiết diện — c": "0,351"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "4,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,359",
+      "Giá trị φ đối với loại tiết diện — b": "0,359",
+      "Giá trị φ đối với loại tiết diện — c": "0,329"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "4,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,330",
+      "Giá trị φ đối với loại tiết diện — b": "0,330",
+      "Giá trị φ đối với loại tiết diện — c": "0,308"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "5,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,304",
+      "Giá trị φ đối với loại tiết diện — b": "0,304",
+      "Giá trị φ đối với loại tiết diện — c": "0,289"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "5,2",
+      "Giá trị φ đối với loại tiết diện — a": "0,281",
+      "Giá trị φ đối với loại tiết diện — b": "0,281",
+      "Giá trị φ đối với loại tiết diện — c": "0,271"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "5,4",
+      "Giá trị φ đối với loại tiết diện — a": "0,261",
+      "Giá trị φ đối với loại tiết diện — b": "0,261",
+      "Giá trị φ đối với loại tiết diện — c": "0,255"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "5,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,242",
+      "Giá trị φ đối với loại tiết diện — b": "0,242",
+      "Giá trị φ đối với loại tiết diện — c": "0,241"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "5,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,226",
+      "Giá trị φ đối với loại tiết diện — b": "0,226",
+      "Giá trị φ đối với loại tiết diện — c": "0,226"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "6,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,211",
+      "Giá trị φ đối với loại tiết diện — b": "0,211",
+      "Giá trị φ đối với loại tiết diện — c": "0,211"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "6,2",
+      "Giá trị φ đối với loại tiết diện — a": "0,198",
+      "Giá trị φ đối với loại tiết diện — b": "0,198",
+      "Giá trị φ đối với loại tiết diện — c": "0,198"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "6,4",
+      "Giá trị φ đối với loại tiết diện — a": "0,186",
+      "Giá trị φ đối với loại tiết diện — b": "0,186",
+      "Giá trị φ đối với loại tiết diện — c": "0,186"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "6,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,174",
+      "Giá trị φ đối với loại tiết diện — b": "0,174",
+      "Giá trị φ đối với loại tiết diện — c": "0,174"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "6,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,164",
+      "Giá trị φ đối với loại tiết diện — b": "0,164",
+      "Giá trị φ đối với loại tiết diện — c": "0,164"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "7,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,155",
+      "Giá trị φ đối với loại tiết diện — b": "0,155",
+      "Giá trị φ đối với loại tiết diện — c": "0,155"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "7,2",
+      "Giá trị φ đối với loại tiết diện — a": "0,147",
+      "Giá trị φ đối với loại tiết diện — b": "0,147",
+      "Giá trị φ đối với loại tiết diện — c": "0,147"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "7,4",
+      "Giá trị φ đối với loại tiết diện — a": "0,139",
+      "Giá trị φ đối với loại tiết diện — b": "0,139",
+      "Giá trị φ đối với loại tiết diện — c": "0,139"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "7,6",
+      "Giá trị φ đối với loại tiết diện — a": "0,132",
+      "Giá trị φ đối với loại tiết diện — b": "0,132",
+      "Giá trị φ đối với loại tiết diện — c": "0,132"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "7,8",
+      "Giá trị φ đối với loại tiết diện — a": "0,125",
+      "Giá trị φ đối với loại tiết diện — b": "0,125",
+      "Giá trị φ đối với loại tiết diện — c": "0,125"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "8,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,119",
+      "Giá trị φ đối với loại tiết diện — b": "0,119",
+      "Giá trị φ đối với loại tiết diện — c": "0,119"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "8,5",
+      "Giá trị φ đối với loại tiết diện — a": "0,105",
+      "Giá trị φ đối với loại tiết diện — b": "0,105",
+      "Giá trị φ đối với loại tiết diện — c": "0,105"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "9,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,094",
+      "Giá trị φ đối với loại tiết diện — b": "0,094",
+      "Giá trị φ đối với loại tiết diện — c": "0,094"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "9,5",
+      "Giá trị φ đối với loại tiết diện — a": "0,084",
+      "Giá trị φ đối với loại tiết diện — b": "0,084",
+      "Giá trị φ đối với loại tiết diện — c": "0,084"
+    },
+    {
+      "Độ mảnh quy ước $\\bar{\\lambda}$": "10,0",
+      "Giá trị φ đối với loại tiết diện — a": "0,076",
+      "Giá trị φ đối với loại tiết diện — b": "0,076",
+      "Giá trị φ đối với loại tiết diện — c": "0,076"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Giá trị hệ số $\\varphi_{e}$ lấy không lớn hơn giá trị φ."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Giá trị hệ số $\\varphi_{e}$ lấy không lớn hơn giá trị φ."
+  ]
 }

@@ -26,7 +26,6 @@ pdf_anchor:
   pdf_origin: gazette_scan_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1. Sửa đổi, bổ sung Điều 1 của Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Đấu thầu về lựa chọn nhà đầu tư thực hiện dự án thuộc trường hợp phải tổ chức đấu thầu theo quy định của pháp luật quản lý ngành, lĩnh vực
 
@@ -50,17 +49,14 @@ __“Điều 2a. Trình tự, thủ tục thực hiện khoản 5 Điều 3 củ
 
 Trước khi ký kết điều ước quốc tế, thỏa thuận vay nước ngoài có quy định về đấu thầu khác hoặc chưa được quy định tại Luật Đấu thầu, Chính phủ quyết định việc áp dụng quy định về đấu thầu theo trình tự, thủ tục như sau:
 
-<a id="dieu-2-khoan-1"></a>
 **1.** Trước khi đàm phán, cơ quan chủ quản dự án gửi cơ quan chủ trì đàm phán văn bản đề xuất việc áp dụng các nội dung khác hoặc chưa được quy định tại Luật Đấu thầu. Nội dung của văn bản đề xuất gồm:
 
 a) Các quy định của nhà tài trợ hoặc tổ chức quốc tế có nội dung khác hoặc chưa quy định tại Luật Đấu thầu;
 
 b) Sự cần thiết và đánh giá tác động của việc áp dụng các nội dung quy định tại điểm a khoản này.
 
-<a id="dieu-2-khoan-2"></a>
 **2.** Cơ quan chủ trì đàm phán lấy ý kiến của Bộ Ngoại giao, Bộ Tư pháp và các cơ quan liên quan về đề xuất áp dụng các nội dung khác hoặc chưa được quy định tại Luật Đấu thầu cùng với nội dung của điều ước quốc tế, thỏa thuận vay nước ngoài. Các cơ quan được lấy ý kiến trả lời bằng văn bản cho cơ quan chủ trì đàm phán trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản lấy ý kiến và tài liệu liên quan.
 
-<a id="dieu-2-khoan-3"></a>
 **3.** Trước khi ký điều ước quốc tế, thỏa thuận vay nước ngoài, cơ quan chủ trì đàm phán trình Chính phủ xem xét, quyết định việc áp dụng theo quy định của nhà tài trợ hoặc của tổ chức quốc tế mà Nhà nước, Chính phủ Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.”.
 
 <a id="dieu-2-khoan-3"></a>
@@ -154,7 +150,6 @@ d) Nhận xét về tính cạnh tranh, công bằng, minh bạch và hiệu qu�
 
 Đối với gói thầu mua sắm hàng hóa, xây lắp, cung cấp dịch vụ phi tư vấn áp dụng đấu thầu quốc tế, gói thầu hỗn hợp và gói thầu áp dụng đấu thầu hạn chế quy định tại khoản 1 Điều 22 của Luật Đấu thầu, trường hợp áp dụng thương thảo hợp đồng, bên mời thầu mời nhà thầu xếp hạng thứ nhất thương thảo hợp đồng theo quy định tại Điều 43 của Nghị định này.
 
-<a id="dieu-2-khoan-6"></a>
 **6.** Trên cơ sở báo cáo kết quả đánh giá hồ sơ dự thầu, kết quả thương thảo hợp đồng (nếu có), bên mời thầu lập tờ trình đề nghị phê duyệt kết quả lựa chọn nhà thầu gửi chủ đầu tư phê duyệt theo quy định tại Điều 31 của Nghị định này. Tờ trình đề nghị phê duyệt kết quả lựa chọn nhà thầu bao gồm các nội dung sau đây:
 
 a) Kết quả đánh giá đối với từng hồ sơ dự thầu;
@@ -282,13 +277,10 @@ Việc trình, phê duyệt và công khai kết quả mua sắm trực tiếp t
 
 __“Điều 82. Trường hợp và thẩm quyền quyết định áp dụng lựa chọn nhà thầu trong trường hợp đặc biệt__
 
-<a id="dieu-2-khoan-1"></a>
 **1.** Gói thầu thực hiện nhiệm vụ chính trị của quốc gia theo chỉ đạo tại Nghị quyết, Kết luận, văn bản chỉ đạo của Ban Chấp hành Trung ương Đảng, Bộ Chính trị, Ban Bí thư, lãnh đạo chủ chốt của Đảng và Nhà nước về việc thực hiện dự án, gói thầu mà nếu áp dụng một trong các hình thức lựa chọn nhà thầu quy định tại các Điều 21, 22, 23, 24, 25, 26, 27 và 28 của Luật Đấu thầu thì không thể thực hiện được theo yêu cầu.
 
-<a id="dieu-2-khoan-2"></a>
 **2.** Gói thầu khi triển khai thực hiện có yêu cầu phải bảo đảm quốc phòng, an ninh, đối ngoại, biên giới lãnh thổ mà không thể áp dụng được một trong các hình thức lựa chọn nhà thầu quy định tại các Điều 21, 22, 23, 24, 25, 26, 27 và 28 của Luật Đấu thầu.
 
-<a id="dieu-2-khoan-3"></a>
 **3.** Gói thầu thuộc dự án, dự toán mua sắm có một hoặc một số điều kiện đặc thù về quy trình, thủ tục, tiêu chí lựa chọn nhà thầu, điều kiện ký kết và thực hiện hợp đồng, gồm:
 
 a) Gói thầu mua thuốc, vắc xin đáp ứng yêu cầu: đang trong quá trình thử nghiệm, có yêu cầu đặc thù của nhà sản xuất về điều kiện mua, thanh toán, bảo lãnh, bảo đảm và điều kiện khác trong quá trình thực hiện hợp đồng;
@@ -327,7 +319,6 @@ r) Gói thầu tư vấn thẩm tra báo cáo nghiên cứu tiền khả thi ho�
 
 s) Gói thầu thuộc dự án, dự toán mua sắm khác có một hoặc một số điều kiện đặc thù về quy trình, thủ tục, tiêu chí lựa chọn nhà thầu, điều kiện ký kết và thực hiện hợp đồng không thuộc một trong các trường hợp quy định tại các điểm a, b, c, d, đ, e, g, h, i, k, l, m, n, o, p, q và r khoản này.
 
-<a id="dieu-2-khoan-4"></a>
 **4.** Thẩm quyền quyết định áp dụng lựa chọn nhà thầu trong trường hợp đặc biệt:
 
 a) Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương (sau đây gọi là Thủ trưởng cơ quan trung ương), Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định và chịu trách nhiệm áp dụng lựa chọn nhà thầu trong trường hợp đặc biệt đối với gói thầu thuộc dự án, dự toán mua sắm quy định tại khoản 1, khoản 2 và điểm s khoản 3 Điều này;
@@ -343,7 +334,6 @@ d) Người có thẩm quyền của dự án, dự toán mua sắm quyết đ�
 
 __“Điều 83. Quy trình, thủ tục lựa chọn nhà thầu trong trường hợp đặc biệt__
 
-<a id="dieu-2-khoan-1"></a>
 **1.** Đối với gói thầu thuộc trường hợp quy định tại khoản 1, khoản 2 và điểm s khoản 3 Điều 82 của Nghị định này:
 
 a) Căn cứ hồ sơ đề nghị áp dụng lựa chọn nhà thầu trong trường hợp đặc biệt do cơ quan, đơn vị đề xuất, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh giao cơ quan, đơn vị khác thẩm định;
@@ -356,7 +346,6 @@ d) Căn cứ ý kiến của các cơ quan quy định tại điểm c khoản n
 
 đ) Căn cứ hồ sơ đề nghị, báo cáo thẩm định, Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh xem xét, quyết định chấp thuận hoặc không chấp thuận áp dụng hình thức lựa chọn nhà thầu trong trường hợp đặc biệt. Quyết định của Thủ trưởng cơ quan trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh gồm các nội dung: chấp thuận việc áp dụng và phương án lựa chọn nhà thầu trong trường hợp đặc biệt đối với gói thầu thuộc dự án, dự toán mua sắm; trách nhiệm của người có thẩm quyền, chủ đầu tư, bên mời thầu và các cơ quan liên quan trong quá trình tổ chức lựa chọn nhà thầu; các yêu cầu khác trong quá trình triển khai thực hiện gói thầu thuộc dự án, dự toán mua sắm (nếu có).
 
-<a id="dieu-2-khoan-2"></a>
 **2.** Đối với gói thầu thuộc trường hợp quy định tại điểm a và điểm b khoản 3 Điều 82 của Nghị định này:
 
 a) Bộ trưởng Bộ Y tế giao cơ quan, đơn vị trực thuộc lập hồ sơ đề nghị áp dụng lựa chọn nhà thầu trong trường hợp đặc biệt, đồng thời giao cơ quan, đơn vị khác tổ chức thẩm định;
@@ -367,7 +356,6 @@ c) Căn cứ hồ sơ đề nghị và báo cáo thẩm định, Bộ trưởng 
 
 Trường hợp tổ chức quốc tế, nhà sản xuất thuốc, vắc xin, thiết bị y tế có quy định riêng về điều kiện mua bán, điều kiện ký kết hợp đồng (nếu có), tạm ứng, thanh toán là điều kiện ràng buộc để cung cấp thuốc, vắc xin, thiết bị y tế thì được thực hiện theo quy định của tổ chức quốc tế, nhà sản xuất đó.
 
-<a id="dieu-2-khoan-3"></a>
 **3.** Đối với gói thầu thuộc trường hợp quy định tại điểm c khoản 3 Điều 82 của Nghị định này:
 
 a) Bộ trưởng Bộ Y tế giao cơ quan, đơn vị trực thuộc thực hiện trách nhiệm của chủ đầu tư trong việc đặt hàng vắc xin;
@@ -382,7 +370,6 @@ d) Căn cứ kế hoạch lựa chọn nhà thầu được phê duyệt, chủ 
 
 e) Căn cứ giá vắc xin tối đa do Bộ Tài chính thông báo, Bộ Y tế quyết định phê duyệt giá cụ thể nhưng không vượt giá tối đa. Giá trị thanh toán hợp đồng hằng năm căn cứ theo số lượng vắc xin cung cấp và giá cụ thể được Bộ Y tế phê duyệt.
 
-<a id="dieu-2-khoan-4"></a>
 **4.** Đối với gói thầu thuộc trường hợp quy định tại điểm d khoản 3 Điều 82 của Nghị định này:
 
 a) Cơ quan, đơn vị chủ trì giải quyết vụ kiện xây dựng cắc tiêu chí, điều khoản tham chiếu, cơ chế kiểm soát tổ chức hành nghề luật sự, luật sư để xác định danh sách (không ít hơn 03) tổ chức hành nghề luật sư, luật sư dự kiến được thuê; chỉ lựa chọn vào danh sách các tổ chức hành nghề luật sư, luật sư danh tiếng, nhiều kinh nghiệm;
@@ -393,7 +380,6 @@ c) Người đứng đầu cơ quan, đơn vị chủ trì giải quyết vụ k
 
 d) Cơ quan, đơn vị chủ trì giải quyết vụ kiện hoàn thiện, ký kết hợp đồng dịch vụ pháp lý với tổ chức hành nghề luật sư, luật sư.
 
-<a id="dieu-2-khoan-5"></a>
 **5.** Đối với gói thầu thuộc trường hợp quy định tại các điểm đ, e, g, h, i, k, l, m, n và o khoản 3 Điều 82 của Nghị định này, trừ quy định tại khoản 6 Điều này:
 
 a) Lập, thẩm định, phê duyệt kế hoạch lựa chọn nhà thầu.
@@ -416,7 +402,6 @@ Hợp đồng phải bao gồm đầy đủ các nội dung liên quan đến y�
 
 Người có thẩm quyền, chủ đầu tư, bên mời thầu thực hiện trách nhiệm quy định tại các Điều 77, 78 và 79 của Luật Đấu thầu.
 
-<a id="dieu-2-khoan-6"></a>
 **6.** Đối với gói thầu mua vé máy bay cho đoàn đi công tác trong nước và quốc tế theo quy định tại điểm đ khoản 3 Điều 82 của Nghị định này:
 
 a) Đối với đoàn đi công tác quốc tế, căn cứ kế hoạch công tác và hành trình bay được duyệt, cơ quan, đơn vị được giao kinh phí và nhiệm vụ mua vé máy bay lấy tối thiểu 02 báo giá của 02 đại lý bán vé máy bay khác nhau (hoặc báo giá của 01 đại lý bán vé máy bay của ít nhất 02 hãng hàng không khác nhau, trong đó có hãng hàng không quốc gia Việt Nam) với cùng hành trình bay để xem xét, so sánh và lựa chọn đơn vị cung cấp vé máy bay trên cơ sở đáp ứng các yêu cầu: đường bay trực tiếp, phù hợp với lịch công tác; tổng các khoản chi tiền vé (bao gồm các khoản thuế và phụ phí), tiền đi đường, tiền chờ đợi tại sân bay thấp nhất. Người đứng đầu cơ quan, đơn vị được giao kinh phí và nhiệm vụ mua vé máy bay ký hợp đồng với nhà cung cấp bảo đảm nguyên tắc tiết kiệm, hiệu quả và chịu trách nhiệm về quyết định của mình. Trường hợp thay đổi đường bay ở nước ngoài do nhu cầu công tác thì người đứng đầu cơ quan, đơn vị được giao kinh phí quyết định việc mua vé trên cơ sở đề nghị của trưởng đoàn công tác;
@@ -427,7 +412,6 @@ Người đứng đầu cơ quan, đơn vị được giao kinh phí và nhiệm
 
 c) Việc mua vé máy bay cho các đoàn đi công tác trong nước và quốc tế theo quy định tại điểm a và điểm b khoản này không phải lập, thẩm định, phê duyệt kế hoạch lựa chọn nhà thầu.
 
-<a id="dieu-2-khoan-7"></a>
 **7.** Đối với gói thầu thuộc trường hợp quy định tại điểm p và điểm q khoản 3 Điều 82 của Nghị định này:
 
 a) Căn cứ hồ sơ đề nghị áp dụng lựa chọn nhà thầu trong trường hợp đặc biệt do chủ đầu tư đề xuất, người có thẩm quyền giao cơ quan, đơn vị khác thẩm định;
@@ -438,14 +422,12 @@ c) Trong quá trình thẩm định, người có thẩm quyền gửi hồ sơ 
 
 d) Căn cứ hồ sơ đề nghị và báo cáo thẩm định, người có thẩm quyền xem xét, quyết định chấp thuận hoặc không chấp thuận áp dụng hình thức lựa chọn nhà thầu trong trường hợp đặc biệt. Quyết định của người có thẩm quyền gồm các nội dung: chấp thuận việc áp dụng và phương án lựa chọn nhà thầu trong trường hợp đặc biệt đối với gói thầu thuộc dự án, dự toán mua sắm; trách nhiệm của chủ đầu tư, bên mời thầu và các cơ quan liên quan trong quá trình tổ chức lựa chọn nhà thầu; các yêu cầu khác trong quá trình triển khai thực hiện gói thầu thuộc dự án, dự toán mua sắm (nếu có).
 
-<a id="dieu-2-khoan-8"></a>
 **8.** Đối với gói thầu thuộc trường hợp quy định tại điểm r khoản 3 Điều 82 của Nghị định này:
 
 a) Tổ chuyên gia thẩm định liên ngành xác định nhà thầu tư vấn thẩm tra có đủ năng lực, kinh nghiệm theo quy định pháp luật để thực hiện ngay công việc tư vấn, trình Chủ tịch Hội đồng thẩm định nhà nước thông qua;
 
 b) Trong thời hạn 15 ngày, kể từ ngày Chủ tịch Hội đồng thẩm định nhà nước thông qua, tổ chuyên gia thẩm định liên ngành phải hoàn tất thủ tục, bao gồm: chuẩn bị và gửi dự thảo hợp đồng cho nhà thầu tư vấn, trong đó xác định yêu cầu về phạm vi, nội dung công việc càn thực hiện, thời gian thực hiện, chất lượng công việc cần đạt được và giá trị tương ứng để thương thảo, hoàn thiện hợp đồng; tiến hành thương thảo, hoàn thiện hợp đồng; trình Chủ tịch Hội đồng thẩm định nhà nước phê duyệt kết quả lựa chọn tư vấn thẩm tra dự án; chuẩn bị ký kết hợp đồng với tư vấn thẩm tra được lựa chọn. Hợp đồng được ký giữa ba bên, gồm đại diện của Hội đồng thẩm định nhà nước, chủ đầu tư (nhà đầu tư hoặc cơ quan được giao nhiệm vụ chuẩn bị đầu tư dự án) và tư vấn thẩm tra được lựa chọn.
 
-<a id="dieu-2-khoan-9"></a>
 **9.** Đối với gói thầu thuộc trường hợp quy định tại khoản 2, các điểm a, b và s khoản 3 Điều 82 của Nghị định này, tờ trình về lựa chọn nhà thầu trong trường hợp đặc biệt phải nêu rõ lý do không thể áp dụng được một trong các hình thức lựa chọn nhà thầu quy định tại các Điều 21, 22, 23, 24, 25, 26, 27 và 28 của Luật Đấu thầu; đối với gói thầu thuộc trường hợp quy định tại khoản 1, các điểm p và q khoản 3 Điều 82 của Nghị định này, tờ trình về lựa chọn nhà thầu trong trường hợp đặc biệt phải nêu rõ lý do nếu áp dụng một trong các hình thức lựa chọn nhà thầu quy định tại các Điều 21, 22, 23, 24, 25, 26, 27 và 28 của Luật Đấu thầu thì không thể thực hiện được theo yêu cầu; đối với gói thầu thuộc trường hợp quy định tại các điểm c, d, đ, e, g, h, i, k, l, m, n, o và r khoản 3 Điều 82 của Nghị định này không phải giải trình lý do không thể áp dụng được một trong các hình thức lựa chọn nhà thầu quy định tại các Điều 21, 22, 23, 24, 25, 26, 27 và 28 của Luật Đấu thầu.”
 
 <a id="dieu-2-khoan-22"></a>
@@ -601,16 +583,12 @@ __“Chương IVa__
 __LỰA CHỌN NHÀ ĐẦU TƯ TRONG TRƯỜNG HỢP ĐẶC BIỆT__
 
 
-<a id="dieu-44a"></a>
 ### Điều 44a. Trường hợp và thẩm quyền quyết định áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt
 
-<a id="dieu-44a-khoan-1"></a>
 **1.** Dự án có yêu cầu bảo đảm lợi ích quốc gia, thực hiện nhiệm vụ chính trị của quốc gia theo chỉ đạo tại Nghị quyết, Kết luận, văn bản chỉ đạo của Ban Chấp hành Trung ương Đảng, Bộ Chính trị, Ban Bí thư, lãnh đạo chủ chốt của Đảng và Nhà nước về việc thực hiện dự án mà nếu áp dụng một trong các hình thức lựa chọn nhà đầu tư quy định tại khoản 1 và khoản 2 Điều 34 của Luật Đấu thầu thì không thể thực hiện được theo yêu cầu.
 
-<a id="dieu-44a-khoan-2"></a>
 **2.** Dự án có yêu cầu bảo đảm quốc phòng, an ninh, đối ngoại, biên giới lãnh thổ trên cơ sở ý kiến của Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao mà không thể áp dụng được một trong các hình thức lựa chọn nhà đầu tư quy định tại khoản 1 và khoản 2 Điều 34 của Luật Đấu thầu.
 
-<a id="dieu-44a-khoan-3"></a>
 **3.** Dự án có yêu cầu, điều kiện đặc thù về thủ tục đầu tư; thủ tục giao đất, cho thuê đất, giao khu vực biển; thủ tục, phương pháp, tiêu chuẩn lựa chọn nhà đầu tư và nội dung hợp đồng dự án đầu tư kinh doanh, gồm:
 
 a) Dự án điện gió ngoài khơi theo quy định của pháp luật về điện lực;
@@ -621,14 +599,11 @@ c) Dự án có yêu cầu thực hiện ngay nhằm bảo đảm kết nối; �
 
 d) Dự án khác có yêu cầu, điều kiện đặc thù về thủ tục đầu tư; thủ tục giao đất, cho thuê đất, giao khu vực biển; thủ tục, phương pháp, tiêu chuẩn lựa chọn nhà đầu tư và nội dung hợp đồng dự án đầu tư kinh doanh mà không thể áp dụng hình thức đấu thầu rộng rãi hoặc đấu thầu hạn chế.
 
-<a id="dieu-44a-khoan-4"></a>
 **4.** Cơ quan có thẩm quyền quyết định áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt đối với dự án quy định tại khoản 1, 2 và 3 Điều này.
 
 
-<a id="dieu-44b"></a>
 ### Điều 44b. Quy trình, thủ tục quyết định áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt
 
-<a id="dieu-44b-khoan-1"></a>
 **1.** Căn cứ yêu cầu thực hiện dự án, chỉ đạo tại Nghị quyết, Kết luận, văn bản chỉ đạo của Ban Chấp hành Trung ương Đảng, Bộ Chính trị, Ban Bí thư, lãnh đạo chủ chốt của Đảng và Nhà nước (đối với dự án quy định tại khoản 1 Điều 44a của Nghị định này) hoặc chỉ đạo tại Nghị quyết của Chính phủ, Quyết định, Chỉ thị, văn bản thông báo ý kiến của lãnh đạo Chính phủ (đối với dự án quy định tại điểm b và điểm c khoản 3 Điều 44a của Nghị định này), người có thẩm quyền giao cơ quan, đơn vị trực thuộc, cơ quan chuyên môn lập hồ sơ đề nghị áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt. Hồ sơ gồm các tài liệu sau đây:
 
 a) Tờ trình đề nghị áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt, gồm các nội dung sau: Thông tin cơ bản của dự án; giải trình về sự cần thiết và lý do phải áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt; thuyết minh phương án lựa chọn nhà đầu tư gồm các nội dung chủ yếu về quy trình, thủ tục lựa chọn nhà đầu tư, điều kiện ký kết hợp đồng và các nội dung liên quan khác để đáp ứng các điều kiện đặc thù của dự án; đề xuất và kiến nghị;
@@ -637,17 +612,14 @@ b) Dự thảo quyết định áp dụng lựa chọn nhà đầu tư trong tr�
 
 c) Các văn bản, tài liệu pháp lý có liên quan.
 
-<a id="dieu-44b-khoan-2"></a>
 **2.** Cơ quan có thẩm quyền có văn bản lấy ý kiến các bộ, cơ quan có liên quan về sự cần thiết và lý do phải áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt, trong đó gồm:
 
 a) Bộ Quốc phòng, Bộ Công an, Bộ Ngoại giao đối với dự án quy định tại khoản 2 Điều 44a của Nghị định này;
 
 b) Các bộ, cơ quan có liên quan đối với dự án quy định tại khoản 1 và khoản 3 Điều 44a của Nghị định này (nếu cần).
 
-<a id="dieu-44b-khoan-3"></a>
 **3.** Cơ quan được lấy ý kiến có ý kiến về sự cần thiết và lý do phải áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt gửi cơ quan có thẩm quyền.
 
-<a id="dieu-44b-khoan-4"></a>
 **4.** Người có thẩm quyền giao một cơ quan, đơn vị độc lập với cơ quan, đơn vị quy định tại khoản 1 Điều này tổng hợp ý kiến của các cơ quan liên quan và tổ chức thẩm định hồ sơ đề nghị áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt. Báo cáo thẩm định gồm các nội dung sau:
 
 a) Đánh giá về sự cần thiết, lý do áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt quy định tại Điều 34a của Luật Đấu thầu;
@@ -656,7 +628,6 @@ b) Ý kiến về phương án lựa chọn nhà đầu tư trong trường hợ
 
 c) Kiến nghị cơ quan có thẩm quyền chấp thuận hoặc không chấp thuận việc áp dụng hình thức lựa chọn nhà đầu tư trong trường hợp đặc biệt.
 
-<a id="dieu-44b-khoan-5"></a>
 **5.** Căn cứ hồ sơ đề nghị, báo cáo thẩm định, cơ quan có thẩm quyền xem xét, quyết định chấp thuận hoặc không chấp thuận áp dụng lựa chọn nhà đầu tư trong trường hợp đặc biệt. Quyết định của cơ quan có thẩm quyền gồm các nội dung sau:
 
 a) Chấp thuận áp dụng hình thức lựa chọn nhà đầu tư trong trường hợp đặc biệt;
@@ -667,7 +638,6 @@ c) Trách nhiệm của bên mời thầu và các cơ quan liên quan trong qu�
 
 d) Các yêu cầu khác trong quá trình triển khai thực hiện dự án (nếu có).
 
-<a id="dieu-44b-khoan-6"></a>
 **6.** Bên mời thầu tổ chức lựa chọn nhà đầu tư theo phương án được phê duyệt. Căn cứ kết quả lựa chọn nhà đầu tư và hợp đồng dự án được ký kết, việc triển khai thực hiện dự án đầu tư kinh doanh theo quy định tại Chương VI của Nghị định này.”.
 
 

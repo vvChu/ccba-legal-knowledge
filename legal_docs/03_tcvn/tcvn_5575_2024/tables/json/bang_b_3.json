@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_3",
   "table_number": "B.3",
-  "table_title": "Bảng B.3 - Độ giãn dài tương đối của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
+  "part_id": null,
+  "title": "Bảng B.3 - Độ giãn dài tương đối của thép kết cấu công dụng chung theo TCVN 9986-2:2013 (ISO 630-2:2011)",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 6,
   "headers": [
     "Mác",
     "Chất lượng",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Mác": "S235",
       "Chất lượng": "B, C, D",
       "Vị trí của mẫu thử 1)": "Dọc",
@@ -22,7 +27,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": "24"
     },
     {
-      "_row_id": 2,
       "Mác": "S235",
       "Chất lượng": "B, C, D",
       "Vị trí của mẫu thử 1)": "Ngang",
@@ -31,7 +35,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": "22"
     },
     {
-      "_row_id": 3,
       "Mác": "S275",
       "Chất lượng": "B, C, D",
       "Vị trí của mẫu thử 1)": "Dọc",
@@ -40,7 +43,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": "21"
     },
     {
-      "_row_id": 4,
       "Mác": "S275",
       "Chất lượng": "B, C, D",
       "Vị trí của mẫu thử 1)": "Ngang",
@@ -49,7 +51,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": "19"
     },
     {
-      "_row_id": 5,
       "Mác": "S355",
       "Chất lượng": "B, C, D",
       "Vị trí của mẫu thử 1)": "Dọc",
@@ -58,7 +59,6 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": "20"
     },
     {
-      "_row_id": 6,
       "Mác": "S355",
       "Chất lượng": "B, C, D",
       "Vị trí của mẫu thử 1)": "Ngang",
@@ -67,25 +67,15 @@
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": "18"
     },
     {
-      "_row_id": 7,
-      "Mác": "S450 2)",
+      "Mác": "S450 <sup>2)</sup>",
       "Chất lượng": "C",
       "Vị trí của mẫu thử 1)": "Dọc",
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 3; ≤ 40": "17",
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 63": "17",
       "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": "17"
-    },
-    {
-      "_row_id": 8,
-      "Mác": "**1) Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán.\n2) Chỉ áp dụng cho sản phẩm dài.**",
-      "Chất lượng": "",
-      "Vị trí của mẫu thử 1)": "",
-      "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 3; ≤ 40": "",
-      "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 40; ≤ 63": "",
-      "Độ giãn dài tương đối nhỏ nhất, %, cho chiều dày danh nghĩa, mm — > 63; ≤ 100": ""
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem TCVN 9986-2:2013 (ISO 630-2:2011)."
-  }
+  "footnotes": [
+    "<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán. <sup>2)</sup> Chỉ áp dụng cho sản phẩm dài."
+  ]
 }

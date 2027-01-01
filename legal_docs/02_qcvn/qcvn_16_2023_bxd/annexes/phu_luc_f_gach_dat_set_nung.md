@@ -15,6 +15,8 @@
 <a id="bang-bang-f"></a>
 ### Bảng F - Cường độ nén và uốn của gạch đất sét nung
 
+*(Đơn vị tính bằng MPa)*
+
 | Gạch rỗng — Mác gạch | Gạch rỗng — Cường độ nén — Trung bình cho 5 mẫu thử | Gạch rỗng — Cường độ nén — Nhỏ nhất cho 1 mẫu thử | Gạch rỗng — Cường độ uốn — Trung bình cho 5 mẫu thử | Gạch rỗng — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử | Gạch đặc — Mác gạch | Gạch đặc — Cường độ nén — Trung bình cho 5 mẫu thử | Gạch đặc — Cường độ nén — Nhỏ nhất cho 1 mẫu thử | Gạch đặc — Cường độ uốn — Trung bình cho 5 mẫu thử | Gạch đặc — Cường độ uốn — Nhỏ nhất cho 1 mẫu thử |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
 | M 125 | 12,5 | 10,0 | 1,8 | 0,9 | M 200 | 20 | 15 | 3,4 | 1,7 |

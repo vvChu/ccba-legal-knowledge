@@ -1,11 +1,21 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b",
   "table_number": "B",
-  "table_title": "Bảng B - 1 chỉ ra rằng trọng lượng của cọc 1,2 m, đường kính 25 mm thì nặng hơn cọc 1,2 m đường kính 13 mm tới 4 lần.",
+  "part_id": null,
+  "title": "Bảng B - 1 chỉ ra rằng trọng lượng của cọc 1,2 m, đường kính 25 mm thì nặng hơn cọc 1,2 m đường kính 13 mm tới 4 lần.",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 1,
   "headers": [
-    "Các vùng gạch chéo và cột nhô cao cần được đánh giá xem có cần bộ phận thu sét hay không. Trong nhiều trường hợp dây xuống đã đảm bảo thu sét trên các cạnh công trình."
+    "Cột 1"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "Cột 1": "Các vùng gạch chéo và cột nhô cao cần được đánh giá xem có cần bộ phận thu sét hay không. Trong nhiều trường hợp dây xuống đã đảm bảo thu sét trên các cạnh công trình."
+    }
+  ],
   "footnotes": []
 }

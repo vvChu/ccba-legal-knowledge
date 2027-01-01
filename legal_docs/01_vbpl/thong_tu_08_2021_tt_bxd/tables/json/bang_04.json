@@ -1,7 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
-  "title": "Bảng 04",
-  "rows_count": 8,
+  "table_number": "04",
+  "part_id": null,
+  "title": "Bảng 04 (PHỤ LỤC II)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
   "columns_count": 5,
   "headers": [
     "TT",
@@ -10,7 +16,7 @@
     "Giá trị (đồng)",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "1",
       "Khoản mục chi phí": "Chi phí chuyên gia",

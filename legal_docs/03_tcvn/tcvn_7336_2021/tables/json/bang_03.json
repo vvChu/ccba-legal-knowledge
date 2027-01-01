@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
+  "table_number": "03",
+  "part_id": null,
+  "title": "Bang 03",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 15,
   "columns_count": 10,
   "headers": [
@@ -14,7 +21,7 @@
     "Nhóm 4.1 — Bằng dung dịch chất tạo bọt",
     "Nhóm 4.2 — Bằng dung dịch chất tạo bọt"
   ],
-  "records": [
+  "rows": [
     {
       "Chỉ tiêu": "Cường độ phun tối thiểu (l/s.m2)",
       "Chiều cao khu vực bảo vệ (m)": "Từ 10 đến 12",

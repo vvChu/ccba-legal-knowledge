@@ -1,0 +1,213 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_pl_iv",
+  "table_number": "pl_iv",
+  "part_id": null,
+  "title": "Phụ lục IV — MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 32,
+  "columns_count": 4,
+  "headers": [
+    "Mã định danh LAS-XD",
+    "Tỉnh/thành phố",
+    "Mã định danh LAS-XD",
+    "Tỉnh/thành phố"
+  ],
+  "rows": [
+    {
+      "Mã định danh LAS-XD": "LAS-XD 01",
+      "Tỉnh/thành phố": "An Giang",
+      "Mã định danh LAS-XD_2": "LAS-XD 33",
+      "Tỉnh/thành phố_2": "Kon Tum"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 02",
+      "Tỉnh/thành phố": "Bà Rịa - Vũng Tàu",
+      "Mã định danh LAS-XD_2": "LAS-XD 34",
+      "Tỉnh/thành phố_2": "Lai Châu"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 03",
+      "Tỉnh/thành phố": "Bắc Giang",
+      "Mã định danh LAS-XD_2": "LAS-XD 35",
+      "Tỉnh/thành phố_2": "Lâm Đồng"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 04",
+      "Tỉnh/thành phố": "Bắc Kạn",
+      "Mã định danh LAS-XD_2": "LAS-XD 36",
+      "Tỉnh/thành phố_2": "Lạng Sơn"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 05",
+      "Tỉnh/thành phố": "Bạc Liêu",
+      "Mã định danh LAS-XD_2": "LAS-XD 37",
+      "Tỉnh/thành phố_2": "Lào Cai"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 06",
+      "Tỉnh/thành phố": "Bắc Ninh",
+      "Mã định danh LAS-XD_2": "LAS-XD 38",
+      "Tỉnh/thành phố_2": "Long An"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 07",
+      "Tỉnh/thành phố": "Bến Tre",
+      "Mã định danh LAS-XD_2": "LAS-XD 39",
+      "Tỉnh/thành phố_2": "Nam Định"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 08",
+      "Tỉnh/thành phố": "Bình Định",
+      "Mã định danh LAS-XD_2": "LAS-XD 40",
+      "Tỉnh/thành phố_2": "Nghệ An"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 09",
+      "Tỉnh/thành phố": "Bình Dương",
+      "Mã định danh LAS-XD_2": "LAS-XD 41",
+      "Tỉnh/thành phố_2": "Ninh Bình"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 10",
+      "Tỉnh/thành phố": "Bình Phước",
+      "Mã định danh LAS-XD_2": "LAS-XD 42",
+      "Tỉnh/thành phố_2": "Ninh Thuận"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 11",
+      "Tỉnh/thành phố": "Bình Thuận",
+      "Mã định danh LAS-XD_2": "LAS-XD 43",
+      "Tỉnh/thành phố_2": "Phú Thọ"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 12",
+      "Tỉnh/thành phố": "Cà Mau",
+      "Mã định danh LAS-XD_2": "LAS-XD 44",
+      "Tỉnh/thành phố_2": "Phú Yên"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 13",
+      "Tỉnh/thành phố": "Cần Thơ",
+      "Mã định danh LAS-XD_2": "LAS-XD 45",
+      "Tỉnh/thành phố_2": "Quảng Bình"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 14",
+      "Tỉnh/thành phố": "Cao Bằng",
+      "Mã định danh LAS-XD_2": "LAS-XD 46",
+      "Tỉnh/thành phố_2": "Quảng Nam"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 15",
+      "Tỉnh/thành phố": "Đà Nẵng",
+      "Mã định danh LAS-XD_2": "LAS-XD 47",
+      "Tỉnh/thành phố_2": "Quảng Ngãi"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 16",
+      "Tỉnh/thành phố": "Đắk Lắk",
+      "Mã định danh LAS-XD_2": "LAS-XD 48",
+      "Tỉnh/thành phố_2": "Quảng Ninh"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 17",
+      "Tỉnh/thành phố": "Đắk Nông",
+      "Mã định danh LAS-XD_2": "LAS-XD 49",
+      "Tỉnh/thành phố_2": "Quảng Trị"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 18",
+      "Tỉnh/thành phố": "Điện Biên",
+      "Mã định danh LAS-XD_2": "LAS-XD 50",
+      "Tỉnh/thành phố_2": "Sóc Trăng"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 19",
+      "Tỉnh/thành phố": "Đồng Nai",
+      "Mã định danh LAS-XD_2": "LAS-XD 51",
+      "Tỉnh/thành phố_2": "Sơn La"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 20",
+      "Tỉnh/thành phố": "Đồng Tháp",
+      "Mã định danh LAS-XD_2": "LAS-XD 52",
+      "Tỉnh/thành phố_2": "Tây Ninh"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 21",
+      "Tỉnh/thành phố": "Gia Lai",
+      "Mã định danh LAS-XD_2": "LAS-XD 53",
+      "Tỉnh/thành phố_2": "Thái Bình"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 22",
+      "Tỉnh/thành phố": "Hà Giang",
+      "Mã định danh LAS-XD_2": "LAS-XD 54",
+      "Tỉnh/thành phố_2": "Thái Nguyên"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 23",
+      "Tỉnh/thành phố": "Hà Nam",
+      "Mã định danh LAS-XD_2": "LAS-XD 55",
+      "Tỉnh/thành phố_2": "Thanh Hóa"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 24",
+      "Tỉnh/thành phố": "Hà Nội",
+      "Mã định danh LAS-XD_2": "LAS-XD 56",
+      "Tỉnh/thành phố_2": "Thừa Thiên Huế"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 25",
+      "Tỉnh/thành phố": "Hà Tĩnh",
+      "Mã định danh LAS-XD_2": "LAS-XD 57",
+      "Tỉnh/thành phố_2": "Tiền Giang"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 26",
+      "Tỉnh/thành phố": "Hải Dương",
+      "Mã định danh LAS-XD_2": "LAS-XD 58",
+      "Tỉnh/thành phố_2": "Thành phố Hồ Chí Minh"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 27",
+      "Tỉnh/thành phố": "Hải Phòng",
+      "Mã định danh LAS-XD_2": "LAS-XD 59",
+      "Tỉnh/thành phố_2": "Trà Vinh"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 28",
+      "Tỉnh/thành phố": "Hậu Giang",
+      "Mã định danh LAS-XD_2": "LAS-XD 60",
+      "Tỉnh/thành phố_2": "Tuyên Quang"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 29",
+      "Tỉnh/thành phố": "Hòa Bình",
+      "Mã định danh LAS-XD_2": "LAS-XD 61",
+      "Tỉnh/thành phố_2": "Vĩnh Long"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 30",
+      "Tỉnh/thành phố": "Hưng Yên",
+      "Mã định danh LAS-XD_2": "LAS-XD 62",
+      "Tỉnh/thành phố_2": "Vĩnh Phúc"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 31",
+      "Tỉnh/thành phố": "Khánh Hòa",
+      "Mã định danh LAS-XD_2": "LAS-XD 63",
+      "Tỉnh/thành phố_2": "Yên Bái"
+    },
+    {
+      "Mã định danh LAS-XD": "LAS-XD 32",
+      "Tỉnh/thành phố": "Kiên Giang",
+      "Mã định danh LAS-XD_2": "",
+      "Tỉnh/thành phố_2": ""
+    }
+  ],
+  "footnotes": []
+}

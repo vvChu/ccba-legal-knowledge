@@ -1,21 +1,24 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01 (MỤC LỤC)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 3,
+  "unit": null,
+  "rows_count": 2,
   "columns_count": 3,
   "headers": [
     "col_1",
     "col_2",
     "Trang"
   ],
-  "records": [
+  "rows": [
     {
-      "col_1": "VĂN BẢN QUY PHẠM PHÁP LUẬT\nBỘ TÀI CHÍNH",
-      "col_2": "VĂN BẢN QUY PHẠM PHÁP LUẬT\nBỘ TÀI CHÍNH",
-      "Trang": "VĂN BẢN QUY PHẠM PHÁP LUẬT\nBỘ TÀI CHÍNH"
+      "col_1": "**VĂN BẢN QUY PHẠM PHÁP LUẬT\nBỘ TÀI CHÍNH**",
+      "col_2": "",
+      "Trang": ""
     },
     {
       "col_1": "04-8-2025 -",

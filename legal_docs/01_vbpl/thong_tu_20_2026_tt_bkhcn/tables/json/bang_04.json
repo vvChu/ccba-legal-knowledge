@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
+  "table_number": "04",
+  "part_id": null,
   "title": "Bảng 04",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "[ ] Bằng độc quyền sáng chế [ ] Bằng độc quyền giải pháp hữu ích",
-    "Số Bằng độc quyền: Số điểm yêu cầu bảo hộ độc lập: Năm duy trì hiệu lực:"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "[ ] Bằng độc quyền sáng chế [ ] Bằng độc quyền giải pháp hữu ích",
+      "Cột 2": "Số Bằng độc quyền: Số điểm yêu cầu bảo hộ độc lập: Năm duy trì hiệu lực:"
+    }
+  ],
   "footnotes": []
 }

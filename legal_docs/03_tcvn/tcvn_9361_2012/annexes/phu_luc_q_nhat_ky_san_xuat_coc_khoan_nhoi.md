@@ -11,16 +11,13 @@ Nhật ký sản xuất cọc khoan nhồi(Từ $N^{o}$ ........................
 Bắt đầu .................................. kết thúc ............................
 
 
-<a id="phu-luc-q-muc-1"></a>
-## 1  LOẠI MÁY KHOAN: 
+**1.** LOẠI MÁY KHOAN:
 
 
-<a id="phu-luc-q-muc-2"></a>
-## 2  LOẠI DỤNG CỤ MỞ RỘNG:
+**2.** LOẠI DỤNG CỤ MỞ RỘNG:
 
 
-<a id="phu-luc-q-muc-3"></a>
-## 3  LOẠI THUỐC NỔ:
+**3.** LOẠI THUỐC NỔ:
 
 
 <a id="bang-bang-phu-luc-q"></a>

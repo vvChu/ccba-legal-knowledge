@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
+  "table_number": "03",
+  "part_id": null,
   "title": "Bảng 3 - Yêu cầu đối với các bộ phận của khoang đệm ngăn cháy",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 4,
   "headers": [
     "Loại khoang đệm ngăn cháy",
     "Loại bộ phận của khoang đệm ngăn cháy - Vách ngăn",

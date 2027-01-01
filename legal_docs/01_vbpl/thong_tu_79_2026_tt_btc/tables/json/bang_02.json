@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02 (Điều 17. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 10,
+  "unit": null,
+  "rows_count": 9,
   "columns_count": 3,
   "headers": [
     "Số TT",
     "Số phụ lục",
     "Tên mẫu biểu"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Số phụ lục": "Mẫu số: 01(i)/DT-QLDA",

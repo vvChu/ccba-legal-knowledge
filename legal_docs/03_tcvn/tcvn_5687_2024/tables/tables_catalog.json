@@ -22,12 +22,16 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 12,
+      "footnotes_count": 4,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Cấp độ kín A áp dụng cho các loại thiết bị thông gió.",
+        "&nbsp;&nbsp;\\- Cấp độ kín B áp dụng cho đường ống gió.",
+        "&nbsp;&nbsp;\\- Cấp độ kín C áp dụng cho đường ống gió áp suất cao.",
+        "&nbsp;&nbsp;\\- Cấp độ kín D áp dụng cho đường ống gió có mục đích đặc biệt, dành cho tiêu chuẩn vệ sinh và hiệu quả năng lượng cao hơn."
+      ],
+      "pdf_page_start": 19,
       "pdf_page_end": 19,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-6-11-8",
         "muc-7-4"
       ]
@@ -57,8 +61,8 @@
       "pdf_page_start": 19,
       "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-a-1",
-        "muc-a-1"
+        "muc-a-1",
+        "phu-luc-a"
       ]
     },
     {
@@ -84,10 +88,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 20,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-a-2",
-        "muc-a-1"
+        "muc-a-1",
+        "phu-luc-a"
       ]
     },
     {
@@ -98,7 +102,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng B.1 - Các thông số của không khí bên ngoài cho điều hoà không khí theo số giờ không bảo đảm m hoặc xác suất bảo đảm $P_{e}$",
       "title_source": "caption",
-      "rows_count": 406,
+      "rows_count": 405,
       "columns_count": 7,
       "headers": [
         "m,<br>h/năm",
@@ -111,12 +115,15 @@
       ],
       "csv_path": "tables/csv/bang_b_1.csv",
       "json_path": "tables/json/bang_b_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "Các ký hiệu trong Bảng B.1: m là số giờ cho phép không bảo đảm chế độ nhiệt ẩm bên trong nhà; $P_{e}$ là xác suất đảm bảo điều kiện tiện nghi nhiệt trong nhà; I là Entanpy của không khí; t là nhiệt độ khô của không khí; $t_{u}$ là nhiệt độ ướt của không khí; φ là độ ẩm tương đối của không khí; $P_{kq}$ là áp suất khí quyển.",
+        "CHÚ THÍCH: Trong Bảng B.1 hiện chỉ có số liệu cho 15 địa phương đại diện cho tất cả 7 vùng khí hậu. Các số liệu cho các địa phương khác sẽ được cập nhật bổ sung. Đối với các địa phương chưa có trong Bảng B.1 tạm thời có thể tham khảo số liệu cho địa phương lân cận; có thể nội suy theo khoảng cách giữa hai địa phương nằm liền kề hai bên hoặc chọn theo vùng khí hậu nêu trong [2]."
+      ],
       "pdf_page_start": 21,
       "pdf_page_end": 31,
       "referenced_by_clauses": [
-        "bang-bang-b-1"
+        "phu-luc-b"
       ]
     },
     {
@@ -142,13 +149,21 @@
       ],
       "csv_path": "tables/csv/bang_c_1.csv",
       "json_path": "tables/json/bang_c_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 7,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- Trong Bảng C.1 hiện chỉ có số liệu cho 15 địa phương đại diện cho tất cả 7 vùng khí hậu. Các số liệu cho các địa phương khác sẽ được cập nhật bổ sung. Đối với các địa phương chưa có trong Bảng C.1 tạm thời có thể tham khảo số liệu cho ở địa phương lân cận; có thể nội suy theo khoảng cách giữa hai địa phương nằm liền kề hai bên hoặc chọn theo vùng khí hậu nêu trong [2].",
+        "&nbsp;&nbsp;\\- Thông số không khí bên ngoài cho điều hoà không khí chọn theo tần suất tích lũy xuất hiện hàng năm của nhiệt độ khô và nhiệt độ ướt theo [17].",
+        "&nbsp;&nbsp;\\- Trị số nhiệt độ chọn theo tần suất tích lũy xuất hiện hàng năm $P_{c}$ là trị số mà số lần hoặc thời gian xuất hiện các giá trị nhiệt độ bằng hoặc lớn hơn (mùa nóng cũng như mùa lạnh) trị số đã chọn chiếm bằng $P_{c}$ (%) của tổng số lần hoặc tổng thời gian cả năm.",
+        "&nbsp;&nbsp;\\- Mối quan hệ giữa tần suất tích lũy xuất hiện hàng năm $P_{c}$ và xác suất bảo đảm $P_{e}$ được thể hiện bằng biểu thức: $P_{c}$ = (1 - $P_{e}$) × 100 % - về mùa nóng hoặc $P_{c}$ = $P_{e}$ × 100 % - về mùa lạnh.",
+        "&nbsp;&nbsp;\\- Về mùa nóng trị số nhiệt độ tính toán chọn càng cao thì giá trị $P_{c}$ càng nhỏ, ngược lại về mùa lạnh trị số nhiệt độ tính toán chọn càng thấp thì giá trị $P_{c}$ càng lớn. Như vậy hai trị số tần suất tích lũy xuất hiện hàng năm $P_{c}$ mùa nóng và mùa lạnh cùng dòng trong Bảng C.1 là tương ứng với cùng một xác suất bảo đảm $P_{e}$.",
+        "&nbsp;&nbsp;\\- Tần suất tích lũy xuất hiện hàng năm $P_{c}$ được xử lý đối với nhiệt độ khô và nhiệt độ ướt một cách riêng rẽ, xem như hai thông số đó độc lập với nhau. Tuy nhiên, để kể đến yếu tố đồng thời của các thông số không khí, ASHRAE có đưa ra khái niệm \"nhiệt độ ướt trùng hợp\" (“The coincident wet-bulb temperature”) - là giá trị trung bình của tất cả các trị số nhiệt độ ướt xuất hiện trùng hợp với trị số nhiệt độ khô đã chọn (định nghĩa của ASHRAE: \"The coincident wet-bulb temperature listed with each design dry-bulb temperature is the mean of all wet-bulb temperatures occurring at the specific dry-bulb temperature\").",
+        "&nbsp;&nbsp;\\- Theo ASHRAE, hệ thống điều hoà không khí về mùa nóng được tính toán với các tần suất tích lũy xuất hiện hàng năm $P_{c}$ (xem như 3 cấp) của nhiệt độ khô và nhiệt độ ướt là 0,4 % ; 1 % và 2 % tương ứng với số giờ không bảo đảm lần lượt là 35 h/năm; 88 h/năm và 175 h/năm hoặc với $P_{e}$ lần lượt là 0,996; 0,990 và 0,980, còn về mùa lạnh chỉ lấy 2 tần suất tích lũy xuất hiện hàng năm $P_{c}$ (xem như 2 cấp) của nhiệt độ khô dùng để tính toán sưởi ấm là 99,6 % và 99 % tương ứng với số giờ không bảo đảm lần lượt là 35 h/năm và 88 h/năm hoặc với $P_{e}$ lần lượt là 0,996 và 0,990."
+      ],
       "pdf_page_start": 31,
       "pdf_page_end": 35,
       "referenced_by_clauses": [
-        "bang-bang-c-1",
-        "muc-99"
+        "muc-99",
+        "phu-luc-c"
       ]
     },
     {
@@ -176,10 +191,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 35,
-      "pdf_page_end": 37,
+      "pdf_page_end": 36,
       "referenced_by_clauses": [
-        "bang-bang-d-1"
-      ]
+        "phu-luc-d"
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_2",
@@ -200,10 +216,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 37,
+      "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-d-2"
-      ]
+        "phu-luc-d"
+      ],
+      "unit": "Đơn vị tính bằng sợi/mL"
     },
     {
       "table_id": "bang_d_3",
@@ -224,10 +241,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 37,
+      "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-d-3"
-      ]
+        "phu-luc-d"
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_4",
@@ -252,8 +270,9 @@
       "pdf_page_start": 37,
       "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-d-4"
-      ]
+        "phu-luc-d"
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_5",
@@ -276,8 +295,9 @@
       "pdf_page_start": 38,
       "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-d-5"
-      ]
+        "phu-luc-d"
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_d_6",
@@ -301,8 +321,9 @@
       "pdf_page_start": 38,
       "pdf_page_end": 38,
       "referenced_by_clauses": [
-        "bang-bang-d-6"
-      ]
+        "phu-luc-d"
+      ],
+      "unit": "Đơn vị tính bằng mg/m3"
     },
     {
       "table_id": "bang_e_1",
@@ -312,7 +333,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng E.1 - Tiêu chuẩn lưu lượng không khí ngoài cấp cho các phòng điều hòa không khí tiện nghi theo yêu cầu vệ sinh môi trường",
       "title_source": "caption",
-      "rows_count": 66,
+      "rows_count": 65,
       "columns_count": 5,
       "headers": [
         "Tên phòng",
@@ -323,12 +344,14 @@
       ],
       "csv_path": "tables/csv/bang_e_1.csv",
       "json_path": "tables/json/bang_e_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Diện tích này là diện tích thực tế dành cho vị trí chiếm chỗ của người trong phòng."
+      ],
       "pdf_page_start": 38,
       "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-bang-e-1"
+        "phu-luc-e"
       ]
     },
     {
@@ -339,7 +362,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng F.1 - Số lần (bội số) trao đổi không khí",
       "title_source": "caption",
-      "rows_count": 15,
+      "rows_count": 14,
       "columns_count": 2,
       "headers": [
         "Loại phòng, công trình",
@@ -347,12 +370,14 @@
       ],
       "csv_path": "tables/csv/bang_f_1.csv",
       "json_path": "tables/json/bang_f_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Áp dụng đối với chiều cao phòng 2,5 m. Khi chiều cao phòng trên 2,5 m, phải tính theo tỷ lệ tăng của chiều cao. <sup>2)</sup> Sảnh có diện tích dưới 10 $m^{2}$ không yêu cầu phải có thông gió cơ khí."
+      ],
       "pdf_page_start": 40,
-      "pdf_page_end": 43,
+      "pdf_page_end": 40,
       "referenced_by_clauses": [
-        "bang-bang-f-1"
+        "phu-luc-f"
       ]
     },
     {
@@ -363,7 +388,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng G.1 - Chênh lệch áp suất qua các bộ phận cản khói",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 3,
       "headers": [
         "Loại công trình",
@@ -372,12 +397,13 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Đối với hệ thống kiểm soát khói theo vùng, chênh lệch áp suất được yêu cầu đo giữa vùng khói và không gian bên cạnh khi mà các khu vực bị ảnh hưởng ở trạng thái kiểm soát khói."
+      ],
       "pdf_page_start": 43,
-      "pdf_page_end": 44,
+      "pdf_page_end": 43,
       "referenced_by_clauses": [
-        "bang-bang-g-1",
         "muc-g-7-2"
       ]
     },
@@ -401,12 +427,13 @@
       ],
       "csv_path": "tables/csv/bang_h_1.csv",
       "json_path": "tables/json/bang_h_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Với các giá trị trung gian của chiều rộng cánh cửa đi thì hệ số n được xác định bằng nội suy tuyến tính."
+      ],
       "pdf_page_start": 44,
-      "pdf_page_end": 46,
+      "pdf_page_end": 44,
       "referenced_by_clauses": [
-        "bang-bang-h-1",
         "muc-h-1"
       ]
     },
@@ -430,12 +457,22 @@
       ],
       "csv_path": "tables/csv/bang_j_1.csv",
       "json_path": "tables/json/bang_j_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 9,
+      "footnotes": [
+        "CHÚ THÍCH 1: Chất được phân loại trong loại này nếu đã có sẵn bằng chứng đáng tin cậy cho thấy LD 50 (hoặc LC50) nằm trong phạm vi giá trị của loại 5 hoặc các nghiên cứu trên động vật khác hoặc tác dụng độc ở người chỉ ra mối lo ngại đối với sức khỏe con người là cấp tính:",
+        "CHÚ THÍCH 2: Chất được phân loại trong danh mục này, thông qua phép ngoại suy, ước tính hoặc đo dữ liệu, nếu việc phân loại vào danh mục nguy hiểm hơn không được đảm bảo, và:có sẵn thông tin đáng tin cậy cho thấy các tác động độc hại đáng kể ở người; hoặc bất kỳ tỷ lệ tử vong nào được quan sát thấy khi thử nghiệm lên đến giá trị loại 4 bằng đường miệng, đường hô hấp hoặc da; hoặc khi đánh giá của chuyên gia xác nhận các dấu hiệu lâm sàng đáng kể về độc tính, khi thử nghiệm lên đến giá trị Loại 4, ngoại trừ tiêu chảy, lông dựng đứng hoặc bề ngoài không chải chuốt; hoặc khi đánh giá của chuyên gia xác nhận thông tin đáng tin cậy cho thấy khả năng xảy ra các tác động cấp tính đáng kể từ các nghiên cứu trên động vật khác.",
+        "CHÚ THÍCH 3: b) Ước tính độc tính cấp tính (ATE) đối với một chất trong hỗn hợp được tính bằng cách sử dụng LD50/LC50;",
+        "CHÚ THÍCH 4: c) Các giá trị giới hạn hít phải trong bảng dựa trên phơi nhiễm thử nghiệm trong 4 h. Việc chuyển đổi dữ liệu độc tính qua đường hô hấp hiện có đã được tạo ra sau 1 h phơi nhiễm phải được chia cho hệ số 2 đối với khí và hơi khí và 4 đối với bụi và sương mù;",
+        "CHÚ THÍCH 5: d) Người ta nhận ra rằng nồng độ hơi khí bão hòa có thể được sử dụng như một yếu tố bổ sung bởi một số hệ thống quy định nhằm cung cấp biện pháp bảo vệ an toàn và sức khỏe cụ thể (ví dụ: Khuyến cáo của Liên Hợp Quốc về Vận chuyển hàng hóa nguy hiểm);",
+        "CHÚ THÍCH 6: e) Đối với một số chất, môi trường thử nghiệm sẽ không chỉ là hơi mà sẽ bao gồm hỗn hợp thể lỏng và thể hơi. Đối với các chất khác, môi trường thử nghiệm có thể bao gồm hơi ở gần thể khí. Trong những trường hợp sau này, việc phân loại phải dựa trên ppmV như sau: loại 1 (100 ppmV), loại 2 (500 ppmV), loại 3 (2 500 ppmV), loại 4 (20 000 ppmV): Các thuật ngữ “bụi”, “sương” và “hơi” được định nghĩa như sau:",
+        "CHÚ THÍCH 10: Bụi thường được hình thành bởi các quá trình cơ học. Sương mù thường được hình thành do sự ngưng tụ của hơi quá bão hòa hoặc do sự cắt xé vật lý của chất lỏng. Bụi và sương mù thường có kích thước từ nhỏ hơn 1 đến khoảng 100 μm;",
+        "CHÚ THÍCH 11: f) Các giá trị đối với bụi và sương mù cần được xem xét để thích ứng với bất kỳ thay đổi nào trong tương lai đối với Hướng dẫn thử nghiệm của OECD (Tổ chức Hợp tác và Phát triển kinh tế) liên quan đến giới hạn kỹ thuật trong việc tạo ra, duy trì và đo nồng độ bụi và sương mù ở dạng có thể hít thở;",
+        "CHÚ THÍCH 12: g) Các tiêu chí cho loại 5 nhằm mục đích cho phép xác định các chất có nguy cơ độc tính cấp tính tương đối thấp nhưng trong một số trường hợp nhất định có thể gây nguy hiểm cho các quần thể dễ bị tổn thương. Những chất này được dự đoán là có LD 50 qua đường miệng hoặc qua da trong khoảng 2 000-5 000 mg/kg trọng lượng cơ thể và liều lượng tương đương khi hít phải. Các tiêu chí cụ thể cho loại 5 là:"
+      ],
       "pdf_page_start": 46,
-      "pdf_page_end": 51,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
-        "bang-bang-j-1",
+        "muc-j-2-1",
         "muc-j-2-4",
         "muc-j-3-3",
         "muc-j-3-4",
@@ -462,12 +499,13 @@
       ],
       "csv_path": "tables/csv/bang_j_2.csv",
       "json_path": "tables/json/bang_j_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Nếu một chất/hỗn hợp cũng được xác định là có tính ăn mòn (dựa trên dữ liệu như dữ liệu về da hoặc mắt), nguy cơ ăn mòn cũng có thể được một số cơ quan có thẩm quyền thông báo dưới dạng biểu tượng và/hoặc cảnh báo nguy hiểm. Nghĩa là, ngoài biểu tượng độc tính cấp tính thích hợp, có thể thêm biểu tượng ăn mòn (được sử dụng cho tình trạng ăn mòn da và mắt) cùng với cảnh báo về nguy cơ ăn mòn như “ăn mòn” hoặc “ăn mòn đường hô hấp”."
+      ],
       "pdf_page_start": 51,
-      "pdf_page_end": 54,
+      "pdf_page_end": 51,
       "referenced_by_clauses": [
-        "bang-bang-j-2",
         "muc-j-4-1"
       ]
     }

@@ -386,12 +386,13 @@ d) Tổ chức đào tạo, bồi dưỡng, hướng dẫn cán bộ, công ch�
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN](./templates/phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon.md)**
-- 📄 **[Phụ lục III: THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG](./templates/phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung.md)**
-- 📄 **[Phụ lục IV - Mẫu 01: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_01_phieu_de_nghi_dang_tai_thong_tin.md)**
-- 📄 **[Phụ lục IV - Mẫu 02: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_02_phieu_dang_ky_tai_khoan.md)**
-- 📄 **[Phụ lục IV - Mẫu 03: TÊN CƠ QUAN/TỔ CHỨC](./templates/phu_luc_iv/mau_03_phieu_thay_doi_thong_tin_tai_khoan.md)**
-- 📄 **[Phụ lục V - Mẫu 01: ..., ngày ...tháng ... năm …](./templates/phu_luc_v/mau_01_ngay_thang_nam.md)**
-- 📄 **[Phụ lục V - Mẫu 02: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_v/mau_02_van_ban_dien_tu_cung_cap_thong_tin_trong.md)**
+- 📊 **[Phụ lục I: DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN](./annexes/phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon.md)**
+- 📊 **[Phụ lục II: DỮ LIỆU VỀ DỰ ÁN ĐẦU TƯ XÂY DỰNG, CÔNG TRÌNH XÂY DỰNG, NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG ĐƯỢC THU THẬP, CẬP NHẬT ĐỂ TẠO LẬP CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰ](./annexes/phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong.md)**
+- 📊 **[Phụ lục III: THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG](./annexes/phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung.md)**
+- 📄 **[Phụ lục IV - Mẫu số 01: Phiếu đề nghị đăng tải thông tin](./templates/phu_luc_iv/mau_01_phieu_de_nghi_dang_tai_thong_tin.md)**
+- 📄 **[Phụ lục IV - Mẫu số 02: Phiếu đăng ký tài khoản](./templates/phu_luc_iv/mau_02_phieu_dang_ky_tai_khoan.md)**
+- 📄 **[Phụ lục IV - Mẫu số 03: Phiếu thay đổi thông tin tài khoản](./templates/phu_luc_iv/mau_03_phieu_thay_doi_thong_tin_tai_khoan.md)**
+- 📄 **[Phụ lục V - Mẫu số 01: Văn bản điện tử đề nghị cung cấp thông tin](./templates/phu_luc_v/mau_01_van_ban_dien_tu_de_nghi_cung_cap_thong_tin.md)**
+- 📄 **[Phụ lục V - Mẫu số 02: Văn bản điện tử cung cấp thông tin](./templates/phu_luc_v/mau_02_van_ban_dien_tu_cung_cap_thong_tin.md)**

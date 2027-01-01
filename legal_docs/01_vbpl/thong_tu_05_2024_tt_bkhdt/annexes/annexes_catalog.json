@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_05_2024_tt_bkhdt",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_ke_hoach_thu_va_ke_hoach_chi_cac_noi_dung",
+      "code": "Phụ lục I",
+      "title": "KẾ HOẠCH THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC GIA",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_ke_hoach_thu_va_ke_hoach_chi_cac_noi_dung.md",
+      "sha256": "583eaf91e05e2d2ed8b2f1b6cc40ac36ccecdc79f2adfc278b2319b127220b83",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-7-khoan-3",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_quyet_toan_thu_va_ke_hoach_chi_cac_noi",
+      "code": "Phụ lục II",
+      "title": "QUYẾT TOÁN THU VÀ KẾ HOẠCH CHI CÁC NỘI DUNG LIÊN QUAN ĐẾN HỆ THỐNG MẠNG ĐẤU THẦU QUỐC GIA",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_quyet_toan_thu_va_ke_hoach_chi_cac_noi.md",
+      "sha256": "56ada43b798aa9b4ad947086be31e40934901d1a357c7a4bc94b1ee6b3d1aab7",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-7-khoan-3",
+        "phu-luc-ii"
+      ]
+    }
+  ]
+}

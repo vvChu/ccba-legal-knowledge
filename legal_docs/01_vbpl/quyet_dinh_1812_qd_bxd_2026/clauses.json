@@ -6,13 +6,16 @@
     "breadcrumb": "1812/QĐ-BXD > Điều 1. Ban hành kèm theo Quyết định này Từ điển dữ liệu Cơ sở dữ liệu quốc gia về hoạt động xây dựn",
     "source_file": "quyet_dinh_1812_qd_bxd_2026.md",
     "jurisdiction": "CQXD",
-    "line_start": 30,
-    "line_end": 31,
+    "line_start": 29,
+    "line_end": 30,
     "pdf_page_start": 2,
     "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -25,13 +28,16 @@
     "breadcrumb": "1812/QĐ-BXD > Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.",
     "source_file": "quyet_dinh_1812_qd_bxd_2026.md",
     "jurisdiction": "CQXD",
-    "line_start": 34,
-    "line_end": 35,
+    "line_start": 33,
+    "line_end": 34,
     "pdf_page_start": 2,
     "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -44,13 +50,40 @@
     "breadcrumb": "1812/QĐ-BXD > Điều 3. Vụ trưởng Vụ Quy hoạch - Kiến trúc, Cục trưởng Cục Kinh tế - Quản lý đầu tư xây dựng, Giám đ",
     "source_file": "quyet_dinh_1812_qd_bxd_2026.md",
     "jurisdiction": "CQXD",
-    "line_start": 38,
-    "line_end": 2876,
+    "line_start": 37,
+    "line_end": 244,
     "pdf_page_start": 2,
     "pdf_page_end": 38,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": [
+        "19/2025/QĐ-TTg"
+      ]
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc",
+    "anchor": "phu-luc",
+    "title": "Phụ lục — TỪ ĐIỂN DỮ LIỆU CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰNG VÀ NĂNG LỰC HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG",
+    "breadcrumb": "1812/QĐ-BXD > Phụ lục (phu_luc_tu_dien_du_lieu_co_so_du_lieu_quoc_gia_ve) > Phụ lục — TỪ ĐIỂN DỮ LIỆU CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰNG VÀ NĂNG LỰC HÀNH NGHỀ HOẠT ĐỘ",
+    "source_file": "annexes/phu_luc_tu_dien_du_lieu_co_so_du_lieu_quoc_gia_ve.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 196,
+    "pdf_page_start": 3,
+    "pdf_page_end": 38,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "19/2025/QĐ-TTg"

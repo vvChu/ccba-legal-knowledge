@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_210_2026_nd_cp",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_phuong_phap_dieu_chinh_gia_hop_dong",
+      "code": "Phụ lục PHUONG",
+      "title": "PHỤ LỤC",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_phuong_phap_dieu_chinh_gia_hop_dong.md",
+      "sha256": "2f364ffc218de2ebbe24a056343a1176cebd42f5bd5a7925920c3238c3568a74",
+      "clauses_count": 20,
+      "pdf_page_start": 21,
+      "pdf_page_end": 24,
+      "referenced_by_clauses": []
+    }
+  ]
+}

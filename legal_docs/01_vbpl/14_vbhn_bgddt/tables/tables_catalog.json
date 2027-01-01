@@ -10,9 +10,9 @@
       "table_number": "01",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 01",
-      "title_source": "caption",
-      "rows_count": 23,
+      "title": "Bảng 01 (PHỤ LỤC I)",
+      "title_source": "section_context",
+      "rows_count": 22,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -24,10 +24,16 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 5,
+      "footnotes": [
+        "[55] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 38 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[56] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 38 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[57] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 38 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[58] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 38 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[59] Quy định tại số thứ tự này được bổ sung theo quy định tại khoản 38 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025."
+      ],
+      "pdf_page_start": 38,
+      "pdf_page_end": 41,
       "referenced_by_clauses": []
     },
     {
@@ -36,9 +42,9 @@
       "table_number": "02",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 02",
-      "title_source": "caption",
-      "rows_count": 34,
+      "title": "Bảng 02 (PHỤ LỤC II)",
+      "title_source": "section_context",
+      "rows_count": 33,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -50,10 +56,13 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 2,
+      "footnotes": [
+        "[60] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 39 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[61] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 39 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025."
+      ],
+      "pdf_page_start": 41,
+      "pdf_page_end": 44,
       "referenced_by_clauses": []
     },
     {
@@ -62,9 +71,9 @@
       "table_number": "03",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 03",
-      "title_source": "caption",
-      "rows_count": 38,
+      "title": "Bảng 03 (PHỤ LỤC III)",
+      "title_source": "section_context",
+      "rows_count": 37,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -76,10 +85,15 @@
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 4,
+      "footnotes": [
+        "[62] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 40 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[63] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 40 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[64] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 40 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[65] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 40 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025."
+      ],
+      "pdf_page_start": 44,
+      "pdf_page_end": 47,
       "referenced_by_clauses": []
     },
     {
@@ -88,9 +102,9 @@
       "table_number": "04",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 04",
-      "title_source": "caption",
-      "rows_count": 40,
+      "title": "Bảng 04 (PHỤ LỤC IV)",
+      "title_source": "section_context",
+      "rows_count": 39,
       "columns_count": 6,
       "headers": [
         "STT",
@@ -102,10 +116,14 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 3,
+      "footnotes": [
+        "[66] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 41 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[67] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 41 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+        "[68] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 41 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025."
+      ],
+      "pdf_page_start": 48,
+      "pdf_page_end": 50,
       "referenced_by_clauses": []
     }
   ]

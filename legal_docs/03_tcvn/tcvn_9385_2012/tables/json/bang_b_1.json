@@ -1,32 +1,34 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_1",
   "table_number": "B.1",
-  "table_title": "Bảng B.1 - Quan hệ đường kính và trọng lượng của cọc nối đất",
+  "part_id": null,
+  "title": "Bảng B.1 - Quan hệ đường kính và trọng lượng của cọc nối đất",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 2,
   "headers": [
-    "Đường kính dmm",
-    "Trọng lượng mkg"
+    "Đường kính d<br>mm",
+    "Trọng lượng m<br>kg"
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Đường kính dmm": "13",
-      "Trọng lượng mkg": "1,4"
+      "Đường kính d<br>mm": "13",
+      "Trọng lượng m<br>kg": "1,4"
     },
     {
-      "_row_id": 2,
-      "Đường kính dmm": "16",
-      "Trọng lượng mkg": "2,3"
+      "Đường kính d<br>mm": "16",
+      "Trọng lượng m<br>kg": "2,3"
     },
     {
-      "_row_id": 3,
-      "Đường kính dmm": "19",
-      "Trọng lượng mkg": "3,2"
+      "Đường kính d<br>mm": "19",
+      "Trọng lượng m<br>kg": "3,2"
     },
     {
-      "_row_id": 4,
-      "Đường kính dmm": "25",
-      "Trọng lượng mkg": "5,4"
+      "Đường kính d<br>mm": "25",
+      "Trọng lượng m<br>kg": "5,4"
     }
   ],
   "footnotes": []

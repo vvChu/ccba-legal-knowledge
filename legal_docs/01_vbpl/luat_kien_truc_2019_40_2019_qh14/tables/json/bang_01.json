@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_01",
+  "table_number": "01",
+  "part_id": null,
+  "title": "Bảng 01 (Điều 41. Quy định chuyển tiếp)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
+  "headers": [
+    "Cột 1",
+    "Cột 2"
+  ],
+  "rows": [
+    {
+      "Cột 1": "",
+      "Cột 2": "CHỦ TỊCH QUỐC HỘI\nNguyễn Thị Kim Ngân"
+    }
+  ],
+  "footnotes": []
+}

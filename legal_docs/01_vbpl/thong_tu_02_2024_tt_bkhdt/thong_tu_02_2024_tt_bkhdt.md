@@ -861,3 +861,19 @@ __BỘ TRƯỞNG __
 __Nguyễn Chí Dũng__
 
 Đề nghị các đơn vị truy cập đường link sau để tải phụ lục kèm theo: http://vbpl.mpi.gov.vn/ChiTiet/pdf.c20b770b-a208-4a44-9085-8cc14f0a050c
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
+
+- 📊 **[Phụ lục 1: CHƯƠNG TRÌNH KHUNG ĐÀO TẠO, BỒI DƯỠNG NGHIỆP VỤ CHUYÊN MÔN VỀ ĐẤU THẦU](./annexes/phu_luc_1_chuong_trinh_khung_dao_tao_boi_duong.md)**
+- 📄 **[Phụ lục 2: Mẫu chứng chỉ nghiệp vụ chuyên môn về đấu thầu](./templates/phu_luc_2_mau_chung_chi_nghiep_vu_chuyen_mon_ve_dau.md)**
+- 📄 **[Phụ lục 3 - Mẫu số 01: (webform trên Hệ thống)](./templates/phu_luc_3/mau_01_webform_tren_he_thong.md)**
+- 📄 **[Phụ lục 3 - Mẫu số 02: (webform trên Hệ thống)](./templates/phu_luc_3/mau_02_webform_tren_he_thong.md)**
+- 📄 **[Phụ lục 3 - Mẫu số 03: (webform trên Hệ thống)](./templates/phu_luc_3/mau_03_webform_tren_he_thong.md)**
+- 📄 **[Phụ lục 3 - Mẫu số 04: (webform trên Hệ thống)](./templates/phu_luc_3/mau_04_webform_tren_he_thong.md)**
+- 📄 **[Phụ lục 3 - Mẫu số 05: (webform trên Hệ thống)](./templates/phu_luc_3/mau_05_webform_tren_he_thong.md)**
+- 📄 **[Phụ lục 3 - Mẫu số 06: (webform trên Hệ thống)](./templates/phu_luc_3/mau_06_webform_tren_he_thong.md)**

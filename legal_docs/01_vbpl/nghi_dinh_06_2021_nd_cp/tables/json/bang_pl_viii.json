@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_pl_viii",
+  "table_number": "pl_viii",
+  "part_id": null,
+  "title": "Phụ lục VIII — DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 11,
+  "columns_count": 4,
+  "headers": [
+    "STT",
+    "Loại công trình",
+    "Tiêu chí phân cấp",
+    "Quy mô"
+  ],
+  "rows": [
+    {
+      "STT": "1",
+      "Loại công trình": "Cảng hàng không",
+      "Tiêu chí phân cấp": "Lượt hành khách (triệu khách/năm)",
+      "Quy mô": "≥ 20"
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Đường ô tô cao tốc",
+      "Tiêu chí phân cấp": "Tốc độ thiết kế (km/h)",
+      "Quy mô": "≥ 100"
+    },
+    {
+      "STT": "3",
+      "Loại công trình": "Cầu",
+      "Tiêu chí phân cấp": "Nhịp kết cấu lớn nhất (m)",
+      "Quy mô": "≥ 150"
+    },
+    {
+      "STT": "4",
+      "Loại công trình": "Hầm giao thông",
+      "Tiêu chí phân cấp": "Chiều dài hầm (m)",
+      "Quy mô": "≥ 1.500"
+    },
+    {
+      "STT": "5",
+      "Loại công trình": "Đường sắt cao tốc, đường sắt tốc độ cao, đường sắt đô thị",
+      "Tiêu chí phân cấp": "Tầm quan trọng",
+      "Quy mô": "Với mọi quy mô"
+    },
+    {
+      "STT": "6",
+      "Loại công trình": "Cảng biển",
+      "Tiêu chí phân cấp": "Tải trọng của tàu (DWT)",
+      "Quy mô": "≥ 100.000"
+    },
+    {
+      "STT": "7",
+      "Loại công trình": "Công trình lọc dầu, hóa dầu, lọc hóa dầu",
+      "Tiêu chí phân cấp": "Tổng công suất (triệu tấn /năm)",
+      "Quy mô": "≥ 2"
+    },
+    {
+      "STT": "8",
+      "Loại công trình": "Công trình thủy điện",
+      "Tiêu chí phân cấp": "Tổng công suất (MW)",
+      "Quy mô": "≥ 200"
+    },
+    {
+      "STT": "9",
+      "Loại công trình": "Công trình nhiệt điện",
+      "Tiêu chí phân cấp": "Tổng công suất (MW)",
+      "Quy mô": "≥ 1.000"
+    },
+    {
+      "STT": "10",
+      "Loại công trình": "Hồ chứa nước",
+      "Tiêu chí phân cấp": "Dung tích ứng với mực nước dâng bình thường (triệu m3)",
+      "Quy mô": "> 1.000"
+    },
+    {
+      "STT": "11",
+      "Loại công trình": "Các công trình quy mô lớn, kỹ thuật phức tạp khác do Thủ tướng Chính phủ phê duyệt hàng năm.",
+      "Tiêu chí phân cấp": "Các công trình quy mô lớn, kỹ thuật phức tạp khác do Thủ tướng Chính phủ phê duyệt hàng năm.",
+      "Quy mô": "Các công trình quy mô lớn, kỹ thuật phức tạp khác do Thủ tướng Chính phủ phê duyệt hàng năm."
+    }
+  ],
+  "footnotes": []
+}

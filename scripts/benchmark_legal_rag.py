@@ -28,11 +28,12 @@ class LegalRAGBenchmark:
     def __init__(self) -> None:
         self.qa_entries: list[dict[str, Any]] = []
         self.clause_index: dict[str, dict[str, Any]] = {}
+        self.asset_alias_index: dict[str, str] = {}
         self.doc_index: dict[str, list[str]] = {}
         self._load_corpus()
 
     def _load_corpus(self) -> None:
-        """Load all clauses, full-text slices, and QA benchmark datasets."""
+        """Load all clauses, full-text slices across primary & annex files, and QA datasets."""
         for bundle_dir in sorted(LEGAL_DOCS_DIR.glob("*/*")):
             if not bundle_dir.is_dir():
                 continue
@@ -42,10 +43,11 @@ class LegalRAGBenchmark:
             clauses_file = bundle_dir / "clauses.json"
             md_file = bundle_dir / f"{slug}.md"
 
-            lines: list[str] = []
+            file_lines_cache: dict[str, list[str]] = {}
             if md_file.exists():
-                lines = md_file.read_text(encoding="utf-8").splitlines()
-                self.doc_index[slug] = lines
+                primary_lines = md_file.read_text(encoding="utf-8").splitlines()
+                file_lines_cache[f"{slug}.md"] = primary_lines
+                self.doc_index[slug] = primary_lines
 
             if clauses_file.exists():
                 try:
@@ -55,20 +57,77 @@ class LegalRAGBenchmark:
                         if not cid:
                             continue
 
-                        # Extract full clause text slice
-                        l_start = c.get("line_start", 1) - 1
-                        l_end = (
-                            clauses_data[i + 1].get("line_start", len(lines)) - 1
-                            if i + 1 < len(clauses_data)
-                            else len(lines)
+                        src_rel = str(c.get("source_file") or f"{slug}.md").replace(
+                            "\\", "/"
                         )
-                        clause_lines = lines[max(0, l_start) : min(len(lines), l_end)]
+                        if src_rel not in file_lines_cache:
+                            cand_p = bundle_dir / src_rel
+                            if (
+                                ".." not in src_rel
+                                and not cand_p.is_symlink()
+                                and cand_p.is_file()
+                            ):
+                                file_lines_cache[src_rel] = cand_p.read_text(
+                                    encoding="utf-8"
+                                ).splitlines()
+                            else:
+                                file_lines_cache[src_rel] = []
+                        src_lines = file_lines_cache[src_rel]
+
+                        raw_start = int(c.get("line_start") or 1)
+                        raw_end_val = c.get("line_end")
+                        if isinstance(raw_end_val, int) and raw_end_val >= raw_start:
+                            raw_end = raw_end_val
+                        else:
+                            next_same_file_start = next(
+                                (
+                                    int(clauses_data[j].get("line_start") or 1) - 1
+                                    for j in range(i + 1, len(clauses_data))
+                                    if str(
+                                        clauses_data[j].get("source_file")
+                                        or f"{slug}.md"
+                                    )
+                                    == src_rel
+                                ),
+                                None,
+                            )
+                            if next_same_file_start is not None:
+                                raw_end = max(raw_start, next_same_file_start)
+                            else:
+                                footer_idx = next(
+                                    (
+                                        ln_i
+                                        for ln_i in range(
+                                            max(0, raw_start - 1), len(src_lines)
+                                        )
+                                        if src_lines[ln_i].lstrip().startswith("## 📑")
+                                    ),
+                                    len(src_lines),
+                                )
+                                raw_end = max(raw_start, footer_idx)
+
+                        clause_lines = src_lines[
+                            max(0, raw_start - 1) : min(len(src_lines), raw_end)
+                        ]
                         c["body_text"] = "\n".join(clause_lines)
                         c["bundle"] = slug
                         c["citation"] = f"{c.get('title', cid)} ({slug}#{cid})"
 
                         self.clause_index[f"{slug}#{cid}"] = c
-                except (json.JSONDecodeError, OSError, KeyError):
+                        adj = c.get("adjacency")
+                        if isinstance(adj, dict):
+                            for adj_key in (
+                                "formulas",
+                                "figures",
+                                "tables",
+                                "table_anchors",
+                            ):
+                                for aid in adj.get(adj_key) or []:
+                                    if aid:
+                                        self.asset_alias_index.setdefault(
+                                            f"{slug}#{aid}", cid
+                                        )
+                except (json.JSONDecodeError, OSError, KeyError, ValueError):
                     pass
 
             if qa_file.exists():
@@ -141,12 +200,15 @@ class LegalRAGBenchmark:
             total_time_ms += dt
 
             if retrieved:
+                resolved_expected = self.asset_alias_index.get(
+                    f"{bundle}#{expected_anchor}", expected_anchor
+                )
                 top1_id = retrieved[0].get("anchor", "")
-                if top1_id == expected_anchor:
+                if top1_id in (expected_anchor, resolved_expected):
                     p1_hits += 1
 
-                all_top3_ids = [r.get("anchor", "") for r in retrieved]
-                if expected_anchor in all_top3_ids:
+                all_top3_ids = {r.get("anchor", "") for r in retrieved}
+                if expected_anchor in all_top3_ids or resolved_expected in all_top3_ids:
                     p3_hits += 1
 
                 if any(len(r.get("body_text", "")) > 20 for r in retrieved):

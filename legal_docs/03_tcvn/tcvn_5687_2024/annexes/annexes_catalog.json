@@ -1,0 +1,134 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_5687_2024",
+  "total_annexes": 10,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_cac_thong_so_khong_khi_ben_trong_nha_dam_bao",
+      "code": "PHỤ LỤC A",
+      "title": "Các thông số không khí bên trong nhà đảm bảo điều kiện tiện nghi nhiệt",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_cac_thong_so_khong_khi_ben_trong_nha_dam_bao.md",
+      "sha256": "33614aba389722e87867b881abe474133e183bf44a0c7095530176c50446bf61",
+      "clauses_count": 4,
+      "pdf_page_start": 19,
+      "pdf_page_end": 21,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_cac_thong_so_cua_khong_khi_ben_ngoai_cho_dieu",
+      "code": "PHỤ LỤC B",
+      "title": "Các thông số của không khí bên ngoài cho điều hoà không khí theo số giờ không bảo đảm hoặc xác suất bảo đảm",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_cac_thong_so_cua_khong_khi_ben_ngoai_cho_dieu.md",
+      "sha256": "9a4b7e9c546d2bbd2db1065f2275bd7ed9d85f8eaf756cfc70dfc56722e0ef1b",
+      "clauses_count": 1,
+      "pdf_page_start": 21,
+      "pdf_page_end": 31,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_cac_thong_so_cua_khong_khi_ben_ngoai_cho_dieu",
+      "code": "PHỤ LỤC C",
+      "title": "Các thông số của không khí bên ngoài cho điều hoà không khí theo tần suất tích lũy xuất hiện hàng năm của nhiệt độ khô và nhiệt độ ướt",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_cac_thong_so_cua_khong_khi_ben_ngoai_cho_dieu.md",
+      "sha256": "ff5e895a0d183c557cd2e9797814758eb6a0611f5b367050105de6f9e7694656",
+      "clauses_count": 1,
+      "pdf_page_start": 31,
+      "pdf_page_end": 35,
+      "referenced_by_clauses": [
+        "muc-5-2-2",
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_tieu_chuan_gioi_han_nong_do_cho_phep_cua_cac",
+      "code": "PHỤ LỤC D",
+      "title": "Tiêu chuẩn giới hạn nồng độ cho phép của các hóa chất và bụi trong không khí vùng làm việc",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_d_tieu_chuan_gioi_han_nong_do_cho_phep_cua_cac.md",
+      "sha256": "2d78ff385c64cf2694e080397cab037a6f69244ec46632e60bbca323f9a5eb05",
+      "clauses_count": 1,
+      "pdf_page_start": 35,
+      "pdf_page_end": 38,
+      "referenced_by_clauses": [
+        "muc-g-2",
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_tieu_chuan_luu_luong_khong_khi_ngoai_cap_cho",
+      "code": "PHỤ LỤC E",
+      "title": "Tiêu chuẩn lưu lượng không khí ngoài cấp cho các phòng điều hòa không khí tiện nghi theo yêu cầu vệ sinh môi trường",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_tieu_chuan_luu_luong_khong_khi_ngoai_cap_cho.md",
+      "sha256": "78a4fd46c3e2e7aa8f4531cbcfe8b32c6ccefb85ce737728b23738fde79dadbe",
+      "clauses_count": 1,
+      "pdf_page_start": 38,
+      "pdf_page_end": 40,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_f_luu_luong_khong_khi_ngoai_gio_tuoi_cho_cac_ph",
+      "code": "PHỤ LỤC F",
+      "title": "Lưu lượng không khí ngoài (gió tươi) cho các phòng được thông gió cơ khí",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_f_luu_luong_khong_khi_ngoai_gio_tuoi_cho_cac_ph.md",
+      "sha256": "48ae92087a71cb422465d0314fd629addf41b404c7b5621be78273376ad193e9",
+      "clauses_count": 1,
+      "pdf_page_start": 40,
+      "pdf_page_end": 40,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_xac_dinh_luu_luong_va_nhiet_do_khong_khi_cap",
+      "code": "PHỤ LỤC G",
+      "title": "Xác định lưu lượng và nhiệt độ không khí cấp vào phòng",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_g_xac_dinh_luu_luong_va_nhiet_do_khong_khi_cap.md",
+      "sha256": "a3c8ef61ec2efcde6643598a75cd03a6db8f5484225d978e3fd9cfd228fec5b0",
+      "clauses_count": 12,
+      "pdf_page_start": 40,
+      "pdf_page_end": 43,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_tinh_toan_luu_luong_khoi_can_phai_thai_khi_co",
+      "code": "PHỤ LỤC H",
+      "title": "Tính toán lưu lượng khói cần phải thải khi có cháy",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_h_tinh_toan_luu_luong_khoi_can_phai_thai_khi_co.md",
+      "sha256": "db27ecc997c0a6a56b490009d5a78e4db424b0e5d5928a498f59b9257ecd612e",
+      "clauses_count": 5,
+      "pdf_page_start": 44,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_j_phan_loai_doc_tinh_cap_tinh_nguy_hai_cho_suc",
+      "code": "PHỤ LỤC J",
+      "title": "Phân loại độc tính cấp tính nguy hại cho sức khỏe",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_j_phan_loai_doc_tinh_cap_tinh_nguy_hai_cho_suc.md",
+      "sha256": "96e380fbc5c8012f3f8742a65b277664ac50aee0a1affec2dcd8c23ccfb73fbc",
+      "clauses_count": 36,
+      "pdf_page_start": 46,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_k_van_hanh_he_thong_thong_gio_va_dieu_hoa_khong",
+      "code": "PHỤ LỤC K",
+      "title": "Vận hành hệ thống thông gió và điều hoà không khí hiện hữu trong thời gian xảy ra đại dịch",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_k_van_hanh_he_thong_thong_gio_va_dieu_hoa_khong.md",
+      "sha256": "cf432fa5d01a07b9fc84888e2a04efff3c773621f84424fb5865e80fa34d71a4",
+      "clauses_count": 52,
+      "pdf_page_start": 51,
+      "pdf_page_end": 54,
+      "referenced_by_clauses": []
+    }
+  ]
+}

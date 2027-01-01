@@ -1,11 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_5",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 1.5 Phân cấp công trình phục vụ nông nghiệp và môi trường (công trình nông nghiệp và môi trường)",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 23,
-  "columns_count": 9,
+  "unit": null,
+  "rows_count": 22,
+  "columns_count": 8,
   "headers": [
     "STT",
     "Loại công trình",
@@ -14,10 +17,9 @@
     "Cấp công trình — I",
     "Cấp công trình — II",
     "Cấp công trình — III",
-    "Cấp công trình — IV",
     "Cấp công trình — IV"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1.5.1",
       "Loại công trình": "Công trình thủy lợi",
@@ -26,7 +28,7 @@
       "Cấp công trình — I": "Công trình thủy lợi",
       "Cấp công trình — II": "Công trình thủy lợi",
       "Cấp công trình — III": "Công trình thủy lợi",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "Công trình thủy lợi"
     },
     {
       "STT": "1.5.1",
@@ -66,7 +68,7 @@
       "Cấp công trình — I": "1.5.1.4 Trạm bơm",
       "Cấp công trình — II": "1.5.1.4 Trạm bơm",
       "Cấp công trình — III": "1.5.1.4 Trạm bơm",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.4 Trạm bơm"
     },
     {
       "STT": "1.5.1",
@@ -96,7 +98,7 @@
       "Cấp công trình — I": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng.",
       "Cấp công trình — II": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng.",
       "Cấp công trình — III": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng.",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.5 Cống đồng bằng\nĐối với các cống qua đập hoặc tràn xả lũ lấy theo cấp của đập hoặc tràn xả lũ tương ứng."
     },
     {
       "STT": "1.5.1",
@@ -126,7 +128,7 @@
       "Cấp công trình — I": "1.5.1.6 Hệ thống dẫn, chuyển nước",
       "Cấp công trình — II": "1.5.1.6 Hệ thống dẫn, chuyển nước",
       "Cấp công trình — III": "1.5.1.6 Hệ thống dẫn, chuyển nước",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6 Hệ thống dẫn, chuyển nước"
     },
     {
       "STT": "1.5.1",
@@ -136,7 +138,7 @@
       "Cấp công trình — I": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)",
       "Cấp công trình — II": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)",
       "Cấp công trình — III": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6.1 Hệ thống tiêu, thoát nước, tưới tiêu kết hợp (Kênh, mương, rạch, xi phông, cầu máng)"
     },
     {
       "STT": "1.5.1",
@@ -166,7 +168,7 @@
       "Cấp công trình — I": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)",
       "Cấp công trình — II": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)",
       "Cấp công trình — III": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6.2 Hệ thống cấp, tưới nước (Kênh, mương, rạch, đường ống, xi phông, cầu máng)"
     },
     {
       "STT": "1.5.1",
@@ -196,7 +198,7 @@
       "Cấp công trình — I": "1.5.1.6.3 Tuynel",
       "Cấp công trình — II": "1.5.1.6.3 Tuynel",
       "Cấp công trình — III": "1.5.1.6.3 Tuynel",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "1.5.1.6.3 Tuynel"
     },
     {
       "STT": "1.5.1",
@@ -236,11 +238,10 @@
       "Cấp công trình — I": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai.",
       "Cấp công trình — II": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai.",
       "Cấp công trình — III": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai.",
-      "Cấp công trình — IV": ""
+      "Cấp công trình — IV": "Công trình đê điều: Xác định cấp theo Quyết định của Bộ Nông nghiệp và Môi trường theo quy định tại khoản 2 Điều 2 Nghị định số 113/2007/NĐ-CP ngày 28/6/2007 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đê điều được sửa đổi, bổ sung theo Điều 29 Nghị định 53/2026/NĐ-CP ngày 05/02/2026 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực đê điều và phòng, chống thiên tai."
     }
   ],
   "footnotes": [
-    "Ghi chú:",
     "- Công trình nông nghiệp và môi trường khác có mục đích sử dụng phù hợp với loại công trình nêu trong Bảng 1.5 thì sử dụng Bảng 1.5 để xác định cấp theo mức độ quan trọng hoặc quy mô công suất.",
     "- Tham khảo các ví dụ xác định cấp công trình nông nghiệp và môi trường trong Phụ lục III."
   ]

@@ -145,9 +145,7 @@ _CHÚ THÍCH:_ $f_1$ — Độ võng của kết cấu vì kèo chịu lực nhi
 Độ võng giới hạn theo yêu cầu tâm sinh lý của các cấu kiện của sàn tầng (dầm, xà, bản), cầu thang, ban công, lôgia, các phòng trong nhà ở và nhà công cộng, cũng như các phòng sinh hoạt của nhà sản xuất cần được xác định theo công thức:
 
 <a id="formula-g_1"></a>
-$$
-f_u = \frac{g(p + p_1 + q)}{30n^2 (bp + p_1 + q)} \tag{G.1}
-$$
+$$f_u = \frac{g(p + p_1 + q)}{30n^2 (bp + p_1 + q)} \qquad (G.1)$$
 <!-- formula_id: "F_TCVN2737_DO_VONG_GIOI_HAN_G1" -->
 
 trong đó:
@@ -170,10 +168,10 @@ trong đó:
 
 **Bảng G.2 — Các hệ số $p$, $p_1$, $n$, $b$**
 
-| Các khu vực<br>(theo Bảng 4) | $p$<br>($\text{kN/m}^2$) | $p_1$<br>($\text{kN/m}^2$) | $n$<br>($\text{Hz}$) | $b$ |
-| :--- | :---: | :---: | :---: | :---: |
-| 1. Các khu vực A, B (trừ phòng sinh hoạt ở khu B1); những chỗ nghỉ ngơi thuộc khu vực I2) | $0{,}25$ | Lấy bằng $q_{k,qper}$ theo [8.3.3](../tcvn_2737_2023.md#muc-8-3-3) | $1{,}5$ | $125\sqrt{\frac{Q}{\alpha \cdot p \cdot a \cdot L}}$ |
-| 2. Phòng học thuộc khu vực C1.1 và phòng sinh hoạt thuộc khu vực B1;<br>Các khu vực C (trừ phòng khiêu vũ thuộc khu vực C4) và D;<br>Những chỗ tập trung đông người thuộc khu vực I1 | $0{,}50$ | Lấy bằng $q_{k,qper}$ theo [8.3.3](../tcvn_2737_2023.md#muc-8-3-3) | $1{,}5$ | $125\sqrt{\frac{Q}{\alpha \cdot p \cdot a \cdot L}}$ |
+| Các khu vực (theo Bảng<sup>4)</sup> | p, kN/m<sup>2</sup> | p<sub>1</sub><sub>,</sub> kN/m<sup>2</sup> | n, Hz | b |
+| :--- | :--- | :--- | :--- | :--- |
+| 1. Các khu vực A, B (trừ phòng sinh hoạt ở khu B1); những chỗ nghỉ ngơi thuộc khu vực I2) | 0,25 | Lấy bằng q<sub>k,qper</sub> theo 8.3.3 | 1,5 | $125 \sqrt{\frac{Q}{\alpha \cdot p \cdot a \cdot L}}$ |
+| 2. Phòng học thuộc khu vực C1.1 và phòng sinh hoạt thuộc khu vực B1;<br>Các khu vực C (trừ phòng khiêu vũ thuộc khu vực C4) và D;<br>Những chỗ tập trung đông người thuộc khu vực I1 | 0,50 | Lấy bằng q<sub>k,qper</sub> theo 8.3.3 | 1,5 | $125 \sqrt{\frac{Q}{\alpha \cdot p \cdot a \cdot L}}$ |
 
 > **Các ký hiệu trong bảng:**  
 > &nbsp;&nbsp;&nbsp;&nbsp;\- $Q$ là trọng lượng của một người, lấy bằng $0{,}8\text{ kN}$.  

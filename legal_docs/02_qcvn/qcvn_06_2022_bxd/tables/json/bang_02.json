@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
+  "table_number": "02",
+  "part_id": null,
   "title": "Bảng 2 - Giới hạn chịu lửa của các bộ phận chèn bịt của bộ phận ngăn cháy",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 10,
+  "columns_count": 3,
   "headers": [
     "Các bộ phận chèn bịt lỗ mở của bộ phận ngăn cháy",
     "Loại bộ phận chèn bịt của bộ phận ngăn cháy",
@@ -59,6 +67,7 @@
     }
   ],
   "footnotes": [
-    "1) Giới hạn chịu lửa của van ngăn cháy được phép chỉ lấy theo tính toàn vẹn (E) nếu những van này lắp đặt bên trong các kênh, giếng và đường ống dẫn mà bảo đảm được khả năng chịu lửa yêu cầu đối với cả tính toàn vẹn (E) và tính cách nhiệt (I). 2) Đối với phân vật liệu khác kính áp dụng chỉ tiêu El, đối với phần kính áp dụng chỉ tiêu EW. Các cửa đi đã thử nghiệm đạt chỉ tiêu El đối với cả phần kính được xem là đạt chỉ tiêu EW."
+    "1) Giới hạn chịu lửa của van ngăn cháy được phép chỉ lấy theo tính toàn vẹn (E) nếu những van này lắp đặt bên trong các kênh, giếng và đường ống dẫn mà bảo đảm được khả năng chịu lửa yêu cầu đối với cả tính toàn vẹn (E) và tính cách nhiệt (I).",
+    "2) Đối với phân vật liệu khác kính áp dụng chỉ tiêu El, đối với phần kính áp dụng chỉ tiêu EW. Các cửa đi đã thử nghiệm đạt chỉ tiêu El đối với cả phần kính được xem là đạt chỉ tiêu EW."
   ]
 }

@@ -12,22 +12,22 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 1 - Thời hạn sử dụng theo thiết kế của công trình (Bản gốc DOCX)",
       "title_source": "caption",
-      "rows_count": 5,
-      "columns_count": 4,
+      "rows_count": 4,
+      "columns_count": 3,
       "headers": [
         "Mức",
         "Thời hạn sử dụng theo thiết kế của công trình <sup>1)</sup>",
-        "Công trình",
         "Công trình"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 5,
-      "pdf_page_end": 5,
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Thời hạn sử dụng theo thiết kế của một số bộ phận kết cấu và bộ phận bao che riêng biệt có thể lấy khác thời hạn sử dụng theo thiết kế của công trình. <sup>2)</sup> Xác định theo thang phân loại môi trường xâm thực trong tiêu chuẩn có liên quan."
+      ],
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-2-2-2"
       ]
     },
@@ -51,8 +51,8 @@
       "json_path": "tables/json/bang_1_thoi_han_su_dung_thiet_ke.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 5,
-      "pdf_page_end": 10,
+      "pdf_page_start": 6,
+      "pdf_page_end": 7,
       "referenced_by_clauses": []
     },
     {
@@ -75,8 +75,8 @@
       "json_path": "tables/json/bang_a1_cap_hau_qua.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 8,
+      "pdf_page_end": 9,
       "referenced_by_clauses": []
     }
   ]

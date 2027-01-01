@@ -1,7 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_09",
+  "table_number": "09",
+  "part_id": null,
   "title": "Bảng 09",
-  "rows_count": 18,
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 17,
   "columns_count": 5,
   "headers": [
     "(VI) PHÍ, LỆ PHÍ                                                                                                 ĐVT: Nghìn đồng — Loại phí, lệ phí",
@@ -10,7 +16,7 @@
     "(VI) PHÍ, LỆ PHÍ                                                                                                 ĐVT: Nghìn đồng — Mức thu",
     "(VI) PHÍ, LỆ PHÍ                                                                                                 ĐVT: Nghìn đồng — Số tiền"
   ],
-  "records": [
+  "rows": [
     {
       "(VI) PHÍ, LỆ PHÍ                                                                                                 ĐVT: Nghìn đồng — Loại phí, lệ phí": "[ ] Phí thẩm định yêu cầu sửa đổi văn bằng bảo hộ",
       "(VI) PHÍ, LỆ PHÍ                                                                                                 ĐVT: Nghìn đồng — Đơn vị tính": "mỗi nội dung sửa đổi (của mỗi văn bằng bảo hộ)",

@@ -95,7 +95,7 @@ Nhìn chung cần lắp đặt các thiết bị chống quá áp càng gần t�
 
 <p align="center"><strong>Hình C.3 — Phân bố dòng điện do sét đánh vào công trình có 15 cột chống xuống đất</strong></p>
 
-| $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 1) 0,015 H/m 5) 0,05 H/m | $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 2) 0,02 H/m 6) 0,07 H/m | $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 3) 0,03 H/m 7) 0,08 H/m | $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ — 4) 0,04 H/m |
+| ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 1) 0,015 H/m 5) 0,05 H/m | ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 2) 0,02 H/m 6) 0,07 H/m | ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 3) 0,03 H/m 7) 0,08 H/m | ![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png) — 4) 0,04 H/m |
 | :--- | :--- | :--- | :--- |
 
 
@@ -117,35 +117,35 @@ Nhìn chung cần lắp đặt các thiết bị chống quá áp càng gần t�
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > CHÚ THÍCH 3. Điện cảm tương hỗ đối với mạch trên mặt phẳng đứng có được bằng cách trừ giá trị điện cảm truyền dẫn tại vị trí của một cột từ giá trị tại vị trí khác (bỏ các giá trị âm trong kết quả). Điện cảm truyền tới dây trong cột tính bằng 0.
 >
-> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ là 50 kA/s:
+> Ví dụ: Đối với vùng cao 2 m như trên hình vẽ và độ tăng dòng sét đánh $\frac{di}{dt}$ là 50 kA/s:
 >
 > Điện cảm tương hỗ (M) = (0,03 - 0,015) = 0,015 H/m
 >
-> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
+> Do đó điện áp = M. (giá trị vùng mức cao). $\frac{di}{dt}$ = (0,015 x 10$^{-6}$) x (2,0) x (5 x 10$^{10}$) = 1 500 V
 >
 > **CHÚ THÍCH:** Các cột ở bên trong (A, B và C) chỉ mang tải tương đương 3,1 %, 2,3 % và 3,1 % tổng cường độ sét.
 
@@ -222,13 +222,9 @@ Tất cả các đường cáp vào ra (tới các công trình khác, các thá
 | Đường dây hạ áp đi ngầm | 2 x D x L |
 | Đường dây cao áp đi ngầm (tới biến áp của công trình) | 0,1 x D x L |
 
-> CHÚ THÍCH 2: L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán.
+> **CHÚ THÍCH 1:** D là khoảng cách lựa chọn (m) xem C.4.2.3. Việc sử dụng h thay cho D như giải thích ở C.4.2.3 không áp dụng.
 >
-> CHÚ THÍCH 2: L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** D là khoảng cách lựa chọn (m) xem C.4.2.3. Việc sử dụng h thay cho D như giải thích ở C.4.2.3 không áp dụng.
+> **CHÚ THÍCH 2:** L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán.
 
 C.4.2.6. Diện tích thu sét của đường truyền dữ liệu sang công trình liên quan
 
@@ -246,25 +242,17 @@ Nếu có nhiều hơn 1 đường cáp thì có thể coi là tính đơn lẻ 
 | Đường tín hiệu đi ngầm | 2 x D x L |
 | Đường cáp quang không có đường dẫn hoặc lõi kim loại | 0 |
 
-> CHÚ THÍCH 2: L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán.
+> **CHÚ THÍCH 1:** D là khoảng cách lựa chọn (m) xem C.4.2.3. Việc sử dụng h thay cho D như giải thích ở C.4.2.3 không áp dụng.
 >
-> CHÚ THÍCH 2: L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** D là khoảng cách lựa chọn (m) xem C.4.2.3. Việc sử dụng h thay cho D như giải thích ở C.4.2.3 không áp dụng.
+> **CHÚ THÍCH 2:** L là chiều dài của cáp động lực với độ dài tối đa 1 000 m. Nơi nào giá trị L không xác định thì có thể lấy giá trị 1 000 m để tính toán.
 
 C.4.2.7. Đánh giá khả năng sét đánh
 
 Số lượng sét có thể đánh trên một diện tích thu sét được định nghĩa mỗi năm, , theo công thức sau:
 
-p = $A_{e}$ * $N_{g}$ * 10$^{-6}$
-
-
 <a id="formula-c_1"></a>
-$$\dots \qquad (C.1)$$
+$$p = A_{e} \cdot N_{g} \cdot 10^{-6} \qquad (C.1)$$
 <!-- formula_id: "F_TCVN_9385_2012_FORMULA_C_1" -->
-
 Trong đó
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $A_{e}$ là tổng số diện tích thu sét hữu dụng tính bằng mét vuông ($m^{2}$);
@@ -324,13 +312,9 @@ Nguy cơ sét đánh và khả năng dễ bị hư hỏng của một hệ thố
 
 Nguy cơ xảy ra (R) của việc tăng thế tức thì do sét được tính theo công thức:
 
-R = F x G x H x p
-
-
 <a id="formula-c_2"></a>
-$$\dots \qquad (C.2)$$
+$$R = F \times G \times H \times p \qquad (C.2)$$
 <!-- formula_id: "F_TCVN_9385_2012_FORMULA_C_2" -->
-
 **CHÚ THÍCH:** Giá trị 1/R thể hiện, theo đơn vị năm, chu kỳ trung bình giữa các lần xảy ra thế tức thì do sét. Nó nhấn mạnh rằng giá trị trung bình được dựa trên dữ liệu thu thập qua nhiều năm.
 
 C.5. Quyết định làm hệ thống chống sét
@@ -665,9 +649,7 @@ Công trình liên quan tới các cột thu có thể có sự bảo vệ đặ
 
 a) Đấu nối đất ở điểm đầu vào công trình cho cáp nguồn và máy tính
 
-$\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$
-
-b) Nối đất điểm ra vào các đường ống và cáp ở tường Bêtông cốt thép, nơi cần bảo vệ nhất.
+![Sơ đồ kỹ thuật](../figures/images/inline_image104_d81325d7.png)
 
 
 <a id="hinh-c_7"></a>
@@ -742,13 +724,6 @@ Có thể kết hợp giữa các phương pháp trình bày ở mục này, ví
 
 <p align="center"><strong>Hình C.9 — Hệ thống nối đất phức hợp được áp dụng cho thiết bị trong nhà nhiều tầng</strong></p>
 
-a) Lắp đặt chặn quá dòng không chuẩn gây ra xung lớn
-
-**CHÚ THÍCH:** Các xung này có thể tăng từ tự cảm của đường nối đất đến điểm nối đất B'
-
-b) Khuyến nghị cho việc lắp chặn quá dòng
-
-
 <a id="hinh-c_10"></a>
 
 <p align="center">
@@ -756,6 +731,10 @@ b) Khuyến nghị cho việc lắp chặn quá dòng
 ![Hình C.10](../figures/images/hinh_c_10.png)
 
 </p>
+
+**CHÚ THÍCH:** Các xung này có thể tăng từ tự cảm của đường nối đất đến điểm nối đất B'
+
+b) Khuyến nghị cho việc lắp chặn quá dòng
 
 **CHÚ THÍCH:** Giảm thiểu Xung bằng cách nối trung tính xuống điểm nối đất B' bằng đường thẳng nhất
 
@@ -765,9 +744,9 @@ C.7.4. Bảo vệ thiết bị có phần bên ngoài công trình nối vào th
 
 Cụm thiết bị treo ngoài công trình hoặc nối vào tháp, cột thu sét thì hiện hữu các nguy cơ sau:
 
-a) \- Dòng vào trực tiếp từ các cú sét.
+a) Dòng vào trực tiếp từ các cú sét.
 
-b) \- Dòng cảm ứng và kháng.
+b) Dòng cảm ứng và kháng.
 
 C.8. Đặc tính và hiệu ứng của sét
 
@@ -879,9 +858,9 @@ C.9.2. Điện áp cảm ứng
 
 Dòng sét chạy trong dây dẫn sét hoặc trong các kênh dẫn vòng cung sinh ra một từ trường thay đổi theo thời gian với khoảng cách đến 100 m tùy thuộc vào cường độ dòng sét. Trường điện từ này sinh ra hai hiệu ứng:
 
-a) \- Một dòng tự cảm điện từ L trong đường dây (ví dụ dây loại đường kính 2 mm L=1 h/m);
+a) Một dòng tự cảm điện từ L trong đường dây (ví dụ dây loại đường kính 2 mm L=1 h/m);
 
-b) \- Một vòng tương hỗ ngược chiều trong dây dẫn (cảm dẫn = mt) hoặc vòng kín riêng biệt (cảm tương hỗ);
+b) Một vòng tương hỗ ngược chiều trong dây dẫn (cảm dẫn = mt) hoặc vòng kín riêng biệt (cảm tương hỗ);
 
 Trong trường hợp điện áp sinh ra tỷ lệ thuận với di/dt riêng phần bởi L, mt, m (Hình C.17). Đối với dây dẫn đơn thì độ mạnh của trường là tỷ lệ nghịch với khoảng cách của vật dẫn. Đối với trường hợp phức tạp thì tính các giá trị L, mt hay m. Ví dụ dòng sét đi qua dây dẫn xuống các chân nối đất như minh họa ở hình C.4. Điều này rất quan trọng đối với việc tính đến dòng tự cảm của đất tới thiết bị và các thiết bị ngăn ngừa quá điện áp và mạch lưới nối đất.
 
@@ -938,11 +917,11 @@ Hệ thống chống sét có thể bảo vệ chống lại điện áp cao t�
 
 Để thiết bị chống sét đạt được thành công thì các điều kiện sau phải được thỏa mãn:
 
-a) \- Sự tồn tại. Thiết bị bảo vệ có thể cứu được toàn bộ hệ thống khỏi xung điện áp cao thuộc phạm vi của nó.
+a) Sự tồn tại. Thiết bị bảo vệ có thể cứu được toàn bộ hệ thống khỏi xung điện áp cao thuộc phạm vi của nó.
 
-b) \- Mức khống chế xung. Sự bảo vệ phải có tác dụng ở mức khống chế xung, thấp hơn mức xung thiết kế của thiết bị. Thiết bị bảo vệ chống quá điện áp đó nối tới đường dẫn nối đất có thể tăng đáng kể mức khống chế xung tác dụng.
+b) Mức khống chế xung. Sự bảo vệ phải có tác dụng ở mức khống chế xung, thấp hơn mức xung thiết kế của thiết bị. Thiết bị bảo vệ chống quá điện áp đó nối tới đường dẫn nối đất có thể tăng đáng kể mức khống chế xung tác dụng.
 
-c) \- Tương thích hệ thống. Bất cứ dạng bảo vệ nào được thêm vào phải không phá vỡ sự hoạt động chung của hệ thống đang được bảo vệ.
+c) Tương thích hệ thống. Bất cứ dạng bảo vệ nào được thêm vào phải không phá vỡ sự hoạt động chung của hệ thống đang được bảo vệ.
 
 Sự quan tâm quan tâm bảo vệ phải được lưu ý đối với hệ thống truyền dữ liệu tốc độ cao.
 
@@ -954,8 +933,7 @@ Lấy ví dụ có tuyến 100 đường cáp bọc nhôm, mỗi đường cáp 
 
 Điện trở của mỗi đường cáp sẽ là:
 
-
-$$R = \frac{\rho xL}{A} = \frac{(3,0 \times 10^{−8 \times 100)}}{65 \times 0,0012 \times  \pi  \times 0,25} = 59m \Omega$$
+$$R = \frac{\rho xL}{A} = \frac{(3,0 \times 10^{−8 \times 100)}}{65 \times 0,0012 \times  \pi  \times 0,25} = 59m \Omega$$
 <!-- formula_id: "F_TCVN_9385_2012_RID143" -->
 
 trong đó:
@@ -1101,8 +1079,7 @@ C.13.2. Độ mạnh xoay chiều đại diện cho thiết bị quá điện á
 
 Mức xấp xỉ của phép thử được cho trong các bảng C.8, C.9, C.10 cho các loại vị trí khác nhau và mức độ thử của thiết bị bảo vệ chống quá áp trong phép thử.
 
-
-<a id="bang-bang-c-8"></a>
+<a id="bang-bang-c-8-dup2"></a>
 ### Bảng C.8 - Loại vị trí (trục)
 
 | Mức độ thử | Điện áp (kV) | Dòng (A) |
@@ -1110,7 +1087,6 @@ Mức xấp xỉ của phép thử được cho trong các bảng C.8, C.9, C.10
 | Thấp | 2 | 166,7 |
 | Trung bình | 4 | 333,3 |
 | Cao | 6 | 500 |
-
 
 <a id="bang-bang-c-9"></a>
 ### Bảng C.9 - Loại vị trí B (trục)
@@ -1120,7 +1096,6 @@ Mức xấp xỉ của phép thử được cho trong các bảng C.8, C.9, C.10
 | Thấp | 2 | 1 |
 | Trung bình | 4 | 2 |
 | Cao | 6 | 3 |
-
 
 <a id="bang-bang-c-10"></a>
 ### Bảng C.10 - Loại vị trí C (trục)
@@ -1140,7 +1115,6 @@ Phương pháp thử đối với thiết bị chống quá áp được đề c
 C.13.4. Cường độ xoay chiều đại diện cho ngưỡng thử đường dữ liệu
 
 Mức thử hợp lý được lựa chọn theo Bảng C.11 cho độ thử và thiết bị được chọn.
-
 
 <a id="bang-bang-c-11"></a>
 ### Bảng C.11 - Loại vị trí C (đường dữ liệu)
@@ -1217,7 +1191,6 @@ Giá trị các thành phần vi phân $R_{s1}$, $R_{s2}$, $R_{m}$, $L_{r}$ và 
 
 Để thuận tiện thì một trở kháng đầu ra hiệu quả được định nghĩa cho máy phát xung dựa trên việc tính toán tỷ số của điện áp cực trị mạch hở và dòng cực trị ngắn mạch. Một máy phát như thế có điện áp mở là 1,2/50 s và dòng ngắn mạch là 8/20 s được coi là máy phát xoay chiều liên hợp.
 
-
 <a id="bang-bang-c-12"></a>
 ### Bảng C.12 - Định nghĩa thông số xoay chiều 1,2/50 s
 
@@ -1244,12 +1217,6 @@ Pha chuyển: trong dải từ 0° đến 360°
 
 Chỉ số lặp: ít nhất 1 lần mỗi phút
 
-**CHÚ THÍCH:** U là nguồn cao áp $R_{C}$ là điện trở thay đổi
-
-$C_{C}$     là tụ điện tích $điệnR_{s}$ là điện trở định dạng độ dài xung
-
-$R_{m}$ là điện trở phối hợp trở kháng    $L_{r}$ là cuộn cảm định dạng thời gian nâng
-
 
 <a id="hinh-c_18"></a>
 
@@ -1258,6 +1225,12 @@ $R_{m}$ là điện trở phối hợp trở kháng    $L_{r}$ là cuộn cảm 
 ![Hình C.18](../figures/images/hinh_c_18.png)
 
 </p>
+
+**CHÚ THÍCH:** U là nguồn cao áp $R_{C}$ là điện trở thay đổi
+
+$C_{C}$     là tụ điện tích $điệnR_{s}$ là điện trở định dạng độ dài xung
+
+$R_{m}$ là điện trở phối hợp trở kháng    $L_{r}$ là cuộn cảm định dạng thời gian nâng
 
 <p align="center"><strong>Hình C.18 — Sơ đồ mạch điện đơn giản của máy phát điện trộn sóng điện từ</strong></p>
 

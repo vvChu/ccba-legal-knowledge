@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 01 (Điều 243. Sửa đổi, bổ sung một số điều của Luật Quy hoạch số 21/2017/QH14 đã được sửa đổi, bổ sung một số điều theo Luật)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -38,8 +38,8 @@
       "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "CHỦ TỊCH QUỐC HỘI\nVương Đình Huệ"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",

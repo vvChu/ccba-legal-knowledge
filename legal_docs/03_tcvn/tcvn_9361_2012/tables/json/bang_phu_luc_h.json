@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_h",
   "table_number": "PLH",
-  "table_title": "Bảng Phụ lục H",
+  "part_id": null,
+  "title": "Bảng Phụ lục H",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 10,
   "headers": [
     "Ngày tháng/ ca kíp",
     "$N^{o}$ đoạn thi công",
@@ -17,7 +23,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ngày tháng/ ca kíp": "1",
       "$N^{o}$ đoạn thi công": "2",
       "Thời gian đào đoạn thi công — Bắt đầu giờ, phút": "3",

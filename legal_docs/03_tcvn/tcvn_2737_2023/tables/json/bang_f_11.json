@@ -1,10 +1,25 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_11",
   "table_number": "F.11",
-  "table_title": "Bảng F.11 - Các hệ số $c_{e2}$ và $c_{i}$",
+  "part_id": null,
+  "title": "Bảng F.11 - Các hệ số $c_{e2}$ và $c_{i}$",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 7,
+  "headers": [
+    "h/d",
+    "1/6",
+    "1/4",
+    "1/2",
+    "1",
+    "2",
+    "≥ 5"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "h/d": "$c_{e2}$, $c_{i}$",
       "1/6": "&nbsp;&nbsp;\\- 0,50",
       "1/4": "&nbsp;&nbsp;\\- 0,55",
@@ -13,5 +28,6 @@
       "2": "&nbsp;&nbsp;\\- 0,90",
       "≥ 5": "&nbsp;&nbsp;\\- 1,05"
     }
-  ]
+  ],
+  "footnotes": []
 }

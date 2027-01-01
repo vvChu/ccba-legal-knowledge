@@ -1,0 +1,45 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_35_2023_nd_cp",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_iii_noi_dung_danh_gia_phong_thi_nghiem_chuyen",
+      "code": "Phụ lục III",
+      "title": "NỘI DUNG ĐÁNH GIÁ PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_noi_dung_danh_gia_phong_thi_nghiem_chuyen.md",
+      "sha256": "3765b3f9e10047d5a367a7f2d75bca78fde0f99d7797fa701c9bb8148960afd1",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-34",
+        "dieu-8-khoan-10",
+        "dieu-8-khoan-6",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iv_ma_dinh_danh_phong_thi_nghiem_chuyen_nganh",
+      "code": "Phụ lục IV",
+      "title": "MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iv_ma_dinh_danh_phong_thi_nghiem_chuyen_nganh.md",
+      "sha256": "a30e04065add0d787cbf16f6601cbd2547e1f47a1a1a99342ff723558c28801b",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-12-khoan-24",
+        "dieu-12-khoan-29",
+        "dieu-3-khoan-2",
+        "dieu-8-khoan-10",
+        "dieu-8-khoan-11",
+        "dieu-8-khoan-5",
+        "phu-luc-iv"
+      ]
+    }
+  ]
+}

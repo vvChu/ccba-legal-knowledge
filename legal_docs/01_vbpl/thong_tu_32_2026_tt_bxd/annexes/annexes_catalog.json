@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_32_2026_tt_bxd",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_cong_trinh_dan_dung_cong_trinh_san_xuat",
+      "code": "Phụ lục CONG",
+      "title": "Phụ lục — CÔNG TRÌNH DÂN DỤNG; CÔNG TRÌNH SẢN XUẤT VẬT LIỆU, SẢN PHẨM XÂY DỰNG, CÔNG TRÌNH CÔNG NGHIỆP NHẸ; CÔNG TRÌNH HẠ TÀNG KỸ THUẬT PHẢI QUAN TRẮC TRONG QUÁ TRÌNH KHA",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_cong_trinh_dan_dung_cong_trinh_san_xuat.md",
+      "sha256": "a0311e41e10cf34fab77ce9c76b881403077d8cdfa0a5ecc6e4ed1544df41be4",
+      "clauses_count": 1,
+      "pdf_page_start": 7,
+      "pdf_page_end": 7,
+      "referenced_by_clauses": []
+    }
+  ]
+}

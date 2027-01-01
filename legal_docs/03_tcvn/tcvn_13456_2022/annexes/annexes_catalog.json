@@ -1,0 +1,32 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_13456_2022",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v",
+      "code": "PHỤ LỤC A",
+      "title": "Ví dụ minh họa phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn...... 12 Thư mục tài liệu tham khảo. ........................... -- -- --- (2E SE 1311 16111115 11 11 g3 011 1 1 1g g1 3 1 x kry 16",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_vi_du_minh_hoa_phuong_tien_chieu_sang_su_co_v.md",
+      "sha256": "ca68ed5107bde0e49b69cb4d800415a250af386c042676c20d16f87dac1c90dd",
+      "clauses_count": 32,
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_a_vi_du_minh_hoa_ve_phuong_tien_chieu_sang_su_c",
+      "code": "PHỤ LỤC A",
+      "title": "Ví dụ minh hoạ về phương tiện chiếu sáng sự cố và chi dẫn thoát nạn",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_vi_du_minh_hoa_ve_phuong_tien_chieu_sang_su_c.md",
+      "sha256": "b8183dd85ca1701ed0466120e7503955be7c0deb9c05dc093ef433a37d686259",
+      "clauses_count": 1,
+      "pdf_page_start": 10,
+      "pdf_page_end": 11,
+      "referenced_by_clauses": []
+    }
+  ]
+}

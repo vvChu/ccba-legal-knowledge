@@ -1,14 +1,27 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_b",
   "table_number": "PLB",
-  "table_title": "Bảng Phụ lục B",
+  "part_id": null,
+  "title": "Bảng Phụ lục B",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 4,
   "headers": [
-    "Vệ sinh nam:",
-    "100 người một xí — 35 người một tiểu — Từ 1 đến 3 xí có một bồn rửa tay",
-    "Vệ sinh nữ:",
-    "50 người một xí — 300 người một phòng rửa — Từ 1 đến 3 xí một bồn rửa tay"
+    "Cột 1",
+    "Cột 2",
+    "Cột 3",
+    "Cột 4"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "Cột 1": "Vệ sinh nam:",
+      "Cột 2": "100 người một xí — 35 người một tiểu — Từ 1 đến 3 xí có một bồn rửa tay",
+      "Cột 3": "Vệ sinh nữ:",
+      "Cột 4": "50 người một xí — 300 người một phòng rửa — Từ 1 đến 3 xí một bồn rửa tay"
+    }
+  ],
   "footnotes": []
 }

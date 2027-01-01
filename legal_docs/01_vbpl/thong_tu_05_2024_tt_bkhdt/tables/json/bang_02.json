@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02 (PHỤ LỤC I.)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 12,
+  "unit": null,
+  "rows_count": 11,
   "columns_count": 3,
   "headers": [
     "STT",
     "NỘI DUNG CHI",
     "SỐ TIỀN"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "",
       "NỘI DUNG CHI": "TỔNG SỐ (I+II+III)",

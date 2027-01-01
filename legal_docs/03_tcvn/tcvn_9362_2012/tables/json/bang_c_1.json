@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_c_1",
   "table_number": "C.1",
-  "table_title": "Bảng C.1 - Hệ số",
+  "part_id": null,
+  "title": "Bảng C.1 - Hệ số",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 29,
+  "columns_count": 9,
   "headers": [
     "m = 2z/b hoặc m = z/r",
     "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn",
@@ -16,7 +22,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "m = 2z/b hoặc m = z/r": "1",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "2",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "3",
@@ -28,7 +33,6 @@
       "Băng, khi n ≥ 0": "9"
     },
     {
-      "_row_id": 2,
       "m = 2z/b hoặc m = z/r": "0,0",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "1,000",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "1,000",
@@ -40,7 +44,6 @@
       "Băng, khi n ≥ 0": "1,000"
     },
     {
-      "_row_id": 3,
       "m = 2z/b hoặc m = z/r": "0,4",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,949",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,960",
@@ -52,7 +55,6 @@
       "Băng, khi n ≥ 0": "0,977"
     },
     {
-      "_row_id": 4,
       "m = 2z/b hoặc m = z/r": "0,8",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,756",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,800",
@@ -64,7 +66,6 @@
       "Băng, khi n ≥ 0": "0,881"
     },
     {
-      "_row_id": 5,
       "m = 2z/b hoặc m = z/r": "1,2",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,547",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,606",
@@ -76,7 +77,6 @@
       "Băng, khi n ≥ 0": "0,755"
     },
     {
-      "_row_id": 6,
       "m = 2z/b hoặc m = z/r": "1,6",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,390",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,449",
@@ -88,7 +88,6 @@
       "Băng, khi n ≥ 0": "0,642"
     },
     {
-      "_row_id": 7,
       "m = 2z/b hoặc m = z/r": "2,0",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,285",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,336",
@@ -100,7 +99,6 @@
       "Băng, khi n ≥ 0": "0,550"
     },
     {
-      "_row_id": 8,
       "m = 2z/b hoặc m = z/r": "2,4",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,214",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,257",
@@ -112,7 +110,6 @@
       "Băng, khi n ≥ 0": "0,477"
     },
     {
-      "_row_id": 9,
       "m = 2z/b hoặc m = z/r": "2,8",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,165",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,201",
@@ -124,7 +121,6 @@
       "Băng, khi n ≥ 0": "0,420"
     },
     {
-      "_row_id": 10,
       "m = 2z/b hoặc m = z/r": "3,2",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,130",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,160",
@@ -136,7 +132,6 @@
       "Băng, khi n ≥ 0": "0,374"
     },
     {
-      "_row_id": 11,
       "m = 2z/b hoặc m = z/r": "3,6",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,106",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,130",
@@ -148,7 +143,6 @@
       "Băng, khi n ≥ 0": "0,337"
     },
     {
-      "_row_id": 12,
       "m = 2z/b hoặc m = z/r": "4,0",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,087",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,108",
@@ -160,7 +154,6 @@
       "Băng, khi n ≥ 0": "0,306"
     },
     {
-      "_row_id": 13,
       "m = 2z/b hoặc m = z/r": "4,4",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,073",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,091",
@@ -172,7 +165,6 @@
       "Băng, khi n ≥ 0": "0,280"
     },
     {
-      "_row_id": 14,
       "m = 2z/b hoặc m = z/r": "4,8",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,067",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,077",
@@ -184,7 +176,6 @@
       "Băng, khi n ≥ 0": "0,258"
     },
     {
-      "_row_id": 15,
       "m = 2z/b hoặc m = z/r": "5,2",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,053",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,066",
@@ -196,7 +187,6 @@
       "Băng, khi n ≥ 0": "0,239"
     },
     {
-      "_row_id": 16,
       "m = 2z/b hoặc m = z/r": "5,6",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,046",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,058",
@@ -208,7 +198,6 @@
       "Băng, khi n ≥ 0": "0,223"
     },
     {
-      "_row_id": 17,
       "m = 2z/b hoặc m = z/r": "6,0",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,040",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,051",
@@ -220,7 +209,6 @@
       "Băng, khi n ≥ 0": "0,208"
     },
     {
-      "_row_id": 18,
       "m = 2z/b hoặc m = z/r": "6,4",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,036",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,045",
@@ -232,7 +220,6 @@
       "Băng, khi n ≥ 0": "0,106"
     },
     {
-      "_row_id": 19,
       "m = 2z/b hoặc m = z/r": "6,8",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,032",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,040",
@@ -244,7 +231,6 @@
       "Băng, khi n ≥ 0": "0,184"
     },
     {
-      "_row_id": 20,
       "m = 2z/b hoặc m = z/r": "7,2",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,028",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,036",
@@ -256,7 +242,6 @@
       "Băng, khi n ≥ 0": "0,175"
     },
     {
-      "_row_id": 21,
       "m = 2z/b hoặc m = z/r": "7,6",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,024",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,032",
@@ -268,7 +253,6 @@
       "Băng, khi n ≥ 0": "0,166"
     },
     {
-      "_row_id": 22,
       "m = 2z/b hoặc m = z/r": "8,0",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,022",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,029",
@@ -280,7 +264,6 @@
       "Băng, khi n ≥ 0": "0,158"
     },
     {
-      "_row_id": 23,
       "m = 2z/b hoặc m = z/r": "8,4",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,021",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,026",
@@ -292,7 +275,6 @@
       "Băng, khi n ≥ 0": "0,150"
     },
     {
-      "_row_id": 24,
       "m = 2z/b hoặc m = z/r": "8,8",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,019",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,024",
@@ -304,7 +286,6 @@
       "Băng, khi n ≥ 0": "0,144"
     },
     {
-      "_row_id": 25,
       "m = 2z/b hoặc m = z/r": "9,2",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,018",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,022",
@@ -316,7 +297,6 @@
       "Băng, khi n ≥ 0": "0,137"
     },
     {
-      "_row_id": 26,
       "m = 2z/b hoặc m = z/r": "9,6",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,016",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,020",
@@ -328,7 +308,6 @@
       "Băng, khi n ≥ 0": "0,132"
     },
     {
-      "_row_id": 27,
       "m = 2z/b hoặc m = z/r": "10,0",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,015",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,019",
@@ -340,7 +319,6 @@
       "Băng, khi n ≥ 0": "0,126"
     },
     {
-      "_row_id": 28,
       "m = 2z/b hoặc m = z/r": "11",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,011",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,017",
@@ -352,7 +330,6 @@
       "Băng, khi n ≥ 0": "0,114"
     },
     {
-      "_row_id": 29,
       "m = 2z/b hoặc m = z/r": "12",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — Hình tròn": "0,009",
       "Hệ số đối với các móng — Chữ nhật ứng với tỷ số các cạnh n = l/b — 1": "0,015",
@@ -364,7 +341,7 @@
       "Băng, khi n ≥ 0": "0,104"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH:** Đối với những giá trị trung gian của m và n, đại lượng số  được xác định bằng cách nội suy."
-  }
+  "footnotes": [
+    "CHÚ THÍCH: Đối với những giá trị trung gian của m và n, đại lượng số được xác định bằng cách nội suy."
+  ]
 }

@@ -1,0 +1,28 @@
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: thong_tu_40_2026_tt_bxd
+total_figures: 0
+total_supporting_media: 2
+figures:
+- figure_id: MEDIA_phu_luc_ii_img_01
+  tag: phu_luc_ii_img_01
+  slug: phu_luc_ii_img_01
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_ii_img_01)
+  image_relpath: figures/images/phu_luc_ii_img_01.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_ii_du_toan_chi_phi_bao_duong_cong_trinh.md
+  pdf_page_start: 10
+  pdf_page_end: 10
+- figure_id: MEDIA_phu_luc_iii_img_02
+  tag: phu_luc_iii_img_02
+  slug: phu_luc_iii_img_02
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_iii_img_02)
+  image_relpath: figures/images/phu_luc_iii_img_02.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_iii_du_toan_chi_phi_sua_chua_cong_trinh_xay_dung.md
+  pdf_page_start: 13
+  pdf_page_end: 13

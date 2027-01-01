@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 01 (PHỤ LỤC I.)",
       "title_source": "section_context",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -35,7 +35,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 02 (PHỤ LỤC I.)",
       "title_source": "section_context",
-      "rows_count": 12,
+      "rows_count": 11,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -58,7 +58,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 03 (PHỤ LỤC II.)",
       "title_source": "section_context",
-      "rows_count": 8,
+      "rows_count": 7,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -81,7 +81,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 04 (PHỤ LỤC II.)",
       "title_source": "section_context",
-      "rows_count": 12,
+      "rows_count": 11,
       "columns_count": 3,
       "headers": [
         "STT",

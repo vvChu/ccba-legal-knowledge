@@ -1,7 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
-  "title": "Bảng 03",
-  "rows_count": 2,
+  "table_number": "03",
+  "part_id": null,
+  "title": "Bảng 3: Định mức chi phí lập danh mục công trình kiến trúc có giá trị",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 6,
   "headers": [
     "Số lượng công trình kiến trúc có giá trị",
@@ -11,7 +17,7 @@
     "101 ÷ 150",
     "≥ 151"
   ],
-  "records": [
+  "rows": [
     {
       "Số lượng công trình kiến trúc có giá trị": "Định mức chi phí lập danh mục công trình kiến trúc có giá trị",
       "≤ 10": "10",

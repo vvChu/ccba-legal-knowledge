@@ -17,10 +17,10 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- `thong_tu_31_2026_tt_bxd.md` `[L90–L125]`: **1. QUY ĐỊNH CHUNG**
-- `thong_tu_31_2026_tt_bxd.md` `[L126–L397]`: **2. QUY ĐỊNH KỸ THUẬT**
-- `thong_tu_31_2026_tt_bxd.md` `[L398–L415]`: **3. QUY ĐỊNH VỀ QUẢN LÝ**
-- `thong_tu_31_2026_tt_bxd.md` `[L416–L426]`: **4. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN**
+- `thong_tu_31_2026_tt_bxd.md` `[L89–L124]`: **1. QUY ĐỊNH CHUNG**
+- `thong_tu_31_2026_tt_bxd.md` `[L125–L396]`: **2. QUY ĐỊNH KỸ THUẬT**
+- `thong_tu_31_2026_tt_bxd.md` `[L397–L414]`: **3. QUY ĐỊNH VỀ QUẢN LÝ**
+- `thong_tu_31_2026_tt_bxd.md` `[L415–L425]`: **4. TRÁCH NHIỆM CỦA TỔ CHỨC, CÁ NHÂN**
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

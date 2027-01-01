@@ -12,31 +12,31 @@
 
 - [Toàn văn Quy phạm](./tcvn_4470_2012.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `407` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `407` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `336` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `336` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `39` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `9` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  PHẠM VI ÁP DỤNG](./tcvn_4470_2012.md#muc-1) `[L59–L64]`
-- [2  TÀI LIỆU VIỆN DẪN](./tcvn_4470_2012.md#muc-2) `[L67–L94]` *(tr. 1)*
-- [3  THUẬT NGỮ VÀ ĐỊNH NGHĨA](./tcvn_4470_2012.md#muc-3) `[L97–L100]` *(tr. 1)*
+- [1  PHẠM VI ÁP DỤNG](./tcvn_4470_2012.md#muc-1) `[L59–L64]` *(tr. 3)*
+- [2  TÀI LIỆU VIỆN DẪN](./tcvn_4470_2012.md#muc-2) `[L67–L94]` *(tr. 3)*
+- [3  THUẬT NGỮ VÀ ĐỊNH NGHĨA](./tcvn_4470_2012.md#muc-3) `[L97–L100]` *(tr. 3)*
 - [3.1  Bệnh viện đa khoa](./tcvn_4470_2012.md#muc-3-1) `[L103–L106]` *(tr. 3)*
 - [3.2  Khoa Khám bệnh đa khoa và điều trị ngoại trú](./tcvn_4470_2012.md#muc-3-2) `[L109–L112]` *(tr. 3)*
-- [3.3  Khoa Nội](./tcvn_4470_2012.md#muc-3-3) `[L115–L118]`
-- [3.4  Khoa Ngoại](./tcvn_4470_2012.md#muc-3-4) `[L121–L124]`
-- [3.5  Khoa Phụ sản](./tcvn_4470_2012.md#muc-3-5) `[L127–L130]`
-- [3.6  Khoa Nhi](./tcvn_4470_2012.md#muc-3-6) `[L133–L136]`
+- [3.3  Khoa Nội](./tcvn_4470_2012.md#muc-3-3) `[L115–L118]` *(tr. 3)*
+- [3.4  Khoa Ngoại](./tcvn_4470_2012.md#muc-3-4) `[L121–L124]` *(tr. 3)*
+- [3.5  Khoa Phụ sản](./tcvn_4470_2012.md#muc-3-5) `[L127–L130]` *(tr. 3)*
+- [3.6  Khoa Nhi](./tcvn_4470_2012.md#muc-3-6) `[L133–L136]` *(tr. 3)*
 - [3.7  Khoa Truyền nhiễm](./tcvn_4470_2012.md#muc-3-7) `[L139–L142]` *(tr. 3)*
-- [3.8  Khoa Cấp cứu](./tcvn_4470_2012.md#muc-3-8) `[L145–L148]`
+- [3.8  Khoa Cấp cứu](./tcvn_4470_2012.md#muc-3-8) `[L145–L148]` *(tr. 3)*
 - [3.9  Khoa Hồi sức tích cực và chống độc](./tcvn_4470_2012.md#muc-3-9) `[L151–L154]` *(tr. 3)*
 - [3.10  Khoa Y học cổ truyền](./tcvn_4470_2012.md#muc-3-10) `[L157–L160]` *(tr. 3)*
 - [3.11  Khoa Vật lý trị liệu - phục hồi chức năng](./tcvn_4470_2012.md#muc-3-11) `[L163–L166]` *(tr. 3)*
-- [3.12  Khoa Ung bướu](./tcvn_4470_2012.md#muc-3-12) `[L169–L172]`
+- [3.12  Khoa Ung bướu](./tcvn_4470_2012.md#muc-3-12) `[L169–L172]` *(tr. 4)*
 - [3.13  Khoa Y học Hạt nhân](./tcvn_4470_2012.md#muc-3-13) `[L175–L178]` *(tr. 4)*
-- *(… và 347 điều/mục khác trong `clauses.json`)*
+- *(… và 311 điều/mục khác trong `clauses.json`)*
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`39` bảng)
 

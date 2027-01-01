@@ -1,5 +1,106 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: qcvn_01_2020_bct
 standard: QCVN 01 2020 BCT
 total_figures: 0
-figures: []
+total_supporting_media: 9
+figures:
+- figure_id: MEDIA_diagram_image10
+  tag: diagram_image10
+  slug: diagram_image10
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image10)
+  image_relpath: figures/images/diagram_image10.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image2
+  tag: diagram_image2
+  slug: diagram_image2
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image2)
+  image_relpath: figures/images/diagram_image2.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image3
+  tag: diagram_image3
+  slug: diagram_image3
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image3)
+  image_relpath: figures/images/diagram_image3.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image4
+  tag: diagram_image4
+  slug: diagram_image4
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image4)
+  image_relpath: figures/images/diagram_image4.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image5
+  tag: diagram_image5
+  slug: diagram_image5
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image5)
+  image_relpath: figures/images/diagram_image5.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image6
+  tag: diagram_image6
+  slug: diagram_image6
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image6)
+  image_relpath: figures/images/diagram_image6.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image7
+  tag: diagram_image7
+  slug: diagram_image7
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image7)
+  image_relpath: figures/images/diagram_image7.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image8
+  tag: diagram_image8
+  slug: diagram_image8
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image8)
+  image_relpath: figures/images/diagram_image8.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null
+- figure_id: MEDIA_diagram_image9
+  tag: diagram_image9
+  slug: diagram_image9
+  role: inline_asset
+  title: Hình minh họa nội tuyến (diagram_image9)
+  image_relpath: figures/images/diagram_image9.png
+  has_image: true
+  referenced_in:
+  - annexes/phu_luc_i_minh_hoa_va_phan_cap_vung_nguy_hiem_chay_no_t.md
+  pdf_page_start: null
+  pdf_page_end: null

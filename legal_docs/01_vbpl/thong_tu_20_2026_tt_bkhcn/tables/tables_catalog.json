@@ -2,7 +2,7 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_20_2026_tt_bkhcn",
-  "total_tables": 12,
+  "total_tables": 10,
   "tables": [
     {
       "table_id": "bang_01",
@@ -56,11 +56,11 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 03",
       "title_source": "caption",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "TỜ KHAI DUY TRÌ, GIA HẠN HIỆU LỰC VĂN BẰNG BẢO HỘ ĐỐI TƯỢNG SỞ HỮU CÔNG NGHIỆP Kính gửi: Cục Sở hữu trí tuệ Người nộp đơn dưới đây yêu cầu duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp1",
-        "Mã hồ sơ thủ tục hành chính: Số đơn: Ngày nộp đơn:"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
@@ -78,11 +78,11 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 04",
       "title_source": "caption",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "[ ] Bằng độc quyền sáng chế [ ] Bằng độc quyền giải pháp hữu ích",
-        "Số Bằng độc quyền: Số điểm yêu cầu bảo hộ độc lập: Năm duy trì hiệu lực:"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
@@ -141,28 +141,6 @@
       "referenced_by_clauses": []
     },
     {
-      "table_id": "bang_07",
-      "file_stem": "bang_07",
-      "table_number": "07",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 07 — Khai tại: ............ ngày ... tháng ... năm .....Chữ ký, họ tên người nộp đơn/đại diện của người nộp đơn(Ghi rõ chức v",
-      "title_source": "banner_row",
-      "rows_count": 0,
-      "columns_count": 2,
-      "headers": [
-        "",
-        "Khai tại: ............ ngày ... tháng ... năm .....Chữ ký, họ tên người nộp đơn/đại diện của người nộp đơn(Ghi rõ chức vụ và đóng dấu, nếu có)"
-      ],
-      "csv_path": "tables/csv/bang_07.csv",
-      "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
       "table_id": "bang_08",
       "file_stem": "bang_08",
       "table_number": "08",
@@ -170,11 +148,11 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 08",
       "title_source": "caption",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "TỜ KHAI SỬA ĐỔI VĂN BẰNG BẢO HỘ ĐỐI TƯỢNG SỞ HỮU CÔNG NGHIỆP Kính gửi: Cục Sở hữu trí tuệ Người nộp đơn dưới đây yêu cầu sửa đổi văn bằng bảo hộ đối tượng sở hữu công nghiệp1",
-        "Mã hồ sơ thủ tục hành chính: Số đơn: Ngày nộp đơn:"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_08.csv",
       "json_path": "tables/json/bang_08.json",
@@ -232,28 +210,6 @@
       "referenced_by_clauses": []
     },
     {
-      "table_id": "bang_11",
-      "file_stem": "bang_11",
-      "table_number": "11",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 11 — Khai tại: ............ ngày ... tháng ... năm .....Chữ ký, họ tên người nộp đơn/đại diện của người nộp đơn(Ghi rõ chức v",
-      "title_source": "banner_row",
-      "rows_count": 0,
-      "columns_count": 2,
-      "headers": [
-        "",
-        "Khai tại: ............ ngày ... tháng ... năm .....Chữ ký, họ tên người nộp đơn/đại diện của người nộp đơn(Ghi rõ chức vụ và đóng dấu, nếu có)"
-      ],
-      "csv_path": "tables/csv/bang_11.csv",
-      "json_path": "tables/json/bang_11.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
       "table_id": "bang_12",
       "file_stem": "bang_12",
       "table_number": "12",
@@ -261,11 +217,11 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 12 — [THỦ TRƯỞNGCƠ QUAN CẤP GIẤY CHỨNG NHẬN]",
       "title_source": "banner_row",
-      "rows_count": 0,
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
-        "",
-        "[THỦ TRƯỞNGCƠ QUAN CẤP GIẤY CHỨNG NHẬN]"
+        "Cột 1",
+        "Cột 2"
       ],
       "csv_path": "tables/csv/bang_12.csv",
       "json_path": "tables/json/bang_12.json",

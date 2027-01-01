@@ -1,0 +1,28 @@
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: thong_tu_39_2026_tt_bxd
+total_figures: 0
+total_supporting_media: 2
+figures:
+- figure_id: MEDIA_phu_luc_v_mau_01_img_01
+  tag: phu_luc_v_mau_01_img_01
+  slug: phu_luc_v_mau_01_img_01
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_mau_01_img_01)
+  image_relpath: figures/images/phu_luc_v_mau_01_img_01.png
+  has_image: true
+  referenced_in:
+  - templates/phu_luc_v/mau_01_van_ban_dien_tu_de_nghi_cung_cap_thong_tin.md
+  pdf_page_start: 67
+  pdf_page_end: 67
+- figure_id: MEDIA_phu_luc_v_mau_02_img_02
+  tag: phu_luc_v_mau_02_img_02
+  slug: phu_luc_v_mau_02_img_02
+  role: inline_asset
+  title: Hình minh họa nội tuyến (phu_luc_v_mau_02_img_02)
+  image_relpath: figures/images/phu_luc_v_mau_02_img_02.png
+  has_image: true
+  referenced_in:
+  - templates/phu_luc_v/mau_02_van_ban_dien_tu_cung_cap_thong_tin.md
+  pdf_page_start: 68
+  pdf_page_end: 68

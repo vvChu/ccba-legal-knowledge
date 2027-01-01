@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_21",
+  "table_number": "21",
+  "part_id": null,
+  "title": "Bang 21",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1400,
   "columns_count": 13,
   "headers": [
@@ -17,7 +24,7 @@
     "Tháng 11",
     "Tháng 12"
   ],
-  "records": [
+  "rows": [
     {
       "Giờ": "Trạm Ba Vì",
       "Tháng 1": "",

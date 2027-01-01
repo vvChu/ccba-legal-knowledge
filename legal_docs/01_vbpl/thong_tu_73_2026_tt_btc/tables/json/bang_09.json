@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_09",
   "table_number": "09",
+  "part_id": null,
   "title": "Bảng 09 (Điều 5. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 16,
+  "unit": null,
+  "rows_count": 15,
   "columns_count": 4,
   "headers": [
     "Số TT",
@@ -12,7 +15,7 @@
     "Số, ngày, tháng, năm ban hành",
     "Tên cơ quan ban hành"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "I",
       "Tên văn bản": "Hồ sơ pháp lý",

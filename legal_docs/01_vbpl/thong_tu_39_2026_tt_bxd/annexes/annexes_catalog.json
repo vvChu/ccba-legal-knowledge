@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_39_2026_tt_bxd",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon",
+      "code": "Phụ lục I",
+      "title": "DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_du_lieu_ve_quy_hoach_do_thi_va_nong_thon.md",
+      "sha256": "69d10acd4a60fc5c07c9a0ce6db68c9945d937fb56b76aed326629e247e99508",
+      "clauses_count": 1,
+      "pdf_page_start": 13,
+      "pdf_page_end": 25,
+      "referenced_by_clauses": [
+        "dieu-4-khoan-1",
+        "dieu-6-khoan-1",
+        "phu-luc-i",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong",
+      "code": "Phụ lục II",
+      "title": "DỮ LIỆU VỀ DỰ ÁN ĐẦU TƯ XÂY DỰNG, CÔNG TRÌNH XÂY DỰNG, NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG ĐƯỢC THU THẬP, CẬP NHẬT ĐỂ TẠO LẬP CƠ SỞ DỮ LIỆU QUỐC GIA VỀ HOẠT ĐỘNG XÂY DỰ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_du_lieu_ve_du_an_dau_tu_xay_dung_cong.md",
+      "sha256": "c81477acffa475a5b77a5a803a044d97ebb2850c8829c3a302ddfb2042d75f84",
+      "clauses_count": 1,
+      "pdf_page_start": 26,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-4",
+        "dieu-3-khoan-5",
+        "dieu-5-khoan-1",
+        "dieu-6-khoan-1",
+        "dieu-7-khoan-1",
+        "phu-luc-ii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung",
+      "code": "Phụ lục III",
+      "title": "THÔNG SỐ CHỦ YẾU VỀ QUY MÔ ĐẦU TƯ XÂY DỰNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_thong_so_chu_yeu_ve_quy_mo_dau_tu_xay_dung.md",
+      "sha256": "2ac92d513ddac8572018045ed73f29b376f2cca362202111fb81047f448d5b7c",
+      "clauses_count": 1,
+      "pdf_page_start": 52,
+      "pdf_page_end": 58,
+      "referenced_by_clauses": [
+        "dieu-5-khoan-4",
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    }
+  ]
+}

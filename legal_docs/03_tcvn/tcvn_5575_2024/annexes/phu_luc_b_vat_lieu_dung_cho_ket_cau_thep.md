@@ -23,13 +23,9 @@
 | 4. Mô đun trượt của thép cán và khối đúc bằng thép G, MPa | 0,79x10$^{5}$ |
 | 5. Hệ số nở ngang (hệ số Poát xông) | 0,3 |
 
-> CHÚ THÍCH 2: Để có thông tin đầy đủ, xem các tiêu chuẩn sản phẩm đối với cáp thép.
+> **CHÚ THÍCH 1:** Các giá trị mô đun đàn hồi nêu trong bảng là dành cho cáp có lực căng trước không nhỏ hơn 60 % lực kéo đứt cáp.
 >
-> CHÚ THÍCH 2: Để có thông tin đầy đủ, xem các tiêu chuẩn sản phẩm đối với cáp thép.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Các giá trị mô đun đàn hồi nêu trong bảng là dành cho cáp có lực căng trước không nhỏ hơn 60 % lực kéo đứt cáp.
+> **CHÚ THÍCH 2:** Để có thông tin đầy đủ, xem các tiêu chuẩn sản phẩm đối với cáp thép.
 
 
 <a id="bang-bang-b-2"></a>
@@ -41,7 +37,10 @@
 | S275 | B, C, D | 275 | 265 | 255 | 245 | 235 | 410÷560 |
 | S355 | B, C, D | 355 | 345 | 335 | 325 | 315 | 470÷630 |
 | S450 <sup>2)</sup> | C | 450 | 430 | 410 | 390 | 380 | 550÷720 |
-| **<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán.<br><sup>2)</sup> Chỉ áp dụng cho sản phẩm dài.** |  |  |  |  |  |  |  |
+
+<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán.
+
+<sup>2)</sup> Chỉ áp dụng cho sản phẩm dài.
 
 > **CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem TCVN 9986-2:2013 (ISO 630-2:2011).
 
@@ -58,7 +57,10 @@
 | S355 | B, C, D | Dọc | 22 | 21 | 20 |
 | S355 | B, C, D | Ngang | 20 | 19 | 18 |
 | S450 <sup>2)</sup> | C | Dọc | 17 | 17 | 17 |
-| **<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán.<br><sup>2)</sup> Chỉ áp dụng cho sản phẩm dài.** |  |  |  |  |  |
+
+<sup>1)</sup> Đối với tấm và tấm rộng bản có chiều rộng không nhỏ hơn 600 mm, áp dụng hướng ngang so với hướng cán. Đối với tất cả các sản phẩm khác, áp dụng các giá trị đối với hướng song song so với hướng cán.
+
+<sup>2)</sup> Chỉ áp dụng cho sản phẩm dài.
 
 > **CHÚ THÍCH:** Để có thêm thông tin đầy đủ, xem TCVN 9986-2:2013 (ISO 630-2:2011).
 
@@ -78,7 +80,12 @@
 | S355 | C | 0 | 27 |
 | S355 | D | -20 | 27 |
 | S450 <sup>3)</sup> | C | 0 | 27 |
-| **<sup>1)</sup> Đối với chiều dày danh nghĩa nhỏ hơn 12 mm, xem TCVN 9986-2:2013 (ISO 630-2:2011).<br><sup>2)</sup> Đối với thép hình có chiều dày danh nghĩa lớn hơn 100 mm, các giá trị này phải được thỏa thuận.<br><sup>3)</sup> Chỉ áp dụng cho sản phẩm dài.** |  |  |  |
+
+<sup>1)</sup> Đối với chiều dày danh nghĩa nhỏ hơn 12 mm, xem TCVN 9986-2:2013 (ISO 630-2:2011).
+
+<sup>2)</sup> Đối với thép hình có chiều dày danh nghĩa lớn hơn 100 mm, các giá trị này phải được thỏa thuận.
+
+<sup>3)</sup> Chỉ áp dụng cho sản phẩm dài.
 
 > **CHÚ THÍCH:** Để có thông tin đầy đủ, xem TCVN 9986-2:2013 (ISO 630-2:2011).
 
@@ -156,7 +163,8 @@
 | HSWS 520B, HSWS 520C | 365 | 355 | 520÷640 | 19 | 15 | 19 |
 | AWS 570, USWS 570 | 460 | 450 | 570÷720 | 19 <sup>1)</sup> | 26 <sup>2)</sup> | 20 <sup>3)</sup> |
 | ISWS 570, HSWS 570 | 460 | 450 | 570÷720 | 19 <sup>1)</sup> | 26 <sup>2)</sup> | 20 <sup>3)</sup> |
-| **<sup>1)</sup> Cho chiều dày ≤ 16 mm; <sup>2)</sup> Cho chiều dày > 16 mm và ≤ 20 mm; <sup>3)</sup> Cho chiều dày > 20 mm.** |  |  |  |  |  |  |
+
+<sup>1)</sup> Cho chiều dày ≤ 16 mm; <sup>2)</sup> Cho chiều dày > 16 mm và ≤ 20 mm; <sup>3)</sup> Cho chiều dày > 20 mm.
 
 > **CHÚ THÍCH:** Các ký hiệu “A”, “US”, “IS’, “HS” biểu thị lần lượt là thép góc, chữ U (hoặc C), chữ I và chữ H. Ký hiệu “WS” biểu thị “kết cấu hàn”.
 
@@ -169,7 +177,8 @@
 | ABS 400A, USBS 400A, ISBS 400A, HSBS 400A | 235 <sup>1)</sup> | 235 <sup>1)</sup> | 400÷510 | - | 17 | 21 |
 | ABS 400B, USBS 400B, ISBS 400B, HSBS 400B | 235 <sup>2)</sup> | 235÷355 <sup>3)</sup> | 400÷510 | - | 18 | 22 <sup>5)</sup> |
 | ABS 400C, USBS 400C, ISBS 400C, HSBS 400C | - | 235÷355 <sup>4)</sup> | 400÷510 | - | 18 | 22 <sup>5)</sup> |
-| **<sup>1)</sup> Cho chiều dày > 6 mm và ≤ 40 mm; <sup>2)</sup> Cho chiều dày ≥ 6 mm và < 12 mm; <sup>3)</sup> Cho chiều dày ≥ 12 mm và ≤ 40 mm; <sup>4)</sup> Cho chiều dày ≥ 16 mm và ≤ 40 mm; <sup>5)</sup> Cho chiều dày > 16 mm và ≤ 40 mm.** |  |  |  |  |  |  |
+
+<sup>1)</sup> Cho chiều dày > 6 mm và ≤ 40 mm; <sup>2)</sup> Cho chiều dày ≥ 6 mm và < 12 mm; <sup>3)</sup> Cho chiều dày ≥ 12 mm và ≤ 40 mm; <sup>4)</sup> Cho chiều dày ≥ 16 mm và ≤ 40 mm; <sup>5)</sup> Cho chiều dày > 16 mm và ≤ 40 mm.
 
 > **CHÚ THÍCH:** Các ký hiệu “A”, “US”, “IS’, “HS” biểu thị lần lượt là thép góc, chữ U (hoặc C), chữ I và chữ H. Ký hiệu “BS” biểu thị “kết cấu xây dựng”.
 
@@ -206,31 +215,33 @@
 <a id="bang-bang-b-13"></a>
 ### Bảng B.13 - Cường độ tính toán của thép cán khi ép mặt tì đầu, ép cục bộ trong ổ trục, ép theo đường kính con lăn
 
+*(Đơn vị tính bằng megapascan (MPa))*
+
 | Giới hạn bền kéo, fu | Cường độ tính toán — Chịu ép mặt tì đầu (có gia công phẳng mặt), $f_{c}$ | Cường độ tính toán — Chịu ép cục bộ trong ổ trục (giữa các thớt cong với trục hình trụ) khi tiếp xúc chặt, $f_{cc}$ | Cường độ tính toán — Chịu ép theo đường kính con lăn (trong các kết cấu có độ di động hạn chế), $f_{cd}$ |
 | :---: | :--- | :--- | :--- |
-| 360<br>365<br>370<br>380<br>390<br>400<br>430<br>440<br>450<br>460<br>470<br>480<br>490<br>500<br>510<br>520<br>530<br>540<br>570<br>590<br>635 | 343/327<br>348/332<br>352/336<br>362/346<br>371/355<br>381/364<br>409/391<br>419/400<br>429/409<br>438/418<br>448/427<br>457/436<br>467/446<br>476/455<br>486/464<br>495/473<br>505/482<br>514/491<br>543/518<br>562/536<br>605/577 | 171/164<br>174/166<br>176/168<br>181/173<br>186/177<br>191/182<br>205/196<br>210/200<br>214/205<br>219/209<br>224/214<br>229/218<br>233/223<br>238/227<br>243/232<br>248/236<br>252/241<br>257/246<br>271/259<br>281/268<br>302/289 | 9/9<br>9/9<br>9/9<br>9/9<br>10/10<br>10/10<br>10/10<br>11/11<br>11/11<br>11/11<br>11/11<br>12/12<br>12/12<br>12/12<br>12/12<br>12/12<br>12/12<br>13/13<br>14/14<br>14/14<br>15/15 |
+| 360 | 343/327 | 171/164 | 9/9 |
+| 365 | 348/332 | 174/166 | 9/9 |
+| 370 | 352/336 | 176/168 | 9/9 |
+| 380 | 362/346 | 181/173 | 9/9 |
+| 390 | 371/355 | 186/177 | 10/10 |
+| 400 | 381/364 | 191/182 | 10/10 |
+| 430 | 409/391 | 205/196 | 10/10 |
+| 440 | 419/400 | 210/200 | 11/11 |
+| 450 | 429/409 | 214/205 | 11/11 |
+| 460 | 438/418 | 219/209 | 11/11 |
+| 470 | 448/427 | 224/214 | 11/11 |
+| 480 | 457/436 | 229/218 | 12/12 |
+| 490 | 467/446 | 233/223 | 12/12 |
+| 500 | 476/455 | 238/227 | 12/12 |
+| 510 | 486/464 | 243/232 | 12/12 |
+| 520 | 495/473 | 248/236 | 12/12 |
+| 530 | 505/482 | 252/241 | 12/12 |
+| 540 | 514/491 | 257/246 | 13/13 |
+| 570 | 543/518 | 271/259 | 14/14 |
+| 590 | 562/536 | 281/268 | 14/14 |
+| 635 | 605/577 | 302/289 | 15/15 |
 
 > **CHÚ THÍCH:** Giá trị các cường độ tính toán trong Bảng B.13 (đã được làm tròn) được tính theo các công thức nêu trong Bảng 2 với $\gamma_{m}$ = 1,05 (ở tử số) và với $\gamma_{m}$ = 1,1 (ở mẫu số).
-
-
-$$\begin{aligned}
-&\bar{\sigma} \\
-&\bar{\sigma}_u \\
-&\bar{\sigma}_{u,\max} \\
-&\bar{\sigma}_y = 1 \\
-&\bar{\sigma}_{pr}
-\end{aligned}$$
-<!-- formula_id: "F_TCVN_5575_2024_RID659" -->
-
-**CHÚ THÍCH:** 
-
-| $\bar{\varepsilon} = \frac{\varepsilon E}{f_y}$ là biến dạng tương đối | $\ddot{\sigma} = c_f f_r$ là ứng suất pháp tương đối |
-| :--- | :--- |
-| $\bar{\varepsilon}_{\text{pt}}$ là biến dạng đàn hồi tương đối | $\bar{\sigma}_{p}$ là ứng suất đàn hồi tương đối |
-| $\bar{\varepsilon}_{yR}$ là biến dạng chảy dưới tương đối |  |
-| $\overline{\varepsilon}_{yH}$ là biến dạng chảy trên tương đối | $\overline{\sigma}_y$ là ứng suất chảy tương đối |
-| $\overline{\varepsilon}_u$ là biến dạng bền (kéo, nén) tương đối | $\bar{\sigma}_v$ là ứng suất bền (kéo, nén) tương đối |
-| $\mathcal{E}$ là biến dạng bền (kéo, nén) tương đối | $\bar{\sigma}_{u, p, 8k}$ là ứng suất bền (kéo, nén) tương đối |
 
 
 <a id="hinh-b_1"></a>
@@ -240,5 +251,14 @@ $$\begin{aligned}
 ![Hình B.1](../figures/images/hinh_b_1.png)
 
 </p>
+
+**CHÚ THÍCH:**
+
+- $\bar{\varepsilon} = \frac{\varepsilon E}{f_y}$ là biến dạng tương đối; $\bar{\sigma} = \frac{\sigma}{f_y}$ là ứng suất pháp tương đối
+- $\bar{\varepsilon}_{pr}$ là biến dạng đàn hồi tương đối; $\bar{\sigma}_{pr}$ là ứng suất đàn hồi tương đối
+- $\bar{\varepsilon}_{yL}$ là biến dạng chảy dưới tương đối
+- $\bar{\varepsilon}_{yH}$ là biến dạng chảy trên tương đối; $\bar{\sigma}_y$ là ứng suất chảy tương đối
+- $\bar{\varepsilon}_u$ là biến dạng bền (kéo, nén) tương đối; $\bar{\sigma}_u$ là ứng suất bền (kéo, nén) tương đối
+- $\bar{\varepsilon}_{u,\max}$ là biến dạng bền (kéo, nén) tương đối; $\bar{\sigma}_{u,\max}$ là ứng suất bền (kéo, nén) tương đối
 
 <p align="center"><strong>Hình B.1 — Biểu đồ tính toán tổng quát sự làm việc chịu kéo và chịu nén của thép xây dựng</strong></p>

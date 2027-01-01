@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_6",
+  "table_number": "b_6",
+  "part_id": null,
   "title": "Bảng B.6 - cấp nguy hiểm cháy của vật liệu",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 7,
   "headers": [
     "Đặc tính kỹ thuật về cháy của vật liệu",
     "Cấp nguy hiểm cháy của vật liệu - CV0",

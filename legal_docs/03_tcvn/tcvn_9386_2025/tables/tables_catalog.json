@@ -26,9 +26,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 17,
-      "pdf_page_end": 20,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-3-1",
         "muc-3-1-2",
         "muc-9-2-1"
       ]
@@ -55,10 +54,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 20,
-      "pdf_page_end": 20,
+      "pdf_page_end": 21,
       "referenced_by_clauses": [
-        "bang-bang-3-2",
-        "hinh-3_1",
+        "muc-3-2-2-2",
         "muc-a-2",
         "muc-b-5"
       ]
@@ -84,11 +82,10 @@
       "json_path": "tables/json/bang_3_3.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 20,
-      "pdf_page_end": 22,
+      "pdf_page_start": 22,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
-        "bang-bang-3-3",
-        "hinh-3_1",
+        "muc-3-2-2-2",
         "muc-b-5"
       ]
     },
@@ -113,11 +110,10 @@
       "json_path": "tables/json/bang_3_4.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 22,
+      "pdf_page_start": 24,
       "pdf_page_end": 24,
       "referenced_by_clauses": [
-        "bang-bang-3-4",
-        "formula-3_11"
+        "muc-3-2-2-3"
       ]
     },
     {
@@ -138,12 +134,10 @@
       "json_path": "tables/json/bang_3_5.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 24,
-      "pdf_page_end": 27,
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
       "referenced_by_clauses": [
-        "bang-bang-3-5",
-        "bang-bang-4-2",
-        "formula-3_17",
+        "muc-3-2-4",
         "muc-4-2-4"
       ]
     },
@@ -169,12 +163,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 27,
-      "pdf_page_end": 29,
+      "pdf_page_end": 27,
       "referenced_by_clauses": [
-        "bang-bang-4-1",
-        "bang-bang-5-1",
-        "bang-bang-9-1",
-        "muc-4-2-3-1"
+        "muc-4-2-3-1",
+        "muc-5-2-2-2",
+        "muc-9-3"
       ]
     },
     {
@@ -185,7 +178,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 4.2 - Giá trị của φ để tính toán $\\psi_{Ei}$",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 3,
       "headers": [
         "Loại tác động thay đổi<sup>1)</sup>",
@@ -194,13 +187,14 @@
       ],
       "csv_path": "tables/csv/bang_4_2.csv",
       "json_path": "tables/json/bang_4_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 29,
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Các loại tác động thay đổi được xác định theo Bảng 3.5."
+      ],
+      "pdf_page_start": 30,
       "pdf_page_end": 30,
       "referenced_by_clauses": [
-        "bang-bang-4-2",
-        "formula-4_2"
+        "muc-4-2-4"
       ]
     },
     {
@@ -211,7 +205,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 4.3 - Cấp hậu quả",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 4,
       "headers": [
         "Cấp hậu quả<sup>1)</sup>",
@@ -221,15 +215,16 @@
       ],
       "csv_path": "tables/csv/bang_4_3.csv",
       "json_path": "tables/json/bang_4_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 30,
-      "pdf_page_end": 47,
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> Cấp hậu quả của công trình lấy theo [2]."
+      ],
+      "pdf_page_start": 39,
+      "pdf_page_end": 39,
       "referenced_by_clauses": [
-        "bang-bang-4-3",
-        "formula-4_24",
         "muc-4-2-5",
-        "muc-4-3-3-1"
+        "muc-4-3-3-1",
+        "muc-4-3-5-2"
       ]
     },
     {
@@ -250,10 +245,9 @@
       "json_path": "tables/json/bang_4_4.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 40,
+      "pdf_page_end": 41,
       "referenced_by_clauses": [
-        "bang-bang-4-4",
         "muc-4-3-5-4"
       ]
     },
@@ -277,12 +271,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 47,
-      "pdf_page_end": 83,
+      "pdf_page_end": 49,
       "referenced_by_clauses": [
-        "bang-bang-5-1",
-        "formula-5_1",
-        "formula-5_5",
         "muc-5-2-2-1",
+        "muc-5-2-2-2",
+        "muc-5-2-3-4",
         "muc-5-2-3-5"
       ]
     },
@@ -306,9 +299,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 83,
-      "pdf_page_end": 85,
+      "pdf_page_end": 83,
       "referenced_by_clauses": [
-        "bang-bang-6-1",
         "muc-6-1-2"
       ]
     },
@@ -334,10 +326,8 @@
       "pdf_page_start": 85,
       "pdf_page_end": 86,
       "referenced_by_clauses": [
-        "bang-bang-6-1",
-        "bang-bang-6-2",
-        "bang-bang-7-2",
-        "hinh-6_1",
+        "muc-6-1-2",
+        "muc-6-3-1",
         "muc-6-5-2",
         "muc-7-3-2"
       ]
@@ -361,10 +351,9 @@
       "json_path": "tables/json/bang_6_3.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 86,
+      "pdf_page_start": 96,
       "pdf_page_end": 96,
       "referenced_by_clauses": [
-        "bang-bang-6-3",
         "muc-6-5-3",
         "muc-7-6-1"
       ]
@@ -389,9 +378,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 96,
-      "pdf_page_end": 98,
+      "pdf_page_end": 96,
       "referenced_by_clauses": [
-        "bang-bang-7-1"
+        "muc-7-1-2"
       ]
     },
     {
@@ -414,10 +403,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 98,
-      "pdf_page_end": 102,
+      "pdf_page_end": 99,
       "referenced_by_clauses": [
-        "bang-bang-7-1",
-        "bang-bang-7-2",
+        "muc-7-1-2",
+        "muc-7-3-2",
         "muc-7-5-2"
       ]
     },
@@ -442,12 +431,11 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 102,
-      "pdf_page_end": 104,
+      "pdf_page_end": 103,
       "referenced_by_clauses": [
-        "bang-bang-7-3",
-        "formula-7_11",
         "muc-7-10-3",
         "muc-7-6-1",
+        "muc-7-6-4",
         "muc-7-6-5",
         "muc-7-6-6"
       ]
@@ -473,10 +461,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 104,
-      "pdf_page_end": 105,
+      "pdf_page_end": 104,
       "referenced_by_clauses": [
-        "bang-bang-7-4",
-        "hinh-7_4"
+        "muc-7-6-2"
       ]
     },
     {
@@ -499,10 +486,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 105,
-      "pdf_page_end": 105,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
-        "bang-bang-7-5-i",
-        "hinh-7_6"
+        "muc-7-6-3"
       ]
     },
     {
@@ -526,12 +512,12 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 105,
-      "pdf_page_end": 114,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
-        "bang-bang-7-5-ii",
-        "formula-c_14",
-        "formula-c_7",
-        "formula-c_9",
+        "muc-7-6-3",
+        "muc-c-3-2-2",
+        "muc-c-3-2-3",
+        "muc-c-3-3-1",
         "muc-c-3-3-2"
       ]
     },
@@ -555,9 +541,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 114,
-      "pdf_page_end": 115,
+      "pdf_page_end": 114,
       "referenced_by_clauses": [
-        "bang-bang-8-1",
         "muc-8-1-3",
         "muc-8-3"
       ]
@@ -581,10 +566,9 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 115,
-      "pdf_page_end": 117,
+      "pdf_page_end": 115,
       "referenced_by_clauses": [
-        "bang-bang-8-1",
-        "bang-bang-8-2"
+        "muc-8-3"
       ]
     },
     {
@@ -603,12 +587,15 @@
       ],
       "csv_path": "tables/csv/bang_9_1.csv",
       "json_path": "tables/json/bang_9_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Các giá trị giới hạn trên được gắn cho q (trong phạm vi của Bảng 9.1) được nêu trong Phụ lục Quốc gia. Các giá trị được khuyến nghị là giới hạn dưới của các phạm vi trong Bảng 9.1.",
+        "CHÚ THÍCH 2: Đối với những nhà được xây với hệ thống khối xây tạo ra độ dẻo lớn cho kết cấu thì có thể sử dụng các giá trị q khác, miễn là hệ thống và các giá trị q kèm theo được kiểm tra bằng thực nghiệm.",
+        "(5) Nếu nhà không đều đặn theo độ cao (xem 4.2.3.3) thì các giá trị q nêu trong Bảng 9.1 phải giảm đi 20% nhưng không cần lấy nhỏ hơn q = 1,5 (xem 4.2.3.1(7) và Bảng 4.1)."
+      ],
       "pdf_page_start": 117,
-      "pdf_page_end": 118,
+      "pdf_page_end": 117,
       "referenced_by_clauses": [
-        "bang-bang-9-1",
         "muc-9-3"
       ]
     },
@@ -620,7 +607,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 9.2 - Các yêu cầu hình học khuyến nghị cho tường",
       "title_source": "caption",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 4,
       "headers": [
         "Loại khối xây",
@@ -630,12 +617,13 @@
       ],
       "csv_path": "tables/csv/bang_9_2.csv",
       "json_path": "tables/json/bang_9_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Các ký hiệu trong bảng: $t_{ef}$ là chiều dày hữu hiệu của tường (xem EN 1996-1-1: 2005); $h_{ef}$ là chiều cao hữu hiệu của tường (xem EN 1996-1-1: 2005); h là chiều cao thông thủy lớn nhất của các lỗ mở liền kề với tường; L là chiều dài tường (6) Các tường chịu cắt không phù hợp với các yêu cầu hình học tối thiểu của (5) của mục này có thể được xem là cấu kiện kháng chấn phụ. Chúng cần phù hợp với các yêu cầu trong 9.5.2(1) và (2)."
+      ],
       "pdf_page_start": 118,
-      "pdf_page_end": 120,
+      "pdf_page_end": 118,
       "referenced_by_clauses": [
-        "bang-bang-9-2",
         "muc-9-3",
         "muc-9-5-1"
       ]
@@ -648,7 +636,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 9.3 - Số tầng trên mặt đất cho phép được khuyến nghị và diện tích tối thiểu của tường chịu cắt đối với “nhà xây đơn giản”",
       "title_source": "caption",
-      "rows_count": 10,
+      "rows_count": 9,
       "columns_count": 6,
       "headers": [
         "Gia tốc ở địa điểm xây dựng $a_{g}$.S — Loại công trình — Khối xây không có cốt thép",
@@ -660,12 +648,13 @@
       ],
       "csv_path": "tables/csv/bang_9_3.csv",
       "json_path": "tables/json/bang_9_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "<sup>1)</sup> N/A nghĩa là \"không chấp nhận\" <sup>2)</sup> không gian mái trên toàn bộ các tầng không được kể đến trong số lượng các tầng."
+      ],
       "pdf_page_start": 120,
-      "pdf_page_end": 128,
+      "pdf_page_end": 121,
       "referenced_by_clauses": [
-        "bang-bang-9-3",
         "muc-9-7-2"
       ]
     },
@@ -689,9 +678,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 128,
-      "pdf_page_end": 137,
+      "pdf_page_end": 128,
       "referenced_by_clauses": [
-        "bang-bang-a-1",
         "muc-a-2"
       ]
     },
@@ -717,7 +705,7 @@
       "pdf_page_start": 137,
       "pdf_page_end": 137,
       "referenced_by_clauses": [
-        "bang-bang-d-1"
+        "phu-luc-d"
       ]
     },
     {
@@ -736,12 +724,14 @@
       ],
       "csv_path": "tables/csv/bang_e_1.csv",
       "json_path": "tables/json/bang_e_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Các địa danh trong ngoặc đơn là các địa danh cũ trước sáp nhập."
+      ],
       "pdf_page_start": 137,
       "pdf_page_end": 138,
       "referenced_by_clauses": [
-        "bang-bang-e-1"
+        "phu-luc-e"
       ]
     }
   ]

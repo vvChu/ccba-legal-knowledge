@@ -10,9 +10,9 @@ Một bệnh viện thuộc tỉnh Nam Định cao 10 m và chiếm một diện
 
 Để xác định rằng liệu có cần đến hệ thống chống sét hay không, tính hệ số rủi ro tổng hợp như sau:
 
-a) \- Số vụ sét đánh trên 1 $km^{2}$ trong 1 năm: Trên cơ sở bản đồ mật độ sét đánh cho ở Hình 2 và hướng dẫn ở 7.2 xác định được giá trị $N_{g}$ là 8,2 lần sét đánh xuống đất trên 1 $km^{2}$ trong một năm.
+a) Số vụ sét đánh trên 1 $km^{2}$ trong 1 năm: Trên cơ sở bản đồ mật độ sét đánh cho ở Hình 2 và hướng dẫn ở 7.2 xác định được giá trị $N_{g}$ là 8,2 lần sét đánh xuống đất trên 1 $km^{2}$ trong một năm.
 
-b) \- Diện tích thu sét: Sử dụng công thức (1) ở 7.2, diện tích thu sét $A_{c}$ ($m^{2}$) được tính như sau:
+b) Diện tích thu sét: Sử dụng công thức (1) ở 7.2, diện tích thu sét $A_{c}$ ($m^{2}$) được tính như sau:
 
 $A_{c}$ = LW + 2LH + 2WH + $H^{2}$
 
@@ -22,7 +22,7 @@ $A_{c}$ = LW + 2LH + 2WH + $H^{2}$
 
 = 2 794 $m^{2}$
 
-c) \- Xác suất sét đánh: Sử dụng công thức (2) trong 7.2 xác suất sét đánh trong một năm, p là:
+c) Xác suất sét đánh: Sử dụng công thức (2) trong 7.2 xác suất sét đánh trong một năm, p là:
 
 P = $A_{c}$ x $N_{g}$ x 10$^{-6}$
 
@@ -30,7 +30,7 @@ P = $A_{c}$ x $N_{g}$ x 10$^{-6}$
 
 = 22,9 x 10$^{-3}$
 
-d) \- Sử dụng các hệ số điều chỉnh: Các hệ số sau lần lượt được áp dụng:
+d) Sử dụng các hệ số điều chỉnh: Các hệ số sau lần lượt được áp dụng:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Hệ số A = 1,7
 

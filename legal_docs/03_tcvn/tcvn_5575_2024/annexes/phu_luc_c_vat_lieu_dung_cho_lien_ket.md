@@ -6,32 +6,20 @@
 <a id="bang-bang-c-1"></a>
 ### Bảng C.1 - Cường độ tiêu chuẩn theo giới hạn bền $f_{wun}$ và cường độ chịu kéo tính toán $f_{wf}$ của kim loại hàn trong liên kết hàn góc
 
+*(Đơn vị tính bằng megapascan (MPa))*
+
 | Loại que hàn<br>(TCVN 3223:2000) | Cường độ tiêu chuẩn theo giới hạn bền, $f_{wun}$ | Cường độ chịu kéo tính toán,<br>$f_{wf}$ |
 | :--- | :---: | :---: |
 | E43 | 430 | 180 |
 | E51 | 510 | 225 |
 
-> CHÚ THÍCH 2: $f_{wf}$ được tính theo công thức nêu trong Bảng 4 (đã được làm tròn): $f_{wf}$ = 0, 55$f_{wun}$/$\gamma_{wun}$, với $\gamma_{wun}$ lấy bằng 1,25 khi $f_{wun}$ ≤ 510 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa.
+> **CHÚ THÍCH 1:** Ký hiệu đầy đủ của que hàn xem trong TCVN 3223:2000.
 >
-> CHÚ THÍCH 3: $f_{wun}$ lấy bằng giới hạn bền kéo nêu trong TCVN 3223:2000.
+> **CHÚ THÍCH 2:** $f_{wf}$ được tính theo công thức nêu trong Bảng 4 (đã được làm tròn): $f_{wf}$ = 0, 55$f_{wun}$/$\gamma_{wun}$, với $\gamma_{wun}$ lấy bằng 1,25 khi $f_{wun}$ ≤ 510 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa.
 >
-> CHÚ THÍCH 4: Tham khảo ISO 2560 hoặc tiêu chuẩn tương đương để có thêm thông tin về các loại que hàn khác.
+> **CHÚ THÍCH 3:** $f_{wun}$ lấy bằng giới hạn bền kéo nêu trong TCVN 3223:2000.
 >
-> CHÚ THÍCH 2: $f_{wf}$ được tính theo công thức nêu trong Bảng 4 (đã được làm tròn): $f_{wf}$ = 0, 55$f_{wun}$/$\gamma_{wun}$, với $\gamma_{wun}$ lấy bằng 1,25 khi $f_{wun}$ ≤ 510 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa.
->
-> CHÚ THÍCH 3: $f_{wun}$ lấy bằng giới hạn bền kéo nêu trong TCVN 3223:2000.
->
-> CHÚ THÍCH 4: Tham khảo ISO 2560 hoặc tiêu chuẩn tương đương để có thêm thông tin về các loại que hàn khác.
->
-> CHÚ THÍCH 2: $f_{wf}$ được tính theo công thức nêu trong Bảng 4 (đã được làm tròn): $f_{wf}$ = 0, 55$f_{wun}$/$\gamma_{wun}$, với $\gamma_{wun}$ lấy bằng 1,25 khi $f_{wun}$ ≤ 510 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa.
->
-> CHÚ THÍCH 3: $f_{wun}$ lấy bằng giới hạn bền kéo nêu trong TCVN 3223:2000.
->
-> CHÚ THÍCH 4: Tham khảo ISO 2560 hoặc tiêu chuẩn tương đương để có thêm thông tin về các loại que hàn khác.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Ký hiệu đầy đủ của que hàn xem trong TCVN 3223:2000.
+> **CHÚ THÍCH 4:** Tham khảo ISO 2560 hoặc tiêu chuẩn tương đương để có thêm thông tin về các loại que hàn khác.
 
 
 <a id="bang-bang-c-2"></a>
@@ -60,6 +48,8 @@
 <a id="bang-bang-c-4"></a>
 ### Bảng C.4 - Các cường độ tiêu chuẩn của thép làm bu lông ($f_{ub}$, $f_{yb}$), cường độ chịu cắt tính toán $f_{vb}$ và chịu kéo tính toán $f_{tb}$ của liên kết một bu lông
 
+*(Đơn vị tính bằng megapascan (MPa))*
+
 | Cấp độ bền của bu lông | Các cường độ tiêu chuẩn — $f_{ub}$ | Các cường độ tiêu chuẩn — $f_{yb}$ | Các cường độ tính toán — $f_{vb}$ | Các cường độ tính toán — $f_{tb}$ |
 | :---: | :---: | :---: | :---: | :---: |
 | 5.6 | 500 | 300 | 210 | 225 |
@@ -68,23 +58,15 @@
 | 10.9 | 1 040 | 940 | 416 | 728 |
 | 12.9 | 1 220 | 1 100 | 427 | 854 |
 
-> CHÚ THÍCH 2: Các công thức tính $f_{vb}$ và $f_{tb}$ nêu trong Bảng 5.
+> **CHÚ THÍCH 1:** Các giá trị $f_{ub}$ và $f_{yb}$ lấy theo TCVN 1916:1995.
 >
-> CHÚ THÍCH 2: Các công thức tính $f_{vb}$ và $f_{tb}$ nêu trong Bảng 5.
->
-> CHÚ THÍCH 2: Các công thức tính $f_{vb}$ và $f_{tb}$ nêu trong Bảng 5.
->
-> CHÚ THÍCH 2: Các công thức tính $f_{vb}$ và $f_{tb}$ nêu trong Bảng 5.
->
-> CHÚ THÍCH 2: Các công thức tính $f_{vb}$ và $f_{tb}$ nêu trong Bảng 5.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Các giá trị $f_{ub}$ và $f_{yb}$ lấy theo TCVN 1916:1995.
+> **CHÚ THÍCH 2:** Các công thức tính $f_{vb}$ và $f_{tb}$ nêu trong Bảng 5.
 
 
 <a id="bang-bang-c-5"></a>
 ### Bảng C.5 - Cường độ chịu ép mặt tính toán $f_{cb}$ của các cấu kiện được liên kết bằng bu lông
+
+*(Đơn vị tính bằng megapascan (MPa))*
 
 | Giới hạn bền kéo của thép làm cấu kiện được liên kết, $f_{u}$ | Giá trị $f_{cb}$ của các cấu kiện được liên kết bằng bu lông cấp chính xác — A | Giá trị $f_{cb}$ của các cấu kiện được liên kết bằng bu lông cấp chính xác — B |
 | :---: | :---: | :---: |
@@ -101,28 +83,6 @@
 | Bước ren p, mm | 2,0 | 2,5 | 2,5 | 2,5 | 3,0 | 3,0 | 3,5 | 4,0 | 4,5 | 5,0 |
 | $A_{b}$, $mm^{2}$<br>$A_{bn}$, $mm^{2}$ | 201<br>157 | 254<br>192 | 314<br>245 | 380<br>303 | 452<br>353 | 572<br>459 | 706<br>561 | 1 017<br>816 | 1 385<br>1 120 | 1 809<br>1 472 |
 
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
+> **CHÚ THÍCH 1:** Diện tích tiết diện bu lông có đường kính lớn hơn 48 mm lấy theo tiêu chuẩn sản phẩm.
 >
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> CHÚ THÍCH 2: Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.
->
-> _CHÚ THÍCH:_
-
-**CHÚ THÍCH 1:** ** Diện tích tiết diện bu lông có đường kính lớn hơn 48 mm lấy theo tiêu chuẩn sản phẩm.
+> **CHÚ THÍCH 2:** Kích thước trong ngoặc đơn chỉ dùng cho kết cấu cột đường dây tải điện trên không và cột thiết bị phân phối điện ngoài trời.

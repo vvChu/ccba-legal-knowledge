@@ -1,15 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_b",
   "table_number": "PLB",
-  "table_title": "Bảng Phụ lục B",
+  "part_id": null,
+  "title": "Bảng Phụ lục B",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
   "headers": [
     "a) Bản kê hai cạnh",
     "c) Bản kê 4 cạnh có $l_{1}$/$l_{2}$ > 2"
   ],
   "rows": [
     {
-      "_row_id": 1,
       "a) Bản kê hai cạnh": "b) Bản kê 3 cạnh",
       "c) Bản kê 4 cạnh có $l_{1}$/$l_{2}$ > 2": "d,e) Bản kê 4 cạnh có $l_{1}$/$l_{2}$ ≤ 2"
     }

@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "1",
-  "table_title": "Bảng 1 - Các hạng buồng ngủ và diện tích",
+  "part_id": null,
+  "title": "Bảng 1 - Các hạng buồng ngủ và diện tích",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 8,
+  "columns_count": 5,
   "headers": [
     "Hạng buồng ngủ của khách sạn",
     "Số phòng trong buồng",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Hạng buồng ngủ của khách sạn": "Đặc biệt",
       "Số phòng trong buồng": "2",
       "Số giường trong buồng": "2",
@@ -20,7 +25,6 @@
       "Diện tích ($m^{2}$) — Khu vệ sinh": "5 - 6"
     },
     {
-      "_row_id": 2,
       "Hạng buồng ngủ của khách sạn": "Đặc biệt",
       "Số phòng trong buồng": "3",
       "Số giường trong buồng": "2",
@@ -28,7 +32,6 @@
       "Diện tích ($m^{2}$) — Khu vệ sinh": "5 - 6"
     },
     {
-      "_row_id": 3,
       "Hạng buồng ngủ của khách sạn": "I",
       "Số phòng trong buồng": "1",
       "Số giường trong buồng": "1",
@@ -36,7 +39,6 @@
       "Diện tích ($m^{2}$) — Khu vệ sinh": "4 - 5"
     },
     {
-      "_row_id": 4,
       "Hạng buồng ngủ của khách sạn": "I",
       "Số phòng trong buồng": "1",
       "Số giường trong buồng": "2",
@@ -44,7 +46,6 @@
       "Diện tích ($m^{2}$) — Khu vệ sinh": "4 - 5"
     },
     {
-      "_row_id": 5,
       "Hạng buồng ngủ của khách sạn": "II",
       "Số phòng trong buồng": "1",
       "Số giường trong buồng": "1",
@@ -52,7 +53,6 @@
       "Diện tích ($m^{2}$) — Khu vệ sinh": "3,5 - 4,5"
     },
     {
-      "_row_id": 6,
       "Hạng buồng ngủ của khách sạn": "II",
       "Số phòng trong buồng": "1",
       "Số giường trong buồng": "2",
@@ -60,7 +60,6 @@
       "Diện tích ($m^{2}$) — Khu vệ sinh": "3,5 - 4,5"
     },
     {
-      "_row_id": 7,
       "Hạng buồng ngủ của khách sạn": "III",
       "Số phòng trong buồng": "1",
       "Số giường trong buồng": "2",
@@ -68,7 +67,6 @@
       "Diện tích ($m^{2}$) — Khu vệ sinh": "3 -4,5"
     },
     {
-      "_row_id": 8,
       "Hạng buồng ngủ của khách sạn": "III",
       "Số phòng trong buồng": "1-2",
       "Số giường trong buồng": "4",

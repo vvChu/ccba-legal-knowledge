@@ -1,10 +1,41 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
   "table_number": "10",
-  "table_title": "Bảng 10 - Mô đun đàn hồi ban đầu của bê tông khi nén và khi kéo, $E_{b}$",
+  "part_id": null,
+  "title": "Bảng 10 - Mô đun đàn hồi ban đầu của bê tông khi nén và khi kéo, $E_{b}$",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": "Đơn vị tính bằng megapascan",
+  "rows_count": 19,
+  "columns_count": 23,
+  "headers": [
+    "Loại bê tông",
+    "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Loại bê tông": "Loại bê tông",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "B1,5",
       "col_3": "B2",
@@ -30,7 +61,6 @@
       "col_23": "B100"
     },
     {
-      "_row_id": 2,
       "Loại bê tông": "Bê tông nặng",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
       "col_3": "9,5",
@@ -56,7 +86,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 3,
       "Loại bê tông": "Bê tông hạt nhỏ nhóm",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "A - đóng rắn tự nhiên",
       "col_3": "-",
@@ -82,7 +111,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 4,
       "Loại bê tông": "Bê tông hạt nhỏ nhóm",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "B - gia công chưng áp",
       "col_3": "-",
@@ -108,7 +136,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 5,
       "Loại bê tông": "Bê tông nhẹ và bê tông rỗng với mác khối lượng thể tích trung bình:",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D800",
       "col_3": "-",
@@ -134,7 +161,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 6,
       "Loại bê tông": "Bê tông nhẹ và bê tông rỗng với mác khối lượng thể tích trung bình:",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1000",
       "col_3": "-",
@@ -160,7 +186,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 7,
       "Loại bê tông": "Bê tông nhẹ và bê tông rỗng với mác khối lượng thể tích trung bình:",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1200",
       "col_3": "-",
@@ -186,7 +211,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 8,
       "Loại bê tông": "Bê tông nhẹ và bê tông rỗng với mác khối lượng thể tích trung bình:",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1400",
       "col_3": "-",
@@ -212,7 +236,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 9,
       "Loại bê tông": "Bê tông nhẹ và bê tông rỗng với mác khối lượng thể tích trung bình:",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1600",
       "col_3": "-",
@@ -238,7 +261,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 10,
       "Loại bê tông": "Bê tông nhẹ và bê tông rỗng với mác khối lượng thể tích trung bình:",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1800",
       "col_3": "-",
@@ -264,7 +286,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 11,
       "Loại bê tông": "Bê tông nhẹ và bê tông rỗng với mác khối lượng thể tích trung bình:",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D2000",
       "col_3": "-",
@@ -290,7 +311,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 12,
       "Loại bê tông": "Bê tông tổ ong chưng áp với mác khối lượng thể tích trung bình",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D500",
       "col_3": "1,4",
@@ -316,7 +336,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 13,
       "Loại bê tông": "Bê tông tổ ong chưng áp với mác khối lượng thể tích trung bình",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D600",
       "col_3": "1,7",
@@ -342,7 +361,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 14,
       "Loại bê tông": "Bê tông tổ ong chưng áp với mác khối lượng thể tích trung bình",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D700",
       "col_3": "1,9",
@@ -368,7 +386,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 15,
       "Loại bê tông": "Bê tông tổ ong chưng áp với mác khối lượng thể tích trung bình",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D800",
       "col_3": "-",
@@ -394,7 +411,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 16,
       "Loại bê tông": "Bê tông tổ ong chưng áp với mác khối lượng thể tích trung bình",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D900",
       "col_3": "-",
@@ -420,7 +436,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 17,
       "Loại bê tông": "Bê tông tổ ong chưng áp với mác khối lượng thể tích trung bình",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1000",
       "col_3": "-",
@@ -446,7 +461,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 18,
       "Loại bê tông": "Bê tông tổ ong chưng áp với mác khối lượng thể tích trung bình",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1100",
       "col_3": "-",
@@ -472,7 +486,6 @@
       "col_23": ""
     },
     {
-      "_row_id": 19,
       "Loại bê tông": "",
       "Giá trị $E_{b}$ x 10$^{-3}$ khi cấp cường độ chịu nén của bê tông bằng": "D1200",
       "col_3": "-",
@@ -497,5 +510,11 @@
       "col_22": "",
       "col_23": ""
     }
+  ],
+  "footnotes": [
+    "CHÚ THÍCH 1: Đối với bê tông hạt nhỏ nhóm A được gia công nhiệt hoặc dưới áp suất khí quyển thì giá trị mô đun đàn hồi ban đầu của bê tông cần được nhân thêm với hệ số 0,89.",
+    "CHÚ THÍCH 2: Đối với bê tông nhẹ, bê tông tổ ong và bê tông rỗng thì ứng với các giá trị trung gian của khối lượng thể tích trung bình giá trị $E_{b}$ được lấy theo nội suy tuyến tính.",
+    "CHÚ THÍCH 3: Đối với bê tông tổ ong không chưng áp thì giá trị $E_{b}$ được lấy như đối với bê tông chưng áp rồi nhân thêm với hệ số 0,8.",
+    "CHÚ THÍCH 4: Đối với bê tông tự ứng suất thì giá trị $E_{b}$ được lấy như đối với bê tông nặng rồi nhân thêm với hệ số α = 0,56 + 0,006B."
   ]
 }

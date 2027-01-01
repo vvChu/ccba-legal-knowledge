@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_08_2021_tt_bxd",
+  "total_annexes": 2,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien",
+      "code": "Phụ lục I",
+      "title": "ĐỊNH MỨC CHI PHÍ LẬP QUY CHẾ QUẢN LÝ KIẾN TRÚC",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_dinh_muc_chi_phi_lap_quy_che_quan_ly_kien.md",
+      "sha256": "14332d93a12498e01a9e50a5c7b55af0ada65a813251fe974d1deecaf2f2f85e",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-4",
+        "dieu-3-khoan-2",
+        "dieu-3-khoan-4",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_huong_dan_lap_du_toan_chi_phi",
+      "code": "Phụ lục II",
+      "title": "HƯỚNG DẪN LẬP DỰ TOÁN CHI PHÍ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_huong_dan_lap_du_toan_chi_phi.md",
+      "sha256": "8dbf13d980829f2908c44584762a28715e8621769eed7a7e0c737546af7412fe",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-5",
+        "dieu-3-khoan-3",
+        "phu-luc-ii"
+      ]
+    }
+  ]
+}

@@ -16,6 +16,7 @@
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `129` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `4` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Kho Biểu Mẫu Nguyên Tử](./templates/) — `2` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -23,7 +24,7 @@
 - `nghi_dinh_193_2026_nd_cp.md` `[L91–L706]`: **Chương II.**
 - `nghi_dinh_193_2026_nd_cp.md` `[L707–L730]`: **Chương III.**
 - `nghi_dinh_193_2026_nd_cp.md` `[L731–L813]`: **Chương IV.**
-- `nghi_dinh_193_2026_nd_cp.md` `[L814–L872]`: **Chương V.**
+- `nghi_dinh_193_2026_nd_cp.md` `[L814–L874]`: **Chương V.**
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 
@@ -34,8 +35,8 @@
 
 ## 4. Biểu Mẫu Hành Chính (`2` mẫu)
 
-- [Mẫu số 01/QTDA](./templates/mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_a_b.md): Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán 
-- [Mẫu số 02/QTDA](./templates/mau_02_qtda_van_ban_de_nghi_quyet_toan_hop_dong.md): Mẫu số 02/QTDA - Văn bản đề nghị quyết toán hợp đồng
+- [Mẫu số 01/QTDA](./templates/phu_luc/mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_giua.md): Mẫu số 01/QTDA - Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà…
+- [Mẫu số 02/QTDA](./templates/phu_luc/mau_02_qtda_ve_viec_bo_sung_hoan_thien_ho_so_tai_lieu.md): Mẫu số 02/QTDA - Mẫu số 02/QTDA - Về việc bổ sung, hoàn thiện hồ sơ, tài liệu quyết toán hợp đồ…
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

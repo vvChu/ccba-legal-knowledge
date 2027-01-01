@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_7336_2021",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_phan_loai_co_so_theo_nhom_nguy_co_chay",
+      "code": "Phụ lục A",
+      "title": "Phụ lục A",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_phan_loai_co_so_theo_nhom_nguy_co_chay.md",
+      "sha256": "0884a0d787e7d9dcd86b328532adfac77ee40114741addbc90937a83a1d8f779",
+      "clauses_count": 1,
+      "pdf_page_start": 18,
+      "pdf_page_end": 19,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_phuong_phap_tinh_toan_thuy_luc_sprinkler",
+      "code": "Phụ lục B",
+      "title": "Phụ lục B",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_phuong_phap_tinh_toan_thuy_luc_sprinkler.md",
+      "sha256": "39af2941262040397d919cfcfac170b5607ffe6625c882e711ec4f69c9bab7ec",
+      "clauses_count": 58,
+      "pdf_page_start": 19,
+      "pdf_page_end": 26,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_phuong_phap_tinh_toan_chua_chay_bang_bot",
+      "code": "Phụ lục C",
+      "title": "Phụ lục C",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_c_phuong_phap_tinh_toan_chua_chay_bang_bot.md",
+      "sha256": "f00487a5e339314ef3287b9573af3eacf201f59373dc635ea02c07df9250e5a7",
+      "clauses_count": 7,
+      "pdf_page_start": 26,
+      "pdf_page_end": 26,
+      "referenced_by_clauses": [
+        "muc-6-3-1-4",
+        "phu-luc-c"
+      ]
+    }
+  ]
+}

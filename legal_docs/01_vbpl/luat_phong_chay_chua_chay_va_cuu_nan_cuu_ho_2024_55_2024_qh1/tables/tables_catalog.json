@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "luat_phong_chay_chua_chay_va_cuu_nan_cuu_ho_2024_55_2024_qh1",
+  "total_tables": 1,
+  "tables": [
+    {
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 01 (Điều 55. Quy định chuyển tiếp)",
+      "title_source": "section_context",
+      "rows_count": 1,
+      "columns_count": 2,
+      "headers": [
+        "Cột 1",
+        "Cột 2"
+      ],
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 37,
+      "pdf_page_end": 37,
+      "referenced_by_clauses": []
+    }
+  ]
+}

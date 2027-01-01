@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_k",
   "table_number": "PLK",
-  "table_title": "Bảng Phụ lục K",
+  "part_id": null,
+  "title": "Bảng Phụ lục K",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
+  "columns_count": 5,
   "headers": [
     "TT",
     "Chỉ tiêu kỹ thuật",
@@ -12,7 +18,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "TT": "1",
       "Chỉ tiêu kỹ thuật": "Sai lệch chiều dày",
       "Mức yêu cầu": "Bảng K.1",
@@ -20,7 +25,6 @@
       "Quy cách mẫu": "3 mẫu thử, kích thước ≥                       (610 x 610) mm"
     },
     {
-      "_row_id": 2,
       "TT": "2",
       "Chỉ tiêu kỹ thuật": "Khuyết tật ngoại quan",
       "Mức yêu cầu": "Bảng K.2",
@@ -28,7 +32,6 @@
       "Quy cách mẫu": "3 mẫu thử, kích thước ≥                       (610 x 610) mm"
     },
     {
-      "_row_id": 3,
       "TT": "3",
       "Chỉ tiêu kỹ thuật": "Độ xuyên quang",
       "Mức yêu cầu": "Bảng K.1",

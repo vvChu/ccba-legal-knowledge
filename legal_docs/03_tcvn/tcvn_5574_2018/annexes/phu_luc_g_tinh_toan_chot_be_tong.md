@@ -19,9 +19,6 @@ trong đó:
 &nbsp;&nbsp;&nbsp;&nbsp;\- $n_{k}$  là số lượng chốt bê tông đưa vào tính toán và lấy không lớn hơn 3.
 
 
-<!-- DIAGRAM: word/media/image281.png -->
-
-
 <a id="hinh-g_1"></a>
 
 <p align="center">
@@ -42,7 +39,7 @@ Khi có lực nén N thì chiều cao chốt bê tông được phép xác đị
 
 
 <a id="formula-g_3"></a>
-$$h_k \ge \frac{Q - 0,7N}{2 R_{bt} L_k n_k} \tag{G.3}$$
+$$h_k \ge \frac{Q - 0,7N}{2 R_{bt} L_k n_k} \qquad (G.3)$$
 <!-- formula_id: "F_TCVN_5574_2018_FORMULA_G_3" -->
 
 và lấy giảm xuống so với chiều cao đã được xác định theo công thức (G.2) nhưng không giảm quá hai lần.

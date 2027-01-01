@@ -16,15 +16,17 @@ trong đó: vế phải lấy không lớn hơn 3,5$R_{bt}bh_{0}$ và không nh�
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $L_{sup}$  là chiều dài diện tích gối tựa của tải trọng dọc theo chiều dài vươn công xôn;
 
-&nbsp;&nbsp;&nbsp;&nbsp;\- là góc nghiêng của dải bê tông chịu nén tính toán so với phương nằm ngang, $\sin^2 \theta = \frac{h_0^2}{h_0^2 + L_1^2} \tag{G.4}
-<!-- formula_id: "F_TCVN_5574_2018_FORMULA_G_4" -->$
+&nbsp;&nbsp;&nbsp;&nbsp;\- $\theta$ là góc nghiêng của dải bê tông chịu nén tính toán so với phương nằm ngang:
+
+$$\sin^2 \theta = \frac{h_0^2}{h_0^2 + L_1^2} \qquad (G.4)$$
+<!-- formula_id: "F_TCVN_5574_2018_FORMULA_G_4" -->
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $\alpha$ là tỉ số mô đun đàn hồi của cốt thép và bê tông, α = $E_{s}$/$ E_{b}$;
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $\mu_{w}= \frac{A_{sw}}{b s_w}$ là hàm lượng của các cốt thép đai nằm theo chiều cao công xôn, với $ s_{w}$ là khoảng cách giữa các cốt thép đai, được đo theo đường vuông góc với chúng.
 
 
-<!-- DIAGRAM: word/media/image286.png -->
+
 
 
 <a id="hinh-h_1"></a>
@@ -52,7 +54,7 @@ Khi dầm chạy dọc theo chiều dài vươn công xôn và tựa khớp lên
 Bố trí cốt thép ngang cho công xôn ngắn phải thỏa mãn các yêu cầu cấu tạo.
 
 
-<!-- DIAGRAM: word/media/image287.png -->
+
 
 
 <a id="hinh-h_2"></a>
@@ -75,7 +77,7 @@ Bố trí cốt thép ngang cho công xôn ngắn phải thỏa mãn các yêu c
 
 
 <a id="formula-h_2"></a>
-$$Q \frac{L_1}{h_0} \le R_s A_s \tag{H.2}$$
+$$Q \frac{L_1}{h_0} \le R_s A_s \qquad (H.2)$$
 <!-- formula_id: "F_TCVN_5574_2018_FORMULA_H_2" -->
 
 trong đó $L_{1}$, $ h_{0}$ - xem Hình H.1.
@@ -86,7 +88,7 @@ Khi xà và cột liên kết cứng với nhau cùng với bê tông đổ bù 
 
 
 <a id="formula-h_3"></a>
-$$Q \frac{L_1}{h_0} - N_s \le R_s A_s \tag{H.3}$$
+$$Q \frac{L_1}{h_0} - N_s \le R_s A_s \qquad (H.3)$$
 <!-- formula_id: "F_TCVN_5574_2018_FORMULA_H_3" -->
 
 trong đó:

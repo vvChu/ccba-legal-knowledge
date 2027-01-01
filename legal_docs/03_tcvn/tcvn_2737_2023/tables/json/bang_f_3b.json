@@ -1,10 +1,24 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_3b",
   "table_number": "F.3b",
-  "table_title": "Bảng F.3b - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 90°",
+  "part_id": null,
+  "title": "Bảng F.3b - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 90°",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 6,
+  "headers": [
+    "Góc dốc α, °",
+    "Vùng",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Góc dốc α, °": "Góc dốc α, °",
       "Vùng": "$F_{up}$",
       "col_3": "$F_{low}$",
@@ -13,7 +27,6 @@
       "col_6": "I"
     },
     {
-      "_row_id": 2,
       "Góc dốc α, °": "5",
       "Vùng": "&nbsp;&nbsp;\\- 2,1",
       "col_3": "&nbsp;&nbsp;\\- 1,8",
@@ -22,7 +35,6 @@
       "col_6": ""
     },
     {
-      "_row_id": 3,
       "Góc dốc α, °": "15",
       "Vùng": "&nbsp;&nbsp;\\- 2,4",
       "col_3": "&nbsp;&nbsp;\\- 1,6",
@@ -31,7 +43,6 @@
       "col_6": "&nbsp;&nbsp;\\- 0,7"
     },
     {
-      "_row_id": 4,
       "Góc dốc α, °": "30",
       "Vùng": "&nbsp;&nbsp;\\- 2,1",
       "col_3": "&nbsp;&nbsp;\\- 1,3",
@@ -40,7 +51,6 @@
       "col_6": "&nbsp;&nbsp;\\- 0,8"
     },
     {
-      "_row_id": 5,
       "Góc dốc α, °": "45",
       "Vùng": "&nbsp;&nbsp;\\- 1,5",
       "col_3": "&nbsp;&nbsp;\\- 1,3",
@@ -49,7 +59,6 @@
       "col_6": "&nbsp;&nbsp;\\- 0,9"
     },
     {
-      "_row_id": 6,
       "Góc dốc α, °": "60",
       "Vùng": "&nbsp;&nbsp;\\- 1,2",
       "col_3": "&nbsp;&nbsp;\\- 1,0",
@@ -58,7 +67,6 @@
       "col_6": ""
     },
     {
-      "_row_id": 7,
       "Góc dốc α, °": "75",
       "Vùng": "&nbsp;&nbsp;\\- 1,2",
       "col_3": "&nbsp;&nbsp;\\- 1,0",
@@ -66,5 +74,6 @@
       "col_5": "",
       "col_6": ""
     }
-  ]
+  ],
+  "footnotes": []
 }

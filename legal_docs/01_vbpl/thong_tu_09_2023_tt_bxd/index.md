@@ -12,16 +12,16 @@
 
 - [Toàn văn Quy phạm](./thong_tu_09_2023_tt_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `148` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `148` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `152` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `152` cặp đối soát.
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Ban hành kèm theo Thông tư này Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an ](./thong_tu_09_2023_tt_bxd.md#dieu-1) `[L46–L49]`
+- [Điều 1. Ban hành kèm theo Thông tư này Sửa đổi 1:2023 QCVN 06:2022/BXD Quy chuẩn kỹ thuật quốc gia về an…](./thong_tu_09_2023_tt_bxd.md#dieu-1) `[L46–L49]`
 - [Điều 2. Thông tư này có hiệu lực kể từ ngày 01/12/2023.](./thong_tu_09_2023_tt_bxd.md#dieu-2) `[L51–L52]`
 - [Điều 3. Quy định chuyển tiếp](./thong_tu_09_2023_tt_bxd.md#dieu-3) `[L54–L55]`
-- [Điều 4. Các Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc](./thong_tu_09_2023_tt_bxd.md#dieu-4) `[L66–L67]`
+- [Điều 4. Các Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc…](./thong_tu_09_2023_tt_bxd.md#dieu-4) `[L66–L67]`
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

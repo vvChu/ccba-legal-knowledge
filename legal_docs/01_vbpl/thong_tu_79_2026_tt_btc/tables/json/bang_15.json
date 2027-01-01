@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_15",
   "table_number": "15",
+  "part_id": null,
   "title": "Bảng 15 (Điều 2: Phân bổ giá trị quyết toán thu, chi năm.... cho các dự án được giao quản lý cụ thể như sau:)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 4,
+  "unit": null,
+  "rows_count": 3,
   "columns_count": 5,
   "headers": [
     "Số TT",
@@ -13,7 +16,7 @@
     "Giá trị phân bổ (đồng)",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "",
       "Tên dự án được giao quản lý": "Tổng cộng",

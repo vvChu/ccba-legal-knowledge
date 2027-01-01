@@ -1,6 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
-  "rows_count": 2,
+  "table_number": "03",
+  "part_id": null,
+  "title": "Bang 03",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 8,
   "headers": [
     "T, năm",
@@ -12,7 +19,7 @@
     "50",
     "100"
   ],
-  "records": [
+  "rows": [
     {
       "T, năm": "Ks,T",
       "5": "0,77",

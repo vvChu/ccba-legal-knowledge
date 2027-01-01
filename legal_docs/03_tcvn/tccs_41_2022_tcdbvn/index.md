@@ -12,13 +12,12 @@
 
 - [Toàn văn Quy phạm](./tccs_41_2022_tcdbvn.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `81` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `81` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `72` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `72` cặp đối soát.
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  I I | | ES 1 1 EE](./tccs_41_2022_tcdbvn.md#muc-1) `[L3136–L3147]` *(tr. 78)*
-- [![Hình D.3](figures/images/hinh_d_3.png)](./tccs_41_2022_tcdbvn.md#hinh-d_3) `[L3150–L3170]`
-- [D.5  Một số lưu ý](./tccs_41_2022_tcdbvn.md#muc-d-5) `[L3173–L3185]`
+- [1  I I | | ES 1 1 EE](./tccs_41_2022_tcdbvn.md#muc-1) `[L3136–L3170]` *(tr. 78)*
+- [D.5  Một số lưu ý](./tccs_41_2022_tcdbvn.md#muc-d-5) `[L3173–L3185]` *(tr. 78)*

@@ -18,20 +18,20 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1 QUY ĐỊNH CHUNG](./qcvn_04_2021_bxd.md#muc-1) `[L21–L21]`
-- [1.1 Phạm vi điều chỉnh](./qcvn_04_2021_bxd.md#muc-1-1) `[L23–L23]` *(tr. 2)*
-- [1.1.1](./qcvn_04_2021_bxd.md#muc-1-1-1) `[L25–L27]`
-- [1.1.2](./qcvn_04_2021_bxd.md#muc-1-1-2) `[L29–L31]`
-- [1.1.3 *(Bổ sung bởi Sửa đổi 01:2026 (TT 31/2026/TT-BXD))](./qcvn_04_2021_bxd.md#muc-1-1-3) `[L33–L35]`
-- [1.2 Đối tượng áp dụng](./qcvn_04_2021_bxd.md#muc-1-2) `[L37–L39]` *(tr. 2)*
-- [1.3 Tài liệu viện dẫn](./qcvn_04_2021_bxd.md#muc-1-3) `[L41–L81]` *(tr. 2)*
-- [1.4 Giải thích từ ngữ](./qcvn_04_2021_bxd.md#muc-1-4) `[L83–L85]` *(tr. 2)*
-- [1.4.1 Nhà chung cư](./qcvn_04_2021_bxd.md#muc-1-4-1) `[L87–L91]`
+- [1 QUY ĐỊNH CHUNG](./qcvn_04_2021_bxd.md#muc-1) `[L21–L21]` *(tr. 3)*
+- [1.1 Phạm vi điều chỉnh](./qcvn_04_2021_bxd.md#muc-1-1) `[L23–L23]` *(tr. 3)*
+- [1.1.1](./qcvn_04_2021_bxd.md#muc-1-1-1) `[L25–L27]` *(tr. 3)*
+- [1.1.2](./qcvn_04_2021_bxd.md#muc-1-1-2) `[L29–L31]` *(tr. 3)*
+- [1.1.3 *(Bổ sung bởi Sửa đổi 01:2026 (TT 31/2026/TT-BXD))](./qcvn_04_2021_bxd.md#muc-1-1-3) `[L33–L35]` *(tr. 3)*
+- [1.2 Đối tượng áp dụng](./qcvn_04_2021_bxd.md#muc-1-2) `[L37–L39]` *(tr. 3)*
+- [1.3 Tài liệu viện dẫn](./qcvn_04_2021_bxd.md#muc-1-3) `[L41–L81]` *(tr. 3)*
+- [1.4 Giải thích từ ngữ](./qcvn_04_2021_bxd.md#muc-1-4) `[L83–L85]` *(tr. 5)*
+- [1.4.1 Nhà chung cư](./qcvn_04_2021_bxd.md#muc-1-4-1) `[L87–L91]` *(tr. 5)*
 - [1.4.2 Cụm nhà chung cư](./qcvn_04_2021_bxd.md#muc-1-4-2) `[L93–L95]` *(tr. 5)*
 - [1.4.3 Nhà chung cư hỗn hợp](./qcvn_04_2021_bxd.md#muc-1-4-3) `[L97–L99]` *(tr. 5)*
 - [1.4.4 Phần căn hộ trong nhà chung cư hỗn hợp](./qcvn_04_2021_bxd.md#muc-1-4-4) `[L101–L103]` *(tr. 5)*
-- [1.4.5 Căn hộ](./qcvn_04_2021_bxd.md#muc-1-4-5) `[L105–L107]`
-- [1.4.6 Căn hộ chung cư](./qcvn_04_2021_bxd.md#muc-1-4-6) `[L109–L111]`
+- [1.4.5 Căn hộ](./qcvn_04_2021_bxd.md#muc-1-4-5) `[L105–L107]` *(tr. 5)*
+- [1.4.6 Căn hộ chung cư](./qcvn_04_2021_bxd.md#muc-1-4-6) `[L109–L111]` *(tr. 6)*
 - [1.4.7 Phần chức năng khác](./qcvn_04_2021_bxd.md#muc-1-4-7) `[L113–L115]` *(tr. 6)*
 - [1.4.8 Căn hộ lưu trú](./qcvn_04_2021_bxd.md#muc-1-4-8) `[L117–L119]` *(tr. 6)*
 - *(… và 145 điều/mục khác trong `clauses.json`)*

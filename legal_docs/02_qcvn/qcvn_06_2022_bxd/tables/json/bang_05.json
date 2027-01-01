@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
+  "table_number": "05",
+  "part_id": null,
   "title": "Bảng 5 - Sự phù hợp giữa cấp nguy hiểm cháy kết cấu của nhà, công trình và khoang cháy với cấp nguy hiểm cháy của cấu kiện xây dựng",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 6,
   "headers": [
     "Cấp nguy hiểm cháy kết cấu của nhà, công trình và khoang cháy",
     "Cấp nguy hiểm cháy của cấu kiện xây dựng - Các bộ phận chịu lực dạng thanh (cột, xà, giàn và tương tự)",

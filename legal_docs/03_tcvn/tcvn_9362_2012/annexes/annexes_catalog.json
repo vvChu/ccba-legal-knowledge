@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9362_2012",
+  "total_annexes": 5,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh",
+      "code": "PHỤ LỤC A",
+      "title": "Quy tắc thiết lập trị tiêu chuẩn và trị tính toán các đặc trưng của đất",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_quy_tac_thiet_lap_tri_tieu_chuan_va_tri_tinh.md",
+      "sha256": "f8874536739e2596ff9392dd8f5134d38e8d38de60c02676599df10932f83439",
+      "clauses_count": 15,
+      "pdf_page_start": 40,
+      "pdf_page_end": 42,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_cac_bang_tri_tieu_chuan_cac_dac_trung_do_ben",
+      "code": "PHỤ LỤC B",
+      "title": "Các bảng trị tiêu chuẩn các đặc trưng độ bền và biến dạng của đất",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_cac_bang_tri_tieu_chuan_cac_dac_trung_do_ben.md",
+      "sha256": "2895dccff829dba1717bf472b6c346057252904059d6d6a967848ec52ef18d6e",
+      "clauses_count": 7,
+      "pdf_page_start": 42,
+      "pdf_page_end": 44,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_tinh_toan_bien_dang_cua_nen",
+      "code": "PHỤ LỤC C",
+      "title": "Tính toán biến dạng của nền",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_tinh_toan_bien_dang_cua_nen.md",
+      "sha256": "9f101e65db1409d5cccee6931f54f9bd7b148901947fb2098dff2603f76a8353",
+      "clauses_count": 33,
+      "pdf_page_start": 44,
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "muc-10-3",
+        "muc-4-6-21",
+        "muc-4-6-27",
+        "muc-4-6-6",
+        "muc-4-6-8",
+        "muc-5-12",
+        "muc-6-4",
+        "phu-luc-c",
+        "phu-luc-e-muc-18"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat",
+      "code": "PHỤ LỤC D",
+      "title": "Áp lực tính toán quy ước trên nền đất",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_ap_luc_tinh_toan_quy_uoc_tren_nen_dat.md",
+      "sha256": "e4c40cb817d3ea776b39cd3d3a8fca5f58c3741756cb38165abc1d510d1c08e0",
+      "clauses_count": 3,
+      "pdf_page_start": 55,
+      "pdf_page_end": 57,
+      "referenced_by_clauses": [
+        "phu-luc-d",
+        "phu-luc-e-muc-19"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_cac_he_so_dung_de_tinh_toan_suc_chiu_tai_cua",
+      "code": "PHỤ LỤC E",
+      "title": "Các hệ số dùng để tính toán sức chịu tải của nền",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_cac_he_so_dung_de_tinh_toan_suc_chiu_tai_cua.md",
+      "sha256": "c6881127640f31fa4da94aad1fc691f91494bbc598f84c2799a795f07d80f2bc",
+      "clauses_count": 19,
+      "pdf_page_start": 57,
+      "pdf_page_end": 59,
+      "referenced_by_clauses": []
+    }
+  ]
+}

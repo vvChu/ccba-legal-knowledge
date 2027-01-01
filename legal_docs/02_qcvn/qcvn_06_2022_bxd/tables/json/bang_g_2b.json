@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_2b",
+  "table_number": "g_2b",
+  "part_id": null,
   "title": "Bảng G.2b - Khoảng cách giới hạn cho phép từ một điểm bất kỳ của gian phòng công cộng không có ghế ngồi cho khán giả đến lối ra thoát nạn gần nhất",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 13,
+  "columns_count": 5,
   "headers": [
     "Gian phòng",
     "Bậc chịu lửa của nhà",

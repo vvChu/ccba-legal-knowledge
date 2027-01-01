@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_g_3",
+  "table_number": "g_3",
+  "part_id": null,
   "title": "Bảng G.3 - Khoảng cách giới hạn cho phép từ chỗ làm việc xa nhất đến lối ra thoát nạn gần nhất của nhà sản xuất",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 23,
+  "columns_count": 7,
   "headers": [
     "Khối tích của gian phòng, 1000 m3",
     "Hạng của gian phòng",

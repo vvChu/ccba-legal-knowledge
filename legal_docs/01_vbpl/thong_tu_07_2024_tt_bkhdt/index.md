@@ -17,10 +17,10 @@
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng](./thong_tu_07_2024_tt_bkhdt.md#dieu-1) `[L32–L33]`
-- [Điều 2. Áp dụng Mẫu và Phụ lục](./thong_tu_07_2024_tt_bkhdt.md#dieu-2) `[L42–L43]`
-- [Điều 3. Cơ quan, tổ chức thực hiện báo cáo tình hình thực hiện hoạt động đấu thầu](./thong_tu_07_2024_tt_bkhdt.md#dieu-3) `[L123–L124]`
-- [Điều 4. Thời gian báo cáo tình hình thực hiện hoạt động đấu thầu](./thong_tu_07_2024_tt_bkhdt.md#dieu-4) `[L139–L140]`
-- [Điều 5. Quy định chuyển tiếp](./thong_tu_07_2024_tt_bkhdt.md#dieu-5) `[L152–L153]`
-- [Điều 6. Hiệu lực thi hành](./thong_tu_07_2024_tt_bkhdt.md#dieu-6) `[L168–L169]`
-- [Điều 7. Trách nhiệm thi hành](./thong_tu_07_2024_tt_bkhdt.md#dieu-7) `[L189–L190]`
+- [Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng](./thong_tu_07_2024_tt_bkhdt.md#dieu-1) `[L31–L32]`
+- [Điều 2. Áp dụng Mẫu và Phụ lục](./thong_tu_07_2024_tt_bkhdt.md#dieu-2) `[L41–L42]`
+- [Điều 3. Cơ quan, tổ chức thực hiện báo cáo tình hình thực hiện hoạt động đấu thầu](./thong_tu_07_2024_tt_bkhdt.md#dieu-3) `[L122–L123]`
+- [Điều 4. Thời gian báo cáo tình hình thực hiện hoạt động đấu thầu](./thong_tu_07_2024_tt_bkhdt.md#dieu-4) `[L138–L139]`
+- [Điều 5. Quy định chuyển tiếp](./thong_tu_07_2024_tt_bkhdt.md#dieu-5) `[L151–L152]`
+- [Điều 6. Hiệu lực thi hành](./thong_tu_07_2024_tt_bkhdt.md#dieu-6) `[L167–L168]`
+- [Điều 7. Trách nhiệm thi hành](./thong_tu_07_2024_tt_bkhdt.md#dieu-7) `[L188–L189]`

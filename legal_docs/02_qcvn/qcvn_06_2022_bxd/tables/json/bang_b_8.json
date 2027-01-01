@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_b_8",
+  "table_number": "b_8",
+  "part_id": null,
   "title": "Bảng B.8 - Phạm vi áp dụng của vật liệu hoàn thiện, trang trí, vật liệu ốp lát và vật liệu phủ sàn trên đường thoát nạn",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 6,
+  "columns_count": 6,
   "headers": [
     "Nhóm nguy hiểm cháy theo công năng của nhà, công trình, khoang cháy",
     "Số tầng và chiều cao của nhà",

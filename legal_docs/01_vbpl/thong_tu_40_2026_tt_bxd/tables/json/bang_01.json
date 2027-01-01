@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 1. TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 20,
+  "unit": null,
+  "rows_count": 19,
   "columns_count": 6,
   "headers": [
     "TT",
@@ -14,7 +17,7 @@
     "Giá trị sau thuế",
     "Ký hiệu"
   ],
-  "records": [
+  "rows": [
     {
       "TT": "[1]",
       "Khoản mục chi phí": "[2]",

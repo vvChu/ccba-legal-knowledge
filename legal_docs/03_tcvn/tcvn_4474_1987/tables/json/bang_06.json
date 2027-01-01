@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
   "table_number": "6",
-  "table_title": "Bảng 6",
+  "part_id": null,
+  "title": "Bảng 6",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 6,
+  "columns_count": 4,
   "headers": [
     "Đường kính ống (mm)",
     "Độ dầy lớn nhất",
@@ -11,15 +17,44 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Đường kính ống (mm)": "50\n75\n100\n125\n150\n200",
-      "Độ dầy lớn nhất": "0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,6 đường kính ống\n0,6 đường kính ống",
-      "Độ dốc — Tiêu chuẩn": "0,035\n0,03\n0,02\n0,015\n0,01\n0,008",
-      "Độ dốc — Nhỏ nhất": "0,025\n0,02\n0,012\n0,01\n0,007\n0,005"
+      "Đường kính ống (mm)": "50",
+      "Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Độ dốc — Tiêu chuẩn": "0,035",
+      "Độ dốc — Nhỏ nhất": "0,025"
+    },
+    {
+      "Đường kính ống (mm)": "75",
+      "Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Độ dốc — Tiêu chuẩn": "0,03",
+      "Độ dốc — Nhỏ nhất": "0,02"
+    },
+    {
+      "Đường kính ống (mm)": "100",
+      "Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Độ dốc — Tiêu chuẩn": "0,02",
+      "Độ dốc — Nhỏ nhất": "0,012"
+    },
+    {
+      "Đường kính ống (mm)": "125",
+      "Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Độ dốc — Tiêu chuẩn": "0,015",
+      "Độ dốc — Nhỏ nhất": "0,01"
+    },
+    {
+      "Đường kính ống (mm)": "150",
+      "Độ dầy lớn nhất": "0,6 đường kính ống",
+      "Độ dốc — Tiêu chuẩn": "0,01",
+      "Độ dốc — Nhỏ nhất": "0,007"
+    },
+    {
+      "Đường kính ống (mm)": "200",
+      "Độ dầy lớn nhất": "0,6 đường kính ống",
+      "Độ dốc — Tiêu chuẩn": "0,008",
+      "Độ dốc — Nhỏ nhất": "0,005"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH 1:** Đường ống có đường kính 50mm thoát nước từ bồn tắm độ dày cho phép là 0,8;",
-    "fn_2": "**CHÚ THÍCH 2:** ống thoát nước từ nhóm chậu rửa mặt đến xi phông chung cho phép với độ dốc 0,01;"
-  }
+  "footnotes": [
+    "CHÚ THÍCH 1: Đường ống có đường kính 50mm thoát nước từ bồn tắm độ dày cho phép là 0,8;",
+    "CHÚ THÍCH 2: ống thoát nước từ nhóm chậu rửa mặt đến xi phông chung cho phép với độ dốc 0,01;"
+  ]
 }

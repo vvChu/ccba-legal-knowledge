@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_16",
+  "table_number": "16",
+  "part_id": null,
   "title": "Bảng 16 - Chiều dài của bãi đỗ xe chữa cháy đối với nhà nhóm F5",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 3,
   "headers": [
     "Quy mô khối tích, m3",
     "Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m - Nhà không được bảo vệ bằng hệ thống sprinkler",

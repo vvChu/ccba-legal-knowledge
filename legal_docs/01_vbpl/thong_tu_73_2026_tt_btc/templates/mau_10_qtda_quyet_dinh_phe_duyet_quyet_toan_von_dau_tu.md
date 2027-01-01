@@ -1,12 +1,14 @@
 ---
-title: Mẫu số 10/QTDA - Mẫu số 10/QTDA — Quyết định phê duyệt quyết toán vốn đầu tư
+title: 'Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số
+  10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu
+  số 10/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 10/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 10/QTDA — Mẫu số 10/QTDA — Quyết định phê duyệt quyết toán vốn đầu tư
+# Mẫu số 10/QTDA — Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 
 ## QUYẾT ĐỊNH PHÊ DUYỆT QUYẾT TOÁN VỐN ĐẦU TƯ
 
 > [!NOTE]

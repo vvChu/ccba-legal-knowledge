@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
   "table_number": "04",
+  "part_id": null,
   "title": "Bảng 04 (Điều 17. Tổ chức thực hiện)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 12,
+  "unit": null,
+  "rows_count": 11,
   "columns_count": 3,
   "headers": [
     "Số TT",
     "Nội dung",
     "Ký hiệu"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "I",
       "Nội dung": "Chi phí quản lý dự án:",

@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_3_5",
+  "table_number": "3.5",
+  "part_id": null,
+  "title": "BẢNG 3.5 — BẢNG TỔNG HỢP GIÁ NHÂN CÔNG XÂY DỰNG TỪNG KHU VỰC CỦA ĐỊA PHƯƠNG",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 7,
+  "columns_count": 5,
+  "headers": [
+    "Thời gian tiến hành khảo sát:",
+    "Thời gian tiến hành khảo sát:",
+    "Từ ngày... đến ngày....",
+    "Mã khu vực:",
+    "I"
+  ],
+  "rows": [
+    {
+      "Thời gian tiến hành khảo sát:": "Khu vực 1 gồm các địa bàn:",
+      "Thời gian tiến hành khảo sát:_2": "Khu vực 1 gồm các địa bàn:",
+      "Từ ngày... đến ngày....": "...",
+      "Mã khu vực:": "Tổng số phiếu khảo sát:",
+      "I": ""
+    },
+    {
+      "Thời gian tiến hành khảo sát:": "STT",
+      "Thời gian tiến hành khảo sát:_2": "Loại công tác xây dựng",
+      "Từ ngày... đến ngày....": "Giá nhân công xây dựng bình quân (đồng/ ngày)",
+      "Mã khu vực:": "Giá nhân công xây dựng bình quân (đ/ngc)",
+      "I": "Giá nhân công xây dựng bình quân (đ/ngc)"
+    },
+    {
+      "Thời gian tiến hành khảo sát:": "STT",
+      "Thời gian tiến hành khảo sát:_2": "Số thứ tự mẫu phiếu khảo sát",
+      "Từ ngày... đến ngày....": "CT.01",
+      "Mã khu vực:": "Giá nhân công xây dựng bình quân (đ/ngc)",
+      "I": "Giá nhân công xây dựng bình quân (đ/ngc)"
+    },
+    {
+      "Thời gian tiến hành khảo sát:": "[1]",
+      "Thời gian tiến hành khảo sát:_2": "[2]",
+      "Từ ngày... đến ngày....": "[3]",
+      "Mã khu vực:": "GXDi = [(3)+(4)+(5)+...]/n",
+      "I": "GXDi = [(3)+(4)+(5)+...]/n"
+    },
+    {
+      "Thời gian tiến hành khảo sát:": "1",
+      "Thời gian tiến hành khảo sát:_2": "Nhóm 1:",
+      "Từ ngày... đến ngày....": "",
+      "Mã khu vực:": "",
+      "I": ""
+    },
+    {
+      "Thời gian tiến hành khảo sát:": "2",
+      "Thời gian tiến hành khảo sát:_2": "Nhóm 2:",
+      "Từ ngày... đến ngày....": "",
+      "Mã khu vực:": "",
+      "I": ""
+    },
+    {
+      "Thời gian tiến hành khảo sát:": "...",
+      "Thời gian tiến hành khảo sát:_2": "...",
+      "Từ ngày... đến ngày....": "",
+      "Mã khu vực:": "",
+      "I": ""
+    }
+  ],
+  "footnotes": []
+}

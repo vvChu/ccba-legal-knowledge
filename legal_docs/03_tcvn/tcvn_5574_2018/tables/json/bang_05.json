@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "5",
-  "table_title": "Bảng 5 - Mác tự ứng suất của bê tông",
+  "part_id": null,
+  "title": "Bảng 5 - Mác tự ứng suất của bê tông",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
+  "headers": [
+    "Bê tông",
+    "Mác tự ứng suất"
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Bê tông": "Bê tông tự ứng suất",
       "Mác tự ứng suất": "$S_{p}$0,6; $ S_{p}$0,8; $ S_{p}$1; $ S_{p}$1,2; $ S_{p}$1,5; $ S_{p}$2; $ S_{p}$3; $ S_{p}$4"
     }
-  ]
+  ],
+  "footnotes": []
 }

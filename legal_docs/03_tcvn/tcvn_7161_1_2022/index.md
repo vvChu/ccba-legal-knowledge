@@ -12,16 +12,15 @@
 
 - [Toàn văn Quy phạm](./tcvn_7161_1_2022.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `591` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `591` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `18` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `522` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `522` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `16` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `9` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
-- [1  PHẠM VI ÁP DỤNG](./tcvn_7161_1_2022.md#muc-1) `[L113–L122]`
-- [Bảng 1 - Danh mục chất khí chữa cháy](./tcvn_7161_1_2022.md#bang-bang-01) `[L125–L147]`
+- [1  PHẠM VI ÁP DỤNG](./tcvn_7161_1_2022.md#muc-1) `[L113–L147]`
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_7161_1_2022.md#muc-2) `[L150–L175]`
 - [3  THUẬT NGỮ, ĐỊNH NGHĨA](./tcvn_7161_1_2022.md#muc-3) `[L178–L399]`
 - [4  ỨNG DỤNG VÀ CÁC HẠN CHẾ](./tcvn_7161_1_2022.md#muc-4) `[L402–L403]`
@@ -35,22 +34,23 @@
 - [5.1  Nguy hiểm đối với con người](./tcvn_7161_1_2022.md#muc-5-1) `[L482–L497]`
 - [5.2  Các phòng ngừa về an toàn](./tcvn_7161_1_2022.md#muc-5-2) `[L500–L501]`
 - [5.2.1  Quy định chung](./tcvn_7161_1_2022.md#muc-5-2-1) `[L504–L509]`
-- [5.2.2  Đối với các khu vực thường có người](./tcvn_7161_1_2022.md#muc-5-2-2) `[L512–L515]`
-- *(… và 386 điều/mục khác trong `clauses.json`)*
+- [5.2.2  Đối với các khu vực thường có người](./tcvn_7161_1_2022.md#muc-5-2-2) `[L512–L581]`
+- [5.2.3  Đối với các khu vực thường không có người](./tcvn_7161_1_2022.md#muc-5-2-3) `[L584–L591]`
+- *(… và 344 điều/mục khác trong `clauses.json`)*
 
-## 3. Bảng Tra Cứu Trọng Tâm (`18` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`16` bảng)
 
 - [`bang_01`](./tables/csv/bang_01.csv): Bảng 1 - Danh mục chất khí chữa cháy
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 2 - Các phòng ngừa tối thiểu về an toàn
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng
+- [`bang_03`](./tables/csv/bang_03.csv): Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số…
+- [`bang_04`](./tables/csv/bang_04.csv): Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng…
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng 5 - Khoảng cách lớn nhất giữa các giá đỡ đường ống
 - [`bang_06`](./tables/csv/bang_06.csv): Bảng 6 - Hệ số hiệu chỉnh
 - [`bang_c_1`](./tables/csv/bang_c_1.csv): Bảng C.1 - Các thử nghiệm được tiến hành
 - [`bang_c_2`](./tables/csv/bang_c_2.csv): Bảng C.2 - Các tính chất của vật liệu polime
 - [`bang_e_1`](./tables/csv/bang_e_1.csv): Bảng E.1 - Các ký hiệu, đại lượng và đơn vị
 - [`bang_e_2`](./tables/csv/bang_e_2.csv): Bảng E.2 - Giá trị thông số độ dày ($I_{t}$) và thông số vị trí ($I_{p}$)
-- *(Xem đầy đủ `18` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
+- *(Xem đầy đủ `16` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

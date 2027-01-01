@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_p07_02",
   "table_number": "2",
-  "table_title": "Bảng 2 - Phân loại cấp chiếu sáng đường hầm",
+  "part_id": "p07",
+  "title": "Bảng 2 - Phân loại cấp chiếu sáng đường hầm",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 7,
   "headers": [
     "Cấp chiếu sáng",
     "Lưu lượng giao thông — Cao — Giao thông hỗn hợp",
@@ -14,7 +20,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Cấp chiếu sáng": "1",
       "Lưu lượng giao thông — Cao — Giao thông hỗn hợp": "",
       "Lưu lượng giao thông — Cao — Giao thông riêng cơ giới": "",
@@ -24,7 +29,6 @@
       "Lưu lượng giao thông — Thấp — Giao thông riêng cơ giới": "x"
     },
     {
-      "_row_id": 2,
       "Cấp chiếu sáng": "2",
       "Lưu lượng giao thông — Cao — Giao thông hỗn hợp": "",
       "Lưu lượng giao thông — Cao — Giao thông riêng cơ giới": "",
@@ -34,7 +38,6 @@
       "Lưu lượng giao thông — Thấp — Giao thông riêng cơ giới": ""
     },
     {
-      "_row_id": 3,
       "Cấp chiếu sáng": "3",
       "Lưu lượng giao thông — Cao — Giao thông hỗn hợp": "",
       "Lưu lượng giao thông — Cao — Giao thông riêng cơ giới": "x",
@@ -44,7 +47,6 @@
       "Lưu lượng giao thông — Thấp — Giao thông riêng cơ giới": ""
     },
     {
-      "_row_id": 4,
       "Cấp chiếu sáng": "4",
       "Lưu lượng giao thông — Cao — Giao thông hỗn hợp": "x",
       "Lưu lượng giao thông — Cao — Giao thông riêng cơ giới": "",
@@ -54,8 +56,7 @@
       "Lưu lượng giao thông — Thấp — Giao thông riêng cơ giới": ""
     }
   ],
-  "footnotes": {
-    "(x)": "**CHÚ THÍCH:** Dấu (x) thể hiện cấp chiếu sáng tương ứng với đặc điểm và lưu lượng giao thông."
-  },
-  "part_id": "p07"
+  "footnotes": [
+    "CHÚ THÍCH: Dấu (x) thể hiện cấp chiếu sáng tương ứng với đặc điểm và lưu lượng giao thông."
+  ]
 }

@@ -1,12 +1,14 @@
 ---
-title: Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA — Báo cáo quyết toán thu, chi năm
+title: 'Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA
+  - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA
+  - Mẫu số 02/QT-QLDA - '
 document_number: 79/2026/TT-BTC
 form_number: Mẫu số 02/QT-QLDA
 type: form_template
 document: 79/2026/TT-BTC
 ---
 
-# Mẫu số 02/QT-QLDA — Mẫu số 02/QT-QLDA — Báo cáo quyết toán thu, chi năm
+# Mẫu số 02/QT-QLDA — Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - Mẫu số 02/QT-QLDA - 
 ## BÁO CÁO QUYẾT TOÁN THU, CHI NĂM
 
 > [!NOTE]

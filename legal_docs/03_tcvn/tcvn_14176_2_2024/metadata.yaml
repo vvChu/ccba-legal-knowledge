@@ -26,7 +26,7 @@ source_assets:
     sha256: a161bb397542f3a29ea1c9233e0dc0dccbd7030ad9eb1fe8bc7e638e6c45ebf7
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_14176_2_2024/tcvn_14176_2_2024.pdf
     status: verified
-    origin: born_digital_vector_pdf
+    origin: docx_vector_rendered
 relations:
   references:
   - ISO 12006-2:2015
@@ -35,6 +35,6 @@ relations:
 okf_spec: v2.5 Universal
 converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-12-28T05:46:58.943969+00:00'
+extracted_at: '2027-01-01T04:12:19.161517+00:00'
 okf_version: '2.5'
-pdf_origin: born_digital_vector_pdf
+pdf_origin: docx_vector_rendered

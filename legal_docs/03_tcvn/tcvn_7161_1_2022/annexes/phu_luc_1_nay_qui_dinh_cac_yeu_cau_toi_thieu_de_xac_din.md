@@ -2,16 +2,13 @@
 <a id="phu-luc-1"></a>
 ## PHỤ LỤC — này qui định các yêu cầu tối thiểu để xác định nồng độ dập tắt ngọn lửa của khí chữa cháy trong không khí đối với các chất lỏng và khí cháy khi sử dụng thiết bị chén nung.
 
-
 <a id="muc-b-2"></a>
 ### B.2  Nguyên lý
 
 Ngọn lửa khuếch tán do sự đốt cháy nhiên liệu trong một chén nung tròn được bố trí ở tâm của một dòng không khí cháy đồng trục (với trục của bình) được dập tắt bằng cách bổ sung khí chữa cháy vào không khí.
 
-
 <a id="muc-b-3"></a>
 ### B.3  Yêu cầu đối với thiết bị
-
 
 <a id="muc-b-3-1"></a>
 ### B.3.1  Yêu cầu chung
@@ -21,22 +18,6 @@ Thiết bị chén nung dùng cho các phép đo này phải được bố trí 
 Kích thước tính bằng milimét
 
 
-<a id="bang-bang-phu-luc-1"></a>
-### Bảng Phụ lục 1
-
-| a) Lò nung và tủ chứa nhiên liệu | b) Chi tiết của chén nung |
-| :--- | :--- |
-
-**CHÚ DẪN**
-
-
-<a id="bang-bang-phu-luc-1-2"></a>
-### Bảng Phụ lục 1 (Phần 2)
-
-| 1  Giắc chỉnh cao độ<br>2  Thiết bị đo lưu lượng<br>3  Không khí<br>4  Chất chữa cháy | 5  Dây làm nóng giữa lớp vách bên trong và lớp vách bên ngoài<br>6  Cặp nhiệt điện<br>7  Đầu cấp nhiệt |
-| :--- | :--- |
-
-
 <a id="hinh-b_1"></a>
 
 <p align="center">
@@ -44,6 +25,10 @@ Kích thước tính bằng milimét
 ![Hình B.1](../figures/images/hinh_b_1.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+- 1  Giắc chỉnh cao độ<br>2  Thiết bị đo lưu lượng<br>3  Không khí<br>4  Chất chữa cháy; 5  Dây làm nóng giữa lớp vách bên trong và lớp vách bên ngoài<br>6  Cặp nhiệt điện<br>7  Đầu cấp nhiệt
 
 <p align="center"><strong>Hình B.1 — Thiết bị chén nung</strong></p>
 
@@ -240,13 +225,9 @@ Phương pháp ưu tiên để xác định nồng độ của khí chữa cháy
 Theo cách khác, nồng độ còn lại của oxy trong hỗn hợp không khí/khí chữa cháy trong ống khói bên dưới chén nung có thể đo được bằng một thiết bị phân tích oxy liên tục. Giá trị nồng độ của oxy chịu ảnh hưởng của nồng độ khí chữa cháy. Nồng độ khí chữa cháy được tính như sau:
 
 
-<!-- FORMULA_IMAGE_PLACEHOLDER: b11bc2b9 -->
-
-
 <a id="formula-b_1"></a>
-$$\dots \qquad (B.1)$$
+$$c_E = 100 \left(1 - \frac{c_O}{c_S}\right) \qquad (B.1)$$
 <!-- formula_id: "F_TCVN_7161_1_2022_FORMULA_B_1" -->
-
 trong đó
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $c_{E}$ là nồng độ khí chữa cháy theo thể tích tính bằng phần trăm;
@@ -283,13 +264,9 @@ trong đó
 &nbsp;&nbsp;&nbsp;&nbsp;\- Nồng độ của khí chữa cháy theo thể tích tính bằng phần trăm, c, được tính theo công thức B.3 như sau:
 
 
-<!-- FORMULA_IMAGE_PLACEHOLDER: b9cc7a4c -->
-
-
 <a id="formula-b_3"></a>
-$$\dots \qquad (B.3)$$
+$$c_E = 100 \frac{q_{ext}}{q_{air} - q_{ext}} \qquad (B.3)$$
 <!-- formula_id: "F_TCVN_7161_1_2022_FORMULA_B_3" -->
-
 trong đó
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $c_{E}$ là nồng độ khí chữa cháy theo thể tích, tính bằng phần trăm (%);
@@ -304,13 +281,13 @@ trong đó
 
 Bản báo cáo kết quả phải phù hợp với ISO/IEC 17025 và trong báo cáo kết quả, tối thiểu phải có các thông tin sau đây:
 
-a) \- Sơ đồ mạch của thiết bị, bao gồm cả các kích thước và mô tả về vật liệu được sử dụng;
+a) Sơ đồ mạch của thiết bị, bao gồm cả các kích thước và mô tả về vật liệu được sử dụng;
 
-b) \- Ngày của báo cáo;
+b) Ngày của báo cáo;
 
-c) \- Nguồn và phân tích khí chữa cháy, nhiên liệu và không khí;
+c) Nguồn và phân tích khí chữa cháy, nhiên liệu và không khí;
 
-d) \- Các điều kiện thử nghiệm phải bao gồm:
+d) Các điều kiện thử nghiệm phải bao gồm:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Áp suất khí quyển;
 
@@ -318,12 +295,12 @@ d) \- Các điều kiện thử nghiệm phải bao gồm:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- Độ ẩm của không khí vào ống khói.
 
-e) \- Đối với mỗi thử nghiệm, nhiệt độ nhiên liệu tại lúc bắt đầu thử, nhiệt độ nhiên liệu tại thời điểm ngọn lửa được dập tắt và nhiệt độ của hỗn hợp không khí/khí chữa cháy lúc dập tắt ngọn lửa;
+e) Đối với mỗi thử nghiệm, nhiệt độ nhiên liệu tại lúc bắt đầu thử, nhiệt độ nhiên liệu tại thời điểm ngọn lửa được dập tắt và nhiệt độ của hỗn hợp không khí/khí chữa cháy lúc dập tắt ngọn lửa;
 
-f) \- Các lưu lượng khí chữa cháy, nhiên liệu khí và không khí lúc ngọn lửa được dập tắt; nếu sử dụng phương pháp B.7.1 thì nồng độ khí chữa cháy hoặc nồng độ oxy thay cho lưu lượng khí chữa cháy;
+f) Các lưu lượng khí chữa cháy, nhiên liệu khí và không khí lúc ngọn lửa được dập tắt; nếu sử dụng phương pháp B.7.1 thì nồng độ khí chữa cháy hoặc nồng độ oxy thay cho lưu lượng khí chữa cháy;
 
-g) \- Phương pháp được sử dụng để xác định nồng độ dập tắt;
+g) Phương pháp được sử dụng để xác định nồng độ dập tắt;
 
-h) \- Nồng độ khí chữa cháy lúc ngọn lửa được dập tắt với mỗi thử nghiệm;
+h) Nồng độ khí chữa cháy lúc ngọn lửa được dập tắt với mỗi thử nghiệm;
 
-i) \- Phân tích về sai số đo.
+i) Phân tích về sai số đo.

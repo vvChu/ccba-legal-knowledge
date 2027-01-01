@@ -13,6 +13,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -32,6 +35,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-2-khoan-8"
       ],
@@ -53,6 +59,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-7"
       ],
@@ -74,6 +83,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-8"
       ],
@@ -95,6 +107,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-10"
       ],
@@ -116,6 +131,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-11"
       ],
@@ -137,6 +155,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-15-khoan-5"
       ],
@@ -158,6 +179,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17"
       ],
@@ -179,6 +203,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-18"
       ],
@@ -200,6 +227,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-20-khoan-5"
       ],
@@ -221,6 +251,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-23-khoan-1"
       ],
@@ -242,6 +275,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-25"
       ],
@@ -263,6 +299,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-26"
       ],
@@ -284,6 +323,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-27"
       ],
@@ -305,6 +347,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-35"
       ],
@@ -326,6 +371,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-37"
       ],
@@ -347,6 +395,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-39-khoan-5"
       ],
@@ -368,6 +419,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-44-khoan-3"
       ],
@@ -389,6 +443,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-45"
       ],
@@ -410,6 +467,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-46-khoan-4"
       ],
@@ -431,6 +491,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -450,6 +513,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -469,6 +535,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -488,6 +557,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -507,6 +579,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -521,11 +596,14 @@
     "jurisdiction": "CQXD",
     "line_start": 128,
     "line_end": 131,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 2,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -545,6 +623,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -564,6 +645,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -583,6 +667,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -602,6 +689,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -621,6 +711,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -640,6 +733,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -659,6 +755,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -678,6 +777,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -697,6 +799,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -716,6 +821,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -735,6 +843,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -754,6 +865,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -773,6 +887,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -792,6 +909,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -811,6 +931,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -830,6 +953,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -849,6 +975,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -868,6 +997,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -887,6 +1019,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -906,6 +1041,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-15-khoan-2"
       ],
@@ -927,6 +1065,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-15-khoan-3"
       ],
@@ -948,6 +1089,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -967,6 +1111,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-9-khoan-1"
       ],
@@ -988,6 +1135,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1007,6 +1157,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-1"
       ],
@@ -1028,6 +1181,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17-khoan-2"
       ],
@@ -1049,6 +1205,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-11-khoan-2",
         "dieu-18-khoan-5"
@@ -1071,6 +1230,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1090,6 +1252,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17-khoan-1",
         "dieu-9-khoan-1"
@@ -1112,6 +1277,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-11-khoan-2",
         "dieu-18-khoan-5"
@@ -1134,6 +1302,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1153,6 +1324,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-1",
         "dieu-17-khoan-1"
@@ -1175,6 +1349,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-1",
         "dieu-16-khoan-2"
@@ -1197,6 +1374,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1216,6 +1396,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1235,6 +1418,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1254,6 +1440,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17-khoan-1"
       ],
@@ -1275,6 +1464,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17-khoan-2"
       ],
@@ -1296,6 +1488,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-1",
         "dieu-16-khoan-2"
@@ -1318,6 +1513,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1337,6 +1535,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1356,6 +1557,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1375,6 +1579,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1394,6 +1601,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1413,6 +1623,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1432,6 +1645,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1451,6 +1667,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-8-khoan-2"
       ],
@@ -1472,6 +1691,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1491,6 +1713,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1510,6 +1735,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-10-khoan-3"
       ],
@@ -1531,6 +1759,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1550,6 +1781,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-1",
         "dieu-19-khoan-1"
@@ -1572,6 +1806,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-8-khoan-1"
       ],
@@ -1593,6 +1830,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-2"
       ],
@@ -1614,6 +1854,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1633,6 +1876,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1652,6 +1898,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1671,6 +1920,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1690,6 +1942,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-11-khoan-2",
         "dieu-8",
@@ -1713,6 +1968,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-2",
         "dieu-20-khoan-5"
@@ -1735,6 +1993,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1754,6 +2015,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1773,6 +2037,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1792,6 +2059,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1811,6 +2081,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-13-khoan-2"
       ],
@@ -1832,6 +2105,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-13-khoan-2"
       ],
@@ -1853,6 +2129,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-13-khoan-2"
       ],
@@ -1874,6 +2153,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1893,6 +2175,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1912,6 +2197,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1931,6 +2219,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1950,6 +2241,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1969,6 +2263,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1988,6 +2285,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-32-khoan-1"
       ],
@@ -2009,6 +2309,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2028,6 +2331,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2047,6 +2353,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2066,6 +2375,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-15-khoan-2"
       ],
@@ -2087,6 +2399,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2106,6 +2421,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2125,6 +2443,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2144,6 +2465,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2163,6 +2487,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-26"
       ],
@@ -2184,6 +2511,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2203,6 +2533,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2222,6 +2555,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-26"
       ],
@@ -2243,6 +2579,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2262,6 +2601,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-26-khoan-3"
       ],
@@ -2283,6 +2625,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-28-khoan-2"
       ],
@@ -2304,6 +2649,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2323,6 +2671,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2342,6 +2693,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2361,6 +2715,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2380,6 +2737,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2399,6 +2759,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2418,6 +2781,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2437,6 +2803,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2456,6 +2825,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2475,6 +2847,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2494,6 +2869,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2513,6 +2891,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2532,6 +2913,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2551,6 +2935,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2570,6 +2957,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2589,6 +2979,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2604,10 +2997,13 @@
     "line_start": 892,
     "line_end": 893,
     "pdf_page_start": 17,
-    "pdf_page_end": 18,
+    "pdf_page_end": 17,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2627,6 +3023,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2646,6 +3045,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2665,6 +3067,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2684,6 +3089,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2703,6 +3111,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-32",
         "dieu-33",
@@ -2726,6 +3137,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2745,6 +3159,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2764,6 +3181,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2783,6 +3203,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-44-khoan-2"
       ],
@@ -2804,6 +3227,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2823,6 +3249,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2842,6 +3271,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2861,6 +3293,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2880,6 +3315,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2899,6 +3337,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2918,6 +3359,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2937,6 +3381,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2956,6 +3403,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2975,6 +3425,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -2994,6 +3447,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3013,6 +3469,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3032,6 +3491,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3051,6 +3513,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3070,6 +3535,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3089,6 +3557,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3108,6 +3579,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-20-khoan-5"
       ],
@@ -3129,6 +3603,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3148,6 +3625,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3167,6 +3647,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-24-khoan-3"
       ],
@@ -3188,6 +3671,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3207,6 +3693,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-24-khoan-3"
       ],
@@ -3228,6 +3717,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3247,6 +3739,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-20-khoan-5"
       ],
@@ -3268,6 +3763,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3287,6 +3785,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3306,6 +3807,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3325,6 +3829,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3344,6 +3851,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3363,6 +3873,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3382,6 +3895,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-2",
         "dieu-45-khoan-1"
@@ -3404,6 +3920,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3423,6 +3942,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3442,6 +3964,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-2"
       ],
@@ -3463,6 +3988,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3482,6 +4010,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3501,6 +4032,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3520,6 +4054,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3539,6 +4076,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3558,6 +4098,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-45-khoan-1"
       ],
@@ -3579,6 +4122,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3598,6 +4144,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3617,6 +4166,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-45-khoan-1"
       ],
@@ -3638,6 +4190,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3657,6 +4212,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3676,6 +4234,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3695,6 +4256,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3714,6 +4278,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-31-khoan-3"
       ],
@@ -3735,6 +4302,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3754,6 +4324,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3773,6 +4346,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3792,6 +4368,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3811,6 +4390,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3830,6 +4412,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3849,6 +4434,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3868,6 +4456,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-33-khoan-3"
       ],
@@ -3889,6 +4480,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3908,6 +4502,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3927,6 +4524,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3946,6 +4546,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3965,6 +4568,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -3984,6 +4590,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4003,6 +4612,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "67/2023/NĐ-CP"
@@ -4024,6 +4636,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4043,6 +4658,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4062,6 +4680,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4081,6 +4702,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "29/2018/NĐ-CP",
@@ -4103,6 +4727,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4122,6 +4749,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4141,6 +4771,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4160,6 +4793,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-38-khoan-4"
       ],
@@ -4181,6 +4817,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4200,6 +4839,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4219,6 +4861,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4238,6 +4883,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "165/2016/NĐ-CP"
@@ -4259,6 +4907,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4278,6 +4929,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4297,6 +4951,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4316,6 +4973,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4335,6 +4995,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4354,6 +5017,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4373,6 +5039,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4392,6 +5061,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4411,6 +5083,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4430,6 +5105,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4449,6 +5127,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4468,6 +5149,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4487,6 +5171,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4506,6 +5193,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4525,6 +5215,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4544,6 +5237,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4563,6 +5259,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4582,6 +5281,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4601,6 +5303,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4620,6 +5325,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4639,6 +5347,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4658,6 +5369,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4677,6 +5391,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4696,6 +5413,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4715,6 +5435,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4734,6 +5457,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4753,6 +5479,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4772,6 +5501,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4791,6 +5523,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4810,6 +5545,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4829,6 +5567,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4848,6 +5589,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4867,6 +5611,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4881,11 +5628,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1554,
     "line_end": 1559,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 31,
+    "pdf_page_end": 31,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4900,11 +5650,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1561,
     "line_end": 1574,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 31,
+    "pdf_page_end": 31,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17",
         "dieu-18"
@@ -4927,6 +5680,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4941,11 +5697,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1583,
     "line_end": 1588,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 32,
+    "pdf_page_end": 32,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4960,11 +5719,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1590,
     "line_end": 1595,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 32,
+    "pdf_page_end": 32,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -4979,11 +5741,14 @@
     "jurisdiction": "CQXD",
     "line_start": 1597,
     "line_end": 1608,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 32,
+    "pdf_page_end": 32,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17",
         "dieu-18"
@@ -5006,6 +5771,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-17",
         "dieu-18"
@@ -5028,6 +5796,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5047,6 +5818,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5066,6 +5840,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5085,6 +5862,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5104,6 +5884,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-27-khoan-1"
       ],
@@ -5125,6 +5908,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5144,6 +5930,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5163,6 +5952,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-1"
       ],
@@ -5184,6 +5976,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5203,6 +5998,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5222,6 +6020,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "161/2024/NĐ-CP",
@@ -5248,6 +6049,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-23-khoan-1",
         "dieu-24-khoan-1",
@@ -5279,6 +6083,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-16-khoan-1"
       ],
@@ -5302,6 +6109,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-19",
         "dieu-23-khoan-2",
@@ -5323,15 +6133,19 @@
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
     "line_start": 1739,
-    "line_end": 1766,
+    "line_end": 1776,
     "pdf_page_start": 35,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-14-khoan-1",
         "dieu-14-khoan-3",
+        "dieu-17",
         "dieu-19",
         "dieu-23-khoan-1",
         "dieu-23-khoan-3",
@@ -5349,19 +6163,27 @@
   {
     "clause_id": "dieu-44-khoan-5",
     "anchor": "dieu-44-khoan-5",
-    "title": "5. Chủ trì, phối hợp với các bộ, ngành có liên quan trong công tác quản lý, thanh tra, kiểm tra và xử lý vi phạm đối với hoạt động vận chuyển hàng hóa nguy hiểm theo thẩm quyền. Thanh tra, kiểm tra và xử lý vi phạm đối với hoạt động huấn luyện an toàn hàng hóa nguy hiểm theo thẩm quyền.”.",
-    "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 44. Sửa đổi, bổ sung, bãi bỏ một số điều của Nghị định số 67/2023/NĐ-CP ngày 06 tháng > 5. Chủ trì, phối hợp với các bộ, ngành có liên quan trong công tác quản lý, thanh tra, kiểm tra và x",
+    "title": "5. Bãi bỏ khoản 1 Điều 17 và Điều 22 Nghị định số 34/2024/NĐ-CP.",
+    "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 44. Sửa đổi, bổ sung, bãi bỏ một số điều của Nghị định số 67/2023/NĐ-CP ngày 06 tháng > 5. Bãi bỏ khoản 1 Điều 17 và Điều 22 Nghị định số 34/2024/NĐ-CP.",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1780,
-    "line_end": 1781,
+    "line_start": 1778,
+    "line_end": 1779,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [
+        "dieu-17-khoan-1",
+        "dieu-22"
+      ],
+      "external_refs": [
+        "34/2024/NĐ-CP"
+      ]
     },
     "cong_bao_number": "Đang cập nhật"
   },
@@ -5372,13 +6194,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 44. Sửa đổi, bổ sung, bãi bỏ một số điều của Nghị định số 67/2023/NĐ-CP ngày 06 tháng > 6. Sửa đổi, bổ sung điểm a khoản 2 Điều 39 Nghị định số 65/2018/NĐ-CP như sau:",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1786,
-    "line_end": 1789,
+    "line_start": 1781,
+    "line_end": 1784,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-26-khoan-1",
         "dieu-39-khoan-2"
@@ -5396,13 +6221,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 45. Hiệu lực thi hành",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1791,
-    "line_end": 1792,
+    "line_start": 1786,
+    "line_end": 1787,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5415,13 +6243,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 45. Hiệu lực thi hành > 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1794,
-    "line_end": 1795,
+    "line_start": 1789,
+    "line_end": 1790,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5434,13 +6265,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 45. Hiệu lực thi hành > 2. Các Nghị định sau đây hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành, trừ trường hợp ",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1797,
-    "line_end": 1806,
+    "line_start": 1792,
+    "line_end": 1801,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-46"
       ],
@@ -5460,13 +6294,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 45. Hiệu lực thi hành > 3. Các văn bản quy phạm pháp luật dẫn chiếu trong Nghị định này khi được sửa đổi, bổ sung, thay thế ",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1808,
-    "line_end": 1809,
+    "line_start": 1803,
+    "line_end": 1804,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5479,13 +6316,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 46. Quy định chuyển tiếp",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1811,
-    "line_end": 1812,
+    "line_start": 1806,
+    "line_end": 1807,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -5498,13 +6338,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 46. Quy định chuyển tiếp > 1. Việc cấp Giấy chứng nhận kiểm định phương tiện phòng cháy và chữa cháy, quản lý, sử dụng tem kiểm",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1814,
-    "line_end": 1815,
+    "line_start": 1809,
+    "line_end": 1810,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-1-khoan-13",
         "dieu-38"
@@ -5523,13 +6366,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 46. Quy định chuyển tiếp > 2. Đối với công trình không thuộc danh mục quy định tại Phụ lục V kèm theo Nghị định số 50/2024/NĐ-C",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1817,
-    "line_end": 1818,
+    "line_start": 1812,
+    "line_end": 1813,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "50/2024/NĐ-CP"
@@ -5544,13 +6390,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 46. Quy định chuyển tiếp > 3. Đối với dự án đầu tư xây dựng công trình, công trình, phương tiện giao thông đã được cơ quan Công",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1820,
-    "line_end": 1821,
+    "line_start": 1815,
+    "line_end": 1816,
     "pdf_page_start": 36,
     "pdf_page_end": 36,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-1-khoan-5",
         "dieu-1-khoan-7",
@@ -5574,13 +6423,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 46. Quy định chuyển tiếp > 4. Đối với cá nhân thuộc đối tượng quy định tại khoản 1 Điều 45 Luật Phòng cháy, chữa cháy và cứu nạ",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1823,
-    "line_end": 1824,
+    "line_start": 1818,
+    "line_end": 1819,
     "pdf_page_start": 36,
     "pdf_page_end": 37,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-45-khoan-1"
       ],
@@ -5598,13 +6450,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 46. Quy định chuyển tiếp > 5. Xử lý đối với cơ sở, phương tiện giao thông cơ giới, hộ gia đình đang bị tạm đình chỉ, đình chỉ h",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1826,
-    "line_end": 1831,
+    "line_start": 1821,
+    "line_end": 1826,
     "pdf_page_start": 37,
     "pdf_page_end": 37,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-1-khoan-10",
         "dieu-1-khoan-9",
@@ -5625,13 +6480,16 @@
     "breadcrumb": "105/2025/NĐ-CP > Chương VIII > Điều 47. Trách nhiệm thi hành",
     "source_file": "nghi_dinh_105_2025_nd_cp.md",
     "jurisdiction": "CQXD",
-    "line_start": 1833,
-    "line_end": 1836,
+    "line_start": 1828,
+    "line_end": 1831,
     "pdf_page_start": 37,
-    "pdf_page_end": 103,
+    "pdf_page_end": 37,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },

@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_45",
+  "table_number": "45",
+  "part_id": null,
+  "title": "Bang 45",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 18,
   "columns_count": 5,
   "headers": [
@@ -9,7 +16,7 @@
     "Độ cao sóng trung bình (m)",
     "Mức độ nguy hại"
   ],
-  "records": [
+  "rows": [
     {
       "Cấp gió (Bô-pho)": "0",
       "Tốc độ gió (m/s)": "0 - 0,2",

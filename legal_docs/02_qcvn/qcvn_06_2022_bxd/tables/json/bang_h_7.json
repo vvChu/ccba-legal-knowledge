@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_h_7",
+  "table_number": "h_7",
+  "part_id": null,
   "title": "Bảng H.7 - Nhà của các cơ sở văn hóa (nhóm F2.1 và F2.2) (thư viện, bảo tàng, triển lãm, câu lạc bộ, nhà hát, phòng hòa nhạc, rạp chiếu phim, rạp xiếc và các nhà có đặc điểm sử dụng tương tự)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 11,
+  "columns_count": 5,
   "headers": [
     "Nhóm nguy hiểm cháy theo công năng của nhà, công trình",
     "Bậc chịu lửa",

@@ -2,18 +2,8 @@
 <a id="phu-luc-a"></a>
 ## PHỤ LỤC A (Tham khảo) — Các hình minh họa
 
-
 <a id="muc-a-1"></a>
 ### A.1  Kệ hàng một dãy (xem 3.11)
-
-
-<!-- DIAGRAM: word/media/image6.png -->
-
-**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
-
-a) \- chiều rộng kệ hàng ≤ 1,8 m;
-
-b) \- chiều rộng lối đi ≥ 1,1 m.
 
 
 <a id="hinh-a_1"></a>
@@ -24,20 +14,17 @@ b) \- chiều rộng lối đi ≥ 1,1 m.
 
 </p>
 
+**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
+
+a) chiều rộng kệ hàng ≤ 1,8 m;
+
+b) chiều rộng lối đi ≥ 1,1 m.
+
 <p align="center"><strong>Hình A.1 — Minh họa phương án bố trí các kệ hàng một dãy</strong></p>
 
 
 <a id="muc-a-2"></a>
 ### A.2  Kệ hàng hai dãy (xem 3.12)
-
-
-<!-- DIAGRAM: word/media/image7.png -->
-
-**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
-
-a) \- chiều rộng kệ hàng ≤ 3,7 m;
-
-b) \- chiều rộng lối đi ≥ 1,1 m.
 
 
 <a id="hinh-a_2"></a>
@@ -48,20 +35,17 @@ b) \- chiều rộng lối đi ≥ 1,1 m.
 
 </p>
 
+**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
+
+a) chiều rộng kệ hàng ≤ 3,7 m;
+
+b) chiều rộng lối đi ≥ 1,1 m.
+
 <p align="center"><strong>Hình A.2 — Minh họa phương án bố trí các kệ hàng hai dãy</strong></p>
 
 
 <a id="muc-a-3"></a>
 ### A.3  Kệ hàng nhiều dãy (xem 3.13)
-
-
-<!-- DIAGRAM: word/media/image8.png -->
-
-**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
-
-a) \- chiều rộng kệ hàng > 3,7 m;
-
-b) \- chiều rộng lối đi < 1,1 m.
 
 
 <a id="hinh-a_3"></a>
@@ -72,18 +56,17 @@ b) \- chiều rộng lối đi < 1,1 m.
 
 </p>
 
+**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
+
+a) chiều rộng kệ hàng > 3,7 m;
+
+b) chiều rộng lối đi < 1,1 m.
+
 <p align="center"><strong>Hình A.3 — Minh họa phương án bố trí các kệ hàng nhiều dãy</strong></p>
 
 
 <a id="muc-a-4"></a>
 ### A.4  Khe khói dọc (xem 3.14)
-
-
-<!-- DIAGRAM: word/media/image9.png -->
-
-**CHÚ DẪN:1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
-
-L chiều rộng khe khói ≥ 150 mm và ≤ 600 mm;
 
 
 <a id="hinh-a_4"></a>
@@ -94,18 +77,15 @@ L chiều rộng khe khói ≥ 150 mm và ≤ 600 mm;
 
 </p>
 
+**CHÚ DẪN:1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
+
+L chiều rộng khe khói ≥ 150 mm và ≤ 600 mm;
+
 <p align="center"><strong>Hình A.4 — Minh họa phương án bố trí khe khói dọc</strong></p>
 
 
 <a id="muc-a-5"></a>
 ### A.5  Khe khói ngang (xem 3.14)
-
-
-<!-- DIAGRAM: word/media/image10.png -->
-
-**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
-
-T chiều rộng khe khói ≥ 150 mm
 
 
 <a id="hinh-a_5"></a>
@@ -116,23 +96,15 @@ T chiều rộng khe khói ≥ 150 mm
 
 </p>
 
+**CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
+
+T chiều rộng khe khói ≥ 150 mm
+
 <p align="center"><strong>Hình A.5 — Minh họa phương án bố trí khe khói ngang</strong></p>
 
 
 <a id="muc-a-6"></a>
 ### A.6  Pallet dạng phẳng (xem 3.15)
-
-
-$$Hình ảnh bạn cung cấp là hình vẽ minh họa các loại pallet gỗ, không chứa công thức toán học. Do đó, không có nội dung để chuyển đổi sang mã LaTeX.$$
-<!-- formula_id: "F_TCVN_14496_2025_RID12" -->
-
-a) \- Minh họa các pallet dạng phẳng bằng gỗ
-
-
-$$Hình ảnh bạn cung cấp là hình vẽ minh họa các loại pallet, không chứa công thức toán học. Do đó, không có nội dung để chuyển đổi sang mã LaTeX.$$
-<!-- formula_id: "F_TCVN_14496_2025_RID13" -->
-
-b) \- Minh họa các pallet dạng phẳng bằng nhựa
 
 
 <a id="hinh-a_6"></a>
@@ -148,17 +120,6 @@ b) \- Minh họa các pallet dạng phẳng bằng nhựa
 
 <a id="muc-a-7"></a>
 ### A.7  Pallet dạng hộp (xem 3.15)
-
-
-$$Hình ảnh bạn cung cấp là các hình vẽ minh họa kỹ thuật về pallet và hệ thống lưu trữ, không chứa bất kỳ công thức toán học nào để chuyển đổi sang LaTeX.$$
-<!-- formula_id: "F_TCVN_14496_2025_RID14" -->
-
-a) \- Pallet dạng hộp gập                                           b) Pallet dạng hộp tháo rời
-
-
-<!-- DIAGRAM: word/media/image14.png -->
-
-c) \- Pallet dạng hộp có nắp đậy
 
 
 <a id="hinh-a_7"></a>
@@ -192,8 +153,12 @@ Thư mục tài liệu tham khảo
 [9] QCVN 06:/BXD: Quy chuẩn kỹ thuật quốc gia về an toàn cháy cho nhà và công trình.
 
 
-$$Hình ảnh bạn cung cấp là một đoạn văn bản tiếng Nga, không chứa công thức toán học. Do đó, không có mã LaTeX để chuyển đổi.$$
-<!-- formula_id: "F_TCVN_14496_2025_RID16" -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image15.png)
+
+</p>
+
 
 (Hệ thống phòng cháy chữa cháy - Hệ thống chữa cháy tự động bằng nước cho nhà kho có chiều cao sắp xếp hàng hóa trên giá đỡ cao trên 5,5 m đến 25 m - Tiêu chuẩn và quy định thiết kế).
 

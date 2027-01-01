@@ -204,11 +204,11 @@ MỤC LỤC
 ## 5  CÁC THÔNG SỐ CỦA KHÔNG KHÍ TRONG PHÒNG VÀ BÊN NGOÀI
 
 
-<a id="muc-5-1"></a>
+<a id="phu-luc-k-muc-5-1"></a>
 ### 5.1  Thông số của không khí trong phòng
 
 
-<a id="muc-5-2"></a>
+<a id="phu-luc-k-muc-5-2"></a>
 ### 5.2  Thông số của không khí bên ngoài
 
 
@@ -216,47 +216,47 @@ MỤC LỤC
 ## 6  THIẾT KẾ HỆ THỐNG THÔNG GIÓ VÀ ĐIỀU HÒA KHÔNG KHÍ
 
 
-<a id="muc-6-1"></a>
+<a id="phu-luc-k-muc-6-1"></a>
 ### 6.1  Chỉ dẫn chung
 
 
-<a id="muc-6-2"></a>
+<a id="phu-luc-k-muc-6-2"></a>
 ### 6.2  Lưu lượng không khí ngoài (gió tươi) theo yêu cầu vệ sinh, lưu lượng không khí thổi vào và không khí tuần hoàn (gió hồi)
 
 
-<a id="muc-6-3"></a>
+<a id="phu-luc-k-muc-6-3"></a>
 ### 6.3  Tổ chức thông gió và trao đổi không khí
 
 
-<a id="muc-6-4"></a>
+<a id="phu-luc-k-muc-6-4"></a>
 ### 6.4  Vị trí đặt cửa lấy không khí ngoài (gió tươi)
 
 
-<a id="muc-6-5"></a>
+<a id="phu-luc-k-muc-6-5"></a>
 ### 6.5  Không khí thải (gió thải)
 
 
-<a id="muc-6-6"></a>
+<a id="phu-luc-k-muc-6-6"></a>
 ### 6.6  Lọc sạch bụi trong không khí
 
 
-<a id="muc-6-7"></a>
+<a id="phu-luc-k-muc-6-7"></a>
 ### 6.7  Rèm không khí (màn gió)
 
 
-<a id="muc-6-8"></a>
+<a id="phu-luc-k-muc-6-8"></a>
 ### 6.8  Thông gió sự cố
 
 
-<a id="muc-6-9"></a>
+<a id="phu-luc-k-muc-6-9"></a>
 ### 6.9  Thiết bị thông gió và điều hoà không khí
 
 
-<a id="muc-6-10"></a>
+<a id="phu-luc-k-muc-6-10"></a>
 ### 6.10  Gian phòng máy thiết bị thông gió và điều hòa không khí
 
 
-<a id="muc-6-11"></a>
+<a id="phu-luc-k-muc-6-11"></a>
 ### 6.11  Đường ống dẫn không khí (đường ống gió)
 
 

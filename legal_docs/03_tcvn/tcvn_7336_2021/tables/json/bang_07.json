@@ -1,6 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
-  "rows_count": 35,
+  "table_number": "07",
+  "part_id": null,
+  "title": "Bang 07",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 34,
   "columns_count": 5,
   "headers": [
     "Loại ống",
@@ -9,7 +16,7 @@
     "Độ dày, mm",
     "Đặc tính thủy lực của đường ống KT, x 10-6 l6/s2"
   ],
-  "records": [
+  "rows": [
     {
       "Loại ống": "Ống thép hàn điện",
       "Đường kính danh định DN": "15",

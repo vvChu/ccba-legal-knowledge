@@ -21,16 +21,16 @@ related_drafts:
   pdf_sha256: 8b7c6cfd45b69d7cf8b0c38cf0c3a1ec6b33e730f19efec532abedf6dc9952f0
   status: draft_under_review
   issued_by: Bộ Xây dựng lấy ý kiến
-extracted_at: '2026-12-28T05:47:26.863814+00:00'
+extracted_at: '2027-01-01T04:17:19.079142+00:00'
 source_assets:
   pdf:
     sha256: a13628d29cdf5b7bc781e3ef96fafbf71bd9f738c4f46612599c8b4278fef126
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_8793_2011/tcvn_8793_2011.pdf
     status: verified
-    origin: born_digital_vector_pdf
+    origin: docx_vector_rendered
   docx:
     sha256: 0be095ac55e8e487f6672e1d7fb914c4593c12d9400dc228e34151eb5a19dcf0
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_8793_2011/tcvn_8793_2011.docx
     status: verified
 okf_version: '2.5'
-pdf_origin: born_digital_vector_pdf
+pdf_origin: docx_vector_rendered

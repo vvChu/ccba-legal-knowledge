@@ -3,9 +3,12 @@
 
 <p align="center">
 
-![Hình 7](figures/images/hinh_7.png)
+![Hình 7](../images/hinh_7.png)
 
 </p>
 
 <p align="center"><strong>Hình 7 — Điểm đo kiểm tra</strong></p>
 
+## Chú dẫn & Chú thích
+
+**CHÚ THÍCH:** Phủ lớp chống gỉ cho tất cả các nút và liên kết

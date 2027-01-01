@@ -1,41 +1,45 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_f_12",
   "table_number": "F.12",
-  "table_title": "Bảng F.12 - Hệ số $c_{x\\infty}$ cho tiết diện $n$ góc và các cấu kiện kết cấu (dạng định hình)",
-  "columns": [
+  "part_id": null,
+  "title": "Bảng F.12 - Hệ số $c_{x∞}$ cho tiết diện n góc và các cấu kiện kết cấu (dạng định hình)",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
+  "columns_count": 4,
+  "headers": [
     "Sơ đồ tiết diện và hướng gió",
-    "θ (°)",
+    "θ,°",
     "n (số cạnh)",
-    "cx∞ khi Re > 4.10^5"
+    "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>"
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều<br>[Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "5",
-      "cx∞ khi Re > 4.10^5": "1,8"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,8"
     },
     {
-      "_row_id": 2,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều<br>[Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "từ 6 đến 8",
-      "cx∞ khi Re > 4.10^5": "1,5"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,5"
     },
     {
-      "_row_id": 3,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều<br>[Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "10",
-      "cx∞ khi Re > 4.10^5": "1,2"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,2"
     },
     {
-      "_row_id": 4,
-      "Sơ đồ tiết diện và hướng gió": "Đa giác đều",
-      "θ (°)": "Bất kỳ",
+      "Sơ đồ tiết diện và hướng gió": "Đa giác đều<br>[Sơ đồ: figures/images/tbl_f_12_803ecdd0e8.png]",
+      "θ,°": "Bất kỳ",
       "n (số cạnh)": "12",
-      "cx∞ khi Re > 4.10^5": "1,0"
+      "c<sub>x∞</sub> khi Re > 4.10<sup>5</sup>": "1,0"
     }
-  ]
+  ],
+  "footnotes": []
 }

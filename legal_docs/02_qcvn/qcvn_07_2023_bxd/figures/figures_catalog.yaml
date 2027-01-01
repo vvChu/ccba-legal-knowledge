@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: qcvn_07_2023_bxd
 standard: QCVN 07 2023 BXD
 total_figures: 2
+total_supporting_media: 0
 figures:
 - figure_id: FIG_1
   slug: '1'
@@ -11,6 +13,13 @@ figures:
   anchor: hinh-1
   image_relpath: figures/images/hinh_1.png
   has_image: true
+  source_media:
+  - word/media/image1.png
+  source_rids:
+  - rId4
+  role: standalone_figure
+  pdf_page_start: 53
+  pdf_page_end: 53
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -19,3 +28,10 @@ figures:
   anchor: hinh-2
   image_relpath: figures/images/hinh_2.png
   has_image: true
+  source_media:
+  - word/media/image2.png
+  source_rids:
+  - rId5
+  role: standalone_figure
+  pdf_page_start: 54
+  pdf_page_end: 54

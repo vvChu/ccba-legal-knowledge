@@ -1,0 +1,27 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_pl_i",
+  "table_number": "pl_i",
+  "part_id": null,
+  "title": "Phụ lục I",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 2,
+  "columns_count": 2,
+  "headers": [
+    "Mẫu số",
+    "Mẫu tên văn bản"
+  ],
+  "rows": [
+    {
+      "Mẫu số": "Mẫu số 01",
+      "Mẫu tên văn bản": "Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng"
+    },
+    {
+      "Mẫu số": "Mẫu số 02",
+      "Mẫu tên văn bản": "Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng"
+    }
+  ],
+  "footnotes": []
+}

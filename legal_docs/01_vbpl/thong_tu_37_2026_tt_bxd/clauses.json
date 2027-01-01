@@ -13,6 +13,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -31,9 +34,12 @@
     "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
-      "templates": [
+      "templates": [],
+      "annexes": [
         "phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -52,9 +58,12 @@
     "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
-      "templates": [
-        "phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_gia_vlxd"
+      "templates": [],
+      "annexes": [
+        "phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_thong"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -73,9 +82,12 @@
     "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
-      "templates": [
+      "templates": [],
+      "annexes": [
         "phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -94,9 +106,12 @@
     "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
-      "templates": [
-        "phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet_bi_thi_cong"
+      "templates": [],
+      "annexes": [
+        "phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -115,9 +130,12 @@
     "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
-      "templates": [
+      "templates": [],
+      "annexes": [
         "phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -136,9 +154,12 @@
     "pdf_page_end": 1,
     "adjacency": {
       "tables": [],
-      "templates": [
-        "phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va_suat_chi_phi"
+      "templates": [],
+      "annexes": [
+        "phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -158,6 +179,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -176,9 +200,12 @@
     "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
-      "templates": [
+      "templates": [],
+      "annexes": [
         "phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -198,6 +225,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -215,10 +245,15 @@
     "pdf_page_start": 2,
     "pdf_page_end": 2,
     "adjacency": {
-      "tables": [],
-      "templates": [
+      "tables": [
+        "bang_3_1"
+      ],
+      "templates": [],
+      "annexes": [
         "phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung"
       ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -238,6 +273,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -253,10 +291,13 @@
     "line_start": 88,
     "line_end": 91,
     "pdf_page_start": 2,
-    "pdf_page_end": 172,
+    "pdf_page_end": 2,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [
         "dieu-1-khoan-6",
         "dieu-3"
@@ -267,6 +308,163 @@
         "13/2021/TT-BXD",
         "60/2025/TT-BXD"
       ]
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-i",
+    "anchor": "phu-luc-i",
+    "title": "Phụ lục I — PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP NHẬT HỆ THỐNG ĐỊNH MỨC",
+    "breadcrumb": "37/2026/TT-BXD > Phụ lục (phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi) > Phụ lục I — PHƯƠNG PHÁP XÁC ĐỊNH ĐỊNH MỨC DỰ TOÁN MỚI, ĐIỀU CHỈNH ĐỊNH MỨC DỰ TOÁN VÀ RÀ SOÁT, CẬP N",
+    "source_file": "annexes/phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 470,
+    "pdf_page_start": 3,
+    "pdf_page_end": 18,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_i_phuong_phap_xac_dinh_dinh_muc_du_toan_moi"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-ii",
+    "anchor": "phu-luc-ii",
+    "title": "Phụ lục II — HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG",
+    "breadcrumb": "37/2026/TT-BXD > Phụ lục (phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_thong) > Phụ lục II — HƯỚNG DẪN KHẢO SÁT, THU THẬP, CÔNG BỐ THÔNG TIN VỀ GIÁ VẬT LIỆU XÂY DỰNG",
+    "source_file": "annexes/phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_thong.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 67,
+    "pdf_page_start": 19,
+    "pdf_page_end": 21,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_ii_huong_dan_khao_sat_thu_thap_cong_bo_thong"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-iii",
+    "anchor": "phu-luc-iii",
+    "title": "Phụ lục III — PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG",
+    "breadcrumb": "37/2026/TT-BXD > Phụ lục (phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung) > Phụ lục III — PHƯƠNG PHÁP XÁC ĐỊNH GIÁ NHÂN CÔNG XÂY DỰNG",
+    "source_file": "annexes/phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 417,
+    "pdf_page_start": 22,
+    "pdf_page_end": 38,
+    "adjacency": {
+      "tables": [
+        "bang_3_1",
+        "bang_3_2",
+        "bang_3_3",
+        "bang_3_4",
+        "bang_3_5",
+        "bang_3_6",
+        "bang_3_7"
+      ],
+      "templates": [],
+      "annexes": [
+        "phu_luc_iii_phuong_phap_xac_dinh_gia_nhan_cong_xay_dung"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-iv",
+    "anchor": "phu-luc-iv",
+    "title": "Phụ lục IV — PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG",
+    "breadcrumb": "37/2026/TT-BXD > Phụ lục (phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet) > Phụ lục IV — PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CA MÁY VÀ THIẾT BỊ THI CÔNG XÂY DỰNG",
+    "source_file": "annexes/phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 1303,
+    "pdf_page_start": 39,
+    "pdf_page_end": 142,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_iv_phuong_phap_xac_dinh_gia_ca_may_va_thiet"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-v",
+    "anchor": "phu-luc-v",
+    "title": "Phụ lục V — PHƯƠNG PHÁP XÁC ĐỊNH CHỈ SỐ GIÁ XÂY DỰNG",
+    "breadcrumb": "37/2026/TT-BXD > Phụ lục (phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung) > Phụ lục V — PHƯƠNG PHÁP XÁC ĐỊNH CHỈ SỐ GIÁ XÂY DỰNG",
+    "source_file": "annexes/phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 494,
+    "pdf_page_start": 143,
+    "pdf_page_end": 159,
+    "adjacency": {
+      "tables": [
+        "bang_5_1",
+        "bang_5_2",
+        "bang_5_3",
+        "bang_5_4"
+      ],
+      "templates": [],
+      "annexes": [
+        "phu_luc_v_phuong_phap_xac_dinh_chi_so_gia_xay_dung"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
+    },
+    "cong_bao_number": "Đang cập nhật"
+  },
+  {
+    "clause_id": "phu-luc-vi",
+    "anchor": "phu-luc-vi",
+    "title": "Phụ lục VI — PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ",
+    "breadcrumb": "37/2026/TT-BXD > Phụ lục (phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va) > Phụ lục VI — PHƯƠNG PHÁP XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ VÀ SUẤT CHI PHÍ",
+    "source_file": "annexes/phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va.md",
+    "jurisdiction": "CQXD",
+    "line_start": 8,
+    "line_end": 511,
+    "pdf_page_start": 160,
+    "pdf_page_end": 172,
+    "adjacency": {
+      "tables": [],
+      "templates": [],
+      "annexes": [
+        "phu_luc_vi_phuong_phap_xac_dinh_suat_von_dau_tu_va"
+      ],
+      "formulas": [],
+      "figures": [],
+      "internal_refs": [],
+      "external_refs": []
     },
     "cong_bao_number": "Đang cập nhật"
   }

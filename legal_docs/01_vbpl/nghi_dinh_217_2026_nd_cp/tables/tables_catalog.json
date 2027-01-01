@@ -5,13 +5,13 @@
   "total_tables": 1,
   "tables": [
     {
-      "table_id": "bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
-      "file_stem": "bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
-      "table_number": "danh_muc_cong_trinh_anh_huong_an_toan_cong_dong",
+      "table_id": "bang_01",
+      "file_stem": "bang_01",
+      "table_number": "01",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bang Danh Muc Cong Trinh Anh Huong An Toan Cong Dong",
-      "title_source": "caption",
+      "title": "Bảng 01 (PHỤ LỤC IV)",
+      "title_source": "section_context",
       "rows_count": 51,
       "columns_count": 4,
       "headers": [
@@ -20,12 +20,12 @@
         "Loại công trình",
         "Cấp công trình"
       ],
-      "csv_path": "tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv",
-      "json_path": "tables/json/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.json",
+      "csv_path": "tables/csv/bang_01.csv",
+      "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 141,
+      "pdf_page_end": 144,
       "referenced_by_clauses": []
     }
   ]

@@ -1,22 +1,27 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_12",
   "table_number": "12",
-  "table_title": "Bảng 12 - Năng lượng xung kích tính toán của một nhát búa đóng $E_{d}$",
+  "part_id": null,
+  "title": "Bảng 12 - Năng lượng xung kích tính toán của một nhát búa đóng $E_{d}$",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
   "headers": [
     "Búa",
-    "Năng lượng toán của một nhát búa $E_{d}$kJ"
+    "Năng lượng toán của một nhát búa $E_{d}$<br>kJ"
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Búa": "1. Búa treo hay búa tác dụng đơn\n2. Búa điezen dạng ống\n3. Búa diêzen dạng cân\n4. Búa điêzen khi đóng vỗ kiểm tra cho quả búa rơi tự do không tiếp liệu.",
-      "Năng lượng toán của một nhát búa $E_{d}$kJ": "GH\n0,9 GH\n0,4 GH\nG (H - h)"
+      "Búa": "1. Búa treo hay búa tác dụng đơn<br>2. Búa điezen dạng ống<br>3. Búa diêzen dạng cân<br>4. Búa điêzen khi đóng vỗ kiểm tra cho quả búa rơi tự do không tiếp liệu.",
+      "Năng lượng toán của một nhát búa $E_{d}$<br>kJ": "GH<br>0,9 GH<br>0,4 GH<br>G (H - h)"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH 1:** G là trọng lượng quả búa.",
-    "fn_2": "**CHÚ THÍCH 2:** h là chiều cao bật lần thứ nhất của quả búa diêzen từ đệm khí xác định theo thước đo, m. Đối với các phép tính gần đúng có thể lấy: h = 0,6 m đối với búa dạng cân;",
-    "fn_3": "**CHÚ THÍCH 3:** h = 0,4 m đối với búa dạng ống."
-  }
+  "footnotes": [
+    "CHÚ THÍCH 1: G là trọng lượng quả búa.",
+    "CHÚ THÍCH 2: h là chiều cao bật lần thứ nhất của quả búa diêzen từ đệm khí xác định theo thước đo, m. Đối với các phép tính gần đúng có thể lấy: h = 0,6 m đối với búa dạng cân;",
+    "CHÚ THÍCH 3: h = 0,4 m đối với búa dạng ống."
+  ]
 }

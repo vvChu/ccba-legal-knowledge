@@ -20,7 +20,7 @@
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [Điều 1. Phạm vi điều chỉnh](./thong_tu_73_2026_tt_btc.md#dieu-1) `[L47–L50]` *(tr. 1)*
-- [Điều 2. Đối tượng áp dụng](./thong_tu_73_2026_tt_btc.md#dieu-2) `[L52–L55]` *(tr. 1)*
+- [Điều 2. Đối tượng áp dụng](./thong_tu_73_2026_tt_btc.md#dieu-2) `[L52–L55]` *(tr. 2)*
 - [Điều 3. Hệ thống mẫu biểu](./thong_tu_73_2026_tt_btc.md#dieu-3) `[L57–L60]` *(tr. 2)*
 - [Điều 4. Sử dụng mẫu biểu](./thong_tu_73_2026_tt_btc.md#dieu-4) `[L98–L99]` *(tr. 2)*
 - [Điều 5. Hiệu lực thi hành](./thong_tu_73_2026_tt_btc.md#dieu-5) `[L125–L126]` *(tr. 3)*
@@ -41,16 +41,16 @@
 
 ## 4. Biểu Mẫu Hành Chính (`12` mẫu)
 
-- [Mẫu số 01/QTDA](./templates/mau_01_qtda_bao_cao_tong_hop_quyet_toan_von_dau_tu_du_an.md): Mẫu số 01/QTDA — Báo cáo tổng hợp quyết toán vốn đầu tư dự án
-- [Mẫu số 02/QTDA](./templates/mau_02_qtda_danh_muc_van_ban.md): Mẫu số 02/QTDA — Danh mục văn bản
-- [Mẫu số 03/QTDA](./templates/mau_03_qtda_bang_doi_chieu_so_lieu.md): Mẫu số 03/QTDA — Bảng đối chiếu số liệu
-- [Mẫu số 04/QTDA](./templates/mau_04_qtda_chi_tiet_chi_phi_dau_tu_de_nghi_quyet_toan.md): Mẫu số 04/QTDA — Chi tiết chi phí đầu tư đề nghị quyết toán
-- [Mẫu số 05/QTDA](./templates/mau_05_qtda_chi_tiet_gia_tri_tai_san_hinh_thanh.md): Mẫu số 05/QTDA — Chi tiết giá trị tài sản hình thành
-- [Mẫu số 06/QTDA](./templates/mau_06_qtda_chi_tiet_gia_tri_vat_tu_vat_lieu_thiet_bi_ton_dong.md): Mẫu số 06/QTDA — Chi tiết giá trị vật tư, vật liệu, thiết bị tồn đọng
-- [Mẫu số 07/QTDA](./templates/mau_07_qtda_tinh_hinh_cong_no_cua_du_an.md): Mẫu số 07/QTDA — Tình hình công nợ của dự án
-- [Mẫu số 08/QTDA](./templates/mau_08_qtda_bao_cao_quyet_toan_du_an_chuan_bi_dau_tu.md): Mẫu số 08/QTDA — Báo cáo quyết toán vốn đầu tư dự án (chuẩn bị đầu tư / quy hoạch / dừng thực h
-- [Mẫu số 09/QTDA](./templates/mau_09_qtda_bao_cao_ket_qua_phe_duyet_tong_quyet_toan_du_an_quan_trong_quoc_gia.md): Mẫu số 09/QTDA — Báo cáo kết quả phê duyệt tổng quyết toán vốn đầu tư dự án quan trọng quốc gia
-- [Mẫu số 10/QTDA](./templates/mau_10_qtda_quyet_dinh_phe_duyet_quyet_toan_von_dau_tu.md): Mẫu số 10/QTDA — Quyết định phê duyệt quyết toán vốn đầu tư
+- [Mẫu số 01/QTDA](./templates/mau_01_qtda_bao_cao_tong_hop_quyet_toan_von_dau_tu_du_an.md): Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/…
+- [Mẫu số 02/QTDA](./templates/mau_02_qtda_danh_muc_van_ban.md): Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/…
+- [Mẫu số 03/QTDA](./templates/mau_03_qtda_bang_doi_chieu_so_lieu.md): Mẫu số 03/QTDA - Mẫu số 03/QTDA - Mẫu số 03/QTDA - Mẫu số 03/QTDA - Mẫu số 03/QTDA - Mẫu số 03/…
+- [Mẫu số 04/QTDA](./templates/mau_04_qtda_chi_tiet_chi_phi_dau_tu_de_nghi_quyet_toan.md): Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/…
+- [Mẫu số 05/QTDA](./templates/mau_05_qtda_chi_tiet_gia_tri_tai_san_hinh_thanh.md): Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/QTDA - Mẫu số 05/…
+- [Mẫu số 06/QTDA](./templates/mau_06_qtda_chi_tiet_gia_tri_vat_tu_vat_lieu_thiet_bi_ton_dong.md): Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/QTDA - Mẫu số 06/…
+- [Mẫu số 07/QTDA](./templates/mau_07_qtda_tinh_hinh_cong_no_cua_du_an.md): Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/…
+- [Mẫu số 08/QTDA](./templates/mau_08_qtda_bao_cao_quyet_toan_du_an_chuan_bi_dau_tu.md): Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/QTDA - Mẫu số 08/…
+- [Mẫu số 09/QTDA](./templates/mau_09_qtda_bao_cao_ket_qua_phe_duyet_tong_quyet_toan_du_an_quan_trong_quoc_gia.md): Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/QTDA - Mẫu số 09/…
+- [Mẫu số 10/QTDA](./templates/mau_10_qtda_quyet_dinh_phe_duyet_quyet_toan_von_dau_tu.md): Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/QTDA - Mẫu số 10/…
 - *(Xem đầy đủ `12` biểu mẫu tại [templates_catalog.json](./templates/templates_catalog.json))*
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop

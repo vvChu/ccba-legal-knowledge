@@ -1,13 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
+  "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02",
-  "rows_count": 5,
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 4,
   "columns_count": 2,
   "headers": [
     "STT",
     "Tên mẫu"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "Mẫu số 01",
       "Tên mẫu": "Tờ khai duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp"

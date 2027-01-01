@@ -57,14 +57,12 @@ $$p_{oz} = \alpha \times (p - p_{\text{đ}}) = \alpha \times p_o \qquad (\text{C
 
 3) Áp lực tiêu chuẩn ở độ sâu z theo phương thẳng đứng qua điểm góc của móng chữ nhật tính theo công thức:
 
-
-$$p_{oz}^g = \frac{\alpha_1}{4} \times p_o \qquad (\text{C.2})$$
+$$p_{oz}^g = \frac{\alpha_1}{4} \times p_o \qquad (C.2)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID123" -->
 
 trong đó:
 
-$_{1}$ là hệ số xác định theo Bảng C.1 nhưng thay giá trị m bằng $m_{1}$ = $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$.
-
+$_{1}$ là hệ số xác định theo Bảng C.1 nhưng thay giá trị m bằng $m_{1}$ = $\frac{z}{b}$.
 
 <a id="bang-bang-c-1"></a>
 ### Bảng C.1 - Hệ số
@@ -103,26 +101,13 @@ $_{1}$ là hệ số xác định theo Bảng C.1 nhưng thay giá trị m bằn
 
 > **CHÚ THÍCH:** Đối với những giá trị trung gian của m và n, đại lượng số  được xác định bằng cách nội suy.
 
-
 <a id="muc-c-1-3"></a>
 ### C.1.3  Sự phân bố theo độ sâu áp lực pháp tuyến tại điểm C nào đó trong hoặc ngoài phạm vi của móng có áp lực thêm ở đáy móng $p_{0}$ sẽ tìm được bằng cách dùng phương pháp điểm góc.
 
-Trong phương pháp này áp lực $\frac{q_{sw,1} Z_1}{R_s A_{s,1}}$ theo phương thẳng đứng qua điểm C xác định bằng tổng đại số áp lực tại các điểm góc của bốn móng ảo (Hình C.2) chịu áp lực phân bố đều, theo công thức:
-
+Trong phương pháp này áp lực $p_{oz}^{c}$ theo phương thẳng đứng qua điểm C xác định bằng tổng đại số áp lực tại các điểm góc của bốn móng ảo (Hình C.2) chịu áp lực phân bố đều, theo công thức:
 
 $$p_{oz}^c = \sum_{1}^{4} p_{oz}^g \qquad (\text{C.3})$$
 <!-- formula_id: "F_TCVN_9362_2012_RID128" -->
-
-
-<!-- DIAGRAM: word/media/image88.png -->
-
-**CHÚ DẪN:**
-
-a) \- Sơ đồ bố trí tương hỗ giữa móng tính toán 1 và móng ảnh hưởng 2
-
-b) \- Sơ đồ bố trí “các móng áo” với chỉ dẫn các dấu dương “+” và ẩm để tính toán theo công thức (C.4):
-
-1 - Móng tính toán; 2 - Móng ảnh hưởng; 3 - Điểm mà tại đó cần xác định độ lún
 
 
 <a id="hinh-c_2"></a>
@@ -132,6 +117,14 @@ b) \- Sơ đồ bố trí “các móng áo” với chỉ dẫn các dấu dư�
 ![Hình C.2](../figures/images/hinh_c_2.png)
 
 </p>
+
+**CHÚ DẪN:**
+
+a) Sơ đồ bố trí tương hỗ giữa móng tính toán 1 và móng ảnh hưởng 2
+
+b) Sơ đồ bố trí “các móng áo” với chỉ dẫn các dấu dương “+” và ẩm để tính toán theo công thức (C.4):
+
+1 - Móng tính toán; 2 - Móng ảnh hưởng; 3 - Điểm mà tại đó cần xác định độ lún
 
 <p align="center"><strong>Hình C.2 — Sơ đồ bố trí “móng ảo” để tính ảnh hưởng đến độ lún theo phương pháp điểm góc</strong></p>
 
@@ -160,7 +153,7 @@ Nếu giới hạn dưới của tầng chịu nén đã tìm được kết th�
 ### C.1.6  Độ lún nền móng theo phương pháp cộng lớp xác định (có hoặc không kể đến ảnh hưởng của các móng lân cận) theo công thức:
 
 
-$$S = \beta \times \sum_{1}^{n} \frac{p_i \times h_i}{E_i} \qquad (\text{C.5})$$
+$$S = \beta \times \sum_{1}^{n} \frac{p_i \times h_i}{E_i} \qquad (C.5)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID131" -->
 
 trong đó:
@@ -289,19 +282,19 @@ trong đó $H_{o}$ và t đối với nền đất sét nên lấy lần lượt
 <a id="muc-c-2-1"></a>
 ### C.2.1  Độ nghiêng của móng (khi tác dụng tải trọng lệch tâm) theo sơ đồ tính toán nền ở dạng bán không gian đàn hồi biến dạng tuyến tính (xem 4.6.8a)) xác định như sau:
 
-a) \- Móng chữ nhật theo phương cạnh lớn của móng 1 (dọc theo trục dọc) theo công thức:
+a) Móng chữ nhật theo phương cạnh lớn của móng 1 (dọc theo trục dọc) theo công thức:
 
 
 $$i_e = \frac{1 - \mu^2}{E} \times k_l \times \frac{P \times e_l}{(l / 2)^3} \qquad (\text{C}.8)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID135" -->
 
-b) \- Móng chữ nhật theo phương cạnh bé của nó (dọc theo trục ngang) theo công thức:
+b) Móng chữ nhật theo phương cạnh bé của nó (dọc theo trục ngang) theo công thức:
 
 
 $$i_b = \frac{1 - \mu^2}{E} \times k_b \times \frac{P \times e_b}{(b / 2)^3} \qquad (\text{C}.9)$$
 <!-- formula_id: "F_TCVN_9362_2012_RID136" -->
 
-c) \- Móng tròn có đường kính r, theo công thức:
+c) Móng tròn có đường kính r, theo công thức:
 
 
 $$i_r = \frac{1 - \mu^2}{E} \times \frac{3 \times P \times e}{4 \times r^3} \tag{C.10}$$
@@ -436,11 +429,11 @@ $$L_s = (h + h_{bd} - h_n) \times m_\beta \times \operatorname{tg}\beta \tag{C.1
 <a id="muc-c-3-4"></a>
 ### C.3.4  Giá trị cực đại của độ lún ướt $S^{max}_{sd}$ do trọng lượng bản thân của đất gây ra khi thấm ướt mạnh phía trên với diện tích có bề rộng không nhỏ hơn chiều dày lún ướt hoặc có bề rộng không nhỏ hơn chiều dày lún ướt hoặc khi dâng mực nước ngầm, xác định theo công thức (C.12), trong đó tổng (C.12) gồm có:
 
-a) \- Độ lún ướt chỉ trong phạm vi vùng lún ướt của đất do trọng lượng bản thân, khi không có tải trọng ngoài cũng như khi móng hẹp mà ở đó vùng biến dạng do tải trọng móng gây ra không liên hợp với vùng lún ướt của đất do trọng lượng bản thân gây ra;
+a) Độ lún ướt chỉ trong phạm vi vùng lún ướt của đất do trọng lượng bản thân, khi không có tải trọng ngoài cũng như khi móng hẹp mà ở đó vùng biến dạng do tải trọng móng gây ra không liên hợp với vùng lún ướt của đất do trọng lượng bản thân gây ra;
 
-b) \- Độ lún ướt chỉ trong phạm vi nào đó của vùng lún ướt do trọng lượng bản thân đất mà tại đấy độ ẩm bị nâng cao do mực nước ngầm dâng lên hoặc tăng dần độ ẩm;
+b) Độ lún ướt chỉ trong phạm vi nào đó của vùng lún ướt do trọng lượng bản thân đất mà tại đấy độ ẩm bị nâng cao do mực nước ngầm dâng lên hoặc tăng dần độ ẩm;
 
-c) \- Độ lún ướt trong phạm vi từ đáy vùng biến dạng (do tải trọng móng) đến mái của lớp đất không lún ướt khi móng rộng và trong một phần vùng biến dạng do tải trọng móng gây ra với vùng biến dạng lún ướt do trọng lượng bản thân của đất gây ra.
+c) Độ lún ướt trong phạm vi từ đáy vùng biến dạng (do tải trọng móng) đến mái của lớp đất không lún ướt khi móng rộng và trong một phần vùng biến dạng do tải trọng móng gây ra với vùng biến dạng lún ướt do trọng lượng bản thân của đất gây ra.
 
 Chiều dày của vùng lún ướt do trọng Iượng bản thân của đất được tính từ độ sâu mà ở đó ứng suất thẳng đứng do trọng Iượng bản thân của đất bằng áp lực lún ướt ban đầu đến giới hạn dưới của lớp lún ướt.
 
@@ -470,7 +463,11 @@ $$S_{s.d}^{B} = S_{sd}^{\max} \times \sqrt{\frac{B}{H} \times \left(2 - \frac{B}
 ### C.3.6  Trị số lún ướt của đất $S_{s,d}^{max,B}$ do trọng lượng bản thân đất gây ra tại các điểm khác nhau của diện tích thấm ướt và của diện tích gần đó xác định theo công thức:
 
 
-<!-- DIAGRAM: word/media/image107.png -->
+<p align="center">
+
+![Sơ đồ kỹ thuật](../figures/images/diagram_image107.png)
+
+</p>
 
 trong đó:
 
@@ -532,7 +529,7 @@ trong đó:
 <a id="muc-c-4-2"></a>
 ### C.4.2  Độ trương nở tương đối của đất $_{tr.n}$ xác định như sau:
 
-a) \- Khi thấm ẩm, theo công thức:
+a) Khi thấm ẩm, theo công thức:
 
 
 $$\delta_{tr.n} = \frac{h'-h}{h} \qquad (\text{C}.23)$$
@@ -544,7 +541,7 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- h’ là chiều cao mẫu đất đó sau khi thấm ướt và được nén trong cùng điều kiện trên.
 
-b) \- Khi phủ bề mặt và thay đổi trạng thái thủy nhiệt, theo công thức:
+b) Khi phủ bề mặt và thay đổi trạng thái thủy nhiệt, theo công thức:
 
 
 $$\delta_{tr.n} = \frac{k \times (W_k - W_o)}{1 + e_o} \qquad (\text{C.24})$$
@@ -599,9 +596,9 @@ $$p_{tz} = m_n \times \gamma' \times (Z + h) \qquad (\text{C}.26)$$
 <a id="muc-c-4-4"></a>
 ### C.4.4  Biên dưới của vùng trương nở $H_{tn}$ (Hình C.5) được chọn:
 
-a) \- Khi thấm nước đến độ sâu ở đó áp lực tổng bằng áp lực trương nở của đất $P_{tn}$.
+a) Khi thấm nước đến độ sâu ở đó áp lực tổng bằng áp lực trương nở của đất $P_{tn}$.
 
-b) \- Khi che bề mặt và thay đổi trạng thái thủy nhiệt đến độ sâu xác định bằng thí nghiệm đối với từng vùng khí hậu. Khi không có số liệu thí nghiệm, độ sâu này lấy bằng 5 m.
+b) Khi che bề mặt và thay đổi trạng thái thủy nhiệt đến độ sâu xác định bằng thí nghiệm đối với từng vùng khí hậu. Khi không có số liệu thí nghiệm, độ sâu này lấy bằng 5 m.
 
 
 <a id="bang-bang-c-6"></a>

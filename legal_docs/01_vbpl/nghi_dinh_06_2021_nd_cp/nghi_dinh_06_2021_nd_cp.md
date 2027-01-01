@@ -1937,3 +1937,22 @@ e) Đối với các tỉnh, thành phố trực thuộc trung ương có Sở G
 
 <a id="dieu-54-khoan-3"></a>
 **3.** Bộ Xây dựng chủ trì, phối hợp với các bộ, ngành liên nhiệm hướng dẫn và tổ chức thực hiện Nghị định này./.
+
+---
+
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
+
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
+
+- 📊 **[Phụ lục I: PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG](./annexes/phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung.md)**
+- 📄 **[Phụ lục II - Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)](./templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh.md)**
+- 📄 **[Phụ lục II - Mẫu số 01: Biểu mẫu số 01](./templates/phu_luc_ii/mau_01_bieu_mau_so_01.md)**
+- 📄 **[Phụ lục II - Mẫu số 02: Biểu mẫu số 02](./templates/phu_luc_ii/mau_02_bieu_mau_so_02.md)**
+- 📊 **[Phụ lục III: KẾ HOẠCH TỔNG HỢP VỀ AN TOÀN](./annexes/phu_luc_iii_ke_hoach_tong_hop_ve_an_toan.md)**
+- 📄 **[Phụ lục IV: BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH](./templates/phu_luc_iv_bao_cao_cong_tac_giam_sat_thi_cong_xay.md)**
+- 📄 **[Phụ lục V: (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)](./templates/phu_luc_v_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md)**
+- 📄 **[Phụ lục VI: HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_vi_ho_so_de_nghi_kiem_tra_cong_tac_nghiem_thu.md)**
+- 📄 **[Phụ lục VII: (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)](./templates/phu_luc_vii_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md)**
+- 📊 **[Phụ lục VIII: DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP](./annexes/phu_luc_viii_danh_muc_cong_trinh_quy_mo_lon_ky_thuat.md)**
+- 📊 **[Phụ lục IX: DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, VẬN HÀNH VÀ BẢO TRÌ CÔNG TRÌNH](./annexes/phu_luc_ix_danh_muc_ho_so_phuc_vu_quan_ly_van_hanh_va.md)**

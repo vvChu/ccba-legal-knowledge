@@ -1,4 +1,14 @@
-# Biểu mẫu: BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)
+---
+template_id: phu_luc_01_bang_theo_doi_tien_do
+code: phu_luc_01_bang_theo_doi_tien_do
+title: BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo
+  Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)
+document: 23/2024/NĐ-CP
+appendix: Phụ lục
+type: form_template
+---
+
+# Phụ lục — BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)
 
 *(Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 tháng 02 năm 2024 của Chính phủ)*
 ---

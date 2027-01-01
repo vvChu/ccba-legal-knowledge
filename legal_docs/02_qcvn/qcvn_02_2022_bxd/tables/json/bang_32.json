@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_32",
+  "table_number": "32",
+  "part_id": null,
+  "title": "Bang 32",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1051,
   "columns_count": 11,
   "headers": [
@@ -15,7 +22,7 @@
     "19h",
     "Giờ mặt trời mọc / Giờ mặt trời lặn"
   ],
-  "records": [
+  "rows": [
     {
       "Tháng": "Tháng",
       "Khuếch tán / tổng cộng": "Khuếch tán / tổng cộng",

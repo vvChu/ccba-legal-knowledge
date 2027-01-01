@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: qcvn_10_2025_bca
 standard: QCVN 10:2025/BCA
 total_figures: 2
+total_supporting_media: 0
 figures:
 - figure_id: FIG_QCVN10_H_1
   tag: H.1
@@ -14,6 +16,9 @@ figures:
   card_file: figures/cards/hinh_h_1.md
   type: diagram
   source_clause: H.1.5.4
+  role: standalone_figure
+  pdf_page_start: 47
+  pdf_page_end: 47
 - figure_id: FIG_QCVN10_H_2
   tag: H.2
   slug: hinh_h_2
@@ -25,3 +30,6 @@ figures:
   card_file: figures/cards/hinh_h_2.md
   type: diagram
   source_clause: H.1.5.9
+  role: standalone_figure
+  pdf_page_start: 47
+  pdf_page_end: 47

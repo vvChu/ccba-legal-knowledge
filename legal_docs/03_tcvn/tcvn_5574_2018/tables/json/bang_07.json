@@ -1,10 +1,42 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
   "table_number": "7",
-  "table_title": "Bảng 7 - Các cường độ tính toán của bê tông, $R_{b}$ và $ R_{bt}$, đối với các trạng thái giới hạn thứ nhất",
+  "part_id": null,
+  "title": "Bảng 7 - Các cường độ tính toán của bê tông, $R_{b}$ và $ R_{bt}$, đối với các trạng thái giới hạn thứ nhất",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": "Đơn vị tính bằng megapascan",
+  "rows_count": 7,
+  "columns_count": 24,
+  "headers": [
+    "Cường độ",
+    "Bê tông",
+    "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
       "Cường độ": "Cường độ",
       "Bê tông": "Bê tông",
       "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng": "B1,5",
@@ -31,7 +63,6 @@
       "col_24": "B100"
     },
     {
-      "_row_id": 2,
       "Cường độ": "Chịu nén dọc trục (cường độ lăng trụ) $R_{b}$",
       "Bê tông": "Bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất",
       "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -58,7 +89,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 3,
       "Cường độ": "Chịu nén dọc trục (cường độ lăng trụ) $R_{b}$",
       "Bê tông": "Bê tông nhẹ",
       "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -85,7 +115,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 4,
       "Cường độ": "Chịu nén dọc trục (cường độ lăng trụ) $R_{b}$",
       "Bê tông": "Bê tông tổ ong",
       "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng": "0,95",
@@ -112,7 +141,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 5,
       "Cường độ": "Chịu kéo dọc trục $R_{bt}$",
       "Bê tông": "Bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất",
       "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -139,7 +167,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 6,
       "Cường độ": "Chịu kéo dọc trục $R_{bt}$",
       "Bê tông": "Bê tông nhẹ",
       "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng": "-",
@@ -166,7 +193,6 @@
       "col_24": ""
     },
     {
-      "_row_id": 7,
       "Cường độ": "Chịu kéo dọc trục $R_{bt}$",
       "Bê tông": "Bê tông tổ ong",
       "Các giá trị $R_{b}$ và $ R_{bt}$ khi cấp cường độ chịu nén của bê tông bằng": "0,09",
@@ -192,5 +218,12 @@
       "col_23": "",
       "col_24": ""
     }
+  ],
+  "footnotes": [
+    "CHÚ THÍCH 1: Các giá trị cường độ của bê tông tổ ong ghi trong bảng này áp dụng cho bê tông tổ ong có độ ẩm trung bình 10 %.",
+    "CHÚ THÍCH 2: Đối với bê tông hạt nhỏ dùng cát có mô đun độ lớn bằng 2,0 và nhỏ hơn, cũng như đối với bê tông nhẹ dùng cốt liệu nhỏ rỗng thì giá trị cường độ tính toán $R_{bt}$ cần được nhân thêm với hệ số 0,8.",
+    "CHÚ THÍCH 3: Đối với bê tông rỗng cũng như đối với bê tông keramzit-perlit dùng cát perlit phún xuất thì giá trị cường độ tính toán $R_{bt}$ lấy như đối với bê tông nhẹ rồi nhân thêm với hệ số 0,7.",
+    "CHÚ THÍCH 4: Đối với bê tông tự ứng suất thì giá trị $R_{bt}$ trong bảng cần được nhân thêm với hệ số 1,2.",
+    "CHÚ THÍCH 5: Đối với bê tông nặng có cấp cường độ chịu nén từ B70 đến B100 thì giá trị cường độ chịu nén dọc trục tính toán $R_{b}$ và chịu kéo dọc trục tính toán $ R_{bt}$ đã được nhân thêm với hệ số giảm bổ sung $\\gamma_{b,br}$ để kể đến sự tăng độ giòn của bê tông cường độ cao do biến dạng từ biến giảm và lấy bằng $\\gamma_{bb,br}$ = (360 - B)/300, trong đó B là cấp cường độ chịu nén của bê tông."
   ]
 }

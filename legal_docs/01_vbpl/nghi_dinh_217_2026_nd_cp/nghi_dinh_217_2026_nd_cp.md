@@ -2465,30 +2465,29 @@ b) Riêng đối với dự án đầu tư xây dựng thuộc địa bàn thàn
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I - Mẫu 01: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md)**
-- 📄 **[Phụ lục I - Mẫu 02: NHÀ THẦU THẨM TRA](./templates/phu_luc_i/mau_02_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
-- 📄 **[Phụ lục I - Mẫu 03: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_03_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
-- 📄 **[Phụ lục I - Mẫu 04: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_04_v_v_tham_dinh_bao_cao_kinh_te_ky_thuat_ten.md)**
-- 📄 **[Phụ lục I - Mẫu 05: CƠ QUAN CHUẨN BỊ DỰ ÁN](./templates/phu_luc_i/mau_05_v_v_tham_dinh_bao_cao_nghien_cuu_kha_thi.md)**
-- 📄 **[Phụ lục I - Mẫu 06: CƠ QUAN/ĐƠN VỊ ĐƯỢC NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ GIAO THẨM ĐỊNH](./templates/phu_luc_i/mau_06_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
-- 📄 **[Phụ lục I - Mẫu 07: CƠ QUAN/ĐƠN VỊ ĐƯỢC NGƯỜI QUYẾT ĐỊNH ĐẦU TƯ GIAO THẨM ĐỊNH](./templates/phu_luc_i/mau_07_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
-- 📄 **[Phụ lục I - Mẫu 08: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_i/mau_08_v_v_thong_bao_ket_qua_tham_dinh_bao_cao.md)**
-- 📄 **[Phụ lục I - Mẫu 09: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_09_quyet_dinh_phe_duyet_du_an_du_an_thanh.md)**
-- 📄 **[Phụ lục I - Mẫu 10: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_10_quyet_dinh_phe_duyet_du_an_hang_muc_cong.md)**
-- 📄 **[Phụ lục I - Mẫu 11: NHÀ THẦU THẨM TRA](./templates/phu_luc_i/mau_11_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
-- 📄 **[Phụ lục I - Mẫu 12: CƠ QUAN/ĐƠN VỊ](./templates/phu_luc_i/mau_12_v_v_thong_bao_ket_qua_tham_dinh_thiet_ke.md)**
-- 📄 **[Phụ lục I - Mẫu 13: CƠ QUAN/TỔ CHỨC](./templates/phu_luc_i/mau_13_quyet_dinh_phe_duyet_thiet_ke_xay_dung.md)**
-- 📄 **[Phụ lục I - Mẫu 14: MẪU DẤU THẨM ĐỊNH, THẨM TRA, PHÊ DUYỆT THIẾT KẾ XÂY DỰNG](./templates/phu_luc_i/mau_14_mau_dau_tham_dinh_tham_tra_phe_duyet_thiet.md)**
-- 📄 **[Phụ lục I - Mẫu 15: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_15_phieu_thong_bao_bo_sung_hoan_thien_ho_so.md)**
-- 📄 **[Phụ lục I - Mẫu 16: CƠ QUAN CHUYÊN MÔN](./templates/phu_luc_i/mau_16_phieu_thong_bao_tam_dung_tham_dinh.md)**
-- 📄 **[Phụ lục I - Mẫu 17: CƠ QUAN QUYẾT ĐỊNH](./templates/phu_luc_i/mau_17_quyet_dinh_ban_hanh_lenh_xay_dung_cong.md)**
-- 📄 **[Phụ lục II - Mẫu 01: ĐƠN ĐỀ NGHỊ CẤP GIẤY PHÉP XÂY DỰNG MỚI](./templates/phu_luc_ii/mau_01_don_de_nghi_cap_giay_phep_xay_dung_moi.md)**
-- 📄 **[Phụ lục II - Mẫu 02: ĐƠN ĐỀ NGHỊ ĐIỀU CHỈNH/GIA HẠN/](./templates/phu_luc_ii/mau_02_don_de_nghi_dieu_chinh_gia_han.md)**
-- 📄 **[Phụ lục II - Mẫu 03: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_03_giay_phep_xay_dung_moi_giay_phep_xay_dung.md)**
-- 📄 **[Phụ lục II - Mẫu 04: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_04_giay_phep_sua_chua_cai_tao_di_doi_giay.md)**
-- 📄 **[Phụ lục II - Mẫu 05: CƠ QUAN CẤP GIẤY PHÉP](./templates/phu_luc_ii/mau_05_giay_phep_xay_dung_co_thoi_han.md)**
-- 📄 **[Phụ lục II - Mẫu 06: MẪU DẤU CỦA CƠ QUAN THỰC HIỆN CẤP GIẤY PHÉP XÂY DỰNG](./templates/phu_luc_ii/mau_06_mau_dau_cua_co_quan_thuc_hien_cap_giay.md)**
-- 📄 **[Phụ lục III: PHÂN LOẠI DỰ ÁN ĐẦU TƯ XÂY DỰNG THEO CÔNG NĂNG PHỤC VỤ VÀ TÍNH CHẤT CHUYÊN NGÀNH CỦA CÔNG TRÌNH](./annexes/phu_luc_iii_phan_loai_du_an_theo_cong_nang.md)**
-- 📊 **[bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong](./tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv)**
+- 📄 **[Phụ lục I - Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ ÁN ĐƯỢC PHÊ DUYỆT](./templates/phu_luc_i/quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban.md)**
+- 📄 **[Phụ lục I - Mẫu số 01: Tờ trình thẩm định Báo cáo nghiên cứu khả thi](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md)**
+- 📄 **[Phụ lục I - Mẫu số 02: Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên cứu khả thi](./templates/phu_luc_i/mau_02_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu số 03: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng](./templates/phu_luc_i/mau_03_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
+- 📄 **[Phụ lục I - Mẫu số 04: Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật](./templates/phu_luc_i/mau_04_van_ban_de_nghi_tham_dinh_bao_cao_kinh_te.md)**
+- 📄 **[Phụ lục I - Mẫu số 05: Văn bản đề nghị thẩm định Báo cáo nghiên cứu khả thi](./templates/phu_luc_i/mau_05_van_ban_de_nghi_tham_dinh_bao_cao_nghien.md)**
+- 📄 **[Phụ lục I - Mẫu số 06: Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)](./templates/phu_luc_i/mau_06_thong_bao_ket_qua_tham_dinh_bao_cao_kinh.md)**
+- 📄 **[Phụ lục I - Mẫu số 07: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)](./templates/phu_luc_i/mau_07_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
+- 📄 **[Phụ lục I - Mẫu số 08: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định đồng thời là cơ quan chuyên môn về xây dựn](./templates/phu_luc_i/mau_08_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md)**
+- 📄 **[Phụ lục I - Mẫu số 11: Báo cáo kết quả thẩm tra thiết kế xây dựng triển khai sau khi dự án được phê duyệt](./templates/phu_luc_i/mau_11_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu số 12: Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi dự án được phê duyệt](./templates/phu_luc_i/mau_12_thong_bao_ket_qua_tham_dinh_thiet_ke_xay.md)**
+- 📄 **[Phụ lục I - Mẫu số 13: Quyết định phê duyệt thiết kế xây dựng triển khai sau khi dự án được phê duyệt](./templates/phu_luc_i/mau_13_quyet_dinh_phe_duyet_thiet_ke_xay_dung.md)**
+- 📄 **[Phụ lục I - Mẫu số 14: Mẫu dấu thẩm định, thẩm tra, phê duyệt thiết kế xây dựng](./templates/phu_luc_i/mau_14_mau_dau_tham_dinh_tham_tra_phe_duyet_thiet.md)**
+- 📄 **[Phụ lục I - Mẫu số 15: Phiếu thông báo bổ sung, hoàn thiện hồ sơ](./templates/phu_luc_i/mau_15_phieu_thong_bao_bo_sung_hoan_thien_ho_so.md)**
+- 📄 **[Phụ lục I - Mẫu số 16: Phiếu thông báo tạm dừng thẩm định](./templates/phu_luc_i/mau_16_phieu_thong_bao_tam_dung_tham_dinh.md)**
+- 📄 **[Phụ lục I - Mẫu số 17: Quyết định ban hành Lệnh xây dựng công trình khẩn cấp](./templates/phu_luc_i/mau_17_quyet_dinh_ban_hanh_lenh_xay_dung_cong.md)**
+- 📄 **[Phụ lục II - Mẫu số 01: Đơn đề nghị cấp giấy phép xây dựng mới (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, tranh hoành tráng/Nhà ở](./templates/phu_luc_ii/mau_01_don_de_nghi_cap_giay_phep_xay_dung_moi_su.md)**
+- 📄 **[Phụ lục II - Mẫu số 02: Đơn đề nghị điều chỉnh/gia hạn/cấp lại giấy phép xây dựng (Sử dụng cho: Công trình/Công trình nhà ở riêng lẻ)](./templates/phu_luc_ii/mau_02_don_de_nghi_dieu_chinh_gia_han_cap_lai.md)**
+- 📄 **[Phụ lục II - Mẫu số 03: Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, t](./templates/phu_luc_ii/mau_03_giay_phep_xay_dung_moi_giay_phep_xay_dung.md)**
+- 📄 **[Phụ lục II - Mẫu số 04: Giấy phép sửa chữa, cải tạo, di dời công trình](./templates/phu_luc_ii/mau_04_giay_phep_sua_chua_cai_tao_di_doi_cong_trinh.md)**
+- 📄 **[Phụ lục II - Mẫu số 05: Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, công trình nhà ở riêng lẻ)](./templates/phu_luc_ii/mau_05_giay_phep_xay_dung_co_thoi_han_su_dung_cho.md)**
+- 📄 **[Phụ lục II - Mẫu số 06: Mẫu dấu của cơ quan thực hiện cấp giấy phép xây dựng](./templates/phu_luc_ii/mau_06_mau_dau_cua_co_quan_thuc_hien_cap_giay.md)**
+- 📊 **[Phụ lục III: PHÂN LOẠI DỰ ÁN ĐẦU TƯ XÂY DỰNG THEO CÔNG NĂNG PHỤC VỤ VÀ TÍNH CHẤT CHUYÊN NGÀNH CỦA CÔNG TRÌNH](./annexes/phu_luc_iii_phan_loai_du_an_dau_tu_xay_dung_theo_cong.md)**
+- 📊 **[Phụ lục IV: DANH MỤC CÔNG TRÌNH ẢNH HƯỞNG LỚN ĐẾN AN TOÀN, LỢI ÍCH CỘNG ĐỒNG](./annexes/phu_luc_iv_danh_muc_cong_trinh_anh_huong_lon_den_an.md)**

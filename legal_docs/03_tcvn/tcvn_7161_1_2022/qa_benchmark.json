@@ -7,13 +7,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng 1 - Danh mục chất khí chữa cháy của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 1 - Danh mục chất khí chữa cháy (tcvn_7161_1_2022.md#bang-bang-01).",
-    "anchor": "bang-bang-01",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 2  TÀI LIỆU VIỆN DẪN của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 2  TÀI LIỆU VIỆN DẪN (tcvn_7161_1_2022.md#muc-2).",
     "anchor": "muc-2",
@@ -81,61 +74,33 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5  AN TOÀN (tcvn_7161_1_2022.md#muc-5).",
     "anchor": "muc-5",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.1  Nguy hiểm đối với con người của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.1  Nguy hiểm đối với con người (tcvn_7161_1_2022.md#muc-5-1).",
     "anchor": "muc-5-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.2  Các phòng ngừa về an toàn của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2  Các phòng ngừa về an toàn (tcvn_7161_1_2022.md#muc-5-2).",
     "anchor": "muc-5-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.2.1  Quy định chung của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.1  Quy định chung (tcvn_7161_1_2022.md#muc-5-2-1).",
     "anchor": "muc-5-2-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.2.2  Đối với các khu vực thường có người của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.2  Đối với các khu vực thường có người (tcvn_7161_1_2022.md#muc-5-2-2).",
     "anchor": "muc-5-2-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
-  },
-  {
-    "question": "Quy định tại Bảng 2 - Các phòng ngừa tối thiểu về an toàn của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 2 - Các phòng ngừa tối thiểu về an toàn (tcvn_7161_1_2022.md#bang-bang-02).",
-    "anchor": "bang-bang-02",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$P_{ATM} = 101,325(1-0,0000225577 \\times h) ^{5,25588} \\qquad (1)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$P_{ATM} = 101,325(1-0,0000225577 \\times h) ^{5,25588} \\qquad (1)$$ (tcvn_7161_1_2022.md#formula-1).",
-    "anchor": "formula-1",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$C_{MAX} = 476,2 x (0,21 P_{ATM} – P_{O2, LOW-LIMIT} )/ P_{ATM} \\qquad (2)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$C_{MAX} = 476,2 x (0,21 P_{ATM} – P_{O2, LOW-LIMIT} )/ P_{ATM} \\qquad (2)$$ (tcvn_7161_1_2022.md#formula-2).",
-    "anchor": "formula-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số của độ cao của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 3 - Nồng độ phần trăm tối đa của khí trơ chữa cháy ở giới hạn NOAEL và LOAEL là một hàm số của độ cao (tcvn_7161_1_2022.md#bang-bang-03).",
-    "anchor": "bang-bang-03",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -144,33 +109,26 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.3  Đối với các khu vực thường không có người (tcvn_7161_1_2022.md#muc-5-2-3).",
     "anchor": "muc-5-2-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.2.4  Đối với các khu vực không thể có người của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.2.4  Đối với các khu vực không thể có người (tcvn_7161_1_2022.md#muc-5-2-4).",
     "anchor": "muc-5-2-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.3  Các khu vực có người của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.3  Các khu vực có người (tcvn_7161_1_2022.md#muc-5-3).",
     "anchor": "muc-5-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.4  Nguy hiểm về điện của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.4  Nguy hiểm về điện (tcvn_7161_1_2022.md#muc-5-4).",
     "anchor": "muc-5-4",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
-  },
-  {
-    "question": "Quy định tại Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng thông thường của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 4 - Khoảng cách an toàn để có thể vận hành, kiểm tra, làm sạch, sửa chữa, sơn và bảo dưỡng thông thường (tcvn_7161_1_2022.md#bang-bang-04).",
-    "anchor": "bang-bang-04",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -179,285 +137,278 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.5  Nối đất (tcvn_7161_1_2022.md#muc-5-5).",
     "anchor": "muc-5-5",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 5.6  Sự phóng điện do tĩnh điện của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 5.6  Sự phóng điện do tĩnh điện (tcvn_7161_1_2022.md#muc-5-6).",
     "anchor": "muc-5-6",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6  THIẾT KẾ HỆ THỐNG của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6  THIẾT KẾ HỆ THỐNG (tcvn_7161_1_2022.md#muc-6).",
     "anchor": "muc-6",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.1  Quy định chung của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.1  Quy định chung (tcvn_7161_1_2022.md#muc-6-1).",
     "anchor": "muc-6-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2  Cung cấp khí chữa cháy của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2  Cung cấp khí chữa cháy (tcvn_7161_1_2022.md#muc-6-2).",
     "anchor": "muc-6-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.1  Số lượng của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.1  Số lượng (tcvn_7161_1_2022.md#muc-6-2-1).",
     "anchor": "muc-6-2-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.1.1  Lượng khí chữa cháy trong hệ thống tối thiểu phải đủ cho một khu vực được bảo vệ lớn nhất hoặc một nhóm các khu vực được bảo vệ đồng thời. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.1.1  Lượng khí chữa cháy trong hệ thống tối thiểu phải đủ cho một khu vực được bảo vệ lớn nhất hoặc một nhóm các khu vực được bảo vệ đồng thời. (tcvn_7161_1_2022.md#muc-6-2-1-1).",
     "anchor": "muc-6-2-1-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.1.2  Khi có yêu cầu, lượng dự trữ phải là bội số của lượng cung cấp chính theo quy định của cơ quan có thẩm quyền. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.1.2  Khi có yêu cầu, lượng dự trữ phải là bội số của lượng cung cấp chính theo quy định của cơ quan có thẩm quyền. (tcvn_7161_1_2022.md#muc-6-2-1-2).",
     "anchor": "muc-6-2-1-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.1.3  Khi cần bảo vệ liên tục, cả hai nguồn cấp chính và dự trữ phải được nối cố định với ống góp và phải được bố trí để dễ dàng chuyển đổi. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.1.3  Khi cần bảo vệ liên tục, cả hai nguồn cấp chính và dự trữ phải được nối cố định với ống góp và phải được bố trí để dễ dàng chuyển đổi. (tcvn_7161_1_2022.md#muc-6-2-1-3).",
     "anchor": "muc-6-2-1-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.2  Chất lượng của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.2  Chất lượng (tcvn_7161_1_2022.md#muc-6-2-2).",
     "anchor": "muc-6-2-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.3  Bố trí bình chứa của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.3  Bố trí bình chứa (tcvn_7161_1_2022.md#muc-6-2-3).",
     "anchor": "muc-6-2-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.3.1  Các bình chứa, cụm van và phụ kiện phải được sắp xếp sao cho có thể tiếp cận được để kiểm tra, thử nghiệm và bảo dưỡng khi cần thiết. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.3.1  Các bình chứa, cụm van và phụ kiện phải được sắp xếp sao cho có thể tiếp cận được để kiểm tra, thử nghiệm và bảo dưỡng khi cần thiết. (tcvn_7161_1_2022.md#muc-6-2-3-1).",
     "anchor": "muc-6-2-3-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.3.2  Các bình chứa phải được lắp đặt chắc chắn và gá đỡ phù hợp với tài liệu hướng dẫn lắp đặt các hệ thống chữa cháy để thuận tiện cho việc bảo dưỡng bình chứa và các thiết bị liên quan. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.3.2  Các bình chứa phải được lắp đặt chắc chắn và gá đỡ phù hợp với tài liệu hướng dẫn lắp đặt các hệ thống chữa cháy để thuận tiện cho việc bảo dưỡng bình chứa và các thiết bị liên quan. (tcvn_7161_1_2022.md#muc-6-2-3-2).",
     "anchor": "muc-6-2-3-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.3.3  Các bình chứa phải được đặt càng gần với khu vực được bảo vệ càng tốt, nên ưu tiên đặt ngoài khu vực bảo vệ. Các bình chứa chỉ có thể được bố trí bên trong khu vực được bảo vệ nếu có thể giảm tới mức thấp nhất các nguy hiểm do cháy nổ gây ra. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.3.3  Các bình chứa phải được đặt càng gần với khu vực được bảo vệ càng tốt, nên ưu tiên đặt ngoài khu vực bảo vệ. Các bình chứa chỉ có thể được bố trí bên trong khu vực được bảo vệ nếu có thể giảm tới mức thấp nhất các nguy hiểm do cháy nổ gây ra. (tcvn_7161_1_2022.md#muc-6-2-3-3).",
     "anchor": "muc-6-2-3-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.3.4  Các bình chứa không được bố trí ở nơi chịu ảnh hưởng của thời tiết khắc nghiệt hoặc bị hư hỏng do tác động về cơ học, hóa học hoặc các nguyên nhân khác. Khi các bình chứa tiếp xúc với các nguy cơ dẫn đến hư hỏng hoặc có thể bị can thiệp trái phép thì phải có tường bao hoặc rào chắn thích hợp. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.3.4  Các bình chứa không được bố trí ở nơi chịu ảnh hưởng của thời tiết khắc nghiệt hoặc bị hư hỏng do tác động về cơ học, hóa học hoặc các nguyên nhân khác. Khi các bình chứa tiếp xúc với các nguy cơ dẫn đến hư hỏng hoặc có thể bị can thiệp trái phép thì phải có tường bao hoặc rào chắn thích hợp. (tcvn_7161_1_2022.md#muc-6-2-3-4).",
     "anchor": "muc-6-2-3-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.4  Bình chứa khí chữa cháy của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4  Bình chứa khí chữa cháy (tcvn_7161_1_2022.md#muc-6-2-4).",
     "anchor": "muc-6-2-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.4.1  Quy định chung của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4.1  Quy định chung (tcvn_7161_1_2022.md#muc-6-2-4-1).",
     "anchor": "muc-6-2-4-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.4.2  Chỉ báo lượng khí chứa trong bình chứa của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4.2  Chỉ báo lượng khí chứa trong bình chứa (tcvn_7161_1_2022.md#muc-6-2-4-2).",
     "anchor": "muc-6-2-4-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.4.3  Ghi nhãn của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4.3  Ghi nhãn (tcvn_7161_1_2022.md#muc-6-2-4-3).",
     "anchor": "muc-6-2-4-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.4.4  Các bình chứa nối với một ống góp của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4.4  Các bình chứa nối với một ống góp (tcvn_7161_1_2022.md#muc-6-2-4-4).",
     "anchor": "muc-6-2-4-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.2.4.5  Nhiệt độ làm việc của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.2.4.5  Nhiệt độ làm việc (tcvn_7161_1_2022.md#muc-6-2-4-5).",
     "anchor": "muc-6-2-4-5",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3  Thiết bị phân phối của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3  Thiết bị phân phối (tcvn_7161_1_2022.md#muc-6-3).",
     "anchor": "muc-6-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1  Quy định chung của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1  Quy định chung (tcvn_7161_1_2022.md#muc-6-3-1).",
     "anchor": "muc-6-3-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1.1  Đường ống và phụ tùng đường ống phải tuân theo các tiêu chuẩn quốc gia thích hợp, được chế tạo bằng vật liệu không cháy, có khả năng chịu được áp suất, nhiệt độ yêu cầu mà không bị hư hỏng. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1.1  Đường ống và phụ tùng đường ống phải tuân theo các tiêu chuẩn quốc gia thích hợp, được chế tạo bằng vật liệu không cháy, có khả năng chịu được áp suất, nhiệt độ yêu cầu mà không bị hư hỏng. (tcvn_7161_1_2022.md#muc-6-3-1-1).",
     "anchor": "muc-6-3-1-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1.2  Trước khi lắp ráp lần cuối cùng, ống và các phụ tùng đường ống phải được kiểm tra bằng mắt để bảo đảm rằng chúng sạch sẽ, không có bavia, gỉ, không có vật lạ ở bên trong và toàn bộ ống thông suốt. Sau khi lắp, hệ thống phải được thổi thông ống bằng không khí khô hoặc khí nén khác. Phải lắp đặt một bộ phận gom bụi bao gồm một ống chữ T có nắp đậy dài ít nhất 50 mm ở cuối mỗi đoạn ống. Bộ phận gom bụi phải được bảo vệ chống lại sự can thiệp trái phép và nên được lắp ở điểm thấp nhất nếu có khả năng tích tụ nước trong hệ thống đường ống. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1.2  Trước khi lắp ráp lần cuối cùng, ống và các phụ tùng đường ống phải được kiểm tra bằng mắt để bảo đảm rằng chúng sạch sẽ, không có bavia, gỉ, không có vật lạ ở bên trong và toàn bộ ống thông suốt. Sau khi lắp, hệ thống phải được thổi thông ống bằng không khí khô hoặc khí nén khác. Phải lắp đặt một bộ phận gom bụi bao gồm một ống chữ T có nắp đậy dài ít nhất 50 mm ở cuối mỗi đoạn ống. Bộ phận gom bụi phải được bảo vệ chống lại sự can thiệp trái phép và nên được lắp ở điểm thấp nhất nếu có khả năng tích tụ nước trong hệ thống đường ống. (tcvn_7161_1_2022.md#muc-6-3-1-2).",
     "anchor": "muc-6-3-1-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1.3  Trong các hệ thống mà chỗ lắp van có các đoạn ống đóng kín thì các đoạn ống đó phải được trang bị như sau: của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1.3  Trong các hệ thống mà chỗ lắp van có các đoạn ống đóng kín thì các đoạn ống đó phải được trang bị như sau: (tcvn_7161_1_2022.md#muc-6-3-1-3).",
     "anchor": "muc-6-3-1-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1.4  Các van xả khí, có thể bao gồm cả van chọn vùng phải được lắp sao cho khi phun, trong trường hợp vận hành, sẽ không gây ra thương tích hoặc nguy hiểm cho người và nếu cần thì phải phun theo đường ống tới khu vực không gây nguy hiểm cho người. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1.4  Các van xả khí, có thể bao gồm cả van chọn vùng phải được lắp sao cho khi phun, trong trường hợp vận hành, sẽ không gây ra thương tích hoặc nguy hiểm cho người và nếu cần thì phải phun theo đường ống tới khu vực không gây nguy hiểm cho người. (tcvn_7161_1_2022.md#muc-6-3-1-4).",
     "anchor": "muc-6-3-1-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1.5  Trong hệ thống sử dụng các bình chứa có van hoạt động bằng áp suất, phải lắp các phương tiện tự động để thoát bất cứ khí rò rỉ nào của bình chứa có thể làm tăng áp suất trong bộ phận điều khiển và làm cho van bình chứa mở không như mong muốn. Phương tiện áp suất đó không được ngăn cản sự hoạt động của van bình chứa. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1.5  Trong hệ thống sử dụng các bình chứa có van hoạt động bằng áp suất, phải lắp các phương tiện tự động để thoát bất cứ khí rò rỉ nào của bình chứa có thể làm tăng áp suất trong bộ phận điều khiển và làm cho van bình chứa mở không như mong muốn. Phương tiện áp suất đó không được ngăn cản sự hoạt động của van bình chứa. (tcvn_7161_1_2022.md#muc-6-3-1-5).",
     "anchor": "muc-6-3-1-5",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1.6  Tất cả các đoạn ống kín và đoạn ống trước van giảm áp phải được thử nghiệm thủy lực đến áp suất tối thiểu bằng 1,5 lần áp suất làm việc tối đa hoặc áp suất được điều tiết tối đa trong thời gian 2 min mà không bị rò rỉ. Kết thúc thử nghiệm, đường ống phải được làm sạch để loại bỏ hơi ẩm. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1.6  Tất cả các đoạn ống kín và đoạn ống trước van giảm áp phải được thử nghiệm thủy lực đến áp suất tối thiểu bằng 1,5 lần áp suất làm việc tối đa hoặc áp suất được điều tiết tối đa trong thời gian 2 min mà không bị rò rỉ. Kết thúc thử nghiệm, đường ống phải được làm sạch để loại bỏ hơi ẩm. (tcvn_7161_1_2022.md#muc-6-3-1-6).",
     "anchor": "muc-6-3-1-6",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.1.7  Phải có biện pháp bảo vệ thích hợp các ống, phụ tùng ống, giá đỡ và các vật liệu thép có thể bị ảnh hưởng bởi sự ăn mòn. Phải sử dụng các vật liệu chống ăn mòn hoặc lớp phủ bảo vệ đặc biệt trong các môi trường có tính ăn mòn cao. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.1.7  Phải có biện pháp bảo vệ thích hợp các ống, phụ tùng ống, giá đỡ và các vật liệu thép có thể bị ảnh hưởng bởi sự ăn mòn. Phải sử dụng các vật liệu chống ăn mòn hoặc lớp phủ bảo vệ đặc biệt trong các môi trường có tính ăn mòn cao. (tcvn_7161_1_2022.md#muc-6-3-1-7).",
     "anchor": "muc-6-3-1-7",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.2  Hệ thống đường ống của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.2  Hệ thống đường ống (tcvn_7161_1_2022.md#muc-6-3-2).",
     "anchor": "muc-6-3-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.2.1  Hệ thống đường ống phải được chế tạo bằng vật liệu không cháy có các tính chất vật lý và hóa học sao cho có thể bảo đảm được tính toàn vẹn và độ tin cậy của vật liệu khi chịu tác dụng của ứng suất. Chiều dày của thành ống phải được tính theo tiêu chuẩn quốc gia có liên quan. Áp suất dùng trong tính toán này phải là áp suất được tạo ra ở nhiệt độ bảo quản lớn nhất không nhỏ hơn 50 °C. Nếu nhiệt độ làm việc của hệ thống được chấp nhận việc cao hơn cho hệ thống thì áp suất thiết kế phải được điều chỉnh tới áp suất tăng ở nhiệt độ lớn nhất. Khi thực hiện tính toán này phải tính đến tất cả các hệ số tác động của các mối nối, mối ghép ren, dung sai của các rãnh hàn hoặc dung sai hàn. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.2.1  Hệ thống đường ống phải được chế tạo bằng vật liệu không cháy có các tính chất vật lý và hóa học sao cho có thể bảo đảm được tính toàn vẹn và độ tin cậy của vật liệu khi chịu tác dụng của ứng suất. Chiều dày của thành ống phải được tính theo tiêu chuẩn quốc gia có liên quan. Áp suất dùng trong tính toán này phải là áp suất được tạo ra ở nhiệt độ bảo quản lớn nhất không nhỏ hơn 50 °C. Nếu nhiệt độ làm việc của hệ thống được chấp nhận việc cao hơn cho hệ thống thì áp suất thiết kế phải được điều chỉnh tới áp suất tăng ở nhiệt độ lớn nhất. Khi thực hiện tính toán này phải tính đến tất cả các hệ số tác động của các mối nối, mối ghép ren, dung sai của các rãnh hàn hoặc dung sai hàn. (tcvn_7161_1_2022.md#muc-6-3-2-1).",
     "anchor": "muc-6-3-2-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.2.2  Không được sử dụng ống gang và ống phi kim loại trừ khi được chấp thuận đạt thử nghiệm áp suất làm việc. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.2.2  Không được sử dụng ống gang và ống phi kim loại trừ khi được chấp thuận đạt thử nghiệm áp suất làm việc. (tcvn_7161_1_2022.md#muc-6-3-2-2).",
     "anchor": "muc-6-3-2-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.2.3  Các ống mềm (bao gồm cả các đầu nối) phải được làm bằng vật liệu đã được chấp nhận và phải thích hợp để làm việc ở áp suất cho trước của khí chữa cháy và ở các nhiệt độ lớn nhất và nhỏ nhất. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.2.3  Các ống mềm (bao gồm cả các đầu nối) phải được làm bằng vật liệu đã được chấp nhận và phải thích hợp để làm việc ở áp suất cho trước của khí chữa cháy và ở các nhiệt độ lớn nhất và nhỏ nhất. (tcvn_7161_1_2022.md#muc-6-3-2-3).",
     "anchor": "muc-6-3-2-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.3  Phụ tùng đường ống của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.3  Phụ tùng đường ống (tcvn_7161_1_2022.md#muc-6-3-3).",
     "anchor": "muc-6-3-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.3.1  Các phụ tùng đường ống phải có áp suất làm việc danh nghĩa nhỏ nhất bằng hoặc lớn hơn áp suất lớn nhất trong bình chứa ở 50 °C hoặc ở nhiệt độ theo quy định của tiêu chuẩn quốc gia khi được nạp tới tỷ trọng nạp lớn nhất cho phép đối với khí chữa cháy được sử dụng. Đối với các hệ thống sử dụng một van giảm áp trong ống góp thì các phụ tùng đường ống ở sau van phải có áp suất làm việc danh nghĩa nhỏ nhất bằng hoặc lớn hơn áp suất lớn nhất cho trước trong đường ống sau van. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.3.1  Các phụ tùng đường ống phải có áp suất làm việc danh nghĩa nhỏ nhất bằng hoặc lớn hơn áp suất lớn nhất trong bình chứa ở 50 °C hoặc ở nhiệt độ theo quy định của tiêu chuẩn quốc gia khi được nạp tới tỷ trọng nạp lớn nhất cho phép đối với khí chữa cháy được sử dụng. Đối với các hệ thống sử dụng một van giảm áp trong ống góp thì các phụ tùng đường ống ở sau van phải có áp suất làm việc danh nghĩa nhỏ nhất bằng hoặc lớn hơn áp suất lớn nhất cho trước trong đường ống sau van. (tcvn_7161_1_2022.md#muc-6-3-3-1).",
     "anchor": "muc-6-3-3-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.3.2  Các hợp kim hàn và hàn đồng phải có điểm nóng chảy trên 500 °C. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.3.2  Các hợp kim hàn và hàn đồng phải có điểm nóng chảy trên 500 °C. (tcvn_7161_1_2022.md#muc-6-3-3-2).",
     "anchor": "muc-6-3-3-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.3.3  Công việc hàn phải được thực hiện theo các tiêu chuẩn quốc gia có liên quan. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.3.3  Công việc hàn phải được thực hiện theo các tiêu chuẩn quốc gia có liên quan. (tcvn_7161_1_2022.md#muc-6-3-3-3).",
     "anchor": "muc-6-3-3-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.3.4  Khi các ống đồng, thép không gỉ hoặc các ống thích hợp khác được nối với các phụ tùng đường ống bằng phương pháp ép thì các giá trị áp suất, nhiệt độ ép không được vượt quá các giá trị áp suất, nhiệt độ của nhà sản xuất đối với phụ tùng đường ống và phải chú ý bảo đảm tính toàn vẹn của cụm lắp. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.3.4  Khi các ống đồng, thép không gỉ hoặc các ống thích hợp khác được nối với các phụ tùng đường ống bằng phương pháp ép thì các giá trị áp suất, nhiệt độ ép không được vượt quá các giá trị áp suất, nhiệt độ của nhà sản xuất đối với phụ tùng đường ống và phải chú ý bảo đảm tính toàn vẹn của cụm lắp. (tcvn_7161_1_2022.md#muc-6-3-3-4).",
     "anchor": "muc-6-3-3-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.4  Các giá đỡ ống và van của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.4  Các giá đỡ ống và van (tcvn_7161_1_2022.md#muc-6-3-4).",
     "anchor": "muc-6-3-4",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
-  },
-  {
-    "question": "Quy định tại Bảng 5 - Khoảng cách lớn nhất giữa các giá đỡ đường ống của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 5 - Khoảng cách lớn nhất giữa các giá đỡ đường ống (tcvn_7161_1_2022.md#bang-bang-05).",
-    "anchor": "bang-bang-05",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -466,168 +417,168 @@
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.5  Các van (tcvn_7161_1_2022.md#muc-6-3-5).",
     "anchor": "muc-6-3-5",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.5.1  Tất cả các van, đệm kín, vòng đệm tròn (chữ O), vật liệu bịt kín và các chi tiết khác của van phải được thiết kế bằng vật liệu thích hợp với khí chữa cháy và phải thích hợp với các áp suất và nhiệt độ khi làm việc. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.5.1  Tất cả các van, đệm kín, vòng đệm tròn (chữ O), vật liệu bịt kín và các chi tiết khác của van phải được thiết kế bằng vật liệu thích hợp với khí chữa cháy và phải thích hợp với các áp suất và nhiệt độ khi làm việc. (tcvn_7161_1_2022.md#muc-6-3-5-1).",
     "anchor": "muc-6-3-5-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.5.2  Các van phải được bảo vệ chống lại các hư hỏng cơ học, hóa học hoặc hư hỏng khác. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.5.2  Các van phải được bảo vệ chống lại các hư hỏng cơ học, hóa học hoặc hư hỏng khác. (tcvn_7161_1_2022.md#muc-6-3-5-2).",
     "anchor": "muc-6-3-5-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.5.3  Phải sử dụng các vật liệu chống ăn mòn hoặc các lớp phủ trong môi trường có tính ăn mòn cao. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.5.3  Phải sử dụng các vật liệu chống ăn mòn hoặc các lớp phủ trong môi trường có tính ăn mòn cao. (tcvn_7161_1_2022.md#muc-6-3-5-3).",
     "anchor": "muc-6-3-5-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.6  Đầu phun của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.6  Đầu phun (tcvn_7161_1_2022.md#muc-6-3-6).",
     "anchor": "muc-6-3-6",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.6.1  Lựa chọn và bố trí đầu phun của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.6.1  Lựa chọn và bố trí đầu phun (tcvn_7161_1_2022.md#muc-6-3-6-1).",
     "anchor": "muc-6-3-6-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.6.2  Đầu phun ở lớp trần nhẹ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.6.2  Đầu phun ở lớp trần nhẹ (tcvn_7161_1_2022.md#muc-6-3-6-2).",
     "anchor": "muc-6-3-6-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.6.3  Ghi nhãn của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.6.3  Ghi nhãn (tcvn_7161_1_2022.md#muc-6-3-6-3).",
     "anchor": "muc-6-3-6-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.6.4  Bộ lọc của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.6.4  Bộ lọc (tcvn_7161_1_2022.md#muc-6-3-6-4).",
     "anchor": "muc-6-3-6-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.3.7  Cụm lỗ giảm áp của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.3.7  Cụm lỗ giảm áp (tcvn_7161_1_2022.md#muc-6-3-7).",
     "anchor": "muc-6-3-7",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4  Các hệ thống phát hiện, vận hành và điều khiển của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4  Các hệ thống phát hiện, vận hành và điều khiển (tcvn_7161_1_2022.md#muc-6-4).",
     "anchor": "muc-6-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.1  Quy định chung của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.1  Quy định chung (tcvn_7161_1_2022.md#muc-6-4-1).",
     "anchor": "muc-6-4-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.2  Phát hiện tự động của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.2  Phát hiện tự động (tcvn_7161_1_2022.md#muc-6-4-2).",
     "anchor": "muc-6-4-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.3  Cơ cấu vận hành của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.3  Cơ cấu vận hành (tcvn_7161_1_2022.md#muc-6-4-3).",
     "anchor": "muc-6-4-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.3.1  Vận hành tự động của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.3.1  Vận hành tự động (tcvn_7161_1_2022.md#muc-6-4-3-1).",
     "anchor": "muc-6-4-3-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.3.2  Vận hành bằng tay của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.3.2  Vận hành bằng tay (tcvn_7161_1_2022.md#muc-6-4-3-2).",
     "anchor": "muc-6-4-3-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.4  Thiết bị điều khiển của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.4  Thiết bị điều khiển (tcvn_7161_1_2022.md#muc-6-4-4).",
     "anchor": "muc-6-4-4",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.4.1  Thiết bị điều khiển bằng điện của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.4.1  Thiết bị điều khiển bằng điện (tcvn_7161_1_2022.md#muc-6-4-4-1).",
     "anchor": "muc-6-4-4-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.4.2  Thiết bị điều khiển bằng khí nén của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.4.2  Thiết bị điều khiển bằng khí nén (tcvn_7161_1_2022.md#muc-6-4-4-2).",
     "anchor": "muc-6-4-4-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.5  Bộ phận báo động và hiển thị của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.5  Bộ phận báo động và hiển thị (tcvn_7161_1_2022.md#muc-6-4-5).",
     "anchor": "muc-6-4-5",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.5.1  Các bộ phận báo động và hiển thị, hoặc cả hai phải được sử dụng để báo sự hoạt động của hệ thống chữa cháy, mối nguy hiểm đối với con người hoặc sự hư hỏng của cơ cấu giám sát. Kiểu (âm thanh, ánh sáng và khứu giác), số lượng và vị trí của các bộ phận này phải bảo đảm sao cho cùng hoàn thành được nhiệm vụ của mình. Mức độ báo động hoặc chỉ báo và kiểu bộ phận báo động hoặc chỉ báo hoặc cả hai phải được phê duyệt. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.5.1  Các bộ phận báo động và hiển thị, hoặc cả hai phải được sử dụng để báo sự hoạt động của hệ thống chữa cháy, mối nguy hiểm đối với con người hoặc sự hư hỏng của cơ cấu giám sát. Kiểu (âm thanh, ánh sáng và khứu giác), số lượng và vị trí của các bộ phận này phải bảo đảm sao cho cùng hoàn thành được nhiệm vụ của mình. Mức độ báo động hoặc chỉ báo và kiểu bộ phận báo động hoặc chỉ báo hoặc cả hai phải được phê duyệt. (tcvn_7161_1_2022.md#muc-6-4-5-1).",
     "anchor": "muc-6-4-5-1",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.5.2  Các bộ phận báo động bằng âm thanh và ánh sáng trước khi phun khí chữa cháy phải được lắp đặt trong khu vực được bảo vệ để cảnh báo một cách chắc chắn cho việc sắp phun khí chữa cháy; hoạt động của bộ phận cảnh báo phải liên tục ngay từ đầu tới khi việc báo động đã được xác nhận và bắt đầu một hoạt động thích hợp. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.5.2  Các bộ phận báo động bằng âm thanh và ánh sáng trước khi phun khí chữa cháy phải được lắp đặt trong khu vực được bảo vệ để cảnh báo một cách chắc chắn cho việc sắp phun khí chữa cháy; hoạt động của bộ phận cảnh báo phải liên tục ngay từ đầu tới khi việc báo động đã được xác nhận và bắt đầu một hoạt động thích hợp. (tcvn_7161_1_2022.md#muc-6-4-5-2).",
     "anchor": "muc-6-4-5-2",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.5.3  Cơ cấu báo lỗi của thiết bị giám sát hoặc thiết bị khác phải nhanh chóng và chính xác các lỗi và phải khác với tín hiệu báo động tình trạng hoạt động hoặc nguy hiểm. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.5.3  Cơ cấu báo lỗi của thiết bị giám sát hoặc thiết bị khác phải nhanh chóng và chính xác các lỗi và phải khác với tín hiệu báo động tình trạng hoạt động hoặc nguy hiểm. (tcvn_7161_1_2022.md#muc-6-4-5-3).",
     "anchor": "muc-6-4-5-3",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 6.4.6  Công tắc tạm dừng của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 6.4.6  Công tắc tạm dừng (tcvn_7161_1_2022.md#muc-6-4-6).",
     "anchor": "muc-6-4-6",
     "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CONG_AN"
+    "jurisdiction": "CQXD"
   },
   {
     "question": "Quy định tại 7  THIẾT KẾ HỆ THỐNG KHÍ CHỮA CHÁY của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
@@ -693,23 +644,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình 1](figures/images/hinh_1.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 1](figures/images/hinh_1.png) (tcvn_7161_1_2022.md#hinh-1).",
-    "anchor": "hinh-1",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 7.3.2.2  Bất cứ hệ thống nào không đáp ứng được các yêu cầu này phải được xem là hệ thống không cân bằng (xem Hình 2). của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 7.3.2.2  Bất cứ hệ thống nào không đáp ứng được các yêu cầu này phải được xem là hệ thống không cân bằng (xem Hình 2). (tcvn_7161_1_2022.md#muc-7-3-2-2).",
     "anchor": "muc-7-3-2-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình 2](figures/images/hinh_2.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình 2](figures/images/hinh_2.png) (tcvn_7161_1_2022.md#hinh-2).",
-    "anchor": "hinh-2",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -861,13 +798,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (3)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (3)$$ (tcvn_7161_1_2022.md#formula-3).",
-    "anchor": "formula-3",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 7.6.3  Khí không hóa lỏng của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 7.6.3  Khí không hóa lỏng (tcvn_7161_1_2022.md#muc-7-6-3).",
     "anchor": "muc-7-6-3",
@@ -875,23 +805,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (4)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (4)$$ (tcvn_7161_1_2022.md#formula-4).",
-    "anchor": "formula-4",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại 7.7  Điều chỉnh theo độ cao của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại 7.7  Điều chỉnh theo độ cao (tcvn_7161_1_2022.md#muc-7-7).",
     "anchor": "muc-7-7",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng 6 - Hệ số hiệu chỉnh của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng 6 - Hệ số hiệu chỉnh (tcvn_7161_1_2022.md#bang-bang-06).",
-    "anchor": "bang-bang-06",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -1610,13 +1526,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình D.1](figures/images/hinh_d_1.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình D.1](figures/images/hinh_d_1.png) (tcvn_7161_1_2022.md#hinh-d_1).",
-    "anchor": "hinh-d_1",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại E.2  Thử để xác định thời gian duy trì dự báo của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.2  Thử để xác định thời gian duy trì dự báo (tcvn_7161_1_2022.md#muc-e-2).",
     "anchor": "muc-e-2",
@@ -2100,37 +2009,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng E.1 - Các ký hiệu, đại lượng và đơn vị của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng E.1 - Các ký hiệu, đại lượng và đơn vị (tcvn_7161_1_2022.md#bang-bang-e-1).",
-    "anchor": "bang-bang-e-1",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại E.2.8.3  Các đặc tính rò rỉ giảm áp và tăng áp của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.2.8.3  Các đặc tính rò rỉ giảm áp và tăng áp (tcvn_7161_1_2022.md#muc-e-2-8-3).",
     "anchor": "muc-e-2-8-3",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$| Q_{r} | = k_{o} | P_{f} | ^{n} \\qquad (E.1)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$| Q_{r} | = k_{o} | P_{f} | ^{n} \\qquad (E.1)$$ (tcvn_7161_1_2022.md#formula-e_1).",
-    "anchor": "formula-e_1",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.2)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.2)$$ (tcvn_7161_1_2022.md#formula-e_2).",
-    "anchor": "formula-e_2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.3)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.3)$$ (tcvn_7161_1_2022.md#formula-e_3).",
-    "anchor": "formula-e_3",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2142,79 +2023,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (E.4)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.4)$$ (tcvn_7161_1_2022.md#formula-e_4).",
-    "anchor": "formula-e_4",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.5)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.5)$$ (tcvn_7161_1_2022.md#formula-e_5).",
-    "anchor": "formula-e_5",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.6)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.6)$$ (tcvn_7161_1_2022.md#formula-e_6).",
-    "anchor": "formula-e_6",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.7)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.7)$$ (tcvn_7161_1_2022.md#formula-e_7).",
-    "anchor": "formula-e_7",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.8)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.8)$$ (tcvn_7161_1_2022.md#formula-e_8).",
-    "anchor": "formula-e_8",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.9)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.9)$$ (tcvn_7161_1_2022.md#formula-e_9).",
-    "anchor": "formula-e_9",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.10)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.10)$$ (tcvn_7161_1_2022.md#formula-e_10).",
-    "anchor": "formula-e_10",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng E.2 - Giá trị thông số độ dày ($I_{t}$) và thông số vị trí ($I_{p}$) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng E.2 - Giá trị thông số độ dày ($I_{t}$) và thông số vị trí ($I_{p}$) (tcvn_7161_1_2022.md#bang-bang-e-2).",
-    "anchor": "bang-bang-e-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại E.2.8.5  Đặc tính rò rỉ trung bình của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.2.8.5  Đặc tính rò rỉ trung bình (tcvn_7161_1_2022.md#muc-e-2-8-5).",
     "anchor": "muc-e-2-8-5",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.11)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.11)$$ (tcvn_7161_1_2022.md#formula-e_11).",
-    "anchor": "formula-e_11",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.12)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.12)$$ (tcvn_7161_1_2022.md#formula-e_12).",
-    "anchor": "formula-e_12",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2226,27 +2037,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (E.13)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.13)$$ (tcvn_7161_1_2022.md#formula-e_13).",
-    "anchor": "formula-e_13",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.14)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.14)$$ (tcvn_7161_1_2022.md#formula-e_14).",
-    "anchor": "formula-e_14",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.15)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.15)$$ (tcvn_7161_1_2022.md#formula-e_15).",
-    "anchor": "formula-e_15",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại E.2.8.7  Thời gian duy trì dự báo trước: Các cấu kiện bao che tiêu chuẩn không có sự hòa trộn liên tục của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.2.8.7  Thời gian duy trì dự báo trước: Các cấu kiện bao che tiêu chuẩn không có sự hòa trộn liên tục (tcvn_7161_1_2022.md#muc-e-2-8-7).",
     "anchor": "muc-e-2-8-7",
@@ -2254,30 +2044,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (E.16)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.16)$$ (tcvn_7161_1_2022.md#formula-e_16).",
-    "anchor": "formula-e_16",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại E.2.8.8  Thời gian duy trì dự báo trước: Các cấu kiện bao che có hình dạng bất kỳ và có sự hòa trộn liên tục của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.2.8.8  Thời gian duy trì dự báo trước: Các cấu kiện bao che có hình dạng bất kỳ và có sự hòa trộn liên tục (tcvn_7161_1_2022.md#muc-e-2-8-8).",
     "anchor": "muc-e-2-8-8",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.17)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.17)$$ (tcvn_7161_1_2022.md#formula-e_17).",
-    "anchor": "formula-e_17",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.18)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.18)$$ (tcvn_7161_1_2022.md#formula-e_18).",
-    "anchor": "formula-e_18",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2310,48 +2079,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (E.19)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.19)$$ (tcvn_7161_1_2022.md#formula-e_19).",
-    "anchor": "formula-e_19",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.20)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.20)$$ (tcvn_7161_1_2022.md#formula-e_20).",
-    "anchor": "formula-e_20",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.21)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.21)$$ (tcvn_7161_1_2022.md#formula-e_21).",
-    "anchor": "formula-e_21",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.22)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.22)$$ (tcvn_7161_1_2022.md#formula-e_22).",
-    "anchor": "formula-e_22",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.23)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.23)$$ (tcvn_7161_1_2022.md#formula-e_23).",
-    "anchor": "formula-e_23",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.24)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.24)$$ (tcvn_7161_1_2022.md#formula-e_24).",
-    "anchor": "formula-e_24",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại E.3  Xử lý các cấu kiện bao che có các thời gian duy trì dự báo trước nhỏ hơn giá trị giới thiệu của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.3  Xử lý các cấu kiện bao che có các thời gian duy trì dự báo trước nhỏ hơn giá trị giới thiệu (tcvn_7161_1_2022.md#muc-e-3).",
     "anchor": "muc-e-3",
@@ -2369,27 +2096,6 @@
     "question": "Quy định tại E.3.2  Diện tích rò rỉ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.3.2  Diện tích rò rỉ (tcvn_7161_1_2022.md#muc-e-3-2).",
     "anchor": "muc-e-3-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.25)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.25)$$ (tcvn_7161_1_2022.md#formula-e_25).",
-    "anchor": "formula-e_25",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.26)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.26)$$ (tcvn_7161_1_2022.md#formula-e_26).",
-    "anchor": "formula-e_26",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.27)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.27)$$ (tcvn_7161_1_2022.md#formula-e_27).",
-    "anchor": "formula-e_27",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2436,23 +2142,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (E.28)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.28)$$ (tcvn_7161_1_2022.md#formula-e_28).",
-    "anchor": "formula-e_28",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại E.3.4.3.2  Tính lượng khí qua lỗ rò rỉ trên của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại E.3.4.3.2  Tính lượng khí qua lỗ rò rỉ trên (tcvn_7161_1_2022.md#muc-e-3-4-3-2).",
     "anchor": "muc-e-3-4-3-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (E.29)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (E.29)$$ (tcvn_7161_1_2022.md#formula-e_29).",
-    "anchor": "formula-e_29",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2537,13 +2229,6 @@
     "question": "Quy định tại G.4.1.2  Cần có biên bản thích hợp đo ảnh hưởng theo từng nấc một sao cho khoảng cách giữa LOAEL và NOAEL đủ nhỏ để được cơ quan có thẩm quyền chấp nhận. Chương trình SNAP của cơ quan bảo vệ môi trường (EPA) có nội dung đánh giá khía cạnh này của biên bản thử. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại G.4.1.2  Cần có biên bản thích hợp đo ảnh hưởng theo từng nấc một sao cho khoảng cách giữa LOAEL và NOAEL đủ nhỏ để được cơ quan có thẩm quyền chấp nhận. Chương trình SNAP của cơ quan bảo vệ môi trường (EPA) có nội dung đánh giá khía cạnh này của biên bản thử. (tcvn_7161_1_2022.md#muc-g-4-1-2).",
     "anchor": "muc-g-4-1-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng G.1 - Thông tin về tính độc hại của các khí chữa cháy halocacbon của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng G.1 - Thông tin về tính độc hại của các khí chữa cháy halocacbon (tcvn_7161_1_2022.md#bang-bang-g-1).",
-    "anchor": "bang-bang-g-1",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2646,34 +2331,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng G.2 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC -125 của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng G.2 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC -125 (tcvn_7161_1_2022.md#bang-bang-g-2).",
-    "anchor": "bang-bang-g-2",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng G.3 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-127ea của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng G.3 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-127ea (tcvn_7161_1_2022.md#bang-bang-g-3).",
-    "anchor": "bang-bang-g-3",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng G.4 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-236 fa của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng G.4 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của HFC-236 fa (tcvn_7161_1_2022.md#bang-bang-g-4).",
-    "anchor": "bang-bang-g-4",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng G.5 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của $CF_{3}$ I của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng G.5 - Thời gian tiếp xúc an toàn của con người ở các nồng độ đã cho của $CF_{3}$ I (tcvn_7161_1_2022.md#bang-bang-g-5).",
-    "anchor": "bang-bang-g-5",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại G.5  Khí trơ (khí không hóa lỏng) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại G.5  Khí trơ (khí không hóa lỏng) (tcvn_7161_1_2022.md#muc-g-5).",
     "anchor": "muc-g-5",
@@ -2691,13 +2348,6 @@
     "question": "Quy định tại G.5.1.1  Bảng G.6 cung cấp thông tin về các ảnh hưởng sinh lý của khí chữa cháy được nêu trong tiêu chuẩn này, sức khỏe liên quan đến khí trơ chữa cháy được là tác dụng làm nghẹt thở và thiếu oxy trong máu do mức oxy giảm thấp. Đối với các khí trơ chữa cháy, nồng độ oxy yêu cầu cho các khu vực thường có người không được nhỏ hơn 12 % (đương lượng ở mức nước biển). Yêu cầu này tương đương với nồng độ khí chữa cháy không lớn hơn 43 %. của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại G.5.1.1  Bảng G.6 cung cấp thông tin về các ảnh hưởng sinh lý của khí chữa cháy được nêu trong tiêu chuẩn này, sức khỏe liên quan đến khí trơ chữa cháy được là tác dụng làm nghẹt thở và thiếu oxy trong máu do mức oxy giảm thấp. Đối với các khí trơ chữa cháy, nồng độ oxy yêu cầu cho các khu vực thường có người không được nhỏ hơn 12 % (đương lượng ở mức nước biển). Yêu cầu này tương đương với nồng độ khí chữa cháy không lớn hơn 43 %. (tcvn_7161_1_2022.md#muc-g-5-1-1).",
     "anchor": "muc-g-5-1-1",
-    "source_file": "tcvn_7161_1_2022.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng G.6 - Ảnh hưởng sinh lý học của khí trơ chữa cháy của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng G.6 - Ảnh hưởng sinh lý học của khí trơ chữa cháy (tcvn_7161_1_2022.md#bang-bang-g-6).",
-    "anchor": "bang-bang-g-6",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2800,6 +2450,13 @@
     "jurisdiction": "CQXD"
   },
   {
+    "question": "Quy định tại H.4.1.1  Phương pháp 2 - Môđun để xác định quy trình cho tính toán phần mềm của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại H.4.1.1  Phương pháp 2 - Môđun để xác định quy trình cho tính toán phần mềm (tcvn_7161_1_2022.md#muc-h-4-1-1-dup2).",
+    "anchor": "muc-h-4-1-1-dup2",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
     "question": "Quy định tại H.4.2  Thiết kế hệ thống cho thử nghiệm của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại H.4.2  Thiết kế hệ thống cho thử nghiệm (tcvn_7161_1_2022.md#muc-h-4-2).",
     "anchor": "muc-h-4-2",
@@ -2810,6 +2467,55 @@
     "question": "Quy định tại H.5  Các chuẩn cứ đạt / không đạt của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại H.5  Các chuẩn cứ đạt / không đạt (tcvn_7161_1_2022.md#muc-h-5).",
     "anchor": "muc-h-5",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 1  PHẠM VI ÁP DỤNG của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 1  PHẠM VI ÁP DỤNG (tcvn_7161_1_2022.md#muc-1-dup2).",
+    "anchor": "muc-1-dup2",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 2  TÀI LIỆU VIỆN DẪN của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 2  TÀI LIỆU VIỆN DẪN (tcvn_7161_1_2022.md#muc-2-dup2).",
+    "anchor": "muc-2-dup2",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA (tcvn_7161_1_2022.md#muc-3-dup2).",
+    "anchor": "muc-3-dup2",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 4  ỨNG DỤNG VÀ CÁC HẠN CHẾ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 4  ỨNG DỤNG VÀ CÁC HẠN CHẾ (tcvn_7161_1_2022.md#muc-4-dup2).",
+    "anchor": "muc-4-dup2",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 5  AN TOÀN của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 5  AN TOÀN (tcvn_7161_1_2022.md#muc-5-dup2).",
+    "anchor": "muc-5-dup2",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 6  THIẾT KẾ HỆ THỐNG của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 6  THIẾT KẾ HỆ THỐNG (tcvn_7161_1_2022.md#muc-6-dup2).",
+    "anchor": "muc-6-dup2",
+    "source_file": "tcvn_7161_1_2022.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại 7  THIẾT KẾ HỆ THỐNG KHÍ CHỮA CHÁY của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 7  THIẾT KẾ HỆ THỐNG KHÍ CHỮA CHÁY (tcvn_7161_1_2022.md#muc-7-dup2).",
+    "anchor": "muc-7-dup2",
     "source_file": "tcvn_7161_1_2022.md",
     "jurisdiction": "CQXD"
   },
@@ -2838,27 +2544,6 @@
     "question": "Quy định tại B.3.1  Yêu cầu chung của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại B.3.1  Yêu cầu chung (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#muc-b-3-1).",
     "anchor": "muc-b-3-1",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng Phụ lục 1 của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng Phụ lục 1 (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#bang-bang-phu-luc-1).",
-    "anchor": "bang-bang-phu-luc-1",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại Bảng Phụ lục 1 (Phần 2) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng Phụ lục 1 (Phần 2) (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#bang-bang-phu-luc-1-2).",
-    "anchor": "bang-bang-phu-luc-1-2",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình B.1](../figures/images/hinh_b_1.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình B.1](../figures/images/hinh_b_1.png) (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#hinh-b_1).",
-    "anchor": "hinh-b_1",
     "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
     "jurisdiction": "CQXD"
   },
@@ -3122,30 +2807,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (B.1)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (B.1)$$ (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#formula-b_1).",
-    "anchor": "formula-b_1",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại B.7.2  Phương pháp khác của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại B.7.2  Phương pháp khác (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#muc-b-7-2).",
     "anchor": "muc-b-7-2",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$V_{1} = m_{1} / \\rho_{1} \\qquad (B.2)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$V_{1} = m_{1} / \\rho_{1} \\qquad (B.2)$$ (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#formula-b_2).",
-    "anchor": "formula-b_2",
-    "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (B.3)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (B.3)$$ (annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md#formula-b_3).",
-    "anchor": "formula-b_3",
     "source_file": "annexes/phu_luc_1_nay_qui_dinh_cac_yeu_cau_toi_thieu_de_xac_din.md",
     "jurisdiction": "CQXD"
   },
@@ -3276,13 +2940,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng C.1 - Các thử nghiệm được tiến hành của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.1 - Các thử nghiệm được tiến hành (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#bang-bang-c-1).",
-    "anchor": "bang-bang-c-1",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại C.2.2  Báo cáo kết quả của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.2.2  Báo cáo kết quả (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-2-2).",
     "anchor": "muc-c-2-2",
@@ -3332,51 +2989,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại $$\\dots \\qquad (C.1)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (C.1)$$ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#formula-c_1).",
-    "anchor": "formula-c_1",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (C.2)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (C.2)$$ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#formula-c_2).",
-    "anchor": "formula-c_2",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$101,3/patm \\qquad (C.3)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$101,3/patm \\qquad (C.3)$$ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#formula-c_3).",
-    "anchor": "formula-c_3",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại C.4.2  Thử nghiệm phun nguội của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.4.2  Thử nghiệm phun nguội (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-4-2).",
     "anchor": "muc-c-4-2",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (C.4)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (C.4)$$ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#formula-c_4).",
-    "anchor": "formula-c_4",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (C.5)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (C.5)$$ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#formula-c_5).",
-    "anchor": "formula-c_5",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại $$\\dots \\qquad (C.6)$$ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại $$\\dots \\qquad (C.6)$$ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#formula-c_6).",
-    "anchor": "formula-c_6",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },
@@ -3405,48 +3020,6 @@
     "question": "Quy định tại C.5.1.1.1  Kết cấu của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.5.1.1.1  Kết cấu (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-5-1-1-1).",
     "anchor": "muc-c-5-1-1-1",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 1  CÁC CAN THỬ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 1  CÁC CAN THỬ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-1).",
-    "anchor": "phu-luc-c-muc-1",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 2  ĐẦU PHUN của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 2  ĐẦU PHUN (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-2).",
-    "anchor": "phu-luc-c-muc-2",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 3  TẤM CHẮN của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 3  TẤM CHẮN (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-3).",
-    "anchor": "phu-luc-c-muc-3",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 4  CỬA THÔNG GIÓ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 4  CỬA THÔNG GIÓ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-4).",
-    "anchor": "phu-luc-c-muc-4",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình C.1](../figures/images/hinh_c_1.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.1](../figures/images/hinh_c_1.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_1).",
-    "anchor": "hinh-c_1",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình C.2](../figures/images/hinh_c_2.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.2](../figures/images/hinh_c_2.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_2).",
-    "anchor": "hinh-c_2",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },
@@ -3503,20 +3076,6 @@
     "question": "Quy định tại C.5.1.1.2.7  Áp suất khí quyển của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.5.1.1.2.7  Áp suất khí quyển (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-5-1-1-2-7).",
     "anchor": "muc-c-5-1-1-2-7",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình C.3](../figures/images/hinh_c_3.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.3](../figures/images/hinh_c_3.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_3).",
-    "anchor": "hinh-c_3",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình C.4](../figures/images/hinh_c_4.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.4](../figures/images/hinh_c_4.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_4).",
-    "anchor": "hinh-c_4",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },
@@ -3759,16 +3318,16 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình C.5](../figures/images/hinh_c_5.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.5](../figures/images/hinh_c_5.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_5).",
-    "anchor": "hinh-c_5",
+    "question": "Quy định tại 1  ĐIỂM ĐO của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 1  ĐIỂM ĐO (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-1).",
+    "anchor": "phu-luc-c-muc-1",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại ![Hình C.6](../figures/images/hinh_c_6.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.6](../figures/images/hinh_c_6.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_6).",
-    "anchor": "hinh-c_6",
+    "question": "Quy định tại 2  VẬT THỬ của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 2  VẬT THỬ (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-2).",
+    "anchor": "phu-luc-c-muc-2",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },
@@ -3783,13 +3342,6 @@
     "question": "Quy định tại C.6.1.2.1  Nhiên liệu đốt cháy cũi của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.6.1.2.1  Nhiên liệu đốt cháy cũi (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-6-1-2-1).",
     "anchor": "muc-c-6-1-2-1",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình C.7](../figures/images/hinh_c_7.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.7](../figures/images/hinh_c_7.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_7).",
-    "anchor": "hinh-c_7",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },
@@ -3976,13 +3528,6 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại Bảng C.2 - Các tính chất của vật liệu polime của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại Bảng C.2 - Các tính chất của vật liệu polime (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#bang-bang-c-2).",
-    "anchor": "bang-bang-c-2",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại C.6.3.2.3  Dàn nhiên liệu polime của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.6.3.2.3  Dàn nhiên liệu polime (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-6-3-2-3).",
     "anchor": "muc-c-6-3-2-3",
@@ -3997,44 +3542,9 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại 5  KHUNG KIM LOẠI ĐƯỢC PHỦ BẰNG TẤM KIM LOẠI Ở TRÊN ĐỈNH VÀ HAI CẠNH BÊN của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 5  KHUNG KIM LOẠI ĐƯỢC PHỦ BẰNG TẤM KIM LOẠI Ở TRÊN ĐỈNH VÀ HAI CẠNH BÊN (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-5).",
-    "anchor": "phu-luc-c-muc-5",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CONG_AN"
-  },
-  {
-    "question": "Quy định tại 6  KHAY HỨNG NHỎ GIỌT của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 6  KHAY HỨNG NHỎ GIỌT (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#phu-luc-c-muc-6).",
-    "anchor": "phu-luc-c-muc-6",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CONG_AN"
-  },
-  {
-    "question": "Quy định tại ![Hình C.8](../figures/images/hinh_c_8.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.8](../figures/images/hinh_c_8.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_8).",
-    "anchor": "hinh-c_8",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình C.9](../figures/images/hinh_c_9.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.9](../figures/images/hinh_c_9.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_9).",
-    "anchor": "hinh-c_9",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
     "question": "Quy định tại C.6.3.2.5  Các tấm chắn ngoài của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.6.3.2.5  Các tấm chắn ngoài (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-6-3-2-5).",
     "anchor": "muc-c-6-3-2-5",
-    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại ![Hình C.10](../figures/images/hinh_c_10.png) của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại ![Hình C.10](../figures/images/hinh_c_10.png) (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#hinh-c_10).",
-    "anchor": "hinh-c_10",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },
@@ -4070,6 +3580,13 @@
     "question": "Quy định tại C.6.3.4  Xác định nồng độ thiết kế của khí chữa cháy của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại C.6.3.4  Xác định nồng độ thiết kế của khí chữa cháy (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-6-3-4).",
     "anchor": "muc-c-6-3-4",
+    "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
+    "jurisdiction": "CQXD"
+  },
+  {
+    "question": "Quy định tại C.6.3.4  Báo cáo kết quả thử nghiệm của TCVN 7161-1:2022 (ISO 14520-1:2015) Hệ thống chữa cháy bằng khí - Tính chất vật lý và thiết kế hệ thống - Phần 1: Yêu cầu chung là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại C.6.3.4  Báo cáo kết quả thử nghiệm (annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md#muc-c-6-3-4-dup2).",
+    "anchor": "muc-c-6-3-4-dup2",
     "source_file": "annexes/phu_luc_c_qui_trinh_thu_kha_nang_dap_tat_chay_dien_tich.md",
     "jurisdiction": "CQXD"
   },

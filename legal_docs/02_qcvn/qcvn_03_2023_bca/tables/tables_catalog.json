@@ -12,7 +12,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 01 (Phần 4. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 18,
+      "rows_count": 17,
       "columns_count": 7,
       "headers": [
         "STT",
@@ -25,12 +25,10 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 1,
-      "footnotes": [
-        "Chú thích:"
-      ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 11,
       "referenced_by_clauses": [
         "muc-2-1",
         "muc-2-3",
@@ -46,7 +44,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 02 (Phần 4. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 69,
+      "rows_count": 68,
       "columns_count": 7,
       "headers": [
         "STT",
@@ -61,8 +59,8 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 10,
+      "pdf_page_end": 11,
       "referenced_by_clauses": []
     },
     {
@@ -73,7 +71,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 03 (Phần 4. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 22,
+      "rows_count": 21,
       "columns_count": 7,
       "headers": [
         "STT",
@@ -88,8 +86,8 @@
       "json_path": "tables/json/bang_03.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 20,
+      "pdf_page_end": 23,
       "referenced_by_clauses": []
     },
     {
@@ -100,7 +98,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 04 (Phần 4. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 212,
+      "rows_count": 211,
       "columns_count": 7,
       "headers": [
         "STT",
@@ -115,8 +113,8 @@
       "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 40,
       "referenced_by_clauses": []
     },
     {
@@ -127,7 +125,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 05 (Phần 4. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 25,
+      "rows_count": 24,
       "columns_count": 7,
       "headers": [
         "STT",
@@ -142,8 +140,8 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 39,
+      "pdf_page_end": 40,
       "referenced_by_clauses": []
     },
     {
@@ -154,7 +152,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 06 (Phần 4. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 81,
+      "rows_count": 80,
       "columns_count": 7,
       "headers": [
         "STT",
@@ -169,8 +167,8 @@
       "json_path": "tables/json/bang_06.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 43,
+      "pdf_page_end": 44,
       "referenced_by_clauses": []
     },
     {
@@ -181,7 +179,7 @@
       "archetype": "FOOTNOTE_RICH",
       "title": "Bảng 07 (Phần 4. Tổ chức thực hiện)",
       "title_source": "section_context",
-      "rows_count": 19,
+      "rows_count": 18,
       "columns_count": 7,
       "headers": [
         "STT",
@@ -194,12 +192,10 @@
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 1,
-      "footnotes": [
-        "GHI CHÚ:"
-      ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 50,
+      "pdf_page_end": 57,
       "referenced_by_clauses": []
     }
   ]

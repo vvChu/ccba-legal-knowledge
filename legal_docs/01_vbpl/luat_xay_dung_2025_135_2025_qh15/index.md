@@ -14,6 +14,7 @@
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `462` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `462` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `1` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -36,3 +37,7 @@
 - `luat_xay_dung_2025_135_2025_qh15.md` `[L1135–L1231]`: **Mục 1. QUẢN LÝ CHI PHÍ ĐẦU TƯ XÂY DỰNG**
 - `luat_xay_dung_2025_135_2025_qh15.md` `[L1232–L1391]`: **Mục 2. HỢP ĐỒNG XÂY DỰNG**
 - *(… và 3 đề mục cấu trúc khác trong `luat_xay_dung_2025_135_2025_qh15.md`)*
+
+## 3. Bảng Tra Cứu Trọng Tâm (`1` bảng)
+
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (Điều 95. Điều khoản chuyển tiếp)

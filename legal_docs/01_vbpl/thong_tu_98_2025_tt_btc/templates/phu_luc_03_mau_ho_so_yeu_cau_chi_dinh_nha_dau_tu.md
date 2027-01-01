@@ -1,4 +1,14 @@
-# Biểu mẫu: MẪU HỒ SƠ MỜI THẦU DỰ ÁN PPP (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)
+---
+template_id: phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu
+code: phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu
+title: MẪU HỒ SƠ MỜI THẦU DỰ ÁN PPP (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng
+  10 năm 2025 của Bộ trưởng Bộ Tài chính)
+document: 98/2025/TT-BTC
+appendix: Phụ lục
+type: form_template
+---
+
+# Phụ lục — MẪU HỒ SƠ MỜI THẦU DỰ ÁN PPP (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính)
 
 *(Ban hành kèm theo Thông tư số 98/2025/TT-BTC ngày 27/10/2025 của Bộ trưởng Bộ Tài chính)*
 ---
@@ -453,7 +463,7 @@ Chúng tôi cam kết(4):
 
 6. Chúng tôi đồng ý và cam kết chịu mọi trách nhiệm liên quan đối với tất cả nghĩa vụ của nhà đầu tư trong quá trình lựa chọn nhà đầu tư.
 
-Hồ sơ dự thầu này có hiệu lực trong thời gian___ngày [ghi số ngày](5), kể từ ngày có thời điểm đóng thầu.
+Hồ sơ dự thầu này có hiệu lực trong thời gian___ngày [ghi số ngày]\(5\), kể từ ngày có thời điểm đóng thầu.
 
 Đại diện hợp pháp của nhà đầu tư (6)
 

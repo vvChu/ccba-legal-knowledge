@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_iso_19650_1_2021",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c",
+      "code": "PHỤ LỤC A",
+      "title": "Minh họa về các chiến lược liên hợp và phân chia cấu trúc công-te-nơ thông tin",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_minh_hoa_ve_cac_chien_luoc_lien_hop_va_phan_c.md",
+      "sha256": "58e6ff1cec68df96f52a1d4b7f6948014a1bf1aab2edf3a2304de24cce17c63e",
+      "clauses_count": 54,
+      "pdf_page_start": 21,
+      "pdf_page_end": 23,
+      "referenced_by_clauses": []
+    }
+  ]
+}

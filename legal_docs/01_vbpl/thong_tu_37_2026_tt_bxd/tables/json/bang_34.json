@@ -1,0 +1,53 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_34",
+  "table_number": "34",
+  "part_id": null,
+  "title": "Bảng 34 (PHỤ LỤC VI)",
+  "title_source": "section_context",
+  "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 4,
+  "headers": [
+    "Mã hiệu",
+    "Loại công trình, hạng mục công trình, hệ thống kỹ thuật hoặc dây chuyền công nghệ (Bao gồm thông tin cơ bản về quy mô, công suất, đặc điểm kết cấu, công nghệ…)",
+    "Suất chi phí xây dựng",
+    "Suất chi phí thiết bị"
+  ],
+  "rows": [
+    {
+      "Mã hiệu": "(1)",
+      "Loại công trình, hạng mục công trình, hệ thống kỹ thuật hoặc dây chuyền công nghệ (Bao gồm thông tin cơ bản về quy mô, công suất, đặc điểm kết cấu, công nghệ…)": "(2)",
+      "Suất chi phí xây dựng": "(3)",
+      "Suất chi phí thiết bị": "(4)"
+    }
+  ],
+  "footnotes": [
+    "Ghi chú (nếu có): Đ. XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ, SUẤT CHI PHÍ CỦA CHỦ ĐẦU TƯ VÀ ĐƠN VỊ TƯ VẤN I. XÁC ĐỊNH SUẤT VỐN ĐẦU TƯ 1. Nội dung xác định 1.1. Thu thập thông tin, dữ liệu Thông tin, dữ liệu công trình, dự án cần thu thập bao gồm:",
+    "- Thông tin chung về công trình, dự án: nguồn vốn, loại, cấp công trình, quy mô, công suất, địa điểm xây dựng, tiêu chuẩn, quy chuẩn áp dụng, giải pháp thiết kế chủ yếu;",
+    "- Tổng mức đầu tư, dự toán, quyết toán công trình;",
+    "- Các khoản mục chi phí trong tổng mức đầu tư;",
+    "- Thời điểm xác định chi phí, mặt bằng giá xây dựng;",
+    "- Các cơ chế chính sách, căn cứ xác định chi phí. 1.2. Xử lý số liệu Rà soát, loại bỏ chi phí bồi thường, hỗ trợ và tái định cư và các khoản mục chi phí của một số loại công việc theo yêu cầu riêng của công trình, dự án (như chi phí lãi vay trong thời gian thực hiện đầu tư xây dựng (đối với các dự án có sử dụng vốn vay); vốn lưu động ban đầu (đối với các dự án đầu tư xây dựng nhằm mục đích sản xuất, kinh doanh); chi phí đánh giá tác động môi trường và xử lý các tác động của dự án đến môi trường, gia cố đặc biệt về nền móng, chi phí thực hiện BIM…). 1.3. Xác định suất vốn đầu tư Suất vốn đầu tư được xác định theo công thức: Trong đó: SCT: suất vốn đầu tư xây dựng của công trình, dự án; VCT: tổng chi phí đầu tư xây dựng của công trình, dự án sau khi xử lý N: quy mô theo diện tích/thể tích/chiều dài/công suất/năng lực phục vụ của công trình, dự án tương ứng với đơn vị tính được lựa chọn. 1.4. Tổng hợp và sử dụng kết quả Kết quả xác định suất vốn đầu tư phải thể hiện:",
+    "- Tên công trình, dự án;",
+    "- Quy mô, công suất hoặc năng lực phục vụ;",
+    "- Nội dung và phạm vi chi phí tính toán;",
+    "- Thời điểm xác định;",
+    "- Giá trị suất vốn đầu tư và đơn vị tính;",
+    "- Các ghi chú, điều kiện áp dụng (nếu có). 1.5. Trường hợp thu thập được dữ liệu của nhiều công trình, dự án thì cần xử lý, quy đổi kết quả tính toán tại mục Đ.I.1.4 về cùng mặt bằng giá tại địa điểm, thời điểm xác định để quyết định việc sử dụng. 2. Việc phân tích, đánh giá, hiệu chỉnh, quy đổi (nếu có) để sử dụng chỉ tiêu suất vốn đầu tư xây dựng đã tính toán theo hướng dẫn tại mục Đ.I.1 trong xác định sơ bộ tổng mức đầu tư, tổng mức đầu tư của dự án thực hiện theo quy định tại Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng và Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng và phải đảm bảo rõ ràng từng nội dung chi phí, không trùng lặp trong quá trình tính toán, xác định. II. XÁC ĐỊNH SUẤT CHI PHÍ 1. Nội dung xác định 1.1. Thu thập thông tin, dữ liệu Thông tin, dữ liệu cần thu thập bao gồm:",
+    "- Loại công trình, hạng mục công trình, hệ thống kỹ thuật hoặc dây chuyền công nghệ;",
+    "- Quy mô, công suất, năng lực phục vụ hoặc sản lượng;",
+    "- Chi phí theo tổng mức đầu tư, dự toán, quyết toán;",
+    "- Tiêu chuẩn, quy chuẩn áp dụng;",
+    "- Thời điểm xác định chi phí và mặt bằng giá;",
+    "- Các cơ chế chính sách, căn cứ xác định chi phí. 1.2. Xử lý dữ liệu",
+    "- Rà soát phạm vi chi phí phù hợp với mục đích xác định suất chi phí;",
+    "- Loại trừ các khoản chi phí có tính chất đặc thù. 1.3. Xác định suất chi phí Suất chi phí được xác định theo công thức: Trong đó: SC_CT: suất chi phí; CCT: chi phí tương ứng của đối tượng cần tính toán sau khi xử lý, hiệu chỉnh; Q: quy mô, công suất, năng lực phục vụ, sản lượng hoặc chỉ tiêu kỹ thuật tương ứng với đơn vị tính. 1.4. Tổng hợp và sử dụng kết quả Kết quả xác định suất chi phí phải thể hiện:",
+    "- Tên đối tượng xác định suất chi phí;",
+    "- Quy mô, công suất hoặc chỉ tiêu kỹ thuật chủ yếu;",
+    "- Nội dung chi phí tính toán;",
+    "- Giá trị suất chi phí và đơn vị tính;",
+    "- Các lưu ý, điều kiện áp dụng (nếu có) 1.5. Trường hợp thu thập được dữ liệu của nhiều công trình, hạng mục công trình, hệ thống kỹ thuật, dây chuyền công nghệ thì cần xử lý, quy đổi kết quả tính toán tại mục Đ.II.1.4 về cùng mặt bằng giá tại địa điểm, thời điểm xác định để quyết định việc sử dụng. 2. Việc phân tích, đánh giá, hiệu chỉnh, quy đổi (nếu có) để sử dụng chỉ tiêu suất chi phí đã tính toán theo hướng dẫn tại mục Đ.II.1 trong xác định sơ bộ tổng mức đầu tư, tổng mức đầu tư, dự toán xây dựng thực hiện theo quy định tại Nghị định quy định chi tiết về quản lý chi phí đầu tư xây dựng và Thông tư hướng dẫn một số nội dung, phương pháp xác định và quản lý chi phí đầu tư xây dựng và phải đảm bảo rõ ràng từng nội dung chi phí, không trùng lặp trong quá trình tính toán, xác định."
+  ]
+}

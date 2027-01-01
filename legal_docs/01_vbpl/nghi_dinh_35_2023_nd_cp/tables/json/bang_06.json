@@ -1,142 +1,30 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_06",
-  "title": "Bảng 06",
-  "rows_count": 33,
-  "columns_count": 4,
+  "table_number": "06",
+  "part_id": null,
+  "title": "Bảng 06 (PHỤ LỤC VII)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 6,
   "headers": [
-    "Mã định danh LAS-XD",
-    "Tỉnh/thành phố",
-    "Mã định danh LAS-XD",
-    "Tỉnh/thành phố"
+    "STT",
+    "Lĩnh vực hoạt động xây dựng",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng I",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
+    "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
-      "Mã định danh LAS-XD": "LAS-XD 33",
-      "Tỉnh/thành phố": "Kon Tum"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 34",
-      "Tỉnh/thành phố": "Lai Châu"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 35",
-      "Tỉnh/thành phố": "Lâm Đồng"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 36",
-      "Tỉnh/thành phố": "Lạng Sơn"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 37",
-      "Tỉnh/thành phố": "Lào Cai"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 38",
-      "Tỉnh/thành phố": "Long An"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 39",
-      "Tỉnh/thành phố": "Nam Định"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 40",
-      "Tỉnh/thành phố": "Nghệ An"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 41",
-      "Tỉnh/thành phố": "Ninh Bình"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 42",
-      "Tỉnh/thành phố": "Ninh Thuận"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 43",
-      "Tỉnh/thành phố": "Phú Thọ"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 44",
-      "Tỉnh/thành phố": "Phú Yên"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 45",
-      "Tỉnh/thành phố": "Quảng Bình"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 46",
-      "Tỉnh/thành phố": "Quảng Nam"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 47",
-      "Tỉnh/thành phố": "Quảng Ngãi"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 48",
-      "Tỉnh/thành phố": "Quảng Ninh"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 49",
-      "Tỉnh/thành phố": "Quảng Trị"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 50",
-      "Tỉnh/thành phố": "Sóc Trăng"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 51",
-      "Tỉnh/thành phố": "Sơn La"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 52",
-      "Tỉnh/thành phố": "Tây Ninh"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 53",
-      "Tỉnh/thành phố": "Thái Bình"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 54",
-      "Tỉnh/thành phố": "Thái Nguyên"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 55",
-      "Tỉnh/thành phố": "Thanh Hóa"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 56",
-      "Tỉnh/thành phố": "Thừa Thiên Huế"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 57",
-      "Tỉnh/thành phố": "Tiền Giang"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 58",
-      "Tỉnh/thành phố": "Thành phố Hồ Chí Minh"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 59",
-      "Tỉnh/thành phố": "Trà Vinh"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 60",
-      "Tỉnh/thành phố": "Tuyên Quang"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 61",
-      "Tỉnh/thành phố": "Vĩnh Long"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 62",
-      "Tỉnh/thành phố": "Vĩnh Phúc"
-    },
-    {
-      "Mã định danh LAS-XD": "LAS-XD 63",
-      "Tỉnh/thành phố": "Yên Bái"
-    },
-    {
-      "Mã định danh LAS-XD": "",
-      "Tỉnh/thành phố": ""
+      "STT": "3.5",
+      "Lĩnh vực hoạt động xây dựng": "Thiết kế, thẩm tra thiết kế xây dựng công trình công nghiệp năng lượng (không bao gồm các nội dung về công nghệ thuộc chuyên ngành điện), gồm:\n3.5.1. Nhiệt điện, điện địa nhiệt\n3.5.2. Điện hạt nhân\n3.5.3. Thủy điện\n3.5.4. Điện gió, điện mặt trời, điện thủy triều\n3.5.5. Điện sinh khối, điện rác, điện khí biogas\n3.5.6. Đường dây và trạm biến áp",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng I": "Được thiết kế, thẩm tra thiết kế xây dựng tất cả các cấp công trình cùng loại.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II": "Được thiết kế, thẩm tra thiết kế xây dựng các công trình cùng loại từ cấp II trở xuống.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III": "Được thiết kế, thẩm tra thiết kế xây dựng các công trình cùng loại từ cấp III trở xuống.",
+      "Ghi chú": "Trường hợp tổ chức được cấp chứng chỉ năng lực với một hoặc một số bộ môn của thiết kế xây dựng thì phạm vi thiết kế, thẩm tra thiết kế xây dựng áp dụng đối với bộ môn đó tương ứng với từng hạng chứng chỉ."
     }
   ],
   "footnotes": []

@@ -1,41 +1,38 @@
 ---
-title: Mẫu số 15 - PHIẾU THÔNG BÁO BỔ SUNG, HOÀN THIỆN HỒ SƠ
+title: Mẫu số 15 - Phiếu thông báo bổ sung, hoàn thiện hồ sơ
 document: 217/2026/NĐ-CP
 appendix: Phụ lục I
 form_number: Mẫu số 15
 type: form_template
-usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu số 15 — PHIẾU THÔNG BÁO BỔ SUNG, HOÀN THIỆN HỒ SƠ
-*(Kèm theo Phụ lục I 217/2026/NĐ-CP)*
+# Mẫu số 15 — Phiếu thông báo bổ sung, hoàn thiện hồ sơ
+*(Kèm theo 217/2026/NĐ-CP)*
 ---
 
-__Mẫu số 15__
+**Mẫu số 15**
 
-__CƠ QUAN CHUYÊN MÔN  
-VỀ XÂY DỰNG1  
--------__
+**CƠ QUAN CHUYÊN MÔN
+VỀ XÂY DỰNG1
+-------**
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc  
----------------__
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+---------------**
 
 Số: ...
 
 *..., ngày ... tháng ... năm ...*
 
- 
-
-__PHIẾU THÔNG BÁO BỔ SUNG, HOÀN THIỆN HỒ SƠ__
+**PHIẾU THÔNG BÁO BỔ SUNG, HOÀN THIỆN HỒ SƠ**
 
 Kính gửi: *(Cơ quan chuẩn bị dự án).*
 
-* (Cơ quan chuyên môn về xây dựng)* đã tiếp nhận hồ sơ của *(cơ quan chuẩn bị dự án)* trình thẩm định Báo cáo nghiên cứu khả thi *(tên dự án/công trình của dự án)* theo Tờ trình số ... ngày ... tháng ... năm ... Sau khi nghiên cứu, *(cơ quan chuyên môn về xây dựng)* đề nghị *(cơ quan chuẩn bị dự án)* bổ sung một số nội dung sau:
+*(Cơ quan chuyên môn về xây dựng)* đã tiếp nhận hồ sơ của *(cơ quan chuẩn bị dự án)* trình thẩm định Báo cáo nghiên cứu khả thi *(tên dự án/công trình của dự án)* theo Tờ trình số ... ngày ... tháng ... năm ... Sau khi nghiên cứu, *(cơ quan chuyên môn về xây dựng)* đề nghị *(cơ quan chuẩn bị dự án)* bổ sung một số nội dung sau:
 
-**1.** ...
+1. ...
 
-**2.** ...
+2. ...
 
 ...
 
@@ -47,13 +44,11 @@ Căn cứ quy định tại khoản 5 Điều 36 Nghị định số ... /NĐ-CP
 
 Trên đây là ý kiến của *(cơ quan chuyên môn về xây dựng),* đề nghị *(cơ quan chuẩn bị dự án)* nghiên cứu, thực hiện theo quy định.
 
- 
-
-__*Nơi nhận:*__  
-- Như trên;  
+***Nơi nhận:***
+- Như trên;
 - Lưu:...
 
-__CƠ QUAN CHUYÊN MÔN VỀ XÂY DỰNG__  
+**CƠ QUAN CHUYÊN MÔN VỀ XÂY DỰNG**
 *(Ký, ghi rõ họ và tên, chức vụ và đóng dấu)*
 
 _______________________________

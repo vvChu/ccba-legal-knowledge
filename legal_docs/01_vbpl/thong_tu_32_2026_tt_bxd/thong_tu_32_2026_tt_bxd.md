@@ -245,5 +245,11 @@ e) Dự kiến phương án xử lý đối với công trình sau khi hết th�
 **Ghi chú:**  
 (1) Cấp công trình xác định theo Thông tư quy định chi tiết về cấp công trình xây dựng phục vụ quản lý hoạt động xây dựng do Bộ trưởng Bộ Xây dựng ban hành.
 
+---
 
+## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
+> [!TIP]
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./tables/`](./tables/):
+
+- 📊 **[Phụ lục: CÔNG TRÌNH DÂN DỤNG; CÔNG TRÌNH SẢN XUẤT VẬT LIỆU, SẢN PHẨM XÂY DỰNG, CÔNG TRÌNH CÔNG NGHIỆP NHẸ; CÔNG TRÌNH HẠ TÀNG KỸ THUẬT PHẢI QUAN TRẮC TRONG QUÁ TRÌNH KHA](./annexes/phu_luc_cong_trinh_dan_dung_cong_trinh_san_xuat.md)**

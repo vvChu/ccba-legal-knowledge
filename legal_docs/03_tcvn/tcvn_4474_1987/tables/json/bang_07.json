@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_07",
   "table_number": "7",
-  "table_title": "Bảng 7",
+  "part_id": null,
+  "title": "Bảng 7",
+  "title_source": "caption",
   "archetype": "FOOTNOTE_RICH",
+  "unit": null,
+  "rows_count": 6,
+  "columns_count": 5,
   "headers": [
     "Đường kính ống (mm)",
     "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất",
@@ -12,18 +18,52 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
-      "Đường kính ống (mm)": "50\n75\n100\n125\n150\n200",
-      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống\n0,8 đường kính ống",
-      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,02\n0,015\n0,008\n0,006\n0,005\n0,005",
-      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống\n0,5 đường kính ống",
-      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,02\n0,02\n0,012\n0,01\n0,007\n0,005"
+      "Đường kính ống (mm)": "50",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,02",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,02"
+    },
+    {
+      "Đường kính ống (mm)": "75",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,015",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,02"
+    },
+    {
+      "Đường kính ống (mm)": "100",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,008",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,012"
+    },
+    {
+      "Đường kính ống (mm)": "125",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,006",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,01"
+    },
+    {
+      "Đường kính ống (mm)": "150",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,005",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,007"
+    },
+    {
+      "Đường kính ống (mm)": "200",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dầy lớn nhất": "0,8 đường kính ống",
+      "Đường kính ống thoát nước sản xuất không bẩn và nước mưa — Độ dốc nhỏ nhất": "0,005",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dầy lớn nhất": "0,5 đường kính ống",
+      "Đường kính ống thoát nước sản xuất nhiễm bẩn — Độ dốc nhỏ nhất": "0,005"
     }
   ],
-  "footnotes": {
-    "fn_1": "**CHÚ THÍCH 1:** ống có đường kính lớn hơn 200mm độ dốc nhỏ nhất xác định theo tốc độ tự làm sạch nhỏ nhất của nước thải ở độ đầy thiết kế theo quy định trong tiêu chuẩn “ Thoát nước đô thị. Tiêu chuẩn thiết kế”.",
-    "fn_2": "**CHÚ THÍCH 2:** Độ dốc lớn nhất của đường ống thoát nước không được vượt quá 0,15 ( trừ đường ống nhánh dài đến 1,5m nối từ dụng cụ vệ sinh).",
-    "fn_3": "**CHÚ THÍCH 3:** Kích thước và độ dốc rãnh cần quy định theo điều kiện đảm bảo tốc độ tự làm sạch của nước thải. Độ dầy rãnh không quá 0,8m chiều cao rãnh. Chiều rộng rãnh không nhỏ hơn 0,2m.",
-    "fn_4": "**CHÚ THÍCH 4:** Chiều rộng rãnh quy định theo tính toán thủy lực và theo cấu tạo, nhưng khi chiều cao rãnh lớn hơn 0,5m chiều rộng rãnh phải không nhỏ hơn 0,7m."
-  }
+  "footnotes": [
+    "CHÚ THÍCH 1: ống có đường kính lớn hơn 200mm độ dốc nhỏ nhất xác định theo tốc độ tự làm sạch nhỏ nhất của nước thải ở độ đầy thiết kế theo quy định trong tiêu chuẩn “ Thoát nước đô thị. Tiêu chuẩn thiết kế”.",
+    "CHÚ THÍCH 2: Độ dốc lớn nhất của đường ống thoát nước không được vượt quá 0,15 ( trừ đường ống nhánh dài đến 1,5m nối từ dụng cụ vệ sinh).",
+    "CHÚ THÍCH 3: Kích thước và độ dốc rãnh cần quy định theo điều kiện đảm bảo tốc độ tự làm sạch của nước thải. Độ dầy rãnh không quá 0,8m chiều cao rãnh. Chiều rộng rãnh không nhỏ hơn 0,2m.",
+    "CHÚ THÍCH 4: Chiều rộng rãnh quy định theo tính toán thủy lực và theo cấu tạo, nhưng khi chiều cao rãnh lớn hơn 0,5m chiều rộng rãnh phải không nhỏ hơn 0,7m."
+  ]
 }

@@ -1,13 +1,19 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
+  "table_number": "05",
+  "part_id": null,
   "title": "Bảng 05",
-  "rows_count": 2,
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 2,
   "headers": [
     "[ ] Bằng độc quyền kiểu dáng công nghiệp",
     "Số Bằng độc quyền: [ ] Gia hạn toàn bộ văn bằng bảo hộ [ ] Gia hạn một phần văn bằng bảo hộ (trường hợp văn bằng bảo hộ có nhiều phương án): ..."
   ],
-  "records": [
+  "rows": [
     {
       "[ ] Bằng độc quyền kiểu dáng công nghiệp": "[ ] Giấy chứng nhận đăng ký nhãn hiệu",
       "Số Bằng độc quyền: [ ] Gia hạn toàn bộ văn bằng bảo hộ [ ] Gia hạn một phần văn bằng bảo hộ (trường hợp văn bằng bảo hộ có nhiều phương án): ...": "Số Giấy chứng nhận: [ ] Gia hạn toàn bộ danh mục hàng hóa, dịch vụ [ ] Gia hạn một phần danh mục hàng hóa, dịch vụ (nêu nhóm hoặc hàng hóa, dịch vụ cụ thể):"

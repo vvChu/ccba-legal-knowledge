@@ -12,17 +12,17 @@
 
 - [Toàn văn Quy phạm](./tcvn_9381_2012.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `149` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `149` cặp đối soát.
-- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `6` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `145` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `145` cặp đối soát.
+- [Bảng Tra Cứu Số Liệu 2D](./tables/) — `4` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `4` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
 - [1  PHẠM VI ÁP DỤNG](./tcvn_9381_2012.md#muc-1) `[L56–L57]`
-- [1.1  Tiêu chuẩn này áp dụng để đánh giá mức độ nguy hiểm của kết cấu nhà, kết quả đánh giá phục vụ cho vi](./tcvn_9381_2012.md#muc-1-1) `[L60–L61]`
-- [1.2  Khi đánh giá mức độ nguy hiểm đối với công trình công nghiệp, công cộng, nhà cao tầng có yêu cầu đặc](./tcvn_9381_2012.md#muc-1-2) `[L64–L65]`
+- [1.1  Tiêu chuẩn này áp dụng để đánh giá mức độ nguy hiểm của kết cấu nhà, kết quả đánh giá phục vụ cho vi…](./tcvn_9381_2012.md#muc-1-1) `[L60–L61]`
+- [1.2  Khi đánh giá mức độ nguy hiểm đối với công trình công nghiệp, công cộng, nhà cao tầng có yêu cầu đặc…](./tcvn_9381_2012.md#muc-1-2) `[L64–L65]`
 - [2  TÀI LIỆU VIỆN DẪN](./tcvn_9381_2012.md#muc-2) `[L68–L77]`
 - [3  KÝ HIỆU](./tcvn_9381_2012.md#muc-3) `[L80–L175]`
 - [4  TRÌNH TỰ ĐÁNH GIÁ MỨC ĐỘ NGUY HIỂM CỦA NHÀ](./tcvn_9381_2012.md#muc-4) `[L178–L179]`
@@ -35,17 +35,15 @@
 - [5.1  Nguyên tắc đánh giá tổng hợp](./tcvn_9381_2012.md#muc-5-1) `[L216–L225]`
 - [5.2  Đánh giá mức độ nguy hiểm của cấu kiện](./tcvn_9381_2012.md#muc-5-2) `[L228–L229]`
 - [5.2.1  Nguyên tắc chung](./tcvn_9381_2012.md#muc-5-2-1) `[L232–L233]`
-- [5.2.1.1  Cấu kiện nguy hiểm là những cấu kiện mà khả năng chịu lực, vết nứt và biến dạng không đáp ứng đư](./tcvn_9381_2012.md#muc-5-2-1-1) `[L236–L237]`
-- *(… và 62 điều/mục khác trong `clauses.json`)*
+- [5.2.1.1  Cấu kiện nguy hiểm là những cấu kiện mà khả năng chịu lực, vết nứt và biến dạng không đáp ứng đư…](./tcvn_9381_2012.md#muc-5-2-1-1) `[L236–L237]`
+- *(… và 53 điều/mục khác trong `clauses.json`)*
 
-## 3. Bảng Tra Cứu Trọng Tâm (`6` bảng)
+## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 
 - [`bang_b_1`](./tables/csv/bang_b_1.csv): Bảng B.1 - Vết nứt do tác động của lực trong kết cấu bê tông cốt thép
 - [`bang_b_2`](./tables/csv/bang_b_2.csv): Bảng B.2 - Vết nứt trong dầm bê tông cốt thép
 - [`bang_c_1`](./tables/csv/bang_c_1.csv): Bảng C.1 - Nguyên nhân gây nứt trong tường
 - [`bang_phu_luc_b`](./tables/csv/bang_phu_luc_b.csv): Bảng Phụ lục B
-- [`bang_phu_luc_c`](./tables/csv/bang_phu_luc_c.csv): Bảng Phụ lục C
-- [`bang_phu_luc_c_2`](./tables/csv/bang_phu_luc_c_2.csv): Bảng Phụ lục C (Phần 2)
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

@@ -12,10 +12,9 @@
 
 - [Toàn văn Quy phạm](./qcvn_12_2014_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `424` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `424` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `382` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `382` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `17` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `1` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `13` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -35,11 +34,7 @@
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng 5 - Mã IP thấp nhất cho phép của thiết bị điện
 - [`bang_06`](./tables/csv/bang_06.csv): Bảng 6 - Điện trở cách điện thấp nhất cho phép
 - [`bang_c_1`](./tables/csv/bang_c_1.csv): Bảng C.1 - Độ rọi nhỏ nhất cho phép theo đặc điểm công việc
-- [`bang_c_2`](./tables/csv/bang_c_2.csv): Bảng C.2 - Độ rọi nhỏ nhất cho phép trên bề mặt làm việc khi sử dụng hệ thống chiếu sáng nhân t
+- [`bang_c_2`](./tables/csv/bang_c_2.csv): Bảng C.2 - Độ rọi nhỏ nhất cho phép trên bề mặt làm việc khi sử dụng hệ thống chiếu sáng nhân t…
 - [`bang_c_3`](./tables/csv/bang_c_3.csv): Bảng C.3 - Độ rọi nhỏ nhất cho phép tại các diện tích dùng chung trong nhà công cộng
-- [`bang_d_1`](./tables/csv/bang_d_1.csv): Bảng D.1 - Những biện pháp cần thiết để hạn chế chói lóa phản xạ từ bề mặt làm việc có đặc tính
+- [`bang_d_1`](./tables/csv/bang_d_1.csv): Bảng D.1 - Những biện pháp cần thiết để hạn chế chói lóa phản xạ từ bề mặt làm việc có đặc tính…
 - *(Xem đầy đủ `17` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
-
-## 4. Biểu Mẫu Hành Chính (`1` mẫu)
-
-- [bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy.md): Biểu mẫu Hành chính — QCVN 12:2014/BXD Quy chuẩn kỹ thuật quốc gia QCVN 12:2014/BXD về Hệ thống

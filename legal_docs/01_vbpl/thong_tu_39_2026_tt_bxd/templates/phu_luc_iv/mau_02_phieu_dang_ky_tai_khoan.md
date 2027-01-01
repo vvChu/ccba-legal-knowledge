@@ -1,34 +1,33 @@
 ---
-title: Mẫu số 02 - PHIẾU ĐĂNG KÝ TÀI KHOẢN
+title: Mẫu số 02 - Phiếu đăng ký tài khoản
 document: 39/2026/TT-BXD
 appendix: Phụ lục IV
 form_number: Mẫu số 02
 type: form_template
-usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu số 02 — PHIẾU ĐĂNG KÝ TÀI KHOẢN
-*(Kèm theo Phụ lục IV 39/2026/TT-BXD)*
+# Mẫu số 02 — Phiếu đăng ký tài khoản
+*(Kèm theo 39/2026/TT-BXD)*
 ---
 
-__Mẫu số 02. Phiếu đăng ký tài khoản__
+**Mẫu số 02. Phiếu đăng ký tài khoản**
 
-__TÊN CƠ QUAN/TỔ CHỨC  
--------__
+**TÊN CƠ QUAN/TỔ CHỨC
+-------**
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc   
----------------__
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc 
+---------------**
 
 *……………, ngày … tháng … năm ……*
 
-__PHIẾU ĐĂNG KÝ TÀI KHOẢN__
+**PHIẾU ĐĂNG KÝ TÀI KHOẢN**
 
 Kính gửi: *(tên cơ quan quản lý, vận hành hệ thống)*
 
-......................... *(tên Cơ quan/Tổ chức) *đề nghị *(tên cơ quan quản lý, vận hành hệ thống) *cấp tài khoản để cung cấp, cập nhật thông tin, dữ liệu lên Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng và chỉ số giá xây dựng với các thông tin như sau:
+......................... *(tên Cơ quan/Tổ chức)* đề nghị *(tên cơ quan quản lý, vận hành hệ thống)* cấp tài khoản để cung cấp, cập nhật thông tin, dữ liệu lên Hệ thống thông tin, dữ liệu về định mức xây dựng, giá xây dựng và chỉ số giá xây dựng với các thông tin như sau:
 
-__1. Thông tin cơ quan/tổ chức đăng ký__
+**1. Thông tin cơ quan/tổ chức đăng ký**
 
 - Tên cơ quan/tổ chức: ......................................................................................
 
@@ -46,7 +45,7 @@ __1. Thông tin cơ quan/tổ chức đăng ký__
 
 - Kinh nghiệm/lịch sử hoạt động: .....................................................................
 
-__2. Thông tin về những người quản lý, sử dụng tài khoản__
+**2. Thông tin về những người quản lý, sử dụng tài khoản**
 
 2.1. Họ và tên: ........................................................ Giới tính: .........................
 
@@ -82,24 +81,24 @@ __2. Thông tin về những người quản lý, sử dụng tài khoản__
 
 2.3. Thông tin khác (nếu có):
 
-__3. Thông tin, dữ liệu đăng ký cung cấp, cập nhật__
+**3. Thông tin, dữ liệu đăng ký cung cấp, cập nhật**
 
 □ Định mức xây dựng □ Giá xây dựng
 
 □ Giá các yếu tố chi phí □ Chỉ số giá xây dựng
 
-__4. Một số nội dung khác:__ Nếu được cấp tài khoản, phần mềm đăng ký sử dụng
+**4. Một số nội dung khác:** Nếu được cấp tài khoản, phần mềm đăng ký sử dụng
 
 □ Phần mềm lập dự toán □ Phần mềm tính chỉ số giá
 
 □ Phần mềm tính suất vốn đầu tư □ Tra cứu CSDL - Cổng thông tin điện tử
 
-__*Ghi chú:*__ Sau khi hoàn thiện vui lòng gửi Phiếu đăng ký tài khoản về *(tên cơ quan quản lý, vận hành hệ thống)* – 80 Trần Hưng Đạo, phường Cửa Nam, thành phố Hà Nội và bản chụp Phiếu đăng ký tài khoản về email csdl.cuckinhtexaydung@moc.gov.vn.
+***Ghi chú:*** Sau khi hoàn thiện vui lòng gửi Phiếu đăng ký tài khoản về *(tên cơ quan quản lý, vận hành hệ thống)* – 80 Trần Hưng Đạo, phường Cửa Nam, thành phố Hà Nội và bản chụp Phiếu đăng ký tài khoản về email csdl.cuckinhtexaydung@moc.gov.vn.
 
-__*  
-Nơi nhận:  
-*__- Như kính gửi;  
+***
+Nơi nhận:
+***- Như kính gửi;
 - Lưu….
 
-__THỦ TRƯỞNG CƠ QUAN/TỔ CHỨC  
-__*(Ký tên, đóng dấu)*
+**THỦ TRƯỞNG CƠ QUAN/TỔ CHỨC
+***(Ký tên, đóng dấu)*

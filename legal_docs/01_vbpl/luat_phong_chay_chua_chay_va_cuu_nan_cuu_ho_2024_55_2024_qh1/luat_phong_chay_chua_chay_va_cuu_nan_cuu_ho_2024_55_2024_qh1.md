@@ -108,7 +108,8 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 <a id="dieu-2-khoan-18"></a>
 **18.** *Nghiệm thu về phòng cháy và chữa cháy* là việc kiểm tra, đối chiếu thực tế thi công dự án đầu tư xây dựng công trình, công trình, phương tiện giao thông với hồ sơ thiết kế đã được thẩm định.
 
-19*.* *Kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy* là việc cơ quan quản lý chuyên ngành có thẩm quyền kiểm tra kết quả nghiệm thu về phòng cháy và chữa cháy đối với dự án đầu tư xây dựng công trình, công trình, phương tiện giao thông.
+<a id="dieu-2-khoan-19"></a>
+**19.** *Kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy* là việc cơ quan quản lý chuyên ngành có thẩm quyền kiểm tra kết quả nghiệm thu về phòng cháy và chữa cháy đối với dự án đầu tư xây dựng công trình, công trình, phương tiện giao thông.
 
 <a id="dieu-2-khoan-20"></a>
 **20.** *Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ* là cơ sở dữ liệu chuyên ngành để phục vụ quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ và các mục đích khác; được kết nối, chia sẻ với Cơ sở dữ liệu tổng hợp quốc gia và các cơ sở dữ liệu khác có liên quan.
@@ -116,7 +117,8 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 <a id="dieu-2-khoan-21"></a>
 **21.** *Cơ quan quản lý chuyên ngành* là cơ quan thực hiện chức năng quản lý nhà nước về một lĩnh vực nhất định liên quan đến phòng cháy, chữa cháy, bao gồm: cơ quan Công an, cơ quan chuyên môn về xây dựng và cơ quan đăng kiểm.
 
-22.* Hạ tầng phòng cháy và chữa cháy* bao gồm mạng lưới trụ sở, doanh trại, công trình, hệ thống cung cấp nước, hệ thống giao thông và hệ thống thông tin liên lạc phục vụ phòng cháy và chữa cháy.
+<a id="dieu-2-khoan-22"></a>
+**22.** Hạ tầng phòng cháy và chữa cháy* bao gồm mạng lưới trụ sở, doanh trại, công trình, hệ thống cung cấp nước, hệ thống giao thông và hệ thống thông tin liên lạc phục vụ phòng cháy và chữa cháy.
 
 
 <a id="dieu-3"></a>
@@ -815,10 +817,10 @@ c) Giám đốc Công an cấp tỉnh và Trưởng Công an cấp huyện đư�
 ### Điều 27. Nguồn nước chữa cháy
 
 <a id="dieu-27-khoan-1"></a>
-**1.** Nguồn nước chữa cháy lấy từ trụ nước chữa cháy thuộc hệ thống cấp nước tập trung, hệ thống cấp nước chữa cháy, bồn, bể, ao, hồ, sông, suối, kênh hoặc nguồn nước sẵn có khác.
+**1.** Nguồn nước chữa cháy lấy từ trụ nước chữa cháy thuộc hệ thống cấp nước tập trung, hệ thống cấp nước chữa cháy, bồn, bể, ao, hồ, sông, suối, kênh hoặc nguồn nước sẵn có khác.
 
 <a id="dieu-27-khoan-2"></a>
-**2.** Trên hệ thống cấp nước tập trung bố trí các trụ nước chữa cháy theo tiêu chuẩn, quy chuẩn kỹ thuật bảo đảm yêu cầu cấp nước phục vụ chữa cháy. Chi phí sử dụng nước từ hệ thống cấp nước tập trung do cơ quan Công an sử dụng để chữa cháy và thực tập phương án chữa cháy, cứu nạn, cứu hộ được chi trả từ ngân sách nhà nước.
+**2.** Trên hệ thống cấp nước tập trung bố trí các trụ nước chữa cháy theo tiêu chuẩn, quy chuẩn kỹ thuật bảo đảm yêu cầu cấp nước phục vụ chữa cháy. Chi phí sử dụng nước từ hệ thống cấp nước tập trung do cơ quan Công an sử dụng để chữa cháy và thực tập phương án chữa cháy, cứu nạn, cứu hộ được chi trả từ ngân sách nhà nước.
 
 <a id="dieu-27-khoan-3"></a>
 **3.** Tại khu vực bồn, bể, ao, hồ, sông, suối, kênh trong đô thị, khu dân cư tập trung bố trí các điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước phục vụ chữa cháy.
@@ -1392,7 +1394,8 @@ __ĐIỀU KHOẢN THI HÀNH__
 <a id="dieu-53"></a>
 ### Điều 53. Sửa đổi, bổ sung một số điều của các luật có liên quan
 
-1.__ __Bổ sung điểm d vào sau điểm c khoản 3 Điều 10 của Luật Phòng chống thiên tai số 33/2013/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 60/2020/QH14 và Luật số 18/2023/QH15 như sau: 
+<a id="dieu-53-khoan-1"></a>
+**1.** __Bổ sung điểm d vào sau điểm c khoản 3 Điều 10 của Luật Phòng chống thiên tai số 33/2013/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 60/2020/QH14 và Luật số 18/2023/QH15 như sau:
 
 “d) Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.”.
 
@@ -1479,5 +1482,3 @@ __CHỦ TỊCH QUỐC HỘI
 Trần Thanh Mẫn__
 
 __ __
-
-

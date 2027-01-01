@@ -1,0 +1,25 @@
+# SHA-256 verified verbatim KaTeX receipts for Thông tư 36/2026/TT-BXD (<w:pict> table formulas)
+rId47:
+  formula_id: F_TT36_2026_BANG_3_8_VL
+  sha256: d9c3e14bcaaa
+  latex: \sum_{j=1}^{n} Q_j \times D_j^{\text{vl}}
+rId48:
+  formula_id: F_TT36_2026_BANG_3_8_NC
+  sha256: 4fcf4957b4c1
+  latex: \sum_{j=1}^{m} Q_j \times D_j^{\text{nc}} \times K_{\text{nc}}
+rId49:
+  formula_id: F_TT36_2026_BANG_3_8_M
+  sha256: 7b45921704d2
+  latex: \sum_{j=1}^{l} Q_j \times D_j^{\text{m}} \times K_{\text{m}}
+rId60:
+  formula_id: F_TT36_2026_BANG_KS_VL
+  sha256: 1fa4119e9c92
+  latex: \sum_{j=1}^{m} Q_j \times D_j^{\text{vl}}
+rId61:
+  formula_id: F_TT36_2026_BANG_KS_NC
+  sha256: 6d404f32cb90
+  latex: \sum_{j=1}^{m} Q_j \times D_j^{\text{nc}}
+rId62:
+  formula_id: F_TT36_2026_BANG_KS_MKS
+  sha256: a935a5004ac7
+  latex: \sum_{j=1}^{m} Q_j \times D_j^{\text{mks}}

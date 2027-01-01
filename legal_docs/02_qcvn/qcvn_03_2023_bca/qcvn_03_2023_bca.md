@@ -8,7 +8,7 @@ description: QCVN 03:2023/BCA — Quy chuẩn kỹ thuật quốc gia về Phư�
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2023-10-24'
 resource: legal_docs/02_qcvn/qcvn_03_2023_bca/qcvn_03_2023_bca.md
 id: QCVN-03-2023-BCA
 doc_id: QCVN-03-2023-BCA
@@ -23,7 +23,7 @@ pdf_anchor:
   path: ./sources/qcvn_03_2023_bca.pdf
   sha256: e1d0d1961ef9bd97ce4ded969ac84a91b24be0e73fdaf0c9da18027426a1387f
   cong_bao_number: 56/2023/TT-BCA
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 relations:
   replaces: QCVN-03-2021-BCA
 artifacts:
@@ -974,11 +974,11 @@ GHI CHÚ:
 <a id="muc-3-1-1"></a>
 ### 3.1.1  Phương thức kiểm tra, thử nghiệm, đánh giá chất lượng mẫu phương tiện phòng cháy và chữa cháy:
 
-a) \- Thực hiện thử nghiệm, kiểm định theo các chỉ tiêu kỹ thuật được quy định tại Phần 2 của Quy chuẩn này và cấp giấy chứng nhận kiểm định đối phương tiện phòng cháy và chữa cháy trước khi đưa vào lưu thông theo đúng quy định của pháp luật.
+a) Thực hiện thử nghiệm, kiểm định theo các chỉ tiêu kỹ thuật được quy định tại Phần 2 của Quy chuẩn này và cấp giấy chứng nhận kiểm định đối phương tiện phòng cháy và chữa cháy trước khi đưa vào lưu thông theo đúng quy định của pháp luật.
 
-b) \- Phương tiện phòng cháy và chữa cháy được sản xuất bởi cơ sở sản xuất trong nước có công nghệ dây chuyền và quy trình sản xuất phương tiện phòng cháy và chữa cháy đã được cơ quan có thẩm quyền chứng nhận và duy trì ổn định hệ thống quản lý chất lượng theo tiêu chuẩn ISO 9001 và đã được kiểm định, cấp giấy chứng nhận kiểm định có các chỉ tiêu kỹ thuật phù hợp với Quy chuẩn này thì khi thực hiện kiểm định các phương tiện tiếp theo không yêu cầu phải thử nghiệm các chỉ tiêu kỹ thuật có đánh dấu (*) nêu tại cột “Chỉ tiêu kỹ thuật” thuộc Phần 2 của Quy chuẩn này (các chỉ tiêu kỹ thuật có đánh dấu (*) nêu tại cột “Chỉ tiêu kỹ thuật” trước đó đã được thử nghiệm, đánh giá chất lượng phù hợp với Quy chuẩn này).
+b) Phương tiện phòng cháy và chữa cháy được sản xuất bởi cơ sở sản xuất trong nước có công nghệ dây chuyền và quy trình sản xuất phương tiện phòng cháy và chữa cháy đã được cơ quan có thẩm quyền chứng nhận và duy trì ổn định hệ thống quản lý chất lượng theo tiêu chuẩn ISO 9001 và đã được kiểm định, cấp giấy chứng nhận kiểm định có các chỉ tiêu kỹ thuật phù hợp với Quy chuẩn này thì khi thực hiện kiểm định các phương tiện tiếp theo không yêu cầu phải thử nghiệm các chỉ tiêu kỹ thuật có đánh dấu (*) nêu tại cột “Chỉ tiêu kỹ thuật” thuộc Phần 2 của Quy chuẩn này (các chỉ tiêu kỹ thuật có đánh dấu (*) nêu tại cột “Chỉ tiêu kỹ thuật” trước đó đã được thử nghiệm, đánh giá chất lượng phù hợp với Quy chuẩn này).
 
-c) \- Số lượng mẫu phương tiện để thử nghiệm, kiểm định được lấy tương ứng theo từng loại phương tiện quy định tại Phần 2 của Quy chuẩn này; mẫu do đơn vị kiểm định trực tiếp lấy mẫu. Các mẫu phương tiện phòng cháy và chữa cháy sau khi thử nghiệm, kiểm định đơn vị trực tiếp kiểm định phải trả lại cho đơn vị đề nghị kiểm định (trừ các phương tiện phòng cháy và chữa cháy bị tiêu hao trong quá trình thử nghiệm).
+c) Số lượng mẫu phương tiện để thử nghiệm, kiểm định được lấy tương ứng theo từng loại phương tiện quy định tại Phần 2 của Quy chuẩn này; mẫu do đơn vị kiểm định trực tiếp lấy mẫu. Các mẫu phương tiện phòng cháy và chữa cháy sau khi thử nghiệm, kiểm định đơn vị trực tiếp kiểm định phải trả lại cho đơn vị đề nghị kiểm định (trừ các phương tiện phòng cháy và chữa cháy bị tiêu hao trong quá trình thử nghiệm).
 
 
 <a id="muc-3-1-2"></a>
@@ -986,9 +986,9 @@ c) \- Số lượng mẫu phương tiện để thử nghiệm, kiểm định �
 
 Các phương tiện phòng cháy và chữa cháy thuộc danh mục phải kiểm định về phòng cháy và chữa cháy theo quy định của pháp luật, đã được cơ quan có thẩm quyền của nước sở tại cấp phép thực hiện kiểm định thì cơ quan Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ có thẩm quyền căn cứ kết quả kiểm định của cơ quan, tổ chức nước ngoài để xem xét cấp giấy chứng nhận kiểm định trên cơ sở các yêu cầu sau:
 
-a) \- Cơ quan, tổ chức nước ngoài có chứng chỉ được cơ quan có thẩm quyền công nhận phù hợp tiêu chuẩn ISO/IEC 17025 - Yêu cầu chung đối với năng lực của các phòng thử nghiệm và hiệu chuẩn, kèm theo phạm vi công nhận phù hợp với phạm vi đề nghị thừa nhận hoặc đã được Bộ Công an ký kết thừa nhận kết quả thử nghiệm, kiểm định.
+a) Cơ quan, tổ chức nước ngoài có chứng chỉ được cơ quan có thẩm quyền công nhận phù hợp tiêu chuẩn ISO/IEC 17025 - Yêu cầu chung đối với năng lực của các phòng thử nghiệm và hiệu chuẩn, kèm theo phạm vi công nhận phù hợp với phạm vi đề nghị thừa nhận hoặc đã được Bộ Công an ký kết thừa nhận kết quả thử nghiệm, kiểm định.
 
-b) \- Kết quả kiểm định của cơ quan, tổ chức nước ngoài là kết quả kiểm định cho mẫu phương tiện còn hiệu lực tại thời điểm đề nghị cấp giấy chứng nhận kiểm định hoặc kết quả kiểm định cho các loại phương tiện đề nghị cấp giấy chứng nhận kiểm định; và phải bảo đảm các chỉ tiêu kỹ thuật thử nghiệm đáp ứng đầy đủ mức yêu cầu của quy chuẩn, tiêu chuẩn Việt Nam tương ứng hoặc tiêu chuẩn nước ngoài, tiêu chuẩn quốc tế đã được cơ quan có thẩm quyền cho phép áp dụng tại Việt Nam.
+b) Kết quả kiểm định của cơ quan, tổ chức nước ngoài là kết quả kiểm định cho mẫu phương tiện còn hiệu lực tại thời điểm đề nghị cấp giấy chứng nhận kiểm định hoặc kết quả kiểm định cho các loại phương tiện đề nghị cấp giấy chứng nhận kiểm định; và phải bảo đảm các chỉ tiêu kỹ thuật thử nghiệm đáp ứng đầy đủ mức yêu cầu của quy chuẩn, tiêu chuẩn Việt Nam tương ứng hoặc tiêu chuẩn nước ngoài, tiêu chuẩn quốc tế đã được cơ quan có thẩm quyền cho phép áp dụng tại Việt Nam.
 
 
 <a id="muc-3-1-3"></a>

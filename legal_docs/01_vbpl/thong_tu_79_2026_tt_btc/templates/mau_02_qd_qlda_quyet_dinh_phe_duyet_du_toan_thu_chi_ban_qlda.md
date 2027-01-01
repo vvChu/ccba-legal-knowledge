@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA — Quyết định phê duyệt dự toán thu, chi
-  của Ban quản lý dự án
+title: 'Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA
+  - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA
+  - Mẫu số 02/QĐ-QLDA - '
 document_number: 79/2026/TT-BTC
 form_number: Mẫu số 02/QĐ-QLDA
 type: form_template
 document: 79/2026/TT-BTC
 ---
 
-# Mẫu số 02/QĐ-QLDA — Mẫu số 02/QĐ-QLDA — Quyết định phê duyệt dự toán thu, chi của Ban quản lý dự án
+# Mẫu số 02/QĐ-QLDA — Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - Mẫu số 02/QĐ-QLDA - 
 ## QUYẾT ĐỊNH PHÊ DUYỆT DỰ TOÁN THU, CHI CỦA BAN QUẢN LÝ DỰ ÁN
 
 > [!NOTE]

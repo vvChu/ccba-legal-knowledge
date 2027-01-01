@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_37",
+  "table_number": "37",
+  "part_id": null,
+  "title": "Bang 37",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1200,
   "columns_count": 14,
   "headers": [
@@ -18,7 +25,7 @@
     "Tháng 11",
     "Tháng 12"
   ],
-  "records": [
+  "rows": [
     {
       "Trạm": "1. Mường Tè",
       "Cấp lượng mưa (mm)": "Không mưa",

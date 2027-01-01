@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_47",
+  "table_number": "47",
+  "part_id": null,
+  "title": "Bang 47",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 312,
   "columns_count": 16,
   "headers": [
@@ -20,7 +27,7 @@
     "Tháng 12",
     "Tổng"
   ],
-  "records": [
+  "rows": [
     {
       "Tỉnh/TP trực thuộc Trung ương": "1. An Giang",
       "TP/Quận/Huyện/ Thị xã (hoặc tương đương)": "An Phú",

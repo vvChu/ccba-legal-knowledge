@@ -6,7 +6,7 @@ description: Quy chuẩn kỹ thuật quốc gia về Trạm bơm nước chữa
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2020-05-26'
 resource: legal_docs/02_qcvn/qcvn_02_2020_bca/qcvn_02_2020_bca.md
 id: qcvn_02_2020_bca
 doc_id: qcvn_02_2020_bca
@@ -21,7 +21,7 @@ pdf_anchor:
   path: ./sources/qcvn_02_2020_bca.pdf
   sha256: 4a3da1f3731afa58741b02600a2f747e0629f6320c8458052249c436d9c8fd6f
   cong_bao_number: Đang cập nhật
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json
@@ -1468,4 +1468,4 @@ Toàn bộ 2 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
 - **Tra cứu 6 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

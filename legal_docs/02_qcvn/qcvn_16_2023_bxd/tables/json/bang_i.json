@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_i",
   "table_number": "I",
-  "table_title": "Bảng I - Lực uốn gãy tối thiểu $F_{min}$ của ngói",
+  "part_id": null,
+  "title": "Bảng I - Lực uốn gãy tối thiểu $F_{min}$ của ngói",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 8,
   "headers": [
     "Đặc tính — Chiều cao sóng — Chiều rộng làm việc của viên ngói $c_{w}$ (mm)",
     "Ngói có rãnh liên kết — Dạng sóng — d > 20 mm — ≥ 300",
@@ -15,7 +21,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Đặc tính — Chiều cao sóng — Chiều rộng làm việc của viên ngói $c_{w}$ (mm)": "$F_{min}$ (N)",
       "Ngói có rãnh liên kết — Dạng sóng — d > 20 mm — ≥ 300": "2000",
       "Ngói có rãnh liên kết — Dạng sóng — d > 20 mm — ≤ 200": "1400",

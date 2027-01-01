@@ -1,7 +1,9 @@
-schema_version: '2.4'
-okf_spec: v2.4 Universal
+schema_version: '2.5'
+okf_spec: v2.5 Universal
+doc_id: tcvn_7161_1_2022
 standard: TCVN 7161 1 2022
 total_figures: 14
+total_supporting_media: 0
 figures:
 - figure_id: FIG_1
   slug: '1'
@@ -11,6 +13,13 @@ figures:
   anchor: hinh-1
   image_relpath: figures/images/hinh_1.png
   has_image: true
+  source_media:
+  - word/media/image1.png
+  source_rids:
+  - rId4
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -19,6 +28,13 @@ figures:
   anchor: hinh-2
   image_relpath: figures/images/hinh_2.png
   has_image: true
+  source_media:
+  - word/media/image2.png
+  source_rids:
+  - rId5
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1
@@ -27,6 +43,15 @@ figures:
   anchor: hinh-b_1
   image_relpath: figures/images/hinh_b_1.png
   has_image: true
+  source_media:
+  - word/media/image5.png
+  - word/media/image6.png
+  source_rids:
+  - rId8
+  - rId9
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_1
   slug: c_1
   tag: C.1
@@ -36,6 +61,13 @@ figures:
   anchor: hinh-c_1
   image_relpath: figures/images/hinh_c_1.png
   has_image: true
+  source_media:
+  - word/media/image15.png
+  source_rids:
+  - rId18
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_2
   slug: c_2
   tag: C.2
@@ -45,6 +77,13 @@ figures:
   anchor: hinh-c_2
   image_relpath: figures/images/hinh_c_2.png
   has_image: true
+  source_media:
+  - word/media/image16.png
+  source_rids:
+  - rId19
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_3
   slug: c_3
   tag: C.3
@@ -53,6 +92,13 @@ figures:
   anchor: hinh-c_3
   image_relpath: figures/images/hinh_c_3.png
   has_image: true
+  source_media:
+  - word/media/image17.png
+  source_rids:
+  - rId20
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_4
   slug: c_4
   tag: C.4
@@ -61,6 +107,13 @@ figures:
   anchor: hinh-c_4
   image_relpath: figures/images/hinh_c_4.png
   has_image: true
+  source_media:
+  - word/media/image18.png
+  source_rids:
+  - rId21
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_5
   slug: c_5
   tag: C.5
@@ -69,6 +122,13 @@ figures:
   anchor: hinh-c_5
   image_relpath: figures/images/hinh_c_5.png
   has_image: true
+  source_media:
+  - word/media/image19.png
+  source_rids:
+  - rId22
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_6
   slug: c_6
   tag: C.6
@@ -77,6 +137,13 @@ figures:
   anchor: hinh-c_6
   image_relpath: figures/images/hinh_c_6.png
   has_image: true
+  source_media:
+  - word/media/image20.png
+  source_rids:
+  - rId23
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_7
   slug: c_7
   tag: C.7
@@ -85,6 +152,13 @@ figures:
   anchor: hinh-c_7
   image_relpath: figures/images/hinh_c_7.png
   has_image: true
+  source_media:
+  - word/media/image21.png
+  source_rids:
+  - rId24
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_8
   slug: c_8
   tag: C.8
@@ -93,6 +167,13 @@ figures:
   anchor: hinh-c_8
   image_relpath: figures/images/hinh_c_8.png
   has_image: true
+  source_media:
+  - word/media/image22.png
+  source_rids:
+  - rId25
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_9
   slug: c_9
   tag: C.9
@@ -101,6 +182,15 @@ figures:
   anchor: hinh-c_9
   image_relpath: figures/images/hinh_c_9.png
   has_image: true
+  source_media:
+  - word/media/image23.png
+  - word/media/image24.png
+  source_rids:
+  - rId26
+  - rId27
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_C_10
   slug: c_10
   tag: C.10
@@ -109,6 +199,13 @@ figures:
   anchor: hinh-c_10
   image_relpath: figures/images/hinh_c_10.png
   has_image: true
+  source_media:
+  - word/media/image25.png
+  source_rids:
+  - rId28
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null
 - figure_id: FIG_D_1
   slug: d_1
   tag: D.1
@@ -117,3 +214,10 @@ figures:
   anchor: hinh-d_1
   image_relpath: figures/images/hinh_d_1.png
   has_image: true
+  source_media:
+  - word/media/image26.png
+  source_rids:
+  - rId29
+  role: standalone_figure
+  pdf_page_start: null
+  pdf_page_end: null

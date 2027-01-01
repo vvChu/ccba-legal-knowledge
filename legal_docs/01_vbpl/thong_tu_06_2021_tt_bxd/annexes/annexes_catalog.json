@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "thong_tu_06_2021_tt_bxd",
+  "total_annexes": 3,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_phan_cap_cong_trinh_xay_dung_theo_muc_do",
+      "code": "Phụ lục I",
+      "title": "PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO MỨC ĐỘ QUAN TRỌNG HOẶC QUY MÔ CÔNG SUẤT",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_phan_cap_cong_trinh_xay_dung_theo_muc_do.md",
+      "sha256": "15e48d2256444020850709345d6967e911a702d26d63ec58c1d6e389909b485e",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2",
+        "dieu-2-khoan-3",
+        "phu-luc-i",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ii_phan_cap_cong_trinh_xay_dung_theo_quy_mo",
+      "code": "Phụ lục II",
+      "title": "PHÂN CẤP CÔNG TRÌNH XÂY DỰNG THEO QUY MÔ KẾT CẤU",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ii_phan_cap_cong_trinh_xay_dung_theo_quy_mo.md",
+      "sha256": "a3bc70aa6d557b7ed61cae8bf6265146a894f6ce779ea6de3886c3c3c7adddb2",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-2-khoan-1",
+        "dieu-2-khoan-2",
+        "phu-luc-i",
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_vi_du_xac_dinh_cap_cong_trinh",
+      "code": "Phụ lục III",
+      "title": "VÍ DỤ XÁC ĐỊNH CẤP CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_vi_du_xac_dinh_cap_cong_trinh.md",
+      "sha256": "d7d9ccafd3c9a91fd55f9a4bf1ff85419500f37c457ecc9cace60cc583d10a5a",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "phu-luc-i",
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    }
+  ]
+}

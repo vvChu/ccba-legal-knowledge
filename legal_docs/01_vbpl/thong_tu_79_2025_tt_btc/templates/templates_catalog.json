@@ -12,7 +12,7 @@
       "rel_path": "templates/mau_01a_to_trinh_ke_hoach_tong_the.md",
       "sha256": "a3a6cb8095a11e4dd3cfbfbc5286b22515572eb40bc3140a8c4dbf2904e51f00",
       "pdf_page_start": 36,
-      "pdf_page_end": 43,
+      "pdf_page_end": 42,
       "referenced_by_clauses": [
         "dieu-4-khoan-1"
       ]
@@ -25,7 +25,7 @@
       "rel_path": "templates/mau_01b_quyet_dinh_duyet_ke_hoach_tong_the.md",
       "sha256": "6baf14d4242362a231357acfc53455c1f06a9f7e65df5273cc9c867675383377",
       "pdf_page_start": 43,
-      "pdf_page_end": 44,
+      "pdf_page_end": 43,
       "referenced_by_clauses": [
         "dieu-4-khoan-1"
       ]
@@ -38,7 +38,7 @@
       "rel_path": "templates/mau_02a_to_trinh_ke_hoach_lcnt.md",
       "sha256": "5ccd48bd0889704be59e4a4c7d90da6958e7510f6453db5e1bbeedcbf7c26232",
       "pdf_page_start": 44,
-      "pdf_page_end": 56,
+      "pdf_page_end": 55,
       "referenced_by_clauses": [
         "dieu-4-khoan-2"
       ]
@@ -51,7 +51,7 @@
       "rel_path": "templates/mau_02b_quyet_dinh_duyet_ke_hoach_lcnt.md",
       "sha256": "9e5c7ce1dbba640a2f3d2ef3cfc043923f5f41bac31a5946adeea79ee7c0c104",
       "pdf_page_start": 56,
-      "pdf_page_end": 95,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
         "dieu-4-khoan-2"
       ]
@@ -63,8 +63,8 @@
       "appendix_id": "mau_03a_e_hsmt_xay",
       "rel_path": "templates/mau_03a_e_hsmt_xay_lap.md",
       "sha256": "af7df6061814d7e9ac82a25586442a69b79f0befb1189175d4909b38f04a5096",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 58,
+      "pdf_page_end": 70,
       "referenced_by_clauses": []
     }
   ]

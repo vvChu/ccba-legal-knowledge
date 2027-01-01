@@ -1,0 +1,243 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_9361_2012",
+  "total_annexes": 18,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_nhat_ky_ve_cong_tac_dam_nen_ho_mong",
+      "code": "PHỤ LỤC A",
+      "title": "Nhật ký về công tác đầm nện hố móng",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_nhat_ky_ve_cong_tac_dam_nen_ho_mong.md",
+      "sha256": "a1dbfb50d74fd1812caa3847928de347c393ea50cececa2834a8443ef5ee74db",
+      "clauses_count": 5,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_nhat_ky_ve_cong_tac_len_chat_bang_coc_dat",
+      "code": "PHỤ LỤC B",
+      "title": "Nhật ký về công tác lèn chặt bằng cọc đất",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_nhat_ky_ve_cong_tac_len_chat_bang_coc_dat.md",
+      "sha256": "7e27c39f2a4ffb9118a394d7d01e079a05c9f89f4e96a464b8feb36585317de6",
+      "clauses_count": 5,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_nhat_ky_ve_cong_tac_cua_tram_bom",
+      "code": "PHỤ LỤC C",
+      "title": "Nhật ký về công tác của trạm bơm",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_nhat_ky_ve_cong_tac_cua_tram_bom.md",
+      "sha256": "01668a8b34b1ea9c25fbadf0a91c367af50583f1716a4c222929db1aada7c773",
+      "clauses_count": 2,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "muc-6-39",
+        "phu-luc-c",
+        "phu-luc-c-muc-1",
+        "phu-luc-s-muc-13"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_nhat_ky_ve_quan_trac_dia_thuy_van",
+      "code": "PHỤ LỤC D",
+      "title": "Nhật ký về quan trắc địa thủy văn",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_nhat_ky_ve_quan_trac_dia_thuy_van.md",
+      "sha256": "f2125a2947d31263dc9516fabf19c47ab7129022ab94ac49bfe98d0b3c7cbe7c",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "muc-6-39",
+        "phu-luc-d",
+        "phu-luc-s-muc-14"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_nhat_ky_ve_silicat_hoa_va_nhua_hoa_dat",
+      "code": "PHỤ LỤC E",
+      "title": "Nhật ký về silicát hóa và nhựa hóa đất",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_e_nhat_ky_ve_silicat_hoa_va_nhua_hoa_dat.md",
+      "sha256": "f8a23642c8acc2c321d184684f8788e8b34a32ff174f451afb77f947a0ef0586",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_f_nhat_ky_cac_cong_tac_xi_mang_hoa_dat",
+      "code": "PHỤ LỤC F",
+      "title": "Nhật ký các công tác xi măng hóa đất",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_f_nhat_ky_cac_cong_tac_xi_mang_hoa_dat.md",
+      "sha256": "4b3dca0d1f4b868c745b2dffb2f0461faaa92223e845296828167caa4f95d2d1",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_nhat_ky_thi_cong_ve_cai_tao_dat_bang_nhiet",
+      "code": "PHỤ LỤC G",
+      "title": "Nhật ký thi công về cải tạo đất bằng nhiệt",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_g_nhat_ky_thi_cong_ve_cai_tao_dat_bang_nhiet.md",
+      "sha256": "dd1d222b68bda4e0f9326bf314a4a67e70f3dc37f2650a31a0972e36baf17e42",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_nhat_ky_cong_tac_dao_hao_khi_xay_dung_cong_tr",
+      "code": "PHỤ LỤC H",
+      "title": "Nhật ký công tác đào hào khi xây dựng công trình bằng phương pháp “tường trong đất”",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_h_nhat_ky_cong_tac_dao_hao_khi_xay_dung_cong_tr.md",
+      "sha256": "5b2df30542961542bce0cf13777f9f16398380745cef079aa87620dd466831c5",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_i_nhat_ky_kiem_tra_chat_luong_dung_dich_set_huy",
+      "code": "PHỤ LỤC I",
+      "title": "Nhật ký kiểm tra chất lượng dung dịch sét (huyền phù)",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_i_nhat_ky_kiem_tra_chat_luong_dung_dich_set_huy.md",
+      "sha256": "a0ec5dbd4351c7f40d841cfab01cb4742f8503317b13291b41868ed5527f6620",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "phu-luc-i",
+        "phu-luc-s-muc-19"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_k_nhat_ky_do_be_tong_bang_phuong_phap_tuong_tro",
+      "code": "PHỤ LỤC K",
+      "title": "Nhật ký đổ bê tông bằng phương pháp “tường trong đất”",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_k_nhat_ky_do_be_tong_bang_phuong_phap_tuong_tro.md",
+      "sha256": "92f2f890122c8841ac97dbd8b55062c9ad31953e1c3dd9951922c3e93a64516c",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_l_nhat_ky_dong_coc",
+      "code": "PHỤ LỤC L",
+      "title": "Nhật ký đóng cọc",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_l_nhat_ky_dong_coc.md",
+      "sha256": "8dd402a401e8b4923d0fab318f3e1833937997f34c2be3caefb60261b24d56fc",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "muc-9-9",
+        "phu-luc-l",
+        "phu-luc-s-muc-21"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_m",
+      "code": "PHỤ LỤC M",
+      "title": "PHỤ LỤC M (Tham khảo)",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_m.md",
+      "sha256": "86174e0795dd2311aa8266c1cd4be6d8b69a5d946d1f2c18ac32da640d4a96d8",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "phu-luc-m",
+        "phu-luc-s-muc-22"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_n_nhat_ky_ha_coc_van",
+      "code": "PHỤ LỤC N",
+      "title": "Nhật ký hạ cọc ván",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_n_nhat_ky_ha_coc_van.md",
+      "sha256": "d185c1daa84fadb364fc66e8cf8f31ef0f757526df6cc232a35a641a45e85ba1",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_o_nhat_ky_ha_coc_ong_bang_may_rung",
+      "code": "PHỤ LỤC O",
+      "title": "Nhật ký hạ cọc ống bằng máy rung",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_o_nhat_ky_ha_coc_ong_bang_may_rung.md",
+      "sha256": "40c8e0a4f4b69811e73eea5582f021de47b7e548024a6a27dcedbe6e59e1d703",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_p",
+      "code": "PHỤ LỤC P",
+      "title": "PHỤ LỤC P (Tham khảo)",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_p.md",
+      "sha256": "3c38860bdc316a3e2d0ad16dfd151201359bc75faff270207937a8f4fccd76b8",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_q_nhat_ky_san_xuat_coc_khoan_nhoi",
+      "code": "PHỤ LỤC Q",
+      "title": "Nhật ký sản xuất cọc khoan nhồi",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_q_nhat_ky_san_xuat_coc_khoan_nhoi.md",
+      "sha256": "3516cc699d9f26a881f782706968299f6cb88f84e7af3ea98c011816ca979372",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_r_nhat_ky_cong_tac_ve_ha_gieng",
+      "code": "PHỤ LỤC R",
+      "title": "Nhật ký công tác về hạ giếng",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_r_nhat_ky_cong_tac_ve_ha_gieng.md",
+      "sha256": "60c43830c1be1272fb91181838b69c44d77240275ab9129de32866a125d79f63",
+      "clauses_count": 2,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_s_nhat_ky_cong_tac_ve_ha_gieng_chim_hoi_ep",
+      "code": "PHỤ LỤC S",
+      "title": "Nhật ký công tác về hạ giếng chìm hơi ép",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_s_nhat_ky_cong_tac_ve_ha_gieng_chim_hoi_ep.md",
+      "sha256": "00b2c28dfaf2970dfae0ea58ce7f065ca63a350c0c64f75355d635dc71af6b6a",
+      "clauses_count": 29,
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": []
+    }
+  ]
+}

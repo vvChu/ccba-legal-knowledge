@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_s",
   "table_number": "PLS",
-  "table_title": "Bảng Phụ lục S",
+  "part_id": null,
+  "title": "Bảng Phụ lục S",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 13,
   "headers": [
     "Ngày/ ca",
     "Phương pháp đào đất",
@@ -20,7 +26,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Ngày/ ca": "1",
       "Phương pháp đào đất": "2",
       "Tên đất đào": "3",

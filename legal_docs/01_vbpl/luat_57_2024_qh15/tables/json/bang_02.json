@@ -1,23 +1,30 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_02",
   "table_number": "02",
+  "part_id": null,
   "title": "Bảng 02 (Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 3,
   "columns_count": 2,
   "headers": [
-    "29.",
-    "Quy hoạch điều tra cơ bản địa chất, khoáng sản"
+    "Mã / STT",
+    "Nội dung"
   ],
-  "records": [
+  "rows": [
     {
-      "29.": "32.",
-      "Quy hoạch điều tra cơ bản địa chất, khoáng sản": "Quy hoạch khoáng sản nhóm I"
+      "Mã / STT": "29.",
+      "Nội dung": "Quy hoạch điều tra cơ bản địa chất, khoáng sản"
     },
     {
-      "29.": "33.",
-      "Quy hoạch điều tra cơ bản địa chất, khoáng sản": "Quy hoạch khoáng sản nhóm II"
+      "Mã / STT": "32.",
+      "Nội dung": "Quy hoạch khoáng sản nhóm I"
+    },
+    {
+      "Mã / STT": "33.",
+      "Nội dung": "Quy hoạch khoáng sản nhóm II"
     }
   ],
   "footnotes": []

@@ -24,9 +24,9 @@
 
 ## 4. Biểu Mẫu Hành Chính (`3` mẫu)
 
-- [phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp](./templates/phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp.md): MẪU THÔNG BÁO KHẢO SÁT SỰ QUAN TÂM DỰ ÁN PPP (Webform trên Hệ thống)
-- [phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu](./templates/phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu.md): NỘI DUNG TRAO ĐỔI VỀ HỒ SƠ MỜI THẦU ĐỐI VỚI DỰ ÁN ÁP DỤNG HÌNH THỨC ĐÀM PHÁN CẠNH TRANH (Kèm th
-- [phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu](./templates/phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu.md): MẪU HỒ SƠ MỜI THẦU DỰ ÁN PPP (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của
+- [Phụ lục](./templates/phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp.md): MẪU THÔNG BÁO KHẢO SÁT SỰ QUAN TÂM DỰ ÁN PPP (Webform trên Hệ thống)
+- [Phụ lục](./templates/phu_luc_02_mau_ho_so_moi_thau_lua_chon_nha_dau_tu.md): NỘI DUNG TRAO ĐỔI VỀ HỒ SƠ MỜI THẦU ĐỐI VỚI DỰ ÁN ÁP DỤNG HÌNH THỨC ĐÀM PHÁN CẠNH TRANH (Kèm th…
+- [Phụ lục](./templates/phu_luc_03_mau_ho_so_yeu_cau_chi_dinh_nha_dau_tu.md): MẪU HỒ SƠ MỜI THẦU DỰ ÁN PPP (Kèm theo Thông tư số 98/2025/TT-BTC ngày 27 tháng 10 năm 2025 của…
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

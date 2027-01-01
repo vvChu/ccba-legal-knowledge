@@ -1968,18 +1968,18 @@ b) Trong quá trình cơ quan chuyên môn về xây dựng thuộc bộ quản 
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG](./templates/phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung.md)**
-- 📄 **[Phụ lục II: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_ii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
-- 📄 **[Phụ lục III: BIỆN PHÁP BẢO ĐẢM AN TOÀN TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH](./templates/phu_luc_iii_bien_phap_bao_dam_an_toan_trong_thi_cong.md)**
+- 📊 **[Phụ lục I: PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG](./annexes/phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung.md)**
+- 📄 **[Phụ lục II - Quy định chung — Phụ lục IIa. Nhật ký thi công xây dựng công trình](./templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_phu_luc_iia_nhat_ky_thi.md)**
+- 📄 **[Phụ lục II - Mẫu số 01: Biểu mẫu số 01](./templates/phu_luc_ii/mau_01_bieu_mau_so_01.md)**
+- 📄 **[Phụ lục II - Mẫu số 02: Biểu mẫu số 02](./templates/phu_luc_ii/mau_02_bieu_mau_so_02.md)**
+- 📊 **[Phụ lục III: BIỆN PHÁP BẢO ĐẢM AN TOÀN TRONG THI CÔNG XÂY DỰNG CÔNG TRÌNH](./annexes/phu_luc_iii_bien_phap_bao_dam_an_toan_trong_thi_cong.md)**
 - 📄 **[Phụ lục IV: BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH](./templates/phu_luc_iv_bao_cao_ve_cong_tac_giam_sat_thi_cong_xay.md)**
-- 📄 **[Phụ lục V: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_v_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
+- 📄 **[Phụ lục V: THÔNG BÁO](./templates/phu_luc_v_thong_bao.md)**
 - 📄 **[Phụ lục VI: BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_vi_bao_cao_hoan_thanh_thi_cong_xay_dung_hang.md)**
-- 📄 **[Phụ lục VII: DANH MỤC HỒ SƠ HOÀN THÀNH CÔNG TRÌNH](./templates/phu_luc_vii_danh_muc_ho_so_hoan_thanh_cong_trinh.md)**
-- 📄 **[Phụ lục VIII: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_viii_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
-- 📄 **[Phụ lục X: DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG](./templates/phu_luc_x_danh_muc_ho_so_phuc_vu_quan_ly_su_dung.md)**
-- 📄 **[Phụ lục XI: *(Kèm theo Nghị định số 207/2026/NĐ-CP ngày 15 tháng 6 năm 2026 của Chính phủ)*](./templates/phu_luc_xi_kem_theo_nghi_dinh_so_207_2026_nd_cp_ngay.md)**
-- 📊 **[bang_03](./tables/csv/bang_03.csv)**
-- 📊 **[bang_04](./tables/csv/bang_04.csv)**
-- 📊 **[bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong](./tables/csv/bang_danh_muc_cong_trinh_anh_huong_an_toan_cong_dong.csv)**
+- 📊 **[Phụ lục VII: DANH MỤC HỒ SƠ HOÀN THÀNH CÔNG TRÌNH](./annexes/phu_luc_vii_danh_muc_ho_so_hoan_thanh_cong_trinh.md)**
+- 📄 **[Phụ lục VIII: THÔNG BÁO](./templates/phu_luc_viii_thong_bao.md)**
+- 📊 **[Phụ lục IX: DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP](./annexes/phu_luc_ix_danh_muc_cong_trinh_quy_mo_lon_ky_thuat.md)**
+- 📊 **[Phụ lục X: DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, SỬ DỤNG CÔNG TRÌNH XÂY DỰNG](./annexes/phu_luc_x_danh_muc_ho_so_phuc_vu_quan_ly_su_dung.md)**
+- 📄 **[Phụ lục XI: Phụ lục XIa. Báo cáo về việc kéo dài thời hạn sử dụng của công trình](./templates/phu_luc_xi.md)**

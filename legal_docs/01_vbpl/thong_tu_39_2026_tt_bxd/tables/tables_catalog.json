@@ -2,36 +2,8 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_39_2026_tt_bxd",
-  "total_tables": 7,
+  "total_tables": 5,
   "tables": [
-    {
-      "table_id": "bang_01",
-      "file_stem": "bang_01",
-      "table_number": "01",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 01 (PHỤ LỤC I)",
-      "title_source": "section_context",
-      "rows_count": 122,
-      "columns_count": 4,
-      "headers": [
-        "STT",
-        "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
-        "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
-        "Ghi chú"
-      ],
-      "csv_path": "tables/csv/bang_01.csv",
-      "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": [
-        "dieu-3-khoan-4",
-        "dieu-3-khoan-5",
-        "dieu-6-khoan-1"
-      ]
-    },
     {
       "table_id": "bang_02",
       "file_stem": "bang_02",
@@ -40,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 02 (PHỤ LỤC II)",
       "title_source": "section_context",
-      "rows_count": 2,
+      "rows_count": 1,
       "columns_count": 2,
       "headers": [
         "Bảng số 01",
@@ -50,40 +22,13 @@
       "json_path": "tables/json/bang_02.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 26,
+      "pdf_page_end": 29,
       "referenced_by_clauses": [
         "dieu-3-khoan-4",
-        "dieu-6-khoan-1"
+        "dieu-6-khoan-1",
+        "phu-luc-ii"
       ]
-    },
-    {
-      "table_id": "bang_03",
-      "file_stem": "bang_03",
-      "table_number": "03",
-      "part_id": null,
-      "archetype": "FOOTNOTE_RICH",
-      "title": "Bảng 03 (PHỤ LỤC II)",
-      "title_source": "section_context",
-      "rows_count": 146,
-      "columns_count": 4,
-      "headers": [
-        "STT",
-        "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
-        "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
-        "Ghi chú"
-      ],
-      "csv_path": "tables/csv/bang_03.csv",
-      "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 3,
-      "footnotes": [
-        "Ghi chú:",
-        "+ Đối với trường hợp đã thực hiện các thủ tục trước đó, tổ chức đề nghị thực hiện thủ tục nhập mã số dự án đầu tư xây dựng đã có trên hệ thống (nếu có); các trường dữ liệu được hệ thống tự động cập nhật vào bảng dữ liệu điều chỉnh; tổ chức đề nghị thực hiện thủ tục rà soát, cập nhật các nội dung điều chỉnh.",
-        "+ Trường hợp chưa đủ cơ sở để phê duyệt dữ liệu lên Hệ thống thông tin về hoạt động xây dựng, cơ quan giải quyết thủ tục, phê duyệt dữ liệu lên Hệ thống phải có Văn bản gửi cơ quan, tổ chức đề nghị thực hiện thủ tục để thông báo rõ lý do về việc chưa phê duyệt dữ liệu lên Hệ thống và hướng dẫn nội dung phải chỉnh sửa, hoàn thiện bảo đảm việc nhập, cập nhật dữ liệu lên Hệ thống theo quy định."
-      ],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
     },
     {
       "table_id": "bang_02_2",
@@ -93,7 +38,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng số 02. Dữ liệu về năng lực hoạt động xây dựng được thu thập, cập nhật qua thủ tục cấp chứng chỉ hành nghề hoạt động xây dựng để tạo lập cơ sở dữ liệu quốc gia về hoạt động xây dựng",
       "title_source": "caption",
-      "rows_count": 12,
+      "rows_count": 11,
       "columns_count": 4,
       "headers": [
         "STT",
@@ -105,8 +50,35 @@
       "json_path": "tables/json/bang_02_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 26,
-      "pdf_page_end": 68,
+      "pdf_page_start": 51,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_03",
+      "file_stem": "bang_03",
+      "table_number": "03",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng 03 (PHỤ LỤC II)",
+      "title_source": "section_context",
+      "rows_count": 145,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
+        "Nội dung nhập, cập nhật dữ liệu về dự án đầu tư xây dựng, công trình xây dựng thuộc dự án",
+        "Ghi chú"
+      ],
+      "csv_path": "tables/csv/bang_03.csv",
+      "json_path": "tables/json/bang_03.json",
+      "footnotes_count": 2,
+      "footnotes": [
+        "+ Đối với trường hợp đã thực hiện các thủ tục trước đó, tổ chức đề nghị thực hiện thủ tục nhập mã số dự án đầu tư xây dựng đã có trên hệ thống (nếu có); các trường dữ liệu được hệ thống tự động cập nhật vào bảng dữ liệu điều chỉnh; tổ chức đề nghị thực hiện thủ tục rà soát, cập nhật các nội dung điều chỉnh.",
+        "+ Trường hợp chưa đủ cơ sở để phê duyệt dữ liệu lên Hệ thống thông tin về hoạt động xây dựng, cơ quan giải quyết thủ tục, phê duyệt dữ liệu lên Hệ thống phải có Văn bản gửi cơ quan, tổ chức đề nghị thực hiện thủ tục để thông báo rõ lý do về việc chưa phê duyệt dữ liệu lên Hệ thống và hướng dẫn nội dung phải chỉnh sửa, hoàn thiện bảo đảm việc nhập, cập nhật dữ liệu lên Hệ thống theo quy định."
+      ],
+      "pdf_page_start": 27,
+      "pdf_page_end": 50,
       "referenced_by_clauses": []
     },
     {
@@ -117,7 +89,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 05 (PHỤ LỤC III)",
       "title_source": "section_context",
-      "rows_count": 19,
+      "rows_count": 18,
       "columns_count": 3,
       "headers": [
         "STT",
@@ -128,52 +100,32 @@
       "json_path": "tables/json/bang_05.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 52,
+      "pdf_page_end": 58,
       "referenced_by_clauses": []
     },
     {
-      "table_id": "bang_06",
-      "file_stem": "bang_06",
-      "table_number": "06",
+      "table_id": "bang_pl_i",
+      "file_stem": "bang_pl_i",
+      "table_number": "pl_i",
       "part_id": null,
       "archetype": "FLAT_MATRIX",
-      "title": "Bảng 06 (PHỤ LỤC IV)",
-      "title_source": "section_context",
-      "rows_count": 3,
-      "columns_count": 2,
+      "title": "Phụ lục I — DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN (Ban hành kèm theo Thông tư số 39/2026/TT-BXD ngày 26 tháng 6 năm 2026 của Bộ trưởng Bộ Xây dựng)",
+      "title_source": "caption",
+      "rows_count": 121,
+      "columns_count": 4,
       "headers": [
-        "Mẫu số 01",
-        "Phiếu đề nghị đăng tải thông tin"
+        "STT",
+        "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
+        "Nội dung nhập, cập nhật dữ liệu về quy hoạch đô thị và nông thôn",
+        "Ghi chú"
       ],
-      "csv_path": "tables/csv/bang_06.csv",
-      "json_path": "tables/json/bang_06.json",
+      "csv_path": "tables/csv/bang_pl_i.csv",
+      "json_path": "tables/json/bang_pl_i.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_07",
-      "file_stem": "bang_07",
-      "table_number": "07",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 07 (PHỤ LỤC V)",
-      "title_source": "section_context",
-      "rows_count": 2,
-      "columns_count": 2,
-      "headers": [
-        "Mẫu số 01",
-        "Văn bản điện tử đề nghị cung cấp thông tin"
-      ],
-      "csv_path": "tables/csv/bang_07.csv",
-      "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 13,
+      "pdf_page_end": 25,
       "referenced_by_clauses": []
     }
   ]

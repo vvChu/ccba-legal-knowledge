@@ -38,8 +38,8 @@
 
 ## 4. Biểu Mẫu Hành Chính (`2` mẫu)
 
-- [phu_luc_01_bang_theo_doi_tien_do](./templates/phu_luc_01_bang_theo_doi_tien_do.md): BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo Nghị định số 23/202
-- [phu_luc_02_hop_dong_du_an](./templates/phu_luc_02_hop_dong_du_an.md): HƯỚNG DẪN LẬP HỢP ĐỒNG DỰ ÁN ĐẦU TƯ KINH DOANH (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 thá
+- [Phụ lục](./templates/phu_luc_01_bang_theo_doi_tien_do.md): BẢNG THEO DÕI TIẾN ĐỘ THỰC HIỆN CÁC HOẠT ĐỘNG LỰA CHỌN NHÀ ĐẦU TƯ (Kèm theo Nghị định số 23/202…
+- [Phụ lục](./templates/phu_luc_02_hop_dong_du_an.md): HƯỚNG DẪN LẬP HỢP ĐỒNG DỰ ÁN ĐẦU TƯ KINH DOANH (Kèm theo Nghị định số 23/2024/NĐ-CP ngày 27 thá…
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

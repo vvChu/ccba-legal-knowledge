@@ -5,30 +5,30 @@
   "total_templates": 2,
   "templates": [
     {
-      "template_id": "mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_a_b",
+      "template_id": "phu_luc_mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_giua",
       "code": "Mẫu số 01/QTDA",
-      "title": "Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)",
-      "appendix_id": null,
-      "rel_path": "templates/mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_a_b.md",
-      "sha256": "78bbbb6a19c0003cc67159797757917a99be0be7d3f85bea175313283f670f93",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "title": "Mẫu số 01/QTDA - Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)",
+      "appendix_id": "phu_luc",
+      "rel_path": "templates/phu_luc/mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_giua.md",
+      "sha256": "1dab35ab3a65211d933a3dacaa821370a9f8f291f764926c8feec1c3c33224e6",
+      "pdf_page_start": 14,
+      "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "dieu-7-khoan-1",
-        "dieu-7-khoan-2"
+        "quy-dinh-dieu-7-khoan-1",
+        "quy-dinh-dieu-7-khoan-2"
       ]
     },
     {
-      "template_id": "mau_02_qtda_van_ban_de_nghi_quyet_toan_hop_dong",
+      "template_id": "phu_luc_mau_02_qtda_ve_viec_bo_sung_hoan_thien_ho_so_tai_lieu",
       "code": "Mẫu số 02/QTDA",
-      "title": "Mẫu số 02/QTDA - Văn bản đề nghị quyết toán hợp đồng",
-      "appendix_id": null,
-      "rel_path": "templates/mau_02_qtda_van_ban_de_nghi_quyet_toan_hop_dong.md",
-      "sha256": "236fff861539e66330d4035efb480e8f85fc666ebeb27b2b36ff661defc0acd4",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "title": "Mẫu số 02/QTDA - Mẫu số 02/QTDA - Về việc bổ sung, hoàn thiện hồ sơ, tài liệu quyết toán hợp đồng dự án (lần....)",
+      "appendix_id": "phu_luc",
+      "rel_path": "templates/phu_luc/mau_02_qtda_ve_viec_bo_sung_hoan_thien_ho_so_tai_lieu.md",
+      "sha256": "8c3397280d3005a7d1a0a4419ed2183368926fb6ea525bcc95538f2c858cd155",
+      "pdf_page_start": 15,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "dieu-7-khoan-5"
+        "quy-dinh-dieu-7-khoan-5"
       ]
     }
   ]

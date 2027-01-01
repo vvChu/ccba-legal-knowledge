@@ -1,11 +1,26 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_09",
   "table_number": "9",
-  "table_title": "Bảng 9 - Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng",
+  "part_id": null,
+  "title": "Bảng 9 - Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 5,
+  "columns_count": 7,
+  "headers": [
+    "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%",
+    "Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
   "rows": [
     {
-      "_row_id": 1,
-      "Độ ẩm tương đối của không khí môi trường xung quanh,%": "Độ ẩm tương đối của không khí môi trường xung quanh,%",
+      "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%": "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%",
       "Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng": "Khi nén",
       "col_3": "Khi kéo",
       "col_4": "",
@@ -14,8 +29,7 @@
       "col_7": ""
     },
     {
-      "_row_id": 2,
-      "Độ ẩm tương đối của không khí môi trường xung quanh,%": "Độ ẩm tương đối của không khí môi trường xung quanh,%",
+      "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%": "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%",
       "Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng": "$\\epsilon_{b0}$",
       "col_3": "$\\epsilon_{b2}$",
       "col_4": "$\\epsilon_{b1,red}$",
@@ -24,8 +38,7 @@
       "col_7": "$\\epsilon_{bt1,red}$"
     },
     {
-      "_row_id": 3,
-      "Độ ẩm tương đối của không khí môi trường xung quanh,%": "Cao hơn 75",
+      "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%": "Cao hơn 75",
       "Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng": "0,0030",
       "col_3": "0,0042",
       "col_4": "0,0024",
@@ -34,8 +47,7 @@
       "col_7": "0,00019"
     },
     {
-      "_row_id": 4,
-      "Độ ẩm tương đối của không khí môi trường xung quanh,%": "Từ 40 đến 75",
+      "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%": "Từ 40 đến 75",
       "Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng": "0,0034",
       "col_3": "0,0048",
       "col_4": "0,0028",
@@ -44,8 +56,7 @@
       "col_7": "0,00022"
     },
     {
-      "_row_id": 5,
-      "Độ ẩm tương đối của không khí môi trường xung quanh,%": "Thấp hơn 40",
+      "Độ ẩm tương đối của không khí môi trường xung quanh,<br>%": "Thấp hơn 40",
       "Biến dạng tương đối của bê tông khi có tác dụng dài hạn của tải trọng": "0,0040",
       "col_3": "0,0056",
       "col_4": "0,0034",
@@ -53,5 +64,10 @@
       "col_6": "0,00036",
       "col_7": "0,00026"
     }
+  ],
+  "footnotes": [
+    "CHÚ THÍCH 1: Các giá trị trong bảng áp dụng cho bê tông có cấp cường độ chịu nén đến B60.",
+    "CHÚ THÍCH 2: Độ ẩm tương đối của không khí môi trường bên ngoài lấy theo quy định hiện hành về độ ẩm tương đối trung bình tháng của tháng nóng nhất đối với vùng xây dựng.",
+    "CHÚ THÍCH 3: Đối với bê tông cường độ cao (từ B70 đến B100) thì giá trị biến dạng tương đối trong bảng cần nhân thêm với hệ số (270-B)/210."
   ]
 }

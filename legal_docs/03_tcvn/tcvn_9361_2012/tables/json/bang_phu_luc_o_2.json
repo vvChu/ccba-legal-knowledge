@@ -1,12 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_phu_luc_o_2",
   "table_number": "PLO_2",
-  "table_title": "Bảng Phụ lục O (Phần 2)",
+  "part_id": null,
+  "title": "Bảng Phụ lục O (Phần 2)",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 2,
   "headers": [
-    "",
-    "Người thực hiện(ký tên)"
+    "Cột 1",
+    "Cột 2"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "Cột 1": "",
+      "Cột 2": "Người thực hiện<br>(ký tên)"
+    }
+  ],
   "footnotes": []
 }

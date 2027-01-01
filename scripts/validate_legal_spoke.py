@@ -20,7 +20,6 @@ Validates:
 
 import argparse
 import csv
-from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -29,8 +28,9 @@ import subprocess
 import sys
 import tempfile
 import unicodedata
+from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Set, Tuple
+from typing import Any
 
 import yaml
 
@@ -69,15 +69,19 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
 
+ENFORCE_V25_VISUAL_GATES_DEFAULT = True
+
+
 class LegalSpokeValidator:
     """Validator engine for CCBA Legal Knowledge Spoke."""
 
     def __init__(
         self,
         root_dir: Path,
-        target_bundle: Optional[str] = None,
+        target_bundle: str | None = None,
         skip_pdf_vault: bool = False,
         no_cache: bool = False,
+        enforce_v25_visual_gates: bool | None = None,
     ) -> None:
         """Initialize validator with project root directory."""
         self.root_dir = root_dir
@@ -86,16 +90,26 @@ class LegalSpokeValidator:
         self.target_bundle = target_bundle
         self.skip_pdf_vault = skip_pdf_vault or bool(os.getenv("CCBA_SKIP_PDF_VAULT"))
         self.no_cache = no_cache
-        self.errors: List[str] = []
-        self.warnings: List[str] = []
-        self._reg_pdf_sha_cache: Optional[Dict[str, str]] = None
+        self.enforce_v25_visual_gates = (
+            ENFORCE_V25_VISUAL_GATES_DEFAULT
+            if enforce_v25_visual_gates is None
+            else enforce_v25_visual_gates
+        )
+        self.errors: list[str] = []
+        self.warnings: list[str] = []
+        self.visual_telemetry: list[str] = []
+        self._reg_pdf_sha_cache: dict[str, str] | None = None
         self._validator_digest = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
-        self._delta_cache_path = root_dir / ".md" / "cache" / "validator_delta_cache.json"
-        self._delta_cache: Dict[str, Dict[str, str]] = {"gate9": {}, "gate11": {}}
+        self._delta_cache_path = (
+            root_dir / ".md" / "cache" / "validator_delta_cache.json"
+        )
+        self._delta_cache: dict[str, dict[str, str]] = {"gate9": {}, "gate11": {}}
         self._delta_cache_dirty = False
         if self._is_delta_cache_enabled() and self._delta_cache_path.is_file():
             try:
-                loaded_c = json.loads(self._delta_cache_path.read_text(encoding="utf-8"))
+                loaded_c = json.loads(
+                    self._delta_cache_path.read_text(encoding="utf-8")
+                )
                 if (
                     isinstance(loaded_c, dict)
                     and loaded_c.get("validator_sha256") == self._validator_digest
@@ -133,16 +147,18 @@ class LegalSpokeValidator:
         except OSError:
             pass
 
-    def _get_registry_pdf_sha_by_slug(self) -> Dict[str, str]:
+    def _get_registry_pdf_sha_by_slug(self) -> dict[str, str]:
         """Map bundle directory slug and doc id to declared pdf_sha256 in legal_registry.yaml."""
         if self._reg_pdf_sha_cache is not None:
             return self._reg_pdf_sha_cache
-        mapping: Dict[str, str] = {}
+        mapping: dict[str, str] = {}
         if self.registry_file.is_file():
             try:
-                data = yaml.safe_load(self.registry_file.read_text(encoding="utf-8")) or {}
+                data = (
+                    yaml.safe_load(self.registry_file.read_text(encoding="utf-8")) or {}
+                )
                 if isinstance(data, dict):
-                    all_docs: List[Any] = []
+                    all_docs: list[Any] = []
                     for sec in ("laws", "decrees", "standards"):
                         if isinstance(data.get(sec), list):
                             all_docs.extend(data[sec])
@@ -166,7 +182,7 @@ class LegalSpokeValidator:
         self._reg_pdf_sha_cache = mapping
         return mapping
 
-    def _safe_read_text(self, path: Path) -> Optional[str]:
+    def _safe_read_text(self, path: Path) -> str | None:
         """Safely read text file with UTF-8 encoding."""
         try:
             return path.read_text(encoding="utf-8")
@@ -174,9 +190,7 @@ class LegalSpokeValidator:
             self.errors.append(f"File Error: Failed to read {path.name}: {exc}")
             return None
 
-    def _extract_frontmatter(
-        self, md_path: Path
-    ) -> Tuple[Optional[Dict[str, Any]], str]:
+    def _extract_frontmatter(self, md_path: Path) -> tuple[dict[str, Any] | None, str]:
         """Extract YAML frontmatter dictionary and remaining body text from Markdown file."""
         content = self._safe_read_text(md_path)
         if content is None:
@@ -196,7 +210,7 @@ class LegalSpokeValidator:
                     return (None, parts[2].strip())
         return (None, content)
 
-    def validate_registry(self) -> Tuple[int, int]:
+    def validate_registry(self) -> tuple[int, int]:
         """Validate legal_registry.yaml syntax, schema, and document paths."""
         if not self.registry_file.exists():
             self.errors.append(
@@ -205,7 +219,7 @@ class LegalSpokeValidator:
             return (1, 0)
 
         try:
-            with open(self.registry_file, "r", encoding="utf-8") as f:
+            with open(self.registry_file, encoding="utf-8") as f:
                 data = yaml.safe_load(f)
         except (yaml.YAMLError, OSError) as exc:
             self.errors.append(f"CRITICAL: Failed to parse legal_registry.yaml: {exc}")
@@ -335,17 +349,17 @@ class LegalSpokeValidator:
 
         return (len(self.errors), len(self.warnings))
 
-    def _get_registered_bundle_slugs(self) -> Set[str]:
+    def _get_registered_bundle_slugs(self) -> set[str]:
         """Collect set of registered bundle folder names and IDs from legal_registry.yaml."""
         if not self.registry_file.exists():
             return set()
         try:
-            with open(self.registry_file, "r", encoding="utf-8") as f:
+            with open(self.registry_file, encoding="utf-8") as f:
                 data = yaml.safe_load(f) or {}
         except Exception:
             return set()
-        slugs: Set[str] = set()
-        all_items: List[Dict[str, Any]] = []
+        slugs: set[str] = set()
+        all_items: list[dict[str, Any]] = []
         for sec in ["laws", "standards", "decrees"]:
             items = data.get(sec, [])
             if isinstance(items, list):
@@ -371,7 +385,7 @@ class LegalSpokeValidator:
         return slugs
 
     def _check_bundle_registration(
-        self, doc_dir: Path, cat: str, registered_bundles: Set[str]
+        self, doc_dir: Path, cat: str, registered_bundles: set[str]
     ) -> None:
         """Sub-Gate 2.1: Enforce that all bundles in legal_docs/ are registered in legal_registry.yaml (ADR 0036)."""
         if cat == "04_appendices":
@@ -407,7 +421,7 @@ class LegalSpokeValidator:
                     f"Unregistered Local Draft [{slug}]: Bundle in 'legal_docs/{cat}/' is not registered in legal_registry.yaml."
                 )
 
-    def validate_okf_bundles(self) -> Tuple[int, int]:
+    def validate_okf_bundles(self) -> tuple[int, int]:
         """Validate OKF Bundle markdown files, frontmatter, and metadata in legal_docs/."""
         if not self.legal_docs_dir.exists():
             self.warnings.append(
@@ -458,7 +472,7 @@ class LegalSpokeValidator:
                     f"OKF v2.4 Invariant Warning [{doc_dir.name}]: Empty '{DIR_TEMPLATES}/' directory detected."
                 )
 
-        b_meta: Dict[str, Any] = {}
+        b_meta: dict[str, Any] = {}
         meta_file = doc_dir / "metadata.yaml"
         if meta_file.exists():
             try:
@@ -479,7 +493,7 @@ class LegalSpokeValidator:
         if index_file.exists():
             self._validate_index_md_links(doc_dir, index_file, b_meta)
 
-        primary_fm: Optional[Dict[str, Any]] = None
+        primary_fm: dict[str, Any] | None = None
         for md_path in main_md_files:
             fm, _ = self._extract_frontmatter(md_path)
             if md_path.stem == doc_dir.name and isinstance(fm, dict):
@@ -487,7 +501,9 @@ class LegalSpokeValidator:
 
         # Sub-Gate 2.3 & 5.5: 4-Tier pdf_origin, index.md ceiling & SHA-256 Quad-Parity Check (ADR 0046)
         reg_sha_map = self._get_registry_pdf_sha_by_slug()
-        if cat in ["01_vbpl", "02_qcvn", "03_tcvn"] and (b_meta or doc_dir.name in reg_sha_map):
+        if cat in ["01_vbpl", "02_qcvn", "03_tcvn"] and (
+            b_meta or doc_dir.name in reg_sha_map
+        ):
             is_v25 = str(b_meta.get("okf_spec", "")).strip() == "v2.5 Universal"
             p_origin = b_meta.get("pdf_origin")
             if p_origin is not None and str(p_origin).strip() not in VALID_PDF_ORIGINS:
@@ -499,16 +515,15 @@ class LegalSpokeValidator:
                 self.errors.append(
                     f"PDF Origin Error [{doc_dir.name}]: OKF v2.5 bundle missing mandatory 4-tier 'pdf_origin' in metadata.yaml (ADR 0046)."
                 )
-            elif (
-                str(p_origin or "").strip() == "gazette_scan_pdf"
-                and b_meta.get("text_parity_rate") not in (None, "")
-            ):
+            elif str(p_origin or "").strip() == "gazette_scan_pdf" and b_meta.get(
+                "text_parity_rate"
+            ) not in (None, ""):
                 self.errors.append(
                     f"PDF Origin Parity Error [{doc_dir.name}]: gazette_scan_pdf must have null text_parity_rate, got '{b_meta.get('text_parity_rate')}' (ADR 0046)."
                 )
 
-            hex_shas: Dict[str, str] = {}
-            non_hex_surfaces: Dict[str, str] = {}
+            hex_shas: dict[str, str] = {}
+            non_hex_surfaces: dict[str, str] = {}
             if doc_dir.name in reg_sha_map:
                 reg_raw = reg_sha_map[doc_dir.name].strip().lower()
                 if re.fullmatch(r"[0-9a-f]{64}", reg_raw):
@@ -525,7 +540,11 @@ class LegalSpokeValidator:
 
             if primary_fm is not None:
                 if isinstance(primary_fm.get("pdf_anchor"), dict):
-                    fm_sha = str(primary_fm["pdf_anchor"].get("sha256") or "").strip().lower()
+                    fm_sha = (
+                        str(primary_fm["pdf_anchor"].get("sha256") or "")
+                        .strip()
+                        .lower()
+                    )
                     if re.fullmatch(r"[0-9a-f]{64}", fm_sha):
                         hex_shas[f"{doc_dir.name}.md"] = fm_sha
                     else:
@@ -557,7 +576,7 @@ class LegalSpokeValidator:
                 )
 
     def _validate_index_md_links(
-        self, doc_dir: Path, index_file: Path, b_meta: Dict[str, Any]
+        self, doc_dir: Path, index_file: Path, b_meta: dict[str, Any]
     ) -> None:
         """Validate local links in index.md without calling exists() on gitignored binaries."""
         text = self._safe_read_text(index_file)
@@ -582,7 +601,7 @@ class LegalSpokeValidator:
             clean_href = href.split("#")[0].strip()
             if not clean_href:
                 continue
-            norm = clean_href[2:] if clean_href.startswith("./") else clean_href
+            norm = clean_href.removeprefix("./")
             lower_norm = norm.lower()
             if lower_norm.endswith(".pdf"):
                 if not norm.startswith("sources/") or Path(norm).name not in pdf_names:
@@ -601,13 +620,17 @@ class LegalSpokeValidator:
                     f"OKF Index Link Error [{doc_dir.name}]: Broken link '{href}' in index.md (target does not exist)."
                 )
 
-    def validate_table_attachments(self) -> Tuple[int, int]:
+    def validate_table_attachments(self) -> tuple[int, int]:
         """Validate referenced table CSV/JSON attachments exist in bundle tables/ directory."""
         if not self.legal_docs_dir.exists():
             return (len(self.errors), len(self.warnings))
 
         for md_file in sorted(self.legal_docs_dir.rglob("*.md")):
-            if self.target_bundle and self.target_bundle not in md_file.relative_to(self.legal_docs_dir).parts:
+            if (
+                self.target_bundle
+                and self.target_bundle
+                not in md_file.relative_to(self.legal_docs_dir).parts
+            ):
                 continue
             content = self._safe_read_text(md_file)
             if content is None:
@@ -670,7 +693,7 @@ class LegalSpokeValidator:
                         f"Table Catalog Warning [{doc_dir.name}]: Failed to parse tables_catalog.json: {exc}"
                     )
 
-    def validate_fake_data_gate(self) -> Tuple[int, int]:
+    def validate_fake_data_gate(self) -> tuple[int, int]:
         """Validate that bundles do not contain truncated/synthetic placeholder content."""
         vbpl_dir = self.legal_docs_dir / "01_vbpl"
         if not vbpl_dir.exists():
@@ -700,7 +723,7 @@ class LegalSpokeValidator:
             )
 
         content = self._safe_read_text(primary_md)
-        dieu_nums: List[int] = []
+        dieu_nums: list[int] = []
         if content:
             meta_file = doc_dir / "metadata.yaml"
             is_amending = False
@@ -766,10 +789,10 @@ class LegalSpokeValidator:
                 f"Missing AST Error [{doc_dir.name}]: clauses.json is missing on disk. AST generation is required for VBPL bundle."
             )
 
-    def validate_pdf_metadata_and_ast_enrichment(self) -> Tuple[int, int]:
+    def validate_pdf_metadata_and_ast_enrichment(self) -> tuple[int, int]:
         """Validate that legal_registry.yaml and clauses.json have rich PDF and Jurisdiction AST attributes."""
         try:
-            with open(self.registry_file, "r", encoding="utf-8") as f:
+            with open(self.registry_file, encoding="utf-8") as f:
                 data = yaml.safe_load(f)
             self._validate_registry_pdf_meta(data)
         except (yaml.YAMLError, OSError) as exc:
@@ -795,7 +818,312 @@ class LegalSpokeValidator:
         # Sub-Gate 5.4: Semantic Relations Referential Integrity Gate (ADR 0007 & ADR 0059)
         self._validate_semantic_relations_integrity()
 
+        # Sub-Gate 5.6: 1:1 Markdown-to-AST Anchor Conservation & Asset Separation Gate (ADR 0046)
+        self._validate_ast_anchor_conservation()
+
+        # Sub-Gate 5.7: 1:1 PDF Page Mapping Bounds, Monotonicity & Anti-Collapse Gate (ADR 0046)
+        self._validate_pdf_page_mapping_integrity()
+
         return (len(self.errors), len(self.warnings))
+
+    def _validate_pdf_page_mapping_integrity(self) -> None:
+        """Sub-Gate 5.7: Enforce 1:1 PDF page bounds, per-file clause monotonicity, and zero TOC collapse."""
+        if not self.legal_docs_dir.exists():
+            return
+
+        def _is_int(v: Any) -> bool:
+            return isinstance(v, int) and not isinstance(v, bool)
+
+        for cat in ("01_vbpl", "02_qcvn", "03_tcvn"):
+            cat_dir = self.legal_docs_dir / cat
+            if not cat_dir.is_dir():
+                continue
+            for doc_dir in sorted(cat_dir.iterdir()):
+                if not doc_dir.is_dir() or doc_dir.name.startswith("."):
+                    continue
+                if self.target_bundle and doc_dir.name != self.target_bundle:
+                    continue
+
+                pdf_origin = ""
+                meta_p = doc_dir / "metadata.yaml"
+                if meta_p.is_file():
+                    try:
+                        m_obj = yaml.safe_load(meta_p.read_text(encoding="utf-8")) or {}
+                        if isinstance(m_obj, dict):
+                            pdf_origin = str(m_obj.get("pdf_origin") or "").strip()
+                            sa = m_obj.get("source_assets")
+                            if isinstance(sa, dict) and any(
+                                isinstance(v, dict)
+                                and v.get("status") == "pending_acquisition"
+                                for v in sa.values()
+                            ):
+                                continue
+                    except (OSError, yaml.YAMLError):
+                        pass
+
+                sdir = doc_dir / "sources"
+                has_real_pdf = bool(
+                    sdir.is_dir()
+                    and any(
+                        p.is_file()
+                        and "_raw_scan" not in p.name
+                        and p.stat().st_size > 2048
+                        for p in sdir.glob("*.pdf")
+                    )
+                )
+                require_non_null = pdf_origin == "docx_vector_rendered" and has_real_pdf
+
+                # 1) Clauses bounds & per-file monotonic progression
+                cp = doc_dir / "clauses.json"
+                if cp.is_file():
+                    try:
+                        c_raw = json.loads(cp.read_text(encoding="utf-8"))
+                    except (OSError, json.JSONDecodeError):
+                        c_raw = []
+                    c_items = c_raw if isinstance(c_raw, list) else []
+                    prev_by_file: dict[str, tuple[int, str]] = {}
+                    for c in c_items:
+                        if not isinstance(c, dict):
+                            continue
+                        cid = str(c.get("clause_id") or "?")
+                        sf = str(c.get("source_file") or "")
+                        ps, pe = c.get("pdf_page_start"), c.get("pdf_page_end")
+                        if ps is None and pe is None:
+                            if require_non_null:
+                                self.errors.append(
+                                    f"Sub-Gate 5.7 Null PDF Page [{doc_dir.name}]: clause '{cid}' missing pdf_page_start/end."
+                                )
+                            continue
+                        if not (_is_int(ps) and _is_int(pe) and 1 <= ps <= pe):
+                            self.errors.append(
+                                f"Sub-Gate 5.7 Invalid PDF Page Span [{doc_dir.name}]: clause '{cid}' has ({ps}, {pe})."
+                            )
+                            continue
+                        if sf in prev_by_file and ps < prev_by_file[sf][0]:
+                            prev_p, prev_id = prev_by_file[sf]
+                            self.errors.append(
+                                f"Sub-Gate 5.7 Non-Monotonic Clause Page [{doc_dir.name}]: "
+                                f"'{cid}' (tr.{ps}) precedes '{prev_id}' (tr.{prev_p}) in '{sf}'."
+                            )
+                        prev_by_file[sf] = (ps, cid)
+
+                # 2) Tables, Templates, Annexes, and Figures bounds + Template directory anti-collapse
+                comp_specs: list[tuple[str, Path, str, str]] = [
+                    (
+                        "table",
+                        doc_dir / "tables" / "tables_catalog.json",
+                        "tables",
+                        "table_id",
+                    ),
+                    (
+                        "template",
+                        doc_dir / "templates" / "templates_catalog.json",
+                        "templates",
+                        "template_id",
+                    ),
+                    (
+                        "annex",
+                        doc_dir / "annexes" / "annexes_catalog.json",
+                        "annexes",
+                        "annex_id",
+                    ),
+                ]
+                for label, cat_f, list_k, id_k in comp_specs:
+                    if not cat_f.is_file():
+                        continue
+                    try:
+                        obj = json.loads(cat_f.read_text(encoding="utf-8"))
+                    except (OSError, json.JSONDecodeError):
+                        continue
+                    entries = obj.get(list_k, []) if isinstance(obj, dict) else []
+                    single_page_counts: dict[int, int] = {}
+                    for it in entries:
+                        if not isinstance(it, dict):
+                            continue
+                        iid = str(it.get(id_k) or "?")
+                        ps, pe = it.get("pdf_page_start"), it.get("pdf_page_end")
+                        if ps is None and pe is None:
+                            if require_non_null:
+                                self.errors.append(
+                                    f"Sub-Gate 5.7 Null PDF Page [{doc_dir.name}]: {label} '{iid}' missing pdf_page_start/end."
+                                )
+                            continue
+                        if not (_is_int(ps) and _is_int(pe) and 1 <= ps <= pe):
+                            self.errors.append(
+                                f"Sub-Gate 5.7 Invalid PDF Page Span [{doc_dir.name}]: {label} '{iid}' has ({ps}, {pe})."
+                            )
+                            continue
+                        if label == "template" and ps == pe:
+                            single_page_counts[ps] = single_page_counts.get(ps, 0) + 1
+                    if label == "template" and pdf_origin != "gazette_scan_pdf":
+                        for pg, cnt in single_page_counts.items():
+                            if cnt >= 5:
+                                self.errors.append(
+                                    f"Sub-Gate 5.7 Template TOC Collapse [{doc_dir.name}]: "
+                                    f"{cnt} templates collapsed onto single page tr.{pg}."
+                                )
+                    if label == "annex" and pdf_origin != "gazette_scan_pdf":
+                        # Sub-Gate 5.8: Forbid consecutive annex page bleed overlap (end > next_start),
+                        # while permitting shared transition pages (end == next_start).
+                        for ai in range(len(entries) - 1):
+                            cur_e = entries[ai] if isinstance(entries[ai], dict) else {}
+                            nxt_e = (
+                                entries[ai + 1]
+                                if isinstance(entries[ai + 1], dict)
+                                else {}
+                            )
+                            ce = cur_e.get("pdf_page_end")
+                            ns = nxt_e.get("pdf_page_start")
+                            if _is_int(ce) and _is_int(ns) and ce > ns:
+                                self.errors.append(
+                                    f"Sub-Gate 5.8 Annex Page Bleed Overlap [{doc_dir.name}]: "
+                                    f"annex '{cur_e.get('annex_id')}' ends at tr.{ce} > "
+                                    f"next annex '{nxt_e.get('annex_id')}' start tr.{ns}."
+                                )
+
+                fig_p = doc_dir / "figures" / "figures_catalog.yaml"
+                if fig_p.is_file():
+                    try:
+                        f_obj = yaml.safe_load(fig_p.read_text(encoding="utf-8")) or {}
+                    except (OSError, yaml.YAMLError):
+                        f_obj = {}
+                    for fg in (
+                        (f_obj.get("figures") or []) if isinstance(f_obj, dict) else []
+                    ):
+                        if not isinstance(fg, dict):
+                            continue
+                        fid = str(fg.get("figure_id") or fg.get("slug") or "?")
+                        ps, pe = fg.get("pdf_page_start"), fg.get("pdf_page_end")
+                        if ps is None and pe is None:
+                            if require_non_null:
+                                self.errors.append(
+                                    f"Sub-Gate 5.7 Null PDF Page [{doc_dir.name}]: figure '{fid}' missing pdf_page_start/end."
+                                )
+                            continue
+                        if not (_is_int(ps) and _is_int(pe) and 1 <= ps <= pe):
+                            self.errors.append(
+                                f"Sub-Gate 5.7 Invalid PDF Page Span [{doc_dir.name}]: figure '{fid}' has ({ps}, {pe})."
+                            )
+
+    def _validate_ast_anchor_conservation(self) -> None:
+        """Sub-Gate 5.6: Verify 1:1 Markdown `<a id>` conservation in `clauses.json` & child asset separation."""
+        if not self.legal_docs_dir.exists():
+            return
+        anchor_re = re.compile(
+            r'<a\s+[^>]*?\b(?:id|name)=["\']([^"\']+)["\']', re.IGNORECASE
+        )
+        asset_re = re.compile(r"^(?:formula|hinh|bang)-", re.IGNORECASE)
+        lead_fm_re = re.compile(r"\A---\r?\n[\s\S]*?\r?\n---\r?\n")
+        toc_sec_re = re.compile(
+            r"(?im)^##\s+MỤC\s+LỤC\s*\n(?:[ \t]*\n|[ \t]*[-*]\s+\[[^\n]+\n)*"
+        )
+
+        for cat in ("01_vbpl", "02_qcvn", "03_tcvn"):
+            cat_dir = self.legal_docs_dir / cat
+            if not cat_dir.is_dir():
+                continue
+            for doc_dir in sorted(cat_dir.iterdir()):
+                if not doc_dir.is_dir() or doc_dir.name.startswith("."):
+                    continue
+                if self.target_bundle and doc_dir.name != self.target_bundle:
+                    continue
+
+                meta_p = doc_dir / "metadata.yaml"
+                if meta_p.is_file():
+                    try:
+                        m_obj = yaml.safe_load(meta_p.read_text(encoding="utf-8")) or {}
+                        sa = (
+                            m_obj.get("source_assets")
+                            if isinstance(m_obj, dict)
+                            else None
+                        )
+                        if isinstance(sa, dict) and any(
+                            isinstance(v, dict)
+                            and v.get("status") == "pending_acquisition"
+                            for v in sa.values()
+                        ):
+                            continue
+                    except (OSError, yaml.YAMLError):
+                        pass
+
+                clauses_p = doc_dir / "clauses.json"
+                if not clauses_p.is_file():
+                    continue
+                try:
+                    raw_c = json.loads(clauses_p.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    continue
+                c_list = (
+                    raw_c
+                    if isinstance(raw_c, list)
+                    else (
+                        raw_c.get("clauses")
+                        if isinstance(raw_c, dict)
+                        and isinstance(raw_c.get("clauses"), list)
+                        else []
+                    )
+                )
+
+                clause_ids: set[str] = set()
+                adj_asset_ids: set[str] = set()
+                for c_item in c_list:
+                    if not isinstance(c_item, dict):
+                        continue
+                    cid = str(c_item.get("clause_id") or "")
+                    if cid:
+                        clause_ids.add(cid)
+                        if asset_re.match(cid):
+                            self.errors.append(
+                                f"Sub-Gate 5.6 Asset Anchor Leak [{doc_dir.name}]: "
+                                f"Child asset anchor '{cid}' must be in parent adjacency, not standalone clause_id."
+                            )
+                    anc_v = str(c_item.get("anchor") or "")
+                    if anc_v:
+                        clause_ids.add(anc_v)
+                    for al_id in c_item.get("aliases") or []:
+                        if isinstance(al_id, str) and al_id:
+                            clause_ids.add(al_id)
+                    adj = c_item.get("adjacency")
+                    if isinstance(adj, dict):
+                        for ak in ("formulas", "figures", "tables"):
+                            for aid in adj.get(ak) or []:
+                                if isinstance(aid, str) and aid:
+                                    adj_asset_ids.add(aid)
+
+                core_mds = sorted(
+                    f
+                    for f in doc_dir.glob("*.md")
+                    if f.name
+                    not in (
+                        "index.md",
+                        "dead_ends.md",
+                        "log.md",
+                        "bang_so_sanh_thay_doi.md",
+                    )
+                )
+                annex_mds = (
+                    sorted((doc_dir / "annexes").glob("*.md"))
+                    if (doc_dir / "annexes").is_dir()
+                    else []
+                )
+                md_anchors: set[str] = set()
+                for mp in core_mds + annex_mds:
+                    if mp.name.lower() == "readme.md":
+                        continue
+                    txt = self._safe_read_text(mp) or ""
+                    masked = self._mask_code_spans_preserving_lines(txt)
+                    masked = lead_fm_re.sub("", masked, count=1)
+                    masked = toc_sec_re.sub("", masked)
+                    md_anchors.update(anchor_re.findall(masked))
+
+                accounted = clause_ids | adj_asset_ids
+                missing_ancs = sorted(md_anchors - accounted)
+                if missing_ancs:
+                    sample_s = ", ".join(missing_ancs[:5])
+                    self.errors.append(
+                        f"Sub-Gate 5.6 Dropped AST Anchors [{doc_dir.name}]: "
+                        f"{len(missing_ancs)} Markdown anchor(s) missing from clauses.json/adjacency ({sample_s})."
+                    )
 
     def _validate_dual_pdf_archive_invariant(self) -> None:
         """Sub-Gate 5.2: Validate Dual-PDF Archive & Provenance Invariant (ADR 0043)."""
@@ -825,15 +1153,24 @@ class LegalSpokeValidator:
                             bool(os.getenv("CI") or os.getenv("GITHUB_ACTIONS"))
                             or self.skip_pdf_vault
                         )
+                        has_declared_raw_scan = bool(meta.get("raw_scan_pdf"))
+                        has_docx_source = any((doc_dir / DIR_SOURCES).glob("*.docx"))
                         if not vector_pdf.exists():
                             if not is_ci:
                                 self.errors.append(
                                     f"Dual-PDF Error [{doc_dir.name}]: Vector PDF missing at {vector_pdf.name} (ADR 0043)."
                                 )
-                        elif not raw_scan.exists():
+                        elif has_declared_raw_scan and not raw_scan.exists():
                             if not is_ci:
                                 self.warnings.append(
-                                    f"Dual-PDF Warning [{doc_dir.name}]: 'pdf_origin: docx_vector_rendered' set but raw scan '{raw_scan.name}' not archived (ADR 0043)."
+                                    f"Dual-PDF Warning [{doc_dir.name}]: 'pdf_origin: docx_vector_rendered' set with 'raw_scan_pdf' but '{raw_scan.name}' not archived (ADR 0043)."
+                                )
+                        elif not has_declared_raw_scan and not (
+                            raw_scan.exists() or has_docx_source
+                        ):
+                            if not is_ci:
+                                self.warnings.append(
+                                    f"Dual-PDF Warning [{doc_dir.name}]: 'pdf_origin: docx_vector_rendered' missing both raw scan and DOCX source in sources/ (ADR 0043)."
                                 )
                 except Exception as exc:
                     self.warnings.append(
@@ -841,7 +1178,7 @@ class LegalSpokeValidator:
                     )
 
     @staticmethod
-    def _canonical_keys(val: Any) -> Set[str]:
+    def _canonical_keys(val: Any) -> set[str]:
         """Generate canonical lookup tokens preserving document types and numbers."""
         if not val:
             return set()
@@ -940,7 +1277,11 @@ class LegalSpokeValidator:
             if not isinstance(am, dict):
                 continue
             am_eff = str(am.get("effective_date") or "").strip()
-            am_status = unicodedata.normalize("NFC", str(am.get("status") or "")).strip().lower()
+            am_status = (
+                unicodedata.normalize("NFC", str(am.get("status") or ""))
+                .strip()
+                .lower()
+            )
             am_id = str(
                 am.get("id") or am.get("document_number") or "AMENDMENT"
             ).strip()
@@ -952,7 +1293,9 @@ class LegalSpokeValidator:
                 am_eff
                 and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", am_eff)
                 and am_eff > today_str
-                and (not am_status or am_status in {"active", "current", "còn hiệu lực"})
+                and (
+                    not am_status or am_status in {"active", "current", "còn hiệu lực"}
+                )
             ):
                 self.errors.append(
                     f"Legal Validity Inconsistency [{doc_id}/{am_id}] ({source_label}): Amendment has effective_date {am_eff} "
@@ -964,7 +1307,9 @@ class LegalSpokeValidator:
     ) -> None:
         """Ensure documents and nested amendments with future effective_date use pending_effective."""
         eff_date = str(item.get("effective_date") or "").strip()
-        status = unicodedata.normalize("NFC", str(item.get("status") or "")).strip().lower()
+        status = (
+            unicodedata.normalize("NFC", str(item.get("status") or "")).strip().lower()
+        )
         if (
             eff_date
             and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", eff_date)
@@ -1001,7 +1346,7 @@ class LegalSpokeValidator:
            - clear warning disclaimer in bundle's index.md
         3. No document past its expiration_date retains 'status: active'.
         """
-        STATUTORY_BASELINE_REPEALED: Dict[str, str] = {
+        STATUTORY_BASELINE_REPEALED: dict[str, str] = {
             "10/2021/NĐ-CP": "206/2026/NĐ-CP",
             "15/2021/NĐ-CP": "217/2026/NĐ-CP",
             "175/2024/NĐ-CP": "217/2026/NĐ-CP",
@@ -1012,13 +1357,13 @@ class LegalSpokeValidator:
         }
 
         try:
-            with open(self.registry_file, "r", encoding="utf-8") as f:
+            with open(self.registry_file, encoding="utf-8") as f:
                 data = yaml.safe_load(f) or {}
         except Exception as exc:
             self.errors.append(f"Sub-Gate 5.3 Error: Failed to load registry: {exc}")
             return
 
-        all_items: List[Dict[str, Any]] = []
+        all_items: list[dict[str, Any]] = []
         for sec in ["laws", "decrees", "standards"]:
             items = data.get(sec, [])
             if isinstance(items, list):
@@ -1027,7 +1372,7 @@ class LegalSpokeValidator:
         today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
         # Multi-key canonical index: maps canonical token -> item
-        doc_by_canonical_key: Dict[str, Dict[str, Any]] = {}
+        doc_by_canonical_key: dict[str, dict[str, Any]] = {}
         for item in all_items:
             if not isinstance(item, dict):
                 continue
@@ -1037,7 +1382,7 @@ class LegalSpokeValidator:
             for k in item_keys:
                 doc_by_canonical_key[k] = item
 
-        def _get_replaces(it: Dict[str, Any]) -> List[str]:
+        def _get_replaces(it: dict[str, Any]) -> list[str]:
             rels = it.get("relations") if isinstance(it.get("relations"), dict) else {}
             rep = rels.get("replaces") or it.get("replaces")
             if not rep:
@@ -1047,19 +1392,21 @@ class LegalSpokeValidator:
             return [str(rep).strip()]
 
         # Tier 1: Replacement DAG BFS from active documents
-        superseded_by_map: Dict[str, str] = {}
+        superseded_by_map: dict[str, str] = {}
         active_items = [
             it
             for it in all_items
             if isinstance(it, dict)
-            and unicodedata.normalize("NFC", str(it.get("status") or "")).strip().lower()
+            and unicodedata.normalize("NFC", str(it.get("status") or ""))
+            .strip()
+            .lower()
             in {"active", "current", "còn hiệu lực"}
         ]
 
         from collections import deque
 
-        queue: deque[Tuple[Dict[str, Any], Dict[str, Any]]] = deque()
-        visited_keys: Set[str] = set()
+        queue: deque[tuple[dict[str, Any], dict[str, Any]]] = deque()
+        visited_keys: set[str] = set()
 
         for active_it in active_items:
             queue.append((active_it, active_it))
@@ -1118,7 +1465,11 @@ class LegalSpokeValidator:
             doc_id = str(item.get("id", "UNKNOWN"))
             bundle_p = str(item.get("bundle_path", ""))
             doc_num = str(item.get("document_number", "")).strip()
-            status = unicodedata.normalize("NFC", str(item.get("status") or "")).strip().lower()
+            status = (
+                unicodedata.normalize("NFC", str(item.get("status") or ""))
+                .strip()
+                .lower()
+            )
             relations = (
                 item.get("relations") if isinstance(item.get("relations"), dict) else {}
             )
@@ -1197,9 +1548,13 @@ class LegalSpokeValidator:
                         b_meta = (
                             yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
                         )
-                        b_status = unicodedata.normalize(
-                            "NFC", str(b_meta.get("status") or "")
-                        ).strip().lower()
+                        b_status = (
+                            unicodedata.normalize(
+                                "NFC", str(b_meta.get("status") or "")
+                            )
+                            .strip()
+                            .lower()
+                        )
                         norm_reg_status = self._normalize_lifecycle_bucket(status)
                         norm_b_status = self._normalize_lifecycle_bucket(b_status)
                         if norm_reg_status != norm_b_status:
@@ -1212,7 +1567,10 @@ class LegalSpokeValidator:
                             raw_b_rels if isinstance(raw_b_rels, dict) else {}
                         )
                         b_am_list: list[Any] = []
-                        for raw_am in (b_meta.get("amendments"), b_rels.get("amendments")):
+                        for raw_am in (
+                            b_meta.get("amendments"),
+                            b_rels.get("amendments"),
+                        ):
                             if isinstance(raw_am, list):
                                 b_am_list.extend(raw_am)
                         self._validate_amendments_future_dates(
@@ -1224,10 +1582,10 @@ class LegalSpokeValidator:
                         )
 
     def _build_registered_canonical_keys(
-        self, all_items: List[Dict[str, Any]]
-    ) -> Set[str]:
+        self, all_items: list[dict[str, Any]]
+    ) -> set[str]:
         """Extract set of canonical lookup tokens for all registered documents."""
-        registered_canonical_keys: Set[str] = set()
+        registered_canonical_keys: set[str] = set()
         for item in all_items:
             if not isinstance(item, dict):
                 continue
@@ -1246,8 +1604,8 @@ class LegalSpokeValidator:
         self,
         rels: Any,
         source_label: str,
-        semantic_keys: List[str],
-        registered_keys: Set[str],
+        semantic_keys: list[str],
+        registered_keys: set[str],
     ) -> None:
         """Validates that all targets in a relations dictionary exist in the registry."""
         if not isinstance(rels, dict):
@@ -1279,13 +1637,13 @@ class LegalSpokeValidator:
     def _validate_semantic_relations_integrity(self) -> None:
         """Sub-Gate 5.4: Semantic Relations Referential Integrity Gate (ADR 0007, ADR 0059)."""
         try:
-            with open(self.registry_file, "r", encoding="utf-8") as f:
+            with open(self.registry_file, encoding="utf-8") as f:
                 data = yaml.safe_load(f) or {}
         except Exception as exc:
             self.errors.append(f"Sub-Gate 5.4 Error: Failed to load registry: {exc}")
             return
 
-        all_items: List[Dict[str, Any]] = []
+        all_items: list[dict[str, Any]] = []
         for sec in ["laws", "standards", "decrees"]:
             items = data.get(sec, [])
             if isinstance(items, list):
@@ -1339,7 +1697,7 @@ class LegalSpokeValidator:
                     except Exception:
                         pass
 
-    def _validate_registry_pdf_meta(self, data: Dict[str, Any]) -> None:
+    def _validate_registry_pdf_meta(self, data: dict[str, Any]) -> None:
         """Validate PDF fields in legal_registry.yaml."""
         laws = data.get("laws", [])
         standards = data.get("standards", [])
@@ -1377,7 +1735,10 @@ class LegalSpokeValidator:
                     b_meta_f = self.root_dir / bundle_p.strip("/") / "metadata.yaml"
                     if b_meta_f.exists():
                         try:
-                            bm = yaml.safe_load(b_meta_f.read_text(encoding="utf-8")) or {}
+                            bm = (
+                                yaml.safe_load(b_meta_f.read_text(encoding="utf-8"))
+                                or {}
+                            )
                             bm_sha = str(bm.get("pdf_sha256") or "").strip().lower()
                             bm_is_hex = bool(re.fullmatch(r"[0-9a-f]{64}", bm_sha))
                             if (reg_is_hex or bm_is_hex) and bm_sha != reg_sha:
@@ -1422,7 +1783,9 @@ class LegalSpokeValidator:
 
             for c in clauses_data:
                 g_end = c.get("grace_period_end")
-                if g_end and not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", str(g_end)):
+                if g_end and not re.fullmatch(
+                    r"[0-9]{4}-[0-9]{2}-[0-9]{2}", str(g_end)
+                ):
                     self.errors.append(
                         f"AST Error [{qcvn_dir.name}]: Invalid date format for grace_period_end: {g_end}"
                     )
@@ -1446,7 +1809,7 @@ class LegalSpokeValidator:
                 f"AST Error [{qcvn_dir.name}]: Failed to parse clauses.json: {exc}"
             )
 
-    def validate_pure_normative_body_gate(self) -> Tuple[int, int]:
+    def validate_pure_normative_body_gate(self) -> tuple[int, int]:
         """Validate OKF v2.4 Universal Pure Normative Body standard (ADR 0021 & ADR 0036)."""
         vbpl_dir = self.legal_docs_dir / "01_vbpl"
         if vbpl_dir.exists():
@@ -1545,7 +1908,7 @@ class LegalSpokeValidator:
         self._check_html_noise(body_text, doc_dir.name, primary_md.name)
 
     def _check_header_noise(
-        self, body_lines: List[str], doc_name: str, md_name: str
+        self, body_lines: list[str], doc_name: str, md_name: str
     ) -> None:
         """Check for unstripped Quốc hiệu/Tiêu ngữ in the first 25 lines."""
         header_window = unicodedata.normalize("NFC", "\n".join(body_lines[:25]))
@@ -1558,7 +1921,7 @@ class LegalSpokeValidator:
             )
 
     def _check_footer_noise(
-        self, body_lines: List[str], doc_name: str, md_name: str
+        self, body_lines: list[str], doc_name: str, md_name: str
     ) -> None:
         """Check for unstripped Nơi nhận/Chữ ký in the last 25 lines."""
         footer_window = unicodedata.normalize(
@@ -1581,7 +1944,7 @@ class LegalSpokeValidator:
                 f"Pure Normative Body Error [{doc_name}]: Detected raw web scraping HTML/JS artifacts in {md_name}"
             )
 
-    def validate_spoke_cleanliness(self) -> Tuple[int, int]:
+    def validate_spoke_cleanliness(self) -> tuple[int, int]:
         """Gate 7: Verify Spoke Cleanliness and Zero-Wrapper Architecture."""
         scripts_dir = self.root_dir / "scripts"
         if not scripts_dir.exists():
@@ -1635,7 +1998,7 @@ class LegalSpokeValidator:
 
         return (len(self.errors), len(self.warnings))
 
-    def validate_template_and_table_integrity(self) -> Tuple[int, int]:
+    def validate_template_and_table_integrity(self) -> tuple[int, int]:
         """Gate 8: Verify Template & Table Structural Integrity (ADR 0021)."""
         for cat_dir in [
             self.legal_docs_dir / "01_vbpl",
@@ -1661,7 +2024,185 @@ class LegalSpokeValidator:
                         continue
                     self._check_figures_catalog(doc_dir)
 
+        # Sub-Gate 8.6: Universal Byte-0 Template Frontmatter & Annexes Catalog v2.5 Gate
+        self._validate_compartment_frontmatter_and_annexes_catalog()
+
         return (len(self.errors), len(self.warnings))
+
+    def _validate_compartment_frontmatter_and_annexes_catalog(self) -> None:
+        """Sub-Gate 8.6: Enforce single byte-0 YAML frontmatter on templates/ & v2.5 annexes_catalog.json."""
+        if not self.legal_docs_dir.exists():
+            return
+        fm_re = re.compile(r"\A---\r?\n([\s\S]*?)\r?\n---\r?\n")
+        dup_fm_re = re.compile(
+            r"\A---\r?\n[\s\S]*?\r?\n---\r?\n\s*---\r?\n[\s\S]*?\r?\n---\r?\n"
+        )
+
+        for cat in ("01_vbpl", "02_qcvn", "03_tcvn"):
+            cat_dir = self.legal_docs_dir / cat
+            if not cat_dir.is_dir():
+                continue
+            for doc_dir in sorted(cat_dir.iterdir()):
+                if not doc_dir.is_dir() or doc_dir.name.startswith("."):
+                    continue
+                if self.target_bundle and doc_dir.name != self.target_bundle:
+                    continue
+
+                is_v25 = False
+                meta_p = doc_dir / "metadata.yaml"
+                if meta_p.is_file():
+                    try:
+                        m_obj = yaml.safe_load(meta_p.read_text(encoding="utf-8")) or {}
+                        is_v25 = (
+                            isinstance(m_obj, dict)
+                            and str(m_obj.get("okf_spec") or "") == "v2.5 Universal"
+                        )
+                    except (OSError, yaml.YAMLError):
+                        is_v25 = False
+
+                tpl_dir = doc_dir / DIR_TEMPLATES
+                if tpl_dir.is_dir():
+                    for tp in sorted(tpl_dir.rglob("*.md")):
+                        if tp.name.lower() == "readme.md":
+                            continue
+                        raw_t = self._safe_read_text(tp) or ""
+                        m_fm = fm_re.match(raw_t)
+                        if not m_fm:
+                            if is_v25:
+                                self.errors.append(
+                                    f"Sub-Gate 8.6 Template Frontmatter Error [{doc_dir.name}]: "
+                                    f"Template '{tp.relative_to(doc_dir)}' lacks byte-0 YAML frontmatter."
+                                )
+                        else:
+                            if dup_fm_re.match(raw_t):
+                                self.errors.append(
+                                    f"Sub-Gate 8.6 Duplicate Template Frontmatter [{doc_dir.name}]: "
+                                    f"Template '{tp.relative_to(doc_dir)}' has back-to-back YAML frontmatter blocks."
+                                )
+                            try:
+                                fm_obj = yaml.safe_load(m_fm.group(1))
+                                if not isinstance(fm_obj, dict) or not (
+                                    fm_obj.get("title") or fm_obj.get("template_id")
+                                ):
+                                    self.errors.append(
+                                        f"Sub-Gate 8.6 Invalid Template Frontmatter [{doc_dir.name}]: "
+                                        f"Template '{tp.relative_to(doc_dir)}' frontmatter missing title/template_id."
+                                    )
+                            except yaml.YAMLError as exc:
+                                self.errors.append(
+                                    f"Sub-Gate 8.6 Malformed Template Frontmatter [{doc_dir.name}]: "
+                                    f"Template '{tp.relative_to(doc_dir)}' YAML error: {exc}."
+                                )
+                        # Sub-Gate 8.5: Detect unsplit secondary `Mẫu số XX` form header inside atomic template
+                        tp_low = tp.name.lower()
+                        is_monolithic_dossier = tp_low.startswith("quy_dinh_chung") or (
+                            "mau_ho_so_moi_thau" in tp_low
+                            or "mau_ho_so_yeu_cau" in tp_low
+                        )
+                        if is_v25 and not is_monolithic_dossier:
+                            body_t = fm_re.sub("", raw_t, count=1)
+                            sec_form_re = re.compile(
+                                r"^(?:\*{1,2}|#{1,4}\s*)?(?:Mẫu\s+số|MẪU\s+SỐ)\s+([0-9]+[a-zA-Z]?)\b[\s:\-–—\.\*]*(.*)$",
+                                re.IGNORECASE,
+                            )
+                            prose_tail_re = re.compile(
+                                r"^(?:\([a-z0-9]+\)/|"
+                                r"(?:lập|được|quy\s+định|nêu|tại|theo|kèm|áp\s+dụng|dùng|sử\s+dụng|như|của|phải|"
+                                r"có|là|bao\s+gồm|để|trên|dưới|trong|về|khi|nếu|cho)\b)",
+                                re.IGNORECASE,
+                            )
+                            seen_primary_num: str | None = None
+                            for ln_i, ln_s in enumerate(body_t.splitlines(), 1):
+                                st_s = ln_s.strip()
+                                if not st_s or st_s.startswith(
+                                    ("|", "-", "* ", ">", "+")
+                                ):
+                                    continue
+                                m_sf = sec_form_re.match(st_s)
+                                if not m_sf or len(st_s) > 380:
+                                    continue
+                                f_num_n = (
+                                    m_sf.group(1).zfill(2)
+                                    if m_sf.group(1).isdigit()
+                                    else m_sf.group(1).lower()
+                                )
+                                tail_s = (m_sf.group(2) or "").strip()
+                                if tail_s and prose_tail_re.match(tail_s):
+                                    continue
+                                if seen_primary_num is None:
+                                    seen_primary_num = f_num_n
+                                elif ln_i > 8 and f_num_n != seen_primary_num:
+                                    self.errors.append(
+                                        f"Sub-Gate 8.5 Unsplit Secondary Template [{doc_dir.name}]: "
+                                        f"Template '{tp.relative_to(doc_dir)}' line {ln_i} contains unsplit 'Mẫu số {m_sf.group(1)}'."
+                                    )
+                                    break
+
+                anx_dir = doc_dir / "annexes"
+                if anx_dir.is_dir():
+                    anx_mds = sorted(
+                        p for p in anx_dir.glob("*.md") if p.name.lower() != "readme.md"
+                    )
+                    if anx_mds:
+                        cat_p = anx_dir / "annexes_catalog.json"
+                        if not cat_p.is_file():
+                            if is_v25:
+                                self.errors.append(
+                                    f"Sub-Gate 8.6 Annexes Catalog Error [{doc_dir.name}]: "
+                                    f"Missing 'annexes/annexes_catalog.json' for {len(anx_mds)} annex file(s)."
+                                )
+                        else:
+                            try:
+                                ac_obj = json.loads(cat_p.read_text(encoding="utf-8"))
+                                if (
+                                    not isinstance(ac_obj, dict)
+                                    or str(ac_obj.get("schema_version") or "") != "2.5"
+                                ):
+                                    self.errors.append(
+                                        f"Sub-Gate 8.6 Annexes Catalog Schema Error [{doc_dir.name}]: "
+                                        "annexes_catalog.json must be a dict with schema_version == '2.5'."
+                                    )
+                                else:
+                                    entries = ac_obj.get("annexes")
+                                    if not isinstance(entries, list):
+                                        self.errors.append(
+                                            f"Sub-Gate 8.6 Annexes Catalog Schema Error [{doc_dir.name}]: "
+                                            "'annexes' field must be a list."
+                                        )
+                                    else:
+                                        disk_rels = {
+                                            f"annexes/{p.name}" for p in anx_mds
+                                        }
+                                        cat_rels = {
+                                            str(e.get("rel_path") or "").replace(
+                                                "\\", "/"
+                                            )
+                                            for e in entries
+                                            if isinstance(e, dict)
+                                        }
+                                        if disk_rels != cat_rels:
+                                            self.errors.append(
+                                                f"Sub-Gate 8.6 Annexes Catalog Mismatch [{doc_dir.name}]: "
+                                                f"Disk annexes {sorted(disk_rels)} != catalog {sorted(cat_rels)}."
+                                            )
+                                        for e in entries:
+                                            if not isinstance(e, dict):
+                                                continue
+                                            if e.get("normative_status") not in (
+                                                "quy_dinh",
+                                                "tham_khao",
+                                            ) or not re.fullmatch(
+                                                r"[0-9a-fA-F]{64}",
+                                                str(e.get("sha256") or ""),
+                                            ):
+                                                self.errors.append(
+                                                    f"Sub-Gate 8.6 Annexes Catalog Entry Error [{doc_dir.name}]: "
+                                                    f"Invalid normative_status or sha256 in '{e.get('annex_id')}'."
+                                                )
+                            except (OSError, json.JSONDecodeError) as exc:
+                                self.errors.append(
+                                    f"Sub-Gate 8.6 Annexes Catalog JSON Error [{doc_dir.name}]: {exc}."
+                                )
 
     def _check_bundle_templates_and_tables(self, doc_dir: Path) -> None:
         """Check forms, broken tables, and list uncollapsing in a bundle."""
@@ -1689,7 +2230,7 @@ class LegalSpokeValidator:
     def _check_form_templates(
         self, doc_dir: Path, body_only: str, templates_dir: Path
     ) -> None:
-        """Check that defined forms have corresponding files in templates/."""
+        """Check that defined forms have corresponding files in templates/ (5-Zone pure-annex aware)."""
         form_regex = re.compile(
             r"(?:Mẫu\s+số\s+[0-9a-zA-Z\.\-]+(?:\s+ban\s+hành)?\s+kèm\s+theo\s+(?:Nghị\s+định|Thông\s+tư|Quyết\s+định)\s+này|"
             r"ban\s+hành\s+kèm\s+theo\s+(?:Nghị\s+định|Thông\s+tư|Quyết\s+định)\s+này\s+(?:các\s+)?(?:mẫu\s+biểu|biểu\s+mẫu)|"
@@ -1700,6 +2241,33 @@ class LegalSpokeValidator:
         if form_regex.search(body_nfc) and (
             not templates_dir.exists() or not list(templates_dir.rglob("*.md"))
         ):
+            # 5-Zone exemption: pure technical-annex bundles without administrative `Mẫu số` forms
+            meta_file = doc_dir / "metadata.yaml"
+            if meta_file.is_file():
+                try:
+                    m_obj = yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
+                    if (
+                        isinstance(m_obj, dict)
+                        and m_obj.get("compartment_profile") == "technical_annex_only"
+                    ):
+                        return
+                except yaml.YAMLError:
+                    pass
+            annexes_dir = doc_dir / "annexes"
+            annex_mds = sorted(annexes_dir.glob("*.md")) if annexes_dir.is_dir() else []
+            if annex_mds:
+                has_form_in_annex = any(
+                    re.search(
+                        r"^\s*#*\s*\**\s*Mẫu\s+số\s+[0-9A-Z]+",
+                        self._safe_read_text(af) or "",
+                        re.MULTILINE | re.IGNORECASE,
+                    )
+                    for af in annex_mds
+                )
+                if not has_form_in_annex and not re.search(
+                    r"Mẫu\s+số\s+[0-9A-Z]+", body_nfc, re.IGNORECASE
+                ):
+                    return
             self.errors.append(
                 f"Template Integrity Error [{doc_dir.name}]: Document defines form templates, but templates/ is empty or missing."
             )
@@ -1733,7 +2301,10 @@ class LegalSpokeValidator:
         if meta_file.exists():
             try:
                 m_obj = yaml.safe_load(meta_file.read_text(encoding="utf-8")) or {}
-                is_v25 = isinstance(m_obj, dict) and str(m_obj.get("okf_spec", "")).strip() == "v2.5 Universal"
+                is_v25 = (
+                    isinstance(m_obj, dict)
+                    and str(m_obj.get("okf_spec", "")).strip() == "v2.5 Universal"
+                )
             except Exception:
                 is_v25 = False
 
@@ -1763,7 +2334,9 @@ class LegalSpokeValidator:
             )
             return
 
-        if not isinstance(cat_data, dict) or not isinstance(cat_data.get("templates"), list):
+        if not isinstance(cat_data, dict) or not isinstance(
+            cat_data.get("templates"), list
+        ):
             self.errors.append(
                 f"Template Catalog Error [{doc_dir.name}]: templates_catalog.json must be canonical OKF v2.5 dict schema."
             )
@@ -1775,8 +2348,8 @@ class LegalSpokeValidator:
                 f"Template Catalog Mismatch [{doc_dir.name}]: Catalog lists {len(entries)} templates vs {len(tpl_mds)} .md files on disk."
             )
         disk_rels = {str(tf.relative_to(doc_dir)).replace("\\", "/") for tf in tpl_mds}
-        seen_rels: Set[str] = set()
-        dup_rels: Set[str] = set()
+        seen_rels: set[str] = set()
+        dup_rels: set[str] = set()
         for entry in entries:
             rel_p = str(entry.get("rel_path") or "").strip().replace("\\", "/")
             if not rel_p or not (doc_dir / rel_p).is_file():
@@ -1831,7 +2404,7 @@ class LegalSpokeValidator:
             return
 
         try:
-            with open(catalog_file, "r", encoding="utf-8") as f:
+            with open(catalog_file, encoding="utf-8") as f:
                 cat_data = yaml.safe_load(f)
             if isinstance(cat_data, dict):
                 for fig in cat_data.get("figures", []):
@@ -1848,16 +2421,16 @@ class LegalSpokeValidator:
         # Enforce Zero Orphaned Figures Policy
         images_dir = figures_dir / "images"
         if images_dir.exists():
-            orphans: List[str] = []
+            orphans: list[str] = []
             try:
-                from ccba_legal.figure_extractor import scan_and_prune_orphan_figures
+                from ccba_legal import scan_and_prune_orphan_figures
 
                 scan_res = scan_and_prune_orphan_figures(doc_dir, prune=False)
                 orphans = scan_res.get("orphaned", [])
             except Exception:
                 # Standalone fallback: Scan references across Markdown, Cards, and figures_catalog.yaml
                 all_images = {p.name for p in images_dir.glob("*.*") if p.is_file()}
-                referenced: Set[str] = set()
+                referenced: set[str] = set()
                 # 1. In markdown files
                 for md_file in sorted(doc_dir.rglob("*.md")):
                     if "sources" not in md_file.relative_to(doc_dir).parts:
@@ -1902,7 +2475,7 @@ class LegalSpokeValidator:
                     f"Orphaned Figure Error [{doc_dir.name}]: Found {len(orphans)} unreferenced image(s) in figures/images/: {sample}{extra}. Run 'python -m ccba_legal clean-images --prune' to clean up."
                 )
 
-    def validate_visual_parity(self) -> Tuple[int, int]:
+    def validate_visual_parity(self) -> tuple[int, int]:
         """Gate 9: Validate 100% Visual Parity & Zero Formatting Clutter (ADR 0029 & ADR 0030)."""
         try:
             from lint_visual_parity import lint_document
@@ -1911,7 +2484,11 @@ class LegalSpokeValidator:
 
         use_cache = self._is_delta_cache_enabled()
         for md_file in sorted(self.legal_docs_dir.rglob("*.md")):
-            if self.target_bundle and self.target_bundle not in md_file.relative_to(self.legal_docs_dir).parts:
+            if (
+                self.target_bundle
+                and self.target_bundle
+                not in md_file.relative_to(self.legal_docs_dir).parts
+            ):
                 continue
             rel = md_file.relative_to(self.root_dir)
             rel_key = rel.as_posix()
@@ -1958,7 +2535,7 @@ class LegalSpokeValidator:
         self._save_delta_cache()
         return (len(self.errors), len(self.warnings))
 
-    def validate_adr_parity_and_sync(self) -> Tuple[int, int]:
+    def validate_adr_parity_and_sync(self) -> tuple[int, int]:
         """Gate 10: Self-Healing ADR Matrix Synchronization & Parity Gate."""
         adr_dir = self.root_dir / "docs" / "adr"
         if not adr_dir.exists():
@@ -2002,7 +2579,7 @@ class LegalSpokeValidator:
         return (len(self.errors), len(self.warnings))
 
     def _sync_adr_artifacts(
-        self, adr_dir: Path, adr_list: List[Dict[str, Any]]
+        self, adr_dir: Path, adr_list: list[dict[str, Any]]
     ) -> None:
         """Auto-compile README.md and TRACEABILITY_MATRIX.md for ADRs."""
         try:
@@ -2052,7 +2629,7 @@ class LegalSpokeValidator:
 
         new_lines = []
         counter = 1
-        fence_char: Optional[str] = None
+        fence_char: str | None = None
         fence_len = 0
         for line in text.splitlines():
             stripped = line.lstrip()
@@ -2062,7 +2639,11 @@ class LegalSpokeValidator:
                 if fence_char is None:
                     fence_char = marker[0]
                     fence_len = len(marker)
-                elif marker[0] == fence_char and len(marker) >= fence_len and not rest.strip():
+                elif (
+                    marker[0] == fence_char
+                    and len(marker) >= fence_len
+                    and not rest.strip()
+                ):
                     fence_char = None
                     fence_len = 0
                 new_lines.append(line)
@@ -2077,7 +2658,7 @@ class LegalSpokeValidator:
 
         cleaned_clutter = re.sub(r"\n{3,}", "\n\n", "\n".join(new_lines)).strip() + "\n"
         if cleaned_clutter != text:
-            tmp_path: Optional[Path] = None
+            tmp_path: Path | None = None
             try:
                 with tempfile.NamedTemporaryFile(
                     mode="w",
@@ -2291,7 +2872,9 @@ class LegalSpokeValidator:
                     continue
 
                 sources_dir = bundle_dir / DIR_SOURCES
-                docx_list = sorted(sources_dir.glob("*.docx")) if sources_dir.exists() else []
+                docx_list = (
+                    sorted(sources_dir.glob("*.docx")) if sources_dir.exists() else []
+                )
                 if not docx_list:
                     continue
 
@@ -2300,7 +2883,9 @@ class LegalSpokeValidator:
                 if use_g11_cache:
                     sig_h = hashlib.sha256()
                     st_d = docx_list[0].stat()
-                    sig_h.update(f"{docx_list[0].name}:{st_d.st_size}:{st_d.st_mtime_ns}\n".encode("utf-8"))
+                    sig_h.update(
+                        f"{docx_list[0].name}:{st_d.st_size}:{st_d.st_mtime_ns}\n".encode()
+                    )
                     for bf in sorted(bundle_dir.rglob("*.md")) + sorted(
                         (bundle_dir / "tables").rglob("*.csv")
                         if (bundle_dir / "tables").exists()
@@ -2308,12 +2893,19 @@ class LegalSpokeValidator:
                     ):
                         if DIR_SOURCES not in bf.relative_to(bundle_dir).parts:
                             try:
-                                sig_h.update(bf.relative_to(bundle_dir).as_posix().encode("utf-8"))
+                                sig_h.update(
+                                    bf.relative_to(bundle_dir)
+                                    .as_posix()
+                                    .encode("utf-8")
+                                )
                                 sig_h.update(hashlib.sha256(bf.read_bytes()).digest())
                             except OSError:
                                 pass
                     bundle_g11_sig = sig_h.hexdigest()
-                    if self._delta_cache["gate11"].get(bundle_dir.name) == bundle_g11_sig:
+                    if (
+                        self._delta_cache["gate11"].get(bundle_dir.name)
+                        == bundle_g11_sig
+                    ):
                         continue
 
                 errs_before_g11 = len(self.errors)
@@ -2327,14 +2919,83 @@ class LegalSpokeValidator:
                     meta_path = bundle_dir / "metadata.yaml"
                     if meta_path.exists():
                         with open(meta_path, encoding="utf-8") as _mf:
-                            _meta = _yaml.safe_load(_mf)
-                        vscope = _meta.get("verification_scope", {})
-                        if vscope.get("type") == "vbhn_consolidation":
-                            is_vbhn_consolidation = True
-                except Exception:
+                            _meta = _yaml.safe_load(_mf) or {}
+                        if isinstance(_meta, dict):
+                            vscope = _meta.get("verification_scope", {})
+                            m_type = (
+                                unicodedata.normalize(
+                                    "NFC",
+                                    str(
+                                        _meta.get("type") or _meta.get("doc_type") or ""
+                                    ),
+                                )
+                                .strip()
+                                .lower()
+                            )
+                            if (
+                                isinstance(vscope, dict)
+                                and vscope.get("type") == "vbhn_consolidation"
+                            ) or m_type in {"vbhn", "văn bản hợp nhất"}:
+                                is_vbhn_consolidation = True
+                except (OSError, ValueError, yaml.YAMLError):
                     pass
 
                 res = verify_bundle_docx_vs_markdown(bundle_dir)
+                if res.get("status") == "success" and not is_vbhn_consolidation:
+                    bundle_md_all = ""
+                    if res.get("missing_paras"):
+                        bundle_md_all = "\n".join(
+                            self._safe_read_text(mf) or ""
+                            for mf in sorted(bundle_dir.rglob("*.md"))
+                            if DIR_SOURCES not in mf.relative_to(bundle_dir).parts
+                        )
+
+                    def _is_dropped_clause_or_eq(
+                        p_raw: str, _md: str = bundle_md_all
+                    ) -> bool:
+                        p_s = p_raw.strip()
+                        if re.search(
+                            r"\.{4,}|_{4,}|bãi\s+bỏ|bị\s+xóa", p_s, re.IGNORECASE
+                        ):
+                            return False
+                        n_w = len(p_s.split())
+                        if n_w >= 6 and re.match(
+                            r"^(?:[0-9]{1,2}(?:\.[0-9]{1,3}){1,4}|[A-ZĐ](?:\.[0-9]{1,3}){1,4})\s+[A-ZÀ-ỸĐ]",
+                            p_s,
+                        ):
+                            return True
+                        if n_w >= 10 and re.match(r"^\([0-9]{1,2}\)\s+[A-ZÀ-ỸĐ]", p_s):
+                            return True
+                        m_eq = re.search(
+                            r"\(\s*([0-9]{1,2}\.[0-9]{1,3}[a-z]?|[A-ZĐ]\.[0-9]{1,3}[a-z]?)\s*\)\s*$",
+                            p_s,
+                        )
+                        if m_eq:
+                            eq_t = re.escape(m_eq.group(1).strip())
+                            in_disp = bool(
+                                re.search(
+                                    rf"(?:\(\s*(?:\\text\{{)?{eq_t}\}}?\s*\)|\\tag\{{\s*{eq_t}\s*\}})"
+                                    r"[ \t\.;,]*(?:\\end\{[A-Za-z]+\})?\s*\$\$",
+                                    _md,
+                                    re.IGNORECASE,
+                                )
+                            )
+                            return not in_disp
+                        return False
+
+                    dropped_clauses = [
+                        (i_p, p_t)
+                        for i_p, p_t in res.get("missing_paras", [])
+                        if _is_dropped_clause_or_eq(p_t)
+                    ]
+                    if dropped_clauses:
+                        sample_cl = "; ".join(
+                            f"[{i_c}] {t_c[:70]}" for i_c, t_c in dropped_clauses[:4]
+                        )
+                        self.errors.append(
+                            f"Sub-Gate 11.3 Dropped Numbered Clause Error [{bundle_dir.name}]: "
+                            f"{len(dropped_clauses)} numbered clause(s) missing from Markdown: {sample_cl}"
+                        )
                 if res.get("status") == "error":
                     self.errors.append(
                         f"DOCX Read Error [{bundle_dir.name}]: {res.get('error')}"
@@ -2383,9 +3044,8 @@ class LegalSpokeValidator:
                                     still_missing.append((idx_p, p_txt))
                             total_paras = int(res.get("docx_paras", 0))
                             combined_rate = (
-                                ((total_paras - len(still_missing)) / total_paras)
-                                * 100.0
-                            )
+                                (total_paras - len(still_missing)) / total_paras
+                            ) * 100.0
                             if combined_rate >= GATE_11_MIN_VERBATIM_PARITY:
                                 goc_verified = True
                         if not goc_verified:
@@ -2442,23 +3102,77 @@ class LegalSpokeValidator:
                                 f"'{f.name}' in figures/images/. Must be converted to SVG or PNG (ADR 0040)."
                             )
 
-                # 2. Catalog & Cards validation
+                # 2. Catalog & Cards validation (Sub-Gate 12.4 Role-Aware Figures & Zero-Unregistered Image)
                 catalog_f = figures_dir / "figures_catalog.yaml"
                 cards_dir = figures_dir / "cards"
+                is_v25_bundle = False
+                meta_p = bundle_dir / "metadata.yaml"
+                if meta_p.is_file():
+                    try:
+                        m_obj = yaml.safe_load(meta_p.read_text(encoding="utf-8")) or {}
+                        is_v25_bundle = (
+                            isinstance(m_obj, dict)
+                            and str(m_obj.get("okf_spec") or "") == "v2.5 Universal"
+                        )
+                    except (OSError, yaml.YAMLError):
+                        is_v25_bundle = False
+
+                live_images = (
+                    sorted(
+                        p
+                        for p in images_dir.iterdir()
+                        if p.is_file() and not p.name.startswith(".")
+                    )
+                    if images_dir.exists()
+                    else []
+                )
+                if live_images and not catalog_f.exists() and is_v25_bundle:
+                    self.errors.append(
+                        f"Sub-Gate 12.4 Missing Figures Catalog [{bundle_dir.name}]: "
+                        f"Found {len(live_images)} image(s) in figures/images/ without figures_catalog.yaml."
+                    )
+
                 if catalog_f.exists():
                     try:
                         cat_data = (
                             yaml.safe_load(catalog_f.read_text(encoding="utf-8")) or {}
                         )
-                        raw_figs = cat_data.get("figures") if isinstance(cat_data, dict) else []
+                        if is_v25_bundle and (
+                            not isinstance(cat_data, dict)
+                            or str(cat_data.get("schema_version") or "") != "2.5"
+                        ):
+                            self.errors.append(
+                                f"Sub-Gate 12.4 Figures Catalog Schema Error [{bundle_dir.name}]: "
+                                "figures_catalog.yaml must declare schema_version == '2.5'."
+                            )
+                        raw_figs = (
+                            cat_data.get("figures")
+                            if isinstance(cat_data, dict)
+                            else []
+                        )
                         fig_list = raw_figs if isinstance(raw_figs, list) else []
                         registered_slugs = set()
+                        registered_img_names: set[str] = set()
+                        registered_img_stems: set[str] = set()
+                        valid_roles = {
+                            "standalone_figure",
+                            "table_cell_sketch",
+                            "inline_asset",
+                        }
                         for fig in fig_list:
                             if not isinstance(fig, dict):
                                 continue
-                            tag = str(fig.get("tag") or fig.get("id") or "").removeprefix(
-                                "hinh_"
-                            )
+                            fig_role = str(
+                                fig.get("role") or "standalone_figure"
+                            ).strip()
+                            if fig_role not in valid_roles:
+                                self.errors.append(
+                                    f"Sub-Gate 12.4 Invalid Figure Role [{bundle_dir.name}]: "
+                                    f"Unknown role '{fig_role}' in figures_catalog.yaml."
+                                )
+                            tag = str(
+                                fig.get("tag") or fig.get("id") or ""
+                            ).removeprefix("hinh_")
                             raw_slug = (
                                 unicodedata.normalize(
                                     "NFC", str(fig.get("slug") or fig.get("id") or tag)
@@ -2468,15 +3182,17 @@ class LegalSpokeValidator:
                                 .replace("-", "_")
                                 .replace("đ", "dd")
                             )
-                            slug = (
-                                raw_slug[5:]
-                                if raw_slug.startswith("hinh_")
-                                else raw_slug
-                            )
-                            registered_slugs.add(slug)
+                            slug = raw_slug.removeprefix("hinh_")
+                            if fig_role == "standalone_figure":
+                                registered_slugs.add(slug)
 
                             # Check image existence & non-zero byte integrity
                             img_rel = fig.get("image_relpath") or fig.get("path")
+                            for rk in ("image_relpath", "path", "svg_relpath"):
+                                rv = str(fig.get(rk) or "").strip()
+                                if rv:
+                                    registered_img_names.add(Path(rv).name)
+                                    registered_img_stems.add(Path(rv).stem)
                             if img_rel:
                                 img_path = bundle_dir / img_rel
                                 if not img_path.exists():
@@ -2490,48 +3206,49 @@ class LegalSpokeValidator:
                                         f"Figure '{tag}' references empty/corrupted image '{img_rel}' (0 bytes) (ADR 0040)."
                                     )
 
-                            # Check visual card existence (supports Markdown cards and JSON cards)
-                            card_path = cards_dir / f"hinh_{slug}.md"
-                            json_card_candidates = (
-                                list(cards_dir.glob(f"fig_{slug}_*.json"))
-                                if cards_dir.exists()
-                                else []
-                            )
-                            if not card_path.exists() and not json_card_candidates:
-                                self.errors.append(
-                                    f"Missing Figure Card [{bundle_dir.name}]: "
-                                    f"Figure '{tag}' is missing visual card at 'figures/cards/hinh_{slug}.md' (ADR 0040)."
+                            # Check visual card existence ONLY for standalone_figure (Sub-Gate 12.4)
+                            if fig_role == "standalone_figure":
+                                card_path = cards_dir / f"hinh_{slug}.md"
+                                json_card_candidates = (
+                                    list(cards_dir.glob(f"fig_{slug}_*.json"))
+                                    if cards_dir.exists()
+                                    else []
                                 )
-                            elif card_path.exists():
-                                card_txt = unicodedata.normalize(
-                                    "NFC", self._safe_read_text(card_path) or ""
-                                )
-                                tag_nfc = unicodedata.normalize("NFC", tag)
-                                if (
-                                    f"Hình {tag_nfc}" not in card_txt
-                                    and tag_nfc not in card_txt
-                                ):
-                                    self.warnings.append(
-                                        f"Figure Card Mismatch [{bundle_dir.name}]: "
-                                        f"Card 'hinh_{slug}.md' does not mention 'Hình {tag}'."
+                                if not card_path.exists() and not json_card_candidates:
+                                    self.errors.append(
+                                        f"Missing Figure Card [{bundle_dir.name}]: "
+                                        f"Figure '{tag}' is missing visual card at 'figures/cards/hinh_{slug}.md' (ADR 0040)."
                                     )
-                            else:
-                                # JSON visual card(s) exist without Markdown counterpart
-                                tag_nfc = unicodedata.normalize("NFC", tag)
-                                json_texts = [
-                                    unicodedata.normalize(
-                                        "NFC", self._safe_read_text(jp) or ""
+                                elif card_path.exists():
+                                    card_txt = unicodedata.normalize(
+                                        "NFC", self._safe_read_text(card_path) or ""
                                     )
-                                    for jp in sorted(json_card_candidates)
-                                ]
-                                if not any(
-                                    f"Hình {tag_nfc}" in jt or tag_nfc in jt
-                                    for jt in json_texts
-                                ):
-                                    self.warnings.append(
-                                        f"Figure Card Mismatch [{bundle_dir.name}]: "
-                                        f"JSON card(s) for '{slug}' do not mention 'Hình {tag}'."
-                                    )
+                                    tag_nfc = unicodedata.normalize("NFC", tag)
+                                    if (
+                                        f"Hình {tag_nfc}" not in card_txt
+                                        and tag_nfc not in card_txt
+                                    ):
+                                        self.warnings.append(
+                                            f"Figure Card Mismatch [{bundle_dir.name}]: "
+                                            f"Card 'hinh_{slug}.md' does not mention 'Hình {tag}'."
+                                        )
+                                else:
+                                    # JSON visual card(s) exist without Markdown counterpart
+                                    tag_nfc = unicodedata.normalize("NFC", tag)
+                                    json_texts = [
+                                        unicodedata.normalize(
+                                            "NFC", self._safe_read_text(jp) or ""
+                                        )
+                                        for jp in sorted(json_card_candidates)
+                                    ]
+                                    if not any(
+                                        f"Hình {tag_nfc}" in jt or tag_nfc in jt
+                                        for jt in json_texts
+                                    ):
+                                        self.warnings.append(
+                                            f"Figure Card Mismatch [{bundle_dir.name}]: "
+                                            f"JSON card(s) for '{slug}' do not mention 'Hình {tag}'."
+                                        )
 
                             # Check chart/curve attribution (Mutual Cross-Check)
                             is_chart = (
@@ -2549,6 +3266,20 @@ class LegalSpokeValidator:
                                         f"but lacks ground-truth 'related_tables' or 'ESTIMATED_BY_VISION' disclaimer (ADR 0040)."
                                     )
 
+                        # Sub-Gate 12.4: Zero-Unregistered Image check across figures/images/*
+                        for img_f in live_images:
+                            if img_f.name in registered_img_names:
+                                continue
+                            if (
+                                img_f.suffix.lower() == ".svg"
+                                and img_f.stem in registered_img_stems
+                            ):
+                                continue
+                            self.errors.append(
+                                f"Sub-Gate 12.4 Unregistered Figure Image [{bundle_dir.name}]: "
+                                f"Image '{img_f.name}' is not registered in figures_catalog.yaml."
+                            )
+
                         # Check for orphaned cards
                         if cards_dir.exists():
                             for card_f in sorted(cards_dir.glob("*.md")):
@@ -2565,7 +3296,7 @@ class LegalSpokeValidator:
                             f"Figures Catalog Error [{bundle_dir.name}]: Failed to parse figures_catalog.yaml: {exc}"
                         )
 
-    def _check_core_adr_references(self, known_nums: Set[int]) -> None:
+    def _check_core_adr_references(self, known_nums: set[int]) -> None:
         """Check for broken ADR references in core constitution files."""
         for core_f in ["AGENTS.md", "CONTEXT.md", ".md/knowledge/session_learnings.md"]:
             p = self.root_dir / core_f
@@ -2581,11 +3312,18 @@ class LegalSpokeValidator:
                                 f"Broken ADR Reference [{core_f}]: 'ADR {num:04d}' does not exist on disk."
                             )
 
-    def _get_modified_bundle_names(self) -> Set[str]:
+    def _get_modified_bundle_names(self) -> set[str]:
         """Get set of bundle folder names that have git modifications."""
         try:
             res = subprocess.run(
-                ["git", "-c", "core.quotepath=false", "status", "--porcelain", "legal_docs/"],
+                [
+                    "git",
+                    "-c",
+                    "core.quotepath=false",
+                    "status",
+                    "--porcelain",
+                    "legal_docs/",
+                ],
                 cwd=self.root_dir,
                 capture_output=True,
                 text=True,
@@ -2610,7 +3348,7 @@ class LegalSpokeValidator:
             return set()
 
     @staticmethod
-    def _detect_cell_triplication(text: str) -> Optional[str]:
+    def _detect_cell_triplication(text: str) -> str | None:
         """Sub-Gate 13.5: Detect CT_Tc.itertext() cell text triplication without Vietnamese word false positives."""
         if not text or len(text) < 9:
             return None
@@ -2631,7 +3369,7 @@ class LegalSpokeValidator:
             return m2.group(0)[:60]
         return None
 
-    def validate_table_knowledge_and_matrix_regularity(self) -> Tuple[int, int]:
+    def validate_table_knowledge_and_matrix_regularity(self) -> tuple[int, int]:
         """Gate 13: Table Knowledge Extraction & 2D Matrix Regularity Gate (ADR 0041).
 
         Enforces:
@@ -2664,7 +3402,7 @@ class LegalSpokeValidator:
 
                 # 1. tables_catalog.json validation
                 catalog_file = tables_dir / "tables_catalog.json"
-                catalog_tables: Dict[str, Any] = {}
+                catalog_tables: dict[str, Any] = {}
                 if not catalog_file.exists():
                     self.warnings.append(
                         f"Table Matrix Telemetry [{bundle_dir.name}]: 'tables/' exists with {len(csv_files)} CSVs but 'tables_catalog.json' is missing (ADR 0041)."
@@ -2676,8 +3414,15 @@ class LegalSpokeValidator:
                         is_v25_tbl = False
                         if meta_p.exists():
                             try:
-                                bm_t = yaml.safe_load(meta_p.read_text(encoding="utf-8")) or {}
-                                is_v25_tbl = isinstance(bm_t, dict) and str(bm_t.get("okf_spec", "")).strip() == "v2.5 Universal"
+                                bm_t = (
+                                    yaml.safe_load(meta_p.read_text(encoding="utf-8"))
+                                    or {}
+                                )
+                                is_v25_tbl = (
+                                    isinstance(bm_t, dict)
+                                    and str(bm_t.get("okf_spec", "")).strip()
+                                    == "v2.5 Universal"
+                                )
                             except Exception:
                                 is_v25_tbl = False
                         if isinstance(cat_data, list) and is_v25_tbl:
@@ -2719,9 +3464,7 @@ class LegalSpokeValidator:
                 for csv_path in csv_files:
                     rel_csv = csv_path.relative_to(self.root_dir)
                     try:
-                        with open(
-                            csv_path, mode="r", encoding="utf-8-sig", newline=""
-                        ) as f:
+                        with open(csv_path, encoding="utf-8-sig", newline="") as f:
                             reader = csv.reader(f)
                             rows = list(reader)
 
@@ -2747,7 +3490,7 @@ class LegalSpokeValidator:
 
                         ragged_rows = []
                         footnote_leaks = []
-                        triplicated_sample: Optional[str] = None
+                        triplicated_sample: str | None = None
                         for row_c in rows:
                             if triplicated_sample is not None:
                                 break
@@ -2814,7 +3557,7 @@ class LegalSpokeValidator:
 
         return (len(self.errors), len(self.warnings))
 
-    def validate_katex_syntax_integrity(self) -> Tuple[int, int]:
+    def validate_katex_syntax_integrity(self) -> tuple[int, int]:
         """Gate 14: KaTeX Math Syntax & Rendering Integrity Gate (ADR 0038).
 
         Enforces:
@@ -2926,7 +3669,7 @@ class LegalSpokeValidator:
 
         return (len(self.errors), len(self.warnings))
 
-    def validate_provenance_and_version_attestation(self) -> Tuple[int, int]:
+    def validate_provenance_and_version_attestation(self) -> tuple[int, int]:
         """Gate 15: OKF Provenance & Version Attestation Gate.
 
         Reconciles bundle metadata with canonical constants in Hub ccba_legal.constants:
@@ -2994,6 +3737,945 @@ class LegalSpokeValidator:
 
         return (len(self.errors), len(self.warnings))
 
+    def _record_v25_visual_issue(self, msg: str) -> None:
+        """Route Sub-Gates 2.4, 8.5, 13.6, 14.4, 14.5 to errors or non-rollback visual_telemetry."""
+        if self.enforce_v25_visual_gates:
+            self.errors.append(msg)
+        else:
+            self.visual_telemetry.append(msg)
+
+    @staticmethod
+    def _iter_raw_display_math_blocks(content: str) -> list[tuple[int, str]]:
+        """Single-pass lexical scanner: Fenced Code -> Inline Code outside math -> Raw $$...$$."""
+        blocks: list[tuple[int, str]] = []
+        n = len(content)
+        i = 0
+        line_no = 1
+        in_fence: str | None = None
+        while i < n:
+            ch = content[i]
+            if (i == 0 or content[i - 1] == "\n") and content[i : i + 3] in (
+                "```",
+                "~~~",
+            ):
+                marker = content[i : i + 3]
+                if in_fence is None:
+                    in_fence = marker
+                elif in_fence == marker:
+                    in_fence = None
+                nl = content.find("\n", i)
+                if nl == -1:
+                    break
+                line_no += 1
+                i = nl + 1
+                continue
+            if in_fence is not None:
+                if ch == "\n":
+                    line_no += 1
+                i += 1
+                continue
+            if ch == "`":
+                tick_end = i
+                while tick_end < n and content[tick_end] == "`":
+                    tick_end += 1
+                ticks = content[i:tick_end]
+                close_idx = content.find(ticks, tick_end)
+                if close_idx != -1 and "\n" not in content[tick_end:close_idx]:
+                    i = close_idx + len(ticks)
+                    continue
+                i = tick_end
+                continue
+            if content[i : i + 2] == "$$":
+                start_ln = line_no
+                close_idx = content.find("$$", i + 2)
+                if close_idx == -1:
+                    blocks.append((start_ln, "__UNCLOSED__"))
+                    break
+                inner = content[i + 2 : close_idx]
+                blocks.append((start_ln, inner))
+                line_no += inner.count("\n")
+                i = close_idx + 2
+                continue
+            if ch == "\n":
+                line_no += 1
+            i += 1
+        return blocks
+
+    @staticmethod
+    def _mask_code_spans_preserving_lines(content: str) -> str:
+        """Replace fenced and inline code spans with spaces while preserving line numbers 1:1."""
+        out: list[str] = []
+        i, n = 0, len(content)
+        in_fence: str | None = None
+        while i < n:
+            ch = content[i]
+            at_line_start = i == 0 or content[i - 1] == "\n"
+            if at_line_start:
+                j = i
+                while j < n and content[j] in (" ", "\t"):
+                    j += 1
+                if j + 3 <= n and content[j : j + 3] in ("```", "~~~"):
+                    fch = content[j]
+                    flen = 0
+                    while j + flen < n and content[j + flen] == fch:
+                        flen += 1
+                    nl = content.find("\n", j + flen)
+                    end_pos = n if nl == -1 else nl
+                    if in_fence is None:
+                        in_fence = fch * flen
+                    elif fch == in_fence[0] and flen >= len(in_fence):
+                        in_fence = None
+                    out.append(" " * (end_pos - i))
+                    if nl != -1:
+                        out.append("\n")
+                        i = nl + 1
+                    else:
+                        break
+                    continue
+            if in_fence is not None:
+                out.append("\n" if ch == "\n" else " ")
+                i += 1
+                continue
+            if ch == "`":
+                tick_end = i
+                while tick_end < n and content[tick_end] == "`":
+                    tick_end += 1
+                ticks = content[i:tick_end]
+                close_idx = content.find(ticks, tick_end)
+                if close_idx != -1 and "\n" not in content[tick_end:close_idx]:
+                    span_len = close_idx + len(ticks) - i
+                    out.append(" " * span_len)
+                    i = close_idx + len(ticks)
+                    continue
+                out.append(ticks)
+                i = tick_end
+                continue
+            out.append(ch)
+            i += 1
+        return "".join(out)
+
+    def validate_v25_visual_fidelity_subgates(self) -> None:
+        """Pure-static Sub-Gates 2.4, 2.5, 8.5, 13.6, 13.7, 13.8, 14.4, 14.5, 14.6 on committed files.
+
+        Portability Contract (cond-04): Sub-Gates 2.4, 2.5, 8.5, 13.7, 13.8, and 14.6 are implemented
+        in 100% pure Python stdlib (`re`, `unicodedata`, `csv`, `json`, POSIX `Path.as_posix()`) with
+        zero dependency on `ccba_legal`, MTEF, or Word COM so standalone Linux/macOS CI runners
+        enforce them identically even when `ccba_legal` is absent.
+        """
+        if not self.legal_docs_dir.exists():
+            return
+        try:
+            from ccba_legal import (
+                audit_formula_symbol_consistency,
+                can_safely_expand_stacked_table,
+                extract_symbol_vocabulary_from_texts,
+                iter_raw_math_spans,
+                load_bundle_formula_overrides,
+                normalize_latex_nfc,
+                unfold_two_up_parallel_table,
+            )
+        except ImportError:
+
+            def audit_formula_symbol_consistency(*_a: Any, **_kw: Any) -> list[str]:
+                return []
+
+            def can_safely_expand_stacked_table(
+                *_a: Any, **_kw: Any
+            ) -> tuple[bool, list[list[str]], list[int]]:
+                return (False, [], [])
+
+            def extract_symbol_vocabulary_from_texts(*_a: Any, **_kw: Any) -> set[str]:
+                return set()
+
+            def iter_raw_math_spans(*_a: Any, **_kw: Any) -> list[tuple[str, int, str]]:
+                return []
+
+            def load_bundle_formula_overrides(
+                *_a: Any, **_kw: Any
+            ) -> dict[str, tuple[str, str]]:
+                return {}
+
+            def normalize_latex_nfc(s: str) -> str:
+                return unicodedata.normalize("NFC", s)
+
+            def unfold_two_up_parallel_table(
+                *_a: Any, **_kw: Any
+            ) -> tuple[bool, list[str], list[list[str]]]:
+                return (False, [], [])
+
+        chatter_re = re.compile(
+            r"(?:constructing\s+the\s+latex|final\s+construction|final\s+latex|"
+            r"final\s+string\s+is|as\s+requested|delimiters|this\s+image\s+is\s+a\s+diagram|"
+            r"text\s+inside\s+the\s+image|there\s+are\s+no\s+equation|"
+            r"hình\s+ảnh\s+bạn\s+cung\s+cấp|không\s+chứa\s+công\s+thức|"
+            r"không\s+tìm\s+thấy\s+công\s+thức|hình\s+ảnh\s+kỹ\s+thuật|"
+            r"hình\s+ảnh\s+minh\s+họa|xin\s+lỗi,\s+hình\s+ảnh|end\s+with)",
+            re.IGNORECASE,
+        )
+        placeholder_re = re.compile(
+            r"\*\(Hình\s+vẽ\s+kỹ\s+thuật\s*[—–-]\s*xem\s+PDF\s+gốc\)\*",
+            re.IGNORECASE,
+        )
+        link_re = re.compile(r"(?<!!)\[[^\]]+\]\(([^)#]+)(?:#[^)]*)?\)")
+        frag_link_re = re.compile(r"(?<!!)\[[^\]]+\]\(([^)#\s]*)#([^)\s]+)\)")
+        anchor_def_re = re.compile(
+            r'<a\s+[^>]*?\b(?:id|name)=["\']([^"\']+)["\']', re.IGNORECASE
+        )
+        toc_block_re = re.compile(
+            r"(?im)^##\s+MỤC\s+LỤC\s*\n(?:[ \t]*\n|[ \t]*[-*]\s+\[[^\n]+\n)*"
+        )
+        ext_anchor_cache: dict[Path, set[str]] = {}
+        img_re = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
+        poison_5574_re = re.compile(r"(?:q_\{sw,1\}|s_\{w,\\max\})")
+        double_cmp_re = re.compile(
+            r"(?:≤[ \t]*≤|≥[ \t]*≥|\\le(?:q)?\b[ \t]*\\le(?:q)?\b|\\ge(?:q)?\b[ \t]*\\ge(?:q)?\b)"
+        )
+        ct_num_re = re.compile(
+            r"^(?:\*\*)?\s*(?:CHÚ\s+THÍCH|Chú\s+thích|CHÚ\s+DẪN|Chú\s+dẫn)\s+([0-9]+)\s*[:.–-]",
+        )
+        eq_tag_cell_re = re.compile(r"^\([0-9A-Za-zĐđ]+(?:[.\-][0-9A-Za-zĐđ]+)*\)$")
+
+        def _audit_footnotes_order_13_8(
+            rel_label: str, tbl_id: str, fns_raw: Any
+        ) -> None:
+            if not isinstance(fns_raw, list) or not fns_raw:
+                return
+            nums: list[int] = []
+            for raw_f in fns_raw:
+                s_f = unicodedata.normalize("NFC", str(raw_f)).strip()
+                s_f = re.sub(r"^>\s*", "", s_f).strip()
+                m_n = ct_num_re.match(s_f)
+                if m_n:
+                    nums.append(int(m_n.group(1)))
+            if 2 in nums and 1 not in nums:
+                self._record_v25_visual_issue(
+                    f"Sub-Gate 13.8 Footnote Numbering Order [{rel_label}#{tbl_id}]: "
+                    "Found 'CHÚ THÍCH 2' without 'CHÚ THÍCH 1' (stripped or reversed Note 1)."
+                )
+            elif nums and nums != sorted(nums):
+                self._record_v25_visual_issue(
+                    f"Sub-Gate 13.8 Footnote Numbering Order [{rel_label}#{tbl_id}]: "
+                    f"Non-monotonic footnote sequence {nums}."
+                )
+
+        def _audit_decoded_leaf_str(
+            rel_label: str, leaf: str, cur_bundle_dir: Path | None = None
+        ) -> None:
+            if not leaf:
+                return
+            leaf_nfc = unicodedata.normalize("NFC", leaf)
+            b_name = cur_bundle_dir.name if cur_bundle_dir is not None else ""
+            if b_name != "tcvn_5574_2018" and poison_5574_re.search(leaf_nfc):
+                self._record_v25_visual_issue(
+                    f"Sub-Gate 14.6 Cross-Bundle Symbol Leak [{rel_label}]: "
+                    "TCVN-5574 inline symbol ('q_{sw,1}' / 's_{w,\\max}') leaked into non-5574 bundle."
+                )
+            if double_cmp_re.search(leaf_nfc):
+                self._record_v25_visual_issue(
+                    f"Sub-Gate 14.6 Dropped-Variable Double Operator [{rel_label}]: "
+                    "Consecutive comparison operators ('≤≤' / '≥≥') indicate a dropped formula symbol."
+                )
+            if placeholder_re.search(leaf):
+                self._record_v25_visual_issue(
+                    f"Sub-Gate 14.4 Diagram Placeholder [{rel_label}]: Banned text placeholder in table asset."
+                )
+            if "<!-- DIAGRAM:" in leaf:
+                self._record_v25_visual_issue(
+                    f"Sub-Gate 14.4 Raw Diagram Comment [{rel_label}]: Unextracted <!-- DIAGRAM --> comment."
+                )
+            for m_sd in re.finditer(r"(?<!!)\[Sơ\s+đồ:\s*([^\]]+)\]", leaf):
+                sd_rel = m_sd.group(1).strip()
+                if not re.fullmatch(
+                    r"figures/images/[A-Za-z0-9_.\-]+\.(?:png|svg|jpg|jpeg|webp)",
+                    sd_rel,
+                    re.IGNORECASE,
+                ) or (
+                    cur_bundle_dir is not None
+                    and not (cur_bundle_dir / sd_rel).is_file()
+                ):
+                    self._record_v25_visual_issue(
+                        f"Sub-Gate 14.4 Invalid CSV/JSON Diagram Marker [{rel_label}]: Malformed or missing '[Sơ đồ: {sd_rel}]'."
+                    )
+            if "SUSPECT_OCR_UNRESOLVED:" in leaf:
+                self._record_v25_visual_issue(
+                    f"Sub-Gate 14.5 Unresolved Vision Marker [{rel_label}]: Contains SUSPECT_OCR_UNRESOLVED."
+                )
+            for kind, ln_no, inner in iter_raw_math_spans(leaf):
+                s_in = inner.strip()
+                if inner == "__UNCLOSED__":
+                    self._record_v25_visual_issue(
+                        f"Sub-Gate 14.4 Unclosed Math [{rel_label}:L{ln_no}]: Unclosed '{kind}' math delimiter."
+                    )
+                elif "`" in inner:
+                    self._record_v25_visual_issue(
+                        f"Sub-Gate 14.4 Backtick in Math [{rel_label}:L{ln_no}]: Backtick inside math span."
+                    )
+                elif kind == "inline" and ("\n" in inner or "\r" in inner):
+                    self._record_v25_visual_issue(
+                        f"Sub-Gate 14.4 Multiline Inline Math [{rel_label}:L{ln_no}]: Newline inside '$...$' span."
+                    )
+                elif chatter_re.search(s_in):
+                    self._record_v25_visual_issue(
+                        f"Sub-Gate 14.4 LLM Chatter in Math [{rel_label}:L{ln_no}]: Vision chatter inside math span."
+                    )
+                elif not s_in or re.search(
+                    r"^(?:\.{2,}|…|\\dots|\\ldots|\\cdots)$|"
+                    r"\\(?:arcsin|sqrt)\s*[\(\{]\s*(?:\\dots|\.{2,})\s*[\)\}]|"
+                    r"\\begin\{cases\}\s*(?:\.{2,}|\\dots)\s*\\end\{cases\}|"
+                    r"10\s*\\cdot\s*K\s*\\cdot\s*\\sqrt\{P\}\s*\\tag\{1\}",
+                    s_in,
+                ):
+                    self._record_v25_visual_issue(
+                        f"Sub-Gate 14.4 Placeholder or Few-Shot Leak [{rel_label}:L{ln_no}]: Ellipsis placeholder or sprinkler few-shot leak."
+                    )
+
+        def _iter_json_str_leaves(obj: Any):
+            if isinstance(obj, str):
+                yield obj
+            elif isinstance(obj, list):
+                for item in obj:
+                    yield from _iter_json_str_leaves(item)
+            elif isinstance(obj, dict):
+                for k, v in obj.items():
+                    if k not in (
+                        "csv_path",
+                        "json_path",
+                        "table_id",
+                        "file_stem",
+                        "archetype",
+                    ):
+                        yield from _iter_json_str_leaves(v)
+
+        for cat in ("01_vbpl", "02_qcvn", "03_tcvn"):
+            cat_dir = self.legal_docs_dir / cat
+            if not cat_dir.is_dir():
+                continue
+            for bundle_dir in sorted(cat_dir.iterdir()):
+                if not bundle_dir.is_dir() or bundle_dir.name.startswith("."):
+                    continue
+                if self.target_bundle and bundle_dir.name != self.target_bundle:
+                    continue
+
+                fig_rids: set[str] = set()
+                fig_cat_p = bundle_dir / "figures" / "figures_catalog.yaml"
+                if fig_cat_p.is_file():
+                    try:
+                        fcat = (
+                            yaml.safe_load(fig_cat_p.read_text(encoding="utf-8")) or {}
+                        )
+                        for fe in (
+                            (fcat.get("figures") or [])
+                            if isinstance(fcat, dict)
+                            else []
+                        ):
+                            if isinstance(fe, dict):
+                                fig_rids.update(
+                                    str(r) for r in (fe.get("source_rids") or [])
+                                )
+                    except (OSError, ValueError, yaml.YAMLError):
+                        fcat = {}
+
+                overrides = load_bundle_formula_overrides(bundle_dir)
+                approved_nfc: set[str] = {
+                    normalize_latex_nfc(ltx)
+                    for _k, (_fid, ltx) in overrides.items()
+                    if ltx
+                }
+                md_files = sorted(
+                    p
+                    for p in bundle_dir.rglob("*.md")
+                    if DIR_SOURCES not in p.relative_to(bundle_dir).parts
+                )
+                md_map = {p: (self._safe_read_text(p) or "") for p in md_files}
+                doc_vocab = extract_symbol_vocabulary_from_texts(list(md_map.values()))
+
+                for md_p, txt in md_map.items():
+                    rel_md = md_p.relative_to(self.root_dir)
+                    md_lines = txt.splitlines()
+                    masked_txt = self._mask_code_spans_preserving_lines(txt)
+                    # Sub-Gate 2.4: Universal relative link & image existence (exempt ./sources/*.pdf|docx)
+                    for target in link_re.findall(masked_txt):
+                        t_clean = target.strip()
+                        if not t_clean or t_clean.startswith(
+                            ("http://", "https://", "mailto:", "#")
+                        ):
+                            continue
+                        if (
+                            t_clean.endswith((".pdf", ".docx"))
+                            or "/sources/" in t_clean
+                            or t_clean.startswith(("./sources/", "sources/"))
+                        ):
+                            continue
+                        if not (md_p.parent / t_clean).exists():
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 2.4 Broken Link [{rel_md}]: Target '{t_clean}' not found."
+                            )
+                    for img_t in img_re.findall(masked_txt):
+                        it_clean = img_t.strip()
+                        if it_clean.startswith(("http://", "https://", "data:image/")):
+                            continue
+                        if not (md_p.parent / it_clean).exists():
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 2.4 Broken Image [{rel_md}]: Image '{it_clean}' not found."
+                            )
+
+                    # Sub-Gate 2.5: Zero Duplicate <a id="..."> & 100% #fragment Target Resolution
+                    if md_p.name != "bang_so_sanh_thay_doi.md":
+                        masked_no_toc = toc_block_re.sub("", masked_txt)
+                        defined_ids = anchor_def_re.findall(masked_no_toc)
+                        seen_cnts: dict[str, int] = {}
+                        for aid in defined_ids:
+                            seen_cnts[aid] = seen_cnts.get(aid, 0) + 1
+                        for aid, cnt in sorted(seen_cnts.items()):
+                            if cnt > 1:
+                                self._record_v25_visual_issue(
+                                    f"Sub-Gate 2.5 Duplicate Anchor [{rel_md}]: Anchor '{aid}' defined {cnt} times."
+                                )
+                        for f_path, frag in frag_link_re.findall(masked_no_toc):
+                            fp_clean = f_path.strip()
+                            if fp_clean.startswith(("http://", "https://", "mailto:")):
+                                continue
+                            if (
+                                fp_clean.lower().endswith((".pdf", ".docx"))
+                                or "/sources/" in fp_clean
+                                or fp_clean.startswith(("./sources/", "sources/"))
+                            ):
+                                continue
+                            target_md = (
+                                (md_p.parent / fp_clean).resolve()
+                                if fp_clean
+                                else md_p.resolve()
+                            )
+                            if (
+                                not target_md.is_file()
+                                or target_md.suffix.lower() != ".md"
+                            ):
+                                continue
+                            if target_md not in ext_anchor_cache:
+                                t_raw = self._safe_read_text(target_md) or ""
+                                ext_anchor_cache[target_md] = set(
+                                    anchor_def_re.findall(
+                                        self._mask_code_spans_preserving_lines(t_raw)
+                                    )
+                                )
+                            if frag not in ext_anchor_cache[target_md]:
+                                self._record_v25_visual_issue(
+                                    f"Sub-Gate 2.5 Broken Fragment [{rel_md}]: Target '{fp_clean}#{frag}' anchor not found."
+                                )
+
+                    # Sub-Gate 8.5: Zero Base64 & Zero Flattened STT Tables
+                    if "data:image/" in masked_txt:
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 8.5 Inline Base64 [{rel_md}]: Inline data:image/* prohibited."
+                        )
+                    if not re.search(
+                        r"^\|.+\|$", masked_txt, re.MULTILINE
+                    ) and re.search(
+                        r"^__(?:STT|TT|Số TT)__\s*$", masked_txt, re.MULTILINE
+                    ):
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 8.5 Flattened Table [{rel_md}]: Flattened STT/TT columns without 2D GFM pipe table."
+                        )
+
+                    # Sub-Gate 14.4, 14.5 & 14.6: Lexical math + cross-bundle symbol & double-operator checks
+                    masked_nfc = unicodedata.normalize("NFC", masked_txt)
+                    if bundle_dir.name != "tcvn_5574_2018" and poison_5574_re.search(
+                        masked_nfc
+                    ):
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.6 Cross-Bundle Symbol Leak [{rel_md.as_posix()}]: "
+                            "TCVN-5574 inline symbol ('q_{sw,1}' / 's_{w,\\max}') leaked into non-5574 bundle."
+                        )
+                    if double_cmp_re.search(masked_nfc):
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.6 Dropped-Variable Double Operator [{rel_md.as_posix()}]: "
+                            "Consecutive comparison operators ('≤≤' / '≥≥') indicate a dropped formula symbol."
+                        )
+                    if "<!-- DIAGRAM:" in masked_txt:
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.4 Raw Diagram Comment [{rel_md}]: Unextracted <!-- DIAGRAM --> comment."
+                        )
+                    if placeholder_re.search(masked_txt):
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.4 Diagram Placeholder [{rel_md}]: Banned text placeholder '*(Hình vẽ kỹ thuật — xem PDF gốc)*'."
+                        )
+                    if re.search(r"(?<!!)\[Sơ\s+đồ:\s*[^\]]+\]", masked_txt):
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.4 Raw CSV Diagram Marker [{rel_md}]: Unrendered '[Sơ đồ: ...]' marker in Markdown."
+                        )
+                    # Sub-Gate 8.5b: Zero ghost figure-layout sub-caption GFM tables adjacent to figures
+                    m_ln_list = masked_txt.splitlines()
+                    l_cur = 0
+                    while l_cur < len(m_ln_list):
+                        if (
+                            m_ln_list[l_cur].startswith("|")
+                            and l_cur + 1 < len(m_ln_list)
+                            and re.match(
+                                r"^\|(?:\s*:?-{3,}:?\s*\|)+\s*$",
+                                m_ln_list[l_cur + 1].strip(),
+                            )
+                        ):
+                            t_s = l_cur
+                            while l_cur < len(m_ln_list) and m_ln_list[
+                                l_cur
+                            ].startswith("|"):
+                                l_cur += 1
+                            non_s = [
+                                x
+                                for x in m_ln_list[t_s:l_cur]
+                                if not re.match(
+                                    r"^\|(?:\s*:?-{3,}:?\s*\|)+\s*$", x.strip()
+                                )
+                            ]
+                            g_cells = [
+                                c.strip()
+                                for x in non_s
+                                for c in x.strip().strip("|").split("|")
+                                if c.strip()
+                            ]
+                            prev_ne = [
+                                p.strip()
+                                for p in m_ln_list[max(0, t_s - 5) : t_s]
+                                if p.strip()
+                            ]
+                            has_b_cap = any(
+                                re.match(
+                                    r"^(?:#{1,4}\s+|\*\*|<a\s+id=\"bang-)?\s*Bảng\s+",
+                                    p,
+                                    re.IGNORECASE,
+                                )
+                                for p in prev_ne[-2:]
+                            )
+                            near_fig = "\n".join(
+                                m_ln_list[max(0, t_s - 8) : t_s]
+                                + m_ln_list[l_cur : min(len(m_ln_list), l_cur + 18)]
+                            )
+                            if (
+                                not has_b_cap
+                                and 1 <= len(non_s) <= 3
+                                and g_cells
+                                and all(
+                                    len(c) < 180
+                                    and re.match(
+                                        r"^(?:\(?[a-zđĐ\u0430-\u044f\u0410-\u042f]\)|"
+                                        r"[a-zđĐ\u0430-\u044f\u0410-\u042f]\s*[\.\)\-–—]|"
+                                        r"[0-9]{1,2}\-[0-9]{1,2}|[0-9]{1,2}\))\s*\S",
+                                        c,
+                                        re.IGNORECASE,
+                                    )
+                                    for c in g_cells
+                                )
+                                and (
+                                    'id="hinh-' in near_fig
+                                    or "![Hình" in near_fig
+                                    or "<strong>Hình " in near_fig
+                                )
+                            ):
+                                self._record_v25_visual_issue(
+                                    f"Sub-Gate 8.5 Ghost Figure Layout Table [{rel_md}:L{t_s + 1}]: Unmerged sub-caption GFM table adjacent to figure."
+                                )
+                        else:
+                            l_cur += 1
+                    if "SUSPECT_OCR_UNRESOLVED:" in masked_txt:
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.5 Unresolved Vision Marker [{rel_md}]: Contains SUSPECT_OCR_UNRESOLVED."
+                        )
+                    for m_fc in re.finditer(
+                        r"<!--\s*formula_id:\s*\"([^\"]*_RID(\d+))\"\s*-->", masked_txt
+                    ):
+                        if f"rId{m_fc.group(2)}" in fig_rids:
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.5 Figure-Formula Collision [{rel_md}]: '{m_fc.group(1)}' collides with figure rId{m_fc.group(2)}."
+                            )
+                    for m_inv_t in re.finditer(
+                        r"\*\*(?:CHÚ\s+THÍCH|CHÚ\s+DẪN)\s*:?\*\*[ \t]*\n+(?:\|[^\n]+\|\n)+\s*<a\s+id=\"(hinh-[^\"]+)\">",
+                        masked_txt,
+                        re.IGNORECASE,
+                    ):
+                        inv_tln = masked_txt[: m_inv_t.start()].count("\n") + 1
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.5b Inverted Pre-Figure Legend Table [{rel_md}:L{inv_tln}]: "
+                            f"Legend table sits above '{m_inv_t.group(1)}' instead of between image and caption."
+                        )
+                    for m_inv_l in re.finditer(
+                        r"(?:^|\n)(\*\*CHÚ\s+DẪN\s*:?[^\n]*\*\*"
+                        r"(?:(?!(?:\n#{1,6}\s+|\n<a\s+id=|\n<p\s+align=\"center\"><strong>|\n[0-9A-ZĐ]+(?:\.[0-9]+)+\s+))[\s\S]){0,1400}?)"
+                        r"\n+<a\s+id=\"(hinh-[^\"]+)\">",
+                        masked_txt,
+                    ):
+                        inv_ln = masked_txt[: m_inv_l.start(1)].count("\n") + 1
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.5b Inverted Pre-Figure Legend [{rel_md}:L{inv_ln}]: "
+                            f"'CHÚ DẪN' sits above '{m_inv_l.group(2)}' instead of between image and caption."
+                        )
+                    for m_inv_fh in re.finditer(
+                        r"(?:^|\n)(\*\*CHÚ\s+DẪN\s*:?\*\*[ \t]*\n+"
+                        r"(?:(?:- |\* |[0-9A-Za-zĐđ]{1,3}[\)\.\s])\s*[^\n]{1,180}\n+){0,12}"
+                        r"(?:<a\s+id=\"(?:(?:phu-luc-[a-z0-9]+-)?muc-[0-9]+(?:-[0-9]+)?|bang-bang-phu-luc-[a-z0-9\-]+)\">\s*</a>\s*\n+)?"
+                        r"(?:#{2,3}\s+[0-9]{1,2}(?:\.[0-9]+)?\s+|###\s+Bảng\s+Phụ\s+lục\b)"
+                        r"(?:(?!<p\s+align=\"center\"><strong>Hình\s+)[\s\S]){0,900}?)"
+                        r"\n+<a\s+id=\"(hinh-[^\"]+)\">",
+                        masked_txt,
+                    ):
+                        fh_ln = masked_txt[: m_inv_fh.start(1)].count("\n") + 1
+                        self._record_v25_visual_issue(
+                            f"Sub-Gate 14.5b Fake Heading Under CHÚ DẪN [{rel_md}:L{fh_ln}]: "
+                            f"Promoted heading/synthetic table under 'CHÚ DẪN' sits above '{m_inv_fh.group(2)}'."
+                        )
+
+                    for kind, ln_no, inner in iter_raw_math_spans(txt):
+                        s_in = inner.strip()
+                        if inner == "__UNCLOSED__":
+                            lbl_k = "Display" if kind == "display" else "Inline"
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.4 Unclosed {lbl_k} Math [{rel_md}:L{ln_no}]: Unclosed '{kind}' math delimiter."
+                            )
+                        elif "`" in inner:
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.4 Backtick in Math [{rel_md}:L{ln_no}]: Backtick inside '{kind}' math span."
+                            )
+                        elif kind == "inline" and ("\n" in inner or "\r" in inner):
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.4 Multiline Inline Math [{rel_md}:L{ln_no}]: Newline inside '$...$' span."
+                            )
+                        elif chatter_re.search(s_in):
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.4 LLM Chatter in Math [{rel_md}:L{ln_no}]: Vision chatter leaked inside '{kind}' math."
+                            )
+                        elif not s_in or re.search(
+                            r"^(?:\.{2,}|…|\\dots|\\ldots|\\cdots)$|"
+                            r"\\(?:arcsin|sqrt)\s*[\(\{]\s*(?:\\dots|\.{2,})\s*[\)\}]|"
+                            r"\\begin\{cases\}\s*(?:\.{2,}|\\dots)\s*\\end\{cases\}|"
+                            r"10\s*\\cdot\s*K\s*\\cdot\s*\\sqrt\{P\}\s*\\tag\{1\}",
+                            s_in,
+                        ):
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.4 Placeholder or Few-Shot Leak [{rel_md}:L{ln_no}]: Ellipsis placeholder or sprinkler few-shot leak."
+                            )
+                        elif kind == "display" and re.match(
+                            r"^\\dots\s+\\qquad\s*\(", s_in
+                        ):
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.4 Orphan Dots Equation [{rel_md}:L{ln_no}]: Unmerged '\\dots \\qquad (X)' block."
+                            )
+                        elif kind == "display" and re.search(
+                            r"(?:\\le|\\ge|=|\+|\\times|\\cdot)\s*$", s_in
+                        ):
+                            self._record_v25_visual_issue(
+                                f"Sub-Gate 14.4 Dangling Operator [{rel_md}:L{ln_no}]: Dangling binary operator at end of '$$' block."
+                            )
+                        else:
+                            gloss = ""
+                            if kind == "inline" and 1 <= ln_no <= len(md_lines):
+                                m_gl = re.search(
+                                    re.escape(f"${inner}$")
+                                    + r"\s*(là\s+[^\n|;]{4,80})",
+                                    md_lines[ln_no - 1],
+                                )
+                                if m_gl:
+                                    gloss = m_gl.group(1).strip()
+                            reasons = audit_formula_symbol_consistency(
+                                s_in, gloss, doc_vocab
+                            )
+                            if (
+                                reasons
+                                and normalize_latex_nfc(s_in) not in approved_nfc
+                            ):
+                                sub_lbl = (
+                                    "Suspect Inline OCR"
+                                    if kind == "inline"
+                                    else "Suspect OCR"
+                                )
+                                self._record_v25_visual_issue(
+                                    f"Sub-Gate 14.5 {sub_lbl} [{rel_md}:L{ln_no}]: {','.join(reasons)}."
+                                )
+
+                # Sub-Gate 13.6, 13.8 & Decoded CSV/JSON/Catalog Math Purity Audit
+                tbl_cat_p = bundle_dir / "tables" / "tables_catalog.json"
+                keep_map: dict[str, list[int]] = {}
+                cat_fns_by_stem: dict[str, list[str]] = {}
+                if tbl_cat_p.is_file():
+                    try:
+                        tc_data = json.loads(tbl_cat_p.read_text(encoding="utf-8"))
+                        rel_cat = tbl_cat_p.relative_to(self.root_dir).as_posix()
+                        for leaf_s in _iter_json_str_leaves(tc_data):
+                            _audit_decoded_leaf_str(rel_cat, leaf_s, bundle_dir)
+                        for te in (
+                            (tc_data.get("tables") or [])
+                            if isinstance(tc_data, dict)
+                            else []
+                        ):
+                            if isinstance(te, dict):
+                                st = str(
+                                    te.get("file_stem") or te.get("table_id") or ""
+                                )
+                                if st:
+                                    cat_fns_by_stem[st] = [
+                                        str(x) for x in (te.get("footnotes") or [])
+                                    ]
+                                if st and isinstance(te.get("keep_soft_br_rows"), list):
+                                    keep_map[st] = te["keep_soft_br_rows"]
+                                _audit_footnotes_order_13_8(
+                                    rel_cat, st or "unknown", te.get("footnotes")
+                                )
+                                for fn_s in te.get("footnotes") or []:
+                                    if isinstance(fn_s, str) and len(fn_s) >= 40:
+                                        half = fn_s[: len(fn_s) // 2].strip()
+                                        if (
+                                            len(half) >= 20
+                                            and fn_s.count(half[:30]) >= 2
+                                        ):
+                                            self._record_v25_visual_issue(
+                                                f"Sub-Gate 13.6 Repeated Footnote [{bundle_dir.name}/tables_catalog.json]: Duplicated footnote text."
+                                            )
+                    except (OSError, ValueError, json.JSONDecodeError):
+                        tc_data = {}
+
+                # Sub-Gate 13.8b: Markdown post-table `> CHÚ THÍCH` sync check against tables_catalog.json
+                if cat_fns_by_stem:
+                    b_anc_re = re.compile(r'^<a\s+id="bang-([^"]+)"')
+                    stop_scan_re = re.compile(
+                        r"^(?:#{1,6}\s+|<a\s+id=\"(?:muc|dieu|khoan|bang|hinh|phu-luc)-|"
+                        r"[0-9A-ZĐ]+(?:\.[0-9]+)+\s+\S|Bảng\s+[0-9A-Za-zĐđ]|Hình\s+[0-9A-Za-zĐđ])"
+                    )
+                    for md_p, txt in md_map.items():
+                        if md_p.name in (
+                            "index.md",
+                            "README.md",
+                            "bang_so_sanh_thay_doi.md",
+                        ):
+                            continue
+                        if (
+                            "cards" in md_p.relative_to(bundle_dir).parts
+                            or "templates" in md_p.relative_to(bundle_dir).parts
+                        ):
+                            continue
+                        lines_nfc = unicodedata.normalize("NFC", txt).splitlines()
+                        li = 0
+                        cur_stems: list[str] = []
+                        while li < len(lines_nfc):
+                            ls = lines_nfc[li].strip()
+                            m_ba = b_anc_re.match(ls)
+                            if m_ba:
+                                rk = m_ba.group(1).replace("-", "_")
+                                cand_st = rk if rk.startswith("bang_") else f"bang_{rk}"
+                                if cand_st in cat_fns_by_stem:
+                                    cur_stems.append(cand_st)
+                                li += 1
+                                continue
+                            if ls.startswith("| ") and ls.endswith(" |"):
+                                while li < len(lines_nfc) and lines_nfc[
+                                    li
+                                ].strip().startswith("|"):
+                                    li += 1
+                                found_md_ct = False
+                                in_leg = False
+                                while li < len(lines_nfc):
+                                    cs_l = lines_nfc[li].strip()
+                                    if not cs_l:
+                                        li += 1
+                                        continue
+                                    if stop_scan_re.match(cs_l):
+                                        break
+                                    if re.match(
+                                        r"^>?\s*(?:\*\*)?(?:CHÚ\s+THÍCH|CHÚ\s+DẪN|GHI\s+CHÚ)\b",
+                                        cs_l,
+                                        re.I,
+                                    ):
+                                        found_md_ct = True
+                                        li += 1
+                                        continue
+                                    if cs_l.startswith(">"):
+                                        li += 1
+                                        continue
+                                    if re.match(
+                                        r"^(?:\*\*)?(?:Các\s+)?ký\s+hiệu\s+trong\s+Bảng\b",
+                                        cs_l,
+                                        re.I,
+                                    ):
+                                        in_leg = True
+                                        li += 1
+                                        continue
+                                    if in_leg and not cs_l.startswith("<!--"):
+                                        li += 1
+                                        continue
+                                    break
+                                if found_md_ct and cur_stems:
+                                    for st_k in set(cur_stems):
+                                        has_cat_ct = any(
+                                            not re.match(
+                                                r"^(?:\*\*)?(?:Các\s+)?ký\s+hiệu\s+trong\b",
+                                                unicodedata.normalize("NFC", f).strip(),
+                                                re.I,
+                                            )
+                                            for f in cat_fns_by_stem.get(st_k, [])
+                                            if str(f).strip()
+                                        )
+                                        if not has_cat_ct:
+                                            self._record_v25_visual_issue(
+                                                f"Sub-Gate 13.8 Missing Post-Table Footnote Sync [{md_p.relative_to(self.root_dir).as_posix()}#{st_k}]: "
+                                                "Markdown post-table 'CHÚ THÍCH' block missing from tables_catalog.json."
+                                            )
+                                cur_stems.clear()
+                                continue
+                            if ls and not ls.startswith(("### Bảng", "**Bảng", "*(")):
+                                cur_stems.clear()
+                            li += 1
+
+                is_v25_tbl_bundle = False
+                meta_tbl_p = bundle_dir / "metadata.yaml"
+                if meta_tbl_p.is_file():
+                    try:
+                        mt_obj = (
+                            yaml.safe_load(meta_tbl_p.read_text(encoding="utf-8")) or {}
+                        )
+                        is_v25_tbl_bundle = (
+                            isinstance(mt_obj, dict)
+                            and str(mt_obj.get("okf_spec") or "") == "v2.5 Universal"
+                        )
+                    except (OSError, yaml.YAMLError):
+                        is_v25_tbl_bundle = False
+
+                json_dir = bundle_dir / "tables" / "json"
+                if json_dir.is_dir():
+                    for jp in sorted(json_dir.glob("*.json")):
+                        try:
+                            j_obj = json.loads(jp.read_text(encoding="utf-8"))
+                            rel_j = jp.relative_to(self.root_dir).as_posix()
+                            for leaf_s in _iter_json_str_leaves(j_obj):
+                                _audit_decoded_leaf_str(rel_j, leaf_s, bundle_dir)
+                            if isinstance(j_obj, dict):
+                                _audit_footnotes_order_13_8(
+                                    rel_j, jp.stem, j_obj.get("footnotes")
+                                )
+                            # Sub-Gate 13.7: Canonical OKF v2.5 Table JSON Schema Parity Gate
+                            if is_v25_tbl_bundle:
+                                if (
+                                    not isinstance(j_obj, dict)
+                                    or str(j_obj.get("schema_version") or "") != "2.5"
+                                    or not isinstance(j_obj.get("rows"), list)
+                                    or not isinstance(j_obj.get("headers"), list)
+                                    or not isinstance(j_obj.get("footnotes"), list)
+                                    or j_obj.get("rows_count") != len(j_obj["rows"])
+                                    or not str(j_obj.get("title") or "").strip()
+                                ):
+                                    self._record_v25_visual_issue(
+                                        f"Sub-Gate 13.7 Table JSON Schema [{rel_j}]: "
+                                        "Must satisfy OKF v2.5 dict schema (schema_version='2.5', title, headers, rows_count==len(rows), footnotes)."
+                                    )
+                                elif len(j_obj["rows"]) == 0:
+                                    self._record_v25_visual_issue(
+                                        f"Sub-Gate 13.9 Zero-Row Table [{rel_j}]: "
+                                        "2D data table has 0 body rows (headerless data or unwrapped signature block)."
+                                    )
+                                else:
+                                    fn_vals = [
+                                        str(f).strip()
+                                        for f in j_obj["footnotes"]
+                                        if str(f).strip()
+                                    ]
+                                    if fn_vals and all(
+                                        re.match(
+                                            r"^(?:\*\*)?(?:ghi\s+chú|chú\s+thích|chú\s+dẫn)\s*:?(?:\*\*)?$",
+                                            f,
+                                            re.IGNORECASE,
+                                        )
+                                        for f in fn_vals
+                                    ):
+                                        self._record_v25_visual_issue(
+                                            f"Sub-Gate 13.9b Bare-Label Footnote [{rel_j}]: "
+                                            f"Footnotes contain only bare heading label {fn_vals} with truncated body items."
+                                        )
+                        except (OSError, ValueError, json.JSONDecodeError):
+                            continue
+
+                if (bundle_dir / "tables" / "csv").is_dir():
+                    for cp in sorted((bundle_dir / "tables" / "csv").glob("*.csv")):
+                        try:
+                            with open(cp, encoding="utf-8-sig", newline="") as fh:
+                                rows = list(csv.reader(fh))
+                            rel_c = cp.relative_to(self.root_dir).as_posix()
+                            for r_i, row_vals in enumerate(rows, 1):
+                                for cell_v in row_vals:
+                                    _audit_decoded_leaf_str(
+                                        f"{rel_c}:R{r_i}", cell_v, bundle_dir
+                                    )
+                            # Sub-Gate 13.8c: Pure-stdlib duplicate phantom column & unmerged equation-tag check
+                            if len(rows) >= 2 and len(rows[0]) >= 2:
+                                hdrs_nfc = [
+                                    unicodedata.normalize("NFC", h).strip()
+                                    for h in rows[0]
+                                ]
+                                ne_data = [
+                                    r + [""] * (len(hdrs_nfc) - len(r))
+                                    for r in rows[1:]
+                                    if any(c.strip() for c in r)
+                                ]
+                                if ne_data:
+                                    for ci_h in range(len(hdrs_nfc) - 1):
+                                        if (
+                                            not hdrs_nfc[ci_h]
+                                            or hdrs_nfc[ci_h] != hdrs_nfc[ci_h + 1]
+                                        ):
+                                            continue
+                                        if all(
+                                            r[ci_h].strip() == r[ci_h + 1].strip()
+                                            for r in ne_data
+                                        ):
+                                            self._record_v25_visual_issue(
+                                                f"Sub-Gate 13.8 Uncoalesced Duplicate Column [{rel_c}]: "
+                                                f"Adjacent columns share header '{hdrs_nfc[ci_h]}' with 100% identical values."
+                                            )
+                                            break
+                                        diff_r = [
+                                            r
+                                            for r in ne_data
+                                            if r[ci_h].strip() != r[ci_h + 1].strip()
+                                        ]
+                                        if (
+                                            diff_r
+                                            and all(
+                                                not r[ci_h + 1].strip()
+                                                or eq_tag_cell_re.match(
+                                                    r[ci_h + 1].strip()
+                                                )
+                                                for r in diff_r
+                                            )
+                                            and any(
+                                                eq_tag_cell_re.match(
+                                                    r[ci_h + 1].strip()
+                                                )
+                                                for r in diff_r
+                                            )
+                                        ):
+                                            self._record_v25_visual_issue(
+                                                f"Sub-Gate 13.8 Unmerged Equation-Tag Subcolumn [{rel_c}]: "
+                                                f"Duplicate header '{hdrs_nfc[ci_h]}' has unmerged equation-tag sub-column."
+                                            )
+                                            break
+                            if cat in ("02_qcvn", "03_tcvn") and len(rows) >= 2:
+                                ok_2up, _, _ = unfold_two_up_parallel_table(
+                                    rows[0], rows[1:]
+                                )
+                                if ok_2up:
+                                    self._record_v25_visual_issue(
+                                        f"Sub-Gate 13.6 Unfolded 2-Up Parallel CSV [{rel_c}]: Symmetrical 2-up lookup table not unfolded."
+                                    )
+                                    continue
+                                exempt_rows = set(keep_map.get(cp.stem) or ())
+                                ok_exp, _exp, _keep = can_safely_expand_stacked_table(
+                                    rows[1:],
+                                    is_uncaptioned_glossary=False,
+                                    dom_tr_checks=None,
+                                    exempt_row_indices=exempt_rows,
+                                )
+                                if ok_exp:
+                                    self._record_v25_visual_issue(
+                                        f"Sub-Gate 13.6 Unexpanded Stacked CSV [{rel_c}]: Multi-row '<br>' data table unexpanded."
+                                    )
+                        except (OSError, ValueError, csv.Error):
+                            continue
+
     def run_all_checks(self) -> bool:
         """Run all validation checks and print a summary report."""
         print("=================================================================")
@@ -3018,6 +4700,7 @@ class LegalSpokeValidator:
         self.validate_table_knowledge_and_matrix_regularity()
         self.validate_katex_syntax_integrity()
         self.validate_provenance_and_version_attestation()
+        self.validate_v25_visual_fidelity_subgates()
 
         for i, name in enumerate(
             [
@@ -3084,6 +4767,19 @@ def main() -> None:
         action="store_true",
         help="Disable Gate 9/11 content-hash delta cache and force full re-validation",
     )
+    parser.add_argument(
+        "--strict-visual-gates",
+        dest="strict_visual_gates",
+        action="store_true",
+        default=None,
+        help="Enforce OKF v2.5 Sub-Gates 2.4, 8.5, 13.6, 14.4, 14.5 as hard errors",
+    )
+    parser.add_argument(
+        "--no-strict-visual-gates",
+        dest="strict_visual_gates",
+        action="store_false",
+        help="Downgrade OKF v2.5 visual Sub-Gates to warnings for transitional diagnostics",
+    )
     args = parser.parse_args()
     root_dir = Path(__file__).resolve().parent.parent
     validator = LegalSpokeValidator(
@@ -3091,6 +4787,7 @@ def main() -> None:
         target_bundle=args.bundle,
         skip_pdf_vault=args.skip_pdf_vault,
         no_cache=args.no_cache,
+        enforce_v25_visual_gates=args.strict_visual_gates,
     )
     success = validator.run_all_checks()
     sys.exit(0 if success else 1)

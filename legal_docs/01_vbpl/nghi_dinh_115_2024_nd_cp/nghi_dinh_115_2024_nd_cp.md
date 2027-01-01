@@ -2233,7 +2233,7 @@ d) Sửa đổi khoản 5:
 **6.** Sửa đổi Điều 9:
 
 
-<a id="dieu-9"></a>
+<a id="dieu-9-dup2"></a>
 ### Điều 9. Công bố dự án đầu tư kinh doanh đối với dự án thuộc diện chấp thuận chủ trương đầu tư
 
 Cơ quan có thẩm quyền tạo lập, phân quyền tài khoản nghiệp vụ cho cơ quan, đơn vị trực thuộc, cơ quan chuyên môn để đăng tải quyết định chấp thuận chủ trương đầu tư trên Hệ thống mạng đấu thầu quốc gia theo quy định tại điểm a khoản 2 Điều 47 của Luật Đấu thầu trong thời hạn chậm nhất là 05 ngày làm việc kể từ ngày quyết định chấp thuận chủ trương đầu tư dự án.”.
@@ -2242,10 +2242,10 @@ Cơ quan có thẩm quyền tạo lập, phân quyền tài khoản nghiệp v�
 **7.** Sửa đổi Điều 10:
 
 
-<a id="dieu-10"></a>
+<a id="dieu-10-dup2"></a>
 ### Điều 10. Công bố dự án đầu tư kinh doanh đối với dự án không thuộc diện chấp thuận chủ trương đầu tư
 
-<a id="dieu-10-khoan-1"></a>
+<a id="dieu-10-khoan-1-dup2"></a>
 **1.** Đối với dự án do cơ quan có thẩm quyền tổ chức thực hiện:
 
 a) Người có thẩm quyền giao cơ quan, đơn vị thuộc bộ, cơ quan ngang bộ; cơ quan chuyên môn, cơ quan trực thuộc Ủy ban nhân dân cấp tỉnh, Ban Quản lý khu kinh tế, cơ quan khác theo quy định của pháp luật quản lý ngành, lĩnh vực; Ủy ban nhân dân cấp huyện, tổ chức lập hồ sơ đề xuất dự án gồm nội dung quy định tại các điểm b, c, d, đ và e khoản 2 Điều 47 của Luật Đấu thầu bảo đảm đáp ứng quy định tại Điều 1 của Nghị định này;
@@ -2254,7 +2254,7 @@ b) Cơ quan, đơn vị được giao nhiệm vụ quy định tại điểm a k
 
 c) Cơ quan có thẩm quyền tạo lập, phân quyền tài khoản nghiệp vụ cho cơ quan, đơn vị trực thuộc, cơ quan chuyên môn để đăng tải thông tin dự án trên Hệ thống mạng đấu thầu quốc gia trong thời hạn chậm nhất là 05 ngày làm việc kể từ ngày phê duyệt thông tin dự án.
 
-<a id="dieu-10-khoan-2"></a>
+<a id="dieu-10-khoan-2-dup2"></a>
 **2.** Nhà đầu tư được đề xuất thực hiện dự án đầu tư kinh doanh ngoài dự án đã được phê duyệt và công bố theo quy định tại khoản 1 Điều này, trừ trường hợp pháp luật quản lý ngành, lĩnh vực quy định nhà đầu tư không được đề xuất thực hiện dự án. Nội dung hồ sơ đề xuất dự án, trình tự, thủ tục lập hồ sơ đề xuất dự án, phê duyệt thông tin dự án thực hiện như sau:
 
 a) Nhà đầu tư lập hồ sơ đề xuất dự án gồm nội dung quy định tại các điểm b, c, d và e khoản 2 Điều 47 của Luật Đấu thầu và các nội dung quy định tương ứng tại các điểm a, b và c khoản 1 Điều 33 của Luật Đầu tư. Nhà đầu tư chịu mọi chi phí lập hồ sơ đề xuất dự án;
@@ -2397,10 +2397,10 @@ c) Điểm hiệu quả đầu tư phát triển ngành, lĩnh vực, địa ph�
 **20.** Sửa đổi, bổ sung Điều 45:
 
 
-<a id="dieu-45"></a>
+<a id="dieu-45-dup2"></a>
 ### Điều 45. Tiêu chuẩn đánh giá về năng lực, kinh nghiệm
 
-<a id="dieu-45-khoan-1"></a>
+<a id="dieu-45-khoan-1-dup2"></a>
 **1.** Tiêu chuẩn đánh giá về năng lực tài chính, khả năng thu xếp vốn gồm các tiêu chí sau đây:
 
 a) Yêu cầu về vốn chủ sở hữu được xác định trên cơ sở tổng vốn đầu tư của dự án;
@@ -2413,7 +2413,7 @@ b) Yêu cầu về khả năng huy động vốn vay của nhà đầu tư; trư
 
 c) Yêu cầu về các chỉ tiêu tài chính (nếu có).
 
-<a id="dieu-45-khoan-2"></a>
+<a id="dieu-45-khoan-2-dup2"></a>
 **2.** Tiêu chuẩn đánh giá về kinh nghiệm thực hiện các dự án tương tự căn cứ lĩnh vực; quy mô đầu tư; thời gian và mức độ hoàn thành công trình, dự án, gồm các tiêu chí sau đây:
 
 a) Kinh nghiệm đầu tư, xây dựng công trình, dự án tương tự (đối với dự án có cấu phần xây dựng); kinh nghiệm đầu tư dự án tương tự (đối với dự án không có cấu phần xây dựng);
@@ -2426,26 +2426,26 @@ d) Lịch sử tranh chấp, khiếu kiện đối với dự án đã và đan
 
 đ) Lịch sử bị ngừng hoặc chấm dứt hoạt động đầu tư của nhà đầu tư tại tỉnh, thành phố trực thuộc Trung ương nơi triển khai dự án (nếu có).
 
-<a id="dieu-45-khoan-3"></a>
+<a id="dieu-45-khoan-3-dup2"></a>
 **3.** Trường hợp liên danh, kinh nghiệm thực hiện các dự án tương tự quy định tại khoản 2 Điều này của nhà đầu tư liên danh bằng tổng số dự án của các thành viên liên danh đã thực hiện.
 
-<a id="dieu-45-khoan-4"></a>
+<a id="dieu-45-khoan-4-dup2"></a>
 **4.** Nhà đầu tư được sử dụng kinh nghiệm của đối tác để chứng minh kinh nghiệm thực hiện các dự án tương tự quy định tại khoản 2 Điều này. Đối tác là tổ chức ký kết hợp đồng với nhà đầu tư hoặc là công ty con của nhà đầu tư, được nhà đầu tư đề xuất trong hồ sơ dự thầu để cùng tham gia thực hiện dự án đầu tư kinh doanh. Trong trường hợp này, kinh nghiệm của đối tác và khả năng đáp ứng công việc đối tác tham gia cùng thực hiện phải được đánh giá trên cơ sở yêu cầu quy định tại hồ sơ mời thầu.
 
-<a id="dieu-45-khoan-5"></a>
+<a id="dieu-45-khoan-5-dup2"></a>
 **5.** Trường hợp dự án áp dụng hình thức đấu thầu trong nước nhưng cần thúc đẩy sử dụng công nghệ, kỹ thuật tiên tiến, kinh nghiệm quản lý quốc tế, hồ sơ mời thầu có thể quy định nhà đầu tư trong nước được sử dụng đối tác là nhà thầu nước ngoài.
 
-<a id="dieu-45-khoan-6"></a>
+<a id="dieu-45-khoan-6-dup2"></a>
 **6.** Đối với dự án đầu tư kinh doanh đã thực hiện thủ tục mời quan tâm và có từ hai nhà đầu tư trở lên đáp ứng yêu cầu của hồ sơ mời quan tâm theo quy định tại điểm a khoản 1 Điều 42 của Nghị định này, tiêu chuẩn đánh giá về năng lực, kinh nghiệm trong hồ sơ mời thầu phải được cập nhật, bổ sung căn cứ hồ sơ mời quan tâm được phê duyệt, các khoản 1, 2, 3, 4 và 5 Điều này và các văn bản quy định tại Điều 12 của Nghị định này.”.
 
 <a id="dieu-45-khoan-21"></a>
 **21.** Sửa đổi Điều 46:
 
 
-<a id="dieu-46"></a>
+<a id="dieu-46-dup2"></a>
 ### Điều 46. Tiêu chuẩn đánh giá về phương án đầu tư kinh doanh của nhà đầu tư
 
-<a id="dieu-46-khoan-1"></a>
+<a id="dieu-46-khoan-1-dup2"></a>
 **1.** Tiêu chuẩn đánh giá về kỹ thuật:
 
 a) Yêu cầu về sự phù hợp của phương án đầu tư do nhà đầu tư đề xuất (gồm phạm vi, quy mô, sơ bộ tổng chi phí thực hiện dự án, thời gian, tiến độ, phân kỳ đầu tư xây dựng công trình) với quy hoạch được cấp có thẩm quyền phê duyệt theo quy định của pháp luật về quy hoạch, xây dựng, quản lý ngành, lĩnh vực và pháp luật có liên quan;
@@ -2460,14 +2460,14 @@ d) Đối với dự án kinh doanh đặt cược bóng đá quốc tế, tiê
 
 e) Đối với dự án thuộc lĩnh vực khuyến khích xã hội hóa, tiêu chuẩn đánh giá về kỹ thuật gồm các tiêu chuẩn quy định tại các điểm a, b và c khoản này và yêu cầu về chất lượng hàng hóa, dịch vụ mà nhà đầu tư cung cấp; yêu cầu sự phù hợp của phương án đầu tư do nhà đầu tư đề xuất với quy định về loại hình, tiêu chí, quy mô, tiêu chuẩn của các cơ sở thực hiện xã hội hóa; yêu cầu về giải pháp áp dụng các thiết bị phục vụ công tác khám, chữa bệnh tiên tiến, hiện đại, công nghệ cao (đối với dự án thuộc lĩnh vực y tế).
 
-<a id="dieu-46-khoan-2"></a>
+<a id="dieu-46-khoan-2-dup2"></a>
 **2.** Tiêu chuẩn đánh giá về xã hội:
 
 a) Yêu cầu về khả năng đóng góp phúc lợi xã hội cho người lao động tại địa phương thông qua việc sử dụng lao động địa phương, đào tạo nguồn nhân lực, mức thu nhập bình quân và tốc độ tăng thu nhập bình quân; hoạt động trợ giúp xã hội cho đối tượng bảo trợ xã hội hoặc các hoạt động phúc lợi xã hội khác mà nhà đầu tư đóng góp cho địa phương, phù hợp với nhu cầu của địa phương nơi thực hiện dự án;
 
 b) Đối với dự án khuyến khích xã hội hóa thuộc lĩnh vực y tế, giáo dục, tiêu chuẩn đánh giá về xã hội gồm tiêu chuẩn quy định tại điểm a khoản này và yêu cầu đáp ứng nhu cầu và lợi ích chăm sóc sức khỏe, lợi ích về giáo dục đào tạo cho người dân.
 
-<a id="dieu-46-khoan-3"></a>
+<a id="dieu-46-khoan-3-dup2"></a>
 **3.** Tiêu chuẩn đánh giá về môi trường:
 
 Bên mời thầu, tổ chuyên gia xác định một hoặc các tiêu chí sau đây để xây dựng tiêu chuẩn đánh giá về môi trường trong hồ sơ mời thầu phù hợp với yêu cầu thực hiện dự án:
@@ -2486,10 +2486,10 @@ d) Đối với dự án nạo vét kết hợp thu hồi sản phẩm đối v�
 **22.** Sửa đổi Điều 47:
 
 
-<a id="dieu-47"></a>
+<a id="dieu-47-dup2"></a>
 ### Điều 47. Tiêu chuẩn đánh giá về hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương
 
-<a id="dieu-47-khoan-1"></a>
+<a id="dieu-47-khoan-1-dup2"></a>
 **1.** Căn cứ yêu cầu phát triển ngành, lĩnh vực, địa phương, trừ dự án quy định tại khoản 2 Điều này, tiêu chuẩn đánh giá về hiệu quả đầu tư phát triển ngành, lĩnh vực, địa phương được xây dựng trên cơ sở một trong các tiêu chuẩn sau đây:
 
 a) Giá trị tối thiểu bằng tiền nộp ngân sách nhà nước;
@@ -2504,14 +2504,14 @@ d) Số lượng tối thiểu công trình công cộng không có mục đích
 
  e) Ngưỡng tối đa loại, mức độ độc hại và tổng lượng chất ô nhiễm thải vào môi trường theo quy định của pháp luật về bảo vệ môi trường.
 
-<a id="dieu-47-khoan-2"></a>
+<a id="dieu-47-khoan-2-dup2"></a>
 **2.** Dự án nạo vét kết hợp thu hồi sản phẩm đối với kết cấu hạ tầng hàng hải, kết cấu hạ tầng đường thủy nội địa trong vùng nước cảng biển, vùng nước đường thủy nội địa áp dụng tiêu chuẩn giá trị bằng tiền nộp ngân sách nhà nước như sau:
 
 a) Giá trị tối thiểu phần chênh lệch giữa kinh phí nạo vét và giá trị sản phẩm tận thu trong trường hợp kinh phí nạo vét của dự án nhỏ hơn hoặc bằng giá trị sản phẩm tận thu;
 
 b) Giá trị tối đa phần chênh lệch giữa kinh phí nạo vét và giá trị sản phẩm tận thu trong trường hợp kinh phí nạo vét của dự án lớn hơn giá trị sản phẩm tận thu.
 
-<a id="dieu-47-khoan-3"></a>
+<a id="dieu-47-khoan-3-dup2"></a>
 **3.** Giá trị, tỷ lệ quy định tại điểm a, điểm b khoản 1 và khoản 2 Điều này độc lập với nghĩa vụ của nhà đầu tư đối với ngân sách nhà nước theo quy định của pháp luật.
 
 <a id="dieu-47-khoan-4"></a>
@@ -2602,13 +2602,13 @@ Trong trường hợp này, nhà đầu tư phải bảo đảm đáp ứng năn
 **25.** Sửa đổi Điều 51:
 
 
-<a id="dieu-51"></a>
+<a id="dieu-51-dup2"></a>
 ### Điều 51. Triển khai thực hiện dự án đầu tư kinh doanh của nhà đầu tư được chấp thuận theo quy định của pháp luật về đầu tư
 
-<a id="dieu-51-khoan-1"></a>
+<a id="dieu-51-khoan-1-dup2"></a>
 **1.** Nhà đầu tư được chấp thuận thực hiện dự án đầu tư kinh doanh theo quyết định chấp thuận nhà đầu tư, pháp luật về doanh nghiệp, đầu tư, xây dựng, pháp luật quản lý ngành, lĩnh vực và pháp luật khác có liên quan.
 
-<a id="dieu-51-khoan-2"></a>
+<a id="dieu-51-khoan-2-dup2"></a>
 **2.** Nhà đầu tư được chấp thuận trực tiếp thực hiện dự án hoặc thành lập tổ chức kinh tế để thực hiện dự án đầu tư kinh doanh. Việc thành lập, tổ chức quản lý, hoạt động, giải thể tổ chức kinh tế do nhà đầu tư được chấp thuận để thực hiện dự án đầu tư kinh doanh thực hiện theo quy định của pháp luật tương ứng với từng loại hình tổ chức kinh tế, pháp luật về đầu tư, doanh nghiệp và pháp luật quản lý ngành, lĩnh vực.”.
 
 <a id="dieu-51-khoan-26"></a>
@@ -2650,16 +2650,16 @@ g) Sửa đổi khoản 10:
 **27.** Sửa đổi Điều 60:
 
 
-<a id="dieu-60"></a>
+<a id="dieu-60-dup2"></a>
 ### Điều 60. Lộ trình áp dụng lựa chọn nhà đầu tư qua mạng
 
-<a id="dieu-60-khoan-1"></a>
+<a id="dieu-60-khoan-1-dup2"></a>
 **1.** Từ ngày 01 tháng 9 năm 2025: Thực hiện thủ tục mời quan tâm qua mạng trong nước theo quy định tại Điều 61 của Nghị định này trên Hệ thống mạng đấu thầu quốc gia (sau đây gọi tắt là Hệ thống).”
 
-<a id="dieu-60-khoan-2"></a>
+<a id="dieu-60-khoan-2-dup2"></a>
 **2.** Từ ngày 01 tháng 01 năm 2026: Thực hiện lựa chọn nhà đầu tư qua mạng đối với dự án đầu tư kinh doanh áp dụng hình thức đấu thầu rộng rãi, đấu thầu hạn chế trong nước theo phương thức một giai đoạn một túi hồ sơ, một giai đoạn hai túi hồ sơ theo quy định tại Điều 62 của Nghị định này trên Hệ thống.
 
-<a id="dieu-60-khoan-3"></a>
+<a id="dieu-60-khoan-3-dup2"></a>
 **3.** Đối với dự án đầu tư kinh doanh thuộc trường hợp đấu thầu quốc tế thì không áp dụng lựa chọn nhà đầu tư qua mạng, nhưng phải thực hiện công khai thông tin về lựa chọn nhà đầu tư trên Hệ thống theo quy định tại khoản 2 Điều 7 của Luật Đấu thầu.”.
 
 <a id="dieu-60-khoan-28"></a>

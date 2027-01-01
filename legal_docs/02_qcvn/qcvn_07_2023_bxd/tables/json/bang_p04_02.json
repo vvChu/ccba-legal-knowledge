@@ -1,8 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_p04_02",
   "table_number": "2",
-  "table_title": "Bảng 2 - Giảm độ dốc trên đường cong",
+  "part_id": "p04",
+  "title": "Bảng 2 - Giảm độ dốc trên đường cong",
+  "title_source": "caption",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 1,
+  "columns_count": 6,
   "headers": [
     "Bán kính đường cong, m",
     "> 30 ÷ ≤ 45",
@@ -13,7 +19,6 @@
   ],
   "rows": [
     {
-      "_row_id": 1,
       "Bán kính đường cong, m": "Giảm độ dốc dọc, %",
       "> 30 ÷ ≤ 45": "1,0",
       "> 25 ÷ ≤ 30": "1,5",
@@ -22,6 +27,5 @@
       "≤ 15": "3,0"
     }
   ],
-  "footnotes": [],
-  "part_id": "p04"
+  "footnotes": []
 }

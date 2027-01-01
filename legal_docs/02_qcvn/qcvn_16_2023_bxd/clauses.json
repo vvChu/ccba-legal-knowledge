@@ -13,6 +13,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -34,6 +37,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -53,6 +59,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -72,6 +81,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -91,6 +103,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -110,6 +125,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -129,6 +147,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -148,6 +169,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -163,10 +187,13 @@
     "line_start": 91,
     "line_end": 92,
     "pdf_page_start": 5,
-    "pdf_page_end": 6,
+    "pdf_page_end": 5,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -186,6 +213,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -205,6 +235,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -224,6 +257,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -243,6 +279,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -262,6 +301,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -281,6 +323,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -300,6 +345,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -314,11 +362,14 @@
     "jurisdiction": "CQXD",
     "line_start": 123,
     "line_end": 124,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 6,
+    "pdf_page_end": 6,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -338,6 +389,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -359,6 +413,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -380,6 +437,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -399,6 +459,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "26/2019/TT-BKHCN",
@@ -421,6 +484,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10097-2",
@@ -559,6 +625,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -572,35 +641,23 @@
     "source_file": "qcvn_16_2023_bxd.md",
     "jurisdiction": "CQXD",
     "line_start": 435,
-    "line_end": 436,
-    "pdf_page_start": 14,
-    "pdf_page_end": 15,
-    "adjacency": {
-      "tables": [
-        "bang_01"
-      ],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-01",
-    "anchor": "bang-bang-01",
-    "title": "Bảng 1 - Danh mục sản phẩm, hàng hóa vật liệu xây dựng",
-    "breadcrumb": "QCVN 16:2023/BXD > 2.2  Các sản phẩm, hàng hóa vật liệu xây dựng phải được kiểm tra các chỉ tiêu kỹ thuật the > Bảng 1 - Danh mục sản phẩm, hàng hóa vật liệu xây dựng",
-    "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CQXD",
-    "line_start": 439,
     "line_end": 778,
-    "pdf_page_start": 15,
-    "pdf_page_end": 40,
+    "pdf_page_start": 14,
+    "pdf_page_end": 39,
     "adjacency": {
       "tables": [
+        "bang-bang-01",
         "bang_01"
       ],
       "templates": [],
+      "annexes": [
+        "phu_luc_c_gach_gom_op_lat",
+        "phu_luc_d_da_op_lat_tu_nhien",
+        "phu_luc_i_ngoi_be_tong",
+        "phu_luc_l_kinh_phang_toi_nhiet"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN   7572-14",
@@ -701,6 +758,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -722,6 +782,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -737,10 +800,13 @@
     "line_start": 789,
     "line_end": 810,
     "pdf_page_start": 40,
-    "pdf_page_end": 41,
+    "pdf_page_end": 40,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "02/2017/TT-BKHCN",
@@ -763,6 +829,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -782,6 +851,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -801,6 +873,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "02/2017/TT-BKHCN",
@@ -824,6 +899,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -845,6 +923,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "154/2018/NĐ-CP",
@@ -867,6 +948,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "06/2020/TT-BKHCN",
@@ -890,6 +974,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "06/2020/TT-BKHCN"
@@ -911,6 +998,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -930,6 +1020,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -951,6 +1044,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -970,6 +1066,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -989,6 +1088,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "111/2021/NĐ-CP",
@@ -1012,6 +1114,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "107/2016/NĐ-CP",
@@ -1036,6 +1141,9 @@
         "bang_01"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1047,7 +1155,7 @@
     "title": "5.1  Cơ quan chuyên môn của Bộ Xây dựng có trách nhiệm:",
     "breadcrumb": "QCVN 16:2023/BXD > 4.2  Bộ Xây dựng xem xét, thừa nhận các Tổ chức chứng nhận, Tổ chức thử nghiệm tại nước ng > 5.1  Cơ quan chuyên môn của Bộ Xây dựng có trách nhiệm:",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 903,
     "line_end": 904,
     "pdf_page_start": 43,
@@ -1055,6 +1163,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1066,7 +1177,7 @@
     "title": "5.1.1  Hướng dẫn hoạt động chứng nhận hợp quy.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.1  Cơ quan chuyên môn của Bộ Xây dựng có trách nhiệm: > 5.1.1  Hướng dẫn hoạt động chứng nhận hợp quy.",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 907,
     "line_end": 908,
     "pdf_page_start": 43,
@@ -1074,6 +1185,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1085,7 +1199,7 @@
     "title": "5.1.2  Tổ chức xây dựng, soát xét, sửa đổi, bổ sung Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.1  Cơ quan chuyên môn của Bộ Xây dựng có trách nhiệm: > 5.1.2  Tổ chức xây dựng, soát xét, sửa đổi, bổ sung Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hó",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 911,
     "line_end": 912,
     "pdf_page_start": 43,
@@ -1093,6 +1207,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1104,7 +1221,7 @@
     "title": "5.1.3  Kiểm tra, theo dõi, tổng hợp tình hình hoạt động của các Tổ chức chứng nhận, Tổ chức thử nghiệm đã đăng ký hoạt động và thừa nhận; đề xuất cấp, đình chỉ và thu hồi Giấy chứng nhận đăng ký hoạt động đối với các Tổ chức chứng nhận, Tổ chức thử nghiệm đăng ký theo Nghị định số 107/2016/NĐ-CP và công bố trên trang thông tin của Bộ Xây dựng;",
     "breadcrumb": "QCVN 16:2023/BXD > 5.1  Cơ quan chuyên môn của Bộ Xây dựng có trách nhiệm: > 5.1.3  Kiểm tra, theo dõi, tổng hợp tình hình hoạt động của các Tổ chức chứng nhận, Tổ chức thử nghi",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 915,
     "line_end": 916,
     "pdf_page_start": 43,
@@ -1112,6 +1229,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "107/2016/NĐ-CP"
@@ -1125,14 +1245,17 @@
     "title": "5.1.4  Theo dõi, tổng hợp, kiểm tra (định kỳ hoặc đột xuất) tình hình hoạt động công bố hợp quy, việc xác nhận miễn giảm kiểm tra chất lượng sản phẩm, hàng hóa vật liệu xây dựng của các Cơ quan kiểm tra tại địa phương.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.1  Cơ quan chuyên môn của Bộ Xây dựng có trách nhiệm: > 5.1.4  Theo dõi, tổng hợp, kiểm tra (định kỳ hoặc đột xuất) tình hình hoạt động công bố hợp quy, việ",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 919,
     "line_end": 920,
     "pdf_page_start": 43,
-    "pdf_page_end": 44,
+    "pdf_page_end": 43,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1144,7 +1267,7 @@
     "title": "5.2  Cơ quan kiểm tra tại địa phương có trách nhiệm:",
     "breadcrumb": "QCVN 16:2023/BXD > 5.1  Cơ quan chuyên môn của Bộ Xây dựng có trách nhiệm: > 5.2  Cơ quan kiểm tra tại địa phương có trách nhiệm:",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 923,
     "line_end": 924,
     "pdf_page_start": 44,
@@ -1152,6 +1275,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1163,7 +1289,7 @@
     "title": "5.2.1  Tiếp nhận hồ sơ công bố hợp quy của tổ chức, cá nhân đối với sản phẩm, hàng hóa vật liệu xây dựng sản xuất; Tiếp nhận, xử lý hồ sơ đăng ký kiểm tra nhà nước đối với hàng hóa nhập khẩu.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.2  Cơ quan kiểm tra tại địa phương có trách nhiệm: > 5.2.1  Tiếp nhận hồ sơ công bố hợp quy của tổ chức, cá nhân đối với sản phẩm, hàng hóa vật liệu xây ",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 927,
     "line_end": 928,
     "pdf_page_start": 44,
@@ -1171,6 +1297,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1182,7 +1311,7 @@
     "title": "5.2.2  Tiếp nhận Hồ sơ miễn giảm kiểm tra chất lượng hàng hóa nhập khẩu của các tổ chức, cá nhân và có văn bản xác nhận hoặc từ chối miễn giảm kiểm tra hoặc có văn bản thông báo dừng áp dụng chế độ miễn giảm kiểm tra theo quy định tại khoản 3 điều 4 Nghị định số 154/2018/NĐ-CP.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.2  Cơ quan kiểm tra tại địa phương có trách nhiệm: > 5.2.2  Tiếp nhận Hồ sơ miễn giảm kiểm tra chất lượng hàng hóa nhập khẩu của các tổ chức, cá nhân và ",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 931,
     "line_end": 932,
     "pdf_page_start": 44,
@@ -1190,6 +1319,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "154/2018/NĐ-CP"
@@ -1203,7 +1335,7 @@
     "title": "5.2.3  Quản lý, kiểm tra các hoạt động chứng nhận hợp quy, công bố hợp quy đối với sản phẩm, hàng hóa vật liệu xây dựng trên địa bàn. Phối hợp với các cơ quan kiểm tra địa phương tại các cửa khẩu để kiểm tra việc thực hiện công tác đăng ký kiểm tra nhà nước và sự phù hợp chất lượng đối với hàng hóa nhập khẩu.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.2  Cơ quan kiểm tra tại địa phương có trách nhiệm: > 5.2.3  Quản lý, kiểm tra các hoạt động chứng nhận hợp quy, công bố hợp quy đối với sản phẩm, hàng hó",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 935,
     "line_end": 936,
     "pdf_page_start": 44,
@@ -1211,6 +1343,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1222,7 +1357,7 @@
     "title": "5.2.4  Tổng hợp tình hình hoạt động chứng nhận hợp quy, công bố hợp quy, kết quả kiểm tra nhà nước đối với hàng hóa nhập khẩu, tình hình miễn giảm kiểm tra hàng hóa và gửi báo cáo về Bộ Xây dựng trước ngày 25 tháng 12 hàng năm hoặc đột xuất theo yêu cầu của Bộ Xây dựng.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.2  Cơ quan kiểm tra tại địa phương có trách nhiệm: > 5.2.4  Tổng hợp tình hình hoạt động chứng nhận hợp quy, công bố hợp quy, kết quả kiểm tra nhà nước đ",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 939,
     "line_end": 940,
     "pdf_page_start": 44,
@@ -1230,6 +1365,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1241,7 +1379,7 @@
     "title": "5.3  Tổ chức chứng nhận hợp quy và Tổ chức thử nghiệm có trách nhiệm:",
     "breadcrumb": "QCVN 16:2023/BXD > 5.2  Cơ quan kiểm tra tại địa phương có trách nhiệm: > 5.3  Tổ chức chứng nhận hợp quy và Tổ chức thử nghiệm có trách nhiệm:",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 943,
     "line_end": 944,
     "pdf_page_start": 44,
@@ -1249,6 +1387,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1260,7 +1401,7 @@
     "title": "5.3.1  Định kỳ trước ngày 20 tháng 12 hàng năm hoặc đột xuất theo yêu cầu, gửi báo cáo bằng văn bản về kết quả hoạt động chứng nhận hợp quy, hoạt động thử nghiệm về Cơ quan kiểm tra tại địa phương và Bộ Xây dựng.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.3  Tổ chức chứng nhận hợp quy và Tổ chức thử nghiệm có trách nhiệm: > 5.3.1  Định kỳ trước ngày 20 tháng 12 hàng năm hoặc đột xuất theo yêu cầu, gửi báo cáo bằng văn bản ",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 947,
     "line_end": 948,
     "pdf_page_start": 44,
@@ -1268,6 +1409,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1279,7 +1423,7 @@
     "title": "5.3.2  Khi có thay đổi năng lực hoạt động chứng nhận hợp quy, hoạt động thử nghiệm so với hồ sơ đã đăng ký, trong thời hạn 15 ngày kể từ ngày có sự thay đổi phải thông báo cho Bộ Xây dựng.",
     "breadcrumb": "QCVN 16:2023/BXD > 5.3  Tổ chức chứng nhận hợp quy và Tổ chức thử nghiệm có trách nhiệm: > 5.3.2  Khi có thay đổi năng lực hoạt động chứng nhận hợp quy, hoạt động thử nghiệm so với hồ sơ đã đ",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 951,
     "line_end": 952,
     "pdf_page_start": 44,
@@ -1287,6 +1431,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1298,7 +1445,7 @@
     "title": "5.3.3  Thực hiện các quyền và nghĩa vụ khác theo quy định của pháp luật",
     "breadcrumb": "QCVN 16:2023/BXD > 5.3  Tổ chức chứng nhận hợp quy và Tổ chức thử nghiệm có trách nhiệm: > 5.3.3  Thực hiện các quyền và nghĩa vụ khác theo quy định của pháp luật",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 955,
     "line_end": 956,
     "pdf_page_start": 44,
@@ -1306,6 +1453,9 @@
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1317,14 +1467,17 @@
     "title": "5.4  Các tổ chức, cá nhân sản xuất và nhập khẩu sản phẩm, hàng hóa vật liệu xây dựng có trách nhiệm:",
     "breadcrumb": "QCVN 16:2023/BXD > 5.3  Tổ chức chứng nhận hợp quy và Tổ chức thử nghiệm có trách nhiệm: > 5.4  Các tổ chức, cá nhân sản xuất và nhập khẩu sản phẩm, hàng hóa vật liệu xây dựng có trách nhiệm:",
     "source_file": "qcvn_16_2023_bxd.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 959,
     "line_end": 967,
     "pdf_page_start": 44,
-    "pdf_page_end": 46,
+    "pdf_page_end": 44,
     "adjacency": {
       "tables": [],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1338,59 +1491,27 @@
     "source_file": "annexes/phu_luc_a_xi_mang_pooc_lang_ben_sun_phat.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
-    "pdf_page_start": 46,
-    "pdf_page_end": 48,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-a",
-    "anchor": "bang-bang-phu-luc-a",
-    "title": "Bảng Phụ lục A",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC A — Xi măng poóc lăng bền sun phát > Bảng Phụ lục A",
-    "source_file": "annexes/phu_luc_a_xi_mang_pooc_lang_ben_sun_phat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 19,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": [
-        "TCVN 141:2023",
-        "TCVN 6067:2018"
-      ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-a-2",
-    "anchor": "bang-bang-phu-luc-a-2",
-    "title": "Bảng Phụ lục A (Phần 2)",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC A — Xi măng poóc lăng bền sun phát > Bảng Phụ lục A (Phần 2)",
-    "source_file": "annexes/phu_luc_a_xi_mang_pooc_lang_ben_sun_phat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 22,
     "line_end": 41,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 46,
+    "pdf_page_end": 47,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-phu-luc-a",
+        "bang-bang-phu-luc-a-2",
+        "bang_phu_luc_a",
+        "bang_phu_luc_a_2"
+      ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 12003:2018",
         "TCVN 141:2023",
         "TCVN 6016:2011",
-        "TCVN 6017:2015"
+        "TCVN 6017:2015",
+        "TCVN 6067:2018"
       ]
     },
     "cong_bao_number": "857+858/2023"
@@ -1403,58 +1524,26 @@
     "source_file": "annexes/phu_luc_b_tro_bay_dung_cho_be_tong_vua_xay_va_xi_mang.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
+    "line_end": 31,
     "pdf_page_start": 48,
-    "pdf_page_end": 50,
+    "pdf_page_end": 49,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-phu-luc-b",
+        "bang-bang-phu-luc-b-2",
+        "bang_phu_luc_b",
+        "bang_phu_luc_b_2"
+      ],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-b",
-    "anchor": "bang-bang-phu-luc-b",
-    "title": "Bảng Phụ lục B",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC B — Tro bay dùng cho bê tông, vữa xây và xi măng > Bảng Phụ lục B",
-    "source_file": "annexes/phu_luc_b_tro_bay_dung_cho_be_tong_vua_xay_va_xi_mang.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 19,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 10302:2014",
         "TCVN 141:2023",
         "TCVN 6882:2016",
         "TCVN 8262:2009"
-      ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-b-2",
-    "anchor": "bang-bang-phu-luc-b-2",
-    "title": "Bảng Phụ lục B (Phần 2)",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC B — Tro bay dùng cho bê tông, vữa xây và xi măng > Bảng Phụ lục B (Phần 2)",
-    "source_file": "annexes/phu_luc_b_tro_bay_dung_cho_be_tong_vua_xay_va_xi_mang.md",
-    "jurisdiction": "CQXD",
-    "line_start": 22,
-    "line_end": 31,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": [
-        "TCVN 6882:2016"
       ]
     },
     "cong_bao_number": "857+858/2023"
@@ -1467,101 +1556,35 @@
     "source_file": "annexes/phu_luc_c_gach_gom_op_lat.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
-    "pdf_page_start": 50,
-    "pdf_page_end": 50,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-c",
-    "anchor": "bang-bang-c",
-    "title": "Bảng C - 1. Gạch gốm ốp lát ép bán khô (Nhóm B)",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC C — Gạch gốm ốp lát > Bảng C - 1. Gạch gốm ốp lát ép bán khô (Nhóm B)",
-    "source_file": "annexes/phu_luc_c_gach_gom_op_lat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 20,
-    "pdf_page_start": 50,
-    "pdf_page_end": 54,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": [
-        "TCVN 6415-3",
-        "TCVN 6415-4",
-        "TCVN 6415-6"
-      ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-c",
-    "anchor": "bang-bang-phu-luc-c",
-    "title": "Bảng Phụ lục C",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC C — Gạch gốm ốp lát > Bảng Phụ lục C",
-    "source_file": "annexes/phu_luc_c_gach_gom_op_lat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 23,
-    "line_end": 30,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": [
-        "TCVN 6415-10",
-        "TCVN 6415-7",
-        "TCVN 6415-8"
-      ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-c-2",
-    "anchor": "bang-bang-phu-luc-c-2",
-    "title": "Bảng Phụ lục C (Phần 2)",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC C — Gạch gốm ốp lát > Bảng Phụ lục C (Phần 2)",
-    "source_file": "annexes/phu_luc_c_gach_gom_op_lat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 43,
-    "line_end": 57,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-c-3",
-    "anchor": "bang-bang-phu-luc-c-3",
-    "title": "Bảng Phụ lục C (Phần 3)",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC C — Gạch gốm ốp lát > Bảng Phụ lục C (Phần 3)",
-    "source_file": "annexes/phu_luc_c_gach_gom_op_lat.md",
-    "jurisdiction": "CQXD",
-    "line_start": 60,
     "line_end": 82,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 50,
+    "pdf_page_end": 53,
     "adjacency": {
       "tables": [
-        "bang_01"
+        "bang-bang-c",
+        "bang-bang-c-dup2",
+        "bang-bang-phu-luc-c",
+        "bang-bang-phu-luc-c-2",
+        "bang-bang-phu-luc-c-3",
+        "bang_01",
+        "bang_c",
+        "bang_phu_luc_c",
+        "bang_phu_luc_c_2",
+        "bang_phu_luc_c_3"
       ],
       "templates": [],
+      "annexes": [
+        "phu_luc_c_gach_gom_op_lat"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 6415-10",
+        "TCVN 6415-3",
+        "TCVN 6415-4",
+        "TCVN 6415-6",
+        "TCVN 6415-7",
         "TCVN 6415-8"
       ]
     },
@@ -1575,31 +1598,20 @@
     "source_file": "annexes/phu_luc_d_da_op_lat_tu_nhien.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
-    "pdf_page_start": 54,
-    "pdf_page_end": 55,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-d",
-    "anchor": "bang-bang-phu-luc-d",
-    "title": "Bảng Phụ lục D",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC D — Đá ốp lát tự nhiên > Bảng Phụ lục D",
-    "source_file": "annexes/phu_luc_d_da_op_lat_tu_nhien.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
     "line_end": 21,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 54,
+    "pdf_page_end": 54,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-phu-luc-d",
+        "bang_phu_luc_d"
+      ],
       "templates": [],
+      "annexes": [
+        "phu_luc_d_da_op_lat_tu_nhien"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4732:2016",
@@ -1617,31 +1629,18 @@
     "source_file": "annexes/phu_luc_e_da_op_lat_nhan_tao_tren_co_so_chat_ket_dinh_h.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
-    "pdf_page_start": 55,
-    "pdf_page_end": 56,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-e",
-    "anchor": "bang-bang-phu-luc-e",
-    "title": "Bảng Phụ lục E",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC E — Đá ốp lát nhân tạo trên cơ sở chất kết dính hữu cơ > Bảng Phụ lục E",
-    "source_file": "annexes/phu_luc_e_da_op_lat_nhan_tao_tren_co_so_chat_ket_dinh_h.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
     "line_end": 16,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_start": 55,
+    "pdf_page_end": 55,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-phu-luc-e",
+        "bang_phu_luc_e"
+      ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -1655,56 +1654,26 @@
     "source_file": "annexes/phu_luc_f_gach_dat_set_nung.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
+    "line_end": 29,
     "pdf_page_start": 56,
     "pdf_page_end": 56,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-f",
+        "bang-bang-phu-luc-f",
+        "bang_f",
+        "bang_phu_luc_f"
+      ],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-f",
-    "anchor": "bang-bang-phu-luc-f",
-    "title": "Bảng Phụ lục F",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC F — Gạch đất sét nung > Bảng Phụ lục F",
-    "source_file": "annexes/phu_luc_f_gach_dat_set_nung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 12,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 6355-2",
         "TCVN 6355-3",
         "TCVN 6355-4"
       ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-f",
-    "anchor": "bang-bang-f",
-    "title": "Bảng F - Cường độ nén và uốn của gạch đất sét nung",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC F — Gạch đất sét nung > Bảng F - Cường độ nén và uốn của gạch đất sét nung",
-    "source_file": "annexes/phu_luc_f_gach_dat_set_nung.md",
-    "jurisdiction": "CQXD",
-    "line_start": 15,
-    "line_end": 27,
-    "pdf_page_start": 56,
-    "pdf_page_end": 57,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "857+858/2023"
   },
@@ -1716,55 +1685,25 @@
     "source_file": "annexes/phu_luc_g_gach_be_tong.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
+    "line_end": 29,
     "pdf_page_start": 57,
     "pdf_page_end": 57,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-g",
+        "bang-bang-phu-luc-g",
+        "bang_g",
+        "bang_phu_luc_g"
+      ],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-g",
-    "anchor": "bang-bang-phu-luc-g",
-    "title": "Bảng Phụ lục G",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC G — Gạch bê tông > Bảng Phụ lục G",
-    "source_file": "annexes/phu_luc_g_gach_be_tong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 13,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 6355-4",
         "TCVN 6477:2016"
       ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-g",
-    "anchor": "bang-bang-g",
-    "title": "Bảng G - Cường độ chịu nén, độ hút nước và độ thấm nước của gạch bê tông",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC G — Gạch bê tông > Bảng G - Cường độ chịu nén, độ hút nước và độ thấm nước của gạch bê tông",
-    "source_file": "annexes/phu_luc_g_gach_be_tong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 16,
-    "line_end": 29,
-    "pdf_page_start": 57,
-    "pdf_page_end": 58,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "857+858/2023"
   },
@@ -1776,54 +1715,24 @@
     "source_file": "annexes/phu_luc_h_san_pham_be_tong_khi_chung_ap.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
+    "line_end": 35,
     "pdf_page_start": 58,
     "pdf_page_end": 58,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-h",
+        "bang-bang-phu-luc-h",
+        "bang_h",
+        "bang_phu_luc_h"
+      ],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-h",
-    "anchor": "bang-bang-phu-luc-h",
-    "title": "Bảng Phụ lục H",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC H — Sản phẩm bê tông khí chưng áp > Bảng Phụ lục H",
-    "source_file": "annexes/phu_luc_h_san_pham_be_tong_khi_chung_ap.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 13,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 9030:2017"
       ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-h",
-    "anchor": "bang-bang-h",
-    "title": "Bảng H - Cường độ nén và khối lượng thể tích khô",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC H — Sản phẩm bê tông khí chưng áp > Bảng H - Cường độ nén và khối lượng thể tích khô",
-    "source_file": "annexes/phu_luc_h_san_pham_be_tong_khi_chung_ap.md",
-    "jurisdiction": "CQXD",
-    "line_start": 16,
-    "line_end": 35,
-    "pdf_page_start": 58,
-    "pdf_page_end": 59,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "857+858/2023"
   },
@@ -1833,56 +1742,28 @@
     "title": "PHỤ LỤC I — Ngói bê tông",
     "breadcrumb": "QCVN 16:2023/BXD > Phụ lục (phu_luc_i_ngoi_be_tong) > PHỤ LỤC I — Ngói bê tông",
     "source_file": "annexes/phu_luc_i_ngoi_be_tong.md",
-    "jurisdiction": "CONG_AN",
+    "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
+    "line_end": 22,
     "pdf_page_start": 59,
     "pdf_page_end": 59,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-i",
+        "bang-bang-phu-luc-i",
+        "bang_i",
+        "bang_phu_luc_i"
+      ],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-i",
-    "anchor": "bang-bang-phu-luc-i",
-    "title": "Bảng Phụ lục I",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC I — Ngói bê tông > Bảng Phụ lục I",
-    "source_file": "annexes/phu_luc_i_ngoi_be_tong.md",
-    "jurisdiction": "CONG_AN",
-    "line_start": 6,
-    "line_end": 12,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [
+        "phu_luc_i_ngoi_be_tong"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 4313"
       ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-i",
-    "anchor": "bang-bang-i",
-    "title": "Bảng I - Lực uốn gãy tối thiểu $F_{min}$ của ngói",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC I — Ngói bê tông > Bảng I - Lực uốn gãy tối thiểu $F_{min}$ của ngói",
-    "source_file": "annexes/phu_luc_i_ngoi_be_tong.md",
-    "jurisdiction": "CQXD",
-    "line_start": 15,
-    "line_end": 22,
-    "pdf_page_start": 59,
-    "pdf_page_end": 60,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "857+858/2023"
   },
@@ -1894,81 +1775,27 @@
     "source_file": "annexes/phu_luc_k_kinh_noi.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
+    "line_end": 69,
     "pdf_page_start": 60,
-    "pdf_page_end": 60,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-k",
-    "anchor": "bang-bang-phu-luc-k",
-    "title": "Bảng Phụ lục K",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC K — Kính nổi > Bảng Phụ lục K",
-    "source_file": "annexes/phu_luc_k_kinh_noi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 13,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
+    "pdf_page_end": 61,
     "adjacency": {
       "tables": [
+        "bang-bang-k-1",
+        "bang-bang-k-2",
+        "bang-bang-phu-luc-k",
         "bang_k_1",
-        "bang_k_2"
+        "bang_k_2",
+        "bang_phu_luc_k"
       ],
       "templates": [],
+      "annexes": [],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7219:2018",
         "TCVN 7737:2007"
       ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-k-1",
-    "anchor": "bang-bang-k-1",
-    "title": "Bảng K.1 - Chiều dày danh nghĩa, sai số kích thước cho phép và độ xuyên quang",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC K — Kính nổi > Bảng K.1 - Chiều dày danh nghĩa, sai số kích thước cho phép và độ xuyên quang",
-    "source_file": "annexes/phu_luc_k_kinh_noi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 16,
-    "line_end": 36,
-    "pdf_page_start": 60,
-    "pdf_page_end": 61,
-    "adjacency": {
-      "tables": [
-        "bang_k_1"
-      ],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-k-2",
-    "anchor": "bang-bang-k-2",
-    "title": "Bảng K.2 - Chỉ tiêu chất lượng các khuyết tật ngoại quan",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC K — Kính nổi > Bảng K.2 - Chỉ tiêu chất lượng các khuyết tật ngoại quan",
-    "source_file": "annexes/phu_luc_k_kinh_noi.md",
-    "jurisdiction": "CQXD",
-    "line_start": 39,
-    "line_end": 69,
-    "pdf_page_start": 61,
-    "pdf_page_end": 62,
-    "adjacency": {
-      "tables": [
-        "bang_k_2"
-      ],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "857+858/2023"
   },
@@ -1980,56 +1807,28 @@
     "source_file": "annexes/phu_luc_l_kinh_phang_toi_nhiet.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 3,
+    "line_end": 41,
     "pdf_page_start": 62,
     "pdf_page_end": 63,
     "adjacency": {
-      "tables": [],
+      "tables": [
+        "bang-bang-l",
+        "bang-bang-phu-luc-l",
+        "bang_l",
+        "bang_phu_luc_l"
+      ],
       "templates": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-phu-luc-l",
-    "anchor": "bang-bang-phu-luc-l",
-    "title": "Bảng Phụ lục L",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC L — Kính phẳng tôi nhiệt > Bảng Phụ lục L",
-    "source_file": "annexes/phu_luc_l_kinh_phang_toi_nhiet.md",
-    "jurisdiction": "CQXD",
-    "line_start": 6,
-    "line_end": 20,
-    "pdf_page_start": null,
-    "pdf_page_end": null,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
+      "annexes": [
+        "phu_luc_l_kinh_phang_toi_nhiet"
+      ],
+      "formulas": [],
+      "figures": [],
       "internal_refs": [],
       "external_refs": [
         "TCVN 7219:2018",
         "TCVN 7455:2013",
         "TCVN 8261:2009"
       ]
-    },
-    "cong_bao_number": "857+858/2023"
-  },
-  {
-    "clause_id": "bang-bang-l",
-    "anchor": "bang-bang-l",
-    "title": "Bảng L - Chiều dày danh nghĩa và sai lệch cho phép",
-    "breadcrumb": "QCVN 16:2023/BXD > PHỤ LỤC L — Kính phẳng tôi nhiệt > Bảng L - Chiều dày danh nghĩa và sai lệch cho phép",
-    "source_file": "annexes/phu_luc_l_kinh_phang_toi_nhiet.md",
-    "jurisdiction": "CQXD",
-    "line_start": 23,
-    "line_end": 39,
-    "pdf_page_start": 63,
-    "pdf_page_end": 63,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "internal_refs": [],
-      "external_refs": []
     },
     "cong_bao_number": "857+858/2023"
   }

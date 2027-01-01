@@ -1,6 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_13",
+  "table_number": "13",
+  "part_id": null,
   "title": "Bảng 13 - Lưu lượng nước chữa cháy phụ thuộc theo chiều cao tia nước đặc và đường kính đầu lăng phun chữa cháy",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 20,
+  "columns_count": 13,
   "headers": [
     "Chiều cao tia nước đặc, m",
     "Lưu lượng của lăng phun, L/s",

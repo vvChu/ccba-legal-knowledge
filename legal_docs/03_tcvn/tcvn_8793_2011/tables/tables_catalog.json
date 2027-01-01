@@ -20,12 +20,13 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Chiều cao thông thủy là chiều cao tính từ sàn đến trần đã hoàn thiện. Đối với diện tích hạn chế cho phép lấy theo chiều cao từ sàn tới sàn."
+      ],
       "pdf_page_start": 4,
-      "pdf_page_end": 8,
+      "pdf_page_end": 7,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-5-1-7"
       ]
     },
@@ -52,10 +53,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 8,
-      "pdf_page_end": 10,
+      "pdf_page_end": 9,
       "referenced_by_clauses": [
-        "bang-bang-02",
-        "muc-6-2-6"
+        "muc-6-2-6",
+        "muc-6-2-8"
       ]
     },
     {
@@ -77,9 +78,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 10,
-      "pdf_page_end": 11,
+      "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-03",
         "muc-6-4-4"
       ]
     }

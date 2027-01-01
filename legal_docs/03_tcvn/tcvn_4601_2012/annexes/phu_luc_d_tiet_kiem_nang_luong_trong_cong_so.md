@@ -60,11 +60,11 @@ MỤC LỤC
 ## 4  PHÂN LOẠI VÀ PHÂN CẤP CÔNG SỞ CÁC CƠ QUAN HÀNH CHÍNH NHÀ NƯỚC
 
 
-<a id="muc-4-1"></a>
+<a id="phu-luc-d-muc-4-1"></a>
 ### 4.1  Phân loại
 
 
-<a id="muc-4-2"></a>
+<a id="phu-luc-d-muc-4-2"></a>
 ### 4.2  Phân cấp công trình
 
 

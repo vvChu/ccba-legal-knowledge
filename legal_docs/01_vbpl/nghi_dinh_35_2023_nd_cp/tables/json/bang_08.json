@@ -1,23 +1,29 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
-  "title": "Bảng 08",
-  "rows_count": 2,
+  "table_number": "08",
+  "part_id": null,
+  "title": "Bảng 08 (PHỤ LỤC VII)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 6,
   "headers": [
     "STT",
     "Lĩnh vực hoạt động xây dựng",
-    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I",
-    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II",
-    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng I",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II",
+    "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
-      "STT": "3.5",
-      "Lĩnh vực hoạt động xây dựng": "3.5.1. Đường bộ",
-      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế tất cả các cấp công trình thuộc lĩnh vực được ghi trong chứng chỉ hành nghề và công trình khu bay.",
-      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các công trình thuộc lĩnh vực được ghi trong chứng chỉ hành nghề và công trình khu bay từ cấp II trở xuống.",
-      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các công trình thuộc lĩnh vực được ghi trong chứng chỉ hành nghề và công trình khu bay từ cấp III trở xuống.",
+      "STT": "5.6",
+      "Lĩnh vực hoạt động xây dựng": "5.6.1. Đường bộ",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng I": "Được thi công công tác xây dựng tất cả các cấp công trình cùng loại và công trình khu bay.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng II": "Được thi công công tác xây dựng công trình cùng loại và công trình khu bay từ cấp II trở xuống.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ năng lực — Hạng III": "Được thi công công tác xây dựng công trình cùng loại và công trình khu bay từ cấp III trở xuống.",
       "Ghi chú": ""
     }
   ],

@@ -1,11 +1,14 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_10",
   "table_number": "10",
+  "part_id": null,
   "title": "Bảng 10 (Điều 1: Duyệt dự toán thu, chi của Ban quản lý dự án ... năm... như sau:)",
   "title_source": "section_context",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 36,
-  "columns_count": 8,
+  "unit": null,
+  "rows_count": 35,
+  "columns_count": 7,
   "headers": [
     "Số TT",
     "Nội dung",
@@ -13,10 +16,9 @@
     "Trong đó — Dự án được giao quản lý",
     "Trong đó — Nguồn hợp pháp khác của đơn vị",
     "Trong đó",
-    "Ghi chú",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Nội dung": "2",
@@ -24,7 +26,7 @@
       "Trong đó — Dự án được giao quản lý": "4",
       "Trong đó — Nguồn hợp pháp khác của đơn vị": "5",
       "Trong đó": "6",
-      "Ghi chú": ""
+      "Ghi chú": "6"
     },
     {
       "Số TT": "A",

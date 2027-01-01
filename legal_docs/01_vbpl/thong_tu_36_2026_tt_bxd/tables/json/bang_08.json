@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_08",
   "table_number": "08",
+  "part_id": null,
   "title": "Bảng 08 (MỤC 1)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 17,
+  "unit": null,
+  "rows_count": 7,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,7 +17,7 @@
     "GIÁ TRỊ SAU THUẾ",
     "KÝ HIỆU"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "[1]",
       "NỘI DUNG CHI PHÍ": "[2]",
@@ -25,23 +28,7 @@
     },
     {
       "STT": "1",
-      "NỘI DUNG CHI PHÍ": "Chi phí mua sắm thiết bị công trình và thiết bị công nghệ",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GMS"
-    },
-    {
-      "STT": "1.1",
-      "NỘI DUNG CHI PHÍ": "Loại thiết bị 1",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": ""
-    },
-    {
-      "STT": "...",
-      "NỘI DUNG CHI PHÍ": "...",
+      "NỘI DUNG CHI PHÍ": "Chi phí bảo hiểm công trình",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
@@ -49,15 +36,15 @@
     },
     {
       "STT": "2",
-      "NỘI DUNG CHI PHÍ": "Chi phí gia công, chế tạo thiết bị cần gia công, chế tạo (nếu có)",
+      "NỘI DUNG CHI PHÍ": "Phí thẩm định thiết kế",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GGC"
+      "KÝ HIỆU": ""
     },
     {
-      "STT": "2.1",
-      "NỘI DUNG CHI PHÍ": "Loại thiết bị 1",
+      "STT": "3",
+      "NỘI DUNG CHI PHÍ": "Chi phí kiểm tra công tác nghiệm thu",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
@@ -72,76 +59,20 @@
       "KÝ HIỆU": ""
     },
     {
-      "STT": "3",
-      "NỘI DUNG CHI PHÍ": "Chi phí quản lý mua sắm thiết bị (nếu có)",
+      "STT": "...",
+      "NỘI DUNG CHI PHÍ": "Các loại chi phí khác có liên quan",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GQLMSTB"
+      "KÝ HIỆU": ""
     },
     {
-      "STT": "4",
-      "NỘI DUNG CHI PHÍ": "Chi phí mua bản quyền (nếu có)",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GBQ"
-    },
-    {
-      "STT": "5",
-      "NỘI DUNG CHI PHÍ": "Chi phí đào tạo và chuyển giao công nghệ (nếu có)",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GĐT"
-    },
-    {
-      "STT": "6",
-      "NỘI DUNG CHI PHÍ": "Chi phí lắp đặt, thí nghiệm, hiệu chỉnh",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GLĐ"
-    },
-    {
-      "STT": "7",
-      "NỘI DUNG CHI PHÍ": "Chi phí chạy thử nghiệm thiết bị theo yêu cầu kỹ thuật",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GCT"
-    },
-    {
-      "STT": "8",
-      "NỘI DUNG CHI PHÍ": "Chi phí vận chuyển",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GVC"
-    },
-    {
-      "STT": "9",
-      "NỘI DUNG CHI PHÍ": "Chi phí vật tư, thiết bị dự phòng (nếu có);",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GVT"
-    },
-    {
-      "STT": "10",
-      "NỘI DUNG CHI PHÍ": "Chi phí khác có liên quan (nếu có)",
+      "STT": "",
+      "NỘI DUNG CHI PHÍ": "TỔNG CỘNG",
       "GIÁ TRỊ TRƯỚC THUẾ": "",
       "THUẾ GTGT": "",
       "GIÁ TRỊ SAU THUẾ": "",
       "KÝ HIỆU": "GK"
-    },
-    {
-      "STT": "",
-      "NỘI DUNG CHI PHÍ": "TỔNG CỘNG\n(1+2+3+4+5+6+7+8+9+10)",
-      "GIÁ TRỊ TRƯỚC THUẾ": "",
-      "THUẾ GTGT": "",
-      "GIÁ TRỊ SAU THUẾ": "",
-      "KÝ HIỆU": "GTB"
     }
   ],
   "footnotes": []

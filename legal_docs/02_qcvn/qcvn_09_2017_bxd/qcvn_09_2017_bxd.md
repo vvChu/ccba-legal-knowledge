@@ -8,7 +8,7 @@ description: QCVN 09:2017/BXD — Quy chuẩn kỹ thuật quốc gia về Các 
 tags:
 - qcvn
 - quy_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: '2017-12-28'
 resource: legal_docs/02_qcvn/qcvn_09_2017_bxd/qcvn_09_2017_bxd.md
 id: QCVN-09-2017-BXD
 doc_id: QCVN-09-2017-BXD
@@ -92,7 +92,8 @@ National Technical Regulation on Energy Efficiency Buildings
 
 ---
 
-1. QUY ĐỊNH CHUNG
+<a id="muc-1"></a>
+## 1  QUY ĐỊNH CHUNG
 
 
 <a id="muc-1-1"></a>
@@ -260,7 +261,7 @@ Các tài liệu viện dẫn sau đây là cần thiết khi áp dụng Quy chu
 ### Bảng 2.1 - Hệ số SHGC của kính phụ thuộc vào tỷ số WWR
 
 | WWR (%) | SHGC — Hướng Bắc | SHGC — Hướng Nam | SHGC — Các hướng còn lại |
-| :---: | :---: | :---: | :---: |
+| :--- | :--- | :--- | :--- |
 | 20 | 0,90 | 0,90 | 0,80 |
 | 30 | 0,64 | 0,70 | 0,58 |
 | 40 | 0,50 | 0,56 | 0,46 |
@@ -508,7 +509,7 @@ Trong các phòng làm việc, phòng học, phòng đọc thư viện có chi�
 
 3) Điều khiển chiếu sáng
 
-a) \- Điều khiển chiếu sáng
+a) Điều khiển chiếu sáng
 
 &nbsp;&nbsp;\- Thiết bị tắt chiếu sáng khi không có nhu cầu sử dụng phải được thiết kế và lắp đặt cho các khu vực có diện tích tối đa 2500 $m^{2}$ trên một tầng sàn;
 
@@ -516,7 +517,7 @@ a) \- Điều khiển chiếu sáng
 
 **CHÚ THÍCH:** Quy định này không áp dụng cho các không gian có yêu cầu chiếu sáng 24/24 h; không gian có yêu cầu đảm bảo an ninh, an toàn khi sử dụng.
 
-b) \- Điều khiển chiếu sáng khu vực đỗ xe (gara) trong nhà
+b) Điều khiển chiếu sáng khu vực đỗ xe (gara) trong nhà
 
 &nbsp;&nbsp;\- Tự động tắt chiếu sáng (xem ở trên);
 
@@ -532,13 +533,13 @@ b) \- Điều khiển chiếu sáng khu vực đỗ xe (gara) trong nhà
 
 1) Động cơ điện
 
-a) \- Các động cơ điện 3 pha (50 Hz) được chế tạo ở dạng độc lập hoặc trong thành phần của thiết bị lắp đặt cho công trình xây dựng phải có hiệu suất tối thiểu ở chế độ đầy tải không nhỏ hơn giá trị nêu trong Bảng 2.6.
+a) Các động cơ điện 3 pha (50 Hz) được chế tạo ở dạng độc lập hoặc trong thành phần của thiết bị lắp đặt cho công trình xây dựng phải có hiệu suất tối thiểu ở chế độ đầy tải không nhỏ hơn giá trị nêu trong Bảng 2.6.
 
-b) \- Nhãn sản xuất trên vỏ động cơ điện phải có trị số hiệu suất tối thiểu ở chế độ đầy tải. Hiệu suất của động cơ điện phải được xác định, phù hợp với tiêu chuẩn NEMAMG-1.
+b) Nhãn sản xuất trên vỏ động cơ điện phải có trị số hiệu suất tối thiểu ở chế độ đầy tải. Hiệu suất của động cơ điện phải được xác định, phù hợp với tiêu chuẩn NEMAMG-1.
 
 **CHÚ THÍCH:** Áp dụng tiêu chuẩn TCVN 7540-2:2013 hoặc các tiêu chuẩn tương đương khác được lựa chọn áp dụng.
 
-c) \- Khi lắp đặt, kiểm tra và nghiệm thu động cơ điện cho công trình theo quy định hiện hành, phải tiến hành kiểm tra hiệu suất tối thiểu của động cơ điện được ghi trên vỏ máy do nhà sản xuất công bố.
+c) Khi lắp đặt, kiểm tra và nghiệm thu động cơ điện cho công trình theo quy định hiện hành, phải tiến hành kiểm tra hiệu suất tối thiểu của động cơ điện được ghi trên vỏ máy do nhà sản xuất công bố.
 
 
 <a id="bang-bang-2-6"></a>
@@ -574,7 +575,7 @@ c) \- Khi lắp đặt, kiểm tra và nghiệm thu động cơ điện cho côn
 
 2) Hệ thống đun nước nóng
 
-a) \- Hiệu suất thiết bị đun nước nóng
+a) Hiệu suất thiết bị đun nước nóng
 
 &nbsp;&nbsp;\- Tất cả các thiết bị đun nước nóng, lò hơi cấp nước nóng sử dụng cho công trình phải có hiệu suất tối thiểu như trong Bảng 2.7;
 
@@ -616,11 +617,11 @@ a) \- Hiệu suất thiết bị đun nước nóng
 | Bơm nhiệt với nguồn nhiệt từ nước | ≥ 3,5 |
 | Máy điều hòa không khí có thu hồi nhiệt:<br>Khi chạy để cung cấp nước nóng<br>Khi chạy điều hòa không khí và cung cấp nước nóng | ≥ 3,0<br>≥ 5,5 |
 
-b) \- Trước khi lắp đặt bộ đun nước nóng, phải kiểm tra hiệu suất của thiết bị do nhà sản xuất cung cấp.
+b) Trước khi lắp đặt bộ đun nước nóng, phải kiểm tra hiệu suất của thiết bị do nhà sản xuất cung cấp.
 
-c) \- Cách nhiệt cho đường ống dẫn nước nóng phải được thiết kế, lắp đặt và nghiệm thu theo tiêu chuẩn thiết kế được áp dụng cho công trình.
+c) Cách nhiệt cho đường ống dẫn nước nóng phải được thiết kế, lắp đặt và nghiệm thu theo tiêu chuẩn thiết kế được áp dụng cho công trình.
 
-d) \- Kiểm soát hệ thống đun nước nóng
+d) Kiểm soát hệ thống đun nước nóng
 
 &nbsp;&nbsp;\- Hệ thống điều khiển nhiệt độ được lắp đặt để giới hạn nhiệt độ nước nóng tại thời điểm sử dụng không vượt quá 49 °C;
 
@@ -628,7 +629,7 @@ d) \- Kiểm soát hệ thống đun nước nóng
 
 &nbsp;&nbsp;\- Các bơm tuần hoàn dùng để duy trì nhiệt độ trong các bể chứa nước nóng được điều khiển vận hành phù hợp với chế độ làm việc của thiết bị cấp nước nóng.
 
-e) \- Đối với chung cư có thiết kế và lắp đặt hệ thống cấp nước nóng trung tâm, phải sử dụng năng lượng tái tạo (năng lượng mặt trời, gió, thu hồi nhiệt…) để bổ sung cho nguồn năng lượng cung cấp nước nóng.
+e) Đối với chung cư có thiết kế và lắp đặt hệ thống cấp nước nóng trung tâm, phải sử dụng năng lượng tái tạo (năng lượng mặt trời, gió, thu hồi nhiệt…) để bổ sung cho nguồn năng lượng cung cấp nước nóng.
 
 3. QUY ĐỊNH VỀ QUẢN LÝ
 
@@ -675,4 +676,4 @@ Toàn bộ 6 Phụ lục kỹ thuật chuyên đề đã được module hóa th
 ## 📊 HỆ THỐNG TRA CỨU BẢNG & SƠ ĐỒ KỸ THUẬT
 
 - **Tra cứu 9 Bảng Số Liệu:** Tra cứu chi tiết dạng CSV/JSON tại [Thư mục Bảng Số Liệu](tables/README.md).
-- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Sơ Đồ Khí Động](figures/figures_catalog.yaml).
+- **Tra cứu Sơ Đồ Hình Vẽ:** Tra cứu ảnh nét cao và đặc tả phân vùng tại [Danh Mục Hình Vẽ & Sơ Đồ Kỹ Thuật](figures/figures_catalog.yaml).

@@ -1,0 +1,181 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "qcvn_12_2014_bxd",
+  "total_annexes": 13,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_gioi_han_the_tich_trong_tam_voi",
+      "code": "PHỤ LỤC A",
+      "title": "Giới hạn thể tích trong tầm với",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_a_gioi_han_the_tich_trong_tam_voi.md",
+      "sha256": "58d77b559096cf052b0197f016cead6d2ff7dd9d536395867a18ad5c975b8116",
+      "clauses_count": 1,
+      "pdf_page_start": 44,
+      "pdf_page_end": 44,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_cap_bao_ve_cua_thiet_bi_dien",
+      "code": "PHỤ LỤC B",
+      "title": "Cấp bảo vệ của thiết bị điện",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_b_cap_bao_ve_cua_thiet_bi_dien.md",
+      "sha256": "f2f0573406ca2cdc5495d510e686113dcffb54e6c94f463753997cb5a532c4a5",
+      "clauses_count": 1,
+      "pdf_page_start": 45,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_chieu_sang_nhan_tao",
+      "code": "PHỤ LỤC C",
+      "title": "Chiếu sáng nhân tạo",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_c_chieu_sang_nhan_tao.md",
+      "sha256": "0965ca0197b2b3d2cdb7928e4e0cc2ce9f08ec132174d1d0047e5791d387cc66",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "muc-2-1-14-6",
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_nhung_bien_phap_can_thiet_de_han_che_choi_loa",
+      "code": "PHỤ LỤC D",
+      "title": "Những biện pháp cần thiết để hạn chế chói lóa phản xạ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_d_nhung_bien_phap_can_thiet_de_han_che_choi_loa.md",
+      "sha256": "1c15be52860abea76a42ce1080c85baa733e17a88423ff378788feb2a73c2104",
+      "clauses_count": 1,
+      "pdf_page_start": 56,
+      "pdf_page_end": 58,
+      "referenced_by_clauses": [
+        "muc-2-1-14-6",
+        "muc-2-8-5",
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_dd_cac_loai_so_do_noi_dat",
+      "code": "PHỤ LỤC Đ",
+      "title": "Các loại sơ đồ nối đất",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_dd_cac_loai_so_do_noi_dat.md",
+      "sha256": "bcc9d4453447b247696b20919f802778aacdc6cabe787036fde7464d8636e24c",
+      "clauses_count": 1,
+      "pdf_page_start": 59,
+      "pdf_page_end": 61,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve",
+      "code": "PHỤ LỤC E",
+      "title": "Hệ thống nối đất và dây dẫn bảo vệ",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
+      "sha256": "0ecea53c2ecc16f8177d0e90c801bbf1773a43fce0638944dbed27ee80e4658c",
+      "clauses_count": 1,
+      "pdf_page_start": 62,
+      "pdf_page_end": 63,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_vat_lieu_va_kich_thuoc_nho_nhat_cho_phep_cua",
+      "code": "PHỤ LỤC G",
+      "title": "Vật liệu và kích thước nhỏ nhất cho phép của các phần tử làm điện cực nối đất",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_g_vat_lieu_va_kich_thuoc_nho_nhat_cho_phep_cua.md",
+      "sha256": "82fe524df8159cbcfbb49d418ae4d7b8423634b52898026c7e00c13e699faac5",
+      "clauses_count": 1,
+      "pdf_page_start": 64,
+      "pdf_page_end": 64,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_cac_gia_tri_cua_he_so_k_doi_voi_day_dan",
+      "code": "PHỤ LỤC H",
+      "title": "Các giá trị của hệ số k đối với dây dẫn",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_h_cac_gia_tri_cua_he_so_k_doi_voi_day_dan.md",
+      "sha256": "e21eb9c6666fd13b40975b8ad449176555a32eadcdfcd3e0248b7ca3bd62cd40",
+      "clauses_count": 1,
+      "pdf_page_start": 65,
+      "pdf_page_end": 65,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_i_qua_dien_ap_tam_thoi_phia_ha_ap_khi_co_ngan_m",
+      "code": "PHỤ LỤC I",
+      "title": "Quá điện áp tạm thời phía hạ áp khi có ngắn mạch chạm đất phía cao áp của máy biến áp",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_qua_dien_ap_tam_thoi_phia_ha_ap_khi_co_ngan_m.md",
+      "sha256": "decb5947707a56b3fffa2d91fb225cf63f152e39b14e7782b819416f4cda9f8d",
+      "clauses_count": 1,
+      "pdf_page_start": 66,
+      "pdf_page_end": 67,
+      "referenced_by_clauses": [
+        "muc-2-7-1-1",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_k_yeu_cau_doi_voi_qua_dien_ap_tam_thoi",
+      "code": "PHỤ LỤC K",
+      "title": "Yêu cầu đối với quá điện áp tạm thời",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_k_yeu_cau_doi_voi_qua_dien_ap_tam_thoi.md",
+      "sha256": "c6c4e35a5f0065fad4f38dd60a3403a292b8933e876777c108ae9c6d71850102",
+      "clauses_count": 1,
+      "pdf_page_start": 68,
+      "pdf_page_end": 68,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_l_dien_ap_chiu_xung_yeu_cau_cua_thiet_bi",
+      "code": "PHỤ LỤC L",
+      "title": "Điện áp chịu xung yêu cầu của thiết bị",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_l_dien_ap_chiu_xung_yeu_cau_cua_thiet_bi.md",
+      "sha256": "fb62c2f2f9c7e7932e3da042c1f1368f2efb54d5aaf3c46b71ba033e27fef233",
+      "clauses_count": 1,
+      "pdf_page_start": 69,
+      "pdf_page_end": 69,
+      "referenced_by_clauses": [
+        "muc-2-7-2-1",
+        "phu-luc-l"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_m_vat_lieu_va_kich_thuoc_nho_nhat_cho_phep_cua",
+      "code": "PHỤ LỤC M",
+      "title": "Vật liệu và kích thước nhỏ nhất cho phép của các phần tử của LPS bên ngoài",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_m_vat_lieu_va_kich_thuoc_nho_nhat_cho_phep_cua.md",
+      "sha256": "1f854edc682f090d91a3336a877056213eda857fe65e26b78873000d02e0085f",
+      "clauses_count": 1,
+      "pdf_page_start": 70,
+      "pdf_page_end": 71,
+      "referenced_by_clauses": [
+        "muc-2-8-2-7",
+        "muc-2-8-4-3",
+        "phu-luc-m"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_n_phan_loai_cac_vung_theo_muc_do_nguy_hiem_ve_d",
+      "code": "PHỤ LỤC N",
+      "title": "Phân loại các vùng theo mức độ nguy hiểm về điện",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_n_phan_loai_cac_vung_theo_muc_do_nguy_hiem_ve_d.md",
+      "sha256": "90a377e42b1612a05f69777355edbc2b337d3d7cf67242b8a8ea0c608655b02e",
+      "clauses_count": 1,
+      "pdf_page_start": 72,
+      "pdf_page_end": 76,
+      "referenced_by_clauses": []
+    }
+  ]
+}

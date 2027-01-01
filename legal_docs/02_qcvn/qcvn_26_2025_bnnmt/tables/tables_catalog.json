@@ -28,8 +28,9 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-01",
-        "bang-bang-02"
+        "muc-p01-2-2",
+        "muc-p02-2",
+        "phu-luc-1-muc-2-2"
       ]
     },
     {
@@ -54,7 +55,9 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-02"
+        "muc-p01-2-2",
+        "muc-p02-3-1",
+        "phu-luc-1-muc-2-2"
       ]
     },
     {
@@ -74,14 +77,15 @@
       ],
       "csv_path": "tables/csv/bang_03.csv",
       "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "Ghi chú: Trong trường hợp độ rung phát sinh vào ban ngày đối với công trường xây dựng đang thi công, cho phép điều chỉnh ngưỡng giá trị tối đa cho phép đối với mức rung phát sinh cụ thể như sau:"
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-03",
-        "bang-bang-04",
-        "muc-2-3"
+        "muc-p01-2-3",
+        "phu-luc-1-muc-2-3"
       ]
     },
     {
@@ -100,13 +104,21 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 7,
+      "footnotes": [
+        "CHÚ THÍCH: i) <sup>(*)</sup> Tiếng ồn phát sinh từ loa không áp dụng đối với loa, còi xe chuyên dụng của cơ quan, đơn vị được sử dụng theo quy định pháp luật và từ loa của các chương trình biểu diễn nghệ thuật được cấp phép.",
+        "ii) <sup>()</sup> Ngoài việc áp dụng điều chỉnh ngưỡng theo quy định tại Bảng 4 thì được điều chỉnh +3dBA vào ban ngày đối với ngưỡng giá trị tối đa quy định đối với công trường xây dựng có các công việc sử dụng máy đóng cọc, máy nhổ cọc, máy đục lỗ, máy xúc.",
+        "iii) Ngoài việc áp dụng điều chỉnh ngưỡng theo quy định tại Bảng 4 thì phải điều chỉnh -5dBA trong giá trị tối đa cho phép của công trường thi công vào những ngày nghỉ theo quy định đối với các khu vực A và khu vực B.",
+        "iv) <sup>(*)</sup> “Cùng tòa nhà” là tòa nhà có mái, cột hoặc tường có cấu tạo liền khối của các công trình xây dựng theo quy định pháp luật. Giá trị tối đa cho phép đối với mức ồn từ các nguồn khác đối với “cùng tòa nhà” chỉ áp dụng cho các cơ sở sản xuất, kinh doanh, dịch vụ thực hiện hoạt động kinh doanh sau đây:",
+        "&nbsp;&nbsp;\\- Cơ sở kinh doanh phòng tập thể hình và fitness, võ đường, cơ sở kinh doanh vũ trường;",
+        "&nbsp;&nbsp;\\- Cơ sở giảng dạy âm nhạc;",
+        "&nbsp;&nbsp;\\- Kinh doanh quán bar, nhà hàng, siêu thị, karaoke."
+      ],
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-03",
-        "bang-bang-04"
+        "muc-p01-2-3",
+        "phu-luc-1-muc-2-3"
       ]
     },
     {
@@ -131,8 +143,8 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-05",
-        "muc-2-4"
+        "muc-p01-2-4",
+        "phu-luc-1-muc-2-4"
       ]
     },
     {
@@ -158,7 +170,8 @@
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
-        "bang-bang-06"
+        "muc-p01-2-5",
+        "phu-luc-1-muc-2-5"
       ]
     }
   ]

@@ -20,7 +20,7 @@ source_assets:
     sha256: ec8a1fa7e5a02a286c9908c5a0d4163bc0f9e9d578b9499266dc2da9a5dc2723
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5687_2024/tcvn_5687_2024.pdf
     status: verified
-    origin: born_digital_vector_pdf
+    origin: docx_vector_rendered
   docx:
     sha256: 4c88fc26a87dd4f58d009d9960be404f0f6491d0126c8594f09d0a50bc25a9cd
     vault_path: CCBA_Legal_Vault/03_tcvn/tcvn_5687_2024/tcvn_5687_2024.docx
@@ -28,6 +28,6 @@ source_assets:
 okf_spec: v2.5 Universal
 converter_version: 0.5.0
 schema_uri: https://schemas.ccba.vn/okf/v2.4/schema.json
-extracted_at: '2026-12-28T05:47:17.998335+00:00'
+extracted_at: '2027-01-01T04:17:06.551064+00:00'
 okf_version: '2.5'
-pdf_origin: born_digital_vector_pdf
+pdf_origin: docx_vector_rendered

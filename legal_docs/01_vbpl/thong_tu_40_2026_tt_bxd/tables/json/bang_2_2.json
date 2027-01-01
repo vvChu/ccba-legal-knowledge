@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_2_2",
   "table_number": "2.2",
+  "part_id": null,
   "title": "Bảng 2.2. ĐỊNH MỨC CHI PHÍ GIÁN TIẾP",
   "title_source": "caption",
   "archetype": "HIERARCHICAL_GRID",
-  "rows_count": 2,
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -14,7 +17,7 @@
     "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤100",
     "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — >100"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Nội dung": "Định mức tỷ lệ (%) chi phí gián tiếp",

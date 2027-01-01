@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_22",
+  "table_number": "22",
+  "part_id": null,
+  "title": "Bang 22",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1320,
   "columns_count": 22,
   "headers": [
@@ -26,7 +33,7 @@
     "> 96; ≤ 100",
     "Tổng"
   ],
-  "records": [
+  "rows": [
     {
       "Nhiệt độ, ºC": "Lai Châu",
       "> 20; ≤ 24": "",

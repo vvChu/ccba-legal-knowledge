@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_25",
+  "table_number": "25",
+  "part_id": null,
+  "title": "Bang 25",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 72,
   "columns_count": 16,
   "headers": [
@@ -20,7 +27,7 @@
     "17h",
     "18h"
   ],
-  "records": [
+  "rows": [
     {
       "Vĩ độ": "24°B",
       "Ngày": "Xuân phân (21/3)",

@@ -26,7 +26,6 @@ pdf_anchor:
   pdf_origin: born_digital_vector_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1.__ Ban hành kèm theo Thông tư này Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư.
 

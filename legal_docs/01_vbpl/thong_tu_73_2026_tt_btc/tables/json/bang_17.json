@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_17",
   "table_number": "17",
+  "part_id": null,
   "title": "Bảng 17 (Điều 4: Trách nhiệm thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 16,
+  "unit": null,
+  "rows_count": 15,
   "columns_count": 4,
   "headers": [
     "Số TT",
@@ -12,7 +15,7 @@
     "Đơn vị tính",
     "Số lượng"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "I",
       "Danh mục": "Hồ sơ đã nộp:",
@@ -92,10 +95,10 @@
       "Số lượng": ""
     },
     {
-      "Số TT": "Thời hạn hoàn chỉnh hồ sơ nộp trước ngày ... tháng ... năm ...",
-      "Danh mục": "Thời hạn hoàn chỉnh hồ sơ nộp trước ngày ... tháng ... năm ...",
-      "Đơn vị tính": "Thời hạn hoàn chỉnh hồ sơ nộp trước ngày ... tháng ... năm ...",
-      "Số lượng": "Thời hạn hoàn chỉnh hồ sơ nộp trước ngày ... tháng ... năm ..."
+      "Số TT": "**Thời hạn hoàn chỉnh hồ sơ nộp trước ngày ... tháng ... năm ...**",
+      "Danh mục": "",
+      "Đơn vị tính": "",
+      "Số lượng": ""
     },
     {
       "Số TT": "Trong quá trình thẩm tra quyết toán, trường hợp phát hiện thiếu hồ sơ hoặc cần bổ sung hồ sơ, cơ quan chủ trì thẩm tra quyết toán có văn bản yêu cầu chủ đầu tư bổ sung. Chủ đầu tư có trách nhiệm bổ sung hồ sơ theo yêu cầu. Thời gian thẩm tra quyết toán được tính từ khi nhận đầy đủ hồ sơ theo yêu cầu.",

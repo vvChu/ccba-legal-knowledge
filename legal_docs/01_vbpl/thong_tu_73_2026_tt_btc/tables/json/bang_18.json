@@ -1,15 +1,23 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_18",
   "table_number": "18",
+  "part_id": null,
   "title": "Bảng 18 (Điều 4: Trách nhiệm thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 1,
   "columns_count": 2,
   "headers": [
-    "...., ngày ....tháng.... năm.....\nBÊN NHẬN HỒ SƠ\n(Ký, ghi đầy đủ họ tên)",
-    "....., ngày ....tháng.... năm....\nBÊN GIAO HỒ SƠ\n(Ký, ghi đầy đủ họ tên)"
+    "Cột 1",
+    "Cột 2"
   ],
-  "records": [],
+  "rows": [
+    {
+      "Cột 1": "...., ngày ....tháng.... năm.....\nBÊN NHẬN HỒ SƠ\n(Ký, ghi đầy đủ họ tên)",
+      "Cột 2": "....., ngày ....tháng.... năm....\nBÊN GIAO HỒ SƠ\n(Ký, ghi đầy đủ họ tên)"
+    }
+  ],
   "footnotes": []
 }

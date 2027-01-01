@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_06_2021_nd_cp",
+  "total_annexes": 4,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung",
+      "code": "Phụ lục I",
+      "title": "PHÂN LOẠI CÔNG TRÌNH THEO CÔNG NĂNG SỬ DỤNG",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_i_phan_loai_cong_trinh_theo_cong_nang_su_dung.md",
+      "sha256": "1e22a8a193bc72aafce8f46c1fd1d7d387803a6374b0d013125828eb7e07c2dc",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-3-khoan-1",
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_iii_ke_hoach_tong_hop_ve_an_toan",
+      "code": "Phụ lục III",
+      "title": "KẾ HOẠCH TỔNG HỢP VỀ AN TOÀN",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_iii_ke_hoach_tong_hop_ve_an_toan.md",
+      "sha256": "896b876019918dc0b833c74c58fef40d71d32f2d0269012f529294ea7ce26bce",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-13-khoan-3",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_viii_danh_muc_cong_trinh_quy_mo_lon_ky_thuat",
+      "code": "Phụ lục VIII",
+      "title": "DANH MỤC CÔNG TRÌNH QUY MÔ LỚN, KỸ THUẬT PHỨC TẠP",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_viii_danh_muc_cong_trinh_quy_mo_lon_ky_thuat.md",
+      "sha256": "c570c3c73eadd0af1dc11f1e930a3c92e6a26256aeaebc64b0224ce5b6136a1a",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-24-khoan-1",
+        "phu-luc-viii"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_ix_danh_muc_ho_so_phuc_vu_quan_ly_van_hanh_va",
+      "code": "Phụ lục IX",
+      "title": "DANH MỤC HỒ SƠ PHỤC VỤ QUẢN LÝ, VẬN HÀNH VÀ BẢO TRÌ CÔNG TRÌNH",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_ix_danh_muc_ho_so_phuc_vu_quan_ly_van_hanh_va.md",
+      "sha256": "7fe0dfb7ccb2b5c9c482fcca797754f2d0896ea105961e29bf648e3b004026cf",
+      "clauses_count": 1,
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-27-khoan-3",
+        "phu-luc-ix"
+      ]
+    }
+  ]
+}

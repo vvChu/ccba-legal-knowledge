@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_6_1",
   "table_number": "6.1",
+  "part_id": null,
   "title": "Bảng 6.1: TỶ LỆ CHI PHÍ QUẢN LÝ",
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 2,
+  "unit": null,
+  "rows_count": 1,
   "columns_count": 4,
   "headers": [
     "Chi phí chuyên gia (tỷ đồng)",
@@ -12,7 +15,7 @@
     "1 ÷ < 5",
     "≥ 5"
   ],
-  "records": [
+  "rows": [
     {
       "Chi phí chuyên gia (tỷ đồng)": "Chi phí quản lý (tỷ lệ %)",
       "< 1": "55",

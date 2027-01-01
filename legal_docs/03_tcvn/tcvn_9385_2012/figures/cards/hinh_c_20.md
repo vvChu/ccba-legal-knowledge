@@ -3,7 +3,7 @@
 
 <p align="center">
 
-![Hình C.20](figures/images/hinh_c_20.png)
+![Hình C.20](../images/hinh_c_20.png)
 
 </p>
 

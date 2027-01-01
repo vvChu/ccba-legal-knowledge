@@ -1,5 +1,12 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
+  "table_number": "05",
+  "part_id": null,
+  "title": "Bang 05",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 433,
   "columns_count": 4,
   "headers": [
@@ -8,1738 +15,2604 @@
     "Địa danh",
     "Đỉnh gia tốc nền tham chiếu, agR"
   ],
-  "records": [
+  "rows": [
     {
-      "Địa danh": "(3)",
-      "Đỉnh gia tốc nền tham chiếu, agR": "(4)"
+      "Địa danh": "(1)",
+      "Đỉnh gia tốc nền tham chiếu, agR": "(2)",
+      "Địa danh_2": "(3)",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "(4)"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "1. Thành phố Hà Nội",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Đan Phượng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Ba Đình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Đan Phượng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Đông Anh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Quận Cầu Giấy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Đông Anh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Gia Lâm",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Quận Đống Đa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Gia Lâm",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Hoài Đức",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Hà Đông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Hoài Đức",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Mê Linh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Quận Hai Bà Trưng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Mê Linh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Mỹ Đức",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
+      "Địa danh": "Quận Hoàn Kiếm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Mỹ Đức",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Phúc Thọ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Hoàng Mai",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Phúc Thọ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Phú Xuyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Long Biên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Phú Xuyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Quốc Oai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Tây Hồ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Quốc Oai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Sóc Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
+      "Địa danh": "Quận Thanh Xuân",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Sóc Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Thạch Thất",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Bắc Từ Liêm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thạch Thất",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Thanh Oai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Nam Từ Liêm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thanh Oai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Thanh Trì",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Thị xã Sơn Tây",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thanh Trì",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Thường Tín",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Huyện Ba Vì",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thường Tín",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Ứng Hòa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Huyện Chương Mỹ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Ứng Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "2. Thành phố Hồ Chí Minh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Quận 11",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Thành phố Thủ Đức",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận 11",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Quận 12",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 1",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận 12",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Quận Bình Thạnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 3",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận Bình Thạnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Quận Bình Tân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 4",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận Bình Tân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Quận Gò Vấp",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 5",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận Gò Vấp",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Quận Phú Nhuận",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 6",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận Phú Nhuận",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Quận Tân Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 7",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận Tân Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Quận Tân Phú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 8",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Quận Tân Phú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Bình Chánh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Quận 10",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Bình Chánh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Hóc Môn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Huyện Cần Giờ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Hóc Môn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Nhà Bè",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Huyện Củ Chi",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Nhà Bè",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "3. Thành phố Hải Phòng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện An Lão",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
+      "Địa danh": "Quận Hồng Bàng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện An Lão",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
     },
     {
-      "Địa danh": "Huyện Bạch Long Vĩ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Quận Dương Kinh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Bạch Long Vĩ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Cát Hải",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Quận Đồ Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Cát Hải",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Kiến Thụy",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Hải An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Kiến Thụy",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Thủy Nguyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Quận Kiến An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Thủy Nguyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Tiên Lãng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
+      "Địa danh": "Quận Lê Chân",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Tiên Lãng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Vĩnh Bảo",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Quận Ngô Quyền",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Vĩnh Bảo",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện An Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "4. Thành phố Đà Nẵng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Quận Sơn Trà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Quận Cẩm Lệ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Quận Sơn Trà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
     },
     {
-      "Địa danh": "Quận Thanh Khê",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Quận Hải Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Quận Thanh Khê",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Hòa Vang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Quận Liên Chiểu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Hòa Vang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Hoàng Sa (quần đảo Hoàng Sa)",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Quận Ngũ Hành Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Hoàng Sa (quần đảo Hoàng Sa)",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "5. Thành phố Cần Thơ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Cờ Đỏ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Quận Bình Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Cờ Đỏ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Phong Điền",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Quận Cái Răng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Phong Điền",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Thới Lai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Quận Ninh Kiều",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Thới Lai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Vĩnh Thạnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Quận Ô Môn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Vĩnh Thạnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Quận Thốt Nốt",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "6. An Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện An Phú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Thành phố Long Xuyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện An Phú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Châu Phú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Thành phố Châu Đốc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Châu Phú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Châu Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Tri Tôn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tịnh Biên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Đất Đỏ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Long Điền",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Xuyên Mộc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Hồng Dân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Phước Long",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Lợi",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Sơn Động",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Yên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Việt Yên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Dũng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Thế",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Thị xã Tân Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
       "Địa danh": "Huyện Chợ Mới",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Na Rì",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Ngân Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Pác Nặm",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Thành phố Từ Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Thuận Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Du",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Phong",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Giồng Trôm",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Mỏ Cày Bắc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Mỏ Cày Nam",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Thạnh Phú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Bàu Bàng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Bắc Tân Uyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Dầu Tiếng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Giáo",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Phù Mỹ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Tuy Phước",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Vân Canh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Thạnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Bù Đăng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Bù Đốp",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Bù Gia Mập",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Hớn Quản",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Lộc Ninh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Hàm Thuận Nam",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Hàm Thuận Bắc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Quý",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tánh Linh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tuy Phong",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tri Tôn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
       "Địa danh": "Huyện Phú Tân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tịnh Biên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện U Minh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Huyện Thoại Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Trần Văn Thời",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "7. Bà Rịa - Vũng Tàu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Thới Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Thành phố Vũng Tàu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Đất Đỏ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Thành phố Bà Rịa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Long Điền",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện Châu Đức",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tân Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Phục Hòa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Côn Đảo",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Xuyên Mộc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Quảng Uyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "8. Bạc Liêu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Thạch An",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Thành phố Bạc Liêu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Hồng Dân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Thông Nông",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Đông Hải",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Phước Long",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Trà Lĩnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Giá Rai",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Vĩnh Lợi",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Trùng Khánh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Huyện Hòa Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "9. Bắc Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Thành phố Bắc Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Sơn Động",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Cư Kuin",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Hiệp Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Tân Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Cư M'gar",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Lạng Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Việt Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
     },
     {
-      "Địa danh": "Huyện Ea H'leo",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Lục Nam",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Yên Dũng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Krông Năng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Lục Ngạn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Yên Thế",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Krông Pắc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "10. Bắc Kạn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Lắk",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Thành phố Bắc Kạn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Chợ Mới",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện M'Đrắk",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Huyện Ba Bể",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Na Rì",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện Bạch Thông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Ngân Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện Chợ Đồn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Pác Nặm",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Đắk Song",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "11. Bắc Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Đắk Glong",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Thành phố Bắc Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Thành phố Từ Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
     },
     {
-      "Địa danh": "Huyện Krông Nô",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Huyện Gia Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Thuận Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Tuy Đức",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Huyện Lương Tài",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Tiên Du",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện Quế Võ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Yên Phong",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Mường Chà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g"
+      "Địa danh": "12. Bến Tre",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Mường Nhé",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,16×g"
+      "Địa danh": "Thành phố Bến Tre",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Giồng Trôm",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Nậm Pồ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,16×g"
+      "Địa danh": "Huyện Ba Tri",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Mỏ Cày Bắc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Tuần Giáo",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g"
-    },
-    {
-      "Địa danh": "Huyện Tủa Chùa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Tân Phú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Thống Nhất",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Trảng Bom",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Cửu",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Xuân Lộc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Thị xã Hồng Ngự",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Cao Lãnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tam Nông",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Hồng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tháp Mười",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Đắk Đoa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Krông Pa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Kông Chro",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện KBang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Ia Grai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Ia Pa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Mang Yang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Thiện",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Quang Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Quản Bạ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Vị Xuyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Xín Mần",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Minh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Kim Bảng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Lý Nhân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Liêm",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Hương Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Hương Khê",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Lộc Hà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Nghi Xuân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Thạch Hà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Vũ Quang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Kim Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Ninh Giang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Nam Sách",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Hà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Miện",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tứ Kỳ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Long Mỹ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Phụng Hiệp",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Vị Thủy",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Lạc Thủy",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Lương Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Mai Châu",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,16×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Lạc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Thủy",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Phù Cừ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Lữ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Giang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Lâm",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Mỹ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Khánh Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Khánh Vĩnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Trường Sa (quần đảo Trường Sa)",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Vạn Ninh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Giang Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Gò Quao",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Hòn Đất",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Kiên Hải",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Kiên Lương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Hiệp",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Thuận",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Kon Plông",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Ngọc Hồi",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Sa Thầy",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tu Mơ Rông",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Ia H’Drai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Sìn Hồ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,18×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Uyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Tam Đường",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Than Uyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Hữu Lũng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Lộc Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tràng Định",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Lãng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Quan",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Bát Xát",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Mường Khương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Si Ma Cai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Văn Bàn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Đơn Dương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Đức Trọng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Đạ Huoai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Đạ Tẻh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Lâm Hà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Lạc Dương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Mộc Hóa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Hưng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Thạnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Trụ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Thạnh Hóa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Thủ Thừa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Hưng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Nghĩa Hưng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Trực Ninh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Vụ Bản",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Xuân Trường",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Ý Yên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Nam Đàn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Nghĩa Đàn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Quế Phong",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Quỳ Hợp",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Quỳnh Lưu",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Quỳ Châu",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Kỳ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Chương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Tương Dương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Kim Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Nho Quan",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Khánh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Mô",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Ninh Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Thuận Bắc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Thuận Nam",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Tam Nông",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Ba",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Thanh Thủy",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Lập",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Sông Hinh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Hòa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Hòa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Tuy An",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Minh Hóa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Quảng Ninh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Quảng Trạch",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tuyên Hóa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Nam Giang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Nông Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Núi Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Ninh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Phước Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Quế Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Giang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Thăng Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Phước",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Nghĩa Hành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Hà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Tây",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Sơn Tịnh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tây Trà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Trà Bồng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Tư Nghĩa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Thành phố Móng Cái",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Thành phố Uông Bí",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Đông Triều",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Hải Hà",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Tiên Yên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Vân Đồn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Gio Linh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Hướng Hóa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Hải Lăng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Triệu Phong",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Linh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Long Phú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Mỹ Tú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Mỹ Xuyên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Thạnh Trị",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Trần Đề",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Quỳnh Nhai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Sông Mã",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Sốp Cộp",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Thuận Châu",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,22×g"
-    },
-    {
-      "Địa danh": "Huyện Vân Hồ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Châu",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Hòa Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Biên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Châu",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Trảng Bàng",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Quỳnh Phụ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Thái Thụy",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Tiền Hải",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Vũ Thư",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Đồng Hỷ",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Lương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Võ Nhai",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Hậu Lộc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g"
-    },
-    {
-      "Địa danh": "Huyện Hoằng Hóa",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g"
-    },
-    {
-      "Địa danh": "Huyện Lang Chánh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Mường Lát",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
-    },
-    {
-      "Địa danh": "Huyện Nga Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,16×g"
-    },
-    {
-      "Địa danh": "Huyện Ngọc Lặc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Như Thanh",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Như Xuân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g"
-    },
-    {
-      "Địa danh": "Huyện Triệu Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Thường Xuân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Thọ Xuân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
-    },
-    {
-      "Địa danh": "Huyện Vĩnh Lộc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,22×g"
-    },
-    {
-      "Địa danh": "Huyện Yên Định",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,18×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Phong Điền",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Lộc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Phú Vang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
-    },
-    {
-      "Địa danh": "Huyện Quảng Điền",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "Huyện Chợ Gạo",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Gò Công Tây",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Gò Công Đông",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Phước",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
-    },
-    {
-      "Địa danh": "Huyện Tân Phú Đông",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
-    },
-    {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện Bình Đại",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Mỏ Cày Nam",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
       "Địa danh": "Huyện Châu Thành",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thạnh Phú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Duyên Hải",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Chợ Lách",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Trà Cú",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "13. Bình Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Tiểu Cần",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Thành phố Thủ Dầu Một",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Bàu Bàng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Thị xã Bến Cát",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Bắc Tân Uyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Thị xã Dĩ An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Dầu Tiếng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Na Hang",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Thị xã Tân Uyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Phú Giáo",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
     },
     {
-      "Địa danh": "Huyện Sơn Dương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g"
+      "Địa danh": "Thị xã Thuận An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Yên Sơn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "14. Bình Định",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Thành phố Quy Nhơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Phù Mỹ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Thị xã An Nhơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Tây Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Tam Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện An Lão",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Tuy Phước",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Trà Ôn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Hoài Ân",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Vân Canh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Vũng Liêm",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g"
+      "Địa danh": "Huyện Hoài Nhơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Vĩnh Thạnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
     },
     {
-      "Địa danh": "Huyện Bình Tân",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g"
+      "Địa danh": "Huyện Phù Cát",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "15. Bình Phước",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Tam Dương",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Thành phố Đồng Xoài",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Bù Đăng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Tam Đảo",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Thị xã Bình Long",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Bù Đốp",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Vĩnh Tường",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
+      "Địa danh": "Thị xã Phước Long",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Bù Gia Mập",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Yên Lạc",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g"
+      "Địa danh": "Huyện Chơn Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Hớn Quản",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện Đồng Phú",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Lộc Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "16. Bình Thuận",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     },
     {
-      "Địa danh": "Huyện Trấn Yên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
+      "Địa danh": "Thành phố Phan Thiết",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Hàm Thuận Nam",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Văn Chấn",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g"
+      "Địa danh": "Thị xã La Gi",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Hàm Thuận Bắc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "Huyện Văn Yên",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
+      "Địa danh": "Huyện Bắc Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Phú Quý",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
     },
     {
-      "Địa danh": "Huyện Yên Bình",
-      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g"
+      "Địa danh": "Huyện Đức Linh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tánh Linh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
     },
     {
-      "Địa danh": "",
-      "Đỉnh gia tốc nền tham chiếu, agR": ""
+      "Địa danh": "Huyện Hàm Tân",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tuy Phong",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "17. Cà Mau",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Cà Mau",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Phú Tân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cái Nước",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện U Minh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Đầm Dơi",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Trần Văn Thời",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Năm Căn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thới Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Ngọc Hiển",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "18. Cao Bằng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Cao Bằng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Phục Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Lạc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Quảng Uyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Lâm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Thạch An",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Hạ Lang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thông Nông",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Hà Quảng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Trà Lĩnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Hòa An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Trùng Khánh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Nguyên Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "19. Đăk Lăk",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Buôn Ma Thuột",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Cư Kuin",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã Buôn Hồ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Cư M'gar",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Buôn Đôn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Ea H'leo",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Ea Kar",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Krông Năng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Ea Súp",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Krông Pắc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Krông A Na",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Lắk",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Krông Bông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện M'Đrắk",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Krông Búk",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "20. Đăk Nông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Gia Nghĩa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Đắk Song",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cư Jút",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Đắk Glong",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Mil",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Krông Nô",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk R'Lấp",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tuy Đức",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "21. Điện Biên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Điện Biên Phủ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,18×g",
+      "Địa danh_2": "Huyện Mường Chà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Thị xã Mường Lay",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g",
+      "Địa danh_2": "Huyện Mường Nhé",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,16×g"
+    },
+    {
+      "Địa danh": "Huyện Điện Biên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Nậm Pồ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,16×g"
+    },
+    {
+      "Địa danh": "Huyện Điện Biên Đông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Tuần Giáo",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Huyện Mường Ảng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Tủa Chùa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,20×g"
+    },
+    {
+      "Địa danh": "22. Đồng Nai",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Biên Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tân Phú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thị xã Long Khánh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thống Nhất",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Mỹ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Trảng Bom",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Định Quán",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Vĩnh Cửu",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Long Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Xuân Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Nhơn Trạch",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "23. Đồng Tháp",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Cao Lãnh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Thị xã Hồng Ngự",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thành phố Sa Đéc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Cao Lãnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tam Nông",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Hồng Ngự",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tân Hồng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Lai Vung",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Thanh Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Lấp Vò",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tháp Mười",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "24. Gia Lai",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Pleiku",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Đắk Đoa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã An Khê",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Krông Pa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Thị xã Ayun Pa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Kông Chro",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Sê",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện KBang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Pưh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Ia Grai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Prông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Ia Pa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Chư Păh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Mang Yang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Pơ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Phú Thiện",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Cơ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "25. Hà Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hà Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Quang Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Mê",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Quản Bạ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Quang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Vị Xuyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Đồng Văn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Xín Mần",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Hoàng Su Phì",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Yên Minh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Mèo Vạc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "26. Hà Nam",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Phủ Lý",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Kim Bảng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Thị xã Duy Tiên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Lý Nhân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Lục",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Thanh Liêm",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "27. Hà Tĩnh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hà Tĩnh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Hương Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Thị xã Hồng Lĩnh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Hương Khê",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Thị xã Kỳ Anh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Lộc Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Can Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Nghi Xuân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Xuyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thạch Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Thọ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Vũ Quang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "28. Hải Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hải Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Kim Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Thành phố Chí Linh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Ninh Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Kinh Môn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Nam Sách",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Thanh Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Giàng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Thanh Miện",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Gia Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Tứ Kỳ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "29. Hậu Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vị Thanh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Long Mỹ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thị xã Ngã Bảy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Phụng Hiệp",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Vị Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành A",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "30. Hòa Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hòa Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Lạc Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Cao Phong",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Lương Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Đà Bắc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Mai Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,16×g"
+    },
+    {
+      "Địa danh": "Huyện Kim Bôi",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Tân Lạc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Lạc Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,16×g",
+      "Địa danh_2": "Huyện Yên Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "31. Hưng Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hưng Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Phù Cừ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Ân Thi",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Tiên Lữ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Kim Động",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Văn Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Khoái Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Văn Lâm",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Mỹ Hào",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Yên Mỹ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "32. Khánh Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Nha Trang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Khánh Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thành phố Cam Ranh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Khánh Vĩnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã Ninh Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Trường Sa (quần đảo Trường Sa)",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cam Lâm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Vạn Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Diên Khánh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "33. Kiên Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Rạch Giá",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Giang Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thành phố Phú Quốc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Gò Quao",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thị xã Hà Tiên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Hòn Đất",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện An Biên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Kiên Hải",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện An Minh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Kiên Lương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tân Hiệp",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Giồng Riềng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Vĩnh Thuận",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "34. Kon Tum",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Kon Tum",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Kon Plông",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Ngọc Hồi",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Tô",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Sa Thầy",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Đắk Glei",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Tu Mơ Rông",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Kon Rẫy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Ia H’Drai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "35. Lai Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Lai Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Sìn Hồ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Huyện Mường Tè",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Tân Uyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Nậm Nhùn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,16×g",
+      "Địa danh_2": "Huyện Tam Đường",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Phong Thổ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Than Uyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "36. Lạng Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Lạng Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Hữu Lũng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Gia",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Lộc Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tràng Định",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Cao Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Văn Lãng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Chi Lăng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Văn Quan",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Đình Lập",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "37. Lào Cai",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Lào Cai",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Bát Xát",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Sa Pa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Mường Khương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Si Ma Cai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Văn Bàn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Thắng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "38. Lâm Đồng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Đà Lạt",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Đơn Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thành phố Bảo Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Đức Trọng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bảo Lâm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Đạ Huoai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cát Tiên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Đạ Tẻh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Di Linh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Lâm Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Đam Rông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Lạc Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "39. Long An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tân An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Mộc Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thị xã Kiến Tường",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tân Hưng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Bến Lức",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tân Thạnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cần Đước",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tân Trụ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Cần Giuộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Thạnh Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thủ Thừa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Vĩnh Hưng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Huệ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "40. Nam Định",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Nam Định",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Nghĩa Hưng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Giao Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Trực Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Hải Hậu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Vụ Bản",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Mỹ Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Xuân Trường",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Nam Trực",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Ý Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "41. Nghệ An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vinh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Nam Đàn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Cửa Lò",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Nghĩa Đàn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Thị xã Hoàng Mai",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Quế Phong",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Thị xã Thái Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Quỳ Hợp",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Anh Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Quỳnh Lưu",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Con Cuông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Quỳ Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Diễn Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Tân Kỳ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Đô Lương",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thanh Chương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Hưng Nguyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Tương Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Kỳ Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Yên Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Nghi Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "42. Ninh Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Ninh Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Kim Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Tam Điệp",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Nho Quan",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Gia Viễn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Yên Khánh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Hoa Lư",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Yên Mô",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "43. Ninh Thuận",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Phan Rang-Tháp Chàm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Ninh Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Bác Ái",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thuận Bắc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Ninh Hải",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thuận Nam",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Ninh Phước",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "44. Phú Thọ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Việt Trì",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Tam Nông",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Phú Thọ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Tân Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Khê",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thanh Ba",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Đoan Hùng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thanh Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Hạ Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Thanh Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Lâm Thao",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Yên Lập",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Phù Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "45. Phú Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tuy Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Sông Hinh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Thị xã Sông Cầu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Sơn Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Tây Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Đồng Xuân",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Tuy An",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Phú Hòa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "46. Quảng Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Đồng Hới",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Minh Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Ba Đồn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Quảng Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bố Trạch",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Quảng Trạch",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Lệ Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tuyên Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "47. Quảng Nam",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tam Kỳ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Nam Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thành phố Hội An",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Nông Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Điện Bàn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Núi Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Trà My",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Phú Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Duy Xuyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Phước Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Đại Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Quế Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tây Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hiệp Đức",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Thăng Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Nam Trà My",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Tiên Phước",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "48. Quảng Ngãi",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Quảng Ngãi",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Nghĩa Hành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Ba Tơ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Sơn Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Sơn Tây",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Đức Phổ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Sơn Tịnh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Lý Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Tây Trà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Minh Long",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Trà Bồng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Mộ Đức",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Tư Nghĩa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "49. Quảng Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Hạ Long",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Thành phố Móng Cái",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thành phố Cẩm Phả",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Thành phố Uông Bí",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Quảng Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Đông Triều",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Ba Chẽ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Hải Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Liêu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tiên Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Cô Tô",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Vân Đồn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đầm Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "50. Quảng Trị",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Đông Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Gio Linh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã Quảng Trị",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Hướng Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Cam Lộ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Hải Lăng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Cồn Cỏ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Triệu Phong",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Đa Krông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Vĩnh Linh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "51. Sóc Trăng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Sóc Trăng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Long Phú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã Vĩnh Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Mỹ Tú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thị xã Ngã Năm",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Mỹ Xuyên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Thạnh Trị",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cù Lao Dung",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Trần Đề",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Kế Sách",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "52. Sơn La",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Sơn La",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,18×g",
+      "Địa danh_2": "Huyện Quỳnh Nhai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Bắc Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Sông Mã",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Mai Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,18×g",
+      "Địa danh_2": "Huyện Sốp Cộp",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Mộc Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,22×g",
+      "Địa danh_2": "Huyện Thuận Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Mường La",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Vân Hồ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Huyện Phù Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Yên Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,20×g"
+    },
+    {
+      "Địa danh": "53. Tây Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tây Ninh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Hòa Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Bến Cầu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Tân Biên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tân Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Dương Minh Châu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Trảng Bàng",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Gò Dầu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "54. Thái Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Thái Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Quỳnh Phụ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Hưng",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Thái Thụy",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hưng Hà",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Tiền Hải",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Kiến Xương",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Vũ Thư",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "55. Thái Nguyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Thái Nguyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Đồng Hỷ",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Thành phố Phổ Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Phú Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Sông Công",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Phú Lương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Đại Từ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Võ Nhai",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Định Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "56. Thanh Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Thanh Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Hậu Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Thành phố Sầm Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Hoằng Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,20×g"
+    },
+    {
+      "Địa danh": "Thị xã Bỉm Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,18×g",
+      "Địa danh_2": "Huyện Lang Chánh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Thị xã Nghi Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Mường Lát",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Bá Thước",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,18×g",
+      "Địa danh_2": "Huyện Nga Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,16×g"
+    },
+    {
+      "Địa danh": "Huyện Cẩm Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g",
+      "Địa danh_2": "Huyện Ngọc Lặc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Đông Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Như Thanh",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Hà Trung",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,22×g",
+      "Địa danh_2": "Huyện Như Xuân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,10×g"
+    },
+    {
+      "Địa danh": "Huyện Nông Cống",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Triệu Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Quan Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Thường Xuân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Quan Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Thọ Xuân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Quảng Xương",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "Huyện Vĩnh Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,22×g"
+    },
+    {
+      "Địa danh": "Huyện Thạch Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,20×g",
+      "Địa danh_2": "Huyện Yên Định",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,18×g"
+    },
+    {
+      "Địa danh": "Huyện Thiệu Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "57. Thừa Thiên - Huế",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Huế",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Phong Điền",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Thị xã Hương Thủy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Phú Lộc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã Hương Trà",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Phú Vang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện A Lưới",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Quảng Điền",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Nam Đông",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "58. Tiền Giang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Mỹ Tho",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Chợ Gạo",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thị xã Cai Lậy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Gò Công Tây",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã Gò Công",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Gò Công Đông",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Cái Bè",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tân Phước",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Cai Lậy",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tân Phú Đông",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "59. Trà Vinh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Trà Vinh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Châu Thành",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Thị xã Duyên Hải",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Duyên Hải",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Càng Long",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Trà Cú",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Cầu Kè",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Tiểu Cần",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Cầu Ngang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "60. Tuyên Quang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Tuyên Quang",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Na Hang",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Chiêm Hóa",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Sơn Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,06×g"
+    },
+    {
+      "Địa danh": "Huyện Hàm Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,06×g",
+      "Địa danh_2": "Huyện Yên Sơn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Lâm Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "61. Vĩnh Long",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vĩnh Long",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Tam Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Thị xã Bình Minh",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,04×g",
+      "Địa danh_2": "Huyện Trà Ôn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "Huyện Long Hồ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Vũng Liêm",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,02×g"
+    },
+    {
+      "Địa danh": "Huyện Mang Thít",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,02×g",
+      "Địa danh_2": "Huyện Bình Tân",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,04×g"
+    },
+    {
+      "Địa danh": "62. Vĩnh Phúc",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Vĩnh Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Tam Dương",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Thành phố Phúc Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Tam Đảo",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Bình Xuyên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Vĩnh Tường",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Lập Thạch",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Yên Lạc",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,12×g"
+    },
+    {
+      "Địa danh": "Huyện Sông Lô",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,12×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "63. Yên Bái",
+      "Đỉnh gia tốc nền tham chiếu, agR": "",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
+    },
+    {
+      "Địa danh": "Thành phố Yên Bái",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,14×g",
+      "Địa danh_2": "Huyện Trấn Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Thị xã Nghĩa Lộ",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Văn Chấn",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,08×g"
+    },
+    {
+      "Địa danh": "Huyện Lục Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,10×g",
+      "Địa danh_2": "Huyện Văn Yên",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Mù Cang Chải",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "Huyện Yên Bình",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": "0,14×g"
+    },
+    {
+      "Địa danh": "Huyện Trạm Tấu",
+      "Đỉnh gia tốc nền tham chiếu, agR": "0,08×g",
+      "Địa danh_2": "",
+      "Đỉnh gia tốc nền tham chiếu, agR_2": ""
     }
   ],
   "footnotes": []

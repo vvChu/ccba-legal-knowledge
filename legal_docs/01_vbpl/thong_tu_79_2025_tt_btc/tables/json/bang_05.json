@@ -1,17 +1,20 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_05",
   "table_number": "05",
+  "part_id": null,
   "title": "Bảng số 5 (Phần kinh phí không dùng để mua sắm;)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 7,
+  "unit": null,
+  "rows_count": 6,
   "columns_count": 3,
   "headers": [
     "STT",
     "Nội dung",
     "Giá trị"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Nội dung": "Tổng giá trị phần công việc đã thực hiện",

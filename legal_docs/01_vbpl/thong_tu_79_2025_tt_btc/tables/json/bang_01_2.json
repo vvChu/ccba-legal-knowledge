@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01_2",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng số 1 (Phần kinh phí không dùng để mua sắm;)",
   "title_source": "section_context",
   "archetype": "FOOTNOTE_RICH",
-  "rows_count": 5,
+  "unit": null,
+  "rows_count": 4,
   "columns_count": 5,
   "headers": [
     "STT",
@@ -13,7 +16,7 @@
     "Giá trị(4)",
     "Văn bản phê duyệt(5)"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Nội dung công việc hoặc tên gói thầu(2)": "",
@@ -44,6 +47,11 @@
     }
   ],
   "footnotes": [
-    "Ghi chú:"
+    "(1) Phần công việc đã thực hiện bao gồm nội dung công việc liên quan đến chuẩn bị dự án, các gói thầu, công việc khác đã được thực hiện (gồm cả gói thầu đã được phê duyệt kế hoạch lựa chọn nhà thầu nhưng chưa lựa chọn được nhà thầu, gói thầu đã lựa chọn nhà thầu nhưng chưa ký hợp đồng, gói thầu đã ký kết và đang thực hiện hợp đồng, gói thầu, nội dung mua sắm có giá không quá 50 triệu đã thực hiện) với giá trị tương ứng và văn bản phê duyệt là căn cứ pháp lý để thực hiện.",
+    "(2) Ghi tóm tắt nội dung công việc hoặc tên các gói thầu đã thực hiện.",
+    "(3) Ghi cụ thể tên đơn vị thực hiện.",
+    "(4) Ghi giá trị của phần công việc, ghi cụ thể đồng tiền (ghi theo giá trị thanh lý, nghiệm thu hoặc giá hợp đồng… tùy theo giá trị nào gần nhất với thời điểm trình).",
+    "(5) Ghi tên văn bản phê duyệt (Quyết định phê duyệt kế hoạch lựa chọn nhà thầu, Quyết định phê duyệt kết quả lựa chọn nhà thầu, Quyết định giao việc,…).",
+    "(6) Đối với dự toán mua sắm, không cần điền nội dung tại Bảng số 1. IV. Phần công việc không áp dụng được một trong các hình thức lựa chọn nhà thầu(1)"
   ]
 }

@@ -21,12 +21,14 @@
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Diện tích khu đất xây dựng quy định ở trên, không tính cho các công trình nhà ở và phúc lợi công cộng phục vụ cho đời sống cán bộ công nhân viên. Các công trình này được xây dựng ngoài khu đất xây dựng bệnh viện.",
+        "CHÚ THÍCH 2: Trường hợp diện tích đất xây dựng các bệnh viện trong đô thị không đảm bảo được quy định nêu trên, khuyến khích thiết kế bệnh viện hợp khối, cao tầng nhưng phải tuân thủ và đảm bảo dây chuyền hoạt động của bệnh viện."
+      ],
       "pdf_page_start": 5,
-      "pdf_page_end": 6,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
-        "bang-bang-01",
         "muc-5-1-4"
       ]
     },
@@ -47,12 +49,14 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Chiều rộng nhỏ nhất của dải đất trồng cây bảo vệ, cách ly qui định như sau: &nbsp;&nbsp;\\- Dải cây bảo vệ quanh khu đất: 5 m;",
+        "CHÚ THÍCH 2: Ngoài việc đảm bảo khoảng cách ly vệ sinh, an toàn như quy định ở trên còn cần phải bảo đảm khoảng cách phòng cháy, chữa cháy quy định trong tiêu chuẩn TCVN 2622."
+      ],
       "pdf_page_start": 6,
-      "pdf_page_end": 7,
+      "pdf_page_end": 6,
       "referenced_by_clauses": [
-        "bang-bang-02",
         "muc-5-2-6"
       ]
     },
@@ -79,8 +83,8 @@
       "pdf_page_start": 7,
       "pdf_page_end": 8,
       "referenced_by_clauses": [
-        "bang-bang-03",
-        "muc-6-2-2"
+        "muc-6-2-2",
+        "muc-6-2-5"
       ]
     },
     {
@@ -104,7 +108,6 @@
       "pdf_page_start": 8,
       "pdf_page_end": 10,
       "referenced_by_clauses": [
-        "bang-bang-04",
         "muc-6-2-7"
       ]
     },
@@ -128,9 +131,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 10,
-      "pdf_page_end": 11,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-05",
         "muc-6-3-1-3"
       ]
     },
@@ -150,12 +152,13 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Diện tích nêu trên không bao gồm diện tích khu vệ sinh (tắm, xí, tiểu, phòng đệm, chỗ giặt rửa)."
+      ],
       "pdf_page_start": 11,
-      "pdf_page_end": 11,
+      "pdf_page_end": 13,
       "referenced_by_clauses": [
-        "bang-bang-06",
         "muc-6-3-1-5",
         "muc-6-3-3-4"
       ]
@@ -180,9 +183,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 11,
-      "pdf_page_end": 11,
+      "pdf_page_end": 12,
       "referenced_by_clauses": [
-        "bang-bang-07",
         "muc-6-3-1-7"
       ]
     },
@@ -207,9 +209,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 11,
-      "pdf_page_end": 13,
+      "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "bang-bang-08",
         "muc-6-3-1-8",
         "muc-6-3-2-5",
         "muc-6-3-5-2"
@@ -237,7 +238,6 @@
       "pdf_page_start": 13,
       "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "bang-bang-09",
         "muc-6-3-6-2"
       ]
     },
@@ -263,8 +263,8 @@
       "pdf_page_start": 14,
       "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "bang-bang-10",
-        "muc-6-3-6-5"
+        "muc-6-3-6-5",
+        "muc-6-3-6-7"
       ]
     },
     {
@@ -284,12 +284,13 @@
       ],
       "csv_path": "tables/csv/bang_11.csv",
       "json_path": "tables/json/bang_11.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Nên bố trí chỗ phơi tã lót cho đơn nguyên nhi với diện tích không nhỏ hơn 30$m^{2}$."
+      ],
       "pdf_page_start": 14,
-      "pdf_page_end": 15,
+      "pdf_page_end": 14,
       "referenced_by_clauses": [
-        "bang-bang-11",
         "muc-6-3-7-2"
       ]
     },
@@ -310,12 +311,14 @@
       ],
       "csv_path": "tables/csv/bang_12.csv",
       "json_path": "tables/json/bang_12.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Số giường trẻ sơ sinh tính bằng số giường sản phụ. Phòng sơ sinh thiếu tháng và sơ sinh cách ly phải ngăn riêng thành ô, mỗi ô không quá 06 giường.",
+        "CHÚ THÍCH 2: Phòng điều trị trẻ sơ sinh phải có cửa hoặc tường ngăn bằng kính để quan sát và theo dõi."
+      ],
       "pdf_page_start": 15,
       "pdf_page_end": 15,
       "referenced_by_clauses": [
-        "bang-bang-12",
         "muc-6-3-7-3"
       ]
     },
@@ -338,9 +341,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 15,
-      "pdf_page_end": 15,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-13",
         "muc-6-3-8-1"
       ]
     },
@@ -360,12 +362,13 @@
       ],
       "csv_path": "tables/csv/bang_14.csv",
       "json_path": "tables/json/bang_14.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trường hợp cần có phòng đo thính lực, diện tích yêu cầu phải được ghi trong báo cáo đầu tư xây dựng và được thỏa thuận của Bộ Y tế."
+      ],
       "pdf_page_start": 15,
       "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-14",
         "muc-6-3-9-1"
       ]
     },
@@ -390,7 +393,6 @@
       "pdf_page_start": 16,
       "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-15",
         "muc-6-3-10-1"
       ]
     },
@@ -416,8 +418,8 @@
       "pdf_page_start": 16,
       "pdf_page_end": 16,
       "referenced_by_clauses": [
-        "bang-bang-16",
-        "muc-6-3-11-2"
+        "muc-6-3-11-2",
+        "muc-6-3-11-3"
       ]
     },
     {
@@ -436,12 +438,14 @@
       ],
       "csv_path": "tables/csv/bang_17.csv",
       "json_path": "tables/json/bang_17.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH: &nbsp;&nbsp;\\- $^{a)}$ Phòng tạm lưu cấp cứu không ít hơn 20 giường",
+        "&nbsp;&nbsp;\\- $^{b)}$ Chỉ tiêu diện tích: không nhỏ hơn 1,0 $m^{2}$/nhân viên. Bố trí khu vệ sinh nam, nữ riêng biệt"
+      ],
       "pdf_page_start": 16,
-      "pdf_page_end": 18,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
-        "bang-bang-17",
         "muc-6-3-12-5"
       ]
     },
@@ -462,12 +466,13 @@
       ],
       "csv_path": "tables/csv/bang_18.csv",
       "json_path": "tables/json/bang_18.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Các phòng điều trị tích cực được ngăn bằng vách kính để theo dõi bệnh nhân."
+      ],
       "pdf_page_start": 18,
       "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-18",
         "muc-6-3-13-8"
       ]
     },
@@ -490,9 +495,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 18,
-      "pdf_page_end": 19,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
-        "bang-bang-19",
         "muc-6-3-14"
       ]
     },
@@ -517,7 +521,6 @@
       "pdf_page_start": 19,
       "pdf_page_end": 19,
       "referenced_by_clauses": [
-        "bang-bang-20",
         "muc-6-3-15-1"
       ]
     },
@@ -541,9 +544,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 19,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
-        "bang-bang-21",
         "muc-6-3-15-2"
       ]
     },
@@ -563,12 +565,13 @@
       ],
       "csv_path": "tables/csv/bang_22.csv",
       "json_path": "tables/json/bang_22.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: <sup>(*)</sup> Chỉ tiêu diện tích: không nhỏ hơn 9 $m^{2}$/giường, có thể kết hợp với hành lang sạch."
+      ],
       "pdf_page_start": 21,
       "pdf_page_end": 23,
       "referenced_by_clauses": [
-        "bang-bang-22",
         "muc-6-4-1-4"
       ]
     },
@@ -588,12 +591,13 @@
       ],
       "csv_path": "tables/csv/bang_23.csv",
       "json_path": "tables/json/bang_23.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Nếu nhà sản xuất cung cấp bản thiết kế phòng đặt máy thì kích thước phòng không được nhỏ hơn kích thước quy định của nhà sản xuất."
+      ],
       "pdf_page_start": 23,
-      "pdf_page_end": 24,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
-        "bang-bang-23",
         "muc-6-4-2-8"
       ]
     },
@@ -617,9 +621,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 24,
-      "pdf_page_end": 25,
+      "pdf_page_end": 26,
       "referenced_by_clauses": [
-        "bang-bang-24",
         "muc-6-4-2-13"
       ]
     },
@@ -645,7 +648,6 @@
       "pdf_page_start": 25,
       "pdf_page_end": 26,
       "referenced_by_clauses": [
-        "bang-bang-25",
         "muc-6-4-3-6"
       ]
     },
@@ -669,9 +671,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 26,
-      "pdf_page_end": 27,
+      "pdf_page_end": 26,
       "referenced_by_clauses": [
-        "bang-bang-26",
         "muc-6-4-4-4"
       ]
     },
@@ -696,7 +697,6 @@
       "pdf_page_start": 27,
       "pdf_page_end": 28,
       "referenced_by_clauses": [
-        "bang-bang-27",
         "muc-6-4-5-3"
       ]
     },
@@ -721,7 +721,6 @@
       "pdf_page_start": 28,
       "pdf_page_end": 28,
       "referenced_by_clauses": [
-        "bang-bang-28",
         "muc-6-4-7-4"
       ]
     },
@@ -746,7 +745,6 @@
       "pdf_page_start": 28,
       "pdf_page_end": 29,
       "referenced_by_clauses": [
-        "bang-bang-29",
         "muc-6-4-8-3"
       ]
     },
@@ -771,7 +769,6 @@
       "pdf_page_start": 29,
       "pdf_page_end": 30,
       "referenced_by_clauses": [
-        "bang-bang-30",
         "muc-6-4-9"
       ]
     },
@@ -794,9 +791,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 30,
-      "pdf_page_end": 31,
+      "pdf_page_end": 30,
       "referenced_by_clauses": [
-        "bang-bang-31",
         "muc-6-4-10-2"
       ]
     },
@@ -816,12 +812,13 @@
       ],
       "csv_path": "tables/csv/bang_32.csv",
       "json_path": "tables/json/bang_32.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Trong điều kiện cho phép, nếu sử dụng máy giặt, máy vắt, hấp liên hoàn thì khi thiết kế cần dựa vào catalog của nhà sản xuất để tính diện tích không gian của phòng giặt-vắt-sấy hấp."
+      ],
       "pdf_page_start": 31,
-      "pdf_page_end": 31,
+      "pdf_page_end": 32,
       "referenced_by_clauses": [
-        "bang-bang-32",
         "muc-6-4-11-4"
       ]
     },
@@ -841,12 +838,14 @@
       ],
       "csv_path": "tables/csv/bang_33.csv",
       "json_path": "tables/json/bang_33.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Tiêu chuẩn, định mức sử dụng diện tích làm việc của các chức danh trong Bệnh viện đa khoa theo hạng bệnh viện phải tuân thủ các quy định hiện hành [7], [8].",
+        "CHÚ THÍCH 2: Nếu giám đốc bệnh viện và phó giám đốc bệnh viện kiêm công tác điều trị thì diện tích phòng làm việc được tăng thêm từ 4 đến 6 $m^{2}$."
+      ],
       "pdf_page_start": 31,
       "pdf_page_end": 32,
       "referenced_by_clauses": [
-        "bang-bang-33",
         "muc-6-5-2"
       ]
     },
@@ -866,12 +865,15 @@
       ],
       "csv_path": "tables/csv/bang_34.csv",
       "json_path": "tables/json/bang_34.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 3,
+      "footnotes": [
+        "CHÚ THÍCH 1: Trung tâm thông tin - điện tử chỉ bố trí ở những bệnh viện lớn hoặc bệnh viện có nhu cầu nghiên cứu, đào tạo.",
+        "CHÚ THÍCH 2: Trong trường hợp cần thiết kế phòng họp lớn hoặc hội trường, chỉ tiêu diện tích tính bằng 0,8 $m^{2}$/chỗ, với số chỗ từ 60 % đến 70 % tổng số nhân viên trong bệnh viện.",
+        "CHÚ THÍCH 3: Yêu cầu thiết kế phòng lưu trữ, thư viện có thể tham khảo các tiêu chuẩn hiện hành có liên quan."
+      ],
       "pdf_page_start": 32,
-      "pdf_page_end": 32,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
-        "bang-bang-34",
         "muc-6-5-3"
       ]
     },
@@ -891,12 +893,13 @@
       ],
       "csv_path": "tables/csv/bang_35.csv",
       "json_path": "tables/json/bang_35.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 32,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Chỉ tiêu diện tích kho vật tư, thiết bị y tế thông thường và kho chăn màn, đệm là 20 $m^{2}$/100 giường."
+      ],
+      "pdf_page_start": 33,
       "pdf_page_end": 33,
       "referenced_by_clauses": [
-        "bang-bang-35",
         "muc-6-6-3"
       ]
     },
@@ -916,12 +919,13 @@
       ],
       "csv_path": "tables/csv/bang_36.csv",
       "json_path": "tables/json/bang_36.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Diện tích các quầy giải khát đã bao gồm chỗ bán hàng, kho chứa và chỗ chế biến."
+      ],
       "pdf_page_start": 33,
-      "pdf_page_end": 34,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
-        "bang-bang-36",
         "muc-6-6-6"
       ]
     },
@@ -945,9 +949,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 34,
-      "pdf_page_end": 37,
+      "pdf_page_end": 36,
       "referenced_by_clauses": [
-        "bang-bang-37",
         "muc-7-4-4",
         "muc-7-4-9"
       ]
@@ -974,9 +977,8 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 37,
-      "pdf_page_end": 57,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
-        "bang-bang-38",
         "muc-7-5-6"
       ]
     },
@@ -1000,10 +1002,10 @@
       "json_path": "tables/json/bang_k_1.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
-        "bang-bang-k-1"
+        "phu-luc-k"
       ]
     }
   ]

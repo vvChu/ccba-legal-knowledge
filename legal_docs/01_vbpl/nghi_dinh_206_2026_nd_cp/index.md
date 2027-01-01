@@ -19,7 +19,7 @@
 
 - `nghi_dinh_206_2026_nd_cp.md` `[L95–L338]`: **Chương II.**
 - `nghi_dinh_206_2026_nd_cp.md` `[L339–L342]`: **Chương III.**
-- `nghi_dinh_206_2026_nd_cp.md` `[L343–L430]`: **Mục 1. DỰ TOÁN XÂY DỰNG CÔNG TRÌNH, DỰ TOÁN GÓI THẦU XÂY DỰNG, DỰ TOÁN CÔNG VIỆC XÂY DỰNG VÀ GIÁ GÓI THẦU XÂY **
+- `nghi_dinh_206_2026_nd_cp.md` `[L343–L430]`: **Mục 1. DỰ TOÁN XÂY DỰNG CÔNG TRÌNH, DỰ TOÁN GÓI THẦU XÂY DỰNG, DỰ TOÁN CÔNG VIỆC XÂY DỰNG VÀ GIÁ GÓI THẦU XÂY…**
 - `nghi_dinh_206_2026_nd_cp.md` `[L431–L515]`: **Mục 2. QUẢN LÝ DỰ TOÁN XÂY DỰNG**
 - `nghi_dinh_206_2026_nd_cp.md` `[L516–L519]`: **Chương IV.**
 - `nghi_dinh_206_2026_nd_cp.md` `[L520–L596]`: **Mục 1. ĐỊNH MỨC XÂY DỰNG**
@@ -27,7 +27,7 @@
 - `nghi_dinh_206_2026_nd_cp.md` `[L680–L737]`: **Chương V.**
 - `nghi_dinh_206_2026_nd_cp.md` `[L738–L835]`: **Chương VI.**
 - `nghi_dinh_206_2026_nd_cp.md` `[L836–L910]`: **Chương VII.**
-- `nghi_dinh_206_2026_nd_cp.md` `[L911–L963]`: **Chương VIII.**
+- `nghi_dinh_206_2026_nd_cp.md` `[L911–L961]`: **Chương VIII.**
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

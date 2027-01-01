@@ -5,15 +5,17 @@
   "total_templates": 1,
   "templates": [
     {
-      "template_id": "phu_luc_ii",
-      "code": "phu_luc_ii",
-      "title": "CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
-      "appendix_id": null,
-      "rel_path": "templates/phu_luc_ii.md",
-      "sha256": "cb437993a3aefbcb536a01a5478504e2cd1b8de422fb76b7b4b79efa4e2a7884",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "template_id": "phu_luc_ii_mau_chung_chi_hanh_nghe_kien_truc",
+      "code": "Phụ lục II",
+      "title": "MẪU CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii_mau_chung_chi_hanh_nghe_kien_truc.md",
+      "sha256": "ff849bc62402b2ec702370b70f751285c1d65c150d5af0a0dc5cd8efce977b10",
+      "pdf_page_start": 9,
+      "pdf_page_end": 9,
+      "referenced_by_clauses": [
+        "dieu-10-khoan-3"
+      ]
     }
   ]
 }

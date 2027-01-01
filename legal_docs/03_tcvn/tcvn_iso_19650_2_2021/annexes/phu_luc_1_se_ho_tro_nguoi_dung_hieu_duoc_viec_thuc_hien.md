@@ -19,10 +19,6 @@ TCVN 14177-2:2024, (5.1.7.a) nêu rõ: “Môi trường dữ liệu chung của
 Mã định danh (ID) duy nhất cho các công-te-nơ thông tin trong môi trường dữ liệu chung có thể được xác định bằng cách sử dụng các trường sau, được phân tách bằng dấu cách, theo quy ước sau.
 
 
-$$\text{Dự án} - \text{Bên khởi tạo} - \text{Khối tích/Hệ thống} - \text{Tầng/Vị trí} - \text{Loại} - \text{Vai trò} - \text{Số thứ tự}$$
-<!-- formula_id: "F_TCVN_ISO_19650_2_2021_RID21" -->
-
-
 <a id="hinh-b_1"></a>
 
 <p align="center">
@@ -323,11 +319,11 @@ Tại 5.2.1 nêu rõ: “Bên đặt hàng phải thiết lập yêu cầu thôn
 
 Các mẫu thông tin được trao đối với bên đặt hàng, trừ khi có quy định ngược lại trong tiêu chuẩn thông tin dự án, nên bao gồm
 
-a) \- Thông tin hình học ở định dạng độc quyền hoặc định dạng dữ liệu mở;
+a) Thông tin hình học ở định dạng độc quyền hoặc định dạng dữ liệu mở;
 
-b) \- Thông tin phi hình học ở định dạng dữ liệu mở, được chứa trong một công-te-nơ thông tin duy nhất; và
+b) Thông tin phi hình học ở định dạng dữ liệu mở, được chứa trong một công-te-nơ thông tin duy nhất; và
 
-c) \- Tài liệu ở định dạng dữ liệu mở.
+c) Tài liệu ở định dạng dữ liệu mở.
 
 **CHÚ THÍCH 1:** Dữ liệu thông tin hình học: Thông tin hình học là dữ liệu chính tạo nên mô hình 3D. Chúng có thể hiểu đơn giản là các thông tin được tạo nên từ toán học, các dạng hình học được hình thành bằng các đường, điểm hoặc đường cong., chúng là các thông tin/ dữ liệu dùng để lắp đặt, xây dựng nền công trình, (nếu hình dạng chúng không xác định được bằng toán học thì nó không phải là thông tin hình học).
 
@@ -382,19 +378,19 @@ Lời nói đầu
 ## 3  THUẬT NGỮ VÀ ĐỊNH NGHĨA VÀ KÝ HIỆU
 
 
-<a id="muc-3-1"></a>
+<a id="phu-luc-1-muc-3-1"></a>
 ### 3.1  Thuật ngữ và định nghĩa
 
 
-<a id="muc-3-1-1"></a>
+<a id="phu-luc-1-muc-3-1-1"></a>
 ### 3.1.1  Thuật ngữ chung
 
 
-<a id="muc-3-1-2"></a>
+<a id="phu-luc-1-muc-3-1-2"></a>
 ### 3.1.2  Các thuật ngữ liên quan đến tài sản và dự án (terms related to assets and projects)
 
 
-<a id="muc-3-2"></a>
+<a id="phu-luc-1-muc-3-2"></a>
 ### 3.2  Ký hiệu
 
 
@@ -406,33 +402,33 @@ Lời nói đầu
 ## 5  QUÁ TRÌNH QUẢN LÝ THÔNG TIN TRONG GIAI ĐOẠN CHUYỂN GIAO TÀI SẢN
 
 
-<a id="muc-5-1"></a>
+<a id="phu-luc-1-muc-5-1"></a>
 ### 5.1  Quá trình quản lý thông tin - Các hoạt động đánh giá và xác định nhu cầu
 
 
-<a id="muc-5-2"></a>
+<a id="phu-luc-1-muc-5-2"></a>
 ### 5.2  Quá trình quản lý thông tin - Hồ sơ yêu cầu
 
 
-<a id="muc-5-3"></a>
+<a id="phu-luc-1-muc-5-3"></a>
 ### 5.3  Quá trình quản lý thông tin - Hồ sơ đề xuất
 
 
-<a id="muc-5-4"></a>
+<a id="phu-luc-1-muc-5-4"></a>
 ### 5.4  Quá trình quản lý thông tin - Thỏa thuận
 
 
-<a id="muc-5-5"></a>
+<a id="phu-luc-1-muc-5-5"></a>
 ### 5.5  Quá trình quản lý thông tin - Huy động
 
 
-<a id="muc-5-6"></a>
+<a id="phu-luc-1-muc-5-6"></a>
 ### 5.6  Quá trình quản lý thông tin - Các hoạt động hợp tác tạo lập thông tin
 
 
-<a id="muc-5-7"></a>
+<a id="phu-luc-1-muc-5-7"></a>
 ### 5.7  Quá trình quản lý thông tin - Chuyển giao mô hình thông tin
 
 
-<a id="muc-5-8"></a>
+<a id="phu-luc-1-muc-5-8"></a>
 ### 5.8  Quá trình quản lý thông tin - Kết thúc chuyển giao dự án

@@ -1,12 +1,14 @@
 ---
-title: Mẫu số 07/QTDA - Mẫu số 07/QTDA — Tình hình công nợ của dự án
+title: 'Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số
+  07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu
+  số 07/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 07/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 07/QTDA — Mẫu số 07/QTDA — Tình hình công nợ của dự án
+# Mẫu số 07/QTDA — Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 07/QTDA - Mẫu số 
 ## TÌNH HÌNH CÔNG NỢ CỦA DỰ ÁN
 
 > [!NOTE]

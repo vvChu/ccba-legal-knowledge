@@ -1,4 +1,13 @@
-# Biểu mẫu: MẪU THÔNG BÁO KHẢO SÁT SỰ QUAN TÂM DỰ ÁN PPP (Webform trên Hệ thống)
+---
+template_id: phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp
+code: phu_luc_01_thong_bao_khao_sat_su_quan_tam_ppp
+title: MẪU THÔNG BÁO KHẢO SÁT SỰ QUAN TÂM DỰ ÁN PPP (Webform trên Hệ thống)
+document: 98/2025/TT-BTC
+appendix: Phụ lục
+type: form_template
+---
+
+# Phụ lục — MẪU THÔNG BÁO KHẢO SÁT SỰ QUAN TÂM DỰ ÁN PPP (Webform trên Hệ thống)
 
 *(Ban hành kèm theo Thông tư số 98/2025/TT-BTC ngày 27/10/2025 của Bộ trưởng Bộ Tài chính)*
 ---

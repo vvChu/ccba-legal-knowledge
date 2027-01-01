@@ -1,43 +1,50 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
   "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01 (Điều 16. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
+  "unit": null,
   "rows_count": 8,
   "columns_count": 2,
   "headers": [
-    "Phụ lục I",
-    "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng"
+    "Phụ lục",
+    "Nội dung"
   ],
-  "records": [
+  "rows": [
     {
-      "Phụ lục I": "Phụ lục II",
-      "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Phương pháp xác định dự toán xây dựng"
+      "Phụ lục": "Phụ lục I",
+      "Nội dung": "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng"
     },
     {
-      "Phụ lục I": "Phụ lục III",
-      "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Phương pháp xác định chi phí xây dựng"
+      "Phụ lục": "Phụ lục II",
+      "Nội dung": "Phương pháp xác định dự toán xây dựng"
     },
     {
-      "Phụ lục I": "Phụ lục IV",
-      "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Phương pháp xác định giá công tác xây dựng và giá nhóm công tác xây dựng"
+      "Phụ lục": "Phụ lục III",
+      "Nội dung": "Phương pháp xác định chi phí xây dựng"
     },
     {
-      "Phụ lục I": "Phụ lục V",
-      "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Phương pháp xác định dự toán chi phí khảo sát xây dựng và chi phí thí nghiệm chuyên ngành xây dựng"
+      "Phụ lục": "Phụ lục IV",
+      "Nội dung": "Phương pháp xác định giá công tác xây dựng và giá nhóm công tác xây dựng"
     },
     {
-      "Phụ lục I": "Phụ lục VI",
-      "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Phương pháp xác định dự toán chi phí tư vấn xây dựng"
+      "Phụ lục": "Phụ lục V",
+      "Nội dung": "Phương pháp xác định dự toán chi phí khảo sát xây dựng và chi phí thí nghiệm chuyên ngành xây dựng"
     },
     {
-      "Phụ lục I": "Phụ lục VII",
-      "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Mẫu công bố giá vật liệu xây dựng, giá nhân công xây dựng, giá ca máy và thiết bị thi công"
+      "Phụ lục": "Phụ lục VI",
+      "Nội dung": "Phương pháp xác định dự toán chi phí tư vấn xây dựng"
     },
     {
-      "Phụ lục I": "Phụ lục VIII",
-      "Phương pháp xác định sơ bộ tổng mức đầu tư xây dựng, tổng mức đầu tư xây dựng": "Mẫu báo cáo thẩm tra, thẩm định tổng mức đầu tư, dự toán xây dựng công trình"
+      "Phụ lục": "Phụ lục VII",
+      "Nội dung": "Mẫu công bố giá vật liệu xây dựng, giá nhân công xây dựng, giá ca máy và thiết bị thi công"
+    },
+    {
+      "Phụ lục": "Phụ lục VIII",
+      "Nội dung": "Mẫu báo cáo thẩm tra, thẩm định tổng mức đầu tư, dự toán xây dựng công trình"
     }
   ],
   "footnotes": []

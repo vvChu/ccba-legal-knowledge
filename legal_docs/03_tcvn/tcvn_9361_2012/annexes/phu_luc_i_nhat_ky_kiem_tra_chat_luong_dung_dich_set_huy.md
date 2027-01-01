@@ -9,16 +9,13 @@ Công trình:
 Nhật ký kiểm tra chất lượng dung dịch sét (huyền phù)
 
 
-<a id="phu-luc-i-muc-1"></a>
-## 1  LOẠI MÁY NHÀO ĐẤT SÉT:
+**1.** LOẠI MÁY NHÀO ĐẤT SÉT:
 
 
-<a id="phu-luc-i-muc-2"></a>
-## 2  TÊN VÀ ĐẶC TRƯNG CỦA ĐẤT SÉT:
+**2.** TÊN VÀ ĐẶC TRƯNG CỦA ĐẤT SÉT:
 
 
-<a id="phu-luc-i-muc-3"></a>
-## 3  THÀNH PHẦN DUNG DỊCH TRONG 1 M³:
+**3.** THÀNH PHẦN DUNG DỊCH TRONG 1 M³:
 
 a. Đất sét (kg):  ..............................
 

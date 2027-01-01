@@ -1,13 +1,14 @@
 ---
-title: Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA — Bảng tính chi phí tư vấn, quản
-  lý dự án (lập riêng cho từng dự án)
+title: Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số
+  01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA
+  - Mẫu số 01(i)/DT-QLDA -
 document_number: 79/2026/TT-BTC
 form_number: Mẫu số 01(i)/DT-QLDA
 type: form_template
 document: 79/2026/TT-BTC
 ---
 
-# Mẫu số 01(i)/DT-QLDA — Mẫu số 01(i)/DT-QLDA — Bảng tính chi phí tư vấn, quản lý dự án (lập riêng cho từng dự án)
+# Mẫu số 01(i)/DT-QLDA — Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA - Mẫu số 01(i)/DT-QLDA -
 ## BẢNG TÍNH CHI PHÍ TƯ VẤN, QUẢN LÝ DỰ ÁN (LẬP RIÊNG CHO TỪNG DỰ ÁN)
 
 > [!NOTE]

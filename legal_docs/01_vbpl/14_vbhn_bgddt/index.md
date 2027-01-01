@@ -12,11 +12,11 @@
 
 - [Toàn văn Quy phạm](./14_vbhn_bgddt.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `131` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `131` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `138` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `138` cặp đối soát.
 - [Ma Trận So Sánh Hợp Nhất VBHN](./bang_so_sanh_thay_doi.md) — Đối chiếu điều khoản sửa đổi/bổ sung.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `4` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `4` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
+- [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `4` phụ lục quy phạm độc lập.
 
 ## 2. Bản Đồ Tọa Độ Cấu Trúc (`[Lstart–Lend]`)
 
@@ -30,17 +30,10 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 
-- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01
-- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04
-
-## 4. Biểu Mẫu Hành Chính (`4` mẫu)
-
-- [phu_luc_i](./templates/phu_luc_i.md): ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG MẦM NON
-- [phu_luc_ii](./templates/phu_luc_ii.md): ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TIỂU HỌC
-- [phu_luc_iii](./templates/phu_luc_iii.md): ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TRUNG HỌC CƠ SỞ
-- [phu_luc_iv](./templates/phu_luc_iv.md): ĐỊNH MỨC DIỆN TÍCH SÀN XÂY DỰNG CÁC HẠNG MỤC CÔNG TRÌNH TRƯỜNG TRUNG HỌC PHỔ THÔNG
+- [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (PHỤ LỤC I)
+- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (PHỤ LỤC II)
+- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHỤ LỤC III)
+- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (PHỤ LỤC IV)
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

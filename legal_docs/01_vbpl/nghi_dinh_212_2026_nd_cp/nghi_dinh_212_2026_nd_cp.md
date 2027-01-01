@@ -1503,21 +1503,21 @@ Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban 
 ## 📑 HỆ THỐNG PHỤ LỤC BIỂU MẪU & BẢNG BIỂU KÈM THEO
 
 > [!TIP]
-> Toàn bộ các Phụ lục của văn bản đã được chuẩn hóa thành các Module Biểu mẫu độc lập tại thư mục [`./templates/`](./templates/) và Bảng tra cứu kỹ thuật tại [`./tables/`](./tables/):
+> Các Phụ lục quy phạm và Biểu mẫu hành chính của văn bản đã được chuẩn hóa 2D nguyên bản tại [`./annexes/`](./annexes/), [`./templates/`](./templates/), [`./tables/`](./tables/):
 
-- 📄 **[Phụ lục I: CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_i_chuyen_mon_va_linh_vuc_cap_chung_chi_hanh.md)**
-- 📄 **[Phụ lục II: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_ii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md)**
-- 📄 **[Phụ lục III - Mẫu 01: .............., ngày ... tháng ... năm ...](./templates/phu_luc_iii/mau_01_ngày_tháng_năm.md)**
-- 📄 **[Phụ lục III - Mẫu 02: .............., ngày ... tháng ... năm ...](./templates/phu_luc_iii/mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh_nghe.md)**
-- 📄 **[Phụ lục III - Mẫu 03: MẪU CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iii/mau_03_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung.md)**
-- 📄 **[Phụ lục III - Mẫu 04: ĐƠN ĐỀ NGHỊ](./templates/phu_luc_iii/mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_to_chuc.md)**
-- 📄 **[Phụ lục III - Mẫu 05: CÔNG TY/CÁ NHÂN](./templates/phu_luc_iii/mau_05_bao_cao_cong_viec_du_an_3_nam_gan_nhat.md)**
-- 📄 **[Phụ lục III - Mẫu 06: TỔ CHỨC …](./templates/phu_luc_iii/mau_06_giay_uy_quyen.md)**
-- 📄 **[Phụ lục III - Mẫu 07: ĐƠN ĐỀ NGHỊ](./templates/phu_luc_iii/mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay_dung_ca_nhan.md)**
-- 📄 **[Phụ lục III - Mẫu 08: TÊN CƠ QUAN CÓ](./templates/phu_luc_iii/mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay_dung_nha_thau_nuoc_ngoai.md)**
-- 📄 **[Phụ lục III - Mẫu 09: TÊN CƠ QUAN CÓ](./templates/phu_luc_iii/mau_09_quyet_dinh_cap_giay_phep_hoat_dong_xay_dung_ca_nhan.md)**
-- 📄 **[Phụ lục III - Mẫu 10: TÊN CƠ QUAN CÓ](./templates/phu_luc_iii/mau_10_quyet_dinh_dieu_chinh_giay_phep_hoat_dong_xay_dung_nha_thau_nuoc_ngoai.md)**
-- 📄 **[Phụ lục III - Mẫu 11: ĐƠN ĐỀ NGHỊ](./templates/phu_luc_iii/mau_11_don_de_nghi_dieu_chinh_giay_phep_hoat_dong_xay_dung.md)**
-- 📄 **[Phụ lục III - Mẫu 12: TỔ CHỨC/CÁ NHÂN](./templates/phu_luc_iii/mau_12_thong_bao_tinh_hinh_hoat_dong_cua_nha_thau_nuoc_ngoai.md)**
-- 📄 **[Phụ lục III - Mẫu 13: CÔNG TY.........](./templates/phu_luc_iii/mau_13_thong_bao_van_phong_dieu_hanh_cua_nha_thau_nuoc_ngoai.md)**
-- 📄 **[Phụ lục IV: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./templates/phu_luc_iv_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat.md)**
+- 📊 **[Phụ lục I: CHUYÊN MÔN VÀ LĨNH VỰC CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./annexes/phu_luc_i_chuyen_mon_va_linh_vuc_cap_chung_chi_hanh.md)**
+- 📊 **[Phụ lục II: LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./annexes/phu_luc_ii_linh_vuc_va_pham_vi_hoat_dong_xay_dung_cua.md)**
+- 📄 **[Phụ lục III - Mẫu số 01: Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iii/mau_01_don_de_nghi_cap_chung_chi_hanh_nghe_hoat.md)**
+- 📄 **[Phụ lục III - Mẫu số 02: Đơn đề nghị cấp chuyển đổi chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iii/mau_02_don_de_nghi_cap_chuyen_doi_chung_chi_hanh.md)**
+- 📄 **[Phụ lục III - Mẫu số 03: Mẫu chứng chỉ hành nghề hoạt động xây dựng](./templates/phu_luc_iii/mau_03_mau_chung_chi_hanh_nghe_hoat_dong_xay_dung.md)**
+- 📄 **[Phụ lục III - Mẫu số 04: Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là tổ chức)](./templates/phu_luc_iii/mau_04_don_de_nghi_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 05: Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất](./templates/phu_luc_iii/mau_05_bao_cao_cac_cong_viec_du_an_da_thuc_hien.md)**
+- 📄 **[Phụ lục III - Mẫu số 06: Giấy ủy quyền](./templates/phu_luc_iii/mau_06_giay_uy_quyen.md)**
+- 📄 **[Phụ lục III - Mẫu số 07: Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là cá nhân)](./templates/phu_luc_iii/mau_07_don_de_nghi_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 08: Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài](./templates/phu_luc_iii/mau_08_quyet_dinh_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 09: Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân](./templates/phu_luc_iii/mau_09_quyet_dinh_cap_giay_phep_hoat_dong_xay.md)**
+- 📄 **[Phụ lục III - Mẫu số 10: Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài](./templates/phu_luc_iii/mau_10_quyet_dinh_dieu_chinh_giay_phep_hoat_dong.md)**
+- 📄 **[Phụ lục III - Mẫu số 11: Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng](./templates/phu_luc_iii/mau_11_don_de_nghi_dieu_chinh_giay_phep_hoat_dong.md)**
+- 📄 **[Phụ lục III - Mẫu số 12: Thông báo tình hình hoạt động của nhà thầu nước ngoài](./templates/phu_luc_iii/mau_12_thong_bao_tinh_hinh_hoat_dong_cua_nha_thau.md)**
+- 📄 **[Phụ lục III - Mẫu số 13: Thông báo văn phòng điều hành của nhà thầu nước ngoài](./templates/phu_luc_iii/mau_13_thong_bao_van_phong_dieu_hanh_cua_nha_thau.md)**
+- 📊 **[Phụ lục IV: KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG](./annexes/phu_luc_iv_ky_hieu_noi_cap_chung_chi_hanh_nghe_hoat.md)**

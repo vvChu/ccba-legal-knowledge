@@ -1,7 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_04",
-  "title": "Bảng 04",
-  "rows_count": 40,
+  "table_number": "04",
+  "part_id": null,
+  "title": "Bảng 04 (PHỤ LỤC IV)",
+  "title_source": "section_context",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 39,
   "columns_count": 6,
   "headers": [
     "STT",
@@ -11,7 +17,7 @@
     "Tiêu chuẩn mức độ 2",
     "Chú thích"
   ],
-  "records": [
+  "rows": [
     {
       "STT": "1",
       "Các hạng mục công trình": "Khối phòng học tập",
@@ -117,11 +123,11 @@
       "Chú thích": ""
     },
     {
-      "STT": "2.1[66]",
+      "STT": "2.1 <sup>[66]</sup>",
       "Các hạng mục công trình": "Thư viện",
       "Tiêu chuẩn tối thiểu": "0,60m2/học sinh",
-      "Tiêu chuẩn mức độ 1": "- 0,60m2/học sinh; - phòng đọc học sinh 2,40m2/chỗ; - phòng đọc giáo viên 2,40m2/chỗ; - kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin; - khu mượn trả và quản lý 6m2/người làm công tác thư viện",
-      "Tiêu chuẩn mức độ 2": "- 0,60m2/học sinh; - phòng đọc học sinh 2,40m2/chỗ; - phòng đọc giáo viên 2,40m2/chỗ; - kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin; - khu mượn trả và quản lý 6m2/người làm công tác thư viện",
+      "Tiêu chuẩn mức độ 1": "- 0,60m2/học sinh;\n- phòng đọc học sinh 2,40m2/chỗ;\n- phòng đọc giáo viên 2,40m2/chỗ;\n- kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin;\n- khu mượn trả và quản lý 6m2/người làm công tác thư viện",
+      "Tiêu chuẩn mức độ 2": "- 0,60m2/học sinh;\n- phòng đọc học sinh 2,40m2/chỗ;\n- phòng đọc giáo viên 2,40m2/chỗ;\n- kho sách kín 2,5m2/1000 đơn vị tài nguyên thông tin, kho sách mở 4,5m2/1000 đơn vị tài nguyên thông tin;\n- khu mượn trả và quản lý 6m2/người làm công tác thư viện",
       "Chú thích": "Tổng diện tích không nhỏ hơn 60m2/thư viện. Quy mô được tính từ 30% đến 50% tổng số học sinh toàn trường"
     },
     {
@@ -202,7 +208,7 @@
       "Tiêu chuẩn tối thiểu": "0,90m2/xe đạp; 2,50m2/xe máy",
       "Tiêu chuẩn mức độ 1": "0,90m2/xe đạp; 2,50m2/xe máy",
       "Tiêu chuẩn mức độ 2": "0,90m2/xe đạp; 2,50m2/xe máy",
-      "Chú thích": "Số lượng xe được tính từ 50% đến 70%  tổng số học sinh toàn trường"
+      "Chú thích": "Số lượng xe được tính từ 50% đến 70% tổng số học sinh toàn trường"
     },
     {
       "STT": "3.6",
@@ -213,7 +219,7 @@
       "Chú thích": ""
     },
     {
-      "STT": "3.7[67]",
+      "STT": "3.7 <sup>[67]</sup>",
       "Các hạng mục công trình": "Phòng nghỉ giáo viên",
       "Tiêu chuẩn tối thiểu": "-",
       "Tiêu chuẩn mức độ 1": "-",
@@ -317,7 +323,7 @@
       "Chú thích": "Tổng diện tích không nhỏ hơn 36m2/phòng"
     },
     {
-      "STT": "5.7[68]",
+      "STT": "5.7 <sup>[68]</sup>",
       "Các hạng mục công trình": "Nhà văn hóa",
       "Tiêu chuẩn tối thiểu": "-",
       "Tiêu chuẩn mức độ 1": "0,40m2/học sinh",
@@ -325,5 +331,9 @@
       "Chú thích": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "[66] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 41 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+    "[67] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 41 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025.",
+    "[68] Quy định tại số thứ tự này được sửa đổi theo quy định tại khoản 41 Điều 1 của Thông tư số 23/2024/TT-BGDĐT sửa đổi, bổ sung một số điều của Quy định về tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học ban hành kèm theo Thông tư số 13/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo, có hiệu lực kể từ ngày 31 tháng 01 năm 2025."
+  ]
 }

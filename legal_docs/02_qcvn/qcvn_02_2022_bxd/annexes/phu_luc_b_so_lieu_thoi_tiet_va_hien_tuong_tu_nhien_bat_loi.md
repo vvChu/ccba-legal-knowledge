@@ -29,4 +29,4 @@ Bảng B.5 - Thống kê các trận lũ lịch sử từ năm 1945 đến năm 
 Bảng B.6 - Thống kê các trận lũ quét từ năm 1958 đến năm 2017
 
 > [!TIP]
-> Toàn bộ 6 bảng số liệu chi tiết dạng CSV/JSON của Phụ lục B được lưu trữ tại thư mục [tables/phu_luc_b/](../tables/phu_luc_b/).
+> Toàn bộ 6 bảng số liệu chi tiết dạng CSV/JSON của Phụ lục B được lưu trữ tại thư mục [tables/phu_luc_b/](../tables/).

@@ -1,7 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_01",
+  "table_number": "01",
+  "part_id": null,
   "title": "Bảng 01",
-  "rows_count": 4,
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 3,
   "columns_count": 8,
   "headers": [
     "Stt",
@@ -13,7 +19,7 @@
     "Tỷ lệ % thí sinh được cấp chứng chỉ",
     "Ghi chú"
   ],
-  "records": [
+  "rows": [
     {
       "Stt": "1",
       "Tên           kỳ thi": "",

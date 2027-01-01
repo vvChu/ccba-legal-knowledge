@@ -26,7 +26,6 @@ pdf_anchor:
   pdf_origin: born_digital_vector_pdf
 ---
 
-
 <a id="dieu-1"></a>
 ### Điều 1.__ Phê duyệt Lộ trình áp dụng Mô hình thông tin công trình (BIM) trong hoạt động xây dựng với những nội dung chủ yếu sau:
 

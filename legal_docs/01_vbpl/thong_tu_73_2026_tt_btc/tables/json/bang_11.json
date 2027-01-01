@@ -1,10 +1,13 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_11",
   "table_number": "11",
+  "part_id": null,
   "title": "Bảng 11 (Điều 5. Hiệu lực thi hành)",
   "title_source": "section_context",
   "archetype": "FLAT_MATRIX",
-  "rows_count": 10,
+  "unit": null,
+  "rows_count": 9,
   "columns_count": 5,
   "headers": [
     "Số TT",
@@ -13,7 +16,7 @@
     "Giá trị đề nghị quyết toán",
     "Giá trị đề nghị quyết toán tăng (+), giảm (-) so với tổng mức đầu tư (của dự án, dự án thành phần, tiểu dự án độc lập), dự toán (công trình, hạng mục công trình độc lập) được phê duyệt hoặc điều chỉnh lần cuối"
   ],
-  "records": [
+  "rows": [
     {
       "Số TT": "1",
       "Nội dung chi phí": "2",

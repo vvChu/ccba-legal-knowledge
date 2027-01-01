@@ -57,7 +57,7 @@ _CHÚ THÍCH:_
 **CHÚ THÍCH 3:** Khoảng cách đã quy định trong bảng này đối với những nhà có bậc chịu lửa I, II, cũng như các nhà bậc III, IV với cấp S0 thuộc hạng A, B, C được giảm từ 9 m xuống còn 6 m khi các nhà đó được trang bị hệ thống chữa cháy tự động cho toàn nhà.
 
 <a id="muc-E-3"></a>
-### <a id="muc-E-3"></a>E.3  Khoảng cách phòng cháy chống cháy xác định theo đường ranh giới
+### <a id="muc-E-3-dup2"></a>E.3  Khoảng cách phòng cháy chống cháy xác định theo đường ranh giới
 
 <a id="muc-E-3-1"></a>
 ### E.3.1  Khoảng cách phòng cháy chống cháy theo đường ranh giới được quy định trong phần này được xác định tương ứng với tỷ lệ diện tích tường ngoài không được bảo vệ chống cháy và giới hạn chịu lửa của tường ngoài.

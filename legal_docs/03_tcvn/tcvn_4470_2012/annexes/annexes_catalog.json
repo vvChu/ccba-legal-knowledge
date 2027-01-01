@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "tcvn_4470_2012",
+  "total_annexes": 9,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_a_so_do_phan_khu_chuc_nang_benh_vien_da_khoa",
+      "code": "PHỤ LỤC A",
+      "title": "Sơ đồ phân khu chức năng Bệnh viện đa khoa",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_a_so_do_phan_khu_chuc_nang_benh_vien_da_khoa.md",
+      "sha256": "8ce423098b741f27a6f41cdbe19ee4f9e5668a4ef0ad0c0df31320d1dd4e47cc",
+      "clauses_count": 1,
+      "pdf_page_start": 39,
+      "pdf_page_end": 39,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_b_khoa_kham_benh_da_khoa_va_dieu_tri_ngoai_tru",
+      "code": "PHỤ LỤC B",
+      "title": "Khoa Khám bệnh đa khoa và điều trị ngoại trú",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_b_khoa_kham_benh_da_khoa_va_dieu_tri_ngoai_tru.md",
+      "sha256": "7b526d7e5084a4ee2671e09a9231bc243ff46f16ed23a1ff29c40286d7f8679d",
+      "clauses_count": 1,
+      "pdf_page_start": 41,
+      "pdf_page_end": 43,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_c_khu_dieu_tri_noi_tru",
+      "code": "PHỤ LỤC C",
+      "title": "Khu Điều trị nội trú",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_c_khu_dieu_tri_noi_tru.md",
+      "sha256": "8be10fa9f2da6ce2764b3d450f17a607be0a089f275291e114b011adffbc4194",
+      "clauses_count": 1,
+      "pdf_page_start": 44,
+      "pdf_page_end": 44,
+      "referenced_by_clauses": [
+        "phu-luc-c"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_d_khu_ky_thuat_nghiep_vu",
+      "code": "PHỤ LỤC D",
+      "title": "Khu Kỹ thuật nghiệp vụ",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_d_khu_ky_thuat_nghiep_vu.md",
+      "sha256": "ffa40b98ff2c678ab9bbc15747bfaef0acc50311cedfa7220bbf44495c00769f",
+      "clauses_count": 1,
+      "pdf_page_start": 45,
+      "pdf_page_end": 46,
+      "referenced_by_clauses": [
+        "phu-luc-d"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_e_khoa_chan_doan_hinh_anh",
+      "code": "PHỤ LỤC E",
+      "title": "Khoa Chẩn đoán hình ảnh",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_e_khoa_chan_doan_hinh_anh.md",
+      "sha256": "7c7093b067c379aa7de2bddb3bedb778da43b876bd73675c13895aecf62c680a",
+      "clauses_count": 1,
+      "pdf_page_start": 47,
+      "pdf_page_end": 50,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_g_cac_khoa_xet_nghiem_truyen_mau_loc_mau_giai_p",
+      "code": "PHỤ LỤC G",
+      "title": "Các khoa Xét nghiệm, Truyền máu, Lọc máu, Giải phẫu bệnh",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_g_cac_khoa_xet_nghiem_truyen_mau_loc_mau_giai_p.md",
+      "sha256": "1ef280ccf4689877e19096a3e6fd52f0af905779afd379af1f6eef7969017be3",
+      "clauses_count": 1,
+      "pdf_page_start": 51,
+      "pdf_page_end": 52,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_h_khoa_noi_soi_khoa_tham_do_chuc_nang_khoa_duoc",
+      "code": "PHỤ LỤC H",
+      "title": "Khoa Nội soi, khoa Thăm dò chức năng, khoa Dược",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_h_khoa_noi_soi_khoa_tham_do_chuc_nang_khoa_duoc.md",
+      "sha256": "8965a35bf6fd6cbd6364143573feba4b8790440cf2526727b3dc812da1664503",
+      "clauses_count": 1,
+      "pdf_page_start": 53,
+      "pdf_page_end": 53,
+      "referenced_by_clauses": []
+    },
+    {
+      "annex_id": "phu_luc_i_khoa_dinh_duong_khoa_quan_ly_nhiem_khuan",
+      "code": "PHỤ LỤC I",
+      "title": "Khoa Dinh dưỡng, khoa Quản lý nhiễm khuẩn",
+      "normative_status": "tham_khao",
+      "rel_path": "annexes/phu_luc_i_khoa_dinh_duong_khoa_quan_ly_nhiem_khuan.md",
+      "sha256": "a1080034a028549e24d48046bb1ee23c9980260d35544d7919658a652be3202a",
+      "clauses_count": 1,
+      "pdf_page_start": 54,
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "phu-luc-i"
+      ]
+    },
+    {
+      "annex_id": "phu_luc_k_yeu_cau_ve_chieu_sang_tu_nhien",
+      "code": "PHỤ LỤC K",
+      "title": "Yêu cầu về chiếu sáng tự nhiên",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_k_yeu_cau_ve_chieu_sang_tu_nhien.md",
+      "sha256": "438a503e6ded9677e585d08c7ece791c19fb61fe96a89c89ebb489b55ff512de",
+      "clauses_count": 1,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": []
+    }
+  ]
+}

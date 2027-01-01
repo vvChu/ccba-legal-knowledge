@@ -2,106 +2,17 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_36_2026_tt_bxd",
-  "total_templates": 16,
+  "total_templates": 10,
   "templates": [
     {
-      "template_id": "phu_luc_i_phuong_phap_xac_dinh_so_bo_tong_muc_dau_tu",
-      "code": "Phụ lục I",
-      "title": "PHƯƠNG PHÁP XÁC ĐỊNH SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG, TỔNG MỨC ĐẦU TƯ XÂY DỰNG",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i_phuong_phap_xac_dinh_so_bo_tong_muc_dau_tu.md",
-      "sha256": "b4853f28751d04957585e1e9d56945cd769890a00ec4306bf90f07e6bd7d7f73",
-      "pdf_page_start": 15,
-      "pdf_page_end": 30,
-      "referenced_by_clauses": [
-        "dieu-3",
-        "dieu-4-khoan-7",
-        "dieu-9-khoan-1"
-      ]
-    },
-    {
-      "template_id": "phu_luc_ii_phuong_phap_xac_dinh_du_toan_xay_dung",
-      "code": "Phụ lục II",
-      "title": "PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN XÂY DỰNG",
-      "appendix_id": "phu_luc_ii",
-      "rel_path": "templates/phu_luc_ii_phuong_phap_xac_dinh_du_toan_xay_dung.md",
-      "sha256": "2a1ab31a00f0d047126595127158a3856c8a947c609edeb8f728d91713235c38",
-      "pdf_page_start": 30,
-      "pdf_page_end": 45,
-      "referenced_by_clauses": [
-        "dieu-6-khoan-1",
-        "dieu-6-khoan-3",
-        "dieu-6-khoan-4",
-        "dieu-7-khoan-2",
-        "dieu-7-khoan-3",
-        "dieu-8-khoan-1",
-        "dieu-9-khoan-3"
-      ]
-    },
-    {
-      "template_id": "phu_luc_iii_phuong_phap_xac_dinh_chi_phi_xay_dung",
-      "code": "Phụ lục III",
-      "title": "PHƯƠNG PHÁP XÁC ĐỊNH CHI PHÍ XÂY DỰNG",
-      "appendix_id": "phu_luc_iii",
-      "rel_path": "templates/phu_luc_iii_phuong_phap_xac_dinh_chi_phi_xay_dung.md",
-      "sha256": "853c1a8499ee1b06845f2fcf12b8c2c33fa244773f7708c46d04313aa6aa2986",
-      "pdf_page_start": 45,
-      "pdf_page_end": 45,
-      "referenced_by_clauses": [
-        "dieu-16-khoan-2",
-        "dieu-6-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_iv_phuong_phap_xac_dinh_gia_cong_tac_xay_dung",
-      "code": "Phụ lục IV",
-      "title": "PHƯƠNG PHÁP XÁC ĐỊNH GIÁ CÔNG TÁC XÂY DỰNG VÀ GIÁ NHÓM CÔNG TÁC XÂY DỰNG",
-      "appendix_id": "phu_luc_iv",
-      "rel_path": "templates/phu_luc_iv_phuong_phap_xac_dinh_gia_cong_tac_xay_dung.md",
-      "sha256": "8462c1d21b00241f2560603ba4db0401e5635462e026767c8c4cc2d7cdeb63a3",
-      "pdf_page_start": 15,
-      "pdf_page_end": 15,
-      "referenced_by_clauses": [
-        "dieu-12-khoan-3"
-      ]
-    },
-    {
-      "template_id": "phu_luc_v_phuong_phap_xac_dinh_du_toan_chi_phi_khao_sat",
-      "code": "Phụ lục V",
-      "title": "PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG VÀ CHI PHÍ THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG",
-      "appendix_id": "phu_luc_v",
-      "rel_path": "templates/phu_luc_v_phuong_phap_xac_dinh_du_toan_chi_phi_khao_sat.md",
-      "sha256": "4f94c7e30575a9d34404025df883613d92f4136e83828103f76832e4888a234f",
-      "pdf_page_start": 15,
-      "pdf_page_end": 69,
-      "referenced_by_clauses": [
-        "dieu-14-khoan-1",
-        "dieu-16-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_vi_phuong_phap_xac_dinh_du_toan_chi_phi_tu_van",
-      "code": "Phụ lục VI",
-      "title": "PHƯƠNG PHÁP XÁC ĐỊNH DỰ TOÁN CHI PHÍ TƯ VẤN",
-      "appendix_id": "phu_luc_vi",
-      "rel_path": "templates/phu_luc_vi_phuong_phap_xac_dinh_du_toan_chi_phi_tu_van.md",
-      "sha256": "f1a267cfbd04744426a0c3700963616c260d4aec597aeb8f1f0c951b2555da1b",
-      "pdf_page_start": 69,
-      "pdf_page_end": 74,
-      "referenced_by_clauses": [
-        "dieu-14-khoan-1",
-        "dieu-14-khoan-2"
-      ]
-    },
-    {
-      "template_id": "phu_luc_vii_mau_01_cong_bo_gia_vat_lieu_xay_dung",
+      "template_id": "phu_luc_vii_mau_01_cong_bo_gia_vat_lieu_xay_dung_thang_quy",
       "code": "Mẫu số 01",
-      "title": "Công bố giá vật liệu xây dựng (tháng/quý/năm) trên địa bàn tỉnh/thành phố",
+      "title": "CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ",
       "appendix_id": "phu_luc_vii",
-      "rel_path": "templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung.md",
-      "sha256": "b85d17c6ecd3ae29f6398b24a5a91d1b8729f5e898061e199ef13e4ce630208f",
+      "rel_path": "templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung_thang_quy.md",
+      "sha256": "0cc4d799f995346650b1c96fe44e5cd2d16964bb4f2a35072de88e22fb837e8b",
       "pdf_page_start": 74,
-      "pdf_page_end": 76,
+      "pdf_page_end": 75,
       "referenced_by_clauses": [
         "dieu-11-khoan-3",
         "dieu-11-khoan-4",
@@ -109,14 +20,14 @@
       ]
     },
     {
-      "template_id": "phu_luc_vii_mau_02_cong_bo_gia_nhan_cong_xay_dung",
+      "template_id": "phu_luc_vii_mau_02_cong_bo_gia_nhan_cong_xay_dung_nam_tren",
       "code": "Mẫu số 02",
-      "title": "Công bố giá nhân công xây dựng năm trên địa bàn tỉnh/thành phố",
+      "title": "CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ",
       "appendix_id": "phu_luc_vii",
-      "rel_path": "templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung.md",
-      "sha256": "f4dc329450d16d1fc96f342ed6a8b88cf8cac8c482d26c41e195dd1aa6015f46",
+      "rel_path": "templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung_nam_tren.md",
+      "sha256": "612905d21b733481d671f5d05d0742a8a3f99dd7f5ffd1080775abaaf8afbbea",
       "pdf_page_start": 76,
-      "pdf_page_end": 77,
+      "pdf_page_end": 76,
       "referenced_by_clauses": [
         "dieu-11-khoan-3",
         "dieu-11-khoan-4",
@@ -126,12 +37,12 @@
     {
       "template_id": "phu_luc_vii_mau_03_cong_bo_gia_ca_may_va_thiet_bi_thi_cong",
       "code": "Mẫu số 03",
-      "title": "Công bố giá ca máy và thiết bị thi công năm trên địa bàn tỉnh/thành phố",
+      "title": "Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......",
       "appendix_id": "phu_luc_vii",
       "rel_path": "templates/phu_luc_vii/mau_03_cong_bo_gia_ca_may_va_thiet_bi_thi_cong.md",
-      "sha256": "7ed174b3515da0c5c2b5ad463e8954503ee1632f2e34dce5e21972647f6aa9fd",
+      "sha256": "e3026b7131a6fb3313edf2d115f9b4bf69d0a586e6b5cc25bd06194e2ca8bf96",
       "pdf_page_start": 77,
-      "pdf_page_end": 82,
+      "pdf_page_end": 81,
       "referenced_by_clauses": [
         "dieu-11-khoan-3",
         "dieu-11-khoan-4",
@@ -144,42 +55,42 @@
       "title": "Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_01_bao_cao_ket_qua_tham_tra_tong_muc_dau_tu.md",
-      "sha256": "7e5dd77b8c73f29570ab26520d0c86ab23b20f519d95044f536b9989a053d48c",
-      "pdf_page_start": 82,
-      "pdf_page_end": 82,
+      "sha256": "a44b513335e88cf83fce14d1438794b3bf969f07d1643d049914530e2d07bd13",
+      "pdf_page_start": 83,
+      "pdf_page_end": 85,
       "referenced_by_clauses": []
     },
     {
-      "template_id": "phu_luc_viii_mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau_tu_co_quan_chuyen_mon",
+      "template_id": "phu_luc_viii_mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau",
       "code": "Mẫu số 02",
       "title": "Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng",
       "appendix_id": "phu_luc_viii",
-      "rel_path": "templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau_tu_co_quan_chuyen_mon.md",
-      "sha256": "97fb5ee2c81c7d8a274f0edbfe6ead50b8ba8fd1956cb508aea9e0ad95567fa2",
-      "pdf_page_start": 82,
-      "pdf_page_end": 82,
+      "rel_path": "templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md",
+      "sha256": "7a83ffbaf928005af564a7e8c1605a90ca231013a1d8ca1baaa99e69781b60ba",
+      "pdf_page_start": 86,
+      "pdf_page_end": 88,
       "referenced_by_clauses": []
     },
     {
-      "template_id": "phu_luc_viii_mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau_tu_co_quan_duoc_giao",
+      "template_id": "phu_luc_viii_mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau",
       "code": "Mẫu số 03",
-      "title": "Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan/đơn vị được người quyết định đầu tư giao",
+      "title": "Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định",
       "appendix_id": "phu_luc_viii",
-      "rel_path": "templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau_tu_co_quan_duoc_giao.md",
-      "sha256": "248bde4dcbd93549a8332bfe3044ef350a04f0725840ba7296ddc1ebeaad42f2",
-      "pdf_page_start": 82,
-      "pdf_page_end": 82,
+      "rel_path": "templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md",
+      "sha256": "2e789a45f00a0552081482a470baffea64c4a34b6455e73e9ea170543d15b511",
+      "pdf_page_start": 89,
+      "pdf_page_end": 91,
       "referenced_by_clauses": []
     },
     {
-      "template_id": "phu_luc_viii_mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu_chu_dau_tu",
+      "template_id": "phu_luc_viii_mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu",
       "code": "Mẫu số 04",
-      "title": "Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án do Chủ đầu tư thẩm định",
+      "title": "Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo",
       "appendix_id": "phu_luc_viii",
-      "rel_path": "templates/phu_luc_viii/mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu_chu_dau_tu.md",
-      "sha256": "74945e1b394970b9a829635b82004e726a63d01baa3f8687123bf2af6682c4d9",
-      "pdf_page_start": 82,
-      "pdf_page_end": 82,
+      "rel_path": "templates/phu_luc_viii/mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu.md",
+      "sha256": "ec4d63eabd360a767688dc45c3e95a25e35793b0e9aeca20f6a106e60b3867ba",
+      "pdf_page_start": 92,
+      "pdf_page_end": 95,
       "referenced_by_clauses": []
     },
     {
@@ -188,30 +99,30 @@
       "title": "Báo cáo kết quả thẩm tra dự toán xây dựng công trình",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_05_bao_cao_ket_qua_tham_tra_du_toan_xay_dung.md",
-      "sha256": "9a1fb669f81a1c2397a637277ce4fdb86b57696a6e153a6a7626f3ec1852d75d",
-      "pdf_page_start": 82,
-      "pdf_page_end": 82,
+      "sha256": "29322d6f917b6ab3ec8912c01fa938634691afb7ba8d1192fd9ab75e86469058",
+      "pdf_page_start": 96,
+      "pdf_page_end": 98,
       "referenced_by_clauses": []
     },
     {
-      "template_id": "phu_luc_viii_mau_06_thong_bao_ket_qua_tham_dinh_du_toan_co_quan_chuyen_mon",
+      "template_id": "phu_luc_viii_mau_06_thong_bao_ket_qua_tham_dinh_du_toan_xay",
       "code": "Mẫu số 06",
-      "title": "Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng",
+      "title": "Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc hạng mục sử dụn",
       "appendix_id": "phu_luc_viii",
-      "rel_path": "templates/phu_luc_viii/mau_06_thong_bao_ket_qua_tham_dinh_du_toan_co_quan_chuyen_mon.md",
-      "sha256": "04f80d4ca7cd47b05567386ccfeb57b013de998897314d71ff49592f831cbe23",
-      "pdf_page_start": 82,
-      "pdf_page_end": 82,
+      "rel_path": "templates/phu_luc_viii/mau_06_thong_bao_ket_qua_tham_dinh_du_toan_xay.md",
+      "sha256": "fe87cdf20b40ae51d46e4522e6f4f24a037b10af6fe258d2d591d1b8774b79aa",
+      "pdf_page_start": 99,
+      "pdf_page_end": 101,
       "referenced_by_clauses": []
     },
     {
-      "template_id": "phu_luc_viii_mau_07_bao_cao_ket_qua_tham_dinh_du_toan_chu_dau_tu",
+      "template_id": "phu_luc_viii_mau_07_bao_cao_ket_qua_tham_dinh_du_toan_xay_dung",
       "code": "Mẫu số 07",
-      "title": "Báo cáo kết quả thẩm định dự toán xây dựng công trình của Chủ đầu tư / cơ quan chuyên môn trực thuộc người quyết định đầu tư",
+      "title": "Báo cáo kết quả thẩm định dự toán xây dựng công trình",
       "appendix_id": "phu_luc_viii",
-      "rel_path": "templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_chu_dau_tu.md",
-      "sha256": "639c5747d121cb4462fa7cf701ea2de5680ecd8aa4d0b30f1b33e88bcf1a5033",
-      "pdf_page_start": 82,
+      "rel_path": "templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_xay_dung.md",
+      "sha256": "1c7f5faa0a1ec4c1f73fcd9aa83b6203aac9328e40166a95b353f54eb03523e2",
+      "pdf_page_start": 102,
       "pdf_page_end": 104,
       "referenced_by_clauses": []
     }

@@ -2,7 +2,7 @@
   "schema_version": "2.5",
   "okf_spec": "v2.5 Universal",
   "doc_id": "thong_tu_40_2026_tt_bxd",
-  "total_tables": 11,
+  "total_tables": 9,
   "tables": [
     {
       "table_id": "bang_01",
@@ -12,7 +12,7 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 1. TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG",
       "title_source": "caption",
-      "rows_count": 20,
+      "rows_count": 19,
       "columns_count": 6,
       "headers": [
         "TT",
@@ -27,230 +27,10 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 5,
-      "pdf_page_end": 6,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_2_1",
-      "file_stem": "bang_2_1",
-      "table_number": "2.1",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "BẢNG 2.1. TỔNG HỢP DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH",
-      "title_source": "caption",
-      "rows_count": 12,
-      "columns_count": 6,
-      "headers": [
-        "TT",
-        "Nội dung chi phí",
-        "Giá trị trước thuế",
-        "Thuế GTGT",
-        "Giá trị sau thuế",
-        "Ký hiệu"
-      ],
-      "csv_path": "tables/csv/bang_2_1.csv",
-      "json_path": "tables/json/bang_2_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 6,
-      "pdf_page_end": 8,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_03",
-      "file_stem": "bang_03",
-      "table_number": "03",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 03 (PHỤ LỤC II)",
-      "title_source": "section_context",
-      "rows_count": 1,
-      "columns_count": 2,
-      "headers": [
-        "NGƯỜI LẬP\n(Ký, họ tên)",
-        "NGƯỜI CHỦ TRÌ\n(Ký, họ tên)"
-      ],
-      "csv_path": "tables/csv/bang_03.csv",
-      "json_path": "tables/json/bang_03.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_2_2",
-      "file_stem": "bang_2_2",
-      "table_number": "2.2",
-      "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 2.2. ĐỊNH MỨC CHI PHÍ GIÁN TIẾP",
-      "title_source": "caption",
-      "rows_count": 2,
-      "columns_count": 6,
-      "headers": [
-        "STT",
-        "Nội dung",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤15",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤50",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤100",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — >100"
-      ],
-      "csv_path": "tables/csv/bang_2_2.csv",
-      "json_path": "tables/json/bang_2_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 8,
-      "pdf_page_end": 9,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_2_3",
-      "file_stem": "bang_2_3",
-      "table_number": "2.3",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 2.3. ĐỊNH MỨC THU NHẬP CHỊU THUẾ TÍNH TRƯỚC",
-      "title_source": "caption",
-      "rows_count": 6,
-      "columns_count": 3,
-      "headers": [
-        "STT",
-        "Loại công trình[1]",
-        "Thu nhập chịu thuế tính trước"
-      ],
-      "csv_path": "tables/csv/bang_2_3.csv",
-      "json_path": "tables/json/bang_2_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 9,
-      "pdf_page_end": 9,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_2_4",
-      "file_stem": "bang_2_4",
-      "table_number": "2.4",
-      "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 2.4. ĐỊNH MỨC CHI PHÍ NHÀ TẠM",
-      "title_source": "caption",
-      "rows_count": 4,
-      "columns_count": 7,
-      "headers": [
-        "STT",
-        "Loại công trình",
-        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤ 15",
-        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤100",
-        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤500",
-        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤1000",
-        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — >1000"
-      ],
-      "csv_path": "tables/csv/bang_2_4.csv",
-      "json_path": "tables/json/bang_2_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 9,
-      "pdf_page_end": 11,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_07",
-      "file_stem": "bang_07",
-      "table_number": "07",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 07 (PHỤ LỤC II)",
-      "title_source": "section_context",
-      "rows_count": 12,
-      "columns_count": 5,
-      "headers": [
-        "STT",
-        "NỘI DUNG CHI PHÍ",
-        "CÁCH TÍNH",
-        "GIÁ TRỊ",
-        "KÝ HIỆU"
-      ],
-      "csv_path": "tables/csv/bang_07.csv",
-      "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_3_1",
-      "file_stem": "bang_3_1",
-      "table_number": "3.1",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 3.1. TỔNG HỢP DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH",
-      "title_source": "caption",
-      "rows_count": 13,
-      "columns_count": 6,
-      "headers": [
-        "TT",
-        "Nội dung chi phí",
-        "Giá trị trước thuế",
-        "Thuế GTGT",
-        "Giá trị sau thuế",
-        "Ký hiệu"
-      ],
-      "csv_path": "tables/csv/bang_3_1.csv",
-      "json_path": "tables/json/bang_3_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 11,
-      "pdf_page_end": 15,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_09",
-      "file_stem": "bang_09",
-      "table_number": "09",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 09 (PHỤ LỤC III)",
-      "title_source": "section_context",
-      "rows_count": 1,
-      "columns_count": 2,
-      "headers": [
-        "NGƯỜI LẬP\n(Ký, họ tên)",
-        "NGƯỜI CHỦ TRÌ\n(Ký, họ tên)"
-      ],
-      "csv_path": "tables/csv/bang_09.csv",
-      "json_path": "tables/json/bang_09.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_10",
-      "file_stem": "bang_10",
-      "table_number": "10",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 10 (PHỤ LỤC III)",
-      "title_source": "section_context",
-      "rows_count": 12,
-      "columns_count": 5,
-      "headers": [
-        "STT",
-        "NỘI DUNG CHI PHÍ",
-        "CÁCH TÍNH",
-        "GIÁ TRỊ",
-        "KÝ HIỆU"
-      ],
-      "csv_path": "tables/csv/bang_10.csv",
-      "json_path": "tables/json/bang_10.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
+      "pdf_page_end": 5,
+      "referenced_by_clauses": [
+        "phu-luc-i"
+      ]
     },
     {
       "table_id": "bang_04",
@@ -260,7 +40,7 @@
       "archetype": "HIERARCHICAL_GRID",
       "title": "Bảng 4. ĐỊNH MỨC CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH",
       "title_source": "caption",
-      "rows_count": 6,
+      "rows_count": 5,
       "columns_count": 9,
       "headers": [
         "STT",
@@ -281,7 +61,200 @@
       ],
       "pdf_page_start": 15,
       "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "phu-luc-iv"
+      ]
+    },
+    {
+      "table_id": "bang_06",
+      "file_stem": "bang_06",
+      "table_number": "06",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 06 (PHỤ LỤC II)",
+      "title_source": "section_context",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "STT",
+        "NỘI DUNG CHI PHÍ",
+        "CÁCH TÍNH",
+        "GIÁ TRỊ",
+        "KÝ HIỆU"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
       "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_08",
+      "file_stem": "bang_08",
+      "table_number": "08",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 08 (PHỤ LỤC III)",
+      "title_source": "section_context",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "STT",
+        "NỘI DUNG CHI PHÍ",
+        "CÁCH TÍNH",
+        "GIÁ TRỊ",
+        "KÝ HIỆU"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 13,
+      "pdf_page_end": 14,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_2_1",
+      "file_stem": "bang_2_1",
+      "table_number": "2.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "BẢNG 2.1. TỔNG HỢP DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH",
+      "title_source": "caption",
+      "rows_count": 11,
+      "columns_count": 6,
+      "headers": [
+        "TT",
+        "Nội dung chi phí",
+        "Giá trị trước thuế",
+        "Thuế GTGT",
+        "Giá trị sau thuế",
+        "Ký hiệu"
+      ],
+      "csv_path": "tables/csv/bang_2_1.csv",
+      "json_path": "tables/json/bang_2_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 6,
+      "pdf_page_end": 8,
+      "referenced_by_clauses": [
+        "phu-luc-ii"
+      ]
+    },
+    {
+      "table_id": "bang_2_2",
+      "file_stem": "bang_2_2",
+      "table_number": "2.2",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 2.2. ĐỊNH MỨC CHI PHÍ GIÁN TIẾP",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 6,
+      "headers": [
+        "STT",
+        "Nội dung",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤15",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤50",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — ≤100",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán thực hiện bảo dưỡng của công trình (tỷ đồng) — >100"
+      ],
+      "csv_path": "tables/csv/bang_2_2.csv",
+      "json_path": "tables/json/bang_2_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_2_3",
+      "file_stem": "bang_2_3",
+      "table_number": "2.3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 2.3. ĐỊNH MỨC THU NHẬP CHỊU THUẾ TÍNH TRƯỚC",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "Loại công trình[1]",
+        "Thu nhập chịu thuế tính trước"
+      ],
+      "csv_path": "tables/csv/bang_2_3.csv",
+      "json_path": "tables/json/bang_2_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_2_4",
+      "file_stem": "bang_2_4",
+      "table_number": "2.4",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 2.4. ĐỊNH MỨC CHI PHÍ NHÀ TẠM",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 7,
+      "headers": [
+        "STT",
+        "Loại công trình",
+        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤ 15",
+        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤100",
+        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤500",
+        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — ≤1000",
+        "Tổng chi phí thực hiện bảo dưỡng trước thuế của công trình (tỷ đồng) — >1000"
+      ],
+      "csv_path": "tables/csv/bang_2_4.csv",
+      "json_path": "tables/json/bang_2_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 9,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": [
+        "phu-luc-ii",
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_3_1",
+      "file_stem": "bang_3_1",
+      "table_number": "3.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 3.1. TỔNG HỢP DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH",
+      "title_source": "caption",
+      "rows_count": 12,
+      "columns_count": 6,
+      "headers": [
+        "TT",
+        "Nội dung chi phí",
+        "Giá trị trước thuế",
+        "Thuế GTGT",
+        "Giá trị sau thuế",
+        "Ký hiệu"
+      ],
+      "csv_path": "tables/csv/bang_3_1.csv",
+      "json_path": "tables/json/bang_3_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 11,
+      "pdf_page_end": 14,
+      "referenced_by_clauses": [
+        "phu-luc-iii"
+      ]
     }
   ]
 }

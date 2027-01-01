@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.5",
+  "table_id": "bang_5_1",
+  "table_number": "5.1",
+  "part_id": null,
+  "title": "Bảng 5.1: CHỈ SỐ GIÁ XÂY DỰNG CÔNG TRÌNH THÁNG/QUÝ..... NĂM TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ...",
+  "title_source": "caption",
+  "archetype": "FLAT_MATRIX",
+  "unit": null,
+  "rows_count": 20,
+  "columns_count": 3,
+  "headers": [
+    "STT",
+    "Loại công trình",
+    "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)"
+  ],
+  "rows": [
+    {
+      "STT": "I",
+      "Loại công trình": "Công trình dân dụng",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình nhà ở",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình giáo dục",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "…",
+      "Loại công trình": "…",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "II",
+      "Loại công trình": "Công trình công nghiệp",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình sản xuất vật liệu xây dựng",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình luyện kim và cơ khí chế tạo",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "…",
+      "Loại công trình": "…",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "III",
+      "Loại công trình": "Công trình hạ tầng kỹ thuật",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình cấp nước",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình thoát nước",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "…",
+      "Loại công trình": "…",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "IV",
+      "Loại công trình": "Công trình giao thông",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình đường bộ",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình cầu",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "…",
+      "Loại công trình": "…",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "V",
+      "Loại công trình": "Công trình nông nghiệp và môi trường",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "1",
+      "Loại công trình": "Công trình thủy lợi",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "2",
+      "Loại công trình": "Công trình đê điều",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    },
+    {
+      "STT": "…",
+      "Loại công trình": "…",
+      "So với năm gốc 202.... Vùng/Khu vực... (TP/tỉnh..., phường/xã,..,.)": ""
+    }
+  ],
+  "footnotes": []
+}

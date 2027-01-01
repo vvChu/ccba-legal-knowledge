@@ -1,0 +1,20 @@
+{
+  "schema_version": "2.5",
+  "okf_spec": "v2.5 Universal",
+  "doc_id": "nghi_dinh_115_2024_nd_cp",
+  "total_annexes": 1,
+  "annexes": [
+    {
+      "annex_id": "phu_luc_01_quy_trinh_lua_chon_nha_dau_tu",
+      "code": "Phụ lục I",
+      "title": "Phụ lục I",
+      "normative_status": "quy_dinh",
+      "rel_path": "annexes/phu_luc_01_quy_trinh_lua_chon_nha_dau_tu.md",
+      "sha256": "1b1c225c6d80ff7dea175f704ab48604f60157da2a8edcbce555fd102efaf57c",
+      "clauses_count": 0,
+      "pdf_page_start": 112,
+      "pdf_page_end": 112,
+      "referenced_by_clauses": []
+    }
+  ]
+}

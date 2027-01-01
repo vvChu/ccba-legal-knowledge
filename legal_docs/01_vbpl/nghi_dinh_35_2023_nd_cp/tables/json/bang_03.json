@@ -1,12 +1,31 @@
 {
+  "schema_version": "2.5",
   "table_id": "bang_03",
-  "title": "Bảng 03",
+  "table_number": "03",
+  "part_id": null,
+  "title": "Bảng 03 (PHỤ LỤC VII)",
+  "title_source": "section_context",
+  "archetype": "HIERARCHICAL_GRID",
+  "unit": null,
   "rows_count": 1,
-  "columns_count": 2,
+  "columns_count": 6,
   "headers": [
-    "",
-    "ĐẠI DIỆNTỔ CHỨC HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG(Ký tên, đóng dấu)"
+    "STT",
+    "Lĩnh vực hoạt động xây dựng",
+    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I",
+    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II",
+    "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III",
+    "Ghi chú"
   ],
-  "records": [],
+  "rows": [
+    {
+      "STT": "3.1",
+      "Lĩnh vực hoạt động xây dựng": "Thiết kế kết cấu công trình",
+      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng I": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các kết cấu dạng nhà, cột, trụ, tháp, bể chứa, si lô, tuyến ống/cống, tuyến cáp treo vận chuyển người và các dạng kết cấu khác của tất cả các cấp công trình.",
+      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng II": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các kết cấu dạng nhà, cột, trụ, tháp, bể chứa, si lô, tuyến ống/cống, tuyến cáp treo vận chuyển người và các dạng kết cấu khác của công trình từ cấp II trở xuống",
+      "Phạm vi hoạt động xây dựng của chứng chỉ hành nghề — Hạng III": "Được làm chủ nhiệm thiết kế xây dựng, chủ trì thiết kế, thẩm tra thiết kế các kết cấu dạng nhà, cột, trụ, tháp, bể chứa, si lô, tuyến ống/cống, tuyến cáp treo vận chuyển người và các dạng kết cấu khác của công trình từ cấp III trở xuống",
+      "Ghi chú": ""
+    }
+  ],
   "footnotes": []
 }

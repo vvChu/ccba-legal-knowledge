@@ -6,7 +6,7 @@ description: TEMP CONVERT — temp_convert
 tags:
 - tcvn
 - tieu_chuan_ky_thuat
-timestamp: '2026-08-26T00:00:00Z'
+timestamp: ''
 resource: legal_docs/03_tcvn/temp_convert/temp_convert.md
 id: temp_convert
 doc_id: temp_convert
@@ -21,7 +21,7 @@ pdf_anchor:
   path: ./sources/temp_convert.pdf
   sha256: 68f56e36b6ce9d5f4244154249db15e62eaae32bcaaa29013b47d5305dfddcba
   cong_bao_number: Đang cập nhật
-  pdf_origin: born_digital_vector_pdf
+  pdf_origin: docx_vector_rendered
 artifacts:
   tables_dir: ./tables/
   tables_catalog: ./tables/tables_catalog.json

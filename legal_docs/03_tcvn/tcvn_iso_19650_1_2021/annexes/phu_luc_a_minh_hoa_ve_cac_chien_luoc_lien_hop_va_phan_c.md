@@ -90,15 +90,15 @@ Lời giới thiệu
 ## 3  THUẬT NGỮ, ĐỊNH NGHĨA VÀ KÝ HIỆU
 
 
-<a id="muc-3-1"></a>
+<a id="phu-luc-a-muc-3-1"></a>
 ### 3.1  Thuật ngữ chung
 
 
-<a id="muc-3-2"></a>
+<a id="phu-luc-a-muc-3-2"></a>
 ### 3.2  Các thuật ngữ liên quan đến tài sản và dự án
 
 
-<a id="muc-3-3"></a>
+<a id="phu-luc-a-muc-3-3"></a>
 ### 3.3  Các thuật ngữ liên quan đến quản lý thông tin
 
 
@@ -106,15 +106,15 @@ Lời giới thiệu
 ## 4  THÔNG TIN TÀI SẢN VÀ THÔNG TIN DỰ ÁN, CÁC QUAN ĐIỂM VÀ PHỐI HỢP LÀM VIỆC
 
 
-<a id="muc-4-1"></a>
+<a id="phu-luc-a-muc-4-1"></a>
 ### 4.1  Nguyên tắc
 
 
-<a id="muc-4-2"></a>
+<a id="phu-luc-a-muc-4-2"></a>
 ### 4.2  Quản lý thông tin theo bộ TCVN 14177
 
 
-<a id="muc-4-3"></a>
+<a id="phu-luc-a-muc-4-3"></a>
 ### 4.3  Các quan điểm về quản lý thông tin
 
 
@@ -122,31 +122,31 @@ Lời giới thiệu
 ## 5  XÁC ĐỊNH YÊU CẦU THÔNG TIN VÀ KẾT QUẢ CỦA CÁC MÔ HÌNH THÔNG TIN
 
 
-<a id="muc-5-1"></a>
+<a id="phu-luc-a-muc-5-1"></a>
 ### 5.1  Nguyên tắc
 
 
-<a id="muc-5-2"></a>
+<a id="phu-luc-a-muc-5-2"></a>
 ### 5.2  Yêu cầu thông tin tổ chức (OIR)
 
 
-<a id="muc-5-3"></a>
+<a id="phu-luc-a-muc-5-3"></a>
 ### 5.3  Yêu cầu thông tin tài sản (AIR)
 
 
-<a id="muc-5-4"></a>
+<a id="phu-luc-a-muc-5-4"></a>
 ### 5.4  Yêu cầu thông tin dự án (PIR)
 
 
-<a id="muc-5-5"></a>
+<a id="phu-luc-a-muc-5-5"></a>
 ### 5.5  Yêu cầu thông tin trao đổi (EIR)
 
 
-<a id="muc-5-6"></a>
+<a id="phu-luc-a-muc-5-6"></a>
 ### 5.6  Mô hình thông tin tài sản (AIM)
 
 
-<a id="muc-5-7"></a>
+<a id="phu-luc-a-muc-5-7"></a>
 ### 5.7  Mô hình thông tin dự án (PIM)
 
 
@@ -154,15 +154,15 @@ Lời giới thiệu
 ## 6  CHU KỲ CHUYỂN GIAO THÔNG TIN
 
 
-<a id="muc-6-1"></a>
+<a id="phu-luc-a-muc-6-1"></a>
 ### 6.1  Nguyên tắc
 
 
-<a id="muc-6-2"></a>
+<a id="phu-luc-a-muc-6-2"></a>
 ### 6.2  Sự liên kết với vòng đời tài sản
 
 
-<a id="muc-6-3"></a>
+<a id="phu-luc-a-muc-6-3"></a>
 ### 6.3  Thiết lập các yêu cầu thông tin và kế hoạch chuyển giao thông tin
 
 
@@ -170,19 +170,19 @@ Lời giới thiệu
 ## 7  CÁC CHỨC NĂNG QUẢN LÝ THÔNG TIN DỰ ÁN VÀ THÔNG TIN TÀI SẢN
 
 
-<a id="muc-7-1"></a>
+<a id="phu-luc-a-muc-7-1"></a>
 ### 7.1  Nguyên tắc
 
 
-<a id="muc-7-2"></a>
+<a id="phu-luc-a-muc-7-2"></a>
 ### 7.2  Các chức năng quản lý thông tin tài sản
 
 
-<a id="muc-7-3"></a>
+<a id="phu-luc-a-muc-7-3"></a>
 ### 7.3  Các chức năng quản lý thông tin dự án
 
 
-<a id="muc-7-4"></a>
+<a id="phu-luc-a-muc-7-4"></a>
 ### 7.4  Các chức năng quản lý thông tin nhiệm vụ
 
 
@@ -190,11 +190,11 @@ Lời giới thiệu
 ## 8  NĂNG LỰC VÀ KHẢ NĂNG CỦA NHÓM CHUYỂN GIAO
 
 
-<a id="muc-8-1"></a>
+<a id="phu-luc-a-muc-8-1"></a>
 ### 8.1  Nguyên tắc
 
 
-<a id="muc-8-2"></a>
+<a id="phu-luc-a-muc-8-2"></a>
 ### 8.2  Đánh giá năng lực và khả năng
 
 
@@ -206,19 +206,19 @@ Lời giới thiệu
 ## 10  KẾ HOẠCH CHUYỂN GIAO THÔNG TIN
 
 
-<a id="muc-10-1"></a>
+<a id="phu-luc-a-muc-10-1"></a>
 ### 10.1  Nguyên tắc
 
 
-<a id="muc-10-2"></a>
+<a id="phu-luc-a-muc-10-2"></a>
 ### 10.2  Thời điểm chuyển giao thông tin
 
 
-<a id="muc-10-3"></a>
+<a id="phu-luc-a-muc-10-3"></a>
 ### 10.3  Ma trận trách nhiệm
 
 
-<a id="muc-10-4"></a>
+<a id="phu-luc-a-muc-10-4"></a>
 ### 10.4  Xác định chiến lược liên hợp và cấu trúc phân chia cho các công-te-nơ thông tin
 
 
@@ -226,15 +226,15 @@ Lời giới thiệu
 ## 11  QUẢN LÝ VIỆC HỢP TÁC TẠO LẬP THÔNG TIN
 
 
-<a id="muc-11-1"></a>
+<a id="phu-luc-a-muc-11-1"></a>
 ### 11.1  Nguyên tắc
 
 
-<a id="muc-11-2"></a>
+<a id="phu-luc-a-muc-11-2"></a>
 ### 11.2  Mức độ nhu cầu thông tin
 
 
-<a id="muc-11-3"></a>
+<a id="phu-luc-a-muc-11-3"></a>
 ### 11.3  Chất lượng thông tin
 
 
@@ -242,31 +242,31 @@ Lời giới thiệu
 ## 12  GIẢI PHÁP VÀ QUY TRÌNH MÔI TRƯỜNG DỮ LIỆU CHUNG (CDE)
 
 
-<a id="muc-12-1"></a>
+<a id="phu-luc-a-muc-12-1"></a>
 ### 12.1  Nguyên tắc
 
 
-<a id="muc-12-2"></a>
+<a id="phu-luc-a-muc-12-2"></a>
 ### 12.2  Trạng thái công việc đang tiến hành
 
 
-<a id="muc-12-3"></a>
+<a id="phu-luc-a-muc-12-3"></a>
 ### 12.3  Quá trình chuyển đổi kiểm tra/xem xét/phê duyệt
 
 
-<a id="muc-12-4"></a>
+<a id="phu-luc-a-muc-12-4"></a>
 ### 12.4  Trạng thái chia sẻ
 
 
-<a id="muc-12-5"></a>
+<a id="phu-luc-a-muc-12-5"></a>
 ### 12.5  Chuyển đổi tình trạng xem xét/phê duyệt
 
 
-<a id="muc-12-6"></a>
+<a id="phu-luc-a-muc-12-6"></a>
 ### 12.6  Trạng thái đã xuất
 
 
-<a id="muc-12-7"></a>
+<a id="phu-luc-a-muc-12-7"></a>
 ### 12.7  Trạng thái lưu trữ
 
 

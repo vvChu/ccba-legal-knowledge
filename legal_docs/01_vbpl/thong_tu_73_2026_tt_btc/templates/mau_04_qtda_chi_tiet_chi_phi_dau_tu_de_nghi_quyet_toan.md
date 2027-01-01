@@ -1,12 +1,14 @@
 ---
-title: Mẫu số 04/QTDA - Mẫu số 04/QTDA — Chi tiết chi phí đầu tư đề nghị quyết toán
+title: 'Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số
+  04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu
+  số 04/QTDA - Mẫu số '
 document_number: 73/2026/TT-BTC
 form_number: Mẫu số 04/QTDA
 type: form_template
 document: 73/2026/TT-BTC
 ---
 
-# Mẫu số 04/QTDA — Mẫu số 04/QTDA — Chi tiết chi phí đầu tư đề nghị quyết toán
+# Mẫu số 04/QTDA — Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 04/QTDA - Mẫu số 
 ## CHI TIẾT CHI PHÍ ĐẦU TƯ ĐỀ NGHỊ QUYẾT TOÁN
 
 > [!NOTE]

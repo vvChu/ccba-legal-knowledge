@@ -1,33 +1,32 @@
 ---
-title: Mẫu số 01 - PHIẾU ĐỀ NGHỊ ĐĂNG TẢI THÔNG TIN
+title: Mẫu số 01 - Phiếu đề nghị đăng tải thông tin
 document: 39/2026/TT-BXD
 appendix: Phụ lục IV
 form_number: Mẫu số 01
 type: form_template
-usage: Biểu mẫu chuẩn hóa phục vụ AI Copywriting, QC Audit & Sinh Hồ Sơ
 ---
 
-# Mẫu số 01 — PHIẾU ĐỀ NGHỊ ĐĂNG TẢI THÔNG TIN
-*(Kèm theo Phụ lục IV 39/2026/TT-BXD)*
+# Mẫu số 01 — Phiếu đề nghị đăng tải thông tin
+*(Kèm theo 39/2026/TT-BXD)*
 ---
 
-__Mẫu số 01. Phiếu đề nghị đăng tải thông tin__
+**Mẫu số 01. Phiếu đề nghị đăng tải thông tin**
 
-__TÊN CƠ QUAN/TỔ CHỨC  
-………………  
--------__
+**TÊN CƠ QUAN/TỔ CHỨC
+………………
+-------**
 
-__CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM  
-Độc lập - Tự do - Hạnh phúc   
----------------__
+**CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc 
+---------------**
 
 *……, ngày … tháng … năm ……*
 
-__PHIẾU ĐỀ NGHỊ ĐĂNG TẢI THÔNG TIN__
+**PHIẾU ĐỀ NGHỊ ĐĂNG TẢI THÔNG TIN**
 
 Kính gửi: *(tên cơ quan quản lý, vận hành hệ thống)*
 
-__1. Thông tin cơ quan/tổ chức__
+**1. Thông tin cơ quan/tổ chức**
 
 - Tên tổ chức: .......................................................................................................
 
@@ -43,7 +42,7 @@ __1. Thông tin cơ quan/tổ chức__
 
 - Phạm vi hoạt động: .........................................................................................
 
-__2. Thông tin đề nghị đăng tải__
+**2. Thông tin đề nghị đăng tải**
 
 - Loại thông tin, dữ liệu (định mức, giá…):
 
@@ -51,24 +50,24 @@ __2. Thông tin đề nghị đăng tải__
 
 .........................................................................................................................
 
-__3. Cơ sở, căn cứ của thông tin, dữ liệu__
+**3. Cơ sở, căn cứ của thông tin, dữ liệu**
 
 - Nguồn hình thành..............................................................................................
 
 ................................................................................................................................
 
-__4. Cam kết__
+**4. Cam kết**
 
-**1.** *(tên cơ quan, tổ chức đề nghị đăng tải)* cam kết thông tin đề nghị đăng tải là trung thực và có nguồn gốc chính thống.
+1. *(tên cơ quan, tổ chức đề nghị đăng tải)* cam kết thông tin đề nghị đăng tải là trung thực và có nguồn gốc chính thống.
 
-**2.** Thông tin đã được kiểm tra, rà soát trước khi cung cấp;* (tên cơ quan, tổ chức đề nghị đăng tải)* chịu trách nhiệm trước pháp luật về nội dung đã cung cấp.
+2. Thông tin đã được kiểm tra, rà soát trước khi cung cấp; *(tên cơ quan, tổ chức đề nghị đăng tải)* chịu trách nhiệm trước pháp luật về nội dung đã cung cấp.
 
-**3.** Trường hợp phát hiện sai sót hoặc cần điều chỉnh; *(tên cơ quan, tổ chức đề nghị đăng tải)* có trách nhiệm kịp thời cập nhật, bổ sung hoặc hiệu chỉnh theo quy định.
+3. Trường hợp phát hiện sai sót hoặc cần điều chỉnh; *(tên cơ quan, tổ chức đề nghị đăng tải)* có trách nhiệm kịp thời cập nhật, bổ sung hoặc hiệu chỉnh theo quy định.
 
-__*  
-Nơi nhận:  
-*__- Như kính gửi;  
+***
+Nơi nhận:
+***- Như kính gửi;
 - Lưu….
 
-__THỦ TRƯỞNG CƠ QUAN/TỔ CHỨC  
-__*(Ký tên, đóng dấu)*
+**THỦ TRƯỞNG CƠ QUAN/TỔ CHỨC
+***(Ký tên, đóng dấu)*
