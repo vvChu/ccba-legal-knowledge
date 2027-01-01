@@ -13,3 +13,7 @@
 
 **CHÚ DẪN:**
 1 - Cấu kiện có tải trọng cục bộ tác dụng;
+2 - Diện tích chịu nén cục bộ $A_{b,loc}$;
+3 - Diện tích tính toán lớn nhất $A_{b,max}$;
+4 - Trọng tâm của các diện tích $A_{b,loc}$ và $ A_{b,max}$;
+5 - Vùng tối thiểu cần đặt lưới thép mà trong đó lưới thép được kể đến trong tính toán.

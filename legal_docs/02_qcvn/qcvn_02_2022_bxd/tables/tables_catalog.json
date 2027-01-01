@@ -167,15 +167,17 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bang 07",
       "title_source": "caption",
-      "rows_count": 3,
+      "rows_count": 2,
       "columns_count": 1,
       "headers": [
         "I. Kiểu công trình (Nhà xây dựng thiếu biện pháp kháng chấn) Kiểu A: Nhà xây tường bằng đá có độ cứng kém, kiến trúc nông thôn; nhà xây tường bằng đất phiến, bằng đất sét. Kiểu B: Nhà gạch thông thường, nhà kiểu khối lớn và bằng vật liệu đúc sẵn, nhà kiến trúc nửa gỗ, nhà xây bằng đá đẽo cứng. Kiểu C: Nhà bằng bê tông cốt sắt, nhà bằng gỗ tốt."
       ],
       "csv_path": "tables/csv/bang_07.csv",
       "json_path": "tables/json/bang_07.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "1) Nguồn: Phụ lục VIII, A., Quyết định số 18/2021/QĐ-TTg của TTCP ngày 22/4/2021."
+      ],
       "pdf_page_start": 105,
       "pdf_page_end": 105,
       "referenced_by_clauses": []

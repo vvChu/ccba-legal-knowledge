@@ -13,3 +13,6 @@
 
 **CHÚ DẪN:**
 1 - Vách cứng;
+2 - Mảng tường thuộc phạm vi các tầng.
+**CHÚ THÍCH:**
+Đường nét liền chỉ sơ đồ ban đầu của khung trước khi chịu tải trọng.

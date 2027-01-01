@@ -308,7 +308,7 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 8,
+      "footnotes_count": 9,
       "footnotes": [
         "CHÚ THÍCH: &nbsp;&nbsp;\\- <sup>(a)</sup> Cũng có thể dùng được cho điện cực đặt trong bê tông;",
         "&nbsp;&nbsp;\\- <sup>(b)</sup> Không có lớp phủ;",
@@ -316,7 +316,8 @@
         "&nbsp;&nbsp;\\- <sup>(d)</sup> Điện cực được coi như đặt trên mặt đất nếu được lắp đặt ở độ sâu không quá 0,5 m;",
         "&nbsp;&nbsp;\\- $^{(đ)}$ Trường hợp mạ nhúng liên tục, hiện tại về kỹ thuật chỉ đạt được chiều dày 50 m;",
         "&nbsp;&nbsp;\\- <sup>(e)</sup> Nếu nguy cơ ăn mòn và hỏng về mặt cơ học thấp thì có thể dùng tiết diện 16 $mm^{2}$;",
-        "&nbsp;&nbsp;\\- <sup>(g)</sup> Dẹt có lượn tròn ở mép."
+        "&nbsp;&nbsp;\\- <sup>(g)</sup> Dẹt có lượn tròn ở mép.",
+        "&nbsp;&nbsp;\\- $^{(đ)}$ Trường hợp mạ nhúng liên tục, hiện tại về kỹ thuật chỉ đạt được chiều dày 50 µm;"
       ],
       "pdf_page_start": 64,
       "pdf_page_end": 64,
@@ -467,8 +468,7 @@
       "footnotes": [
         "(a) 50 mm² (đường kính 8 mm) có thể giảm xuống 25 mm² đối với các ứng dụng trong đó độ bền cơ không phải là yêu cầu quan trọng. Cần phải xem xét trường hợp này để giảm khoảng cách giữa các kẹp định vị.",
         "(b) Dùng cho kim thu sét và điện cực đất. Đối với kim thu sét trong trường hợp ứng suất cơ học như tải trọng do gió không quan trọng, đường kính 9,5 mm, chiều dài kim 1 m có thể được sử dụng.",
-        "(c) Nếu các yêu cầu về nhiệt và cơ là quan trọng thì phải tăng các trị số này lên thành 75 mm².",
-        "&nbsp;&nbsp;\\- <sup>(c)</sup> Nếu các yêu cầu về nhiệt và cơ là quan trọng thì phải tăng các trị số này lên thành 75 $mm^{2}$."
+        "(c) Nếu các yêu cầu về nhiệt và cơ là quan trọng thì phải tăng các trị số này lên thành 75 mm²."
       ],
       "pdf_page_start": 70,
       "pdf_page_end": 70,

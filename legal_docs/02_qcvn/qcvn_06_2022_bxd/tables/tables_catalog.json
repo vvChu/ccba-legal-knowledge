@@ -182,7 +182,7 @@
         "1) Bảng này áp dụng cho nhà, công trình, khoang cháy, gian phòng hoặc nhóm các phòng có công năng liên quan với nhau."
       ],
       "pdf_page_start": 19,
-      "pdf_page_end": 22,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
         "muc-1-1-3",
         "muc-2-5-5-1",
@@ -212,7 +212,7 @@
         "CHÚ THÍCH 1: Lưu lượng nước cho chữa cháy ngoài nhà trong khu dân cư phải không nhỏ hơn lưu lượng nước chữa cháy cho nhà theo Bảng 8. CHÚ THÍCH 2: Khi thực hiện cấp nước theo vùng, lưu lượng nước cho chữa cháy ngoài nhà và số đám cháy đồng thời theo từng vùng được lấy phụ thuộc vào số dân sống trong vùng. CHÚ THÍCH 3: Số đám cháy đồng thời và lưu lượng nước cho 1 đám cháy cho một vùng có số dân trên 1 triệu người thì tuân theo luận chứng của các yêu cầu kỹ thuật đặc biệt. CHÚ THÍCH 4: Đối với hệ thống các cụm đường ống nhóm (chung) số đám cháy đồng thời lấy phụ thuộc vào tổng số dân trong các cụm có kết nối với hệ thống đường ống. Lưu lượng nước để hồi phục lượng nước chữa cháy theo cụm đường ống nhóm được xác định bằng tổng lượng nước cho khu dân cư (tương ứng với số đám cháy đồng thời) tối đa để chữa cháy tuân theo quy định tại 5.1.3.3 và 5.1.3.4. CHÚ THÍCH 5: Số đám cháy tính toán đồng thời trong khu dân cư phải bao gồm cả các đám cháy của nhà sản xuất và nhà kho trong khu dân cư đó. Khi đó lưu lượng nước tính toán bao gồm cả lưu lượng nước để chữa cháy tương ứng cho các nhà đó, nhưng không nhỏ hơn giá trị trong Bảng 7."
       ],
       "pdf_page_start": 38,
-      "pdf_page_end": 39,
+      "pdf_page_end": 42,
       "referenced_by_clauses": [
         "muc-5-1-2-1",
         "muc-5-1-2-3"
@@ -244,7 +244,7 @@
         "1) Đối với nhà thuộc khu vực làng, xã (nông thôn) lấy lưu lượng nước cho 1 đám cháy là 5 L/s."
       ],
       "pdf_page_start": 39,
-      "pdf_page_end": 39,
+      "pdf_page_end": 42,
       "referenced_by_clauses": [
         "muc-5-1-2-2",
         "muc-5-1-2-3",
@@ -280,7 +280,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 39,
-      "pdf_page_end": 42,
+      "pdf_page_end": 41,
       "referenced_by_clauses": [
         "muc-5-1-2-3"
       ]
@@ -371,7 +371,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 44,
-      "pdf_page_end": 47,
+      "pdf_page_end": 45,
       "referenced_by_clauses": [
         "muc-5-2-1",
         "muc-5-2-3"
@@ -409,7 +409,7 @@
         "1) DN - Viết tắt của Diameter Nominal - Đường kính trong danh nghĩa, đơn vị tính bằng milimét (mm)."
       ],
       "pdf_page_start": 45,
-      "pdf_page_end": 46,
+      "pdf_page_end": 45,
       "referenced_by_clauses": [
         "muc-5-2-1"
       ]
@@ -437,7 +437,7 @@
         "1) Không yêu cầu có bãi đỗ xe chữa cháy đối vốn nhà có số người sử dụng trên mỗi tầng, tính theo Bảng G 9 (Phụ lục G), không vượt quá 50 người và khoảng cách từ đường cho xe chữa cháy đến họng tiếp nước vào nhà không được lớn hơn 18 m."
       ],
       "pdf_page_start": 48,
-      "pdf_page_end": 49,
+      "pdf_page_end": 51,
       "referenced_by_clauses": [
         "muc-6-2-1-2",
         "muc-6-2-2-2"
@@ -523,7 +523,7 @@
         "1) Các bộ phận của nhà như các tường chịu lực, cột chịu lực, hệ giằng, vách cứng, các bộ phận của sàn (dầm xà hoặc tấm sàn) được xếp vào loại các bộ phận chịu lực của nhà nếu chúng tham gia vào việc bảo đảm sự ổn định tổng thể và sự bất biến hình của nhà khi có cháy. Các bộ phận chịu lực mà không tham gia vào việc bảo đảm ổn định tổng thể của nhà phải được đơn vị thiết kế chỉ dân trong tài liệu kỹ thuật của nhà."
       ],
       "pdf_page_start": 59,
-      "pdf_page_end": 66,
+      "pdf_page_end": 61,
       "referenced_by_clauses": [
         "muc-4-3-2-1",
         "muc-4-3-3-1",
@@ -555,7 +555,7 @@
         "CHÚ THÍCH 1: Các thông số thử nghiệm được xác định theo tiêu chuẩn quốc gia hiện hành hoặc tiêu chuẩn tương đương về phương pháp thử tính cháy của vật liệu xây dựng CHÚ THÍCH 2: Nếu thử nghiệm theo TCVN 12695 (ISO 1182), các vật liệu đáp ứng các yêu cầu sau cũng được xếp vào nhóm vật liệu cháy yếu Ch1: - Mức gia tăng nhiệt độ của lò đốt không quá 50 °C; - Khối lượng mẫu bị giảm không quá 50 %; - Thời gian kéo dài của ngọn lửa không quá 20 s."
       ],
       "pdf_page_start": 67,
-      "pdf_page_end": 68,
+      "pdf_page_end": 69,
       "referenced_by_clauses": [
         "muc-B-1-2"
       ]
@@ -752,7 +752,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 69,
-      "pdf_page_end": 70,
+      "pdf_page_end": 69,
       "referenced_by_clauses": [
         "muc-B-2"
       ]
@@ -778,7 +778,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 69,
-      "pdf_page_end": 70,
+      "pdf_page_end": 69,
       "referenced_by_clauses": [
         "muc-3-5-3",
         "muc-A-2-2-5-3",
@@ -804,7 +804,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 70,
-      "pdf_page_end": 71,
+      "pdf_page_end": 70,
       "referenced_by_clauses": [
         "muc-2-5-6-2-4",
         "muc-C-1",
@@ -892,7 +892,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 81,
-      "pdf_page_end": 81,
+      "pdf_page_end": 82,
       "referenced_by_clauses": [
         "muc-e-3-3"
       ]
@@ -1071,7 +1071,7 @@
         "CHÚ THÍCH: Nguyên tắc xác định giới hạn chịu lửa của các cấu kiện xem thêm phần 2."
       ],
       "pdf_page_start": 84,
-      "pdf_page_end": 84,
+      "pdf_page_end": 87,
       "referenced_by_clauses": [
         "muc-F-1"
       ]
@@ -1199,7 +1199,7 @@
         "1) Vermiculite/thạch cao phải có tỷ lệ phối trộn theo thể tích nằm trong khoảng 1,5:1 đến 2:1."
       ],
       "pdf_page_start": 86,
-      "pdf_page_end": 87,
+      "pdf_page_end": 88,
       "referenced_by_clauses": [
         "muc-F-4"
       ]
@@ -1609,7 +1609,7 @@
         "CHÚ THÍCH 1: Quy định về số tầng (chiều cao PCCC cho phép), diện tích khoang cháy của các nhà thuộc nhóm nguy hiểm cháy theo công năng F1.3 có chiều cao PCCC từ trên 75 m đến 150 m được quy định tại Phụ lục A. CHÚ THÍCH 2: Các bộ phận chịu lực của nhà hai tầng có bậc chịu lửa IV phải có giới hạn chịu lửa không thấp hơn R 30."
       ],
       "pdf_page_start": 97,
-      "pdf_page_end": 98,
+      "pdf_page_end": 101,
       "referenced_by_clauses": [
         "muc-H-1"
       ]
@@ -1734,7 +1734,7 @@
         "CHÚ THÍCH 1: Bảng này được áp dụng cho các loại nhà công cộng được đề cập trong H.2.1, trừ khi có quy định khác nêu tại H.2.2 đến H.2.12. CHÚ THÍCH 2: Dấu “-” trong bảng có nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng. CHÚ THÍCH 3: Trong nhà có bậc chịu lửa IV với chiều cao 2 tầng thì kết cấu chịu lực của nhà phải có giới hạn chịu lửa không thấp hơn R 45. CHÚ THÍCH 4: Quy định về số tầng (chiều cao PCCC cho phép), diện tích khoang cháy của các nhà công cộng có chiều cao PCCC từ trên 50 m đến 150 m được quy định tại Phụ lục A."
       ],
       "pdf_page_start": 97,
-      "pdf_page_end": 100,
+      "pdf_page_end": 99,
       "referenced_by_clauses": [
         "muc-H-2-1-2-5",
         "muc-H-2-5-1",
@@ -1798,7 +1798,7 @@
         "CHÚ THÍCH 1: Dấu \"-\" nghĩa là nhà có bậc chịu lửa theo hàng ngang tương ứng thì không thể có số tầng theo cột dọc tương ứng. CHÚ THÍCH 2: Trong các nhà của các cơ sở thương mại 1 tầng có bậc chịu lửa III, trừ các cơ sở kinh doanh sơn và véc ni, các vật liệu xây dựng hoàn thiện, phụ tùng, phụ kiện ô tô, thảm, đồ nội thất, cho phép tăng gấp đôi diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy với điều kiện phải ngăn cách gian bán hàng với các phòng khác bằng tường ngăn cháy loại 2. CHÚ THÍCH 3: Đối với nhà cửa hàng có bậc chịu lửa I và II, cho phép tăng chiều cao của nhà thêm 1 tầng nếu chỉ bố trí kho hàng, các gian phòng phục vụ, dịch vụ và phòng kỹ thuật ở tầng trên cùng. CHÚ THÍCH 4: Số tầng được tính bằng số các tầng trên mặt đất không kể tầng kỹ thuật trên cùng."
       ],
       "pdf_page_start": 98,
-      "pdf_page_end": 98,
+      "pdf_page_end": 100,
       "referenced_by_clauses": [
         "muc-H-2-3"
       ]
@@ -1824,7 +1824,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 99,
-      "pdf_page_end": 102,
+      "pdf_page_end": 99,
       "referenced_by_clauses": [
         "muc-H-2-12-10",
         "muc-H-2-4-1"
@@ -1853,7 +1853,7 @@
         "CHÚ THÍCH: Số tầng nhà được xác định bằng số các tầng trên mặt đất, không tính tầng kỹ thuật trên cùng."
       ],
       "pdf_page_start": 99,
-      "pdf_page_end": 103,
+      "pdf_page_end": 100,
       "referenced_by_clauses": [
         "muc-H-2-5-1"
       ]
@@ -1882,7 +1882,7 @@
         "CHÚ THÍCH 1: Trong các nhà nhóm F2.1 chiều cao lớn nhất được phép bố trí gian phòng, được xác định bởi cao độ của tầng tại vị trí hàng ghế đầu tiên, không được vượt quá 9 m đối với các gian có sức chứa trên 600 chỗ. Trong các nhà có bậc chịu lửa I và cáp nguy hiểm cháy kết cấu S0 cho phép bố trí các gian có sức chứa đến 300 chỗ ở chiều cao lớn hơn 28 m. CHÚ THÍCH 2: Trong các nhà nhóm F 2.2, không được bố trí các sàn nhảy có sức chứa lớn hơn 400 người cũng như các gian phòng có công năng khác với sức chứa lớn hơn 600 người ở chiều cao PCCC của tầng tương ứng lớn hơn 9 m Trong nhà có bậc chịu lửa I và cấp nguy hiểm cháy kết cấu S0, cho phép bố trí các gian sức chứa đến 300 chỗ ở chiều cao lớn hơn 28 m, nhưng phải tuân thủ yêu cầu tại A.2.4. CHÚ THÍCH 3: Khi kết hợp rạp chiếu phim hoạt động quanh năm với rạp chiếu phim hoạt động mùa vụ với bậc chịu lửa khác nhau thì các rạp này phải được ngăn cách với nhau bằng tường ngăn cháy loại 2."
       ],
       "pdf_page_start": 100,
-      "pdf_page_end": 104,
+      "pdf_page_end": 102,
       "referenced_by_clauses": [
         "muc-H-2-6-1",
         "muc-H-2-6-3",
@@ -1912,7 +1912,7 @@
         "CHÚ THÍCH 1: Chiều cao lớn nhất cho phép bố trí gian phòng là cao độ của tầng tương ứng với hàng ghế đầu tiên. CHÚ THÍCH 2: Trong các nhà trẻ, mầm non, mẫu giáo, các cơ sở dưỡng lão và chăm sóc người khuyết tật (không phải kiểu căn hộ), bệnh viện, các nhà ngủ của cơ sở giáo dục nội trú và các cơ sở trẻ em, cơ sở chăm sóc sức khỏe trẻ em (nhóm F1.1), không cho phép bố trí các gian phòng nói trên cao quá tầng 2, còn đối với các trường học (nhóm F4.1) - không cho phép cao quá tầng 3. CHÚ THÍCH 3: Tổng sức chứa của các gian phòng đặt trên cùng một tầng không được vượt quá giá trị cho phép trong bảng này (trừ trường hợp các gian phòng đặt ở các khoang cháy khác nhau)."
       ],
       "pdf_page_start": 103,
-      "pdf_page_end": 103,
+      "pdf_page_end": 106,
       "referenced_by_clauses": [
         "muc-H-1",
         "muc-H-2-1-2-9",

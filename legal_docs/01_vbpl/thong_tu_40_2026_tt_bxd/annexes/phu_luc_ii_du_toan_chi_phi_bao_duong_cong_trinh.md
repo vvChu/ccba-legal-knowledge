@@ -142,9 +142,7 @@ Công trình: …………………………………………………………
 
 + Qj là khối lượng công tác thực hiện bảo dưỡng công trình thứ j (j = 1 + n);
 
-+ : chi phí vật liệu, nhân công, máy thi công trong giá công tác thực hiện bảo dưỡng trực tiếp của công trình đối với công tác thực hiện bảo dưỡng thứ j;
-
-![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_01.png)
++ ![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_01.png) : chi phí vật liệu, nhân công, máy thi công trong giá công tác thực hiện bảo dưỡng trực tiếp của công trình đối với công tác thực hiện bảo dưỡng thứ j;
 
 + GT: Chi phí gián tiếp;
 

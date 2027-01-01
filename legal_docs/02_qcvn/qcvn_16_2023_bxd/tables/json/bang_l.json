@@ -7,7 +7,7 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": "Đơn vị tính bằng milimet",
-  "rows_count": 12,
+  "rows_count": 11,
   "columns_count": 6,
   "headers": [
     "Loại kính",
@@ -105,15 +105,9 @@
       "Loại kính_2": "Kính phản quang tôi nhiệt",
       "Chiều dày danh nghĩa_2": "19",
       "Sai lệch cho phép_2": "± 1,0"
-    },
-    {
-      "Loại kính": "*** Chiều dày của kính vân hoa tôi nhiệt được tính từ đỉnh cao nhất của mặt có hoa văn tới mặt đối diện**",
-      "Chiều dày danh nghĩa": "",
-      "Sai lệch cho phép": "",
-      "Loại kính_2": "",
-      "Chiều dày danh nghĩa_2": "",
-      "Sai lệch cho phép_2": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "*** Chiều dày của kính vân hoa tôi nhiệt được tính từ đỉnh cao nhất của mặt có hoa văn tới mặt đối diện**"
+  ]
 }

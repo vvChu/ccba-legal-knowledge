@@ -165,7 +165,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 13,
-      "pdf_page_end": 14,
+      "pdf_page_end": 15,
       "referenced_by_clauses": []
     },
     {
@@ -441,8 +441,9 @@
       ],
       "csv_path": "tables/csv/bang_16.csv",
       "json_path": "tables/json/bang_16.json",
-      "footnotes_count": 4,
+      "footnotes_count": 5,
       "footnotes": [
+        "Ghi chú:",
         "- Số liệu báo cáo của đơn vị được tổng hợp từ tất cả các dự án đầu tư công (gồm nhiệm vụ, dự án, dự án thành phần, tiểu dự án có quyết định phê duyệt riêng) hoàn thành và dừng thực hiện do đơn vị mình quản lý. Không tổng hợp báo cáo công trình, hạng mục công trình độc lập hoàn thành.",
         "- Ở địa phương, báo cáo gồm tất cả các dự án đầu tư công hoàn thành và dừng thực hiện thuộc thẩm quyền quản lý của cấp tỉnh (gồm cả dự án nhận bàn giao từ cấp huyện) và cấp xã (gồm cả dự án nhận bàn giao từ cấp huyện). UBND cấp xã tổng hợp toàn bộ dự án đầu tư công hoàn thành và dừng thực hiện do mình quản lý gửi cơ quan giao chủ trì tổng hợp báo cáo do Ủy ban nhân dân cấp tỉnh phân công.",
         "- Cột 10 và cột 18: Chỉ báo cáo vốn đầu tư công còn lại chưa được bố trí.",

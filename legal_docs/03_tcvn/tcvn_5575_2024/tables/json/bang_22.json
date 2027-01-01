@@ -48,7 +48,7 @@
       "Giá trị các hệ số — α khi — m<sub>x</sub> ≤ 1": "$1 - 0.3 \\frac{I_2}{I_1}$",
       "Giá trị các hệ số — α khi — 1 < m<sub>x</sub> ≤ 5": "$1-\\left(0,35-0,05m_x\\right)\\frac{I_2}{I_1}$",
       "Giá trị các hệ số — β khi — $\\bar{\\lambda}_y$ ≤ 3,14": "1",
-      "Giá trị các hệ số — β khi — $\\bar{\\lambda}_y$ > 3,14": "$1-\\left(1-\\sqrt{\\frac{\\varphi_c}{\\varphi_y}}\\right)\\left(2\\frac{I_2}{I_1} - 1\\right); \\\\<br>\\beta = 1 \\text{ khi } \\frac{I_2}{I_1} < 0,5$"
+      "Giá trị các hệ số — β khi — $\\bar{\\lambda}_y$ > 3,14": "$1-\\left(1-\\sqrt{\\frac{\\varphi_c}{\\varphi_y}}\\right)\\left(2\\frac{I_2}{I_1} - 1\\right);$<br>$\\beta = 1 \\text{ khi } \\frac{I_2}{I_1} < 0,5$"
     }
   ],
   "footnotes": [

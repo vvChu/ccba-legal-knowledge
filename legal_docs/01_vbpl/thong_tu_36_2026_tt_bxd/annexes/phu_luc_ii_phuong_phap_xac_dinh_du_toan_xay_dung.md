@@ -283,9 +283,7 @@ Trong đó:
 
 ![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_30.png)
 
-+ giá trị dự toán xây dựng công trình trước chi phí dự phòng;
-
-![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_31.png)
++ ![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_31.png) giá trị dự toán xây dựng công trình trước chi phí dự phòng;
 
 + kps: là tỷ lệ dự phòng cho khối lượng, công việc phát sinh. Mức tỷ lệ này phụ thuộc vào mức độ phức tạp của công trình thuộc dự án và điều kiện địa chất nơi xây dựng công trình, kps ≤ 5%.
 
@@ -299,9 +297,7 @@ Trong đó:
 
 + t: khoảng thời gian tương ứng (theo quý, năm) theo kế hoạch dự kiến xây dựng công trình (t = 1 ÷ T);
 
-- giá trị dự toán xây dựng công trình trước chi phí dự phòng thực hiện trong khoảng thời gian thứ t;
-
-![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_33.png)
+- ![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_33.png) giá trị dự toán xây dựng công trình trước chi phí dự phòng thực hiện trong khoảng thời gian thứ t;
 
 + IXDCTbq: chỉ số giá xây dựng sử dụng tính dự pḥòng cho yếu tố trượt giá được xác định theo công thức (1.14) tại khoản 6 Phần II Phụ lục I Thông tư này, trong đó T là số quý, số năm;
 
@@ -401,9 +397,7 @@ Trong đó:
 
 + kpsi là tỷ lệ dự phòng cho khối lượng, công việc phát sinh tương ứng với từng khoản mục chi phí (GGTi) thuộc dự toán gói thầu xây dựng, kpsi ≤ 5%;
 
-- GDP2: chi phí dự phòng cho yếu tố trượt giá của dự toán gói thầu xây dựng được xác định như đối với chi phí dự phòng cho yếu tố trượt giá trong dự toán xây dựng công trình theo công thức (2.9) tại Mục 1 Phụ lục này, trong đó GTDP là giá trị dự toán gói thầu chưa bao gồm dự phòng được thực hiện trong khoảng thời gian thứ t.
-
-![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_35.png)
+- GDP2: chi phí dự phòng cho yếu tố trượt giá của dự toán gói thầu xây dựng được xác định như đối với chi phí dự phòng cho yếu tố trượt giá trong dự toán xây dựng công trình theo công thức (2.9) tại Mục 1 Phụ lục này, trong đó ![Hình minh họa phu_luc_ii](../figures/images/phu_luc_ii_img_35.png) GTDP là giá trị dự toán gói thầu chưa bao gồm dự phòng được thực hiện trong khoảng thời gian thứ t.
 
 Thời gian để tính chi phí dự phòng cho yếu tố trượt giá trong dự toán gói thầu là thời gian thực hiện gói thầu.
 

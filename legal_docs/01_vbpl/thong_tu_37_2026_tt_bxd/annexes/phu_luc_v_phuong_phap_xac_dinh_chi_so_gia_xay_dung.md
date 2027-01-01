@@ -80,9 +80,7 @@ Chỉ số giá xây dựng được tính bằng phương pháp bình quân nh�
 
 a) Chỉ số giá vật liệu xây dựng công trình (KVL) được xác định theo công thức Laspeyres bình quân nhân gia quyền theo công thức sau:
 
-(5.1)
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_27.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_27.png) (5.1)
 
 Trong đó:
 
@@ -102,13 +100,9 @@ Tỷ trọng chi phí của từng loại vật liệu xây dựng chủ yếu t
 
 Trong đó:
 
-: tỷ trọng chi phí loại vật liệu xây dựng chủ yếu thứ j của công trình đại diện i;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_29.png) : tỷ trọng chi phí loại vật liệu xây dựng chủ yếu thứ j của công trình đại diện i;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_29.png)
-
-: chi phí loại vật liệu xây dựng chủ yếu thứ j của công trình đại diện thứ i.
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_30.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_30.png) : chi phí loại vật liệu xây dựng chủ yếu thứ j của công trình đại diện thứ i.
 
 Các loại vật liệu xây dựng chủ yếu có thể bao gồm những loại sau: xi măng; cát xây dựng; đất đắp; đá xây dựng; gỗ xây dựng; gạch xây dựng; gạch ốp lát; thép xây dựng; vật liệu tấm lợp bao che; vật tư điện; vật tư nước; nhựa đường; cửa khung nhựa/nhôm; kính; sơn; trần, vách thạch cao....
 
@@ -130,13 +124,9 @@ c) Chỉ số giá máy thi công xây dựng công trình (KMTC) được xác 
 
 Trong đó:
 
-: tỷ trọng chi phí của máy thi công xây dựng chủ yếu thứ k trong tổng chi phí các máy thi công xây dựng chủ yếu của các công trình đại diện;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_32.png) : tỷ trọng chi phí của máy thi công xây dựng chủ yếu thứ k trong tổng chi phí các máy thi công xây dựng chủ yếu của các công trình đại diện;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_32.png)
-
-: chỉ số giá của máy thi công xây dựng chủ yếu thứ k;
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_33.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_33.png) : chỉ số giá của máy thi công xây dựng chủ yếu thứ k;
 
 f: số máy thi công xây dựng chủ yếu.
 
@@ -148,13 +138,9 @@ Tỷ trọng chi phí của từng máy thi công xây dựng chủ yếu của 
 
 Trong đó:
 
-: tỷ trọng chi phí máy thi công xây dựng chủ yếu thứ k của công trình đại diện thứ i;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_35.png) : tỷ trọng chi phí máy thi công xây dựng chủ yếu thứ k của công trình đại diện thứ i;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_35.png)
-
-: chi phí máy thi công xây dựng chủ yếu thứ k của công trình đại diện thứ i.
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_36.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_36.png) : chi phí máy thi công xây dựng chủ yếu thứ k của công trình đại diện thứ i.
 
 Các máy thi công xây dựng chủ yếu được quy định bao gồm: máy làm đất, máy vận chuyển, máy nâng hạ, máy phục vụ công tác bê tông, máy gia công kim loại, máy phục vụ công tác cọc, máy đào hầm, máy làm đường.
 
@@ -184,39 +170,25 @@ Tỷ trọng bình quân của chi phí vật liệu (PVL), nhân công (PNC), m
 
 Tỷ trọng chi phí vật liệu, nhân công, máy thi công xây dựng của từng công trình đại diện bằng tỷ số giữa chi phí vật liệu, chi phí nhân công, chi phí máy thi công xây dựng so với tổng các chi phí này của công trình đại diện đó. Công thức xác định như sau:
 
-(5.6)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_38.png) (5.6)
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_38.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_39.png) (5.7)
 
-(5.7)
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_39.png)
-
-(5.8)
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_40.jpg)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_40.jpg) (5.8)
 
 Trong đó:
 
-: tỷ trọng chi phí vật liệu, nhân công, máy thi công xây dựng của công trình đại diện thứ i;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_41.png) : tỷ trọng chi phí vật liệu, nhân công, máy thi công xây dựng của công trình đại diện thứ i;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_41.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_42.png) : chi phí vật liệu, nhân công, máy thi công xây dựng trong chi phí trực tiếp của công trình đại diện thứ i;
 
-: chi phí vật liệu, nhân công, máy thi công xây dựng trong chi phí trực tiếp của công trình đại diện thứ i;
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_42.png)
-
-: tổng của chi phí vật liệu, nhân công và máy thi công xây dựng của công trình đại diện thứ i.
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_43.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_43.png) : tổng của chi phí vật liệu, nhân công và máy thi công xây dựng của công trình đại diện thứ i.
 
 Chi phí vật liệu, chi phí nhân công, chi phí máy thi công xây dựng được xác định căn cứ vào khối lượng công tác xây dựng thực hiện, các định mức, đơn giá xây dựng công trình, công bố giá vật liệu, giá nhân công, giá ca máy và thiết bị thi công.
 
 b) Chỉ số giá phần thiết bị công trình (ITB) được xác định theo công thức
 
-(5.9)
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_44.jpg)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_44.jpg) (5.9)
 
 Trong đó:
 
@@ -232,19 +204,13 @@ Hệ số biến động chi phí lắp đặt thiết bị và thí nghiệm, h
 
 c) Chỉ số giá phần chi phí khác (ICPK) được xác định theo công thức sau:
 
-(5.10)
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_45.jpg)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_45.jpg) (5.10)
 
 Trong đó:
 
-: tỷ trọng bình quân của khoản mục chi phí chủ yếu thứ s trong tổng chi phí các khoản mục chủ yếu thuộc phần chi phí khác của các công trình đại diện;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_46.png) : tỷ trọng bình quân của khoản mục chi phí chủ yếu thứ s trong tổng chi phí các khoản mục chủ yếu thuộc phần chi phí khác của các công trình đại diện;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_46.png)
-
-: hệ số biến động chi phí của khoản mục chi phí chủ yếu thứ s trong chi phí khác của các công trình đại diện;
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_47.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_47.png) : hệ số biến động chi phí của khoản mục chi phí chủ yếu thứ s trong chi phí khác của các công trình đại diện;
 
 e: số khoản mục chi phí chủ yếu thuộc chi phí khác của các công trình đại diện.
 
@@ -260,9 +226,7 @@ Các khoản mục chi phí chủ yếu trong chi phí khác của công trình 
 
 Chỉ số giá xây dựng công trình (I) được tính theo công thức sau:
 
-(5.11)
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_48.jpg)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_48.jpg) (5.11)
 
 Trong đó:
 
@@ -284,17 +248,11 @@ Tỷ trọng chi phí xây dựng, chi phí thiết bị, chi phí khác của t
 
 Trong đó:
 
-: tỷ trọng chi phí xây dựng, thiết bị, chi phí khác so với tổng các chi phí này của công trình đại diện thứ i;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_50.png) : tỷ trọng chi phí xây dựng, thiết bị, chi phí khác so với tổng các chi phí này của công trình đại diện thứ i;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_50.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_51.png) : chi phí xây dựng, thiết bị, chi phí khác của công trình đại diện thứ i;
 
-: chi phí xây dựng, thiết bị, chi phí khác của công trình đại diện thứ i;
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_51.png)
-
-: tổng các chi phí xây dựng, thiết bị và chi phí khác của công trình đại diện thứ i.
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_52.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_52.png) : tổng các chi phí xây dựng, thiết bị và chi phí khác của công trình đại diện thứ i.
 
 Các số liệu về chi phí xây dựng, chi phí thiết bị và chi phí khác của các công trình đại diện lựa chọn được xác định từ các số liệu thống kê thu thập.
 
@@ -324,13 +282,9 @@ Trong trường hợp có phân chia khu vực tính toán thì chỉ số giá 
 
 Trong đó:
 
-: Tỷ trọng giá trị vốn đầu tư xây dựng của khu vực t trong tổng giá trị vốn đầu tư xây dựng của địa phương trong năm trước năm tính toán;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_54.png) : Tỷ trọng giá trị vốn đầu tư xây dựng của khu vực t trong tổng giá trị vốn đầu tư xây dựng của địa phương trong năm trước năm tính toán;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_54.png)
-
-: Chỉ số giá xây dựng của khu vực t;
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_55.jpg)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_55.jpg) : Chỉ số giá xây dựng của khu vực t;
 
 n : Số khu vực thuộc địa phương;
 
@@ -352,13 +306,9 @@ Chỉ số giá xây dựng được tính bằng phương pháp bình quân nh�
 
 Trong đó:
 
-: Tỷ trọng chi phí đã được phân bổ cho đơn vị hành chính cấp tỉnh thứ t trong tổng mức đầu tư/dự toán của công trình;
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_57.png) : Tỷ trọng chi phí đã được phân bổ cho đơn vị hành chính cấp tỉnh thứ t trong tổng mức đầu tư/dự toán của công trình;
 
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_57.png)
-
-: Chỉ số giá xây dựng của đơn vị hành chính cấp tỉnh thứ t;
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_58.png)
+![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_58.png) : Chỉ số giá xây dựng của đơn vị hành chính cấp tỉnh thứ t;
 
 n : Số đơn vị hành chính cấp tỉnh công trình đi qua;
 

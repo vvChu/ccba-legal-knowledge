@@ -13,3 +13,4 @@
 
 **CHÚ DẪN:**
 1 - Cấu kiện;
+2 - Hình chiếu của cấu kiện lên mặt phẳng xy.

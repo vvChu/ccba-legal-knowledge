@@ -469,7 +469,7 @@
         "CHÚ THÍCH: Với các giá trị trung gian của ρ và a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) thì giá trị $c_{1}$ được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 37,
-      "pdf_page_end": 37,
+      "pdf_page_end": 38,
       "referenced_by_clauses": [
         "muc-8-5-12",
         "muc-8-5-5"
@@ -503,7 +503,7 @@
         "CHÚ THÍCH: Với các giá trị trung gian của δ và a/$h_{ef}$ (hoặc $a_{1}$/$h_{ef}$) thì giá trị $c_{2}$ được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 37,
-      "pdf_page_end": 37,
+      "pdf_page_end": 38,
       "referenced_by_clauses": [
         "muc-8-5-12",
         "muc-8-5-5"
@@ -633,7 +633,7 @@
         "CHÚ THÍCH: Khi tinh $I_{rL}$ thì các giá trị trung gian $h_{1}$/$h_{ef}$ cần được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 42,
-      "pdf_page_end": 42,
+      "pdf_page_end": 43,
       "referenced_by_clauses": [
         "muc-8-5-15"
       ]
@@ -660,7 +660,7 @@
         "Các ký hiệu trong Bảng 21: $M_{max}$ là mô men uốn lớn nhất trong phạm vi chiều dài cấu kiện; $M_{1}$ là mô men uốn lớn nhất trong khoảng 1/3 ở giữa chiều dài cấu kiện, nhưng lấy không nhỏ hơn 0,5$M_{max}$; $M_{2}$ là mô men uốn lớn nhất lấy bằng M ứng với $m_{max}$ ≤ 3 và $\\bar{\\lambda}$ < 4, nhưng lấy không nhỏ hơn 0,5$M_{max}$."
       ],
       "pdf_page_start": 45,
-      "pdf_page_end": 45,
+      "pdf_page_end": 47,
       "referenced_by_clauses": [
         "muc-9-2-3"
       ]
@@ -690,7 +690,7 @@
         "Các ký hiệu trong Bảng 22: $I_{1}$ và $I_{2}$ là các mô men quán tính của cánh lớn và cánh nhỏ tương ứng đối với trục đối xứng y-y của tiết diện; $\\varphi_{c}$ là giá trị của $\\varphi_{y}$ khi $\\overline{\\lambda_y}$ = 3,14 ."
       ],
       "pdf_page_start": 46,
-      "pdf_page_end": 48,
+      "pdf_page_end": 46,
       "referenced_by_clauses": [
         "muc-9-2-5",
         "muc-9-2-9"
@@ -786,7 +786,7 @@
         "Các ký hiệu trong Bảng 25 (xem Hình 15): L là chiều dài hình học của thanh (khoảng cách giữa tâm các nút gần nhau) trong mặt phẳng giàn; $L_{1}$ là khoảng cách giữa các nút có liên kết chặn chuyển vị ngoài mặt phẳng giàn (bởi các thanh cánh gián, các thanh giằng đặc biệt, các tấm mái cứng được hàn hoặc bắt bu lông chặt với cánh giàn và tương tự)."
       ],
       "pdf_page_start": 52,
-      "pdf_page_end": 55,
+      "pdf_page_end": 53,
       "referenced_by_clauses": [
         "muc-10-1-1",
         "muc-i-2-1-5"
@@ -841,7 +841,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 54,
-      "pdf_page_end": 56,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
         "muc-10-2-1"
       ]
@@ -995,7 +995,7 @@
         "CHÚ THÍCH: Đối với cột biên của khung tự do nhiều nhịp thì hệ số µ được xác định với các giá trị p và n như đối với cột của khung một nhịp."
       ],
       "pdf_page_start": 57,
-      "pdf_page_end": 60,
+      "pdf_page_end": 59,
       "referenced_by_clauses": [
         "muc-10-3-4"
       ]
@@ -1249,7 +1249,7 @@
         "<sup>1)</sup> Với điều kiện t ≥ 0,6T, trong đó t là chiều dày cấu kiện được hàn mỏng nhất."
       ],
       "pdf_page_start": 72,
-      "pdf_page_end": 74,
+      "pdf_page_end": 73,
       "referenced_by_clauses": [
         "muc-14-1-7"
       ]
@@ -1401,7 +1401,7 @@
         "Các ký hiệu trong Bảng 46: T = VS/I là lực trượt của cánh trên một đơn vị chiều dài do lực cắt V gây ra, trong đó S là mô men tĩnh của tiết diện nguyên của cánh dầm đối với trục trung tâm; n là số đường hàn góc: khi hàn hai bên n = 2, khi hàn một bên n = 1; $V_{vb}$, $n_{f}$ là các đại lượng, được xác định theo 14.3.3 và 14.3.4; p = $\\gamma_{t}\\gamma_{f1}F_{n}$/$L_{ef}$ là áp lực do tải trọng tập trung tiêu chuẩn $F_{n}$ trên một đơn vị chiều dài, được xác định có kể đến các yêu cầu trong 8.2.2 và 8.3.3 (đối với tải trọng tập trung cố định $\\gamma_{f1}$=1), với $\\gamma_{f}$ và $\\gamma_{f1}$ là các hệ số độ tin cậy về tải trọng, lấy theo TCVN 2737:2023; s là bước bu lông của bản cánh; α là hệ số, lấy bằng: 0,4 - khi tải trọng đặt ở cánh trên mà bản bụng tì sát cánh trên; 1,0 - khi bản bụng không tì sát cánh trên hoặc khi tải trọng đặt ở cánh dưới. Khi không có các sườn cứng ngang để truyền các tải trọng tập trung cố định đặt lên cánh trên, cũng như khi tải trọng tập trung cố định đặt lên cánh dưới không phụ thuộc vào sự có mặt của sườn cứng tại các vị trí đặt tải trọng, thì liên kết cánh với bụng cần được tính toán như đối với tải trọng di động. Đường hàn thấu suốt chiều dày bản bụng được coi là có độ bền tương đương với độ bền của bản bụng."
       ],
       "pdf_page_start": 80,
-      "pdf_page_end": 82,
+      "pdf_page_end": 81,
       "referenced_by_clauses": [
         "muc-14-4-1",
         "muc-7-1-2-4"
@@ -1514,7 +1514,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 95,
-      "pdf_page_end": 99,
+      "pdf_page_end": 97,
       "referenced_by_clauses": [
         "muc-17-6"
       ]
@@ -2358,7 +2358,7 @@
         "Các ký hiệu trong Bảng D.6: $I_{1}$ và $I_{2}$ là các mô men quán tính của bản cánh lớn và bản cánh nhỏ đối với trục đối xứng của tiết diện y-y; η = $bt_{w}$/($ht_{f}$); $\\eta_{1}$ = $b_{tf}$/($ht_{w}$), trong đó $t_{w}$ là chiều dày bản bụng; $t_{f}$ là chiều dày bản cánh."
       ],
       "pdf_page_start": 118,
-      "pdf_page_end": 118,
+      "pdf_page_end": 119,
       "referenced_by_clauses": [
         "muc-d-6-1",
         "muc-d-6-2",
@@ -2498,7 +2498,7 @@
         "CHÚ THÍCH: Hệ số α lấy theo các công thức (F.4) và (F.5) với các giá trị k như đối với các sơ đồ có các liên kết cánh chịu nén trong nhịp: k = 1,54 và k = 8 ứng với $h_{m}$ tương ứng."
       ],
       "pdf_page_start": 123,
-      "pdf_page_end": 123,
+      "pdf_page_end": 125,
       "referenced_by_clauses": [
         "muc-f-3"
       ]
@@ -2804,7 +2804,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 129,
-      "pdf_page_end": 129,
+      "pdf_page_end": 131,
       "referenced_by_clauses": [
         "muc-10-3-3",
         "muc-g-3"
@@ -2861,7 +2861,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 130,
-      "pdf_page_end": 130,
+      "pdf_page_end": 131,
       "referenced_by_clauses": [
         "muc-g-4"
       ]
@@ -2915,7 +2915,7 @@
         "CHÚ THÍCH: Nhóm cấu kiện xem Bảng 37."
       ],
       "pdf_page_start": 132,
-      "pdf_page_end": 134,
+      "pdf_page_end": 135,
       "referenced_by_clauses": [
         "muc-12-1-2",
         "muc-15-2-4",

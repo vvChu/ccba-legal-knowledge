@@ -7,7 +7,7 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 7,
+  "rows_count": 6,
   "columns_count": 7,
   "headers": [
     "Hệ số đặc",
@@ -72,16 +72,9 @@
       "col_5": "",
       "col_6": "",
       "col_7": ""
-    },
-    {
-      "Hệ số đặc": "$^{1)}$ Đối với chiều dài phần bẻ góc trong khoảng từ 0 đến h, có thể xác định $c_{x}$ bằng nội suy tuyến tính.",
-      "Tường": "",
-      "Vùng": "",
-      "col_4": "",
-      "col_5": "",
-      "col_6": "",
-      "col_7": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "$^{1)}$ Đối với chiều dài phần bẻ góc trong khoảng từ 0 đến h, có thể xác định $c_{x}$ bằng nội suy tuyến tính."
+  ]
 }

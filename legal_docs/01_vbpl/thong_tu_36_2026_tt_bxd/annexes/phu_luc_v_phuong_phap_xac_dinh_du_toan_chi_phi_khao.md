@@ -50,9 +50,7 @@ Trong đó:
 
 - Qj: khối lượng công tác khảo sát xây dựng thứ j (j = 1 ÷ m) được xác định phù hợp với nhiệm vụ khảo sát xây dựng;
 
-- chi phí vật liệu, nhân công, máy và thiết bị thi công trong giá công khảo sát thứ j (j = 1 ÷ m) của công trình; được xác định như quy định đối với các thành phần chi phí trong giá công tác xây dựng, giá nhóm công tác xây dựng quy định tại Phụ lục IV Thông tư này.
-
-![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_45.png)
+- ![Hình minh họa phu_luc_v](../figures/images/phu_luc_v_img_45.png) chi phí vật liệu, nhân công, máy và thiết bị thi công trong giá công khảo sát thứ j (j = 1 ÷ m) của công trình; được xác định như quy định đối với các thành phần chi phí trong giá công tác xây dựng, giá nhóm công tác xây dựng quy định tại Phụ lục IV Thông tư này.
 
 **1.2. Chi phí gián tiếp (GT)**
 

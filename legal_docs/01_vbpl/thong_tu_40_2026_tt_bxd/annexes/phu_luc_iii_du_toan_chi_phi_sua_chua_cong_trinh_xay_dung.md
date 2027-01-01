@@ -103,9 +103,7 @@ Công trình: …………………………………………………………
 
 + Qj là khối lượng công tác thực hiện sửa chữa công trình thứ j (j = 1 + n);
 
-+ chi phí vật liệu, nhân công, máy thi công trong giá công tác thực hiện sửa chữa trực tiếp của công trình đối với công tác thực hiện sửa chữa thứ j;
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_02.png)
++ ![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_02.png) chi phí vật liệu, nhân công, máy thi công trong giá công tác thực hiện sửa chữa trực tiếp của công trình đối với công tác thực hiện sửa chữa thứ j;
 
 + GT: Chi phí gián tiếp;
 

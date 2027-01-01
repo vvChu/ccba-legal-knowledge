@@ -32,9 +32,7 @@ Kính gửi:…………(Tổ chức/cá nhân đề nghị cung cấp thông ti
 
 1. Họ và tên của cá nhân hoặc người đại diện cơ quan, tổ chức:.....................................
 
-2. Số định danh cá nhân:
-
-![Hình minh họa phu_luc_v_mau_02](../../figures/images/phu_luc_v_mau_02_img_02.png)
+2. Số định danh cá nhân: ![Hình minh họa phu_luc_v_mau_02](../../figures/images/phu_luc_v_mau_02_img_02.png)
 
 3. Mã số thuế doanh nghiệp (trường hợp là tổ chức):.............................................
 

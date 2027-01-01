@@ -13,3 +13,5 @@
 
 **CHÚ DẪN:**
 1 - Tiết diện nghiêng;
+2 - Cốt thép.
+**CHÚ THÍCH:** $N_{b}$ là hợp lực của các nội lực nén trong vùng bê tông chịu nén.

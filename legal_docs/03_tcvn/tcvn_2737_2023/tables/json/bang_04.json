@@ -7,7 +7,7 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 40,
+  "rows_count": 39,
   "columns_count": 2,
   "headers": [
     "Khu vực",
@@ -169,10 +169,6 @@
     {
       "Khu vực": "L2: Khu vực chăn nuôi gia súc lớn",
       "Giá trị $q_{k,t}$, kN/$m^{2}$, không nhỏ hơn": "5,0 $^{1)}$"
-    },
-    {
-      "Khu vực": "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và 12.",
-      "Giá trị $q_{k,t}$, kN/$m^{2}$, không nhỏ hơn": ""
     }
   ],
   "footnotes": [
@@ -180,6 +176,7 @@
     "CHÚ THÍCH 2: Riêng sảnh, phòng chờ, hành lang tầng 1 của các nhà và công trình nêu tại CHÚ THÍCH 1 thì $q_{k,t}$ lấy không nhỏ hơn 4,0 kN/$\\text{m}^2$.",
     "CHÚ THÍCH 3: Khi thiết kế các gian phòng khiêu vũ, sân khấu nhà hát và khán đài công trình thể thao thì phải kể đến tác dụng động của tải trọng với tần số bằng 2 Hz và biên độ bằng 1,7 kPa. Giá trị hệ số động lực, cũng như diện tích tác dụng được quy định trong các tiêu chuẩn về thiết kế hoặc trong nhiệm vụ thiết kế.",
     "*Chú thích:*",
-    "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và L2."
+    "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và L2.",
+    "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và 12."
   ]
 }

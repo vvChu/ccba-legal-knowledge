@@ -124,9 +124,7 @@ Hao phí những loại vật liệu luân chuyển (VL2) phục vụ thi công 
 
 ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_01.png)
 
-: lượng hao phí vật liệu luân chuyển (ván khuôn, giàn giáo, cầu công tác…);
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_02.png)
+![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_02.png) : lượng hao phí vật liệu luân chuyển (ván khuôn, giàn giáo, cầu công tác…);
 
 Ht/c: tỷ lệ bù hao hụt trong thi công được quy định như tại công thức (1.2);
 
@@ -148,9 +146,7 @@ Hao phí nhân công (NC) được xác định trên số lượng công nhân 
 
 Trong đó:
 
-: mức hao phí nhân công cần thiết của bước công việc thứ i (i=1÷n) để hoàn thành công tác xây dựng từ khi chuẩn bị đến khi kết thúc tính cho một đơn vị khối lượng công tác hoặc kết cấu xây dựng cụ thể (được quy đổi ra ngày công, 1 ngày công = 8 giờ công);
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_05.png)
+![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_05.png) : mức hao phí nhân công cần thiết của bước công việc thứ i (i=1÷n) để hoàn thành công tác xây dựng từ khi chuẩn bị đến khi kết thúc tính cho một đơn vị khối lượng công tác hoặc kết cấu xây dựng cụ thể (được quy đổi ra ngày công, 1 ngày công = 8 giờ công);
 
 Kcđ: hệ số chuyển đổi định mức, tham khảo theo hướng dẫn tại khoản 5.4 Phụ lục này.
 

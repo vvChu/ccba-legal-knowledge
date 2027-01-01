@@ -36,15 +36,11 @@ Trong đó:
 
 - kĐC: hệ số điều chỉnh suất vốn đầu tư xây dựng (nếu có). Căn cứ vào thời gian xác định, địa điểm xây dựng để xác định hệ số điều chỉnh;
 
-- chi phí bồi thường, hỗ trợ và tái định cư được xác định theo quy định tại điểm 2.1 phần I Phụ lục này;
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_02.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_02.png) chi phí bồi thường, hỗ trợ và tái định cư được xác định theo quy định tại điểm 2.1 phần I Phụ lục này;
 
 - C: các khoản mục chi phí chưa được tính trong suất vốn đầu tư xây dựng (ví dụ chi phí phương án xử lý nền đất yếu…);
 
-- chi phí dự phòng được xác định theo quy định tại điểm 2.5 phần I Phụ lục này.
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_03.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_03.png) chi phí dự phòng được xác định theo quy định tại điểm 2.5 phần I Phụ lục này.
 
 **2. Xác định trên cơ sở các khoản mục chi phí thuộc sơ bộ tổng mức đầu tư xây dựng**
 
@@ -56,33 +52,19 @@ Trong đó:
 
 - VSB: sơ bộ tổng mức đầu tư xây dựng của dự án đầu tư xây dựng;
 
-- chi phí bồi thường, hỗ trợ và tái định cư;
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_05.png) chi phí bồi thường, hỗ trợ và tái định cư;
 
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_05.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_06.png) chi phí xây dựng;
 
-- chi phí xây dựng;
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_07.png) chi phí thiết bị;
 
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_06.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_08.png) chi phí quản lý dự án;
 
-- chi phí thiết bị;
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_09.png) chi phí tư vấn xây dựng;
 
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_07.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_10.png) chi phí khác;
 
-- chi phí quản lý dự án;
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_08.png)
-
-- chi phí tư vấn xây dựng;
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_09.png)
-
-- chi phí khác;
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_10.png)
-
-- chi phí dự phòng.
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_11.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_11.png) chi phí dự phòng.
 
 ***2.1. Chi phí bồi thường, hỗ trợ và tái định cư***
 
@@ -96,13 +78,9 @@ Chi phí xây dựng trong sơ bộ tổng mức đầu tư xây dựng được
 
 Trong đó:
 
-- Chi phí xây dựng công trình trong sơ bộ tổng mức đầu tư xây dựng.
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_13.png) Chi phí xây dựng công trình trong sơ bộ tổng mức đầu tư xây dựng.
 
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_13.png)
-
-- Chi phí xây dựng của công trình, hạng mục công trình thứ i thuộc dự án (i = 1 ÷ n).
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_14.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_14.png) Chi phí xây dựng của công trình, hạng mục công trình thứ i thuộc dự án (i = 1 ÷ n).
 
 - n: số công trình, hạng mục công trình thuộc dự án.
 
@@ -128,23 +106,13 @@ Chi phí thiết bị trong sơ bộ tổng mức đầu tư xây dựng gồm c
 
 ***2.4. Chi phí quản lý dự án, chi phí tư vấn xây dựng, chi phí khác***
 
-Chi phí quản lý dự án , chi phí tư vấn xây dựng và chi phí khác được ước tính; hoặc xác định theo định mức tỷ lệ; hoặc bằng cách lập dự toán; hoặc từ dữ liệu của các dự án tương tự đã thực hiện.
+Chi phí quản lý dự án ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_15.png) , chi phí tư vấn xây dựng ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_16.png) và chi phí khác ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_17.png) được ước tính; hoặc xác định theo định mức tỷ lệ; hoặc bằng cách lập dự toán; hoặc từ dữ liệu của các dự án tương tự đã thực hiện.
 
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_15.png)
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_16.png)
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_17.png)
-
-Trường hợp ước tính thì tổng giá trị các chi phí này không vượt quá 15% của tổng chi phí xây dựng và chi phí thiết bị của dự án. Tỷ lệ ước tính chưa bao gồm chi phí lãi vay, vốn lưu động (nếu có) thuộc chi phí khác trong thời gian thực hiện dự án và một số chi phí cần thiết khác theo các quy định của điều ước quốc tế, thỏa thuận đối với dự án sử dụng vốn ODA, vốn vay ưu đãi đã được ký kết; hoặc theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư; hoặc theo pháp luật chuyên ngành (nếu có).
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_18.png)
+Trường hợp ước tính thì tổng giá trị các chi phí này ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_18.png) không vượt quá 15% của tổng chi phí xây dựng và chi phí thiết bị của dự án. Tỷ lệ ước tính chưa bao gồm chi phí lãi vay, vốn lưu động (nếu có) thuộc chi phí khác trong thời gian thực hiện dự án và một số chi phí cần thiết khác theo các quy định của điều ước quốc tế, thỏa thuận đối với dự án sử dụng vốn ODA, vốn vay ưu đãi đã được ký kết; hoặc theo quy định của pháp luật về đầu tư theo phương thức đối tác công tư; hoặc theo pháp luật chuyên ngành (nếu có).
 
 ***2.5. Chi phí dự phòng***
 
-Chi phí dự phòng bao gồm chi phí dự phòng cho khối lượng, công việc phát sinh, chi phí dự phòng cho yếu tố trượt giá. Chi phí dự phòng cho khối lượng, công việc phát sinh không quá 15% tổng chi phí bồi thường, hỗ trợ và tái định cư, chi phí xây dựng, chi phí thiết bị, chi phí quản lý dự án, chi phí tư vấn xây dựng và chi phí khác. Chi phí dự phòng cho yếu tố trượt giá được xác định như quy định chi phí dự phòng cho yếu tố trượt giá trong tổng mức đầu tư xây dựng tại điểm 2.5 phần II Phụ lục này.
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_19.png)
+Chi phí dự phòng ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_19.png) bao gồm chi phí dự phòng cho khối lượng, công việc phát sinh, chi phí dự phòng cho yếu tố trượt giá. Chi phí dự phòng cho khối lượng, công việc phát sinh không quá 15% tổng chi phí bồi thường, hỗ trợ và tái định cư, chi phí xây dựng, chi phí thiết bị, chi phí quản lý dự án, chi phí tư vấn xây dựng và chi phí khác. Chi phí dự phòng cho yếu tố trượt giá được xác định như quy định chi phí dự phòng cho yếu tố trượt giá trong tổng mức đầu tư xây dựng tại điểm 2.5 phần II Phụ lục này.
 
 Bảng 1.1: TỔNG HỢP SƠ BỘ TỔNG MỨC ĐẦU TƯ XÂY DỰNG
 
@@ -242,9 +210,7 @@ Trong đó:
 
 - kĐCXD: hệ số điều chỉnh suất chi phí xây dựng. Căn cứ vào thời gian xác định, địa điểm xây dựng để xác định hệ số điều chỉnh.
 
-- là các chi phí cho các công việc xây dựng; bộ phận, kết cấu công trình; hạng mục công trình; hệ thống kỹ thuật thuộc chi phí xây dựng công trình chưa được tính trong suất chi phí xây dựng công trình. Các chi phí này được xác định hoặc ước tính trên cơ sở hồ sơ thiết kế, phương án công nghệ, nội dung thuyết minh của dự án, tiêu chuẩn áp dụng và các yêu cầu thực tế của công trình.
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_22.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_22.png) là các chi phí cho các công việc xây dựng; bộ phận, kết cấu công trình; hạng mục công trình; hệ thống kỹ thuật thuộc chi phí xây dựng công trình chưa được tính trong suất chi phí xây dựng công trình. Các chi phí này được xác định hoặc ước tính trên cơ sở hồ sơ thiết kế, phương án công nghệ, nội dung thuyết minh của dự án, tiêu chuẩn áp dụng và các yêu cầu thực tế của công trình.
 
 2.2. Chi phí xây dựng công trình, hạng mục công trình xác định theo khối lượng, giá xây dựng tương ứng và các yêu cầu cần thiết khác của dự án, theo công thức sau:
 
@@ -260,9 +226,7 @@ Trong đó:
 
 - Zj: Giá xây dựng gồm suất chi phí, giá bộ phận, đơn vị kết cấu công trình, giá nhóm công tác xây dựng, giá công tác xây dựng theo hướng dẫn tại Phụ lục IV Thông tư này, được xác định, dự tính trong giá xây dựng các nội dung chi phí phù hợp với tiêu chuẩn, công nghệ áp dụng cho dự án, biện pháp tổ chức thi công dự kiến, yêu cầu kỹ thuật, nội dung, phạm vi công việc, đơn vị tính khối lượng.
 
-- là chi phí ước tính cho các công tác xây dựng; bộ phận, kết cấu công trình; hạng mục; hệ thống kỹ thuật; dây chuyền công nghệ, thuộc chi phí xây dựng công trình, hạng mục công trình, chưa đủ cơ sở để xác định được từ khối lượng và giá xây dựng (nếu có). Các chi phí này dự tính trên cơ sở thuyết minh báo cáo nghiên cứu khả thi, báo cáo chủ trương đầu tư, tiêu chuẩn áp dụng (nếu có) và các yêu cầu thực tế của công trình.
-
-![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_24.png)
+- ![Hình minh họa phu_luc_i](../figures/images/phu_luc_i_img_24.png) là chi phí ước tính cho các công tác xây dựng; bộ phận, kết cấu công trình; hạng mục; hệ thống kỹ thuật; dây chuyền công nghệ, thuộc chi phí xây dựng công trình, hạng mục công trình, chưa đủ cơ sở để xác định được từ khối lượng và giá xây dựng (nếu có). Các chi phí này dự tính trên cơ sở thuyết minh báo cáo nghiên cứu khả thi, báo cáo chủ trương đầu tư, tiêu chuẩn áp dụng (nếu có) và các yêu cầu thực tế của công trình.
 
 2.3. Đối với một số công trình, hạng mục công trình thuộc dự án chưa đủ cơ sở để xác định theo điểm 2.1 và điểm 2.2 thì được ước tính, dự tính trên cơ sở dữ liệu chi phí của công trình, hạng mục công trình tương tự phù hợp với yêu cầu của dự án.
 

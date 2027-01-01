@@ -90,9 +90,7 @@ Trong đó:
 
 GNCXD: giá nhân công xây dựng của nhóm nhân công xây dựng (đồng/ngày công);
 
-: giá nhân công thực hiện công tác xây dựng thứ i trong nhóm nhân công xây dựng. Giá nhân công thực hiện công tác xây dựng thứ i được xác định bằng khảo sát theo hướng dẫn tại Phụ lục này (đồng/ngày công);
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_12.png)
+![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_12.png) : giá nhân công thực hiện công tác xây dựng thứ i trong nhóm nhân công xây dựng. Giá nhân công thực hiện công tác xây dựng thứ i được xác định bằng khảo sát theo hướng dẫn tại Phụ lục này (đồng/ngày công);
 
 m: số lượng giá nhân công xây dựng được thu thập, tổng hợp trong nhóm.
 
@@ -122,13 +120,9 @@ Giá nhân công xây dựng được xác định cho 1 ngày công tương ứ
 
 Trong đó:
 
-: giá nhân công xây dựng của công tác xây dựng thứ i được xác định cho 1 ngày công tương ứng với 8 giờ công làm việc.
+![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_14.png) : giá nhân công xây dựng của công tác xây dựng thứ i được xác định cho 1 ngày công tương ứng với 8 giờ công làm việc.
 
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_14.png)
-
-: giá nhân công xây dựng của công tác xây dựng thứ i được khảo sát thu thập dữ liệu.
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_15.png)
+![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_15.png) : giá nhân công xây dựng của công tác xây dựng thứ i được khảo sát thu thập dữ liệu.
 
 H: số giờ công cho một ngày công của giá nhân công xây dựng được khảo sát của công tác xây dựng thứ i.
 
@@ -148,27 +142,19 @@ Trường hợp sử dụng giá nhân công xây dựng đã được địa ph
 
 Trong đó:
 
-: giá nhân công xây dựng nhóm i tại vùng j của địa phương tại thời điểm cần xác định.
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_17.png)
+![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_17.png) : giá nhân công xây dựng nhóm i tại vùng j của địa phương tại thời điểm cần xác định.
 
 + i: là các nhóm nhân công xây dựng quy định tại Bảng 3.1
 
 + j: là các vùng theo bảng công bố giá nhân công của địa phương
 
-- : giá nhân công nhóm i tại vùng j của địa phương đã được công bố.
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_18.png)
+- ![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_18.png) : giá nhân công nhóm i tại vùng j của địa phương đã được công bố.
 
 - K1: hệ số điều chỉnh do chi phí sinh hoạt tăng (tính theo tỷ lệ %).
 
 K1 được xác định bằng mức biến động (tăng, giảm) của chỉ số giá tiêu dùng (CPI) của địa phương trong năm liền kề trước đó.
 
-- : hệ số điều chỉnh tăng tại vùng j của địa phương khi xét đến các yếu tố khác như: nhu cầu thu hút lao động, tốc độ tăng trưởng kinh tế, khả năng cân đối vốn đầu tư xây dựng của địa phương. Hệ số xác định không quá 15%.
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_19.png)
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_20.png)
+- ![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_19.png) : hệ số điều chỉnh tăng tại vùng j của địa phương khi xét đến các yếu tố khác như: nhu cầu thu hút lao động, tốc độ tăng trưởng kinh tế, khả năng cân đối vốn đầu tư xây dựng của địa phương. Hệ số ![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_20.png) xác định không quá 15%.
 
 Trên cơ sở kết quả tính toán và dữ liệu biến động giá nhân công thị trường, địa phương xem xét lựa chọn phương án điều chỉnh giá nhân công.”.
 

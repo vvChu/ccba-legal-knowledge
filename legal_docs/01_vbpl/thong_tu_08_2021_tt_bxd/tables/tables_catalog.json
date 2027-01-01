@@ -71,8 +71,9 @@
       ],
       "csv_path": "tables/csv/bang_02.csv",
       "json_path": "tables/json/bang_02.json",
-      "footnotes_count": 8,
+      "footnotes_count": 9,
       "footnotes": [
+        "Ghi chú:",
         "1) Định mức chi phí lập quy chế quản lý kiến trúc điểm dân cư nông thôn quy định tại bảng 2 nêu trên áp dụng đối với 01 điểm dân cư nông thôn. Trường hợp trong quy chế quản lý kiến trúc có nhiều điểm dân cư nông thôn thì chi phí lập quy chế xác định bằng tổng định mức chi phí lập quy chế của các điểm dân cư nông thôn; trong đó: chi phí lập quy chế điểm dân cư nông thôn thứ nhất được xác định theo mức chi phí tại bảng 2; chi phí lập quy chế từ điểm dân cư nông thôn thứ 2 trở đi xác định theo định mức chi phí tại bảng 2 và được điều chỉnh theo hệ số K = 0,8.",
         "2) Định mức chi phí lập quy chế quản lý kiến trúc điểm dân cư nông thôn quy định tại bảng 2 nêu trên áp dụng đối với khu vực có 05 công trình kiến trúc có giá trị. Đối với các trường hợp khác thì điều chỉnh với hệ số như sau:",
         "- Số lượng lớn hơn 20 công trình: K = 1,15;",

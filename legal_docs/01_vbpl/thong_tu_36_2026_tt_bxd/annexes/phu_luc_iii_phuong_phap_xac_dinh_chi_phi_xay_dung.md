@@ -267,9 +267,7 @@ a) Chi phí trực tiếp:
 
 vl nc m
 
-- chi phí vật liệu, nhân công, máy và thiết bị thi công trong giá công tác xây dựng, giá nhóm công tác xây dựng, giá bộ phận, đơn vị kết cấu công trình đối với công tác xây dựng thứ j. Trường hợp sử dụng giá công tác xây dựng, giá nhóm công tác xây dựng, giá bộ phận, đơn vị kết cấu công trình được xác định trên cơ sở báo giá của đơn vị thi công, nhà sản xuất, nhà cung cấp, giá được công bố của cơ quan nhà nước có thẩm quyền, theo giá tương tự ở các công trình đã thực hiện hoặc đang thực hiện mà không phân tách các thành phần chi phí vật liệu, nhân công, máy và thiết bị thi công thì được tính gộp vào chi phí vật liệu trong chi phí trực tiếp;
-
-![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_36.png)
+- ![Hình minh họa phu_luc_iii](../figures/images/phu_luc_iii_img_36.png) chi phí vật liệu, nhân công, máy và thiết bị thi công trong giá công tác xây dựng, giá nhóm công tác xây dựng, giá bộ phận, đơn vị kết cấu công trình đối với công tác xây dựng thứ j. Trường hợp sử dụng giá công tác xây dựng, giá nhóm công tác xây dựng, giá bộ phận, đơn vị kết cấu công trình được xác định trên cơ sở báo giá của đơn vị thi công, nhà sản xuất, nhà cung cấp, giá được công bố của cơ quan nhà nước có thẩm quyền, theo giá tương tự ở các công trình đã thực hiện hoặc đang thực hiện mà không phân tách các thành phần chi phí vật liệu, nhân công, máy và thiết bị thi công thì được tính gộp vào chi phí vật liệu trong chi phí trực tiếp;
 
 - Knc: hệ số nhân công làm đêm, ngày nghỉ theo quy định, lễ, Tết (nếu có) và được xác định như sau:
 

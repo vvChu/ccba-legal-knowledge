@@ -32,9 +32,7 @@ Kính gửi: …….(tên cơ quan/đơn vị cung cấp thông tin)
 
 2. Mã số thuế doanh nghiệp (trường hợp là tổ chức):.............................................
 
-3. Số định danh cá nhân:
-
-![Hình minh họa phu_luc_v_mau_01](../../figures/images/phu_luc_v_mau_01_img_01.png)
+3. Số định danh cá nhân: ![Hình minh họa phu_luc_v_mau_01](../../figures/images/phu_luc_v_mau_01_img_01.png)
 
 **II. NỘI DUNG ĐỀ NGHỊ:**
 

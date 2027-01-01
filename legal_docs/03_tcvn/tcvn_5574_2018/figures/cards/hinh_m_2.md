@@ -13,3 +13,6 @@
 
 **CHÚ DẪN:**
 1 - Kết cấu vì kèo; 			3 - Cần trục treo;
+2 - Dầm đỡ đường ray cần trục treo; 	4 - Vị trí ban đầu của kết cấu vì kèo.
+**CHÚ THÍCH:**
+$f_{1}$ - Độ võng của kết cấu vì kèo chịu tải nhiều nhất;

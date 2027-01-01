@@ -50,9 +50,7 @@ Trong đó:
 
 - Vi: lượng hao phí vật liệu chủ yếu thứ i (i = 1 ÷ n) tính cho một đơn vị khối lượng công tác xây dựng trong định mức dự toán;
 
-- giá của một đơn vị vật liệu thứ i (i = 1 ÷ n) được xác định đảm bảo nguyên tắc:
-
-![Hình minh họa phu_luc_iv](../figures/images/phu_luc_iv_img_38.png)
+- ![Hình minh họa phu_luc_iv](../figures/images/phu_luc_iv_img_38.png) giá của một đơn vị vật liệu thứ i (i = 1 ÷ n) được xác định đảm bảo nguyên tắc:
 
 + Phù hợp với tiêu chuẩn kỹ thuật, chất lượng vật liệu, yêu cầu sử dụng vật liệu của công trình, dự án;
 
@@ -107,9 +105,7 @@ Trong đó:
 
 - Ni: hao phí lao động tính bằng ngày công trực tiếp theo nhóm nhân công của loại nhân công thứ i (i = 1 ÷ n) cho một đơn vị khối lượng công tác xây dựng xác định theo định mức dự toán;
 
-- giá nhân công xây dựng của loại nhân công thứ i (i = 1 ÷ n) được xác định theo hướng dẫn của cơ quan nhà nước có thẩm quyền.
-
-![Hình minh họa phu_luc_iv](../figures/images/phu_luc_iv_img_40.png)
+- ![Hình minh họa phu_luc_iv](../figures/images/phu_luc_iv_img_40.png) giá nhân công xây dựng của loại nhân công thứ i (i = 1 ÷ n) được xác định theo hướng dẫn của cơ quan nhà nước có thẩm quyền.
 
 Trường hợp giá nhân công xây dựng do cơ quan quản lý nhà nước ban hành, công bố chưa có hoặc chưa phù hợp với công trình thì chủ đầu tư, đơn vị tư vấn căn cứ hướng dẫn của Bộ Xây dựng tại Thông tư số 37/2026/TT-BXD hướng dẫn phương pháp xác định định mức dự toán và các chỉ tiêu kinh tế kỹ thuật để xác định giá nhân công xây dựng của công trình làm cơ sở xác định giá xây dựng công trình.
 
@@ -123,9 +119,7 @@ Trong đó:
 
 - Mj: hao phí ca máy của loại máy, thiết bị thi công chính thứ j (j = 1 ÷ m) tính cho một đơn vị khối lượng công tác xây dựng xác định theo định mức dự toán;
 
-- giá ca máy của loại máy, thiết bị thi công chính thứ j (j = 1 ÷ m) theo bảng giá ca máy và thiết bị thi công của công trình xác định theo hướng dẫn của cơ quan nhà nước có thẩm quyền;
-
-![Hình minh họa phu_luc_iv](../figures/images/phu_luc_iv_img_42.png)
+- ![Hình minh họa phu_luc_iv](../figures/images/phu_luc_iv_img_42.png) giá ca máy của loại máy, thiết bị thi công chính thứ j (j = 1 ÷ m) theo bảng giá ca máy và thiết bị thi công của công trình xác định theo hướng dẫn của cơ quan nhà nước có thẩm quyền;
 
 - Kmtc: hệ số tính chi phí máy khác (nếu có) so với tổng chi phí máy, thiết bị thi công chủ yếu xác định trong định mức dự toán.
 
