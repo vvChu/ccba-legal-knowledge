@@ -1751,7 +1751,9 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
     from ccba_legal.converters._openxml_sym_decoder import is_signature_block_table_v25
     from ccba_legal.converters._table_headerless_guard_v25 import (
         build_synthetic_headers_v25,
+        clean_math_html_br_in_rows_v25,
         dedupe_footnote_entries_v25,
+        detach_trailing_footnote_rows_v25,
         fold_near_duplicate_headers_and_subheaders_v25,
         merge_duplicate_continuation_tables_v25,
         prune_trailing_orphan_columns_v25,
@@ -1829,6 +1831,34 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                 headers, data_rows = fold_h, fold_rows
                 changed = True
 
+            cleaned_rows = clean_math_html_br_in_rows_v25(data_rows)
+            if cleaned_rows != data_rows:
+                data_rows = cleaned_rows
+                changed = True
+
+            existing_j_fns: list[str] = []
+            if jp.is_file():
+                try:
+                    _j_pre = json.loads(jp.read_text(encoding="utf-8"))
+                    if isinstance(_j_pre, dict) and isinstance(
+                        _j_pre.get("footnotes"), list
+                    ):
+                        existing_j_fns = [str(x) for x in _j_pre["footnotes"]]
+                except (OSError, json.JSONDecodeError):
+                    pass
+            det_rows, det_fns = detach_trailing_footnote_rows_v25(
+                data_rows, existing_j_fns
+            )
+            if det_rows != data_rows:
+                data_rows = det_rows
+                changed = True
+                if det_fns != existing_j_fns:
+                    rehydrated_fns_pre = det_fns
+                else:
+                    rehydrated_fns_pre = None
+            else:
+                rehydrated_fns_pre = None
+
             if changed:
                 with open(cp, "w", encoding="utf-8-sig", newline="") as fh:
                     w = _csv.writer(fh)
@@ -1854,8 +1884,59 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                         j_obj["rows_count"] = len(j_obj["rows"])
                         j_obj["columns_count"] = len(headers)
                         j_dirty = True
-                    fns = j_obj.get("footnotes")
+                    fns = (
+                        rehydrated_fns_pre
+                        if rehydrated_fns_pre is not None
+                        else j_obj.get("footnotes")
+                    )
+                    if rehydrated_fns_pre is not None:
+                        j_obj["footnotes"] = rehydrated_fns_pre
+                        j_dirty = True
                     if isinstance(fns, list) and fns:
+                        # Restore dropped `<w:sym>` micrometer unit (`50 m` -> `50 µm`) when verified in sanitized DOCX
+                        if any(
+                            re.search(r"chiều\s+dày\s+\d+\s+m\b", str(f), re.I)
+                            for f in fns
+                        ):
+                            _sd = bundle_dir / "sources"
+                            _dx = (
+                                next(
+                                    (
+                                        p
+                                        for p in sorted(_sd.glob("*.docx"))
+                                        if not p.name.startswith("~$")
+                                    ),
+                                    None,
+                                )
+                                if _sd.is_dir()
+                                else None
+                            )
+                            if _dx and _dx.is_file():
+                                try:
+                                    import zipfile as _zf
+
+                                    with _zf.ZipFile(_dx, "r") as _z:
+                                        _xraw = _z.read("word/document.xml").decode(
+                                            "utf-8", errors="ignore"
+                                        )
+                                    if (
+                                        "F06D" in _xraw
+                                        or "µm" in _xraw
+                                        or "μm" in _xraw
+                                    ):
+                                        fns = [
+                                            re.sub(
+                                                r"(chiều\s+dày\s+\d+)\s+m\b",
+                                                r"\1 µm",
+                                                str(f),
+                                                flags=re.I,
+                                            )
+                                            for f in fns
+                                        ]
+                                        j_obj["footnotes"] = fns
+                                        j_dirty = True
+                                except (OSError, _zf.BadZipFile, KeyError):
+                                    pass
                         deduped = dedupe_footnote_entries_v25(fns)
                         if deduped != fns:
                             j_obj["footnotes"] = deduped
