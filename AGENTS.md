@@ -32,7 +32,7 @@
 
 ---
 
-## 🚀 Quy trình 4 Bước Chuẩn Hóa Văn Bản Mới (Universal OKF v2.4 Pipeline):
+## 🚀 Quy trình 4 Bước Chuẩn Hóa Văn Bản Mới (Universal OKF v2.5 Pipeline):
 
 Bất kỳ khi nào tiếp nhận một Luật, Nghị định, Thông tư, QCVN hoặc TCVN mới, Agent **bắt buộc** thực hiện tuần tự 4 bước:
 
@@ -44,7 +44,7 @@ python ../ccba-agent-platform/scripts/ccba_platform_cli.py ingest-legal --url "<
 * **Kịch bản 2 — Tiếp nhận thủ công / Fallback khi cào bị lỗi:** Nếu lệnh `ingest` bị kẹt do Cloudflare/Captcha, Agent giải quyết cục bộ để đưa đúng 2 tệp `.docx` và `.pdf` vào `sources/`. Ngay sau đó **bắt buộc** thực thi Bước 1 bằng lệnh `convert` — **nghiêm cấm tự viết Markdown bằng LLM**.
 * **Kịch bản 3 — Làm mới / Thay thế file kém chất lượng:** Khi cần thay thế file scan mờ bằng bản nét, chạy `python -m ccba_legal fetch "<tvpl_url>"` để tải đè file chuẩn vào `sources/` rồi chạy lại Bước 1 `convert`.
 
-### 1. Nạp & Chuyển đổi sang OKF v2.4 Bundle (ADR 0021, ADR 0034, ADR 0036, ADR 0037, ADR 0042):
+### 1. Nạp & Chuyển đổi sang OKF v2.5 Bundle (ADR 0021, ADR 0034, ADR 0036, ADR 0037, ADR 0042, ADR 0046):
 * Thực thi lệnh chuyển đổi trích xuất nguyên văn $100\%$ qua Động cơ Lai ghép DOCX-PDF Hai tầng kết hợp Tiền xử lý DOM In-Memory `DocxCanonicalSanitizer` (Zero-LLM Paraphrase):
 ```powershell
 python -m ccba_legal convert --docx-path "legal_docs/<category>/<doc_slug>/sources/<doc_slug>.docx" --target-bundle-dir "legal_docs/<category>/<doc_slug>"
