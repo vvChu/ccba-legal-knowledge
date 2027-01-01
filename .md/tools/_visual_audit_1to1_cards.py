@@ -216,6 +216,7 @@ body {{
 .col-right .table-wrapper {{ overflow: visible; }}
 .col-right table {{ width: 100%; border-collapse: collapse; table-layout: auto; word-break: normal; overflow-wrap: anywhere; font-size: 11.5px; }}
 .col-right th, .col-right td {{ border: 1px solid #cbd5e1; padding: 4px 6px; vertical-align: top; }}
+.col-right .m-frac, .col-right .m-rad, .col-right .m-math, .col-right sub, .col-right sup {{ font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif; }}
 </style>
 </head>
 <body>
@@ -242,7 +243,7 @@ body {{
 def render_html_cards_via_playwright(
     card_jobs: list[tuple[str, Path]],
     *,
-    max_height_px: int = 6800,
+    max_height_px: int = 9800,
 ) -> list[Path]:
     """Render `(html_doc, output_png_path)` jobs using one headless Chromium instance.
 

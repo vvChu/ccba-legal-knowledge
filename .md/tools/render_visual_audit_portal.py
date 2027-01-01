@@ -621,6 +621,7 @@ def _build_tables_tab(
     scan_ctx: tuple[list[str], list[str], list[bool]],
     img_bank: dict[str, str],
     key_by_rel: dict[str, str],
+    hydrated_clauses: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Build 100% of 2D tables combining `tables_catalog.json`, `tables/json/`, and `tables/csv/`."""
     cat_path = bundle_dir / "tables" / "tables_catalog.json"
@@ -631,7 +632,15 @@ def _build_tables_tab(
     primary_total = len(primary_ctx[0])
     scan_total = len(scan_ctx[0])
     clauses_for_ref: list[dict[str, Any]] = []
-    if (bundle_dir / "clauses.json").is_file():
+    if hydrated_clauses:
+        for hc in hydrated_clauses:
+            pl = dict(hc.get("payload") or {})
+            pgs = hc.get("primary_pages") or []
+            if pgs and pl.get("pdf_page_start") is None:
+                pl["pdf_page_start"] = pgs[0]
+                pl["pdf_page_end"] = pgs[-1]
+            clauses_for_ref.append(pl)
+    elif (bundle_dir / "clauses.json").is_file():
         clauses_for_ref = json.loads(
             (bundle_dir / "clauses.json").read_text(encoding="utf-8")
         )
@@ -674,7 +683,8 @@ def _build_tables_tab(
         full_md = "\n\n".join(header_lines) + "\n\n" + grid_md
         if footnotes:
             full_md += "\n\n#### Chú thích chân bảng (`footnotes`):\n" + "\n".join(
-                f"- {fn}" for fn in footnotes
+                "- " + re.sub(r"^(\d+)([.)])\s+", r"\1\\\2 ", str(fn))
+                for fn in footnotes
             )
         rewritten = rewrite_markdown_media_to_bank(
             full_md, bundle_dir, bundle_dir, img_bank, key_by_rel
@@ -1200,7 +1210,9 @@ def build_single_bundle_portal_page(
     clauses = _build_clauses_tab(
         bundle_dir, primary_ctx, scan_ctx, img_bank, key_by_rel
     )
-    tables = _build_tables_tab(bundle_dir, primary_ctx, scan_ctx, img_bank, key_by_rel)
+    tables = _build_tables_tab(
+        bundle_dir, primary_ctx, scan_ctx, img_bank, key_by_rel, clauses
+    )
     annexes, annex_pages_by_rel = _build_annexes_and_vbhn_tab(
         bundle_dir, primary_ctx, scan_ctx, img_bank, key_by_rel
     )

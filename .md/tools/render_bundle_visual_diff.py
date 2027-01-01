@@ -33,8 +33,10 @@ from ccba_legal import (
     iter_raw_math_spans,
     load_bundle_formula_overrides,
     normalize_latex_nfc,
-    scan_docx_table_units_and_dom as _scan_docx_table_units_and_dom,
     unfold_two_up_parallel_table,
+)
+from ccba_legal import (
+    scan_docx_table_units_and_dom as _scan_docx_table_units_and_dom,
 )
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -693,21 +695,24 @@ def _csv_to_md(csv_path: Path) -> str:
         rows = list(csv.reader(fh))
     if not rows:
         return "_(Empty CSV)_"
+
+    def _esc_cell(c: str) -> str:
+        s = re.sub(
+            r"(\[[^\]]+\])\(([0-9]{0,2})\)",
+            lambda m: f"{m.group(1)} ({m.group(2)})" if m.group(2) else m.group(1),
+            c,
+        )
+        return s.replace("|", "\\|").replace("\n", "<br>")
+
     width = len(rows[0])
     out = [
-        "| "
-        + " | ".join(c.replace("|", "\\|").replace("\n", "<br>") for c in rows[0])
-        + " |",
+        "| " + " | ".join(_esc_cell(c) for c in rows[0]) + " |",
         "| " + " | ".join("---" for _ in range(width)) + " |",
     ]
     for r in rows[1:]:
         padded = r + [""] * (width - len(r))
         out.append(
-            "| "
-            + " | ".join(
-                c.replace("|", "\\|").replace("\n", "<br>") for c in padded[:width]
-            )
-            + " |"
+            "| " + " | ".join(_esc_cell(c) for c in padded[:width]) + " |"
         )
     return "\n".join(out)
 

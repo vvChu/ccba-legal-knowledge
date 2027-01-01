@@ -178,7 +178,7 @@ BUNDLE_INSPECTOR_CSS = (
   .m-frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 2px; font-size: 0.92em; }
   .m-num { border-bottom: 1px solid #1e1b4b; padding: 0 3px; }
   .m-den { padding: 0 3px; }
-  .m-rad { border-top: 1px solid #1e1b4b; padding: 1px 2px 0 1px; display: inline-block; }
+  .m-rad { border-top: 1.8px solid #0f172a; margin-top: 3px; padding: 2px 3px 0 2px; display: inline-block; }
   .m-cases { display: inline-flex; align-items: center; vertical-align: middle; gap: 4px; text-align: left; }
   .m-brace { font-size: 2.1em; font-weight: 300; line-height: 1; }
   .m-cbody { display: inline-block; text-align: left; }

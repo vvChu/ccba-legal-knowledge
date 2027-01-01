@@ -1744,19 +1744,96 @@ def _fix_figure_cards_relative_paths(bundle_dir: Path) -> int:
     return fixed
 
 
+def _sanitize_bundle_markdown_and_stub_templates_v25(bundle_dir: Path) -> int:
+    """Heal broken group codes, misplaced note amendments, fake legend headings, and non-form stub templates."""
+    fixed = 0
+    for md_p in sorted(bundle_dir.rglob("*.md")):
+        rel_parts = md_p.relative_to(bundle_dir).parts
+        if "sources" in rel_parts or "figures" in rel_parts or "templates" in rel_parts:
+            continue
+        raw = md_p.read_text(encoding="utf-8")
+        patched = re.sub(
+            r"(\([A-Za-zÀ-ỹĐđ\s]+[A-Z]\d+)\.\s*\r?\n-\s*(\d+\))",
+            r"\1.\2",
+            raw,
+        )
+        # Relocate amendment sentence appended to CHÚ THÍCH 3 when `[!NOTE]` targets CHÚ THÍCH 2
+        if "Bổ sung vào cuối CHÚ THÍCH 2 của Bảng H.8" in patched:
+            m_add = re.search(
+                r"(\*\*CHÚ THÍCH 2:\*\*[^\n]+)\n\n(\*\*CHÚ THÍCH 3:\*\*[^\n]+?\.)\s+"
+                r"(Trường hợp nhà được trang bị hệ thống báo cháy tự động[^\n]+Bảng H\.8\.)",
+                patched,
+            )
+            if m_add and m_add.group(3) not in m_add.group(1):
+                patched = (
+                    patched[: m_add.start()]
+                    + f"{m_add.group(1)} {m_add.group(3)}\n\n{m_add.group(2)}"
+                    + patched[m_add.end() :]
+                )
+        # Demote falsely promoted `1 DÂY PE; .. 5 DÂY DẪN NỐI ĐẤT.` figure legend items
+        patched = re.sub(
+            r"\n*<a id=\"phu-luc-[a-z0-9]+-muc-([1-9])\"></a>\s*\n+## \1\s+([A-ZÀ-ỸĐ][^\n]{2,80}[;.])",
+            r"\n\n\1 \2",
+            patched,
+        )
+        # Restore lost squared exponents `(k×S)2` -> `(k×S)²` and `(I2×t)` -> `(I²×t)`
+        patched = re.sub(r"\((k\s*[×x]\s*S)\)2\b", r"(\1)²", patched)
+        patched = re.sub(r"\(I2(\s*[×x]\s*t)\)", r"(I²\1)", patched)
+        # Strip legacy fabricated cross-figure Dạng A/B/C summary injected below Hình D.3
+        patched = re.sub(
+            r"\n+_CHÚ THÍCH:_\s*\n+1\)\s*Dạng A \(Hình D\.1\):[^\n]+\n+2\)\s*Dạng B \(Hình D\.2\):[^\n]+\n+3\)\s*Dạng C \(Hình D\.3\):[^\n]+\n*",
+            "\n\n",
+            patched,
+        )
+        if patched != raw:
+            md_p.write_text(patched, encoding="utf-8")
+            fixed += 1
+
+    tpl_dir = bundle_dir / "templates"
+    if tpl_dir.is_dir():
+        tpl_mds = [
+            p for p in sorted(tpl_dir.rglob("*.md")) if p.name.lower() != "readme.md"
+        ]
+        pruned_any = False
+        for tp in tpl_mds:
+            if re.match(r"^bieu_mau_hanh_chinh_.*_quy\.md$", tp.name):
+                txt = tp.read_text(encoding="utf-8", errors="ignore")
+                if (
+                    "không ban hành biểu mẫu" in txt.lower()
+                    or "văn bản quy chuẩn kỹ thuật" in txt.lower()
+                ) and "mẫu số" not in txt.lower():
+                    tp.unlink(missing_ok=True)
+                    pruned_any = True
+                    fixed += 1
+        if pruned_any:
+            rem = [
+                p
+                for p in sorted(tpl_dir.rglob("*.md"))
+                if p.name.lower() != "readme.md"
+            ]
+            if not rem:
+                shutil.rmtree(tpl_dir, ignore_errors=True)
+    return fixed
+
+
 def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
     """Repair 0-row tables, signature blocks, trailing `col_N`, dup continuations, and bare footnotes."""
     import csv as _csv
 
-    from ccba_legal.converters._openxml_sym_decoder import is_signature_block_table_v25
-    from ccba_legal.converters._table_headerless_guard_v25 import (
+    from ccba_legal import (
         build_synthetic_headers_v25,
+        build_table_rows_dicts,
         clean_math_html_br_in_rows_v25,
+        clean_table_footnotes_v25,
         dedupe_footnote_entries_v25,
         detach_trailing_footnote_rows_v25,
+        distribute_vbhn_bracketed_endnotes_v25,
         fold_near_duplicate_headers_and_subheaders_v25,
+        is_headerless_data_grid,
+        is_signature_block_table_v25,
         merge_duplicate_continuation_tables_v25,
         prune_trailing_orphan_columns_v25,
+        repair_span_and_group_rows_v25,
     )
 
     tables_dir = bundle_dir / "tables"
@@ -1767,6 +1844,7 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
         return 0
 
     repaired = merge_duplicate_continuation_tables_v25(bundle_dir)
+    repaired += distribute_vbhn_bracketed_endnotes_v25(bundle_dir)
 
     cat_obj: dict[str, Any] | None = None
     if cat_path.is_file():
@@ -1779,6 +1857,11 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
 
     pruned_stems: set[str] = set()
     updated_dims: dict[str, tuple[list[str], int]] = {}
+    synced_json_meta: dict[str, tuple[str | None, list[str] | None]] = {}
+    ov_p = bundle_dir / "formulas_override.yaml"
+    has_bar_lambda_ov = bool(
+        ov_p.is_file() and r"\bar{\lambda}" in ov_p.read_text(encoding="utf-8", errors="ignore")
+    )
     bare_fn_re = re.compile(
         r"^(?:\*\*)?(?:ghi\s+chú|chú\s+thích|chú\s+dẫn)\s*:?(?:\*\*)?$",
         re.IGNORECASE,
@@ -1818,6 +1901,10 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                 data_rows = [headers]
                 headers = build_synthetic_headers_v25(data_rows)
                 changed = True
+            elif is_headerless_data_grid([headers, *data_rows]):
+                data_rows = [headers, *data_rows]
+                headers = build_synthetic_headers_v25(data_rows)
+                changed = True
 
             new_h, new_rows = prune_trailing_orphan_columns_v25(headers, data_rows)
             if new_h != headers or new_rows != data_rows:
@@ -1829,6 +1916,11 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
             )
             if fold_h != headers or fold_rows != data_rows:
                 headers, data_rows = fold_h, fold_rows
+                changed = True
+
+            span_rows = repair_span_and_group_rows_v25(data_rows)
+            if span_rows != data_rows:
+                data_rows = span_rows
                 changed = True
 
             cleaned_rows = clean_math_html_br_in_rows_v25(data_rows)
@@ -1875,10 +1967,6 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                 if isinstance(j_obj, dict):
                     j_dirty = False
                     if changed or len(j_obj.get("rows") or []) == 0:
-                        from ccba_legal.converters._table_schema_v25 import (
-                            build_table_rows_dicts,
-                        )
-
                         j_obj["headers"] = headers
                         j_obj["rows"] = build_table_rows_dicts(headers, data_rows)
                         j_obj["rows_count"] = len(j_obj["rows"])
@@ -1937,7 +2025,27 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                                         j_dirty = True
                                 except (OSError, _zf.BadZipFile, KeyError):
                                     pass
-                        deduped = dedupe_footnote_entries_v25(fns)
+                        if has_bar_lambda_ov and stem in ("bang_23", "bang_24"):
+                            fns_in = [
+                                re.sub(
+                                    r"\\lambda\s*(_\{(?:uw|uf,1|ufc|uf|x|y)\})",
+                                    r"\\bar{\\lambda}\1",
+                                    str(x),
+                                )
+                                for x in fns
+                            ]
+                            t_cur = str(j_obj.get("title") or "")
+                            t_new = re.sub(
+                                r"\\lambda\s*(_\{(?:uw|uf,1|ufc|uf|x|y)\})",
+                                r"\\bar{\\lambda}\1",
+                                t_cur,
+                            )
+                            if t_new != t_cur:
+                                j_obj["title"] = t_new
+                                j_dirty = True
+                        else:
+                            fns_in = [str(x) for x in fns]
+                        deduped = clean_table_footnotes_v25(fns_in)
                         if deduped != fns:
                             j_obj["footnotes"] = deduped
                             j_dirty = True
@@ -1950,6 +2058,12 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                             bare_fn_stems.add(stem)
                     else:
                         empty_fn_stems.add(stem)
+                    synced_json_meta[stem] = (
+                        j_obj.get("title") if isinstance(j_obj.get("title"), str) else None,
+                        j_obj.get("footnotes")
+                        if isinstance(j_obj.get("footnotes"), list)
+                        else None,
+                    )
                     if j_dirty:
                         jp.write_text(
                             json.dumps(j_obj, ensure_ascii=False, indent=2) + "\n",
@@ -2089,14 +2203,25 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
                 te["columns_count"] = len(u_h)
                 cat_dirty = True
             if st in rehydrated_fns:
-                te["footnotes"] = rehydrated_fns[st]
+                te["footnotes"] = clean_table_footnotes_v25(rehydrated_fns[st])
+                te["footnotes_count"] = len(te["footnotes"])
                 cat_dirty = True
+            elif st in synced_json_meta:
+                s_title, s_fns = synced_json_meta[st]
+                if s_title and te.get("title") != s_title:
+                    te["title"] = s_title
+                    cat_dirty = True
+                if s_fns is not None and te.get("footnotes") != s_fns:
+                    te["footnotes"] = s_fns
+                    te["footnotes_count"] = len(s_fns)
+                    cat_dirty = True
             else:
                 fns_c = te.get("footnotes")
                 if isinstance(fns_c, list) and fns_c:
-                    ded_c = dedupe_footnote_entries_v25(fns_c)
+                    ded_c = clean_table_footnotes_v25(fns_c)
                     if ded_c != fns_c:
                         te["footnotes"] = ded_c
+                        te["footnotes_count"] = len(ded_c)
                         cat_dirty = True
             kept_entries.append(te)
         if cat_dirty:
@@ -2556,6 +2681,7 @@ def _upgrade_single_bundle_v25(
             if patched_md != primary_md_text:
                 primary_md_path.write_text(patched_md, encoding="utf-8")
 
+        _sanitize_bundle_markdown_and_stub_templates_v25(bundle_dir)
         if (bundle_dir / "tables").is_dir():
             _repair_tables_compartment_v25(bundle_dir)
         if (bundle_dir / "tables").is_dir():

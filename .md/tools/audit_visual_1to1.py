@@ -470,14 +470,71 @@ def select_tier2_visual_candidates(
     return out
 
 
+def _render_crisp_pdf_page_uri(pdf_path: Path | None, page_num: int, dpi: int = 175) -> str:
+    """Render a single 1-indexed PDF page at crisp 256-gray `dpi` PNG data URI for Tier-2 cards."""
+    if pdf_path is None or not pdf_path.is_file() or page_num < 1:
+        return ""
+    import pymupdf as fitz
+
+    with fitz.open(str(pdf_path)) as doc:
+        if page_num > len(doc):
+            return ""
+        pix = doc[page_num - 1].get_pixmap(dpi=dpi, colorspace=fitz.csGRAY, alpha=False)
+        png_bytes = pix.tobytes("png")
+    return "data:image/png;base64," + base64.b64encode(png_bytes).decode("ascii")
+
+
+def _slice_tall_card_to_jpegs(png_path: Path, max_slice_h: int = 2350, overlap: int = 140) -> list[str]:
+    """Slice a full-width composite PNG into crisp horizontal viewport JPEGs without downscaling width."""
+    from PIL import Image
+
+    if not png_path.is_file():
+        return []
+    slices_dir = png_path.parent / "jpg_slices"
+    slices_dir.mkdir(parents=True, exist_ok=True)
+    for old_s in slices_dir.glob(f"{png_path.stem}__s*.jpg"):
+        old_s.unlink(missing_ok=True)
+    with Image.open(png_path) as im:
+        rgb = im.convert("RGB")
+        w, h = rgb.size
+        if h <= max_slice_h:
+            out_j = slices_dir / f"{png_path.stem}__s1.jpg"
+            rgb.save(out_j, format="JPEG", quality=88, optimize=True)
+            return [out_j.as_posix()]
+        out_paths: list[str] = []
+        y0 = 0
+        idx = 1
+        while y0 < h and idx <= 4:
+            y1 = min(h, y0 + max_slice_h)
+            crop = rgb.crop((0, y0, w, y1))
+            out_j = slices_dir / f"{png_path.stem}__s{idx}.jpg"
+            crop.save(out_j, format="JPEG", quality=88, optimize=True)
+            out_paths.append(out_j.as_posix())
+            if y1 >= h:
+                break
+            y0 = y1 - overlap
+            idx += 1
+        return out_paths
+
+
 def render_tier2_cards(
     bundles_by_slug: dict[str, dict[str, Any]],
     candidates: list[dict[str, Any]],
     cards_dir: Path,
 ) -> list[dict[str, Any]]:
-    """Render `@165 DPI` 2-column side-by-side PNG cards for all Tier-2 candidates."""
+    """Render `@175 DPI` 2-column side-by-side PNG cards + full-width JPEG viewport slices."""
     jobs: list[tuple[str, Path]] = []
     manifest: list[dict[str, Any]] = []
+    pdf_by_slug: dict[str, tuple[Path | None, Path | None]] = {}
+    for s_p in sorted((ROOT_DIR / "legal_docs").glob("*/*")):
+        if s_p.is_dir():
+            sd = s_p / "sources"
+            p_f = sd / f"{s_p.name}.pdf"
+            r_f = sd / f"{s_p.name}_raw_scan.pdf"
+            pdf_by_slug[s_p.name] = (
+                p_f if p_f.is_file() else None,
+                r_f if r_f.is_file() else None,
+            )
 
     for c in candidates:
         slug, uid, tab = c["bundle"], c["uid"], c["tab"]
@@ -488,22 +545,28 @@ def render_tier2_cards(
         total_p = int((b.get("meta") or {}).get("primary_pages") or 0)
         p_bank = b.get("pdf_primary") or {}
         s_bank = b.get("pdf_raw_scan") or {}
-        rep_pages = select_representative_pages(c["primary_pages"], max_pages=4)
-        pdf_entries = [
-            (f"[PDF CHUẨN] Trang {p} / {total_p}", str(p_bank.get(str(p), "")))
-            for p in rep_pages
-            if p_bank.get(str(p))
-        ]
+        prim_pdf, scan_pdf = pdf_by_slug.get(slug, (None, None))
+        has_dual_scan = bool(s_bank and c["raw_scan_pages"])
+        rep_pages = select_representative_pages(
+            c["primary_pages"], max_pages=3 if has_dual_scan else 4
+        )
+        pdf_entries: list[tuple[str, str]] = []
+        for p in rep_pages:
+            hi_uri = _render_crisp_pdf_page_uri(prim_pdf, int(p), dpi=175) or str(
+                p_bank.get(str(p), "")
+            )
+            if hi_uri:
+                pdf_entries.append((f"[PDF CHUẨN] Trang {p} / {total_p}", hi_uri))
         # Append first Raw Scan Gazette page when bundle has dual-track scan
-        if s_bank and c["raw_scan_pages"]:
+        if has_dual_scan:
             sp0 = int(c["raw_scan_pages"][0])
             s_total = int((b.get("meta") or {}).get("raw_scan_pages") or 0)
-            if s_bank.get(str(sp0)):
+            s_uri = _render_crisp_pdf_page_uri(scan_pdf, sp0, dpi=145) or str(
+                s_bank.get(str(sp0), "")
+            )
+            if s_uri:
                 pdf_entries.append(
-                    (
-                        f"[RAW SCAN CÔNG BÁO] Trang {sp0} / {s_total}",
-                        str(s_bank[str(sp0)]),
-                    )
+                    (f"[RAW SCAN CÔNG BÁO] Trang {sp0} / {s_total}", s_uri)
                 )
 
         resolved_html = compact_tall_table_preserve_tail(
@@ -529,6 +592,8 @@ def render_tier2_cards(
         manifest.append(entry)
 
     render_html_cards_via_playwright(jobs)
+    for entry in manifest:
+        entry["card_jpg_slices"] = _slice_tall_card_to_jpegs(Path(entry["card_png"]))
     return manifest
 
 
