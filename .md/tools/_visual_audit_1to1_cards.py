@@ -179,7 +179,7 @@ def build_composite_card_html(
 body {{
   margin: 0; padding: 0; width: 1740px;
   background: #0f172a; color: #0f172a;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: "DejaVu Sans", "Liberation Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }}
 .card-hdr {{
   background: #1e293b; color: #f8fafc; padding: 12px 20px;
@@ -214,7 +214,8 @@ body {{
 }}
 .col-right .md-body {{ font-size: 14px; line-height: 1.55; }}
 .col-right .table-wrapper {{ overflow: visible; }}
-.col-right table {{ width: 100%; table-layout: auto; word-break: break-word; font-size: 12.5px; }}
+.col-right table {{ width: 100%; border-collapse: collapse; table-layout: auto; word-break: normal; overflow-wrap: anywhere; font-size: 11.5px; }}
+.col-right th, .col-right td {{ border: 1px solid #cbd5e1; padding: 4px 6px; vertical-align: top; }}
 </style>
 </head>
 <body>
