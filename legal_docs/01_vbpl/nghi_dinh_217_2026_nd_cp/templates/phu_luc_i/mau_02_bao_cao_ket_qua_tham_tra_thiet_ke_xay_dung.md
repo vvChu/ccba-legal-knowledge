@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 02 - Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên cứu khả thi"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên
+  cứu khả thi
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 02: Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên cứu khả thi
+# Mẫu số 02 — Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên cứu khả thi
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 02. Bắt buộc đối với công trình phải thẩm tra theo quy định tại khoản 5 Điều 26 Luật Xây dựng năm 2025; các công trình khác khuyến khích thực hiện**

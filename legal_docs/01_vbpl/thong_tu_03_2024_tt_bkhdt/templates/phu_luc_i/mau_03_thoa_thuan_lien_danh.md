@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 03 - THỎA THUẬN LIÊN DANH"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - THỎA THUẬN LIÊN DANH
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục I
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 03: THỎA THUẬN LIÊN DANH
+# Mẫu số 03 — THỎA THUẬN LIÊN DANH
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 03**

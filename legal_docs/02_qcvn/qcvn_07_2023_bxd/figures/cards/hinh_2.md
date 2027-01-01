@@ -12,7 +12,11 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH:** Vùng chuyển tiếp bắt đầu ngay sau vùng cửa vào hầm.
+
 **CHÚ DẪN**
+
 1) Đoạn 50% chiều dài vùng cửa vào hầm, bằng 0,5 SD
+
 2) Toàn bộ chiều dài vùng cửa vào hầm, bằng SD
+
 3) Chiều dài vùng chuyển tiếp

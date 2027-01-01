@@ -1,13 +1,12 @@
 ---
-title: "BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH"
-document: "207/2026/NĐ-CP"
-appendix: "Phụ lục IV"
+title: BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
+document: 207/2026/NĐ-CP
+appendix: Phụ lục IV
 type: form_template
 ---
 
 # Phụ lục IV — BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
 *(Kèm theo 207/2026/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC IV**

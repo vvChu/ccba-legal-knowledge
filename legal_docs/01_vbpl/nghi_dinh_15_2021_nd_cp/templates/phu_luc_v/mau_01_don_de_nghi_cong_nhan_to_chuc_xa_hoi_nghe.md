@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 01 - Đơn đề nghị công nhận tổ chức xã hội nghề nghiệp đủ điều kiện cấp chứng chỉ hành nghề hoạt động xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục V"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Đơn đề nghị công nhận tổ chức xã hội nghề nghiệp đủ điều kiện cấp
+  chứng chỉ hành nghề hoạt động xây dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục V
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục V — Mẫu số 01: Đơn đề nghị công nhận tổ chức xã hội nghề nghiệp đủ điều kiện cấp chứng chỉ hành nghề hoạt động xây dựng
+# Mẫu số 01 — Đơn đề nghị công nhận tổ chức xã hội nghề nghiệp đủ điều kiện cấp chứng chỉ hành nghề hoạt động xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 01**

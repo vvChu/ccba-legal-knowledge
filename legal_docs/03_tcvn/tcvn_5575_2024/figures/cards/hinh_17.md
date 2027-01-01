@@ -12,6 +12,9 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - 1 Thanh cánh
+
 - 2 Thanh xiên
+
 - 3 Thanh ngang

@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 03 - Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan
+  chuyên môn về xây dựng
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 03: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng
+# Mẫu số 03 — Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 03**

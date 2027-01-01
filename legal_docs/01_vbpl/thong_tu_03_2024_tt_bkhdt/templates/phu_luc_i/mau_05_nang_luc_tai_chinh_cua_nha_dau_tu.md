@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 05 - NĂNG LỰC TÀI CHÍNH CỦA NHÀ ĐẦU TƯ"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - NĂNG LỰC TÀI CHÍNH CỦA NHÀ ĐẦU TƯ
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục I
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 05: NĂNG LỰC TÀI CHÍNH CỦA NHÀ ĐẦU TƯ
+# Mẫu số 05 — NĂNG LỰC TÀI CHÍNH CỦA NHÀ ĐẦU TƯ
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 05**

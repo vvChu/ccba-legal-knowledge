@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 08 - Giấy phép xây dựng (Sử dụng cấp cho dự án)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 08"
+title: Mẫu số 08 - Giấy phép xây dựng (Sử dụng cấp cho dự án)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 08
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 08: Giấy phép xây dựng (Sử dụng cấp cho dự án)
+# Mẫu số 08 — Giấy phép xây dựng (Sử dụng cấp cho dự án)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 08

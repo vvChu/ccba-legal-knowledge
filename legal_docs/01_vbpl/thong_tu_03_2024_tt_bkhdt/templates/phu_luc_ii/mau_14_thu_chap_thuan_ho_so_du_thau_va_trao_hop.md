@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 14 - THƯ CHẤP THUẬN HỒ SƠ DỰ THẦU VÀ TRAO HỢP ĐỒNG"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 14"
+title: Mẫu số 14 - THƯ CHẤP THUẬN HỒ SƠ DỰ THẦU VÀ TRAO HỢP ĐỒNG
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 14
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 14: THƯ CHẤP THUẬN HỒ SƠ DỰ THẦU VÀ TRAO HỢP ĐỒNG
+# Mẫu số 14 — THƯ CHẤP THUẬN HỒ SƠ DỰ THẦU VÀ TRAO HỢP ĐỒNG
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 14**

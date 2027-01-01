@@ -1,13 +1,12 @@
 ---
-title: "MẪU CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC"
-document: "03/2020/TT-BXD"
-appendix: "Phụ lục II"
+title: MẪU CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
+document: 03/2020/TT-BXD
+appendix: Phụ lục II
 type: form_template
 ---
 
 # Phụ lục II — MẪU CHỨNG CHỈ HÀNH NGHỀ KIẾN TRÚC
 *(Kèm theo 03/2020/TT-BXD)*
-
 ---
 
 **PHỤ LỤC II**

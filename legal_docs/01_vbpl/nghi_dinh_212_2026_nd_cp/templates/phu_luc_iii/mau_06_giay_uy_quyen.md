@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 06 - Giấy ủy quyền"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - Giấy ủy quyền
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 06: Giấy ủy quyền
+# Mẫu số 06 — Giấy ủy quyền
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 06**

@@ -41,9 +41,9 @@
 
 ## 4. Biểu Mẫu Hành Chính (`7` mẫu)
 
-- [Phụ lục II](./templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh.md): Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Ch…
 - [Mẫu số 01](./templates/phu_luc_ii/mau_01_bieu_mau_so_01.md): Biểu mẫu số 01
 - [Mẫu số 02](./templates/phu_luc_ii/mau_02_bieu_mau_so_02.md): Biểu mẫu số 02
+- [Phụ lục II](./templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh.md): Phụ lục II - Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 nă…
 - [Phụ lục IV](./templates/phu_luc_iv_bao_cao_cong_tac_giam_sat_thi_cong_xay.md): BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
 - [Phụ lục V](./templates/phu_luc_v_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md): (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)
 - [Phụ lục VI](./templates/phu_luc_vi_ho_so_de_nghi_kiem_tra_cong_tac_nghiem_thu.md): HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG

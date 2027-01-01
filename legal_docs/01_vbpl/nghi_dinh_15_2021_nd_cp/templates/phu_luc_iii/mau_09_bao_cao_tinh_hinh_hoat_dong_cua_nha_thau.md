@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 09 - Báo cáo tình hình hoạt động của nhà thầu nước ngoài (Định kỳ và khi hoàn thành công trình)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 09"
+title: Mẫu số 09 - Báo cáo tình hình hoạt động của nhà thầu nước ngoài (Định kỳ và
+  khi hoàn thành công trình)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 09
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 09: Báo cáo tình hình hoạt động của nhà thầu nước ngoài (Định kỳ và khi hoàn thành công trình)
+# Mẫu số 09 — Báo cáo tình hình hoạt động của nhà thầu nước ngoài (Định kỳ và khi hoàn thành công trình)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 09**

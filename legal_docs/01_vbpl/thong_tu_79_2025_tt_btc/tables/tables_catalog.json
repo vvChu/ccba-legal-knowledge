@@ -24,7 +24,39 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 1,
-      "pdf_page_end": 3,
+      "pdf_page_end": 4,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_01_2",
+      "file_stem": "bang_01_2",
+      "table_number": "01",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng số 1 (Phần kinh phí không dùng để mua sắm;)",
+      "title_source": "section_context",
+      "rows_count": 4,
+      "columns_count": 5,
+      "headers": [
+        "STT",
+        "Nội dung công việc hoặc tên gói thầu(2)",
+        "Đơn vị thực hiện(3)",
+        "Giá trị(4)",
+        "Văn bản phê duyệt(5)"
+      ],
+      "csv_path": "tables/csv/bang_01_2.csv",
+      "json_path": "tables/json/bang_01_2.json",
+      "footnotes_count": 6,
+      "footnotes": [
+        "(1) Phần công việc đã thực hiện bao gồm nội dung công việc liên quan đến chuẩn bị dự án, các gói thầu, công việc khác đã được thực hiện (gồm cả gói thầu đã được phê duyệt kế hoạch lựa chọn nhà thầu nhưng chưa lựa chọn được nhà thầu, gói thầu đã lựa chọn nhà thầu nhưng chưa ký hợp đồng, gói thầu đã ký kết và đang thực hiện hợp đồng, gói thầu, nội dung mua sắm có giá không quá 50 triệu đã thực hiện) với giá trị tương ứng và văn bản phê duyệt là căn cứ pháp lý để thực hiện.",
+        "(2) Ghi tóm tắt nội dung công việc hoặc tên các gói thầu đã thực hiện.",
+        "(3) Ghi cụ thể tên đơn vị thực hiện.",
+        "(4) Ghi giá trị của phần công việc, ghi cụ thể đồng tiền (ghi theo giá trị thanh lý, nghiệm thu hoặc giá hợp đồng… tùy theo giá trị nào gần nhất với thời điểm trình).",
+        "(5) Ghi tên văn bản phê duyệt (Quyết định phê duyệt kế hoạch lựa chọn nhà thầu, Quyết định phê duyệt kết quả lựa chọn nhà thầu, Quyết định giao việc,…).",
+        "(6) Đối với dự toán mua sắm, không cần điền nội dung tại Bảng số 1. IV. Phần công việc không áp dụng được một trong các hình thức lựa chọn nhà thầu(1)"
+      ],
+      "pdf_page_start": 46,
+      "pdf_page_end": 49,
       "referenced_by_clauses": []
     },
     {
@@ -55,6 +87,35 @@
       "referenced_by_clauses": []
     },
     {
+      "table_id": "bang_02_2",
+      "file_stem": "bang_02_2",
+      "table_number": "02",
+      "part_id": null,
+      "archetype": "FOOTNOTE_RICH",
+      "title": "Bảng số 2 (Phần kinh phí không dùng để mua sắm;)",
+      "title_source": "section_context",
+      "rows_count": 4,
+      "columns_count": 4,
+      "headers": [
+        "STT",
+        "Nội dung công việc(2)",
+        "Đơn vị thực hiện(3)",
+        "Giá trị(4)"
+      ],
+      "csv_path": "tables/csv/bang_02_2.csv",
+      "json_path": "tables/json/bang_02_2.json",
+      "footnotes_count": 4,
+      "footnotes": [
+        "(1) Phần công việc không áp dụng được một trong các hình thức lựa chọn nhà thầu bao gồm: hoạt động của ban quản lý dự án, tổ chức đền bù giải phóng mặt bằng, trả lãi vay; các công việc do chủ đầu tư tự tiến hành bao gồm lập, thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu (nếu có); đánh giá hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất; thẩm định kết quả sơ tuyển, kết quả mời quan tâm, kết quả lựa chọn nhà thầu (nếu có); các công việc khác không áp dụng được các hình thức lựa chọn nhà thầu với giá trị tương ứng. Phần này bao gồm cả các gói thầu, nội dung mua sắm có giá không quá 50 triệu đồng dự kiến sẽ mua sắm theo quy trình quy định tại khoản 4 Điều 80 Nghị định số 214/2025/NĐ-CP). Trường hợp gói thầu, nội dung mua sắm có giá không quá 50 triệu mà dự kiến hình thành gói thầu để tổ chức lựa chọn nhà thầu theo các hình thức: đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, mua sắm trực tiếp, chỉ định thầu, tự thực hiện, tham gia của cộng đồng, lựa chọn nhà thầu theo trường hợp đặc biệt, chào giá trực tuyến, mua sắm trực tuyến thì các gói thầu này thuộc kế hoạch lựa chọn nhà thầu nêu tại Mục V. Trường hợp chủ đầu tư chưa dự kiến được gói thầu, nội dung mua sắm có giá không quá 50 triệu đồng có thể phát sinh trong năm tài chính, năm ngân sách thì phần công việc này thuộc phần công việc chưa đủ điều kiện lập kế hoạch lựa chọn nhà thầu nêu tại Mục VI.",
+        "(2) Mô tả tóm tắt nội dung công việc và không bao gồm phần công việc đã thực hiện được kê khai tại Bảng 1.",
+        "(3) Ghi cụ thể tên đơn vị thực hiện (nếu có).",
+        "(4) Ghi giá trị của phần công việc; ghi cụ thể đồng tiền. V. Phần công việc thuộc kế hoạch lựa chọn nhà thầu 1. Bảng tổng hợp phần công việc thuộc kế hoạch lựa chọn nhà thầu(1):"
+      ],
+      "pdf_page_start": 53,
+      "pdf_page_end": 56,
+      "referenced_by_clauses": []
+    },
+    {
       "table_id": "bang_03",
       "file_stem": "bang_03",
       "table_number": "03",
@@ -75,69 +136,6 @@
       "footnotes": [],
       "pdf_page_start": 42,
       "pdf_page_end": 45,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_01_2",
-      "file_stem": "bang_01_2",
-      "table_number": "01",
-      "part_id": null,
-      "archetype": "FOOTNOTE_RICH",
-      "title": "Bảng số 1 (Phần kinh phí không dùng để mua sắm;)",
-      "title_source": "section_context",
-      "rows_count": 4,
-      "columns_count": 5,
-      "headers": [
-        "STT",
-        "Nội dung công việc hoặc tên gói thầu(2)",
-        "Đơn vị thực hiện(3)",
-        "Giá trị(4)",
-        "Văn bản phê duyệt(5)"
-      ],
-      "csv_path": "tables/csv/bang_01_2.csv",
-      "json_path": "tables/json/bang_01_2.json",
-      "footnotes_count": 7,
-      "footnotes": [
-        "Ghi chú:",
-        "(1) Phần công việc đã thực hiện bao gồm nội dung công việc liên quan đến chuẩn bị dự án, các gói thầu, công việc khác đã được thực hiện (gồm cả gói thầu đã được phê duyệt kế hoạch lựa chọn nhà thầu nhưng chưa lựa chọn được nhà thầu, gói thầu đã lựa chọn nhà thầu nhưng chưa ký hợp đồng, gói thầu đã ký kết và đang thực hiện hợp đồng, gói thầu, nội dung mua sắm có giá không quá 50 triệu đã thực hiện) với giá trị tương ứng và văn bản phê duyệt là căn cứ pháp lý để thực hiện.",
-        "(2) Ghi tóm tắt nội dung công việc hoặc tên các gói thầu đã thực hiện.",
-        "(3) Ghi cụ thể tên đơn vị thực hiện.",
-        "(4) Ghi giá trị của phần công việc, ghi cụ thể đồng tiền (ghi theo giá trị thanh lý, nghiệm thu hoặc giá hợp đồng… tùy theo giá trị nào gần nhất với thời điểm trình).",
-        "(5) Ghi tên văn bản phê duyệt (Quyết định phê duyệt kế hoạch lựa chọn nhà thầu, Quyết định phê duyệt kết quả lựa chọn nhà thầu, Quyết định giao việc,…).",
-        "(6) Đối với dự toán mua sắm, không cần điền nội dung tại Bảng số 1. IV. Phần công việc không áp dụng được một trong các hình thức lựa chọn nhà thầu(1)"
-      ],
-      "pdf_page_start": 46,
-      "pdf_page_end": 48,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_02_2",
-      "file_stem": "bang_02_2",
-      "table_number": "02",
-      "part_id": null,
-      "archetype": "FOOTNOTE_RICH",
-      "title": "Bảng số 2 (Phần kinh phí không dùng để mua sắm;)",
-      "title_source": "section_context",
-      "rows_count": 4,
-      "columns_count": 4,
-      "headers": [
-        "STT",
-        "Nội dung công việc(2)",
-        "Đơn vị thực hiện(3)",
-        "Giá trị(4)"
-      ],
-      "csv_path": "tables/csv/bang_02_2.csv",
-      "json_path": "tables/json/bang_02_2.json",
-      "footnotes_count": 5,
-      "footnotes": [
-        "Ghi chú:",
-        "(1) Phần công việc không áp dụng được một trong các hình thức lựa chọn nhà thầu bao gồm: hoạt động của ban quản lý dự án, tổ chức đền bù giải phóng mặt bằng, trả lãi vay; các công việc do chủ đầu tư tự tiến hành bao gồm lập, thẩm định hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu cầu (nếu có); đánh giá hồ sơ quan tâm, hồ sơ dự sơ tuyển, hồ sơ dự thầu, hồ sơ đề xuất; thẩm định kết quả sơ tuyển, kết quả mời quan tâm, kết quả lựa chọn nhà thầu (nếu có); các công việc khác không áp dụng được các hình thức lựa chọn nhà thầu với giá trị tương ứng. Phần này bao gồm cả các gói thầu, nội dung mua sắm có giá không quá 50 triệu đồng dự kiến sẽ mua sắm theo quy trình quy định tại khoản 4 Điều 80 Nghị định số 214/2025/NĐ-CP). Trường hợp gói thầu, nội dung mua sắm có giá không quá 50 triệu mà dự kiến hình thành gói thầu để tổ chức lựa chọn nhà thầu theo các hình thức: đấu thầu rộng rãi, đấu thầu hạn chế, chào hàng cạnh tranh, mua sắm trực tiếp, chỉ định thầu, tự thực hiện, tham gia của cộng đồng, lựa chọn nhà thầu theo trường hợp đặc biệt, chào giá trực tuyến, mua sắm trực tuyến thì các gói thầu này thuộc kế hoạch lựa chọn nhà thầu nêu tại Mục V. Trường hợp chủ đầu tư chưa dự kiến được gói thầu, nội dung mua sắm có giá không quá 50 triệu đồng có thể phát sinh trong năm tài chính, năm ngân sách thì phần công việc này thuộc phần công việc chưa đủ điều kiện lập kế hoạch lựa chọn nhà thầu nêu tại Mục VI.",
-        "(2) Mô tả tóm tắt nội dung công việc và không bao gồm phần công việc đã thực hiện được kê khai tại Bảng 1.",
-        "(3) Ghi cụ thể tên đơn vị thực hiện (nếu có).",
-        "(4) Ghi giá trị của phần công việc; ghi cụ thể đồng tiền. V. Phần công việc thuộc kế hoạch lựa chọn nhà thầu 1. Bảng tổng hợp phần công việc thuộc kế hoạch lựa chọn nhà thầu(1):"
-      ],
-      "pdf_page_start": 53,
-      "pdf_page_end": 55,
       "referenced_by_clauses": []
     },
     {
@@ -167,9 +165,8 @@
       ],
       "csv_path": "tables/csv/bang_03_2.csv",
       "json_path": "tables/json/bang_03_2.json",
-      "footnotes_count": 25,
+      "footnotes_count": 24,
       "footnotes": [
-        "Ghi chú:",
         "(1) Phần công việc thuộc kế hoạch lựa chọn nhà thầu phải ghi rõ số lượng gói thầu và nội dung của từng gói thầu. Đơn vị trình kế hoạch lựa chọn nhà thầu nêu rõ cơ sở của việc chia dự án, dự toán mua sắm thành các gói thầu tại Mục V.2 của tờ trình này.",
         "(2) Điền tên chủ đầu tư hoặc đơn vị được giao nhiệm vụ chuẩn bị dự án trong trường hợp chưa xác định được chủ đầu tư đối với gói thầu đấu thầu trước theo quy định tại Điều 42 của Luật Đấu thầu hoặc gói thầu cần thực hiện trước khi phê duyệt dự án.",
         "(3) Ghi tên gói thầu vào cột “Tên gói thầu”; nêu tóm tắt phạm vi công việc chính của gói thầu vào cột “Tóm tắt công việc chính của gói thầu”. Nội dung, phạm vi công việc của gói thầu phù hợp với nội dung nêu trong quyết định phê duyệt dự án, phù hợp với dự toán mua sắm. Trường hợp gói thầu được chia thành nhiều phần riêng biệt thì tên của từng phần cần thể hiện nội dung cơ bản của từng phần.",
@@ -297,8 +294,8 @@
       "json_path": "tables/json/bang_10.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 57,
-      "pdf_page_end": 57,
+      "pdf_page_start": 2,
+      "pdf_page_end": 2,
       "referenced_by_clauses": []
     }
   ]

@@ -33,6 +33,89 @@
       ]
     },
     {
+      "table_id": "bang_04",
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 4. ĐỊNH MỨC CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH",
+      "title_source": "caption",
+      "rows_count": 5,
+      "columns_count": 9,
+      "headers": [
+        "STT",
+        "Loại công trình",
+        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10",
+        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20",
+        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50",
+        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100",
+        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200",
+        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500",
+        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 1,
+      "footnotes": [
+        "Ghi chú: Chi phí quản lý của chủ sở hữu, chủ sử dụng công trình xác định theo định mức ban hành tại bảng 4 kèm theo Thông tư này tối thiểu không nhỏ hơn 2.000.000 đồng."
+      ],
+      "pdf_page_start": 15,
+      "pdf_page_end": 15,
+      "referenced_by_clauses": [
+        "phu-luc-iv"
+      ]
+    },
+    {
+      "table_id": "bang_06",
+      "file_stem": "bang_06",
+      "table_number": "06",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 06 (PHỤ LỤC II)",
+      "title_source": "section_context",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "STT",
+        "NỘI DUNG CHI PHÍ",
+        "CÁCH TÍNH",
+        "GIÁ TRỊ",
+        "KÝ HIỆU"
+      ],
+      "csv_path": "tables/csv/bang_06.csv",
+      "json_path": "tables/json/bang_06.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
+      "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_08",
+      "file_stem": "bang_08",
+      "table_number": "08",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 08 (PHỤ LỤC III)",
+      "title_source": "section_context",
+      "rows_count": 11,
+      "columns_count": 5,
+      "headers": [
+        "STT",
+        "NỘI DUNG CHI PHÍ",
+        "CÁCH TÍNH",
+        "GIÁ TRỊ",
+        "KÝ HIỆU"
+      ],
+      "csv_path": "tables/csv/bang_08.csv",
+      "json_path": "tables/json/bang_08.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 13,
+      "pdf_page_end": 14,
+      "referenced_by_clauses": []
+    },
+    {
       "table_id": "bang_2_1",
       "file_stem": "bang_2_1",
       "table_number": "2.1",
@@ -82,8 +165,8 @@
       "json_path": "tables/json/bang_2_2.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 12,
-      "pdf_page_end": 12,
+      "pdf_page_start": 10,
+      "pdf_page_end": 10,
       "referenced_by_clauses": [
         "phu-luc-ii",
         "phu-luc-iii"
@@ -146,31 +229,6 @@
       ]
     },
     {
-      "table_id": "bang_06",
-      "file_stem": "bang_06",
-      "table_number": "06",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 06 (PHỤ LỤC II)",
-      "title_source": "section_context",
-      "rows_count": 11,
-      "columns_count": 5,
-      "headers": [
-        "STT",
-        "NỘI DUNG CHI PHÍ",
-        "CÁCH TÍNH",
-        "GIÁ TRỊ",
-        "KÝ HIỆU"
-      ],
-      "csv_path": "tables/csv/bang_06.csv",
-      "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 10,
-      "pdf_page_end": 10,
-      "referenced_by_clauses": []
-    },
-    {
       "table_id": "bang_3_1",
       "file_stem": "bang_3_1",
       "table_number": "3.1",
@@ -196,64 +254,6 @@
       "pdf_page_end": 14,
       "referenced_by_clauses": [
         "phu-luc-iii"
-      ]
-    },
-    {
-      "table_id": "bang_08",
-      "file_stem": "bang_08",
-      "table_number": "08",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 08 (PHỤ LỤC III)",
-      "title_source": "section_context",
-      "rows_count": 11,
-      "columns_count": 5,
-      "headers": [
-        "STT",
-        "NỘI DUNG CHI PHÍ",
-        "CÁCH TÍNH",
-        "GIÁ TRỊ",
-        "KÝ HIỆU"
-      ],
-      "csv_path": "tables/csv/bang_08.csv",
-      "json_path": "tables/json/bang_08.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 13,
-      "pdf_page_end": 14,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_04",
-      "file_stem": "bang_04",
-      "table_number": "04",
-      "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 4. ĐỊNH MỨC CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH",
-      "title_source": "caption",
-      "rows_count": 5,
-      "columns_count": 9,
-      "headers": [
-        "STT",
-        "Loại công trình",
-        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 10",
-        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 20",
-        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 50",
-        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 100",
-        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 200",
-        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — 500",
-        "Chi phí thực hiện bảo dưỡng và sửa chữa các công trình xác định theo kế hoạch bảo trì (chưa có thuế GTGT) (tỷ đồng) — ≤ 1.000"
-      ],
-      "csv_path": "tables/csv/bang_04.csv",
-      "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 1,
-      "footnotes": [
-        "Ghi chú: Chi phí quản lý của chủ sở hữu, chủ sử dụng công trình xác định theo định mức ban hành tại bảng 4 kèm theo Thông tư này tối thiểu không nhỏ hơn 2.000.000 đồng."
-      ],
-      "pdf_page_start": 15,
-      "pdf_page_end": 15,
-      "referenced_by_clauses": [
-        "phu-luc-iv"
       ]
     }
   ]

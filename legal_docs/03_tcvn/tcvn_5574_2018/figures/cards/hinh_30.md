@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 1 - Dầm chính; 2 - Dầm phụ; 3 - Cốt thép đai bổ sung.

@@ -22,8 +22,8 @@
       "json_path": "tables/json/bang_01.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 8,
-      "pdf_page_end": 11,
+      "pdf_page_start": 16,
+      "pdf_page_end": 16,
       "referenced_by_clauses": []
     },
     {
@@ -129,33 +129,6 @@
       "pdf_page_start": 32,
       "pdf_page_end": 33,
       "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_2_3",
-      "file_stem": "bang_2_3",
-      "table_number": "2.3",
-      "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 2.3: CHI PHÍ QUẢN LÝ MUA SẮM THIẾT BỊ",
-      "title_source": "caption",
-      "rows_count": 1,
-      "columns_count": 5,
-      "headers": [
-        "TT",
-        "Khoản mục chi phí",
-        "Chi phí mua sắm thiết bị chưa có thuế giá trị gia tăng (tỷ đồng) — < 10.000",
-        "Chi phí mua sắm thiết bị chưa có thuế giá trị gia tăng (tỷ đồng) — 10.000 ÷ ≤ 20.000",
-        "Chi phí mua sắm thiết bị chưa có thuế giá trị gia tăng (tỷ đồng) — >20.000"
-      ],
-      "csv_path": "tables/csv/bang_2_3.csv",
-      "json_path": "tables/json/bang_2_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 34,
-      "pdf_page_end": 34,
-      "referenced_by_clauses": [
-        "phu-luc-ii"
-      ]
     },
     {
       "table_id": "bang_07",
@@ -285,170 +258,6 @@
       "pdf_page_start": 45,
       "pdf_page_end": 46,
       "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_3_2",
-      "file_stem": "bang_3_2",
-      "table_number": "3.2",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 3.2: ĐỊNH MỨC CHI PHÍ CHUNG TRONG GIAI ĐOẠN LẬP TỔNG MỨC ĐẦU TƯ XÂY DỰNG",
-      "title_source": "caption",
-      "rows_count": 9,
-      "columns_count": 3,
-      "headers": [
-        "TT",
-        "Loại công trình[1] thuộc dự án",
-        "Tỷ lệ (%)"
-      ],
-      "csv_path": "tables/csv/bang_3_2.csv",
-      "json_path": "tables/json/bang_3_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 47,
-      "pdf_page_end": 47,
-      "referenced_by_clauses": [
-        "phu-luc-iii"
-      ]
-    },
-    {
-      "table_id": "bang_3_3",
-      "file_stem": "bang_3_3",
-      "table_number": "3.3",
-      "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 3.3: ĐỊNH MỨC CHI PHÍ CHUNG TÍNH TRONG GIAI ĐOẠN LẬP DỰ TOÁN XÂY DỰNG",
-      "title_source": "caption",
-      "rows_count": 10,
-      "columns_count": 10,
-      "headers": [
-        "TT",
-        "Loại công trình[2] thuộc dự án",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 40",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤60",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤300",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤750",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000",
-        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000"
-      ],
-      "csv_path": "tables/csv/bang_3_3.csv",
-      "json_path": "tables/json/bang_3_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 48,
-      "pdf_page_end": 49,
-      "referenced_by_clauses": [
-        "phu-luc-iii"
-      ]
-    },
-    {
-      "table_id": "bang_3_4",
-      "file_stem": "bang_3_4",
-      "table_number": "3.4",
-      "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 3.4: ĐỊNH MỨC CHI PHÍ CHUNG TÍNH TRÊN CHI PHÍ NHÂN CÔNG",
-      "title_source": "caption",
-      "rows_count": 4,
-      "columns_count": 6,
-      "headers": [
-        "STT",
-        "Nội dung",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤ 15",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤50",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100",
-        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100"
-      ],
-      "csv_path": "tables/csv/bang_3_4.csv",
-      "json_path": "tables/json/bang_3_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 50,
-      "pdf_page_end": 50,
-      "referenced_by_clauses": [
-        "phu-luc-iii"
-      ]
-    },
-    {
-      "table_id": "bang_3_5",
-      "file_stem": "bang_3_5",
-      "table_number": "3.5",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 3.5: ĐỊNH MỨC CHI PHÍ MỘT SỐ CÔNG VIỆC KHÔNG XÁC ĐỊNH ĐƯỢC KHỐI LƯỢNG TỪ THIẾT KẾ",
-      "title_source": "caption",
-      "rows_count": 9,
-      "columns_count": 3,
-      "headers": [
-        "STT",
-        "Loại công trình",
-        "Tỷ lệ (%)"
-      ],
-      "csv_path": "tables/csv/bang_3_5.csv",
-      "json_path": "tables/json/bang_3_5.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 52,
-      "pdf_page_end": 52,
-      "referenced_by_clauses": [
-        "phu-luc-iii"
-      ]
-    },
-    {
-      "table_id": "bang_3_6",
-      "file_stem": "bang_3_6",
-      "table_number": "3.6",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 3.6: ĐỊNH MỨC THU NHẬP CHỊU THUẾ TÍNH TRƯỚC",
-      "title_source": "caption",
-      "rows_count": 6,
-      "columns_count": 3,
-      "headers": [
-        "STT",
-        "Loại công trình",
-        "Thu nhập chịu thuế tính trước"
-      ],
-      "csv_path": "tables/csv/bang_3_6.csv",
-      "json_path": "tables/json/bang_3_6.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 53,
-      "pdf_page_end": 54,
-      "referenced_by_clauses": [
-        "phu-luc-iii"
-      ]
-    },
-    {
-      "table_id": "bang_3_7",
-      "file_stem": "bang_3_7",
-      "table_number": "3.7",
-      "part_id": null,
-      "archetype": "HIERARCHICAL_GRID",
-      "title": "Bảng 3.7: ĐỊNH MỨC CHI PHÍ NHÀ TẠM ĐỂ Ở VÀ ĐIỀU HÀNH THI CÔNG",
-      "title_source": "caption",
-      "rows_count": 3,
-      "columns_count": 7,
-      "headers": [
-        "STT",
-        "Loại công trình",
-        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 15",
-        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100",
-        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500",
-        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000",
-        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000"
-      ],
-      "csv_path": "tables/csv/bang_3_7.csv",
-      "json_path": "tables/json/bang_3_7.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 55,
-      "pdf_page_end": 56,
-      "referenced_by_clauses": [
-        "phu-luc-iii"
-      ]
     },
     {
       "table_id": "bang_18",
@@ -591,83 +400,6 @@
       "referenced_by_clauses": []
     },
     {
-      "table_id": "bang_5_1",
-      "file_stem": "bang_5_1",
-      "table_number": "5.1",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 5.1: ĐỊNH MỨC TỶ LỆ CHI PHÍ CHUNG TRONG DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG",
-      "title_source": "caption",
-      "rows_count": 1,
-      "columns_count": 4,
-      "headers": [
-        "Chi phí nhân công trong chi phí trực tiếp (tỷ đồng)",
-        "≤ 1",
-        "1 ÷ ≤ 2",
-        "> 2"
-      ],
-      "csv_path": "tables/csv/bang_5_1.csv",
-      "json_path": "tables/json/bang_5_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 65,
-      "pdf_page_end": 67,
-      "referenced_by_clauses": [
-        "phu-luc-v"
-      ]
-    },
-    {
-      "table_id": "bang_5_2",
-      "file_stem": "bang_5_2",
-      "table_number": "5.2",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 5.2: ĐỊNH MỨC TỶ LỆ CHI PHÍ KHÔNG XÁC ĐỊNH ĐƯỢC KHỐI LƯỢNG TỪ THIẾT KẾ TRONG DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG",
-      "title_source": "caption",
-      "rows_count": 1,
-      "columns_count": 4,
-      "headers": [
-        "Chi phí trực tiếp (tỷ đồng)",
-        "≤ 2",
-        "2 ÷ ≤ 3",
-        "> 3"
-      ],
-      "csv_path": "tables/csv/bang_5_2.csv",
-      "json_path": "tables/json/bang_5_2.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 68,
-      "pdf_page_end": 68,
-      "referenced_by_clauses": [
-        "phu-luc-v"
-      ]
-    },
-    {
-      "table_id": "bang_5_3",
-      "file_stem": "bang_5_3",
-      "table_number": "5.3",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 5.3: ĐỊNH MỨC CHI PHÍ LẬP PHƯƠNG ÁN KỸ THUẬT KHẢO SÁT, LẬP BÁO CÁO KẾT QUẢ KHẢO SÁT XÂY DỰNG",
-      "title_source": "caption",
-      "rows_count": 2,
-      "columns_count": 3,
-      "headers": [
-        "Tổng chi phí trực tiếp (T), chi phí gián tiếp (GT), thu nhập chịu thuế tính trước (TL) (tỷ đồng)",
-        "≤ 2",
-        "> 2"
-      ],
-      "csv_path": "tables/csv/bang_5_3.csv",
-      "json_path": "tables/json/bang_5_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 69,
-      "pdf_page_end": 69,
-      "referenced_by_clauses": [
-        "phu-luc-v"
-      ]
-    },
-    {
       "table_id": "bang_26",
       "file_stem": "bang_26",
       "table_number": "26",
@@ -693,32 +425,6 @@
       "referenced_by_clauses": []
     },
     {
-      "table_id": "bang_6_1",
-      "file_stem": "bang_6_1",
-      "table_number": "6.1",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 6.1: TỶ LỆ CHI PHÍ QUẢN LÝ",
-      "title_source": "caption",
-      "rows_count": 1,
-      "columns_count": 4,
-      "headers": [
-        "Chi phí chuyên gia (tỷ đồng)",
-        "< 1",
-        "1 ÷ < 5",
-        "≥ 5"
-      ],
-      "csv_path": "tables/csv/bang_6_1.csv",
-      "json_path": "tables/json/bang_6_1.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 70,
-      "pdf_page_end": 72,
-      "referenced_by_clauses": [
-        "phu-luc-vi"
-      ]
-    },
-    {
       "table_id": "bang_28",
       "file_stem": "bang_28",
       "table_number": "28",
@@ -742,6 +448,300 @@
       "pdf_page_start": 73,
       "pdf_page_end": 73,
       "referenced_by_clauses": []
+    },
+    {
+      "table_id": "bang_2_3",
+      "file_stem": "bang_2_3",
+      "table_number": "2.3",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 2.3: CHI PHÍ QUẢN LÝ MUA SẮM THIẾT BỊ",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 5,
+      "headers": [
+        "TT",
+        "Khoản mục chi phí",
+        "Chi phí mua sắm thiết bị chưa có thuế giá trị gia tăng (tỷ đồng) — < 10.000",
+        "Chi phí mua sắm thiết bị chưa có thuế giá trị gia tăng (tỷ đồng) — 10.000 ÷ ≤ 20.000",
+        "Chi phí mua sắm thiết bị chưa có thuế giá trị gia tăng (tỷ đồng) — >20.000"
+      ],
+      "csv_path": "tables/csv/bang_2_3.csv",
+      "json_path": "tables/json/bang_2_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 34,
+      "pdf_page_end": 34,
+      "referenced_by_clauses": [
+        "phu-luc-ii"
+      ]
+    },
+    {
+      "table_id": "bang_3_2",
+      "file_stem": "bang_3_2",
+      "table_number": "3.2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 3.2: ĐỊNH MỨC CHI PHÍ CHUNG TRONG GIAI ĐOẠN LẬP TỔNG MỨC ĐẦU TƯ XÂY DỰNG",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 3,
+      "headers": [
+        "TT",
+        "Loại công trình[1] thuộc dự án",
+        "Tỷ lệ (%)"
+      ],
+      "csv_path": "tables/csv/bang_3_2.csv",
+      "json_path": "tables/json/bang_3_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 47,
+      "pdf_page_end": 47,
+      "referenced_by_clauses": [
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_3_3",
+      "file_stem": "bang_3_3",
+      "table_number": "3.3",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 3.3: ĐỊNH MỨC CHI PHÍ CHUNG TÍNH TRONG GIAI ĐOẠN LẬP DỰ TOÁN XÂY DỰNG",
+      "title_source": "caption",
+      "rows_count": 10,
+      "columns_count": 10,
+      "headers": [
+        "TT",
+        "Loại công trình[2] thuộc dự án",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 40",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤60",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤300",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤750",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000",
+        "Chi phí xây dựng trước thuế của từng công trình trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000"
+      ],
+      "csv_path": "tables/csv/bang_3_3.csv",
+      "json_path": "tables/json/bang_3_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 48,
+      "pdf_page_end": 48,
+      "referenced_by_clauses": [
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_3_4",
+      "file_stem": "bang_3_4",
+      "table_number": "3.4",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 3.4: ĐỊNH MỨC CHI PHÍ CHUNG TÍNH TRÊN CHI PHÍ NHÂN CÔNG",
+      "title_source": "caption",
+      "rows_count": 4,
+      "columns_count": 6,
+      "headers": [
+        "STT",
+        "Nội dung",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤ 15",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤50",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — ≤100",
+        "Chi phí nhân công trong chi phí trực tiếp của dự toán xây dựng, lắp đặt của công trình (tỷ đồng) — >100"
+      ],
+      "csv_path": "tables/csv/bang_3_4.csv",
+      "json_path": "tables/json/bang_3_4.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 49,
+      "pdf_page_end": 49,
+      "referenced_by_clauses": [
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_3_5",
+      "file_stem": "bang_3_5",
+      "table_number": "3.5",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 3.5: ĐỊNH MỨC CHI PHÍ MỘT SỐ CÔNG VIỆC KHÔNG XÁC ĐỊNH ĐƯỢC KHỐI LƯỢNG TỪ THIẾT KẾ",
+      "title_source": "caption",
+      "rows_count": 9,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "Loại công trình",
+        "Tỷ lệ (%)"
+      ],
+      "csv_path": "tables/csv/bang_3_5.csv",
+      "json_path": "tables/json/bang_3_5.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 50,
+      "pdf_page_end": 50,
+      "referenced_by_clauses": [
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_3_6",
+      "file_stem": "bang_3_6",
+      "table_number": "3.6",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 3.6: ĐỊNH MỨC THU NHẬP CHỊU THUẾ TÍNH TRƯỚC",
+      "title_source": "caption",
+      "rows_count": 6,
+      "columns_count": 3,
+      "headers": [
+        "STT",
+        "Loại công trình",
+        "Thu nhập chịu thuế tính trước"
+      ],
+      "csv_path": "tables/csv/bang_3_6.csv",
+      "json_path": "tables/json/bang_3_6.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 51,
+      "pdf_page_end": 51,
+      "referenced_by_clauses": [
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_3_7",
+      "file_stem": "bang_3_7",
+      "table_number": "3.7",
+      "part_id": null,
+      "archetype": "HIERARCHICAL_GRID",
+      "title": "Bảng 3.7: ĐỊNH MỨC CHI PHÍ NHÀ TẠM ĐỂ Ở VÀ ĐIỀU HÀNH THI CÔNG",
+      "title_source": "caption",
+      "rows_count": 3,
+      "columns_count": 7,
+      "headers": [
+        "STT",
+        "Loại công trình",
+        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤ 15",
+        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤100",
+        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤500",
+        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — ≤1000",
+        "Chi phí xây dựng trước thuế trong tổng mức đầu tư của dự án được duyệt (tỷ đồng) — >1000"
+      ],
+      "csv_path": "tables/csv/bang_3_7.csv",
+      "json_path": "tables/json/bang_3_7.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 52,
+      "pdf_page_end": 55,
+      "referenced_by_clauses": [
+        "phu-luc-iii"
+      ]
+    },
+    {
+      "table_id": "bang_5_1",
+      "file_stem": "bang_5_1",
+      "table_number": "5.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 5.1: ĐỊNH MỨC TỶ LỆ CHI PHÍ CHUNG TRONG DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Chi phí nhân công trong chi phí trực tiếp (tỷ đồng)",
+        "≤ 1",
+        "1 ÷ ≤ 2",
+        "> 2"
+      ],
+      "csv_path": "tables/csv/bang_5_1.csv",
+      "json_path": "tables/json/bang_5_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 65,
+      "pdf_page_end": 68,
+      "referenced_by_clauses": [
+        "phu-luc-v"
+      ]
+    },
+    {
+      "table_id": "bang_5_2",
+      "file_stem": "bang_5_2",
+      "table_number": "5.2",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 5.2: ĐỊNH MỨC TỶ LỆ CHI PHÍ KHÔNG XÁC ĐỊNH ĐƯỢC KHỐI LƯỢNG TỪ THIẾT KẾ TRONG DỰ TOÁN CHI PHÍ KHẢO SÁT XÂY DỰNG",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Chi phí trực tiếp (tỷ đồng)",
+        "≤ 2",
+        "2 ÷ ≤ 3",
+        "> 3"
+      ],
+      "csv_path": "tables/csv/bang_5_2.csv",
+      "json_path": "tables/json/bang_5_2.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 69,
+      "pdf_page_end": 69,
+      "referenced_by_clauses": [
+        "phu-luc-v"
+      ]
+    },
+    {
+      "table_id": "bang_5_3",
+      "file_stem": "bang_5_3",
+      "table_number": "5.3",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 5.3: ĐỊNH MỨC CHI PHÍ LẬP PHƯƠNG ÁN KỸ THUẬT KHẢO SÁT, LẬP BÁO CÁO KẾT QUẢ KHẢO SÁT XÂY DỰNG",
+      "title_source": "caption",
+      "rows_count": 2,
+      "columns_count": 3,
+      "headers": [
+        "Tổng chi phí trực tiếp (T), chi phí gián tiếp (GT), thu nhập chịu thuế tính trước (TL) (tỷ đồng)",
+        "≤ 2",
+        "> 2"
+      ],
+      "csv_path": "tables/csv/bang_5_3.csv",
+      "json_path": "tables/json/bang_5_3.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 70,
+      "pdf_page_end": 70,
+      "referenced_by_clauses": [
+        "phu-luc-v"
+      ]
+    },
+    {
+      "table_id": "bang_6_1",
+      "file_stem": "bang_6_1",
+      "table_number": "6.1",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 6.1: TỶ LỆ CHI PHÍ QUẢN LÝ",
+      "title_source": "caption",
+      "rows_count": 1,
+      "columns_count": 4,
+      "headers": [
+        "Chi phí chuyên gia (tỷ đồng)",
+        "< 1",
+        "1 ÷ < 5",
+        "≥ 5"
+      ],
+      "csv_path": "tables/csv/bang_6_1.csv",
+      "json_path": "tables/json/bang_6_1.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": 70,
+      "pdf_page_end": 73,
+      "referenced_by_clauses": [
+        "phu-luc-vi"
+      ]
     }
   ]
 }

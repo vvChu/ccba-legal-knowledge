@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 07 - Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 07"
+title: Mẫu số 07 - Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn
+  vị được người quyết định đầu tư giao thẩm định (tham khảo)
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 07
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 07: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)
+# Mẫu số 07 — Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 07**

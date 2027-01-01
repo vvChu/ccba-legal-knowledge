@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 1 - Vùng chịu nén.

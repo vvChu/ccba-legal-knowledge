@@ -44,10 +44,10 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`4` bảng)
 
+- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (PHỤ LỤC X)
 - [`bang_pl_vi`](./tables/csv/bang_pl_vi.csv): Phụ lục VI — LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG
 - [`bang_pl_vii`](./tables/csv/bang_pl_vii.csv): Phụ lục VII — LĨNH VỰC VÀ PHẠM VI HOẠT ĐỘNG XÂY DỰNG CỦA CHỨNG CHỈ NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG
 - [`bang_pl_viii`](./tables/csv/bang_pl_viii.csv): Phụ lục VIII — KÝ HIỆU NƠI CẤP CHỨNG CHỈ HÀNH NGHỀ HOẠT ĐỘNG XÂY DỰNG, CHỨNG CHỈ NĂNG LỰC HOẠT…
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (PHỤ LỤC X)
 
 ## 4. Biểu Mẫu Hành Chính (`40` mẫu)
 

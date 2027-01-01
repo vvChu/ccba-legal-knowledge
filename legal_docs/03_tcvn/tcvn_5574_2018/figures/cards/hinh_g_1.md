@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 1 - Cấu kiện lắp ghép;
+
 2 - Bê tông liền khối.

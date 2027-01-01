@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - Tờ trình thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Tờ trình thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 01: Tờ trình thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng
+# Mẫu số 01 — Tờ trình thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 01

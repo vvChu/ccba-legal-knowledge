@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 05 - Các đối tác cùng thực hiện dự án"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - Các đối tác cùng thực hiện dự án
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 05: Các đối tác cùng thực hiện dự án
+# Mẫu số 05 — Các đối tác cùng thực hiện dự án
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 05**

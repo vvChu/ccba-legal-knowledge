@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - A  dầm thép; B  tấm đỡ ở mặt bên
+
 - C  cột bê tông cốt thép; D  cột liên hợp

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 11 - Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 11"
+title: Mẫu số 11 - Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 11
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 11: Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng
+# Mẫu số 11 — Đơn đề nghị điều chỉnh giấy phép hoạt động xây dựng
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 11**

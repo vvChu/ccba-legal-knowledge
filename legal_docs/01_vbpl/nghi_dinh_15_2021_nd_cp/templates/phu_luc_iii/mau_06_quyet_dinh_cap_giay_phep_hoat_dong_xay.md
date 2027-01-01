@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 06 - Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân
+document: 15/2021/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 06: Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân
+# Mẫu số 06 — Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 06**

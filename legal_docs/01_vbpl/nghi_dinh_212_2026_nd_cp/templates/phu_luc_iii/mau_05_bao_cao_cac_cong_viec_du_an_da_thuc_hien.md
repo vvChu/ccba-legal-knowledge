@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 05 - Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 05: Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất
+# Mẫu số 05 — Báo cáo các công việc/dự án đã thực hiện trong 3 năm gần nhất
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 05**

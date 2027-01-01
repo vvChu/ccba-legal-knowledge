@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 12 - Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, nhà ở riêng lẻ)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 12"
+title: Mẫu số 12 - Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, nhà ở riêng
+  lẻ)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 12
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 12: Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, nhà ở riêng lẻ)
+# Mẫu số 12 — Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, nhà ở riêng lẻ)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 12

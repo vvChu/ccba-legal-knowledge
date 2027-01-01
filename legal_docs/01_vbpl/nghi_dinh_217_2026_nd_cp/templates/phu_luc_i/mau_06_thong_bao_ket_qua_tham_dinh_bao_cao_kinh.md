@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 06 - Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn
+  vị được người quyết định đầu tư giao thẩm định (tham khảo)
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 06: Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)
+# Mẫu số 06 — Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 06**

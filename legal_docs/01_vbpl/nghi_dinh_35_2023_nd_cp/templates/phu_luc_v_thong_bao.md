@@ -1,13 +1,12 @@
 ---
-title: "THÔNG BÁO"
-document: "35/2023/NĐ-CP"
-appendix: "Phụ lục V"
+title: THÔNG BÁO
+document: 35/2023/NĐ-CP
+appendix: Phụ lục V
 type: form_template
 ---
 
 # Phụ lục V — THÔNG BÁO
 *(Kèm theo 35/2023/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC V**

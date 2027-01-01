@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A  Vùng mặt bậc an toàn cho di chuyển
+
 B  Dải đánh dấu mép bậc

@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 02 - Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng"
-document: "35/2023/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt
+  động thí nghiệm chuyên ngành xây dựng
+document: 35/2023/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 02: Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng
+# Mẫu số 02 — Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng
 *(Kèm theo 35/2023/NĐ-CP)*
-
 ---
 
 **Mẫu số 02. Đơn đăng ký bổ sung, sửa đổi Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng**

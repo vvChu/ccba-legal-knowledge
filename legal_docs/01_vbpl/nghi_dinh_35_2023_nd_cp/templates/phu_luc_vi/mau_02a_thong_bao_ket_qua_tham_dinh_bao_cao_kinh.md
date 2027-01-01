@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 02a - Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng"
-document: "35/2023/NĐ-CP"
-appendix: "Phụ lục VI"
-form_number: "Mẫu số 02a"
+title: Mẫu số 02a - Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư
+  xây dựng
+document: 35/2023/NĐ-CP
+appendix: Phụ lục VI
+form_number: Mẫu số 02a
 type: form_template
 ---
 
-# Phụ lục VI — Mẫu số 02a: Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng
+# Mẫu số 02a — Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng
 *(Kèm theo 35/2023/NĐ-CP)*
-
 ---
 
 **Mẫu số 02a. Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật đầu tư xây dựng**

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - Giấy phép sửa chữa, cải tạo, di dời công trình"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Giấy phép sửa chữa, cải tạo, di dời công trình
+document: 217/2026/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 04: Giấy phép sửa chữa, cải tạo, di dời công trình
+# Mẫu số 04 — Giấy phép sửa chữa, cải tạo, di dời công trình
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 04**

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - Văn bản điện tử đề nghị cung cấp thông tin"
-document: "39/2026/TT-BXD"
-appendix: "Phụ lục V"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Văn bản điện tử đề nghị cung cấp thông tin
+document: 39/2026/TT-BXD
+appendix: Phụ lục V
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục V — Mẫu số 01: Văn bản điện tử đề nghị cung cấp thông tin
+# Mẫu số 01 — Văn bản điện tử đề nghị cung cấp thông tin
 *(Kèm theo 39/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 01. Phiếu đề nghị cung cấp thông tin**

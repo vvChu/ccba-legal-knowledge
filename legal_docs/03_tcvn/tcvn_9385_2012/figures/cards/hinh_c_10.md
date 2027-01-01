@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH:** Các xung này có thể tăng từ tự cảm của đường nối đất đến điểm nối đất B'
+
 b) Khuyến nghị cho việc lắp chặn quá dòng
+
 **CHÚ THÍCH:** Giảm thiểu Xung bằng cách nối trung tính xuống điểm nối đất B' bằng đường thẳng nhất

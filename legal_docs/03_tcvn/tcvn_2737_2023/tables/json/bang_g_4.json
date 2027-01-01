@@ -30,25 +30,25 @@
     },
     {
       "Cấu kiện kết cấu": "b) từ cabin ứng với chế độ làm việc (theo TCVN 8590-1:2010 (ISO 4301-1:1986)):",
-      "Yêu cầu": "Công nghệ",
+      "Yêu cầu": "",
       "Giá trị $f_{u}$": "",
       "Tải trọng để xác định độ võng đứng f": ""
     },
     {
       "Cấu kiện kết cấu": "nhóm A1 đến A6",
-      "Yêu cầu": "",
+      "Yêu cầu": "Công nghệ",
       "Giá trị $f_{u}$": "L/400",
       "Tải trọng để xác định độ võng đứng f": "Tải trọng do một cần trục"
     },
     {
       "Cấu kiện kết cấu": "nhóm A7",
-      "Yêu cầu": "",
+      "Yêu cầu": "Công nghệ",
       "Giá trị $f_{u}$": "L/500",
       "Tải trọng để xác định độ võng đứng f": "Tải trọng do một cần trục"
     },
     {
       "Cấu kiện kết cấu": "nhóm A8",
-      "Yêu cầu": "",
+      "Yêu cầu": "Công nghệ",
       "Giá trị $f_{u}$": "L/600",
       "Tải trọng để xác định độ võng đứng f": "Tải trọng do một cần trục"
     },
@@ -84,9 +84,9 @@
     },
     {
       "Cấu kiện kết cấu": "&nbsp;&nbsp;\\- tải trọng di chuyển trên ray:",
-      "Yêu cầu": "Công nghệ",
-      "Giá trị $f_{u}$": "L/350",
-      "Tải trọng để xác định độ võng đứng f": "Giá trị bất lợi hơn trong hai giá trị:<br>&nbsp;&nbsp;\\- 0,7 lần giá trị tiêu chuẩn của tải trọng tạm thời ngắn hạn lên sàn tầng;<br>&nbsp;&nbsp;\\- tải trọng do một xe xếp tải"
+      "Yêu cầu": "",
+      "Giá trị $f_{u}$": "",
+      "Tải trọng để xác định độ võng đứng f": ""
     },
     {
       "Cấu kiện kết cấu": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ khổ hẹp",
@@ -115,10 +115,6 @@
   ],
   "footnotes": [
     "Các ký hiệu trong Bảng G.4: L là nhịp tính toán của cấu kiện kết cấu. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.",
-    "*Ký hiệu:*",
-    "\\- $L$ là nhịp tính toán của cấu kiện kết cấu.",
-    "\\- $a$ là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.",
-    "*Chú thích:*",
     "1) Đối với công xôn $L$ được lấy bằng hai lần chiều dài vươn công xôn.",
     "2) Cách tính độ võng theo mục 2b được nêu trong G.1.8.",
     "3) Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo lấy theo Phụ lục B."

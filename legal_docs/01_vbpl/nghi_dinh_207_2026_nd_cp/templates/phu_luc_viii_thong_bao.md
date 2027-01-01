@@ -1,13 +1,12 @@
 ---
-title: "THÔNG BÁO"
-document: "207/2026/NĐ-CP"
-appendix: "Phụ lục VIII"
+title: THÔNG BÁO
+document: 207/2026/NĐ-CP
+appendix: Phụ lục VIII
 type: form_template
 ---
 
 # Phụ lục VIII — THÔNG BÁO
 *(Kèm theo 207/2026/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC VIII**

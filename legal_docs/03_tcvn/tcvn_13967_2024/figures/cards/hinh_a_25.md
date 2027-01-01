@@ -12,6 +12,9 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - A; Tay vịn lan can; D; Bản thang
+
 - B; Thanh lan can; E; Chiều rộng tính toán thoát nạn của vế thang
+
 - C; Vế thang

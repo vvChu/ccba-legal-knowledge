@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 03 - Giấy phép xây dựng (Sử dụng cho công trình không theo tuyến)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Giấy phép xây dựng (Sử dụng cho công trình không theo tuyến)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 03: Giấy phép xây dựng (Sử dụng cho công trình không theo tuyến)
+# Mẫu số 03 — Giấy phép xây dựng (Sử dụng cho công trình không theo tuyến)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 03

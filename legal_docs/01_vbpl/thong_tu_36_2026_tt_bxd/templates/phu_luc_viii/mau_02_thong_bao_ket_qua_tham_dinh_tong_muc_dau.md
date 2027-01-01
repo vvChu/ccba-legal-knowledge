@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 02 - Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan
+  chuyên môn về xây dựng
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục VIII — Mẫu số 02: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng
+# Mẫu số 02 — Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 02: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng**

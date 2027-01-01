@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 10 - Thông báo văn phòng điều hành của nhà thầu nước ngoài"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 10"
+title: Mẫu số 10 - Thông báo văn phòng điều hành của nhà thầu nước ngoài
+document: 15/2021/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 10
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 10: Thông báo văn phòng điều hành của nhà thầu nước ngoài
+# Mẫu số 10 — Thông báo văn phòng điều hành của nhà thầu nước ngoài
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 10**

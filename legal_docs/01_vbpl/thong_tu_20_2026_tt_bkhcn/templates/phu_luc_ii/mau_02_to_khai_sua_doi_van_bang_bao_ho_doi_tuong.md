@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02 - Tờ khai sửa đổi văn bằng bảo hộ đối tượng sở hữu công nghiệp"
-document: "20/2026/TT-BKHCN"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Tờ khai sửa đổi văn bằng bảo hộ đối tượng sở hữu công nghiệp
+document: 20/2026/TT-BKHCN
+appendix: Phụ lục II
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 02: Tờ khai sửa đổi văn bằng bảo hộ đối tượng sở hữu công nghiệp
+# Mẫu số 02 — Tờ khai sửa đổi văn bằng bảo hộ đối tượng sở hữu công nghiệp
 *(Kèm theo 20/2026/TT-BKHCN)*
-
 ---
 
 **Mẫu số 02**

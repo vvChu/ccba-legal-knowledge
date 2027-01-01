@@ -1,14 +1,15 @@
 ---
-title: "Mẫu số 08 - Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định đồng thời là cơ quan chuyên môn về xây dựn"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 08"
+title: Mẫu số 08 - Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn
+  vị được người quyết định đầu tư giao thẩm định đồng thời là cơ quan chuyên môn về
+  xây dựn
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 08
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 08: Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định đồng thời là cơ quan chuyên môn về xây dựn
+# Mẫu số 08 — Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định đồng thời là cơ quan chuyên môn về xây dựn
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 08**

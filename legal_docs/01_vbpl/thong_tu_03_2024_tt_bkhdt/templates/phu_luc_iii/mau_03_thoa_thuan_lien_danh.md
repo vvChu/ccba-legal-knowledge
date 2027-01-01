@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 03 - Thỏa thuận liên danh"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Thỏa thuận liên danh
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 03: Thỏa thuận liên danh
+# Mẫu số 03 — Thỏa thuận liên danh
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 03**

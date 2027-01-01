@@ -216,7 +216,7 @@
       ],
       "csv_path": "tables/csv/bang_c_2.csv",
       "json_path": "tables/json/bang_c_2.json",
-      "footnotes_count": 6,
+      "footnotes_count": 5,
       "footnotes": [
         "CHÚ THÍCH 1: Đối với những phòng thuộc nhóm 1 và nhóm 2 không nêu trong Bảng C.2 được phép lấy trị số độ rọi theo Bảng C.1;",
         "CHÚ THÍCH 2: Trong các phòng tắm phải đảm bảo chiếu sáng tại chỗ để tạo ra độ rọi tại mặt phẳng đứng; trên chậu rửa mặt ít nhất là 75 lx khi dùng đèn huỳnh quang và tương đương khi sử dụng loại đèn khác.",
@@ -308,16 +308,15 @@
       ],
       "csv_path": "tables/csv/bang_g_1.csv",
       "json_path": "tables/json/bang_g_1.json",
-      "footnotes_count": 9,
+      "footnotes_count": 7,
       "footnotes": [
         "CHÚ THÍCH: &nbsp;&nbsp;\\- <sup>(a)</sup> Cũng có thể dùng được cho điện cực đặt trong bê tông;",
         "&nbsp;&nbsp;\\- <sup>(b)</sup> Không có lớp phủ;",
         "&nbsp;&nbsp;\\- <sup>(c)</sup> Lá thép dẹt dạng cuộn hoặc xẻ rãnh lượn tròn ở mép;",
         "&nbsp;&nbsp;\\- <sup>(d)</sup> Điện cực được coi như đặt trên mặt đất nếu được lắp đặt ở độ sâu không quá 0,5 m;",
-        "&nbsp;&nbsp;\\- $^{(đ)}$ Trường hợp mạ nhúng liên tục, hiện tại về kỹ thuật chỉ đạt được chiều dày 50 m;",
+        "&nbsp;&nbsp;\\- $^{(đ)}$ Trường hợp mạ nhúng liên tục, hiện tại về kỹ thuật chỉ đạt được chiều dày 50 µm;",
         "&nbsp;&nbsp;\\- <sup>(e)</sup> Nếu nguy cơ ăn mòn và hỏng về mặt cơ học thấp thì có thể dùng tiết diện 16 $mm^{2}$;",
-        "&nbsp;&nbsp;\\- <sup>(g)</sup> Dẹt có lượn tròn ở mép.",
-        "&nbsp;&nbsp;\\- $^{(đ)}$ Trường hợp mạ nhúng liên tục, hiện tại về kỹ thuật chỉ đạt được chiều dày 50 µm;"
+        "&nbsp;&nbsp;\\- <sup>(g)</sup> Dẹt có lượn tròn ở mép."
       ],
       "pdf_page_start": 64,
       "pdf_page_end": 64,
@@ -346,7 +345,7 @@
       ],
       "csv_path": "tables/csv/bang_h_1.csv",
       "json_path": "tables/json/bang_h_1.json",
-      "footnotes_count": 4,
+      "footnotes_count": 3,
       "footnotes": [
         "CHÚ THÍCH: &nbsp;&nbsp;\\- Các giá trị của hệ số k nêu trên không áp dụng cho: &nbsp;&nbsp;\\- các dây dẫn nhỏ (đặc biệt là dây có tiết diện nhỏ hơn 10 $mm^{2}$);",
         "&nbsp;&nbsp;\\- các mối hàn loại khác trong dây dẫn;",
@@ -377,7 +376,7 @@
       ],
       "csv_path": "tables/csv/bang_i_1.csv",
       "json_path": "tables/json/bang_i_1.json",
-      "footnotes_count": 4,
+      "footnotes_count": 2,
       "footnotes": [
         "(a) Không cần xem xét.",
         "(b) Khi tồn tại sự cố chạm đất tại thiết bị điện."
@@ -404,7 +403,7 @@
       ],
       "csv_path": "tables/csv/bang_k_1.csv",
       "json_path": "tables/json/bang_k_1.json",
-      "footnotes_count": 4,
+      "footnotes_count": 2,
       "footnotes": [
         "$U_{0}$ - Điện áp danh định pha-pha với lưới điện không có dây trung tính.",
         "Dòng thứ nhất của Bảng liên quan đến hệ thống có thời gian cắt dài, ví dụ hệ thống cao áp trung tính cách đất hoặc nối đất qua cuộn kháng (cuộn dập hồ quang); Dòng thứ hai của Bảng liên quan đến hệ thống có thời gian cắt ngắn, ví dụ hệ thống cao áp nối đất trực tiếp hoặc qua tổng trở nhỏ; Cả hai dòng đều liên quan đến tiêu chuẩn thiết kế cách điện của thiết bị hạ áp khi có quá áp tạm thời."
@@ -437,7 +436,7 @@
       ],
       "csv_path": "tables/csv/bang_l_1.csv",
       "json_path": "tables/json/bang_l_1.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "(a) Điện áp chịu xung này được áp dụng giữa các dây tải điện và dây PE."
       ],
@@ -464,7 +463,7 @@
       ],
       "csv_path": "tables/csv/bang_m_1.csv",
       "json_path": "tables/json/bang_m_1.json",
-      "footnotes_count": 6,
+      "footnotes_count": 3,
       "footnotes": [
         "(a) 50 mm² (đường kính 8 mm) có thể giảm xuống 25 mm² đối với các ứng dụng trong đó độ bền cơ không phải là yêu cầu quan trọng. Cần phải xem xét trường hợp này để giảm khoảng cách giữa các kẹp định vị.",
         "(b) Dùng cho kim thu sét và điện cực đất. Đối với kim thu sét trong trường hợp ứng suất cơ học như tải trọng do gió không quan trọng, đường kính 9,5 mm, chiều dài kim 1 m có thể được sử dụng.",
@@ -495,7 +494,7 @@
       ],
       "csv_path": "tables/csv/bang_m_2.csv",
       "json_path": "tables/json/bang_m_2.json",
-      "footnotes_count": 6,
+      "footnotes_count": 3,
       "footnotes": [
         "(a) Tấm lưới với tổng chiều dài dây dẫn không quá 4,8 m.",
         "(b) Các hình dạng mặt cắt khác nhau phải có tiết diện nhỏ nhất là 290 mm² và độ dày nhỏ nhất là 3 mm.",

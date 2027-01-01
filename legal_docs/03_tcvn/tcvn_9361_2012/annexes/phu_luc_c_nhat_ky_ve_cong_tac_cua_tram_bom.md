@@ -16,9 +16,7 @@ Nhật ký về công tác của trạm bơm
 
 3. Thiết bị thu nước (hồ, thu nước, bể tích nước, giếng khoan, nhóm ống lọc châm kim, số lượng của chúng ...)
 
-
-<a id="phu-luc-c-muc-4"></a>
-## 4  THIẾT BỊ THÁO NƯỚC (ỐNG DẪN CÓ ÁP, ĐƯỜNG THÁO NƯỚC TỰ CHẢY KÍN VÀ HỞ ...)
+4 THIẾT BỊ THÁO NƯỚC (ỐNG DẪN CÓ ÁP, ĐƯỜNG THÁO NƯỚC TỰ CHẢY KÍN VÀ HỞ ...)
 
 
 <a id="bang-bang-phu-luc-c"></a>

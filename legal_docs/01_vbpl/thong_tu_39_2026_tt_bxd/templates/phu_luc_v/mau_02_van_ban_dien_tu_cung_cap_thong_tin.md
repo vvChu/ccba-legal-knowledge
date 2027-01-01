@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02 - Văn bản điện tử cung cấp thông tin"
-document: "39/2026/TT-BXD"
-appendix: "Phụ lục V"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Văn bản điện tử cung cấp thông tin
+document: 39/2026/TT-BXD
+appendix: Phụ lục V
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục V — Mẫu số 02: Văn bản điện tử cung cấp thông tin
+# Mẫu số 02 — Văn bản điện tử cung cấp thông tin
 *(Kèm theo 39/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 02. Phiếu cung cấp thông tin**

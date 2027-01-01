@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 15 - Phiếu thông báo bổ sung, hoàn thiện hồ sơ"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 15"
+title: Mẫu số 15 - Phiếu thông báo bổ sung, hoàn thiện hồ sơ
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 15
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 15: Phiếu thông báo bổ sung, hoàn thiện hồ sơ
+# Mẫu số 15 — Phiếu thông báo bổ sung, hoàn thiện hồ sơ
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 15**

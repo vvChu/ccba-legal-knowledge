@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - (webform trên Hệ thống)"
-document: "02/2024/TT-BKHĐT"
-appendix: "Phụ lục 3"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - (webform trên Hệ thống)
+document: 02/2024/TT-BKHĐT
+appendix: Phụ lục 3
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục 3 — Mẫu số 04: (webform trên Hệ thống)
+# Mẫu số 04 — (webform trên Hệ thống)
 *(Kèm theo 02/2024/TT-BKHĐT)*
-
 ---
 
 Mẫu số 04 (webform trên Hệ thống)

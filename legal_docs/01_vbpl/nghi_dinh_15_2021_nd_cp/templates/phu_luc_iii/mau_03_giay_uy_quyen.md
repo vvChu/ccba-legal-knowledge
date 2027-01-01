@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 03 - Giấy ủy quyền"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Giấy ủy quyền
+document: 15/2021/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 03: Giấy ủy quyền
+# Mẫu số 03 — Giấy ủy quyền
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 03**

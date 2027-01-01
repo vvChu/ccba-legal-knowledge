@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 13 - Thông báo văn phòng điều hành của nhà thầu nước ngoài"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 13"
+title: Mẫu số 13 - Thông báo văn phòng điều hành của nhà thầu nước ngoài
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 13
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 13: Thông báo văn phòng điều hành của nhà thầu nước ngoài
+# Mẫu số 13 — Thông báo văn phòng điều hành của nhà thầu nước ngoài
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 13**

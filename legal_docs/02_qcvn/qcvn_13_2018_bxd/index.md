@@ -15,7 +15,6 @@
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `124` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `124` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `9` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `1` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `1` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -37,7 +36,3 @@
 - [`bang_07`](./tables/csv/bang_07.csv): Bảng 7 - Lưu lượng nước cho chữa cháy ngoài nhà đối với gara ô-tô trên mặt đất dạng kín hoặc hở
 - [`bang_08`](./tables/csv/bang_08.csv): Bảng 8 - Loại và các đặc trưng của hệ thống báo cháy
 - [`bang_a_1`](./tables/csv/bang_a_1.csv): Bảng A.1 - Quy định về khoảng cách đến các lối xe ra vào của gara ô-tô ngầm
-
-## 4. Biểu Mẫu Hành Chính (`1` mẫu)
-
-- [bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy.md): template_id: "bieu_mau_hanh_chinh_qcvn_13_2018_bxd_quy" code: "bieu_mau_hanh_chinh_qcvn_13_2018…

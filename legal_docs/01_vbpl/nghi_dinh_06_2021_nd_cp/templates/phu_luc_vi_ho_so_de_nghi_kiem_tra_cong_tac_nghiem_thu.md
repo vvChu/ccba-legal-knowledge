@@ -1,13 +1,13 @@
 ---
-title: "HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG"
-document: "06/2021/NĐ-CP"
-appendix: "Phụ lục VI"
+title: HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH,
+  CÔNG TRÌNH XÂY DỰNG
+document: 06/2021/NĐ-CP
+appendix: Phụ lục VI
 type: form_template
 ---
 
 # Phụ lục VI — HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
 *(Kèm theo 06/2021/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC VI**

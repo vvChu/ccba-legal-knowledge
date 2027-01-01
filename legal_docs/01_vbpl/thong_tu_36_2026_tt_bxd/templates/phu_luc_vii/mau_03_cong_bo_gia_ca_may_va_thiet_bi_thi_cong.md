@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 03 - Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VII"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành
+  phố......
+document: 36/2026/TT-BXD
+appendix: Phụ lục VII
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục VII — Mẫu số 03: Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......
+# Mẫu số 03 — Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 03: Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......**

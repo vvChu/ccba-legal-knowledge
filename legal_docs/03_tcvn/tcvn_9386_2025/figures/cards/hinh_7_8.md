@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A  thanh thép thẳng gia cường

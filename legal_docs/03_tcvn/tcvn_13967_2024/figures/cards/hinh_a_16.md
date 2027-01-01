@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - A; Khu vực lánh nạn tạm thời; L2; Chiều rộng thông thủy của ban công (L2 ≥ 600)
+
 - L1; Chiều dài của mảng tường đặc (L1 ≥ 1 200); L3; Chiều rộng thông thủy của lô gia (L3 ≥ 600)

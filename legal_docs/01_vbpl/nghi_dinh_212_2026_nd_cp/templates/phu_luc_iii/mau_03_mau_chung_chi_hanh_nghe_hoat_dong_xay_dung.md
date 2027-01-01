@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 03 - Mẫu chứng chỉ hành nghề hoạt động xây dựng"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Mẫu chứng chỉ hành nghề hoạt động xây dựng
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 03: Mẫu chứng chỉ hành nghề hoạt động xây dựng
+# Mẫu số 03 — Mẫu chứng chỉ hành nghề hoạt động xây dựng
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 03**

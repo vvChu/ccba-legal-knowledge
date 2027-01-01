@@ -1,14 +1,15 @@
 ---
-title: "Mẫu số 01 - Đơn đề nghị cấp giấy phép xây dựng (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/ Tượng đài, tranh hoành tráng/Nhà ở ri"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 01"
+title: 'Mẫu số 01 - Đơn đề nghị cấp giấy phép xây dựng (Sử dụng cho công trình: Không
+  theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/ Tượng đài, tranh hoành
+  tráng/Nhà ở ri'
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 01: Đơn đề nghị cấp giấy phép xây dựng (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/ Tượng đài, tranh hoành tráng/Nhà ở ri
+# Mẫu số 01 — Đơn đề nghị cấp giấy phép xây dựng (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/ Tượng đài, tranh hoành tráng/Nhà ở ri
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 01

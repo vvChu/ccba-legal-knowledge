@@ -12,10 +12,17 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A  cột biên
+
 B  cột ở trong
+
 C  dầm dọc
+
 D  dầm ngang hoặc dầm bo bằng thép
+
 E  dải biên công xôn bằng bê tông
+
 F  tấm gia cường
+
 G  sàn bê tông

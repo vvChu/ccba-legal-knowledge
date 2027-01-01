@@ -31,11 +31,11 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`5` bảng)
 
-- [`bang_pl_i`](./tables/csv/bang_pl_i.csv): Phụ lục I — DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN (Ban hành kèm theo Thông tư số 39/2026/TT-…
 - [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (PHỤ LỤC II)
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHỤ LỤC II)
 - [`bang_02_2`](./tables/csv/bang_02_2.csv): Bảng số 02. Dữ liệu về năng lực hoạt động xây dựng được thu thập, cập nhật qua thủ tục cấp chứn…
+- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHỤ LỤC II)
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng 05 (PHỤ LỤC III)
+- [`bang_pl_i`](./tables/csv/bang_pl_i.csv): Phụ lục I — DỮ LIỆU VỀ QUY HOẠCH ĐÔ THỊ VÀ NÔNG THÔN (Ban hành kèm theo Thông tư số 39/2026/TT-…
 
 ## 4. Biểu Mẫu Hành Chính (`5` mẫu)
 

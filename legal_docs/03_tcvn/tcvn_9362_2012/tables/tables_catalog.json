@@ -333,7 +333,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 7,
-      "pdf_page_end": 8,
+      "pdf_page_end": 7,
       "referenced_by_clauses": [
         "muc-3-20"
       ]
@@ -364,7 +364,7 @@
         "4) Việc xác định áp lực đối với nền cát rời phải dựa trên các nghiên cứu đặc biệt."
       ],
       "pdf_page_start": 14,
-      "pdf_page_end": 16,
+      "pdf_page_end": 15,
       "referenced_by_clauses": [
         "muc-4-6-9"
       ]
@@ -421,7 +421,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 18,
-      "pdf_page_end": 20,
+      "pdf_page_end": 19,
       "referenced_by_clauses": [
         "muc-4-6-28",
         "muc-6-6"
@@ -443,7 +443,7 @@
       ],
       "csv_path": "tables/csv/bang_17.csv",
       "json_path": "tables/json/bang_17.json",
-      "footnotes_count": 4,
+      "footnotes_count": 3,
       "footnotes": [
         "CHÚ THÍCH: &nbsp;&nbsp;\\- 1 - Bảng 17 cho phép sử dụng khi: a) Đất gồm nhiều lớp nằm ngang trong nền nhà và công trình (độ nghiêng không quá 0,1) thuộc những loại đất liệt kê ở bảng này;",
         "&nbsp;&nbsp;\\- b) Nếu bề rộng các móng băng riêng biệt nằm dưới các kết cấu chịu lực hoặc diện tích của các móng trụ không chênh nhau quá 2 lần;",
@@ -638,7 +638,7 @@
       ],
       "csv_path": "tables/csv/bang_24.csv",
       "json_path": "tables/json/bang_24.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "CHÚ THÍCH: Hệ số đối với cát bụi ẩm, sét và á sét ở chỉ số sệt 0,5 < $I_{s}$ ≤ 0,75 và á cát với 0,5 < $I_{s}$ ≤ 1 lần phải giảm đi 15 %."
       ],
@@ -805,7 +805,7 @@
       ],
       "csv_path": "tables/csv/bang_c_1.csv",
       "json_path": "tables/json/bang_c_1.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "CHÚ THÍCH: Đối với những giá trị trung gian của m và n, đại lượng số được xác định bằng cách nội suy."
       ],
@@ -898,7 +898,7 @@
         "CHÚ THÍCH: Độ nghiêng của móng có đáy đa giác đều được tính toán theo công thức (C.10), trong đó lấy bán kính r = $F/ \\pi$ với F là diện tích đáy móng đa giác."
       ],
       "pdf_page_start": 50,
-      "pdf_page_end": 52,
+      "pdf_page_end": 50,
       "referenced_by_clauses": [
         "muc-c-2-1",
         "muc-c-2-2"

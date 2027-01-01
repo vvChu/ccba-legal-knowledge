@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 05 - Báo cáo kết quả thẩm tra thiết kế xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - Báo cáo kết quả thẩm tra thiết kế xây dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 05: Báo cáo kết quả thẩm tra thiết kế xây dựng
+# Mẫu số 05 — Báo cáo kết quả thẩm tra thiết kế xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 05

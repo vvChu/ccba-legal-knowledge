@@ -12,8 +12,13 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A  nút biên
+
 B  nút trong
+
 C  dầm thép
+
 D  dầm thép ở biên
+
 E  dải biên công xôn bê tông cốt thép

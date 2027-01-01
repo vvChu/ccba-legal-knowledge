@@ -15,7 +15,6 @@
 - [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `106` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
 - [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `106` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `19` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `1` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `9` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -52,7 +51,3 @@
 - [`bang_d_1`](./tables/csv/bang_d_1.csv): Bảng D.1 - Quy định về trang bị phương tiện chữa cháy cơ giới
 - [`bang_e_1`](./tables/csv/bang_e_1.csv): Bảng E.1 - Quy định về trang bị dụng cụ phá dỡ thô sơ
 - *(Xem đầy đủ `19` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
-
-## 4. Biểu Mẫu Hành Chính (`1` mẫu)
-
-- [bieu_mau_hanh_chinh_qcvn_10_2025_bca_quy](./templates/bieu_mau_hanh_chinh_qcvn_10_2025_bca_quy.md): template_id: "bieu_mau_hanh_chinh_qcvn_10_2025_bca_quy" code: "bieu_mau_hanh_chinh_qcvn_10_2025…

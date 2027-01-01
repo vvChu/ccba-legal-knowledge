@@ -12,6 +12,9 @@
 ## Chú dẫn & Chú thích
 
 _CHÚ DẪN:_
+
 - $1$ — Vách cứng;
+
 - $2$ — Mảng tường thuộc phạm vi các tầng.
+
 _CHÚ THÍCH:_ Đường nét liền chỉ sơ đồ ban đầu của khung trước khi chịu tải trọng.

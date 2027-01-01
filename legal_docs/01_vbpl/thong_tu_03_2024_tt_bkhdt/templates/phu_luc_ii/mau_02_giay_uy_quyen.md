@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02 - Giấy ủy quyền"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Giấy ủy quyền
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 02: Giấy ủy quyền
+# Mẫu số 02 — Giấy ủy quyền
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 02**

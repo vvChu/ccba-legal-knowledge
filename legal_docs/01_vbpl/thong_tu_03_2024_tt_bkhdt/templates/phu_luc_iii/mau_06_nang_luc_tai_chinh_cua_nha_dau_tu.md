@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 06 - Năng lực tài chính của nhà đầu tư"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - Năng lực tài chính của nhà đầu tư
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 06: Năng lực tài chính của nhà đầu tư
+# Mẫu số 06 — Năng lực tài chính của nhà đầu tư
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 06**

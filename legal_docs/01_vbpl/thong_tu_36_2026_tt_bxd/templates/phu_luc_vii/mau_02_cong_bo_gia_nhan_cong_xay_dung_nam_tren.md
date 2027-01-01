@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02 - CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VII"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
+document: 36/2026/TT-BXD
+appendix: Phụ lục VII
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục VII — Mẫu số 02: CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
+# Mẫu số 02 — CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 02**

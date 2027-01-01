@@ -14,7 +14,7 @@ figures:
   has_image: true
   role: standalone_figure
   pdf_page_start: 23
-  pdf_page_end: 23
+  pdf_page_end: 24
 - figure_id: FIG_TCVN2737_C_1B
   tag: C.1b
   title: Mặt cao độ công trình quy ước z0 khi mặt đất có độ dốc i >= 2
@@ -177,7 +177,7 @@ figures:
   - rId56
   role: standalone_figure
   pdf_page_start: 30
-  pdf_page_end: 30
+  pdf_page_end: 31
 - figure_id: FIG_TCVN2737_F_5A
   tag: F.5a
   title: Tường thẳng đứng của nhà có mặt bằng chữ nhật
@@ -206,7 +206,7 @@ figures:
   - rId57
   role: standalone_figure
   pdf_page_start: 32
-  pdf_page_end: 32
+  pdf_page_end: 33
 - figure_id: FIG_TCVN2737_F_5B
   tag: F.5b
   title: Tường nghiêng của nhà có mặt bằng chữ nhật
@@ -227,7 +227,7 @@ figures:
   - rId58
   role: standalone_figure
   pdf_page_start: 32
-  pdf_page_end: 32
+  pdf_page_end: 33
 - figure_id: FIG_TCVN2737_F_6
   tag: F.6
   title: Mái dốc hai phía của nhà có mặt bằng chữ nhật
@@ -426,7 +426,7 @@ figures:
   - rId76
   role: standalone_figure
   pdf_page_start: 40
-  pdf_page_end: 40
+  pdf_page_end: 41
 - figure_id: FIG_TCVN2737_F_15
   tag: F.15
   title: Các sơ đồ phân bố hệ số ce cho mái che
@@ -468,7 +468,7 @@ figures:
   - rId79
   role: standalone_figure
   pdf_page_start: 41
-  pdf_page_end: 41
+  pdf_page_end: 42
 - figure_id: FIG_TCVN2737_F_18
   tag: F.18
   title: Hệ số khí động của công trình và các cấu kiện kết cấu có bề mặt trụ tròn
@@ -538,7 +538,7 @@ figures:
   - rId86
   role: standalone_figure
   pdf_page_start: 45
-  pdf_page_end: 45
+  pdf_page_end: 46
 - figure_id: FIG_TCVN2737_F_23
   tag: F.23
   title: Kết cấu rỗng phẳng đứng độc lập
@@ -625,7 +625,7 @@ figures:
   - rId103
   role: standalone_figure
   pdf_page_start: 50
-  pdf_page_end: 50
+  pdf_page_end: 51
 - figure_id: FIG_TCVN2737_G_2
   tag: G.2
   title: Sơ đồ tính độ võng của kết cấu vì kèo khi có đường ray của cần trục treo
@@ -664,7 +664,7 @@ figures:
   has_image: true
   role: standalone_figure
   pdf_page_start: 25
-  pdf_page_end: 25
+  pdf_page_end: 26
 - figure_id: FIG_TCVN2737_E_1B
   tag: E.1b
   title: Mặt bằng công trình hình chữ X

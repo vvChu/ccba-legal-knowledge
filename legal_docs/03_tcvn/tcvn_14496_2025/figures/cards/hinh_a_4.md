@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
+
 L chiều rộng khe khói ≥ 150 mm và ≤ 600 mm;

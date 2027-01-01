@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 03 - Quyết định phê duyệt dự án"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Quyết định phê duyệt dự án
+document: 15/2021/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 03: Quyết định phê duyệt dự án
+# Mẫu số 03 — Quyết định phê duyệt dự án
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 03

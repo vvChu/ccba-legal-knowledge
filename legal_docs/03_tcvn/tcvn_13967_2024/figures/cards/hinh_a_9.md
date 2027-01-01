@@ -12,6 +12,9 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - Ht; Chiều cao thông thủy cầu thang bộ
+
 - H; Chiều cao bậc thang
+
 - B; Chiều rộng bậc thang

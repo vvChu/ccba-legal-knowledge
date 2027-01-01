@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH:**
+
 $F_{1}$, $F_{2}$, $F_{3}$ là các lực tập trung;

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 08 - Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 08"
+title: Mẫu số 08 - Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 08
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 08: Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+# Mẫu số 08 — Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 08**

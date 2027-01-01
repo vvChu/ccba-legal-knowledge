@@ -1,13 +1,12 @@
 ---
-title: "BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH"
-document: "06/2021/NĐ-CP"
-appendix: "Phụ lục IV"
+title: BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
+document: 06/2021/NĐ-CP
+appendix: Phụ lục IV
 type: form_template
 ---
 
 # Phụ lục IV — BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH
 *(Kèm theo 06/2021/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC IV**

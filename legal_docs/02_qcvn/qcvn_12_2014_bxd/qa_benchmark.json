@@ -847,8 +847,8 @@
     "jurisdiction": "CQXD"
   },
   {
-    "question": "Quy định tại 2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I2x t) lớn nhất. của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I2x t) lớn nhất. (qcvn_12_2014_bxd.md#muc-2-2-5-4).",
+    "question": "Quy định tại 2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I²x t) lớn nhất. của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
+    "answer": "Xem chi tiết nội dung quy chuẩn tại 2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I²x t) lớn nhất. (qcvn_12_2014_bxd.md#muc-2-2-5-4).",
     "anchor": "muc-2-2-5-4",
     "source_file": "qcvn_12_2014_bxd.md",
     "jurisdiction": "CQXD"
@@ -2621,41 +2621,6 @@
     "question": "Quy định tại PHỤ LỤC E (Quy định) — Hệ thống nối đất và dây dẫn bảo vệ của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
     "answer": "Xem chi tiết nội dung quy chuẩn tại PHỤ LỤC E (Quy định) — Hệ thống nối đất và dây dẫn bảo vệ (annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md#phu-luc-e).",
     "anchor": "phu-luc-e",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 1  DÂY PE; của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 1  DÂY PE; (annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md#phu-luc-e-muc-1).",
-    "anchor": "phu-luc-e-muc-1",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 2  DÂY DẪN LIÊN KẾT BẢO VỆ; của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 2  DÂY DẪN LIÊN KẾT BẢO VỆ; (annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md#phu-luc-e-muc-2).",
-    "anchor": "phu-luc-e-muc-2",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 3  DÂY DẪN LIÊN KẾT BẢO VỆ BỔ SUNG; của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 3  DÂY DẪN LIÊN KẾT BẢO VỆ BỔ SUNG; (annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md#phu-luc-e-muc-3).",
-    "anchor": "phu-luc-e-muc-3",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 4  DÂY DẪN XUỐNG ĐẤT CỦA LPS; của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 4  DÂY DẪN XUỐNG ĐẤT CỦA LPS; (annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md#phu-luc-e-muc-4).",
-    "anchor": "phu-luc-e-muc-4",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD"
-  },
-  {
-    "question": "Quy định tại 5  DÂY DẪN NỐI ĐẤT. của QCVN 12:2014/BXD — Quy chuẩn kỹ thuật quốc gia về Hệ thống điện của nhà ở và nhà công cộng là gì?",
-    "answer": "Xem chi tiết nội dung quy chuẩn tại 5  DÂY DẪN NỐI ĐẤT. (annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md#phu-luc-e-muc-5).",
-    "anchor": "phu-luc-e-muc-5",
     "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
     "jurisdiction": "CQXD"
   },

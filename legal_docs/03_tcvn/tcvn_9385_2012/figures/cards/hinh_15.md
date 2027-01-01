@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH 1:** Lưới thu sét 5 m x 10 m hoặc nhỏ hơn, tùy thuộc vào nguy cơ rủi ro
+
 **CHÚ THÍCH 2:** Không thể hiện dây xuống trong hình vẽ này

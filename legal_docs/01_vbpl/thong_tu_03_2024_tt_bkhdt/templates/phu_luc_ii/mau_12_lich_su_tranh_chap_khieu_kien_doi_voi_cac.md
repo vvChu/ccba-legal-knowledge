@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 12 - Lịch sử tranh chấp, khiếu kiện đối với các dự án đã và đang thực hiện"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 12"
+title: Mẫu số 12 - Lịch sử tranh chấp, khiếu kiện đối với các dự án đã và đang thực
+  hiện
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 12
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 12: Lịch sử tranh chấp, khiếu kiện đối với các dự án đã và đang thực hiện
+# Mẫu số 12 — Lịch sử tranh chấp, khiếu kiện đối với các dự án đã và đang thực hiện
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 Mẫu số 12

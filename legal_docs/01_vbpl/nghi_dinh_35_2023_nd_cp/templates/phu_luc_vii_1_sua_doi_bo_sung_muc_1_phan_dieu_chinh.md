@@ -1,13 +1,14 @@
 ---
-title: "1. Sửa đổi, bổ sung mục 1 phần Điều chỉnh/Gia hạn giấy phép tại trang 2 các Mẫu số 03, 04, 05, 06, 07, 08, 09, 10, 11 và 12 Phụ lục II kèm theo Nghị định số 15/"
-document: "35/2023/NĐ-CP"
-appendix: "Phụ lục VII"
+title: 1. Sửa đổi, bổ sung mục 1 phần Điều chỉnh/Gia hạn giấy phép tại trang 2 các
+  Mẫu số 03, 04, 05, 06, 07, 08, 09, 10, 11 và 12 Phụ lục II kèm theo Nghị định số
+  15/
+document: 35/2023/NĐ-CP
+appendix: Phụ lục VII
 type: form_template
 ---
 
 # Phụ lục VII — 1. Sửa đổi, bổ sung mục 1 phần Điều chỉnh/Gia hạn giấy phép tại trang 2 các Mẫu số 03, 04, 05, 06, 07, 08, 09, 10, 11 và 12 Phụ lục II kèm theo Nghị định số 15/
 *(Kèm theo 35/2023/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC VII**

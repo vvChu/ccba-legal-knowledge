@@ -12,7 +12,11 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - 1 Các can thử
+
 - 2 Đầu phun
+
 - 3 Tấm chắn
+
 - 4 Cửa thông gió

@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - A; Mặt đường cho xe chữa cháy
+
 - H; Chiều cao PCCC

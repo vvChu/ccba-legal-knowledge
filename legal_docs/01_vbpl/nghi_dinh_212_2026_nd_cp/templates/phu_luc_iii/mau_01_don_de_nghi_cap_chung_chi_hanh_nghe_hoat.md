@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 01: Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng
+# Mẫu số 01 — Đơn đề nghị cấp chứng chỉ hành nghề hoạt động xây dựng
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 01**

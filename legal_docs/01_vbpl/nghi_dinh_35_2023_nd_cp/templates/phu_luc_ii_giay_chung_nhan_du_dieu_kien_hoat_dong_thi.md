@@ -1,13 +1,12 @@
 ---
-title: "GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG"
-document: "35/2023/NĐ-CP"
-appendix: "Phụ lục II"
+title: GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
+document: 35/2023/NĐ-CP
+appendix: Phụ lục II
 type: form_template
 ---
 
 # Phụ lục II — GIẤY CHỨNG NHẬN ĐỦ ĐIỀU KIỆN HOẠT ĐỘNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG
 *(Kèm theo 35/2023/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC II**

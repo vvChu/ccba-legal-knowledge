@@ -1,13 +1,14 @@
 ---
-title: "Phụ lục I - Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ ÁN ĐƯỢC PHÊ DUYỆT"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
+title: Phụ lục I - Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC
+  HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI
+  DỰ
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
 type: form_template
 ---
 
-# Phụ lục I — Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ ÁN ĐƯỢC PHÊ DUYỆT
+# Phụ lục I — Phụ lục I - Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC I**

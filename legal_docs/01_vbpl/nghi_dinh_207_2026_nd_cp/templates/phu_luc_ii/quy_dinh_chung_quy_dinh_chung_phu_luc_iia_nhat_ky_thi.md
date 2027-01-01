@@ -1,13 +1,12 @@
 ---
-title: "Phụ lục II - Quy định chung — Phụ lục IIa. Nhật ký thi công xây dựng công trình"
-document: "207/2026/NĐ-CP"
-appendix: "Phụ lục II"
+title: Phụ lục II - Quy định chung — Phụ lục IIa. Nhật ký thi công xây dựng công trình
+document: 207/2026/NĐ-CP
+appendix: Phụ lục II
 type: form_template
 ---
 
-# Phụ lục II — Quy định chung — Phụ lục IIa. Nhật ký thi công xây dựng công trình
+# Phụ lục II — Phụ lục II - Quy định chung — Phụ lục IIa. Nhật ký thi công xây dựng công trình
 *(Kèm theo 207/2026/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC II**

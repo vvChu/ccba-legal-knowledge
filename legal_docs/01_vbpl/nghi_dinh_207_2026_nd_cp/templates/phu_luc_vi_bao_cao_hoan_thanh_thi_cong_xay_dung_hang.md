@@ -1,13 +1,12 @@
 ---
-title: "BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG"
-document: "207/2026/NĐ-CP"
-appendix: "Phụ lục VI"
+title: BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
+document: 207/2026/NĐ-CP
+appendix: Phụ lục VI
 type: form_template
 ---
 
 # Phụ lục VI — BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG
 *(Kèm theo 207/2026/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC VI**

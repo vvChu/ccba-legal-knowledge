@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A) \- cốt thép đi qua mối nối;C) mộng răng cưa chịu cắt;

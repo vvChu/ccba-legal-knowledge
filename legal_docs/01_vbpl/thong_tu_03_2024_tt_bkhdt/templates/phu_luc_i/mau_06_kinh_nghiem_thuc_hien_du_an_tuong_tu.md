@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 06 - KINH NGHIỆM THỰC HIỆN DỰ ÁN TƯƠNG TỰ"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - KINH NGHIỆM THỰC HIỆN DỰ ÁN TƯƠNG TỰ
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục I
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 06: KINH NGHIỆM THỰC HIỆN DỰ ÁN TƯƠNG TỰ
+# Mẫu số 06 — KINH NGHIỆM THỰC HIỆN DỰ ÁN TƯƠNG TỰ
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 06**

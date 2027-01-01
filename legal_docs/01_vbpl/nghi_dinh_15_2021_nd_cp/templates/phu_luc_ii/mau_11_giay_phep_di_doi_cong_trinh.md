@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 11 - Giấy phép di dời công trình"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 11"
+title: Mẫu số 11 - Giấy phép di dời công trình
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 11
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 11: Giấy phép di dời công trình
+# Mẫu số 11 — Giấy phép di dời công trình
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 11

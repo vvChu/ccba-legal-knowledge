@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - Giấy phép xây dựng (Sử dụng cho công trình ngầm)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Giấy phép xây dựng (Sử dụng cho công trình ngầm)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 04: Giấy phép xây dựng (Sử dụng cho công trình ngầm)
+# Mẫu số 04 — Giấy phép xây dựng (Sử dụng cho công trình ngầm)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 04

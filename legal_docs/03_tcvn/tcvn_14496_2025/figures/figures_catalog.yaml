@@ -36,7 +36,7 @@ figures:
   - rId4
   role: standalone_figure
   pdf_page_start: 7
-  pdf_page_end: 7
+  pdf_page_end: 8
 - figure_id: FIG_3
   slug: '3'
   tag: '3'
@@ -66,7 +66,7 @@ figures:
   - rId7
   role: standalone_figure
   pdf_page_start: 10
-  pdf_page_end: 10
+  pdf_page_end: 11
 - figure_id: FIG_A_2
   slug: a_2
   tag: A.2
@@ -81,7 +81,7 @@ figures:
   - rId8
   role: standalone_figure
   pdf_page_start: 10
-  pdf_page_end: 10
+  pdf_page_end: 11
 - figure_id: FIG_A_3
   slug: a_3
   tag: A.3

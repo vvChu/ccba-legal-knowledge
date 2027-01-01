@@ -1,13 +1,13 @@
 ---
-title: "Phụ lục II - Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)"
-document: "06/2021/NĐ-CP"
-appendix: "Phụ lục II"
+title: Phụ lục II - Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP
+  ngày 26 tháng 01 năm 2021 của Chính phủ)
+document: 06/2021/NĐ-CP
+appendix: Phụ lục II
 type: form_template
 ---
 
-# Phụ lục II — Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)
+# Phụ lục II — Phụ lục II - Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)
 *(Kèm theo 06/2021/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC II**

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02 - Phiếu đăng ký tài khoản"
-document: "39/2026/TT-BXD"
-appendix: "Phụ lục IV"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Phiếu đăng ký tài khoản
+document: 39/2026/TT-BXD
+appendix: Phụ lục IV
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục IV — Mẫu số 02: Phiếu đăng ký tài khoản
+# Mẫu số 02 — Phiếu đăng ký tài khoản
 *(Kèm theo 39/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 02. Phiếu đăng ký tài khoản**

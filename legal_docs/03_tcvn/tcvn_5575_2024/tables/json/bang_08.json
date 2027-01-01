@@ -12,51 +12,51 @@
   "headers": [
     "Tiết diện — Loại",
     "Tiết diện — Sơ đồ",
-    "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng",
-    "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng"
+    "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng",
+    "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng"
   ],
   "rows": [
     {
       "Tiết diện — Loại": "1",
       "Tiết diện — Sơ đồ": "[Sơ đồ: figures/images/tbl_08_2faab86501.png]",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_y^2 + 0,82(1+n)\\lambda_{b1}^2} \\qquad (11)$",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_y^2 + \\alpha \\frac{A}{A_{d1}}} \\qquad (14)$"
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_y^2 + 0,82(1+n)\\lambda_{b1}^2} \\qquad (11)$",
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_y^2 + \\alpha \\frac{A}{A_{d1}}} \\qquad (14)$"
     },
     {
       "Tiết diện — Loại": "1",
       "Tiết diện — Sơ đồ": "[Sơ đồ: figures/images/tbl_08_2faab86501.png]",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n = \\frac{I_{b1}b}{I_s L_b}$",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng": "trong đó: $\\alpha = 10 \\frac{d^3}{b^2 L_b}$"
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n = \\frac{I_{b1}b}{I_s L_b}$",
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng": "trong đó: $\\alpha = 10 \\frac{d^3}{b^2 L_b}$"
     },
     {
       "Tiết diện — Loại": "2",
       "Tiết diện — Sơ đồ": "[Sơ đồ: figures/images/tbl_08_282d866a29.png]",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + 0,82 \\left[ (1 + n_1)\\lambda_{b1}^2 + (1 + n_2)\\lambda_{b2}^2 \\right]} \\qquad (12)$",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + \\left( \\alpha_1 + \\alpha_2 \\frac{A_{d1}}{A_{d2}} \\right) \\frac{A}{A_{d1}}} \\qquad (15)$"
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + 0,82 \\left[ (1 + n_1)\\lambda_{b1}^2 + (1 + n_2)\\lambda_{b2}^2 \\right]} \\qquad (12)$",
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + \\left( \\alpha_1 + \\alpha_2 \\frac{A_{d1}}{A_{d2}} \\right) \\frac{A}{A_{d1}}} \\qquad (15)$"
     },
     {
       "Tiết diện — Loại": "2",
       "Tiết diện — Sơ đồ": "[Sơ đồ: figures/images/tbl_08_282d866a29.png]",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n_1 = \\frac{I_{b1} b_1}{I_{s1} L_b}; n_2 = \\frac{I_{b2} b_2}{I_{s2} L_b}$",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng": "trong đó: $\\alpha_1 = 10 \\frac{d_1^3}{b_1^2 L_b} ; \\alpha_2 = 10 \\frac{d_2^3}{b_2^2 L_b}$"
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n_1 = \\frac{I_{b1} b_1}{I_{s1} L_b}; n_2 = \\frac{I_{b2} b_2}{I_{s2} L_b}$",
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng": "trong đó: $\\alpha_1 = 10 \\frac{d_1^3}{b_1^2 L_b} ; \\alpha_2 = 10 \\frac{d_2^3}{b_2^2 L_b}$"
     },
     {
       "Tiết diện — Loại": "2",
       "Tiết diện — Sơ đồ": "[Sơ đồ: figures/images/tbl_08_282d866a29.png]",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n_1 = \\frac{I_{b1} b_1}{I_{s1} L_b}; n_2 = \\frac{I_{b2} b_2}{I_{s2} L_b}$",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng": "(d<sub>1</sub> và d<sub>2</sub> ứng với các cạnh b<sub>1</sub> và b<sub>2</sub>)"
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n_1 = \\frac{I_{b1} b_1}{I_{s1} L_b}; n_2 = \\frac{I_{b2} b_2}{I_{s2} L_b}$",
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng": "(d<sub>1</sub> và d<sub>2</sub> ứng với các cạnh b<sub>1</sub> và b<sub>2</sub>)"
     },
     {
       "Tiết diện — Loại": "3",
       "Tiết diện — Sơ đồ": "[Sơ đồ: figures/images/tbl_08_2701f4018d.png]",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + 0,82(1 + 3n_3)\\lambda_{b3}^2} \\qquad (13)$",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + 0,67\\alpha \\frac{A}{A_{d3}}} \\qquad (16)$"
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + 0,82(1 + 3n_3)\\lambda_{b3}^2} \\qquad (13)$",
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng": "$\\lambda_{ef} = \\sqrt{\\lambda_{\\max}^2 + 0,67\\alpha \\frac{A}{A_{d3}}} \\qquad (16)$"
     },
     {
       "Tiết diện — Loại": "3",
       "Tiết diện — Sơ đồ": "[Sơ đồ: figures/images/tbl_08_2701f4018d.png]",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n_3 = \\frac{I_{b3}b}{I_s L_b}$",
-      "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng": "trong đó: $\\alpha = 10 \\frac{d^3}{b^2 L_b}$"
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng": "trong đó: $n_3 = \\frac{I_{b3}b}{I_s L_b}$",
+      "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng": "trong đó: $\\alpha = 10 \\frac{d^3}{b^2 L_b}$"
     }
   ],
   "footnotes": [

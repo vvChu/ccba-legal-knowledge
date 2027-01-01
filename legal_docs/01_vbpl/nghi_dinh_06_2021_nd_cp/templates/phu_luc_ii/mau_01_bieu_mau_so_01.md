@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - Biểu mẫu số 01"
-document: "06/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Biểu mẫu số 01
+document: 06/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 01: Biểu mẫu số 01
+# Mẫu số 01 — Biểu mẫu số 01
 *(Kèm theo 06/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 1:

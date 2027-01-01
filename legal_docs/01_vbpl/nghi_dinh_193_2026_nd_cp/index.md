@@ -35,8 +35,8 @@
 
 ## 4. Biểu Mẫu Hành Chính (`2` mẫu)
 
-- [Mẫu số 01/QTDA](./templates/phu_luc/mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_giua.md): Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)
-- [Mẫu số 02/QTDA](./templates/phu_luc/mau_02_qtda_ve_viec_bo_sung_hoan_thien_ho_so_tai_lieu.md): Về việc bổ sung, hoàn thiện hồ sơ, tài liệu quyết toán hợp đồng dự án (lần....)
+- [Mẫu số 01/QTDA](./templates/phu_luc/mau_01_qtda_bang_tinh_gia_tri_quyet_toan_hop_dong_giua.md): Mẫu số 01/QTDA - Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà…
+- [Mẫu số 02/QTDA](./templates/phu_luc/mau_02_qtda_ve_viec_bo_sung_hoan_thien_ho_so_tai_lieu.md): Mẫu số 02/QTDA - Mẫu số 02/QTDA - Về việc bổ sung, hoàn thiện hồ sơ, tài liệu quyết toán hợp đồ…
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH 1:** Dây xuống có thể là một bộ phận của kết cấu hoặc thanh tròn, thanh dẹt đặt ở mặt ngoài công trình
+
 **CHÚ THÍCH 2:** Đối với kết cấu cao hơn 20 m, các dây xuống đặt cách nhau không quá 10 m một chiếc

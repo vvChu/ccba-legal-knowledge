@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 Thiết bị chỉ thị cho gian phòng (chỉ yêu cầu khi các cửa ra vào gian phòng bị khóa)

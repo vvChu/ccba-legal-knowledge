@@ -12,4 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 1  Theo kim loại đường hàn
+
+2  Theo kim loại biên nóng chảy

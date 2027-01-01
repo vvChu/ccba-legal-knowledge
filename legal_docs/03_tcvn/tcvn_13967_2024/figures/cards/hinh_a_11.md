@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A  Ô cửa lấy sáng ở từng tầng
+
 B  Ô lấy sáng trên mái

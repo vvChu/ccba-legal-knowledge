@@ -5,25 +5,12 @@
   "total_templates": 7,
   "templates": [
     {
-      "template_id": "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh",
-      "code": "Phụ lục II",
-      "title": "Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
-      "appendix_id": "phu_luc_ii",
-      "rel_path": "templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh.md",
-      "sha256": "90e88d7d8e26a4b9cfac5d4951fa48bc43e581a01f9636e7c2c90480e66eea26",
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": [
-        "dieu-13-khoan-13"
-      ]
-    },
-    {
       "template_id": "phu_luc_ii_mau_01_bieu_mau_so_01",
       "code": "Mẫu số 01",
       "title": "Biểu mẫu số 01",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_01_bieu_mau_so_01.md",
-      "sha256": "25f471f696de677d302a30fd016b2a16c0667961914b06eed80cb43a2ac1a6bc",
+      "sha256": "c336a338c5fa0b43bb7dfdcd734cf5af5e8d4af87038b0179362b8b8351fc796",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
@@ -36,7 +23,20 @@
       "title": "Biểu mẫu số 02",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_02_bieu_mau_so_02.md",
-      "sha256": "ec978d5a6293fd7526e839300bf153a87482e8bb96a28e756d614be0127eeaaa",
+      "sha256": "480988d58e7451712573a56a8d3662102fa10a3bb299e5e50dd084d1aff34aee",
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": [
+        "dieu-13-khoan-13"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh",
+      "code": "Phụ lục II",
+      "title": "Phụ lục II - Quy định chung — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_ban_hanh_kem_theo_nghi_dinh.md",
+      "sha256": "0465f56f2e2fdf31574d76332554fdbab095141f5660ee4373ddd66598ecd89c",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
@@ -49,7 +49,7 @@
       "title": "BÁO CÁO CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv_bao_cao_cong_tac_giam_sat_thi_cong_xay.md",
-      "sha256": "453c2af7b3b678764d0a47e03d544b3779f0998951940f19a5bf81fecd0ec94a",
+      "sha256": "7a2ee61def4b262897975c9954265f88c28525829ba4eb4886dba20fba3afb9d",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
@@ -62,7 +62,7 @@
       "title": "(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
       "appendix_id": "phu_luc_v",
       "rel_path": "templates/phu_luc_v_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md",
-      "sha256": "350740a0ae1d3c915fc0e287096940175eaca4b6f64b89491b6db7c1dc3ebf6a",
+      "sha256": "86cf17209d34199dc3fa9d5d7a96c6afb70a7a51858acb7667479a90b0df25a8",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
@@ -76,7 +76,7 @@
       "title": "HỒ SƠ ĐỀ NGHỊ KIỂM TRA CÔNG TÁC NGHIỆM THU HOÀN THÀNH HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
       "appendix_id": "phu_luc_vi",
       "rel_path": "templates/phu_luc_vi_ho_so_de_nghi_kiem_tra_cong_tac_nghiem_thu.md",
-      "sha256": "f8c0990b3d3ba35e8658d4c45eb5fcd5506b02ee60fcb4df78be7e71c6356948",
+      "sha256": "bf3dc7775d11a5d5866be6221163d7dcd11f60e7984d3787cff10745834b4157",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [
@@ -89,7 +89,7 @@
       "title": "(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)",
       "appendix_id": "phu_luc_vii",
       "rel_path": "templates/phu_luc_vii_ban_hanh_kem_theo_nghi_dinh_so_06_2021_nd.md",
-      "sha256": "e481f606d714d33b212e46f59c8cb49d84c0ee3a5ff37f89bcfd9883baf097ec",
+      "sha256": "87a7106b849ba4a6821d456f9fda5778c986801a5688d9aa8d8b2f2b29cedd1a",
       "pdf_page_start": null,
       "pdf_page_end": null,
       "referenced_by_clauses": [

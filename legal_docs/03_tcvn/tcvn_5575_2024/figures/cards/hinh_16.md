@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - 1 Các thanh giằng
+
 - 2 Các thanh cánh trên của các giàn

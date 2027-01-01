@@ -1,14 +1,15 @@
 ---
-title: "Mẫu số 01 - Đơn đề nghị cấp giấy phép xây dựng mới (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, tranh hoành tráng/Nhà ở"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 01"
+title: 'Mẫu số 01 - Đơn đề nghị cấp giấy phép xây dựng mới (Sử dụng cho công trình:
+  Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, tranh hoành
+  tráng/Nhà ở'
+document: 217/2026/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 01: Đơn đề nghị cấp giấy phép xây dựng mới (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, tranh hoành tráng/Nhà ở
+# Mẫu số 01 — Đơn đề nghị cấp giấy phép xây dựng mới (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, tranh hoành tráng/Nhà ở
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 01**

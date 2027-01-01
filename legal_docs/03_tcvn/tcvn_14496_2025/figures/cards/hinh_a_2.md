@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN: 1 - hàng hóa; 2 - kệ hàng (giá đỡ); 3 - pallet**
+
 a) chiều rộng kệ hàng ≤ 3,7 m;
+
 b) chiều rộng lối đi ≥ 1,1 m.

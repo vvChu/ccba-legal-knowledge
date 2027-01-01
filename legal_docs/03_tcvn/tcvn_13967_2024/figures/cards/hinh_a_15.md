@@ -12,6 +12,9 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - A; Thang dùng cho thoát nạn khẩn cấp; D; Chỉ giới xây dựng
+
 - B; Lối ra khẩn cấp qua lỗ mở trên sàn; E; Chỉ giới đường đỏ
+
 - C; Lối thoát ra ngoài

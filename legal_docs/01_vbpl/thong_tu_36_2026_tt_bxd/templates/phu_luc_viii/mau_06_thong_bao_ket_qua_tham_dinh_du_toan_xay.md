@@ -1,14 +1,15 @@
 ---
-title: "Mẫu số 06 - Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc hạng mục sử dụn"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ
+  quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc
+  hạng mục sử dụn
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục VIII — Mẫu số 06: Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc hạng mục sử dụn
+# Mẫu số 06 — Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc hạng mục sử dụn
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 06: Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc hạng mục sử dụng vốn đầu tư công của dự án PPP**

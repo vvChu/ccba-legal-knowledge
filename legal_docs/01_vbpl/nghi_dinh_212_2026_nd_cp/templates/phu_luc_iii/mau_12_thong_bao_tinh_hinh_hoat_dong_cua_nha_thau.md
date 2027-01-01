@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 12 - Thông báo tình hình hoạt động của nhà thầu nước ngoài"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 12"
+title: Mẫu số 12 - Thông báo tình hình hoạt động của nhà thầu nước ngoài
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 12
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 12: Thông báo tình hình hoạt động của nhà thầu nước ngoài
+# Mẫu số 12 — Thông báo tình hình hoạt động của nhà thầu nước ngoài
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 12**

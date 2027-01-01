@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 05 - Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, công trình nhà ở riêng lẻ)"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, công trình
+  nhà ở riêng lẻ)
+document: 217/2026/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 05: Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, công trình nhà ở riêng lẻ)
+# Mẫu số 05 — Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, công trình nhà ở riêng lẻ)
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 05**

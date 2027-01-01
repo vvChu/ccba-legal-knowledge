@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 10 - Giấy phép sửa chữa, cải tạo công trình"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 10"
+title: Mẫu số 10 - Giấy phép sửa chữa, cải tạo công trình
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 10
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 10: Giấy phép sửa chữa, cải tạo công trình
+# Mẫu số 10 — Giấy phép sửa chữa, cải tạo công trình
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 10

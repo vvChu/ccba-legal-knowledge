@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 07 - Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 07"
+title: Mẫu số 07 - Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu
+  nước ngoài
+document: 15/2021/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 07
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 07: Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+# Mẫu số 07 — Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 07**

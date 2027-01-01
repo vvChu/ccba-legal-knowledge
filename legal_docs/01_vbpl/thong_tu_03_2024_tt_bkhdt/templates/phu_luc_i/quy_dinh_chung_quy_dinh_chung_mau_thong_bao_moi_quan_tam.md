@@ -1,13 +1,12 @@
 ---
-title: "Phụ lục I - Quy định chung — MẪU THÔNG BÁO MỜI QUAN TÂM, HỒ SƠ MỜI QUAN TÂM"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục I"
+title: Phụ lục I - Quy định chung — MẪU THÔNG BÁO MỜI QUAN TÂM, HỒ SƠ MỜI QUAN TÂM
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục I
 type: form_template
 ---
 
-# Phụ lục I — Quy định chung — MẪU THÔNG BÁO MỜI QUAN TÂM, HỒ SƠ MỜI QUAN TÂM
+# Phụ lục I — Phụ lục I - Quy định chung — MẪU THÔNG BÁO MỜI QUAN TÂM, HỒ SƠ MỜI QUAN TÂM
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Phụ lục I**

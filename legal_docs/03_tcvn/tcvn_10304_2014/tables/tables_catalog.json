@@ -69,7 +69,7 @@
         "CHÚ THÍCH 8: Trong tính toán, chỉ số sệt của đất lấy theo giá trị dự báo ở giai đoạn sử dụng của công trình."
       ],
       "pdf_page_start": 12,
-      "pdf_page_end": 15,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
         "muc-10-2",
         "muc-14-5",
@@ -214,7 +214,7 @@
       ],
       "csv_path": "tables/csv/bang_06.csv",
       "json_path": "tables/json/bang_06.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "CHÚ THÍCH: Giá trị tính toán của góc ma sát trong cần lấy = $_{I}$; đối với các giá trị trung gian $_{I}$, h/d và d, giá trị các hệ số $_{1}$, $_{2}$ , $_{3}$ và $_{4}$ xác định bằng phương pháp nội suy."
       ],
@@ -511,7 +511,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 30,
-      "pdf_page_end": 32,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
         "muc-7-6-6",
         "muc-7-6-7"
@@ -604,7 +604,7 @@
       ],
       "csv_path": "tables/csv/bang_19.csv",
       "json_path": "tables/json/bang_19.json",
-      "footnotes_count": 4,
+      "footnotes_count": 3,
       "footnotes": [
         "CHÚ THÍCH: &nbsp;&nbsp;\\- d là đường kính cọc tròn, cạnh cọc vuông hay cạnh dài của cọc có tiết diện chữ nhật;",
         "&nbsp;&nbsp;\\- H là lực ngang tính toán; N là lực đứng tính toán.",
@@ -692,11 +692,10 @@
       ],
       "csv_path": "tables/csv/bang_g2.csv",
       "json_path": "tables/json/bang_g2.json",
-      "footnotes_count": 4,
+      "footnotes_count": 3,
       "footnotes": [
         "CHÚ THÍCH 1: Cần hết sức thận trọng khi lấy giá trị sức kháng trên thân cọc trong đất sét yếu và bùn vì có thể xuất hiện ma sát âm khi bị lún do tải trọng tác dụng lên nó hoặc do trọng lượng bản thân đất.",
         "CHÚ THÍCH 2: Các giá trị trong ngoặc đơn có thể sử dụng khi: &nbsp;&nbsp;\\- Đối với cọc nhồi, thành hố được giữ tốt, khi thi công thành hố không bị phá hoại và bê tông cọc đạt chất lượng cao;",
-        "CHÚ THÍCH 3: &nbsp;&nbsp;\\- Đối với cọc đóng có tác dụng làm chặt đất.",
         "CHÚ THÍCH 3: Giá trị sức kháng của đất ở mũi xuyên trong bảng ứng với mũi côn đơn giản."
       ],
       "pdf_page_start": 56,

@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 12 - Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi dự án được phê duyệt"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 12"
+title: Mẫu số 12 - Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi
+  dự án được phê duyệt
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 12
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 12: Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi dự án được phê duyệt
+# Mẫu số 12 — Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi dự án được phê duyệt
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 12**

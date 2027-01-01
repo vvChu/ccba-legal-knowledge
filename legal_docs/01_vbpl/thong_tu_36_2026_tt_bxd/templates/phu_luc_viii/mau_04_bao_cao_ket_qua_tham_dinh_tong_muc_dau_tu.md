@@ -1,14 +1,15 @@
 ---
-title: "Mẫu số 04 - Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo "
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án
+  lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu
+  cầu lập Báo
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục VIII — Mẫu số 04: Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo 
+# Mẫu số 04 — Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 04: Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo cáo kinh tế - kỹ thuật**

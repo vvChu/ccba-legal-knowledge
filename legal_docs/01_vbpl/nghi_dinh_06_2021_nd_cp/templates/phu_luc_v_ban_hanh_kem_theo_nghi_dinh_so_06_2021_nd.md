@@ -1,13 +1,13 @@
 ---
-title: "(Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)"
-document: "06/2021/NĐ-CP"
-appendix: "Phụ lục V"
+title: (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của
+  Chính phủ)
+document: 06/2021/NĐ-CP
+appendix: Phụ lục V
 type: form_template
 ---
 
 # Phụ lục V — (Ban hành kèm theo Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 của Chính phủ)
 *(Kèm theo 06/2021/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC V**

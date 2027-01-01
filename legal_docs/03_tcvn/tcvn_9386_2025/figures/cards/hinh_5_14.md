@@ -12,7 +12,11 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 a) mối nối nằm ngoài vùng tới hạn
+
 b) mối nối được thiết kế có độ bền dư với khớp dẻo nằm ngoài vùng mối nối
+
 c) mối nối mềm chịu cắt của panen lớn đặt trong phạm vi vùng tới hạn (ví dụ như đặt tại tầng trệt)
+
 d) mối nối mềm liên tục đặt trong phạm vi vùng tới hạn của khung

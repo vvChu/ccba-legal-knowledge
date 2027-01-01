@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 05 - Giấy phép xây dựng (Sử dụng cho công trình theo tuyến)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - Giấy phép xây dựng (Sử dụng cho công trình theo tuyến)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 05: Giấy phép xây dựng (Sử dụng cho công trình theo tuyến)
+# Mẫu số 05 — Giấy phép xây dựng (Sử dụng cho công trình theo tuyến)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 05

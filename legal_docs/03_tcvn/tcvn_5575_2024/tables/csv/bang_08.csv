@@ -1,4 +1,4 @@
-﻿Tiết diện — Loại,Tiết diện — Sơ đồ,Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng,Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng
+﻿Tiết diện — Loại,Tiết diện — Sơ đồ,Giá trị $\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng,Giá trị $\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng
 1,[Sơ đồ: figures/images/tbl_08_2faab86501.png],"$\lambda_{ef} = \sqrt{\lambda_y^2 + 0,82(1+n)\lambda_{b1}^2} \qquad (11)$",$\lambda_{ef} = \sqrt{\lambda_y^2 + \alpha \frac{A}{A_{d1}}} \qquad (14)$
 1,[Sơ đồ: figures/images/tbl_08_2faab86501.png],trong đó: $n = \frac{I_{b1}b}{I_s L_b}$,trong đó: $\alpha = 10 \frac{d^3}{b^2 L_b}$
 2,[Sơ đồ: figures/images/tbl_08_282d866a29.png],"$\lambda_{ef} = \sqrt{\lambda_{\max}^2 + 0,82 \left[ (1 + n_1)\lambda_{b1}^2 + (1 + n_2)\lambda_{b2}^2 \right]} \qquad (12)$",$\lambda_{ef} = \sqrt{\lambda_{\max}^2 + \left( \alpha_1 + \alpha_2 \frac{A_{d1}}{A_{d2}} \right) \frac{A}{A_{d1}}} \qquad (15)$

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 07 - Mẫu chứng chỉ năng lực hoạt động xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục IV"
-form_number: "Mẫu số 07"
+title: Mẫu số 07 - Mẫu chứng chỉ năng lực hoạt động xây dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục IV
+form_number: Mẫu số 07
 type: form_template
 ---
 
-# Phụ lục IV — Mẫu số 07: Mẫu chứng chỉ năng lực hoạt động xây dựng
+# Mẫu số 07 — Mẫu chứng chỉ năng lực hoạt động xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 07**

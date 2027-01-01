@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH 1:** Các hàng xen kẽ được dịch chuyển
+
 **CHÚ THÍCH 2:** Xem 5.9.1.2.6
+
 **CHÚ THÍCH 3:** Về các yêu cầu của đầu báo cháy trên đỉnh mái, xem Hình 9

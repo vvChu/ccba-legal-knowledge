@@ -889,7 +889,7 @@ b) 4 $mm^{2}$ cho dây dẫn không có bảo vệ cơ.
 
 
 <a id="muc-2-2-5-4"></a>
-### 2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I2x t) lớn nhất.
+### 2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I²x t) lớn nhất.
 
 
 <a id="muc-2-2-5-5"></a>
@@ -1580,7 +1580,7 @@ a) Dòng cắt của mỗi thiết bị bảo vệ chống ngắn mạch không 
 
 b) Đối với cáp và dây dẫn có cách điện thì tất cả dòng điện do ngắn mạch gây ra ở một điểm bất kỳ của mạch điện phải được cắt trước khi cách điện của dây dẫn nóng tới giới hạn nhiệt độ cho phép;
 
-c) Khi thời gian tác động của thiết bị bảo vệ nhỏ hơn 0,1 s, mức không đối xứng của dòng điện cao và có thiết bị hạn chế dòng điện thì giá trị (kxS)2 phải lớn hơn năng lượng cho qua (I2xt). Giá trị (kxS)2 do nhà chế tạo quy định.
+c) Khi thời gian tác động của thiết bị bảo vệ nhỏ hơn 0,1 s, mức không đối xứng của dòng điện cao và có thiết bị hạn chế dòng điện thì giá trị (kxS)² phải lớn hơn năng lượng cho qua (I²xt). Giá trị (kxS)² do nhà chế tạo quy định.
 
 Đối với thời gian ngắn mạch kéo dài đến 5 s, thời gian t để nhiệt độ của các dây dẫn tăng từ nhiệt độ cho phép cao nhất trong chế độ bình thường đến nhiệt độ giới hạn có thể được xác định gần đúng theo công thức
 

@@ -12,7 +12,11 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ THÍCH:** Trên hình không thể hiện mặt bích.
+
 **CHÚ DẪN:**
+
 A  Mũi
+
 B  Điểm bên
+
 C  Gót.

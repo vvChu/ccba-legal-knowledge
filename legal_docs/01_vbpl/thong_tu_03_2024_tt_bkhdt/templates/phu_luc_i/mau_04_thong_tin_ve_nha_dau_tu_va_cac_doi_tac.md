@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - THÔNG TIN VỀ NHÀ ĐẦU TƯ VÀ CÁC ĐỐI TÁC CÙNG THỰC HIỆN"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - THÔNG TIN VỀ NHÀ ĐẦU TƯ VÀ CÁC ĐỐI TÁC CÙNG THỰC HIỆN
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục I
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 04: THÔNG TIN VỀ NHÀ ĐẦU TƯ VÀ CÁC ĐỐI TÁC CÙNG THỰC HIỆN
+# Mẫu số 04 — THÔNG TIN VỀ NHÀ ĐẦU TƯ VÀ CÁC ĐỐI TÁC CÙNG THỰC HIỆN
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 04**

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 16 - Phiếu thông báo tạm dừng thẩm định"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 16"
+title: Mẫu số 16 - Phiếu thông báo tạm dừng thẩm định
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 16
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 16: Phiếu thông báo tạm dừng thẩm định
+# Mẫu số 16 — Phiếu thông báo tạm dừng thẩm định
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 16**

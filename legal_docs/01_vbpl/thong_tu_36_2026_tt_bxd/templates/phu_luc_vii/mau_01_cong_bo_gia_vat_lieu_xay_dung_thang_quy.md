@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 01 - CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VII"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH
+  PHỐ
+document: 36/2026/TT-BXD
+appendix: Phụ lục VII
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục VII — Mẫu số 01: CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
+# Mẫu số 01 — CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 01**

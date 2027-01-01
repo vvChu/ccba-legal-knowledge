@@ -12,7 +12,11 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - Ký hiệu; Ý nghĩa
+
 - 1 - Tường chịu lực (hoặc cột); trọng; 4 - Sàn tầng (hoặc sàn mái) khi chịu tải
+
 - 2 - Tường ngăn;; 5 - Các đoạn thẳng móc để tính độ võng;
+
 - 3 - Sàn tầng (hoặc mái) trước khi chịu tải trọng;; 6 - Khe hở.

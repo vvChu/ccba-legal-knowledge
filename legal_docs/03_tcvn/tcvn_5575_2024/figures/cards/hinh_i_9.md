@@ -12,6 +12,9 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A  Mũi
+
 B  Điểm bên
+
 C  Gót

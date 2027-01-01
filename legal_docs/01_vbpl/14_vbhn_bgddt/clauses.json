@@ -2973,7 +2973,7 @@
     "line_start": 8,
     "line_end": 42,
     "pdf_page_start": 38,
-    "pdf_page_end": 46,
+    "pdf_page_end": 41,
     "adjacency": {
       "tables": [],
       "templates": [],
@@ -2997,7 +2997,7 @@
     "line_start": 8,
     "line_end": 53,
     "pdf_page_start": 41,
-    "pdf_page_end": 50,
+    "pdf_page_end": 44,
     "adjacency": {
       "tables": [],
       "templates": [],
@@ -3021,7 +3021,7 @@
     "line_start": 8,
     "line_end": 57,
     "pdf_page_start": 44,
-    "pdf_page_end": 50,
+    "pdf_page_end": 48,
     "adjacency": {
       "tables": [],
       "templates": [],
@@ -3043,7 +3043,7 @@
     "source_file": "annexes/phu_luc_iv_dinh_muc_dien_tich_san_xay_dung_cac_hang.md",
     "jurisdiction": "CQXD",
     "line_start": 8,
-    "line_end": 215,
+    "line_end": 66,
     "pdf_page_start": 48,
     "pdf_page_end": 50,
     "adjacency": {
@@ -3055,14 +3055,11 @@
       "formulas": [],
       "figures": [],
       "internal_refs": [
-        "dieu-1",
-        "dieu-2",
-        "dieu-3"
+        "dieu-1"
       ],
       "external_refs": [
         "13/2020/TT-BGDĐT",
-        "23/2024/TT-BGDĐT",
-        "86/2022/NĐ-CP"
+        "23/2024/TT-BGDĐT"
       ]
     },
     "cong_bao_number": "Đang cập nhật"

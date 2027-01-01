@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 03 - Phiếu thay đổi thông tin tài khoản"
-document: "39/2026/TT-BXD"
-appendix: "Phụ lục IV"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Phiếu thay đổi thông tin tài khoản
+document: 39/2026/TT-BXD
+appendix: Phụ lục IV
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục IV — Mẫu số 03: Phiếu thay đổi thông tin tài khoản
+# Mẫu số 03 — Phiếu thay đổi thông tin tài khoản
 *(Kèm theo 39/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 03. Phiếu thay đổi thông tin tài khoản**

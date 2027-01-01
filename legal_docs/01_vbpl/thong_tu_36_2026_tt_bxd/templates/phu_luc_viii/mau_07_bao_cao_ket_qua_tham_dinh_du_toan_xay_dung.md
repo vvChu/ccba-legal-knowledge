@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 07 - Báo cáo kết quả thẩm định dự toán xây dựng công trình"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 07"
+title: Mẫu số 07 - Báo cáo kết quả thẩm định dự toán xây dựng công trình
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 07
 type: form_template
 ---
 
-# Phụ lục VIII — Mẫu số 07: Báo cáo kết quả thẩm định dự toán xây dựng công trình
+# Mẫu số 07 — Báo cáo kết quả thẩm định dự toán xây dựng công trình
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 07: Báo cáo kết quả thẩm định dự toán xây dựng công trình**

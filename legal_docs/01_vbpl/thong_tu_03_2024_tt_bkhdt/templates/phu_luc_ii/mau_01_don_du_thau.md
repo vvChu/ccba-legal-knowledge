@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - Đơn dự thầu"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Đơn dự thầu
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 01: Đơn dự thầu
+# Mẫu số 01 — Đơn dự thầu
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 Mẫu số 01

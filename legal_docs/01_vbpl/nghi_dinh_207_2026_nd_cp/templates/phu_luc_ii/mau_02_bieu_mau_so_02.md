@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02 - Biểu mẫu số 02"
-document: "207/2026/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Biểu mẫu số 02
+document: 207/2026/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 02: Biểu mẫu số 02
+# Mẫu số 02 — Biểu mẫu số 02
 *(Kèm theo 207/2026/NĐ-CP)*
-
 ---
 
 Mẫu số 2:

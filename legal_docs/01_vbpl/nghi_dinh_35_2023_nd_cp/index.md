@@ -40,8 +40,6 @@
 
 ## 3. Bảng Tra Cứu Trọng Tâm (`9` bảng)
 
-- [`bang_pl_i`](./tables/csv/bang_pl_i.csv): Phụ lục I
-- [`bang_pl_iv`](./tables/csv/bang_pl_iv.csv): Phụ lục IV — MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ
 - [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHỤ LỤC VII)
 - [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (PHỤ LỤC VII)
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng 05 (PHỤ LỤC VII)
@@ -49,6 +47,8 @@
 - [`bang_07`](./tables/csv/bang_07.csv): Bảng 07 (PHỤ LỤC VII)
 - [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (PHỤ LỤC VII)
 - [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (PHỤ LỤC VII)
+- [`bang_pl_i`](./tables/csv/bang_pl_i.csv): Phụ lục I
+- [`bang_pl_iv`](./tables/csv/bang_pl_iv.csv): Phụ lục IV — MÃ ĐỊNH DANH PHÒNG THÍ NGHIỆM CHUYÊN NGÀNH XÂY DỰNG THEO TỈNH/THÀNH PHỐ
 
 ## 4. Biểu Mẫu Hành Chính (`9` mẫu)
 

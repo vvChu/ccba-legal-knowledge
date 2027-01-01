@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 13 - Đề xuất về tài chính"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 13"
+title: Mẫu số 13 - Đề xuất về tài chính
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 13
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 13: Đề xuất về tài chính
+# Mẫu số 13 — Đề xuất về tài chính
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 13**

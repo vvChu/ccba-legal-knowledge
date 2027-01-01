@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 17 - Quyết định ban hành Lệnh xây dựng công trình khẩn cấp"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 17"
+title: Mẫu số 17 - Quyết định ban hành Lệnh xây dựng công trình khẩn cấp
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 17
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 17: Quyết định ban hành Lệnh xây dựng công trình khẩn cấp
+# Mẫu số 17 — Quyết định ban hành Lệnh xây dựng công trình khẩn cấp
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 17**

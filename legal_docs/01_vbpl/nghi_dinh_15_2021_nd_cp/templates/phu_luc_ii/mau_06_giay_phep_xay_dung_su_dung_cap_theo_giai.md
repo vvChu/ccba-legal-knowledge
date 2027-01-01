@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 06 - Giấy phép xây dựng (Sử dụng cấp theo giai đoạn của công trình không theo tuyến)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - Giấy phép xây dựng (Sử dụng cấp theo giai đoạn của công trình không
+  theo tuyến)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 06: Giấy phép xây dựng (Sử dụng cấp theo giai đoạn của công trình không theo tuyến)
+# Mẫu số 06 — Giấy phép xây dựng (Sử dụng cấp theo giai đoạn của công trình không theo tuyến)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 06

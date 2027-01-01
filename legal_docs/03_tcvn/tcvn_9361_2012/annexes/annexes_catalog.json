@@ -10,8 +10,8 @@
       "title": "Nhật ký về công tác đầm nện hố móng",
       "normative_status": "tham_khao",
       "rel_path": "annexes/phu_luc_a_nhat_ky_ve_cong_tac_dam_nen_ho_mong.md",
-      "sha256": "527a0b7efbc5ad752efccd0d761c2aefc6a9ff24395c14c641e247267279b73e",
-      "clauses_count": 6,
+      "sha256": "a1dbfb50d74fd1812caa3847928de347c393ea50cececa2834a8443ef5ee74db",
+      "clauses_count": 5,
       "pdf_page_start": 47,
       "pdf_page_end": 47,
       "referenced_by_clauses": []
@@ -34,14 +34,14 @@
       "title": "Nhật ký về công tác của trạm bơm",
       "normative_status": "tham_khao",
       "rel_path": "annexes/phu_luc_c_nhat_ky_ve_cong_tac_cua_tram_bom.md",
-      "sha256": "0e922dcf99ee53bc30b9efea29a7083f9a5c6cf4f3023b39c4adc5cd09343edf",
-      "clauses_count": 3,
+      "sha256": "01668a8b34b1ea9c25fbadf0a91c367af50583f1716a4c222929db1aada7c773",
+      "clauses_count": 2,
       "pdf_page_start": 47,
       "pdf_page_end": 47,
       "referenced_by_clauses": [
         "muc-6-39",
         "phu-luc-c",
-        "phu-luc-c-muc-4",
+        "phu-luc-c-muc-1",
         "phu-luc-s-muc-13"
       ]
     },

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 09 - Giấy phép xây dựng (Sử dụng cho nhà ở riêng lẻ)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 09"
+title: Mẫu số 09 - Giấy phép xây dựng (Sử dụng cho nhà ở riêng lẻ)
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 09
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 09: Giấy phép xây dựng (Sử dụng cho nhà ở riêng lẻ)
+# Mẫu số 09 — Giấy phép xây dựng (Sử dụng cho nhà ở riêng lẻ)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 09

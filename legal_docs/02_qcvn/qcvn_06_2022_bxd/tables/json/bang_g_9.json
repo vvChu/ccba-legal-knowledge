@@ -72,6 +72,8 @@
     }
   ],
   "footnotes": [
-    "1) Nếu không sử dụng các giá trị trong bảng này thì có thể xác định hệ số không gian sàn theo số liệu thực tế lấy từ công trình tương tự. Trong trường hợp này, các số liệu cần phải phản ánh được mật độ sinh hoạt trung bình tại thời điểm cao nhất trong năm. 2) Khi một đối tượng không thuộc không gian sử dụng được nêu ở trên thì có thể lựa chọn giá trị phù hợp từ một đối tượng tương tự. 3) Nếu một khu vực nhà được sử dụng cho nhiều mục đích khác nhau thì cần áp dụng hệ số không gian sàn tính ra số lượng người lớn nhất. Nếu nhà có nhiều khu vực sử dụng khác nhau thì mỗi khu vực cần được tính toán với hệ số không gian tương ứng cho khu vực đó."
+    "1) Nếu không sử dụng các giá trị trong bảng này thì có thể xác định hệ số không gian sàn theo số liệu thực tế lấy từ công trình tương tự. Trong trường hợp này, các số liệu cần phải phản ánh được mật độ sinh hoạt trung bình tại thời điểm cao nhất trong năm.",
+    "2) Khi một đối tượng không thuộc không gian sử dụng được nêu ở trên thì có thể lựa chọn giá trị phù hợp từ một đối tượng tương tự.",
+    "3) Nếu một khu vực nhà được sử dụng cho nhiều mục đích khác nhau thì cần áp dụng hệ số không gian sàn tính ra số lượng người lớn nhất. Nếu nhà có nhiều khu vực sử dụng khác nhau thì mỗi khu vực cần được tính toán với hệ số không gian tương ứng cho khu vực đó."
   ]
 }

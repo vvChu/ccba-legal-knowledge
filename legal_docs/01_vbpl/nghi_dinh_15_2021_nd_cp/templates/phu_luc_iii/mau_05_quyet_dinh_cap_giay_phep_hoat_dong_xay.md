@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 05 - Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+document: 15/2021/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 05: Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+# Mẫu số 05 — Quyết định cấp Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 05

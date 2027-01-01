@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - Giấy chứng nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp"
-document: "20/2026/TT-BKHCN"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Giấy chứng nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp
+document: 20/2026/TT-BKHCN
+appendix: Phụ lục II
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 04: Giấy chứng nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp
+# Mẫu số 04 — Giấy chứng nhận cơ sở đào tạo pháp luật về sở hữu công nghiệp
 *(Kèm theo 20/2026/TT-BKHCN)*
-
 ---
 
 **Mẫu số 04**

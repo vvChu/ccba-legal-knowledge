@@ -2679,7 +2679,7 @@
   {
     "clause_id": "muc-2-2-5-4",
     "anchor": "muc-2-2-5-4",
-    "title": "2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I2x t) lớn nhất.",
+    "title": "2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bảng 3 với dòng điện sự cố và thời gian tồn tại ứng với xung lượng nhiệt (I²x t) lớn nhất.",
     "breadcrumb": "QCVN 12:2014/BXD > 2. QUY ĐỊNH VỀ KỸ THUẬT > 2.2  Hệ thống nối đất và dây dẫn bảo vệ > 2.2.5.4  Dây PE dùng chung cho nhiều mạch điện thì tiết diện nhỏ nhất cho phép phải xác định theo Bả",
     "source_file": "qcvn_12_2014_bxd.md",
     "jurisdiction": "CQXD",
@@ -8239,7 +8239,7 @@
     "line_start": 2,
     "line_end": 204,
     "pdf_page_start": 47,
-    "pdf_page_end": 57,
+    "pdf_page_end": 55,
     "adjacency": {
       "tables": [
         "bang-bang-c-1",
@@ -8270,7 +8270,7 @@
     "line_start": 2,
     "line_end": 48,
     "pdf_page_start": 56,
-    "pdf_page_end": 59,
+    "pdf_page_end": 58,
     "adjacency": {
       "tables": [
         "bang-bang-d-1",
@@ -8299,7 +8299,7 @@
     "line_start": 2,
     "line_end": 98,
     "pdf_page_start": 59,
-    "pdf_page_end": 62,
+    "pdf_page_end": 61,
     "adjacency": {
       "tables": [],
       "templates": [],
@@ -8323,9 +8323,9 @@
     "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
     "jurisdiction": "CQXD",
     "line_start": 2,
-    "line_end": 42,
+    "line_end": 52,
     "pdf_page_start": 62,
-    "pdf_page_end": 62,
+    "pdf_page_end": 63,
     "adjacency": {
       "tables": [],
       "templates": [],
@@ -8334,116 +8334,6 @@
       "figures": [
         "hinh-e_1"
       ],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "20/2014/TT-BXD"
-  },
-  {
-    "clause_id": "phu-luc-e-muc-1",
-    "anchor": "phu-luc-e-muc-1",
-    "title": "1  DÂY PE;",
-    "breadcrumb": "QCVN 12:2014/BXD > PHỤ LỤC E (Quy định) — Hệ thống nối đất và dây dẫn bảo vệ > 1  DÂY PE;",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD",
-    "line_start": 45,
-    "line_end": 46,
-    "pdf_page_start": 63,
-    "pdf_page_end": 63,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "formulas": [],
-      "figures": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "20/2014/TT-BXD"
-  },
-  {
-    "clause_id": "phu-luc-e-muc-2",
-    "anchor": "phu-luc-e-muc-2",
-    "title": "2  DÂY DẪN LIÊN KẾT BẢO VỆ;",
-    "breadcrumb": "QCVN 12:2014/BXD > PHỤ LỤC E (Quy định) — Hệ thống nối đất và dây dẫn bảo vệ > 2  DÂY DẪN LIÊN KẾT BẢO VỆ;",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD",
-    "line_start": 49,
-    "line_end": 50,
-    "pdf_page_start": 63,
-    "pdf_page_end": 63,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "formulas": [],
-      "figures": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "20/2014/TT-BXD"
-  },
-  {
-    "clause_id": "phu-luc-e-muc-3",
-    "anchor": "phu-luc-e-muc-3",
-    "title": "3  DÂY DẪN LIÊN KẾT BẢO VỆ BỔ SUNG;",
-    "breadcrumb": "QCVN 12:2014/BXD > PHỤ LỤC E (Quy định) — Hệ thống nối đất và dây dẫn bảo vệ > 3  DÂY DẪN LIÊN KẾT BẢO VỆ BỔ SUNG;",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD",
-    "line_start": 53,
-    "line_end": 54,
-    "pdf_page_start": 63,
-    "pdf_page_end": 63,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "formulas": [],
-      "figures": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "20/2014/TT-BXD"
-  },
-  {
-    "clause_id": "phu-luc-e-muc-4",
-    "anchor": "phu-luc-e-muc-4",
-    "title": "4  DÂY DẪN XUỐNG ĐẤT CỦA LPS;",
-    "breadcrumb": "QCVN 12:2014/BXD > PHỤ LỤC E (Quy định) — Hệ thống nối đất và dây dẫn bảo vệ > 4  DÂY DẪN XUỐNG ĐẤT CỦA LPS;",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD",
-    "line_start": 57,
-    "line_end": 58,
-    "pdf_page_start": 63,
-    "pdf_page_end": 63,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "formulas": [],
-      "figures": [],
-      "internal_refs": [],
-      "external_refs": []
-    },
-    "cong_bao_number": "20/2014/TT-BXD"
-  },
-  {
-    "clause_id": "phu-luc-e-muc-5",
-    "anchor": "phu-luc-e-muc-5",
-    "title": "5  DÂY DẪN NỐI ĐẤT.",
-    "breadcrumb": "QCVN 12:2014/BXD > PHỤ LỤC E (Quy định) — Hệ thống nối đất và dây dẫn bảo vệ > 5  DÂY DẪN NỐI ĐẤT.",
-    "source_file": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-    "jurisdiction": "CQXD",
-    "line_start": 61,
-    "line_end": 62,
-    "pdf_page_start": 63,
-    "pdf_page_end": 63,
-    "adjacency": {
-      "tables": [],
-      "templates": [],
-      "annexes": [],
-      "formulas": [],
-      "figures": [],
       "internal_refs": [],
       "external_refs": []
     },
@@ -8509,7 +8399,7 @@
     "line_start": 2,
     "line_end": 65,
     "pdf_page_start": 66,
-    "pdf_page_end": 69,
+    "pdf_page_end": 67,
     "adjacency": {
       "tables": [
         "bang-bang-i-1",
@@ -8538,7 +8428,7 @@
     "line_start": 2,
     "line_end": 30,
     "pdf_page_start": 68,
-    "pdf_page_end": 69,
+    "pdf_page_end": 68,
     "adjacency": {
       "tables": [
         "bang-bang-k-1",

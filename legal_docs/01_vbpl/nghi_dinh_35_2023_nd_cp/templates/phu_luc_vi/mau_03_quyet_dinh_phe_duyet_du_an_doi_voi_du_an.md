@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 03 - Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng"
-document: "35/2023/NĐ-CP"
-appendix: "Phụ lục VI"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên
+  cứu khả thi đầu tư xây dựng
+document: 35/2023/NĐ-CP
+appendix: Phụ lục VI
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục VI — Mẫu số 03: Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng
+# Mẫu số 03 — Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng
 *(Kèm theo 35/2023/NĐ-CP)*
-
 ---
 
 **Mẫu số 03. Quyết định phê duyệt dự án đối với dự án yêu cầu lập Báo cáo nghiên cứu khả thi đầu tư xây dựng**

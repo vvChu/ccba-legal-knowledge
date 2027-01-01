@@ -107,7 +107,7 @@
       ],
       "csv_path": "tables/csv/bang_04.csv",
       "json_path": "tables/json/bang_04.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "CHÚ THÍCH: Hệ số $\\gamma_{wm}$ lấy bằng 1,25 khi $f_{wun}$ ≤ 490 MPa và bằng 1,35 khi $f_{wun}$ ≥ 590 MPa."
       ],
@@ -230,8 +230,8 @@
       "headers": [
         "Tiết diện — Loại",
         "Tiết diện — Sơ đồ",
-        "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có bản giằng",
-        "Giá trị λ<sub>ef</sub> của cấu kiện tiết diện rỗng — có thanh giằng"
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có bản giằng",
+        "Giá trị $\\lambda_{ef}$ của cấu kiện tiết diện rỗng — có thanh giằng"
       ],
       "csv_path": "tables/csv/bang_08.csv",
       "json_path": "tables/json/bang_08.json",
@@ -241,7 +241,7 @@
         "CHÚ THÍCH: Cũng cần xếp vào loại 1 các tiết diện sử dụng thay vì chữ C lá chữ I, ống và các định hình khác cho một hoặc hai nhánh; khi đó các trục y-y và 1-1 phải đi qua các trọng tâm tương ứng của tiết diện toàn cấu kiện và từng nhánh riêng còn các giá trị n và $\\lambda_{b1}$ trong công thức (11) phải đảm bảo cho giá trị lớn nhất của $\\lambda_{ef}$ ."
       ],
       "pdf_page_start": 21,
-      "pdf_page_end": 23,
+      "pdf_page_end": 22,
       "referenced_by_clauses": [
         "muc-16-10",
         "muc-16-11",
@@ -279,7 +279,7 @@
         "CHÚ THÍCH 3: Dấu \"≤\" trong các công thức được hiểu là giá trị $\\bar{\\lambda}_{uw}$ trong trường hợp vượt quá giá trị ở vế phải khi tính theo công thức đó cần được lấy bằng giá trị ở vế phải."
       ],
       "pdf_page_start": 24,
-      "pdf_page_end": 27,
+      "pdf_page_end": 25,
       "referenced_by_clauses": [
         "muc-7-3-11",
         "muc-7-3-2",
@@ -308,7 +308,7 @@
         "CHÚ THÍCH: Đối với phần vươn cánh được viền bằng các sườn, giá trị độ mảnh quy ước giới hạn $\\bar{\\lambda}_{ef}$ tính được theo các công thức (36) và (37) cần được nhân với hệ số 1,5, còn theo công thức (38) - nhân với 1,6."
       ],
       "pdf_page_start": 26,
-      "pdf_page_end": 28,
+      "pdf_page_end": 27,
       "referenced_by_clauses": [
         "muc-7-3-10",
         "muc-7-3-8"
@@ -373,7 +373,7 @@
         "CHÚ THÍCH 3: Giá trị $\\bar{\\lambda}_{ub}$ cho phép tăng lên bằng cách nhân với hệ số $\\sqrt{f_{yf}/\\sigma}$, trong đó σ = M/($W_{c}\\gamma_{c}$)."
       ],
       "pdf_page_start": 34,
-      "pdf_page_end": 36,
+      "pdf_page_end": 34,
       "referenced_by_clauses": [
         "muc-8-4-4",
         "muc-8-4-6"
@@ -406,7 +406,7 @@
         "CHÚ THÍCH: Với các giá trị trung gian của δ thì giá trị $c_{cr}$ được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 36,
-      "pdf_page_end": 38,
+      "pdf_page_end": 37,
       "referenced_by_clauses": [
         "muc-8-5-4",
         "muc-8-5-5"
@@ -633,7 +633,7 @@
         "CHÚ THÍCH: Khi tinh $I_{rL}$ thì các giá trị trung gian $h_{1}$/$h_{ef}$ cần được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 42,
-      "pdf_page_end": 43,
+      "pdf_page_end": 42,
       "referenced_by_clauses": [
         "muc-8-5-15"
       ]
@@ -660,7 +660,7 @@
         "Các ký hiệu trong Bảng 21: $M_{max}$ là mô men uốn lớn nhất trong phạm vi chiều dài cấu kiện; $M_{1}$ là mô men uốn lớn nhất trong khoảng 1/3 ở giữa chiều dài cấu kiện, nhưng lấy không nhỏ hơn 0,5$M_{max}$; $M_{2}$ là mô men uốn lớn nhất lấy bằng M ứng với $m_{max}$ ≤ 3 và $\\bar{\\lambda}$ < 4, nhưng lấy không nhỏ hơn 0,5$M_{max}$."
       ],
       "pdf_page_start": 45,
-      "pdf_page_end": 47,
+      "pdf_page_end": 45,
       "referenced_by_clauses": [
         "muc-9-2-3"
       ]
@@ -702,7 +702,7 @@
       "table_number": "23",
       "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "title": "Bảng 23 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén lệch tâm (hoặc nén uốn) $\\lambda _{uw}$",
+      "title": "Bảng 23 - Độ mảnh quy ước giới hạn của bản bụng cấu kiện chịu nén lệch tâm (hoặc nén uốn) $\\bar{\\lambda}_{uw}$",
       "title_source": "caption",
       "rows_count": 6,
       "columns_count": 4,
@@ -716,14 +716,14 @@
       "json_path": "tables/json/bang_23.json",
       "footnotes_count": 5,
       "footnotes": [
-        "Các ký hiệu trong Bảng 23: $\\lambda _{x}$ là độ mảnh quy ước của cấu kiện trong mặt phẳng tác dụng của mô men uốn; Ccr là hệ số, được xác định theo Bảng 18 phụ thuộc vào α; α = ($\\sigma_{1}$- $\\sigma_{2}$)/$\\sigma_{1}$ (với $\\sigma_{1}$ là ứng suất nén lớn nhất ở biên tính toán của bản bụng được lấy với dấu \"dương” và được tính không kể đến các hệ số $\\varphi_{e}$, $c\\varphi_{y}$ và $\\varphi_{exy}$;$\\sigma_{2}$ là ứng suất tương ứng tại biên tính toán đối diện của bản bụng); $\\beta = 0,15 c_{\\sigma} \\frac{\\tau}{\\sigma_1} \\quad (\\text{với } \\tau = \\frac{V}{t_w h_w})$ là ứng suất tiếp trung bình tại tiết diện đang xét; đối với tiết diện hộp $\\tau = \\frac{V}{2t_w h_w}b_{f}$ là chiều rộng cánh của tiết diện chữ T.",
-        "CHÚ THÍCH 1: Đối với tiết diện loại 1 khi 0 < $m_{x}$ < 1 hoặc 10 < $m_{x}$ ≤ 20 thì giá trị $\\lambda _{uw}$ được xác định bằng nội suy tuyến tính giữa các giá trị $\\lambda _{uw}$ tính theo 7.3.2 ($m_{x}$ = 0) hoặc 8.5.1 ($m_{x}$ = 20) và tính theo công thức (124) hoặc (125) tương ứng.",
-        "CHÚ THÍCH 2: Đối với tiết diện loại 2 khi α ≤ 0,5 thì giá trị $\\lambda _{uw}$ được xác định hai lần: theo 7.3.2 và theo các công thức (124), (125); khi 0,5 < α < 1 - bằng nội suy tuyến tính giữa các giá trị $\\lambda _{uw}$ tính được khi α = 0,5 và α = 1.",
-        "CHÚ THÍCH 3: Đối với tiết diện loại 4 khi $\\lambda _{x}$<0,8 hoặc $\\lambda _{x}$> 4 thì trong công thức (128) lấy $\\lambda _{x}$= 0,8 hoặc $\\lambda _{x}$= 4.",
-        "CHÚ THÍCH 4: Đối với tiết diện loại 5 khi 0 < $m_{y}$ < 1 thì giá trị $\\lambda _{uw}$ được xác định bằng nội suy tuyến tính giữa các giá trị $\\lambda _{uw}$ tính theo 7.3.2 ($m_{y}$= 0) và tính theo công thức (129)."
+        "Các ký hiệu trong Bảng 23: $\\bar{\\lambda}_{x}$ là độ mảnh quy ước của cấu kiện trong mặt phẳng tác dụng của mô men uốn; Ccr là hệ số, được xác định theo Bảng 18 phụ thuộc vào α; α = ($\\sigma_{1}$- $\\sigma_{2}$)/$\\sigma_{1}$ (với $\\sigma_{1}$ là ứng suất nén lớn nhất ở biên tính toán của bản bụng được lấy với dấu \"dương” và được tính không kể đến các hệ số $\\varphi_{e}$, $c\\varphi_{y}$ và $\\varphi_{exy}$;$\\sigma_{2}$ là ứng suất tương ứng tại biên tính toán đối diện của bản bụng); $\\beta = 0,15 c_{\\sigma} \\frac{\\tau}{\\sigma_1} \\quad (\\text{với } \\tau = \\frac{V}{t_w h_w})$ là ứng suất tiếp trung bình tại tiết diện đang xét; đối với tiết diện hộp $\\tau = \\frac{V}{2t_w h_w}b_{f}$ là chiều rộng cánh của tiết diện chữ T.",
+        "CHÚ THÍCH 1: Đối với tiết diện loại 1 khi 0 < $m_{x}$ < 1 hoặc 10 < $m_{x}$ ≤ 20 thì giá trị $\\bar{\\lambda}_{uw}$ được xác định bằng nội suy tuyến tính giữa các giá trị $\\bar{\\lambda}_{uw}$ tính theo 7.3.2 ($m_{x}$ = 0) hoặc 8.5.1 ($m_{x}$ = 20) và tính theo công thức (124) hoặc (125) tương ứng.",
+        "CHÚ THÍCH 2: Đối với tiết diện loại 2 khi α ≤ 0,5 thì giá trị $\\bar{\\lambda}_{uw}$ được xác định hai lần: theo 7.3.2 và theo các công thức (124), (125); khi 0,5 < α < 1 - bằng nội suy tuyến tính giữa các giá trị $\\bar{\\lambda}_{uw}$ tính được khi α = 0,5 và α = 1.",
+        "CHÚ THÍCH 3: Đối với tiết diện loại 4 khi $\\bar{\\lambda}_{x}$<0,8 hoặc $\\bar{\\lambda}_{x}$> 4 thì trong công thức (128) lấy $\\bar{\\lambda}_{x}$= 0,8 hoặc $\\bar{\\lambda}_{x}$= 4.",
+        "CHÚ THÍCH 4: Đối với tiết diện loại 5 khi 0 < $m_{y}$ < 1 thì giá trị $\\bar{\\lambda}_{uw}$ được xác định bằng nội suy tuyến tính giữa các giá trị $\\bar{\\lambda}_{uw}$ tính theo 7.3.2 ($m_{y}$= 0) và tính theo công thức (129)."
       ],
       "pdf_page_start": 49,
-      "pdf_page_end": 52,
+      "pdf_page_end": 50,
       "referenced_by_clauses": [
         "muc-9-4-2",
         "muc-9-4-5",
@@ -737,7 +737,7 @@
       "table_number": "24",
       "part_id": null,
       "archetype": "FOOTNOTE_RICH",
-      "title": "Bảng 24 - Độ mảnh quy ước giới hạn của phần vươn cánh $\\lambda _{uf}$ hoặc bản cánh $\\lambda _{uf,1}$ của cấu kiện chịu nén lệch tâm (hoặc nén uốn)",
+      "title": "Bảng 24 - Độ mảnh quy ước giới hạn của phần vươn cánh $\\bar{\\lambda}_{uf}$ hoặc bản cánh $\\bar{\\lambda}_{uf,1}$ của cấu kiện chịu nén lệch tâm (hoặc nén uốn)",
       "title_source": "caption",
       "rows_count": 4,
       "columns_count": 4,
@@ -751,12 +751,12 @@
       "json_path": "tables/json/bang_24.json",
       "footnotes_count": 3,
       "footnotes": [
-        "Các ký hiệu trong Bảng 24: $\\lambda _{ufc}$ là giá trị giới hạn của độ mảnh quy ước của phần vươn cánh hoặc bản cánh của cấu kiện chịu nén đúng tâm, được xác định theo các yêu cầu trong 7.3.8 và 7.3.9.",
-        "CHÚ THÍCH 1: Khi 5 < $m_{x}$ ≤ 20 thì giá trị $\\lambda _{uf}$($\\lambda _{uf,1}$) được xác định bằng nội suy tuyến tính giữa giá trị $\\lambda _{uf}$($\\lambda _{uf,1}$) tính được theo các công thức trong bảng này và giá trị tính được theo 8.5.18 và 8.5.19 (khi m = 20) tương ứng.",
-        "CHÚ THÍCH 2: Khi Độ mảnh của cấu kiện $\\lambda _{x}$($\\lambda _{y}$) < 0,8 hoặc $\\lambda _{x}$($\\lambda _{y}$) >4 thì lấy $\\lambda _{x}$($\\lambda _{y}$) = 0,8 hoặc $\\lambda _{x}$($\\lambda _{y}$)= 4 tương ứng."
+        "Các ký hiệu trong Bảng 24: $\\bar{\\lambda}_{ufc}$ là giá trị giới hạn của độ mảnh quy ước của phần vươn cánh hoặc bản cánh của cấu kiện chịu nén đúng tâm, được xác định theo các yêu cầu trong 7.3.8 và 7.3.9.",
+        "CHÚ THÍCH 1: Khi 5 < $m_{x}$ ≤ 20 thì giá trị $\\bar{\\lambda}_{uf}$($\\bar{\\lambda}_{uf,1}$) được xác định bằng nội suy tuyến tính giữa giá trị $\\bar{\\lambda}_{uf}$($\\bar{\\lambda}_{uf,1}$) tính được theo các công thức trong bảng này và giá trị tính được theo 8.5.18 và 8.5.19 (khi m = 20) tương ứng.",
+        "CHÚ THÍCH 2: Khi Độ mảnh của cấu kiện $\\bar{\\lambda}_{x}$($\\bar{\\lambda}_{y}$) < 0,8 hoặc $\\bar{\\lambda}_{x}$($\\bar{\\lambda}_{y}$) >4 thì lấy $\\bar{\\lambda}_{x}$($\\bar{\\lambda}_{y}$) = 0,8 hoặc $\\bar{\\lambda}_{x}$($\\bar{\\lambda}_{y}$)= 4 tương ứng."
       ],
       "pdf_page_start": 51,
-      "pdf_page_end": 53,
+      "pdf_page_end": 52,
       "referenced_by_clauses": [
         "muc-9-4-7",
         "muc-9-4-8",
@@ -781,7 +781,7 @@
       ],
       "csv_path": "tables/csv/bang_25.csv",
       "json_path": "tables/json/bang_25.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "Các ký hiệu trong Bảng 25 (xem Hình 15): L là chiều dài hình học của thanh (khoảng cách giữa tâm các nút gần nhau) trong mặt phẳng giàn; $L_{1}$ là khoảng cách giữa các nút có liên kết chặn chuyển vị ngoài mặt phẳng giàn (bởi các thanh cánh gián, các thanh giằng đặc biệt, các tấm mái cứng được hàn hoặc bắt bu lông chặt với cánh giàn và tương tự)."
       ],
@@ -810,7 +810,7 @@
       ],
       "csv_path": "tables/csv/bang_26.csv",
       "json_path": "tables/json/bang_26.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "Các ký hiệu trong Bảng 26 (xem Hình 15e): L là khoảng cách từ tâm nút giàn (giằng) đến điểm giao các thanh; $L_{1}$ là tổng chiều dài hình học của thanh."
       ],
@@ -841,7 +841,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 54,
-      "pdf_page_end": 57,
+      "pdf_page_end": 55,
       "referenced_by_clauses": [
         "muc-10-2-1"
       ]
@@ -1249,7 +1249,7 @@
         "<sup>1)</sup> Với điều kiện t ≥ 0,6T, trong đó t là chiều dày cấu kiện được hàn mỏng nhất."
       ],
       "pdf_page_start": 72,
-      "pdf_page_end": 73,
+      "pdf_page_end": 72,
       "referenced_by_clauses": [
         "muc-14-1-7"
       ]
@@ -1303,7 +1303,7 @@
       ],
       "csv_path": "tables/csv/bang_43.csv",
       "json_path": "tables/json/bang_43.json",
-      "footnotes_count": 6,
+      "footnotes_count": 5,
       "footnotes": [
         "Các ký hiệu trong Bảng 43: d là đường kính lỗ bu lông; t là chiều dày cấu kiện bên ngoài mỏng nhất; u là khoảng cách đo ngang phương lực tác dụng giữa các hàng lỗ bu lông.",
         "CHÚ THÍCH 1: Đường kính lỗ bu lông lấy bằng d = $d_{b}$ đối với bu lông cấp chính xác A; bằng d = $d_{b}$+ 1 mm đối với bu lông cấp chính xác B trong kết cấu cột đường dây tải điện trên không, cột thiết bị phân phối điện ngoài trời; bằng $d_{b}$ + (1; 2 hoặc 3 mm) trong các trường hợp khác, trong đó $d_{b}$ là đường kính bu lông.",
@@ -1337,14 +1337,14 @@
       ],
       "csv_path": "tables/csv/bang_44.csv",
       "json_path": "tables/json/bang_44.json",
-      "footnotes_count": 4,
+      "footnotes_count": 3,
       "footnotes": [
         "Các ký hiệu trong Bảng 44: a là khoảng cách dọc theo lực tác dụng tính từ mép cấu kiện đến tâm lỗ bu lông gần nhất; d là đường kính lỗ bu lông; s là khoảng cách giữa tâm các lồ bu lông dọc theo lực tác dụng.",
         "CHÚ THÍCH 1: Các hệ số quy định tại điểm 1 và 2 cần được lấy đồng thời.",
         "CHÚ THÍCH 2: Với giá trị của các khoảng cách a và s nằm trong khoảng trung gian giữa các giá trị nêu tại điểm 2 và trong Bàng 43, hệ số $\\gamma_{b}$ được xác định bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 78,
-      "pdf_page_end": 80,
+      "pdf_page_end": 78,
       "referenced_by_clauses": [
         "muc-14-2-9",
         "muc-16-19"
@@ -1396,7 +1396,7 @@
       ],
       "csv_path": "tables/csv/bang_46.csv",
       "json_path": "tables/json/bang_46.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "Các ký hiệu trong Bảng 46: T = VS/I là lực trượt của cánh trên một đơn vị chiều dài do lực cắt V gây ra, trong đó S là mô men tĩnh của tiết diện nguyên của cánh dầm đối với trục trung tâm; n là số đường hàn góc: khi hàn hai bên n = 2, khi hàn một bên n = 1; $V_{vb}$, $n_{f}$ là các đại lượng, được xác định theo 14.3.3 và 14.3.4; p = $\\gamma_{t}\\gamma_{f1}F_{n}$/$L_{ef}$ là áp lực do tải trọng tập trung tiêu chuẩn $F_{n}$ trên một đơn vị chiều dài, được xác định có kể đến các yêu cầu trong 8.2.2 và 8.3.3 (đối với tải trọng tập trung cố định $\\gamma_{f1}$=1), với $\\gamma_{f}$ và $\\gamma_{f1}$ là các hệ số độ tin cậy về tải trọng, lấy theo TCVN 2737:2023; s là bước bu lông của bản cánh; α là hệ số, lấy bằng: 0,4 - khi tải trọng đặt ở cánh trên mà bản bụng tì sát cánh trên; 1,0 - khi bản bụng không tì sát cánh trên hoặc khi tải trọng đặt ở cánh dưới. Khi không có các sườn cứng ngang để truyền các tải trọng tập trung cố định đặt lên cánh trên, cũng như khi tải trọng tập trung cố định đặt lên cánh dưới không phụ thuộc vào sự có mặt của sườn cứng tại các vị trí đặt tải trọng, thì liên kết cánh với bụng cần được tính toán như đối với tải trọng di động. Đường hàn thấu suốt chiều dày bản bụng được coi là có độ bền tương đương với độ bền của bản bụng."
       ],
@@ -1535,9 +1535,10 @@
       ],
       "csv_path": "tables/csv/bang_a_1.csv",
       "json_path": "tables/json/bang_a_1.json",
-      "footnotes_count": 1,
+      "footnotes_count": 2,
       "footnotes": [
-        "1) Kết cấu hoặc các cấu kiện nó được coi là có liên kết hàn, nếu chúng nằm tại các vị trí chịu tác dụng của ứng suất kéo tính toán đáng kể ( σ > 0, 3$f_{yd}$ ; σ > 0, 3$f_{wf}$ hoặc σ > 0,3$f_{ws}$ ) hoặc tại các vị trí mà ở đó có thể xảy ra phá hoại liên kết hàn, ví dụ do ứng suất dư đáng kể dẫn đến kết cấu tổng thể không đáp ứng yêu cầu sử dụng. 2) Các kết cấu được xếp vào loại chịu tác dụng của tải trọng động, nếu tỉ số giữa giá trị tuyệt đối của ứng suất pháp gây ra tải trọng động và tổng ứng suất kéo do tất cả các tải trọng trong cùng một tiết diện α > 0, 2 (xem công thức (169))."
+        "1) Kết cấu hoặc các cấu kiện nó được coi là có liên kết hàn, nếu chúng nằm tại các vị trí chịu tác dụng của ứng suất kéo tính toán đáng kể ( σ > 0, 3$f_{yd}$ ; σ > 0, 3$f_{wf}$ hoặc σ > 0,3$f_{ws}$ ) hoặc tại các vị trí mà ở đó có thể xảy ra phá hoại liên kết hàn, ví dụ do ứng suất dư đáng kể dẫn đến kết cấu tổng thể không đáp ứng yêu cầu sử dụng.",
+        "2) Các kết cấu được xếp vào loại chịu tác dụng của tải trọng động, nếu tỉ số giữa giá trị tuyệt đối của ứng suất pháp gây ra tải trọng động và tổng ứng suất kéo do tất cả các tải trọng trong cùng một tiết diện α > 0, 2 (xem công thức (169))."
       ],
       "pdf_page_start": 103,
       "pdf_page_end": 104,
@@ -2160,7 +2161,7 @@
         "CHÚ THÍCH: Giá trị hệ số $\\varphi_{e}$ lấy không lớn hơn giá trị φ."
       ],
       "pdf_page_start": 111,
-      "pdf_page_end": 115,
+      "pdf_page_end": 112,
       "referenced_by_clauses": [
         "muc-d-3"
       ]
@@ -2256,7 +2257,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 113,
-      "pdf_page_end": 115,
+      "pdf_page_end": 114,
       "referenced_by_clauses": [
         "muc-9-2-10",
         "muc-9-2-2",
@@ -2353,12 +2354,12 @@
       ],
       "csv_path": "tables/csv/bang_d_6.csv",
       "json_path": "tables/json/bang_d_6.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "Các ký hiệu trong Bảng D.6: $I_{1}$ và $I_{2}$ là các mô men quán tính của bản cánh lớn và bản cánh nhỏ đối với trục đối xứng của tiết diện y-y; η = $bt_{w}$/($ht_{f}$); $\\eta_{1}$ = $b_{tf}$/($ht_{w}$), trong đó $t_{w}$ là chiều dày bản bụng; $t_{f}$ là chiều dày bản cánh."
       ],
       "pdf_page_start": 118,
-      "pdf_page_end": 119,
+      "pdf_page_end": 118,
       "referenced_by_clauses": [
         "muc-d-6-1",
         "muc-d-6-2",
@@ -2454,7 +2455,7 @@
       "headers": [
         "Số điểm liên kết cánh chịu nén trong nhịp",
         "Loại tải trọng trong nhịp",
-        "Biểu đồ M<sub>x</sub> trên đoạn L<sub>ef</sub> — Biểu đồ M<sub>x</sub> trên đoạn L<sub>ef</sub> [Sơ đồ: figures/images/tbl_f_1_a174743965.png]",
+        "Biểu đồ M<sub>x</sub> trên đoạn L<sub>ef</sub> [Sơ đồ: figures/images/tbl_f_1_a174743965.png]",
         "C<sub>1</sub>",
         "C<sub>2</sub>",
         "Cánh được chất tải",
@@ -2498,7 +2499,7 @@
         "CHÚ THÍCH: Hệ số α lấy theo các công thức (F.4) và (F.5) với các giá trị k như đối với các sơ đồ có các liên kết cánh chịu nén trong nhịp: k = 1,54 và k = 8 ứng với $h_{m}$ tương ứng."
       ],
       "pdf_page_start": 123,
-      "pdf_page_end": 125,
+      "pdf_page_end": 123,
       "referenced_by_clauses": [
         "muc-f-3"
       ]
@@ -2804,7 +2805,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 129,
-      "pdf_page_end": 131,
+      "pdf_page_end": 129,
       "referenced_by_clauses": [
         "muc-10-3-3",
         "muc-g-3"
@@ -2883,12 +2884,12 @@
       ],
       "csv_path": "tables/csv/bang_g_9.csv",
       "json_path": "tables/json/bang_g_9.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "Các ký hiệu trong Bảng G.9: $m = \\frac{L_2}{L}; \\ n_2 = \\frac{I_2 L^2}{I L_2^2}; \\ \\alpha_2 = \\frac{N_2}{N};$ N là lực tác dụng vào thanh đang xét; $N_{2}$ là lực tác dụng vào thanh giao với thanh đang xét."
       ],
       "pdf_page_start": 131,
-      "pdf_page_end": 132,
+      "pdf_page_end": 131,
       "referenced_by_clauses": [
         "muc-g-5"
       ]
@@ -3059,7 +3060,7 @@
         "<sup>1)</sup> Trong ngoặc đơn là giá trị chiều sâu ngàm tối thiểu đối với bu lông có đường kính nhỏ hơn 16 mm. <sup>2)</sup> Trong ngoặc đơn là giá trị hệ số k cho tải trọng tĩnh."
       ],
       "pdf_page_start": 162,
-      "pdf_page_end": 165,
+      "pdf_page_end": 163,
       "referenced_by_clauses": [
         "muc-l-2-1",
         "muc-l-4-3",

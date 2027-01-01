@@ -37,7 +37,7 @@
       "sha256": "0965ca0197b2b3d2cdb7928e4e0cc2ce9f08ec132174d1d0047e5791d387cc66",
       "clauses_count": 1,
       "pdf_page_start": 47,
-      "pdf_page_end": 56,
+      "pdf_page_end": 55,
       "referenced_by_clauses": [
         "muc-2-1-14-6",
         "phu-luc-c"
@@ -52,7 +52,7 @@
       "sha256": "1c15be52860abea76a42ce1080c85baa733e17a88423ff378788feb2a73c2104",
       "clauses_count": 1,
       "pdf_page_start": 56,
-      "pdf_page_end": 59,
+      "pdf_page_end": 58,
       "referenced_by_clauses": [
         "muc-2-1-14-6",
         "muc-2-8-5",
@@ -68,7 +68,7 @@
       "sha256": "bcc9d4453447b247696b20919f802778aacdc6cabe787036fde7464d8636e24c",
       "clauses_count": 1,
       "pdf_page_start": 59,
-      "pdf_page_end": 62,
+      "pdf_page_end": 61,
       "referenced_by_clauses": []
     },
     {
@@ -77,8 +77,8 @@
       "title": "Hệ thống nối đất và dây dẫn bảo vệ",
       "normative_status": "quy_dinh",
       "rel_path": "annexes/phu_luc_e_he_thong_noi_dat_va_day_dan_bao_ve.md",
-      "sha256": "d2b7e646b1e2147429525126ae60dcaa0c8d0aafc7e5a8d9ecff01e6c8c3dfa6",
-      "clauses_count": 6,
+      "sha256": "0ecea53c2ecc16f8177d0e90c801bbf1773a43fce0638944dbed27ee80e4658c",
+      "clauses_count": 1,
       "pdf_page_start": 62,
       "pdf_page_end": 63,
       "referenced_by_clauses": []
@@ -116,7 +116,7 @@
       "sha256": "decb5947707a56b3fffa2d91fb225cf63f152e39b14e7782b819416f4cda9f8d",
       "clauses_count": 1,
       "pdf_page_start": 66,
-      "pdf_page_end": 68,
+      "pdf_page_end": 67,
       "referenced_by_clauses": [
         "muc-2-7-1-1",
         "phu-luc-i"
@@ -131,7 +131,7 @@
       "sha256": "c6c4e35a5f0065fad4f38dd60a3403a292b8933e876777c108ae9c6d71850102",
       "clauses_count": 1,
       "pdf_page_start": 68,
-      "pdf_page_end": 69,
+      "pdf_page_end": 68,
       "referenced_by_clauses": []
     },
     {

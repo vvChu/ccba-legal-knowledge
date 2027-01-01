@@ -1,13 +1,12 @@
 ---
-title: "BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG"
-document: "41/2026/TT-BXD"
-appendix: "Phụ lục IV"
+title: BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG
+document: 41/2026/TT-BXD
+appendix: Phụ lục IV
 type: form_template
 ---
 
 # Phụ lục IV — BÁO CÁO TÌNH HÌNH KIỂM TRA CHẤT LƯỢNG SẢN PHẨM, HÀNG HÓA VẬT LIỆU XÂY DỰNG
 *(Kèm theo 41/2026/TT-BXD)*
-
 ---
 
 **PHỤ LỤC IV**

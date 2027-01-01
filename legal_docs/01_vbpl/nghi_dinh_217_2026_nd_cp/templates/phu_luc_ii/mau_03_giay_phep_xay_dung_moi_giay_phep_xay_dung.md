@@ -1,14 +1,15 @@
 ---
-title: "Mẫu số 03 - Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, t"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 03"
+title: 'Mẫu số 03 - Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử
+  dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng
+  đài, t'
+document: 217/2026/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 03: Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, t
+# Mẫu số 03 — Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, t
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 03**

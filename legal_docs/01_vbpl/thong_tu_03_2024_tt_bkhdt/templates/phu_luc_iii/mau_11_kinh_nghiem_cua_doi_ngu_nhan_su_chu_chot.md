@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 11 - KINH NGHIỆM CỦA ĐỘI NGŨ NHÂN SỰ CHỦ CHỐT,"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 11"
+title: Mẫu số 11 - KINH NGHIỆM CỦA ĐỘI NGŨ NHÂN SỰ CHỦ CHỐT,
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 11
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 11: KINH NGHIỆM CỦA ĐỘI NGŨ NHÂN SỰ CHỦ CHỐT,
+# Mẫu số 11 — KINH NGHIỆM CỦA ĐỘI NGŨ NHÂN SỰ CHỦ CHỐT,
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 Mẫu số 11

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 16 - BẢO LÃNH THỰC HIỆN HỢP ĐỒNG"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 16"
+title: Mẫu số 16 - BẢO LÃNH THỰC HIỆN HỢP ĐỒNG
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 16
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 16: BẢO LÃNH THỰC HIỆN HỢP ĐỒNG
+# Mẫu số 16 — BẢO LÃNH THỰC HIỆN HỢP ĐỒNG
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 Mẫu số 16

@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - A1, A2; Mặt đất
+
 - T; Số tầng nhà

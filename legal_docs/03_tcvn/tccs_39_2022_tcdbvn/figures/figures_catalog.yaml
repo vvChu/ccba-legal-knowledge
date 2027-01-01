@@ -15,7 +15,7 @@ figures:
   has_image: true
   role: standalone_figure
   pdf_page_start: 5
-  pdf_page_end: 5
+  pdf_page_end: 6
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -37,7 +37,7 @@ figures:
   has_image: true
   role: standalone_figure
   pdf_page_start: 17
-  pdf_page_end: 17
+  pdf_page_end: 18
 - figure_id: FIG_4
   slug: '4'
   tag: '4'
@@ -136,7 +136,7 @@ figures:
   has_image: true
   role: standalone_figure
   pdf_page_start: 30
-  pdf_page_end: 30
+  pdf_page_end: 31
 - figure_id: FIG_13
   slug: '13'
   tag: '13'
@@ -147,4 +147,4 @@ figures:
   has_image: true
   role: standalone_figure
   pdf_page_start: 32
-  pdf_page_end: 32
+  pdf_page_end: 33

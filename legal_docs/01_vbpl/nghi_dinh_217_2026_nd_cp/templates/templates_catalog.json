@@ -5,35 +5,12 @@
   "total_templates": 22,
   "templates": [
     {
-      "template_id": "phu_luc_i_quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban",
-      "code": "Phụ lục I",
-      "title": "Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ ÁN ĐƯỢC PHÊ DUYỆT",
-      "appendix_id": "phu_luc_i",
-      "rel_path": "templates/phu_luc_i/quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban.md",
-      "sha256": "fee044060b18b1cd580da4dd0491535cad4122f3d6aa5981a5bcf37f831f7af6",
-      "pdf_page_start": 70,
-      "pdf_page_end": 76,
-      "referenced_by_clauses": [
-        "dieu-31-khoan-4",
-        "dieu-35-khoan-2",
-        "dieu-36-khoan-8",
-        "dieu-38-khoan-6",
-        "dieu-39-khoan-1",
-        "dieu-39-khoan-4",
-        "dieu-41-khoan-4",
-        "dieu-41-khoan-5",
-        "dieu-42-khoan-2",
-        "dieu-42-khoan-4",
-        "dieu-69-khoan-2"
-      ]
-    },
-    {
       "template_id": "phu_luc_i_mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha",
       "code": "Mẫu số 01",
       "title": "Tờ trình thẩm định Báo cáo nghiên cứu khả thi",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md",
-      "sha256": "420eb5250a009b6c94b685344b156243c041fdcea5ace73f4dfe7b6b121de46c",
+      "sha256": "7b822e38783444bb7d56de584463f992136791d673483420b3bcc1b3f5c6417d",
       "pdf_page_start": 76,
       "pdf_page_end": 79,
       "referenced_by_clauses": [
@@ -61,7 +38,7 @@
       "title": "Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên cứu khả thi",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_02_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md",
-      "sha256": "cb0fd019d95a5a0134b86da38736eb2894ebb5d1b0991cc73a58eec5d3cb87da",
+      "sha256": "6cdf6bdc3f3d568ce1f19e667b2c317fa7fef01198758c90fa94878c07285acd",
       "pdf_page_start": 79,
       "pdf_page_end": 82,
       "referenced_by_clauses": [
@@ -88,7 +65,7 @@
       "title": "Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_03_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md",
-      "sha256": "3d6bc78af79849ff12660ccb8788cfb2c2ff8d0232d82f7069234653851a70d7",
+      "sha256": "e988a96da9a2b8e5cd6ec99c0ac4f45b88d99d4f66f3a949002abc7fe406eae7",
       "pdf_page_start": 82,
       "pdf_page_end": 86,
       "referenced_by_clauses": [
@@ -112,7 +89,7 @@
       "title": "Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_04_van_ban_de_nghi_tham_dinh_bao_cao_kinh_te.md",
-      "sha256": "57c6ff5bfd4df8405eb836511791e4afc71f337a21b3087ee4c3d209caf13180",
+      "sha256": "1f74ae1b2a23ced569365cbe9682792d8a9e25a824b843edbf8b01dd0d7938fc",
       "pdf_page_start": 86,
       "pdf_page_end": 88,
       "referenced_by_clauses": [
@@ -135,7 +112,7 @@
       "title": "Văn bản đề nghị thẩm định Báo cáo nghiên cứu khả thi",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_05_van_ban_de_nghi_tham_dinh_bao_cao_nghien.md",
-      "sha256": "443e0d628aab9cd81cc78e5a03da1afd5946f693f614e66aca2ac1338b462b9c",
+      "sha256": "167a6766435c049d798b7863b718567b5e7997d146f2d73e4efc5d25a067a93a",
       "pdf_page_start": 88,
       "pdf_page_end": 91,
       "referenced_by_clauses": [
@@ -158,7 +135,7 @@
       "title": "Thông báo kết quả thẩm định Báo cáo kinh tế - kỹ thuật của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_06_thong_bao_ket_qua_tham_dinh_bao_cao_kinh.md",
-      "sha256": "0d19199de613c291e4bf2ee85811f7458bbeb554e03bdd5e110c53675475826f",
+      "sha256": "bc3ebbc296bf4b8930bf18b6d20a2b6eaf4d6279eda313cba7e02902b9f3edde",
       "pdf_page_start": 91,
       "pdf_page_end": 94,
       "referenced_by_clauses": [
@@ -182,7 +159,7 @@
       "title": "Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định (tham khảo)",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_07_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md",
-      "sha256": "cab89241e04d097a5bb6785125340fec26db10ba551d4e79648d18b280ef8b9f",
+      "sha256": "9a8739e9feba57f2215e4d6ff1a4a3d64af9247baea5671c49ad0866fc731466",
       "pdf_page_start": 95,
       "pdf_page_end": 102,
       "referenced_by_clauses": [
@@ -205,7 +182,7 @@
       "title": "Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định đầu tư giao thẩm định đồng thời là cơ quan chuyên môn về xây dựn",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_08_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md",
-      "sha256": "aea5f45bc1fef0d75d52013c39dbacce6edc3ec343b30cee54c2d71f4c8e3e3d",
+      "sha256": "831428293082f0c67a9607d7cc73c48fcbad298360f3414755f2fca4fd8a6472",
       "pdf_page_start": 102,
       "pdf_page_end": 107,
       "referenced_by_clauses": [
@@ -228,7 +205,7 @@
       "title": "Báo cáo kết quả thẩm tra thiết kế xây dựng triển khai sau khi dự án được phê duyệt",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_11_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md",
-      "sha256": "037b095203bd3199c10a1813150d2fc4817a31d7593b0775ccfe443dc0f3b55b",
+      "sha256": "f48d4bb5a50507f46e9ee092e934260c4a9e73cf0c67a75d6d08b710c4c1f3f4",
       "pdf_page_start": 107,
       "pdf_page_end": 111,
       "referenced_by_clauses": [
@@ -251,7 +228,7 @@
       "title": "Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi dự án được phê duyệt",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_12_thong_bao_ket_qua_tham_dinh_thiet_ke_xay.md",
-      "sha256": "bd4c6020a907a06dc12fe831bb7ef34aef48da03ba2bdbb0411af67b8c266d46",
+      "sha256": "df837bb217a71d6bbfb486adde56933d55e4ff0a80961893de69472ca79ff8f4",
       "pdf_page_start": 111,
       "pdf_page_end": 113,
       "referenced_by_clauses": [
@@ -274,7 +251,7 @@
       "title": "Quyết định phê duyệt thiết kế xây dựng triển khai sau khi dự án được phê duyệt",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_13_quyet_dinh_phe_duyet_thiet_ke_xay_dung.md",
-      "sha256": "30a7afb9ae9cbd910dfb095d25d3e24b62df439d6e7816a14bd93dcf8a65b079",
+      "sha256": "0ac83048a061d46d73c29d07f54397e08946bb6eae6e356ab7c9194e50a929a7",
       "pdf_page_start": 114,
       "pdf_page_end": 115,
       "referenced_by_clauses": [
@@ -297,7 +274,7 @@
       "title": "Mẫu dấu thẩm định, thẩm tra, phê duyệt thiết kế xây dựng",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_14_mau_dau_tham_dinh_tham_tra_phe_duyet_thiet.md",
-      "sha256": "9fc1dcce4301f665fdee73c1bd68b3224b1ebe48f1001cd0a93171c05c4dfcc8",
+      "sha256": "eb9ec9f046f251d22314f295116b9bfbe754c7435e58a3d0af52edd28500a5b6",
       "pdf_page_start": 115,
       "pdf_page_end": 116,
       "referenced_by_clauses": [
@@ -320,7 +297,7 @@
       "title": "Phiếu thông báo bổ sung, hoàn thiện hồ sơ",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_15_phieu_thong_bao_bo_sung_hoan_thien_ho_so.md",
-      "sha256": "a52108b9de16708b734ed8477b817325b91821364ac40a410fc1b9f97e493fcf",
+      "sha256": "f39cf1bb1bc7b1ab0800504b2bbcb2229505afefe4097a915a03c3847140fefa",
       "pdf_page_start": 116,
       "pdf_page_end": 117,
       "referenced_by_clauses": [
@@ -343,7 +320,7 @@
       "title": "Phiếu thông báo tạm dừng thẩm định",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_16_phieu_thong_bao_tam_dung_tham_dinh.md",
-      "sha256": "18a030cb45db0f80e476cb98a2642d369bf6edd5dc5709c87b4b330c882952b4",
+      "sha256": "789f4187901f19c626246554344ec9fc0f533f5cbba9c428749397f5beb2dcfa",
       "pdf_page_start": 117,
       "pdf_page_end": 118,
       "referenced_by_clauses": [
@@ -366,9 +343,32 @@
       "title": "Quyết định ban hành Lệnh xây dựng công trình khẩn cấp",
       "appendix_id": "phu_luc_i",
       "rel_path": "templates/phu_luc_i/mau_17_quyet_dinh_ban_hanh_lenh_xay_dung_cong.md",
-      "sha256": "c182f641b0d38a2f2278a28d522a6e123a3be6f99d08b17318b8c3a2eb74a63b",
+      "sha256": "bb895cb4e5ee464fadcdb17b1dbc5092a3282650bdc1003424d20b9974901138",
       "pdf_page_start": 119,
       "pdf_page_end": 120,
+      "referenced_by_clauses": [
+        "dieu-31-khoan-4",
+        "dieu-35-khoan-2",
+        "dieu-36-khoan-8",
+        "dieu-38-khoan-6",
+        "dieu-39-khoan-1",
+        "dieu-39-khoan-4",
+        "dieu-41-khoan-4",
+        "dieu-41-khoan-5",
+        "dieu-42-khoan-2",
+        "dieu-42-khoan-4",
+        "dieu-69-khoan-2"
+      ]
+    },
+    {
+      "template_id": "phu_luc_i_quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban",
+      "code": "Phụ lục I",
+      "title": "Phụ lục I - Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN CỨU KHẢ THI, THIẾT KẾ XÂY DỰNG TRIỂN KHAI SAU KHI DỰ",
+      "appendix_id": "phu_luc_i",
+      "rel_path": "templates/phu_luc_i/quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban.md",
+      "sha256": "5a43d28d289680d07e57daa57d1bf1722767f9000c6601cac0ada6025ddfd0d2",
+      "pdf_page_start": 70,
+      "pdf_page_end": 76,
       "referenced_by_clauses": [
         "dieu-31-khoan-4",
         "dieu-35-khoan-2",
@@ -389,7 +389,7 @@
       "title": "Đơn đề nghị cấp giấy phép xây dựng mới (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, tranh hoành tráng/Nhà ở",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_01_don_de_nghi_cap_giay_phep_xay_dung_moi_su.md",
-      "sha256": "a17847b201cda855afbb614a836a83dbad28d1054af58021add071f81615141a",
+      "sha256": "965fc35bb1b721421d385762a654b4cdeef9358dc3462fb0076574b0e5b8a921",
       "pdf_page_start": 120,
       "pdf_page_end": 120,
       "referenced_by_clauses": [
@@ -413,7 +413,7 @@
       "title": "Đơn đề nghị điều chỉnh/gia hạn/cấp lại giấy phép xây dựng (Sử dụng cho: Công trình/Công trình nhà ở riêng lẻ)",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_02_don_de_nghi_dieu_chinh_gia_han_cap_lai.md",
-      "sha256": "ad9989d7e2493155973516771f233ab6d6648c207b965856ec16580fe65ba0e2",
+      "sha256": "487540a06ea48b0c27112f3ffea3d9233f477e582db1addcabebbaf9af4808a2",
       "pdf_page_start": 120,
       "pdf_page_end": 120,
       "referenced_by_clauses": [
@@ -437,9 +437,9 @@
       "title": "Giấy phép xây dựng mới/giấy phép xây dựng điều chỉnh/gia hạn (Sử dụng cho công trình: Không theo tuyến/Theo tuyến trong đô thị/Tín ngưỡng, tôn giáo/Tượng đài, t",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_03_giay_phep_xay_dung_moi_giay_phep_xay_dung.md",
-      "sha256": "25d9890b506aa70beb8205709b1b198937f7bc8b7acfe116805e2c25bfc6262a",
+      "sha256": "1d0bc767696ee0463294a2d2952ffa36f14c04681cb416988158514fe249cde9",
       "pdf_page_start": 120,
-      "pdf_page_end": 134,
+      "pdf_page_end": 133,
       "referenced_by_clauses": [
         "dieu-31-khoan-4",
         "dieu-38-khoan-6",
@@ -462,8 +462,8 @@
       "title": "Giấy phép sửa chữa, cải tạo, di dời công trình",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_04_giay_phep_sua_chua_cai_tao_di_doi_cong_trinh.md",
-      "sha256": "169e587921f144fc34f020ff58abb3f03f5fd03315dbc8a2b943107dbc99ee28",
-      "pdf_page_start": 134,
+      "sha256": "39f3793e498e31756e3e0462499e2abf645941f49a2d659c9799a9b89fc3a1e0",
+      "pdf_page_start": 133,
       "pdf_page_end": 136,
       "referenced_by_clauses": [
         "dieu-31-khoan-4",
@@ -486,7 +486,7 @@
       "title": "Giấy phép xây dựng có thời hạn (Sử dụng cho công trình, công trình nhà ở riêng lẻ)",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_05_giay_phep_xay_dung_co_thoi_han_su_dung_cho.md",
-      "sha256": "cadee42d8706408ae66f8f9d5c55e03b48eb3b4fadddcaef1d8d5da1c573b14c",
+      "sha256": "d7a6fb59a9b5efe10890ad4752120b4ff7c28dacaab471413130a37f511fc2cf",
       "pdf_page_start": 136,
       "pdf_page_end": 137,
       "referenced_by_clauses": [
@@ -509,7 +509,7 @@
       "title": "Mẫu dấu của cơ quan thực hiện cấp giấy phép xây dựng",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_06_mau_dau_cua_co_quan_thuc_hien_cap_giay.md",
-      "sha256": "ce2a59c07e2a51d998b1ec709aa09a8cba8e0b5cf8dd14a094f25bd797444002",
+      "sha256": "cf3205e5d40b65f8f35dd95d6102249ee815e5029cff9c708eb6fcc28a0940c9",
       "pdf_page_start": 137,
       "pdf_page_end": 137,
       "referenced_by_clauses": [

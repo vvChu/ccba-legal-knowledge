@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 02 - Thông báo kết quả thẩm định báo cáo nghiên cứu khả thi đầu tư xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Thông báo kết quả thẩm định báo cáo nghiên cứu khả thi đầu tư xây
+  dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 02: Thông báo kết quả thẩm định báo cáo nghiên cứu khả thi đầu tư xây dựng
+# Mẫu số 02 — Thông báo kết quả thẩm định báo cáo nghiên cứu khả thi đầu tư xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 02

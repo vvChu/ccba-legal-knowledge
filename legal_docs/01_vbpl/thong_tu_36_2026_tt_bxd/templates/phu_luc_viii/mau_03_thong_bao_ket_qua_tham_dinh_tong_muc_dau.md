@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 03 - Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 03"
+title: Mẫu số 03 - Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan
+  được người quyết định đầu tư giao chủ trì thẩm định
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 03
 type: form_template
 ---
 
-# Phụ lục VIII — Mẫu số 03: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định
+# Mẫu số 03 — Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 03: Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định**

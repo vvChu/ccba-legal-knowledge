@@ -19,7 +19,7 @@ figures:
   - rId4
   role: standalone_figure
   pdf_page_start: 6
-  pdf_page_end: 6
+  pdf_page_end: 7
 - figure_id: FIG_2
   slug: '2'
   tag: '2'
@@ -49,7 +49,7 @@ figures:
   - rId6
   role: standalone_figure
   pdf_page_start: 7
-  pdf_page_end: 7
+  pdf_page_end: 8
 - figure_id: FIG_B_1
   slug: b_1
   tag: B.1

@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng"
-document: "36/2026/TT-BXD"
-appendix: "Phụ lục VIII"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng
+document: 36/2026/TT-BXD
+appendix: Phụ lục VIII
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục VIII — Mẫu số 01: Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng
+# Mẫu số 01 — Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng
 *(Kèm theo 36/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 01: Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng**

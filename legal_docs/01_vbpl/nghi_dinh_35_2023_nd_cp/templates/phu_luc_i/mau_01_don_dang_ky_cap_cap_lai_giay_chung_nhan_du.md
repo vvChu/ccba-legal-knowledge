@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 01 - Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng"
-document: "35/2023/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động
+  thí nghiệm chuyên ngành xây dựng
+document: 35/2023/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 01: Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng
+# Mẫu số 01 — Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng
 *(Kèm theo 35/2023/NĐ-CP)*
-
 ---
 
 **Mẫu số 01. Đơn đăng ký cấp/cấp lại Giấy chứng nhận đủ điều kiện hoạt động thí nghiệm chuyên ngành xây dựng**

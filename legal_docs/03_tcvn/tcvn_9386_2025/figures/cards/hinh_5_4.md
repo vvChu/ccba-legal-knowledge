@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 a Biểu đồ lực cắt từ phân tích;A) $V_{wall, base;}$

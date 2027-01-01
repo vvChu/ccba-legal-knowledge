@@ -45,11 +45,11 @@
 - [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (PHỤ LỤC I)
 - [`bang_04`](./tables/csv/bang_04.csv): Bảng 04 (MỤC 1)
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng 05 (MỤC 1)
-- [`bang_2_3`](./tables/csv/bang_2_3.csv): Bảng 2.3: CHI PHÍ QUẢN LÝ MUA SẮM THIẾT BỊ
 - [`bang_07`](./tables/csv/bang_07.csv): Bảng 07 (MỤC 1)
 - [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (MỤC 1)
 - [`bang_09`](./tables/csv/bang_09.csv): Bảng 09 (MỤC 2)
 - [`bang_10`](./tables/csv/bang_10.csv): Bảng 10 (MỤC 3)
+- [`bang_11`](./tables/csv/bang_11.csv): Bảng 11 (PHỤ LỤC III)
 - *(Xem đầy đủ `28` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
 
 ## 4. Biểu Mẫu Hành Chính (`10` mẫu)

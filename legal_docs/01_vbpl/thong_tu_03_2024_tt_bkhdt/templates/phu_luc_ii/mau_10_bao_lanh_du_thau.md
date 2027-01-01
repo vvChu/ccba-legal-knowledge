@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 10 - Bảo lãnh dự thầu"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 10"
+title: Mẫu số 10 - Bảo lãnh dự thầu
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 10
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 10: Bảo lãnh dự thầu
+# Mẫu số 10 — Bảo lãnh dự thầu
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 10**

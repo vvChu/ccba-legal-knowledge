@@ -32,14 +32,14 @@
 ## 3. Bảng Tra Cứu Trọng Tâm (`9` bảng)
 
 - [`bang_01`](./tables/csv/bang_01.csv): Bảng 1. TỔNG HỢP CHI PHÍ BẢO TRÌ CÔNG TRÌNH XÂY DỰNG
+- [`bang_04`](./tables/csv/bang_04.csv): Bảng 4. ĐỊNH MỨC CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH
+- [`bang_06`](./tables/csv/bang_06.csv): Bảng 06 (PHỤ LỤC II)
+- [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (PHỤ LỤC III)
 - [`bang_2_1`](./tables/csv/bang_2_1.csv): BẢNG 2.1. TỔNG HỢP DỰ TOÁN CHI PHÍ BẢO DƯỠNG CÔNG TRÌNH
 - [`bang_2_2`](./tables/csv/bang_2_2.csv): Bảng 2.2. ĐỊNH MỨC CHI PHÍ GIÁN TIẾP
 - [`bang_2_3`](./tables/csv/bang_2_3.csv): Bảng 2.3. ĐỊNH MỨC THU NHẬP CHỊU THUẾ TÍNH TRƯỚC
 - [`bang_2_4`](./tables/csv/bang_2_4.csv): Bảng 2.4. ĐỊNH MỨC CHI PHÍ NHÀ TẠM
-- [`bang_06`](./tables/csv/bang_06.csv): Bảng 06 (PHỤ LỤC II)
 - [`bang_3_1`](./tables/csv/bang_3_1.csv): Bảng 3.1. TỔNG HỢP DỰ TOÁN CHI PHÍ SỬA CHỮA CÔNG TRÌNH
-- [`bang_08`](./tables/csv/bang_08.csv): Bảng 08 (PHỤ LỤC III)
-- [`bang_04`](./tables/csv/bang_04.csv): Bảng 4. ĐỊNH MỨC CHI PHÍ QUẢN LÝ CỦA CHỦ SỞ HỮU, CHỦ SỬ DỤNG CÔNG TRÌNH
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop
 

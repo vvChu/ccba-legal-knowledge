@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 06 - Mẫu chứng chỉ hành nghề hoạt động xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục IV"
-form_number: "Mẫu số 06"
+title: Mẫu số 06 - Mẫu chứng chỉ hành nghề hoạt động xây dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục IV
+form_number: Mẫu số 06
 type: form_template
 ---
 
-# Phụ lục IV — Mẫu số 06: Mẫu chứng chỉ hành nghề hoạt động xây dựng
+# Mẫu số 06 — Mẫu chứng chỉ hành nghề hoạt động xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 06**

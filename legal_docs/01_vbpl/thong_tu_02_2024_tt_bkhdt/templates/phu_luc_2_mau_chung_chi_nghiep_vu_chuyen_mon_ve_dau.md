@@ -1,13 +1,12 @@
 ---
-title: "Mẫu chứng chỉ nghiệp vụ chuyên môn về đấu thầu"
-document: "02/2024/TT-BKHĐT"
-appendix: "Phụ lục 2"
+title: Mẫu chứng chỉ nghiệp vụ chuyên môn về đấu thầu
+document: 02/2024/TT-BKHĐT
+appendix: Phụ lục 2
 type: form_template
 ---
 
 # Phụ lục 2 — Mẫu chứng chỉ nghiệp vụ chuyên môn về đấu thầu
 *(Kèm theo 02/2024/TT-BKHĐT)*
-
 ---
 
 **PHỤ LỤC 2**

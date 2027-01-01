@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - 1 Vùng gần mặt bích
+
 - 2 Bu lông

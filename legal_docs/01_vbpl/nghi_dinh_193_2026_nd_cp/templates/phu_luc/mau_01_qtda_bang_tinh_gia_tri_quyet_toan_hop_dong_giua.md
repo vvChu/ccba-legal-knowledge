@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)"
-document: "193/2026/NĐ-CP"
-appendix: "Phụ lục"
-form_number: "Mẫu số 01/QTDA"
+title: Mẫu số 01/QTDA - Mẫu số 01/QTDA - Mẫu số 01/QTDA - Bảng tính giá trị quyết
+  toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)
+document: 193/2026/NĐ-CP
+appendix: Phụ lục
+form_number: Mẫu số 01/QTDA
 type: form_template
 ---
 
-# Phụ lục — Mẫu số 01/QTDA: Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)
+# Mẫu số 01/QTDA — Mẫu số 01/QTDA - Mẫu số 01/QTDA - Bảng tính giá trị quyết toán hợp đồng giữa chủ đầu tư và nhà thầu (Quyết toán A - B)
 *(Kèm theo 193/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 01/QTDA**

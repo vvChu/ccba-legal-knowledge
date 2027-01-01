@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 13 - Đơn dự thầu thuộc HSĐXTC"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 13"
+title: Mẫu số 13 - Đơn dự thầu thuộc HSĐXTC
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 13
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 13: Đơn dự thầu thuộc HSĐXTC
+# Mẫu số 13 — Đơn dự thầu thuộc HSĐXTC
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 13**

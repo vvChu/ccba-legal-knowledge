@@ -12,7 +12,11 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - A; Tay vịn lan can
+
 - B; Thanh lan can
+
 - H; Chiều cao tay vịn lan can
+
 - L; Chiều rộng khe hở giữa hai thanh lan can

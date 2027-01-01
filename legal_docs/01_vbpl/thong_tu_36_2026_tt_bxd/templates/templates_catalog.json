@@ -10,7 +10,7 @@
       "title": "CÔNG BỐ GIÁ VẬT LIỆU XÂY DỰNG THÁNG/QUÝ…. NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ",
       "appendix_id": "phu_luc_vii",
       "rel_path": "templates/phu_luc_vii/mau_01_cong_bo_gia_vat_lieu_xay_dung_thang_quy.md",
-      "sha256": "77418fafc364a4b956e79dbbb93479f4626caf9d1534aa935098e82766510e1d",
+      "sha256": "0cc4d799f995346650b1c96fe44e5cd2d16964bb4f2a35072de88e22fb837e8b",
       "pdf_page_start": 74,
       "pdf_page_end": 75,
       "referenced_by_clauses": [
@@ -25,7 +25,7 @@
       "title": "CÔNG BỐ GIÁ NHÂN CÔNG XÂY DỰNG NĂM… TRÊN ĐỊA BÀN TỈNH/THÀNH PHỐ",
       "appendix_id": "phu_luc_vii",
       "rel_path": "templates/phu_luc_vii/mau_02_cong_bo_gia_nhan_cong_xay_dung_nam_tren.md",
-      "sha256": "aff789bf94f4c4e49d458008e5098ab344940edda2354cb54da188dfdea19c8b",
+      "sha256": "612905d21b733481d671f5d05d0742a8a3f99dd7f5ffd1080775abaaf8afbbea",
       "pdf_page_start": 76,
       "pdf_page_end": 76,
       "referenced_by_clauses": [
@@ -40,9 +40,9 @@
       "title": "Công bố giá ca máy và thiết bị thi công năm.... trên địa bàn tỉnh/thành phố......",
       "appendix_id": "phu_luc_vii",
       "rel_path": "templates/phu_luc_vii/mau_03_cong_bo_gia_ca_may_va_thiet_bi_thi_cong.md",
-      "sha256": "2b80fa5af2d38e3ebed1eb85dfe7fcb8fa7ff3348d391f3a0a5bdd96e39a5bdf",
+      "sha256": "e3026b7131a6fb3313edf2d115f9b4bf69d0a586e6b5cc25bd06194e2ca8bf96",
       "pdf_page_start": 77,
-      "pdf_page_end": 82,
+      "pdf_page_end": 81,
       "referenced_by_clauses": [
         "dieu-11-khoan-3",
         "dieu-11-khoan-4",
@@ -55,7 +55,7 @@
       "title": "Báo cáo kết quả thẩm tra tổng mức đầu tư xây dựng",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_01_bao_cao_ket_qua_tham_tra_tong_muc_dau_tu.md",
-      "sha256": "ced71d406f43f63d8816c805403b369d0abbc0bf0355a7c35ff8b12758663e78",
+      "sha256": "a44b513335e88cf83fce14d1438794b3bf969f07d1643d049914530e2d07bd13",
       "pdf_page_start": 83,
       "pdf_page_end": 85,
       "referenced_by_clauses": []
@@ -66,7 +66,7 @@
       "title": "Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan chuyên môn về xây dựng",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_02_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md",
-      "sha256": "4bb8314a556f858e217555598c76fa04d11ffee13220a3e6fa374c9af91d0e21",
+      "sha256": "7a83ffbaf928005af564a7e8c1605a90ca231013a1d8ca1baaa99e69781b60ba",
       "pdf_page_start": 86,
       "pdf_page_end": 88,
       "referenced_by_clauses": []
@@ -77,7 +77,7 @@
       "title": "Thông báo kết quả thẩm định tổng mức đầu tư xây dựng của cơ quan được người quyết định đầu tư giao chủ trì thẩm định",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_03_thong_bao_ket_qua_tham_dinh_tong_muc_dau.md",
-      "sha256": "4e25750ecdcbea0866bc508b21d175078f7f7293f5bff40b9268ef2460a38154",
+      "sha256": "2e789a45f00a0552081482a470baffea64c4a34b6455e73e9ea170543d15b511",
       "pdf_page_start": 89,
       "pdf_page_end": 91,
       "referenced_by_clauses": []
@@ -85,10 +85,10 @@
     {
       "template_id": "phu_luc_viii_mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu",
       "code": "Mẫu số 04",
-      "title": "Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo ",
+      "title": "Báo cáo kết quả thẩm định tổng mức đầu tư xây dựng đối với dự án lập thiết kế FEED, thiết kế kỹ thuật tại Báo cáo nghiên cứu khả thi, dự án chỉ yêu cầu lập Báo",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_04_bao_cao_ket_qua_tham_dinh_tong_muc_dau_tu.md",
-      "sha256": "8f01e76caf77a78d7377362ca97474976fed2d0fff6120f70828c3a107e73a1b",
+      "sha256": "ec4d63eabd360a767688dc45c3e95a25e35793b0e9aeca20f6a106e60b3867ba",
       "pdf_page_start": 92,
       "pdf_page_end": 95,
       "referenced_by_clauses": []
@@ -99,7 +99,7 @@
       "title": "Báo cáo kết quả thẩm tra dự toán xây dựng công trình",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_05_bao_cao_ket_qua_tham_tra_du_toan_xay_dung.md",
-      "sha256": "9bb2e87ffec583d20504489d220953465fa26e64349d5f17734a237ebd227f92",
+      "sha256": "29322d6f917b6ab3ec8912c01fa938634691afb7ba8d1192fd9ab75e86469058",
       "pdf_page_start": 96,
       "pdf_page_end": 98,
       "referenced_by_clauses": []
@@ -110,7 +110,7 @@
       "title": "Thông báo kết quả thẩm định dự toán xây dựng công trình của cơ quan chuyên môn về xây dựng đối với các công trình xây dựng thuộc tiểu dự án hoặc hạng mục sử dụn",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_06_thong_bao_ket_qua_tham_dinh_du_toan_xay.md",
-      "sha256": "4440c727ae2ad569eaca5de20469da8d463e642bf035826b0eafe56c6b9fbc2c",
+      "sha256": "fe87cdf20b40ae51d46e4522e6f4f24a037b10af6fe258d2d591d1b8774b79aa",
       "pdf_page_start": 99,
       "pdf_page_end": 101,
       "referenced_by_clauses": []
@@ -121,7 +121,7 @@
       "title": "Báo cáo kết quả thẩm định dự toán xây dựng công trình",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii/mau_07_bao_cao_ket_qua_tham_dinh_du_toan_xay_dung.md",
-      "sha256": "129151c3028e1df2cb8956277ae68f2320dec3e02454b0f3dc85c0f8f9192c8a",
+      "sha256": "1c7f5faa0a1ec4c1f73fcd9aa83b6203aac9328e40166a95b353f54eb03523e2",
       "pdf_page_start": 102,
       "pdf_page_end": 104,
       "referenced_by_clauses": []

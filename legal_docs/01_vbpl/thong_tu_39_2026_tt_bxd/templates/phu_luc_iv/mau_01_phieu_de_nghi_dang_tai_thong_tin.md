@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - Phiếu đề nghị đăng tải thông tin"
-document: "39/2026/TT-BXD"
-appendix: "Phụ lục IV"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Phiếu đề nghị đăng tải thông tin
+document: 39/2026/TT-BXD
+appendix: Phụ lục IV
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục IV — Mẫu số 01: Phiếu đề nghị đăng tải thông tin
+# Mẫu số 01 — Phiếu đề nghị đăng tải thông tin
 *(Kèm theo 39/2026/TT-BXD)*
-
 ---
 
 **Mẫu số 01. Phiếu đề nghị đăng tải thông tin**

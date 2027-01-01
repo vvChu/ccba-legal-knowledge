@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 12 - LỊCH SỬ TRANH CHẤP, KHIẾU KIỆN ĐỐI VỚI"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 12"
+title: Mẫu số 12 - LỊCH SỬ TRANH CHẤP, KHIẾU KIỆN ĐỐI VỚI
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 12
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 12: LỊCH SỬ TRANH CHẤP, KHIẾU KIỆN ĐỐI VỚI
+# Mẫu số 12 — LỊCH SỬ TRANH CHẤP, KHIẾU KIỆN ĐỐI VỚI
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 Mẫu số 12

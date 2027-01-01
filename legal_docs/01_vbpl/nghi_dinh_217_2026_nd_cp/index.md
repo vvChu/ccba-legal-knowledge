@@ -36,7 +36,6 @@
 
 ## 4. Biểu Mẫu Hành Chính (`22` mẫu)
 
-- [Phụ lục I](./templates/phu_luc_i/quy_dinh_chung_quy_dinh_chung_mau_to_trinh_va_cac_van_ban.md): Quy định chung — MẪU TỜ TRÌNH VÀ CÁC VĂN BẢN TRONG QUY TRÌNH THỰC HIỆN THẨM ĐỊNH BÁO CÁO NGHIÊN…
 - [Mẫu số 01](./templates/phu_luc_i/mau_01_to_trinh_tham_dinh_bao_cao_nghien_cuu_kha.md): Tờ trình thẩm định Báo cáo nghiên cứu khả thi
 - [Mẫu số 02](./templates/phu_luc_i/mau_02_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md): Báo cáo kết quả thẩm tra thiết kế xây dựng trong Báo cáo nghiên cứu khả thi
 - [Mẫu số 03](./templates/phu_luc_i/mau_03_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md): Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng
@@ -46,6 +45,7 @@
 - [Mẫu số 07](./templates/phu_luc_i/mau_07_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md): Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định…
 - [Mẫu số 08](./templates/phu_luc_i/mau_08_thong_bao_ket_qua_tham_dinh_bao_cao_nghien.md): Thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan/đơn vị được người quyết định…
 - [Mẫu số 11](./templates/phu_luc_i/mau_11_bao_cao_ket_qua_tham_tra_thiet_ke_xay_dung.md): Báo cáo kết quả thẩm tra thiết kế xây dựng triển khai sau khi dự án được phê duyệt
+- [Mẫu số 12](./templates/phu_luc_i/mau_12_thong_bao_ket_qua_tham_dinh_thiet_ke_xay.md): Thông báo kết quả thẩm định thiết kế xây dựng triển khai sau khi dự án được phê duyệt
 - *(Xem đầy đủ `22` biểu mẫu tại [templates_catalog.json](./templates/templates_catalog.json))*
 
 ## 5. Đồ Thị Quan Hệ Pháp Lý 1-Hop

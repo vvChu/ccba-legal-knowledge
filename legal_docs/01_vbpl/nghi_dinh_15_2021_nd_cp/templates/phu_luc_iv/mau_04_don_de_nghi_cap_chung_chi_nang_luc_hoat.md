@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - Đơn đề nghị cấp chứng chỉ năng lực hoạt động xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục IV"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Đơn đề nghị cấp chứng chỉ năng lực hoạt động xây dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục IV
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục IV — Mẫu số 04: Đơn đề nghị cấp chứng chỉ năng lực hoạt động xây dựng
+# Mẫu số 04 — Đơn đề nghị cấp chứng chỉ năng lực hoạt động xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 04**

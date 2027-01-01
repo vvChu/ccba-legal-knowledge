@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 10 - Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 10"
+title: Mẫu số 10 - Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu
+  nước ngoài
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 10
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 10: Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
+# Mẫu số 10 — Quyết định điều chỉnh Giấy phép hoạt động xây dựng cho nhà thầu nước ngoài
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 10**

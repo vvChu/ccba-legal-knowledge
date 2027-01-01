@@ -1,13 +1,12 @@
 ---
-title: "Phụ lục III - Quy định chung — MẪU HỒ SƠ MỜI THẦU"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
+title: Phụ lục III - Quy định chung — MẪU HỒ SƠ MỜI THẦU
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
 type: form_template
 ---
 
-# Phụ lục III — Quy định chung — MẪU HỒ SƠ MỜI THẦU
+# Phụ lục III — Phụ lục III - Quy định chung — MẪU HỒ SƠ MỜI THẦU
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 Phụ lục III
@@ -170,8 +169,9 @@ Phụ lục III
 
 **CHƯƠNG II. BẢNG DỮ LIỆU**
 
-| CDNĐT 1.1 | Tên và địa chỉ của bên mời thầu: - Tên bên mời thầu:___ [ghi tên bên mời thầu]; - Đại diện:___ [ghi tên đầy đủ của người đại diện]; - Số nhà/số tầng/số phòng:__ [ghi số nhà, số tầng, số phòng (nếu có)]; - Tên đường, phố:___ [ghi tên đường phố]; - Thành phố:___ [ghi tên thành phố hoặc thị trấn]; - Mã bưu điện:___ [ghi mã bưu điện (nếu có)]; - Số điện thoại:___ [ghi số điện thoại, gồm mã nước và mã thành phố]; - Số fax:___ [ghi số fax, gồm mã nước và mã thành phố]; - Địa chỉ e-mail:___ [ghi địa chỉ email (nếu có)]. |
+| Mục | Nội dung |
 | --- | --- |
+| CDNĐT 1.1 | Tên và địa chỉ của bên mời thầu:<br>- Tên bên mời thầu:___ [ghi tên bên mời thầu];<br>- Đại diện:___ [ghi tên đầy đủ của người đại diện];<br>- Số nhà/số tầng/số phòng:__ [ghi số nhà, số tầng, số phòng (nếu có)];<br>- Tên đường, phố:___ [ghi tên đường phố];<br>- Thành phố:___ [ghi tên thành phố hoặc thị trấn];<br>- Mã bưu điện:___ [ghi mã bưu điện (nếu có)];<br>- Số điện thoại:___ [ghi số điện thoại, gồm mã nước và mã thành phố];<br>- Số fax:___ [ghi số fax, gồm mã nước và mã thành phố];<br>- Địa chỉ e-mail:___ [ghi địa chỉ email (nếu có)]. |
 | CDNĐT 1.2 | Tổng vốn đầu tư___ [ghi tổng vốn đầu tư, gồm sơ bộ tổng chi phí thực hiện dự án, chi phí khác theo quy định của pháp luật quản lý ngành, lĩnh vực (nếu có) và chi phí bồi thường, hỗ trợ, tái định cư (nếu có) được bên mời thầu, tổ chuyên gia xác định đối với từng dự án cụ thể.] |
 | CDNĐT 1.3 | Yêu cầu về vốn chủ sở hữu và vốn vay mà nhà đầu tư phải huy động:<br>a) Vốn chủ sở hữu tối thiểu mà nhà đầu tư phải thu xếp:_________ [ghi giá trị bằng số và bằng chữ:<br>- Đối với dự án quy định tại khoản 4 Điều 1 của Nghị định số 23/2024/NĐ-CP và có sử dụng đất, vốn chủ sở hữu tối thiểu không thấp hơn 20% tổng vốn đầu tư/tổng mức đầu tư đối với dự án có quy mô sử dụng đất dưới 20 héc ta; không thấp hơn 15% tổng vốn đầu tư/tổng mức đầu tư đối với dự án có quy mô sử dụng đất từ 20 héc ta trở lên.<br>- Đối với dự án khác, vốn chủ sở hữu tối thiểu nhà đầu tư phải thu xếp không thấp hơn mức tối thiểu theo quy định của pháp luật quản lý ngành, lĩnh vực. Trường hợp pháp luật quản lý ngành, lĩnh vực không quy định thì vốn chủ sở hữu tối thiểu không thấp hơn 15% tổng vốn đầu tư/tổng mức đầu tư].<br>b) Tổng giá trị vốn chủ sở hữu và vốn vay nhà đầu tư có khả năng thu xếp tối thiểu:___ [ghi giá trị bằng số và bằng chữ]. |
 | CDNĐT 1.4 | Thông tin cơ bản của dự án gồm:<br>a) Tên dự án; mục tiêu đầu tư, quy mô đầu tư của dự án:________<br>b) Tổng vốn đầu tư của dự án:_____________________________ - Sơ bộ tổng chi phí thực hiện dự án:________________________<br>- Chi phí khác theo quy định của pháp luật quản lý ngành, lĩnh vực (nếu có):______________________________________________<br>- Chi phí bồi thường, hỗ trợ, tái định cư (nếu có):_____________ c) Địa điểm thực hiện dự án:_____________________________ d) Mục đích sử dụng đất; Hiện trạng sử dụng đất (nếu có):_______<br>đ) Diện tích khu đất thực hiện dự án (nếu có):_________________<br>e) Các chỉ tiêu quy hoạch:_______________________________ g) Thời hạn, tiến độ thực hiện dự án; sơ bộ phương án phân kỳ đầu tư hoặc phân chia dự án thành phần (nếu có); tiến độ thực hiện dự án theo từng giai đoạn (nếu có):____________________________<br>h) Tên bên mời thầu:____________________________________ i) Hình thức và phương thức lựa chọn nhà đầu tư:_____________ k) Thời gian bắt đầu tổ chức lựa chọn nhà đầu tư:______________ |

@@ -12,8 +12,13 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 A  dầm chính;
+
 B  bản;
+
 C  cột biên;
+
 D  dầm biên;
+
 E  dải biên công xôn bê tông.

@@ -10,7 +10,7 @@
       "title": "Phiếu đề nghị đăng tải thông tin",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv/mau_01_phieu_de_nghi_dang_tai_thong_tin.md",
-      "sha256": "975c5966f26f0ccfd62d44065637b1b42c85b3212224e923a70a5bf7deb3dd2b",
+      "sha256": "4b65b9dfac61b50ac3055370786f885a55c8f23e2ff7702aeb35a5fea76bb6b3",
       "pdf_page_start": 60,
       "pdf_page_end": 61,
       "referenced_by_clauses": [
@@ -24,7 +24,7 @@
       "title": "Phiếu đăng ký tài khoản",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv/mau_02_phieu_dang_ky_tai_khoan.md",
-      "sha256": "4ad6d046bb66a97312bd56c42d10c7dadda5c9eb48d85f37d2dbd7f746ca55bc",
+      "sha256": "ef72a57c9d01fa90d33c41386492abd28657a8399de29cb32e8c4299bb0353be",
       "pdf_page_start": 62,
       "pdf_page_end": 63,
       "referenced_by_clauses": [
@@ -38,7 +38,7 @@
       "title": "Phiếu thay đổi thông tin tài khoản",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv/mau_03_phieu_thay_doi_thong_tin_tai_khoan.md",
-      "sha256": "4b370a111c49800a5fa5ed7e6bf0ff99a3fb6645739abe0db9b79912e9af7d9e",
+      "sha256": "9863dc18c3f48f4beb448d6d90cd119506e8578c6f0d057dafc629f31206673b",
       "pdf_page_start": 64,
       "pdf_page_end": 65,
       "referenced_by_clauses": [
@@ -52,7 +52,7 @@
       "title": "Văn bản điện tử đề nghị cung cấp thông tin",
       "appendix_id": "phu_luc_v",
       "rel_path": "templates/phu_luc_v/mau_01_van_ban_dien_tu_de_nghi_cung_cap_thong_tin.md",
-      "sha256": "4a811cfe07fd751b045a3cafdf5e5aff10d9ca8b397ebf48298c11b931a7700f",
+      "sha256": "f38a9ba1a8166f09d8b1ff6e63131b26cb203100dee005bc1027d65f7fc2e4ba",
       "pdf_page_start": 66,
       "pdf_page_end": 66,
       "referenced_by_clauses": [
@@ -66,7 +66,7 @@
       "title": "Văn bản điện tử cung cấp thông tin",
       "appendix_id": "phu_luc_v",
       "rel_path": "templates/phu_luc_v/mau_02_van_ban_dien_tu_cung_cap_thong_tin.md",
-      "sha256": "2d1ceaa97ecf90a4b5be7175acdd9247b69c78fc9e8e11ad6dacb954779ce07c",
+      "sha256": "96a1988041babc4c2744a27d103187b68364f795f04dfd643abee9d30f80cf4c",
       "pdf_page_start": 66,
       "pdf_page_end": 68,
       "referenced_by_clauses": [

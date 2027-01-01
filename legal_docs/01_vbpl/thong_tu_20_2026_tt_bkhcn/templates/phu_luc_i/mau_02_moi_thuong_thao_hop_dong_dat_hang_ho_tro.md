@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 02 - Mời thương thảo hợp đồng đặt hàng hỗ trợ sử dụng dịch vụ viễn thông công ích"
-document: "20/2026/TT-BKHCN"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - Mời thương thảo hợp đồng đặt hàng hỗ trợ sử dụng dịch vụ viễn thông
+  công ích
+document: 20/2026/TT-BKHCN
+appendix: Phụ lục I
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 02: Mời thương thảo hợp đồng đặt hàng hỗ trợ sử dụng dịch vụ viễn thông công ích
+# Mẫu số 02 — Mời thương thảo hợp đồng đặt hàng hỗ trợ sử dụng dịch vụ viễn thông công ích
 *(Kèm theo 20/2026/TT-BKHCN)*
-
 ---
 
 **Mẫu số 02**

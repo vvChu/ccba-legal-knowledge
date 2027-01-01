@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 X: 10,2 m đối với các đầu báo cháy khói kiểu điểm và các đầu báo cháy khói kiểu hút và 14,4 m đối với các đầu

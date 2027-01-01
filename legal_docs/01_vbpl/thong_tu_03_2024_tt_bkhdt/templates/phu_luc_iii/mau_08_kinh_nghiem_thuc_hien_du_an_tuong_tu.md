@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 08 - Kinh nghiệm thực hiện dự án tương tự"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 08"
+title: Mẫu số 08 - Kinh nghiệm thực hiện dự án tương tự
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 08
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 08: Kinh nghiệm thực hiện dự án tương tự
+# Mẫu số 08 — Kinh nghiệm thực hiện dự án tương tự
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 08**

@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 02 - Đơn đề nghị điều chỉnh/gia hạn/cấp lại giấy phép xây dựng (Sử dụng cho: Công trình/Nhà ở riêng lẻ)"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 02"
+title: 'Mẫu số 02 - Đơn đề nghị điều chỉnh/gia hạn/cấp lại giấy phép xây dựng (Sử
+  dụng cho: Công trình/Nhà ở riêng lẻ)'
+document: 15/2021/NĐ-CP
+appendix: Phụ lục II
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 02: Đơn đề nghị điều chỉnh/gia hạn/cấp lại giấy phép xây dựng (Sử dụng cho: Công trình/Nhà ở riêng lẻ)
+# Mẫu số 02 — Đơn đề nghị điều chỉnh/gia hạn/cấp lại giấy phép xây dựng (Sử dụng cho: Công trình/Nhà ở riêng lẻ)
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 Mẫu số 02

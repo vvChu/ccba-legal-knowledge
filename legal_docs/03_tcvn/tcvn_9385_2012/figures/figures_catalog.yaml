@@ -115,7 +115,7 @@ figures:
   - rId38
   role: standalone_figure
   pdf_page_start: 14
-  pdf_page_end: 14
+  pdf_page_end: 15
 - figure_id: FIG_6
   slug: '6'
   tag: '6'
@@ -176,7 +176,7 @@ figures:
   - rId42
   role: standalone_figure
   pdf_page_start: 19
-  pdf_page_end: 19
+  pdf_page_end: 20
 - figure_id: FIG_10
   slug: '10'
   tag: '10'
@@ -203,7 +203,7 @@ figures:
   - rId49
   role: standalone_figure
   pdf_page_start: 19
-  pdf_page_end: 19
+  pdf_page_end: 20
 - figure_id: FIG_11
   slug: '11'
   tag: '11'
@@ -218,7 +218,7 @@ figures:
   - rId50
   role: standalone_figure
   pdf_page_start: 20
-  pdf_page_end: 20
+  pdf_page_end: 21
 - figure_id: FIG_12
   slug: '12'
   tag: '12'
@@ -243,7 +243,7 @@ figures:
   - rId56
   role: standalone_figure
   pdf_page_start: 21
-  pdf_page_end: 21
+  pdf_page_end: 22
 - figure_id: FIG_13
   slug: '13'
   tag: '13'
@@ -258,7 +258,7 @@ figures:
   - rId57
   role: standalone_figure
   pdf_page_start: 21
-  pdf_page_end: 21
+  pdf_page_end: 22
 - figure_id: FIG_14
   slug: '14'
   tag: '14'
@@ -273,7 +273,7 @@ figures:
   - rId58
   role: standalone_figure
   pdf_page_start: 21
-  pdf_page_end: 21
+  pdf_page_end: 22
 - figure_id: FIG_15
   slug: '15'
   tag: '15'
@@ -290,7 +290,7 @@ figures:
   - rId60
   role: standalone_figure
   pdf_page_start: 22
-  pdf_page_end: 22
+  pdf_page_end: 23
 - figure_id: FIG_16
   slug: '16'
   tag: '16'
@@ -306,7 +306,7 @@ figures:
   - rId61
   role: standalone_figure
   pdf_page_start: 23
-  pdf_page_end: 23
+  pdf_page_end: 24
 - figure_id: FIG_17
   slug: '17'
   tag: '17'
@@ -446,7 +446,7 @@ figures:
   - rId80
   role: standalone_figure
   pdf_page_start: 33
-  pdf_page_end: 33
+  pdf_page_end: 34
 - figure_id: FIG_25
   slug: '25'
   tag: '25'
@@ -600,7 +600,7 @@ figures:
   - rId107
   role: standalone_figure
   pdf_page_start: 44
-  pdf_page_end: 44
+  pdf_page_end: 45
 - figure_id: FIG_34
   slug: '34'
   tag: '34'
@@ -619,7 +619,7 @@ figures:
   - rId110
   role: standalone_figure
   pdf_page_start: 47
-  pdf_page_end: 47
+  pdf_page_end: 48
 - figure_id: FIG_35
   slug: '35'
   tag: '35'
@@ -711,7 +711,7 @@ figures:
   - rId120
   role: standalone_figure
   pdf_page_start: 58
-  pdf_page_end: 58
+  pdf_page_end: 59
 - figure_id: FIG_C_2
   slug: c_2
   tag: C.2
@@ -726,7 +726,7 @@ figures:
   - rId121
   role: standalone_figure
   pdf_page_start: 59
-  pdf_page_end: 59
+  pdf_page_end: 60
 - figure_id: FIG_C_3
   slug: c_3
   tag: C.3
@@ -741,7 +741,7 @@ figures:
   - rId122
   role: standalone_figure
   pdf_page_start: 59
-  pdf_page_end: 59
+  pdf_page_end: 60
 - figure_id: FIG_C_4
   slug: c_4
   tag: C.4
@@ -791,7 +791,7 @@ figures:
   - rId129
   role: standalone_figure
   pdf_page_start: 67
-  pdf_page_end: 67
+  pdf_page_end: 68
 - figure_id: FIG_C_7
   slug: c_7
   tag: C.7
@@ -823,7 +823,7 @@ figures:
   - rId132
   role: standalone_figure
   pdf_page_start: 64
-  pdf_page_end: 64
+  pdf_page_end: 65
 - figure_id: FIG_C_9
   slug: c_9
   tag: C.9

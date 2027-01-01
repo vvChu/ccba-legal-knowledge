@@ -5,6 +5,30 @@
   "total_tables": 4,
   "tables": [
     {
+      "table_id": "bang_04",
+      "file_stem": "bang_04",
+      "table_number": "04",
+      "part_id": null,
+      "archetype": "FLAT_MATRIX",
+      "title": "Bảng 04 (PHỤ LỤC X)",
+      "title_source": "section_context",
+      "rows_count": 50,
+      "columns_count": 4,
+      "headers": [
+        "Mã số",
+        "Loại công trình",
+        "Loại công trình",
+        "Cấp công trình"
+      ],
+      "csv_path": "tables/csv/bang_04.csv",
+      "json_path": "tables/json/bang_04.json",
+      "footnotes_count": 0,
+      "footnotes": [],
+      "pdf_page_start": null,
+      "pdf_page_end": null,
+      "referenced_by_clauses": []
+    },
+    {
       "table_id": "bang_pl_vi",
       "file_stem": "bang_pl_vi",
       "table_number": "pl_vi",
@@ -76,30 +100,6 @@
       ],
       "csv_path": "tables/csv/bang_pl_viii.csv",
       "json_path": "tables/json/bang_pl_viii.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": null,
-      "pdf_page_end": null,
-      "referenced_by_clauses": []
-    },
-    {
-      "table_id": "bang_04",
-      "file_stem": "bang_04",
-      "table_number": "04",
-      "part_id": null,
-      "archetype": "FLAT_MATRIX",
-      "title": "Bảng 04 (PHỤ LỤC X)",
-      "title_source": "section_context",
-      "rows_count": 50,
-      "columns_count": 4,
-      "headers": [
-        "Mã số",
-        "Loại công trình",
-        "Loại công trình",
-        "Cấp công trình"
-      ],
-      "csv_path": "tables/csv/bang_04.csv",
-      "json_path": "tables/json/bang_04.json",
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": null,

@@ -26,9 +26,7 @@ Nhật ký về công tác đầm nện hố móng
 <a id="phu-luc-a-muc-5"></a>
 ## 5  LƯỢNG NƯỚC TƯỚI TRÊN 1 M² ĐÁY HỐ MÓNG     M³
 
-
-<a id="phu-luc-a-muc-6"></a>
-## 6  KÍCH THƯỚC BÚA ĐẦM ........................................... M; TRỌNG LƯỢNG     T
+6 KÍCH THƯỚC BÚA ĐẦM ........................................... M; TRỌNG LƯỢNG     T
 
 
 <a id="phu-luc-a-muc-7"></a>

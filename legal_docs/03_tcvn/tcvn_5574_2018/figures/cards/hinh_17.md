@@ -12,6 +12,9 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 1 - Tiết diện ngang tính toán;
+
 2 - Đường bao của tiết diện ngang tính toán;
+
 3 - Đường bao của diện truyền tải.

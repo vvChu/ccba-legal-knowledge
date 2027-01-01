@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 14 - Mẫu dấu thẩm định, thẩm tra, phê duyệt thiết kế xây dựng"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 14"
+title: Mẫu số 14 - Mẫu dấu thẩm định, thẩm tra, phê duyệt thiết kế xây dựng
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 14
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 14: Mẫu dấu thẩm định, thẩm tra, phê duyệt thiết kế xây dựng
+# Mẫu số 14 — Mẫu dấu thẩm định, thẩm tra, phê duyệt thiết kế xây dựng
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 14**

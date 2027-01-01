@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 02 - GIẤY ỦY QUYỀN"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 02"
+title: Mẫu số 02 - GIẤY ỦY QUYỀN
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục I
+form_number: Mẫu số 02
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 02: GIẤY ỦY QUYỀN
+# Mẫu số 02 — GIẤY ỦY QUYỀN
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 02**

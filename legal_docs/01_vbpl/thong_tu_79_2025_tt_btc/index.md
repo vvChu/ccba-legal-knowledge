@@ -28,10 +28,10 @@
 ## 3. Bảng Tra Cứu Trọng Tâm (`10` bảng)
 
 - [`bang_01`](./tables/csv/bang_01.csv): Bảng 01 (MỤC LỤC)
-- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (Phần này giới thiệu khái quát thông tin về dự án như sau:)
-- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (Phần này giới thiệu khái quát thông tin về dự án như sau:)
 - [`bang_01_2`](./tables/csv/bang_01_2.csv): Bảng số 1 (Phần kinh phí không dùng để mua sắm;)
+- [`bang_02`](./tables/csv/bang_02.csv): Bảng 02 (Phần này giới thiệu khái quát thông tin về dự án như sau:)
 - [`bang_02_2`](./tables/csv/bang_02_2.csv): Bảng số 2 (Phần kinh phí không dùng để mua sắm;)
+- [`bang_03`](./tables/csv/bang_03.csv): Bảng 03 (Phần này giới thiệu khái quát thông tin về dự án như sau:)
 - [`bang_03_2`](./tables/csv/bang_03_2.csv): Bảng số 3 (Phần kinh phí không dùng để mua sắm;)
 - [`bang_04`](./tables/csv/bang_04.csv): Bảng số 4 (Phần kinh phí không dùng để mua sắm;)
 - [`bang_05`](./tables/csv/bang_05.csv): Bảng số 5 (Phần kinh phí không dùng để mua sắm;)

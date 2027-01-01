@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - Thông tin về nhà đầu tư"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Thông tin về nhà đầu tư
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 04: Thông tin về nhà đầu tư
+# Mẫu số 04 — Thông tin về nhà đầu tư
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 04**

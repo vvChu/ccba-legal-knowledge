@@ -1,13 +1,12 @@
 ---
-title: "Phụ lục XIa. Báo cáo về việc kéo dài thời hạn sử dụng của công trình"
-document: "207/2026/NĐ-CP"
-appendix: "Phụ lục XI"
+title: Phụ lục XIa. Báo cáo về việc kéo dài thời hạn sử dụng của công trình
+document: 207/2026/NĐ-CP
+appendix: Phụ lục XI
 type: form_template
 ---
 
 # Phụ lục XI — Phụ lục XIa. Báo cáo về việc kéo dài thời hạn sử dụng của công trình
 *(Kèm theo 207/2026/NĐ-CP)*
-
 ---
 
 **PHỤ LỤC XI**

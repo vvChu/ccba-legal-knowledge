@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 11 - Kinh nghiệm đội ngũ nhân sự chủ chốt, trang thiết bị chuyên dùng"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 11"
+title: Mẫu số 11 - Kinh nghiệm đội ngũ nhân sự chủ chốt, trang thiết bị chuyên dùng
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 11
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 11: Kinh nghiệm đội ngũ nhân sự chủ chốt, trang thiết bị chuyên dùng
+# Mẫu số 11 — Kinh nghiệm đội ngũ nhân sự chủ chốt, trang thiết bị chuyên dùng
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 11**

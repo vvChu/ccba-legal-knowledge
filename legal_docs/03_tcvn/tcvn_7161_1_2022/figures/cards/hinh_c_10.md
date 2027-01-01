@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - 1 Các tấm chắn polycacbonat hoặc kim loại
+
 - 2 Khối bê tông xỉ.

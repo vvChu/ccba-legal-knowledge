@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 04 - Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật"
-document: "217/2026/NĐ-CP"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật
+document: 217/2026/NĐ-CP
+appendix: Phụ lục I
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 04: Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật
+# Mẫu số 04 — Văn bản đề nghị thẩm định Báo cáo kinh tế - kỹ thuật
 *(Kèm theo 217/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 04**

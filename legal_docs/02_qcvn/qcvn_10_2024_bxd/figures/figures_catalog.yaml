@@ -105,7 +105,7 @@ figures:
   - rId11
   role: standalone_figure
   pdf_page_start: 7
-  pdf_page_end: 7
+  pdf_page_end: 8
 - figure_id: FIG_8
   tag: '8'
   title: Minh họa về thang nâng trợ giúp người gặp khó khăn khi di chuyển
@@ -119,7 +119,7 @@ figures:
   - rId12
   role: standalone_figure
   pdf_page_start: 7
-  pdf_page_end: 7
+  pdf_page_end: 8
 - figure_id: FIG_9
   tag: '9'
   title: Minh họa về kích thước bàn/quầy đón tiếp cho người gặp khó khăn khi tiếp
@@ -134,7 +134,7 @@ figures:
   - rId13
   role: standalone_figure
   pdf_page_start: 9
-  pdf_page_end: 9
+  pdf_page_end: 10
 - figure_id: FIG_10
   tag: '10'
   title: Minh họa về kích thước, vị trí chỗ ngồi cho người đi xe lăn
@@ -148,7 +148,7 @@ figures:
   - rId14
   role: standalone_figure
   pdf_page_start: 9
-  pdf_page_end: 9
+  pdf_page_end: 10
 - figure_id: FIG_11
   tag: '11'
   title: Minh họa về kích thước không gian khu vực đặt bệ xí (bồn cầu) đảm bảo tiếp
@@ -192,7 +192,7 @@ figures:
   - rId17
   role: standalone_figure
   pdf_page_start: 11
-  pdf_page_end: 11
+  pdf_page_end: 12
 - figure_id: FIG_14
   tag: '14'
   title: Minh họa về chiều cao lắp đặt tay vịn trong phòng vệ sinh đảm bảo tiếp cận
@@ -325,7 +325,7 @@ figures:
   - rId29
   role: standalone_figure
   pdf_page_start: 17
-  pdf_page_end: 17
+  pdf_page_end: 18
 - figure_id: FIG_B_4
   tag: B.4
   title: Tấm lát cảnh báo mép đường chờ tàu hỏa, tàu điện ngầm
@@ -339,7 +339,7 @@ figures:
   - rId30
   role: standalone_figure
   pdf_page_start: 17
-  pdf_page_end: 17
+  pdf_page_end: 18
 - figure_id: FIG_B_5
   tag: B.5
   title: Tấm lát dẫn hướng cho người khiếm thị
@@ -353,7 +353,7 @@ figures:
   - rId31
   role: standalone_figure
   pdf_page_start: 17
-  pdf_page_end: 17
+  pdf_page_end: 18
 - figure_id: FIG_B_6
   tag: B.6
   title: Vị trí và kích thước tấm lát định vị

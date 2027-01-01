@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 01 - VĂN BẢN ĐĂNG KÝ THỰC HIỆN DỰ ÁN"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục I"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - VĂN BẢN ĐĂNG KÝ THỰC HIỆN DỰ ÁN
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục I
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục I — Mẫu số 01: VĂN BẢN ĐĂNG KÝ THỰC HIỆN DỰ ÁN
+# Mẫu số 01 — VĂN BẢN ĐĂNG KÝ THỰC HIỆN DỰ ÁN
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 01**

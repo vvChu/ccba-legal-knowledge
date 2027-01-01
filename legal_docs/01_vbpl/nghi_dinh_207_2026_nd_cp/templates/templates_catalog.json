@@ -5,25 +5,12 @@
   "total_templates": 8,
   "templates": [
     {
-      "template_id": "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_phu_luc_iia_nhat_ky_thi",
-      "code": "Phụ lục II",
-      "title": "Quy định chung — Phụ lục IIa. Nhật ký thi công xây dựng công trình",
-      "appendix_id": "phu_luc_ii",
-      "rel_path": "templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_phu_luc_iia_nhat_ky_thi.md",
-      "sha256": "395d8f6d8d34a2af2d6240babec720a677f97eb87e0c90b853adfb6d9920fb4d",
-      "pdf_page_start": 69,
-      "pdf_page_end": 70,
-      "referenced_by_clauses": [
-        "dieu-15-khoan-13"
-      ]
-    },
-    {
       "template_id": "phu_luc_ii_mau_01_bieu_mau_so_01",
       "code": "Mẫu số 01",
       "title": "Biểu mẫu số 01",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_01_bieu_mau_so_01.md",
-      "sha256": "5f225520874f5fbe4031ef33fc4aad5e2144241e589d531f63d12eae0d77cf73",
+      "sha256": "0d7d4d6542de87c206ed47418bf70276ded9be212513436ef06d851b6b4de63a",
       "pdf_page_start": 71,
       "pdf_page_end": 71,
       "referenced_by_clauses": [
@@ -36,9 +23,22 @@
       "title": "Biểu mẫu số 02",
       "appendix_id": "phu_luc_ii",
       "rel_path": "templates/phu_luc_ii/mau_02_bieu_mau_so_02.md",
-      "sha256": "2b7a1f6a13d5b5b9d3d01b4767cc5591d3efaf64db10195875cd6da04b6d4324",
+      "sha256": "6a4c97975cb18d69750caa548abe61896eaeb37bf78e97b64f21d35403d55323",
       "pdf_page_start": 71,
       "pdf_page_end": 72,
+      "referenced_by_clauses": [
+        "dieu-15-khoan-13"
+      ]
+    },
+    {
+      "template_id": "phu_luc_ii_quy_dinh_chung_quy_dinh_chung_phu_luc_iia_nhat_ky_thi",
+      "code": "Phụ lục II",
+      "title": "Phụ lục II - Quy định chung — Phụ lục IIa. Nhật ký thi công xây dựng công trình",
+      "appendix_id": "phu_luc_ii",
+      "rel_path": "templates/phu_luc_ii/quy_dinh_chung_quy_dinh_chung_phu_luc_iia_nhat_ky_thi.md",
+      "sha256": "4444ac43a74a539046d2f24c5563952f277c6884630e4c63b38044155c5757b2",
+      "pdf_page_start": 69,
+      "pdf_page_end": 70,
       "referenced_by_clauses": [
         "dieu-15-khoan-13"
       ]
@@ -49,7 +49,7 @@
       "title": "BÁO CÁO VỀ CÔNG TÁC GIÁM SÁT THI CÔNG XÂY DỰNG CÔNG TRÌNH",
       "appendix_id": "phu_luc_iv",
       "rel_path": "templates/phu_luc_iv_bao_cao_ve_cong_tac_giam_sat_thi_cong_xay.md",
-      "sha256": "c8106fe3807b9e52cbecc16472e767dd9ab101fd7458265aae956d23e46dcc19",
+      "sha256": "22031b8f644d70c7ddc769ad6996b2053845c605a6254bdc599a19bbde0b81a4",
       "pdf_page_start": 73,
       "pdf_page_end": 77,
       "referenced_by_clauses": [
@@ -62,7 +62,7 @@
       "title": "THÔNG BÁO",
       "appendix_id": "phu_luc_v",
       "rel_path": "templates/phu_luc_v_thong_bao.md",
-      "sha256": "da2e2338ce01d2d8d366aa03e0702e65e20af39b28d2f4c73845fa9f8d9012b4",
+      "sha256": "a0f91cf231f81bbae3ae0b34aa1895f5d31c775201b5377660dfe81d93fbcda9",
       "pdf_page_start": 77,
       "pdf_page_end": 78,
       "referenced_by_clauses": [
@@ -75,7 +75,7 @@
       "title": "BÁO CÁO HOÀN THÀNH THI CÔNG XÂY DỰNG HẠNG MỤC CÔNG TRÌNH, CÔNG TRÌNH XÂY DỰNG",
       "appendix_id": "phu_luc_vi",
       "rel_path": "templates/phu_luc_vi_bao_cao_hoan_thanh_thi_cong_xay_dung_hang.md",
-      "sha256": "d10dce9b3451b4556ae29eff77fc0509d9725d9a3d60793fffa6da4c71c63bca",
+      "sha256": "10f0c1b50f576e8d7102e862f277cf0da866560cb467ff7ccca426973073daeb",
       "pdf_page_start": 79,
       "pdf_page_end": 83,
       "referenced_by_clauses": [
@@ -88,9 +88,9 @@
       "title": "THÔNG BÁO",
       "appendix_id": "phu_luc_viii",
       "rel_path": "templates/phu_luc_viii_thong_bao.md",
-      "sha256": "a93fc72bc668fcb722dc18b244e55584ded934b2ca76549870c63c6327165109",
+      "sha256": "0c09e5d7c44e5e57a7adb684e5060a4a1f1606cbd66ea8d01824c02e662646b8",
       "pdf_page_start": 83,
-      "pdf_page_end": 88,
+      "pdf_page_end": 84,
       "referenced_by_clauses": [
         "dieu-27-khoan-4"
       ]
@@ -101,7 +101,7 @@
       "title": "Phụ lục XIa. Báo cáo về việc kéo dài thời hạn sử dụng của công trình",
       "appendix_id": "phu_luc_xi",
       "rel_path": "templates/phu_luc_xi.md",
-      "sha256": "967903b5e75b5114b2d0461b7e3ee4bb83c558db5cbcecd6b2d587696d4e8477",
+      "sha256": "24babbc3c7343c81f9d27a8af0e671a49f8c9639668a5762650624f7b17f7d81",
       "pdf_page_start": 88,
       "pdf_page_end": 89,
       "referenced_by_clauses": []

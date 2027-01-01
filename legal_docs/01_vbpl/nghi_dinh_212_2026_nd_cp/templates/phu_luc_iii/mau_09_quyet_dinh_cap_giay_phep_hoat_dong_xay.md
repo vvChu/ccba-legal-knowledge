@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 09 - Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 09"
+title: Mẫu số 09 - Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 09
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 09: Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân
+# Mẫu số 09 — Quyết định cấp Giấy phép hoạt động xây dựng cho cá nhân
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 09**

@@ -12,4 +12,5 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 1 - Mức trọng tâm tiết diện ngang quy đổi.

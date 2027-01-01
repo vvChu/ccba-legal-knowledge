@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 05 - Bản khai kinh nghiệm công tác chuyên môn và xác định hạng của chứng chỉ hành nghề hoạt động xây dựng"
-document: "15/2021/NĐ-CP"
-appendix: "Phụ lục IV"
-form_number: "Mẫu số 05"
+title: Mẫu số 05 - Bản khai kinh nghiệm công tác chuyên môn và xác định hạng của chứng
+  chỉ hành nghề hoạt động xây dựng
+document: 15/2021/NĐ-CP
+appendix: Phụ lục IV
+form_number: Mẫu số 05
 type: form_template
 ---
 
-# Phụ lục IV — Mẫu số 05: Bản khai kinh nghiệm công tác chuyên môn và xác định hạng của chứng chỉ hành nghề hoạt động xây dựng
+# Mẫu số 05 — Bản khai kinh nghiệm công tác chuyên môn và xác định hạng của chứng chỉ hành nghề hoạt động xây dựng
 *(Kèm theo 15/2021/NĐ-CP)*
-
 ---
 
 **Mẫu số 05**

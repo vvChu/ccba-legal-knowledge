@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 07 - Cam kết nguồn cung cấp tài chính, tín dụng cho nhà đầu tư"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 07"
+title: Mẫu số 07 - Cam kết nguồn cung cấp tài chính, tín dụng cho nhà đầu tư
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục III
+form_number: Mẫu số 07
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 07: Cam kết nguồn cung cấp tài chính, tín dụng cho nhà đầu tư
+# Mẫu số 07 — Cam kết nguồn cung cấp tài chính, tín dụng cho nhà đầu tư
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 07**

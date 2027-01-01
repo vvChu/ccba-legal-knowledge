@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 04 - Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là tổ chức)"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 04"
+title: Mẫu số 04 - Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu
+  là tổ chức)
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 04
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 04: Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là tổ chức)
+# Mẫu số 04 — Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là tổ chức)
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 04**

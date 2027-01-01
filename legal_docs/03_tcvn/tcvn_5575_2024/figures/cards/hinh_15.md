@@ -12,5 +12,7 @@
 ## Chú dẫn & Chú thích
 
 **CHÚ DẪN:**
+
 - 1  Thanh đứng gối tựa; 3  Thanh cánh trên; 5  Thanh xiên gối tựa; 7  Thanh phân nhỏ
+
 - 2  Thanh đứng; 4  Thanh cánh dưới; 6  Thanh xiên

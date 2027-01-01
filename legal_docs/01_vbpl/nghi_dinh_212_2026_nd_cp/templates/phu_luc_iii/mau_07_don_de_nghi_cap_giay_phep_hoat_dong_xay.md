@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 07 - Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là cá nhân)"
-document: "212/2026/NĐ-CP"
-appendix: "Phụ lục III"
-form_number: "Mẫu số 07"
+title: Mẫu số 07 - Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu
+  là cá nhân)
+document: 212/2026/NĐ-CP
+appendix: Phụ lục III
+form_number: Mẫu số 07
 type: form_template
 ---
 
-# Phụ lục III — Mẫu số 07: Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là cá nhân)
+# Mẫu số 07 — Đơn đề nghị cấp giấy phép hoạt động xây dựng (Đối với nhà thầu là cá nhân)
 *(Kèm theo 212/2026/NĐ-CP)*
-
 ---
 
 **Mẫu số 07**

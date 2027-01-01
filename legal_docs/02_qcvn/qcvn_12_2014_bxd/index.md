@@ -12,10 +12,9 @@
 
 - [Toàn văn Quy phạm](./qcvn_12_2014_bxd.md) — Thân quy phạm nguyên văn có thẻ neo `#dieu-X`.
 - [Metadata & Đồ thị Pháp lý](./metadata.yaml) — Thuộc tính hiệu lực, nguồn gốc 4 hạng `pdf_origin` và quan hệ.
-- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `387` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
-- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `387` cặp đối soát.
+- [Cây Điều Khoản AST & Ngữ Cảnh Lân Cận](./clauses.json) — `382` nodes kèm `breadcrumb`, `pdf_page` và `adjacency` 1-hop.
+- [Bộ Kiểm Chuẩn Hỏi Đáp](./qa_benchmark.json) — `382` cặp đối soát.
 - [Bảng Tra Cứu Số Liệu 2D](./tables/) — `17` bảng CSV/JSON chuẩn hóa ([tables_catalog.json](./tables/tables_catalog.json)).
-- [Kho Biểu Mẫu Nguyên Tử](./templates/) — `1` biểu mẫu ASCII sạch ([templates_catalog.json](./templates/templates_catalog.json)).
 - [Phụ Lục Kỹ Thuật Chuyên Đề](./annexes/) — `13` phụ lục quy phạm độc lập.
 - [Danh Mục Sơ Đồ & Thẻ Thị Giác](./figures/figures_catalog.yaml) — Sơ đồ SVG/PNG 300 DPI & thẻ tham số.
 
@@ -39,7 +38,3 @@
 - [`bang_c_3`](./tables/csv/bang_c_3.csv): Bảng C.3 - Độ rọi nhỏ nhất cho phép tại các diện tích dùng chung trong nhà công cộng
 - [`bang_d_1`](./tables/csv/bang_d_1.csv): Bảng D.1 - Những biện pháp cần thiết để hạn chế chói lóa phản xạ từ bề mặt làm việc có đặc tính…
 - *(Xem đầy đủ `17` bảng tại [tables_catalog.json](./tables/tables_catalog.json))*
-
-## 4. Biểu Mẫu Hành Chính (`1` mẫu)
-
-- [bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy](./templates/bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy.md): template_id: "bieu_mau_hanh_chinh_qcvn_12_2014_bxd_quy" code: "bieu_mau_hanh_chinh_qcvn_12_2014…

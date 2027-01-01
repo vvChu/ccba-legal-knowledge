@@ -1,14 +1,14 @@
 ---
-title: "Mẫu số 01 - Tờ khai duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp"
-document: "20/2026/TT-BKHCN"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 01"
+title: Mẫu số 01 - Tờ khai duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở
+  hữu công nghiệp
+document: 20/2026/TT-BKHCN
+appendix: Phụ lục II
+form_number: Mẫu số 01
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 01: Tờ khai duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp
+# Mẫu số 01 — Tờ khai duy trì, gia hạn hiệu lực văn bằng bảo hộ đối tượng sở hữu công nghiệp
 *(Kèm theo 20/2026/TT-BKHCN)*
-
 ---
 
 **Mẫu số 01**

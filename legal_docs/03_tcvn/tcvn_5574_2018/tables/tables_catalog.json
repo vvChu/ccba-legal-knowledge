@@ -26,7 +26,7 @@
         "CHÚ THÍCH: Trong tiêu chuẩn này, các thuật ngữ “bê tông nhẹ” và “bê tông rỗng” được sử dụng để chỉ bê tông nhẹ có cấu trúc đặc chắc và bê tông nhẹ có cấu trúc rỗng (với độ rỗng lớn hơn 6 %)."
       ],
       "pdf_page_start": 15,
-      "pdf_page_end": 19,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
         "muc-6-1-1-6"
       ]
@@ -50,7 +50,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 15,
-      "pdf_page_end": 17,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
         "muc-6-1-1-6"
       ]
@@ -74,7 +74,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 15,
-      "pdf_page_end": 17,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
         "muc-6-1-1-6",
         "muc-m-4-2-2"
@@ -99,7 +99,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 16,
-      "pdf_page_end": 16,
+      "pdf_page_end": 17,
       "referenced_by_clauses": [
         "muc-6-1-1-6"
       ]
@@ -123,7 +123,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 16,
-      "pdf_page_end": 17,
+      "pdf_page_end": 16,
       "referenced_by_clauses": [
         "muc-6-1-1-6"
       ]
@@ -174,7 +174,7 @@
         "CHÚ THÍCH 4: Đối với bê tông tự ứng suất thì giá trị $R_{bt,n}$, $ R_{bt,ser}$ trong bảng cần được nhân thêm với hệ số 1,2."
       ],
       "pdf_page_start": 18,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "muc-6-1-2-1",
         "muc-6-1-2-2",
@@ -230,7 +230,7 @@
         "CHÚ THÍCH 5: Đối với bê tông nặng có cấp cường độ chịu nén từ B70 đến B100 thì giá trị cường độ chịu nén dọc trục tính toán $R_{b}$ và chịu kéo dọc trục tính toán $ R_{bt}$ đã được nhân thêm với hệ số giảm bổ sung $\\gamma_{b,br}$ để kể đến sự tăng độ giòn của bê tông cường độ cao do biến dạng từ biến giảm và lấy bằng $\\gamma_{bb,br}$ = (360 - B)/300, trong đó B là cấp cường độ chịu nén của bê tông."
       ],
       "pdf_page_start": 18,
-      "pdf_page_end": 21,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "muc-11-3-4",
         "muc-6-1-2-2",
@@ -265,7 +265,7 @@
       "footnotes_count": 0,
       "footnotes": [],
       "pdf_page_start": 20,
-      "pdf_page_end": 22,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "muc-6-1-2-2",
         "muc-6-1-2-3"
@@ -300,7 +300,7 @@
         "CHÚ THÍCH 3: Đối với bê tông cường độ cao (từ B70 đến B100) thì giá trị biến dạng tương đối trong bảng cần nhân thêm với hệ số (270-B)/210."
       ],
       "pdf_page_start": 20,
-      "pdf_page_end": 23,
+      "pdf_page_end": 20,
       "referenced_by_clauses": [
         "muc-6-1-3-2",
         "muc-6-1-4-2",
@@ -391,7 +391,7 @@
         "CHÚ THÍCH: Độ ẩm tương đối của không khí môi trường xung quanh lấy theo độ ẩm tương đối trung bình tháng của tháng nóng nhất đối với vùng xây dựng theo quy định hiện hành."
       ],
       "pdf_page_start": 23,
-      "pdf_page_end": 24,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
         "muc-6-1-3-4",
         "muc-6-1-3-6",
@@ -424,7 +424,7 @@
         "CHÚ THÍCH 2: Giới hạn chảy quy ước của cáp 7 sợi thường, 7 sợi nén chặt, 19 sợi theo TCVN 6284-4:1997 (ISO 6934-4:1991) trong bảng này lần lượt bằng 85 %, 88 % và 85 % giới hạn bền đối với các loại đường kính."
       ],
       "pdf_page_start": 27,
-      "pdf_page_end": 29,
+      "pdf_page_end": 28,
       "referenced_by_clauses": [
         "muc-6-2-2-1",
         "muc-6-2-2-2",
@@ -456,7 +456,7 @@
         "CHÚ THÍCH 2: Giới hạn chảy (theo ký hiệu cốt thép) và giới hạn chảy quy ước của cốt thép xem trong Bảng 12."
       ],
       "pdf_page_start": 27,
-      "pdf_page_end": 29,
+      "pdf_page_end": 28,
       "referenced_by_clauses": [
         "muc-11-3-5",
         "muc-6-2-2-2",
@@ -514,7 +514,7 @@
         "CHÚ THÍCH: Đối với các giá trị trung gian của $L_{0}$/h thì lấy các giá trị của φ theo nội suy tuyến tính."
       ],
       "pdf_page_start": 33,
-      "pdf_page_end": 34,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
         "muc-7-3-3"
       ]
@@ -768,7 +768,7 @@
         "CHÚ THÍCH: Các ký hiệu thép nêu trong bảng này chỉ gồm ký tự gốc nói lên tính chất cơ học. không ghi các ký tự đuôi nói lên các đặc điểm khác. Ký hiệu đầy đủ xem trong các tiêu chuẩn tương ứng của từng quốc gia."
       ],
       "pdf_page_start": 105,
-      "pdf_page_end": 108,
+      "pdf_page_end": 105,
       "referenced_by_clauses": [
         "muc-c-2"
       ]
@@ -887,7 +887,7 @@
         "CHÚ THÍCH 6: Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo lấy theo Phụ lục N."
       ],
       "pdf_page_start": 123,
-      "pdf_page_end": 126,
+      "pdf_page_end": 125,
       "referenced_by_clauses": [
         "muc-m-3-7",
         "muc-m-3-8",
@@ -913,12 +913,12 @@
       ],
       "csv_path": "tables/csv/bang_m_2.csv",
       "json_path": "tables/json/bang_m_2.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
         "Các ký hiệu trong bảng: Q là trọng lượng của một người lấy bằng 0,8 kN. α là hệ số, lấy bằng 1,0 đối với cấu kiện tính theo sơ đồ dầm và bằng 0,6 đối với các cấu kiện còn lại (ví dụ, khi bản sàn kê theo ba hoặc bốn cạnh). a là bước dầm, xà, chiều rộng của bản sàn, tính bằng mét (m). L là nhịp tính toán của cấu kiện, tính bằng mét (m)."
       ],
       "pdf_page_start": 125,
-      "pdf_page_end": 126,
+      "pdf_page_end": 125,
       "referenced_by_clauses": [
         "muc-m-4-2-2"
       ]
@@ -941,13 +941,13 @@
       ],
       "csv_path": "tables/csv/bang_m_3.csv",
       "json_path": "tables/json/bang_m_3.json",
-      "footnotes_count": 3,
+      "footnotes_count": 2,
       "footnotes": [
         "Các ký hiệu trong bảng: h là chiều cao từ mặt trên của móng đến đỉnh của đường ray cầu trục (đối với nhà 1 tầng và cầu cạn ngoài trời hoặc trong nhà) hoặc khoảng cách từ trục dầm sàn đến đỉnh của đường ray cầu trục (đối với các tầng trên của nhà nhiều tầng); L là nhịp tính toán của cấu kiện (dầm).",
         "CHÚ THÍCH: Nhóm chế độ làm việc của cầu trục lấy theo Phụ lục N."
       ],
       "pdf_page_start": 125,
-      "pdf_page_end": 127,
+      "pdf_page_end": 126,
       "referenced_by_clauses": [
         "muc-m-4-3-1"
       ]
@@ -970,7 +970,7 @@
       ],
       "csv_path": "tables/csv/bang_m_4.csv",
       "json_path": "tables/json/bang_m_4.json",
-      "footnotes_count": 6,
+      "footnotes_count": 5,
       "footnotes": [
         "Các ký hiệu trong bảng: h là chiều cao nhà nhiều tầng, lấy bằng khoảng cách từ mặt móng đến trục của xà đỡ mái. $h_{s}$ là chiều cao tầng của nhà một tầng, lấy bằng khoảng cách từ mặt móng đến mặt dưới của kết cấu vì kèo; trong nhà nhiều tầng: đối với tầng dưới - bằng khoảng cách từ trên mặt móng đến trục của xà đỡ sàn mái; đối với các tầng còn lại - bằng khoảng cách giữa các trục của các xà liền kề.",
         "CHÚ THÍCH 1: Đối với các giá trị trung gian của $h_{s}$ (theo mục 3) thì chuyển vị ngang giới hạn cần được xác định bằng nội suy tuyến tính.",
@@ -979,7 +979,7 @@
         "CHÚ THÍCH 4: Đối với nhà một tầng có tường treo (cũng như khi không có tấm cứng của mái) và khung giá nhiều tầng, chuyển vị ngang giới hạn cho phép tăng lên 30 % (nhưng không lớn hơn $h_{s}$/150)."
       ],
       "pdf_page_start": 126,
-      "pdf_page_end": 127,
+      "pdf_page_end": 126,
       "referenced_by_clauses": [
         "muc-m-3-9",
         "muc-m-4-4-1",

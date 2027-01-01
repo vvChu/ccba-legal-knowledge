@@ -1,14 +1,13 @@
 ---
-title: "Mẫu số 09 - Đề xuất về kỹ thuật"
-document: "03/2024/TT-BKHĐT"
-appendix: "Phụ lục II"
-form_number: "Mẫu số 09"
+title: Mẫu số 09 - Đề xuất về kỹ thuật
+document: 03/2024/TT-BKHĐT
+appendix: Phụ lục II
+form_number: Mẫu số 09
 type: form_template
 ---
 
-# Phụ lục II — Mẫu số 09: Đề xuất về kỹ thuật
+# Mẫu số 09 — Đề xuất về kỹ thuật
 *(Kèm theo 03/2024/TT-BKHĐT)*
-
 ---
 
 **Mẫu số 09**
