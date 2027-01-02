@@ -1821,6 +1821,7 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
     import csv as _csv
 
     from ccba_legal import (
+        apply_verified_formula_and_table_overrides_v25,
         build_synthetic_headers_v25,
         build_table_rows_dicts,
         clean_math_html_br_in_rows_v25,
@@ -1833,6 +1834,7 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
         is_signature_block_table_v25,
         merge_duplicate_continuation_tables_v25,
         prune_trailing_orphan_columns_v25,
+        rehydrate_broken_grid_tables_from_docx_v25,
         repair_span_and_group_rows_v25,
     )
 
@@ -1845,6 +1847,8 @@ def _repair_tables_compartment_v25(bundle_dir: Path) -> int:
 
     repaired = merge_duplicate_continuation_tables_v25(bundle_dir)
     repaired += distribute_vbhn_bracketed_endnotes_v25(bundle_dir)
+    repaired += rehydrate_broken_grid_tables_from_docx_v25(bundle_dir)
+    repaired += apply_verified_formula_and_table_overrides_v25(bundle_dir)
 
     cat_obj: dict[str, Any] | None = None
     if cat_path.is_file():
@@ -2681,7 +2685,10 @@ def _upgrade_single_bundle_v25(
             if patched_md != primary_md_text:
                 primary_md_path.write_text(patched_md, encoding="utf-8")
 
+        from ccba_legal import normalize_markdown_inline_tables_and_headings_v25
+
         _sanitize_bundle_markdown_and_stub_templates_v25(bundle_dir)
+        normalize_markdown_inline_tables_and_headings_v25(bundle_dir)
         if (bundle_dir / "tables").is_dir():
             _repair_tables_compartment_v25(bundle_dir)
         if (bundle_dir / "tables").is_dir():

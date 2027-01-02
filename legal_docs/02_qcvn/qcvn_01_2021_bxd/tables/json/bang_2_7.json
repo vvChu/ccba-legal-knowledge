@@ -7,43 +7,40 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 4,
-  "columns_count": 5,
+  "rows_count": 3,
+  "columns_count": 6,
   "headers": [
     "Bề rộng đường tiếp giáp với lô đất xây dựng công trình (m)",
-    "Chiều cao xây dựng công trình (m)",
-    "",
-    "",
-    ""
+    "Chiều cao xây dựng công trình (m) — < 19",
+    "Chiều cao xây dựng công trình (m) — 19 ÷< 22",
+    "Chiều cao xây dựng công trình (m) — 22 ÷< 28",
+    "Chiều cao xây dựng công trình (m) — ≥ 28",
+    "≥ 28"
   ],
   "rows": [
     {
-      "Bề rộng đường tiếp giáp với lô đất xây dựng công trình (m)": "Bề rộng đường tiếp giáp với lô đất xây dựng công trình (m)",
-      "Chiều cao xây dựng công trình (m)": "< 19",
-      "col_3": "19 ÷< 22",
-      "col_4": "22 ÷< 28",
-      "col_5": "≥ 28"
-    },
-    {
       "Bề rộng đường tiếp giáp với lô đất xây dựng công trình (m)": "<19",
-      "Chiều cao xây dựng công trình (m)": "0",
-      "col_3": "3",
-      "col_4": "4",
-      "col_5": "6"
+      "Chiều cao xây dựng công trình (m) — < 19": "0",
+      "Chiều cao xây dựng công trình (m) — 19 ÷< 22": "3",
+      "Chiều cao xây dựng công trình (m) — 22 ÷< 28": "4",
+      "Chiều cao xây dựng công trình (m) — ≥ 28": "6",
+      "≥ 28": "6"
     },
     {
       "Bề rộng đường tiếp giáp với lô đất xây dựng công trình (m)": "19÷<22",
-      "Chiều cao xây dựng công trình (m)": "0",
-      "col_3": "3",
-      "col_4": "6",
-      "col_5": ""
+      "Chiều cao xây dựng công trình (m) — < 19": "0",
+      "Chiều cao xây dựng công trình (m) — 19 ÷< 22": "0",
+      "Chiều cao xây dựng công trình (m) — 22 ÷< 28": "3",
+      "Chiều cao xây dựng công trình (m) — ≥ 28": "6",
+      "≥ 28": "6"
     },
     {
       "Bề rộng đường tiếp giáp với lô đất xây dựng công trình (m)": "≥22",
-      "Chiều cao xây dựng công trình (m)": "0",
-      "col_3": "6",
-      "col_4": "",
-      "col_5": ""
+      "Chiều cao xây dựng công trình (m) — < 19": "0",
+      "Chiều cao xây dựng công trình (m) — 19 ÷< 22": "0",
+      "Chiều cao xây dựng công trình (m) — 22 ÷< 28": "0",
+      "Chiều cao xây dựng công trình (m) — ≥ 28": "6",
+      "≥ 28": "6"
     }
   ],
   "footnotes": []

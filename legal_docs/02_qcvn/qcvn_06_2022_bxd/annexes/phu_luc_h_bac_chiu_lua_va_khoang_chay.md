@@ -52,9 +52,8 @@ Cần tuân thủ thêm các quy định bổ sung tại H.2.2 đến H.2.12 đ�
 
 ### <a id="bang-h-2" name="bang-h-2"></a>Bảng H.2 - Nhà công cộng
 
-| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Chiều cao PCCC lớn nhất cho phép của nhà, m | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) |
+| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Chiều cao PCCC lớn nhất cho phép của nhà, m | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) — 1 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) — 2 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) — 3 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) — 4,5 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) — 6 đến 9 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2, với số tầng trên mặt đất (không tính tầng kỹ thuật trên cùng) — 10 đến 16 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Chiều cao PCCC lớn nhất cho phép của nhà, m | 1 | 2 | 3 | 4,5 | 6 đến 9 | 10 đến 16 |
 | I | S0 | 50 | 6 000 | 5 000 | 5 000 | 5 000 | 5 000 | 2 500 |
 | II | S0 | 50 | 6 000 | 4 000 | 4 000 | 4 000 | 4 000 | 2 200 |
 | II | S1 | 28 | 5 000 | 3 000 | 3 000 | 2 000 | 1 200 | - |
@@ -103,9 +102,8 @@ Bậc chịu lửa, cấp nguy hiểm cháy kết cấu, chiều cao PCCC lớn 
 
 ### <a id="bang-h-4" name="bang-h-4"></a>Bảng H.4 - Nhà của các cơ sở thương mại (nhóm F3.1)
 
-| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu | Chiều cao PCCC lớn nhất cho phép của nhà, m | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 |
+| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu | Chiều cao PCCC lớn nhất cho phép của nhà, m | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — 1 tầng | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — 2 tầng | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — 3 đến 5 tầng |
 | --- | --- | --- | --- | --- | --- |
-| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu | Chiều cao PCCC lớn nhất cho phép của nhà, m | 1 tầng | 2 tầng | 3 đến 5 tầng |
 | I, II | S0 | 28 | 3 500 | 3 000 | 2 500 |
 | III | S0, S1 | 8 | 2 000 | 1 000 | - |
 | IV | S0 | 3 | 1 000 | - | - |
@@ -328,7 +326,7 @@ Trường hợp bố trí các công năng đa khoa ngoại trú (nhóm F3.4) v�
 
 > *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
 
-H.2.11.1  Các nhà ngủ của cơ sở điều dưỡng không được cao quá 28 m (hoặc 9 tầng). Trường hợp cao quá 28 m (hoặc quá 9 tầng) phải tuân thủ các yêu cầu bổ sung như quy định tại H.2.9.1. Bậc chịu lửa của nhà từ 2 tầng trở lên không được thấp hơn bậc II, cấp nguy hiểm cháy kết cấu không thấp hơn S0.
+H.2.11.1  Các nhà ngủ của cơ sở điều dưỡng không được cao quá 28 m (hoặc 9 tầng). Trường hợp cao quá 28 m (hoặc quá 9 tầng) phải tuân thủ các yêu cầu bổ sung như quy định tại H.2.9.1.
 
 <a id="muc-H-2-1-1-2"></a>
 ### H.2.11.2  Đối với nhà ngủ của cơ sở điều dưỡng cao hơn 2 tầng, bậc chịu lửa phải không thấp hơn bậc II, cấp nguy hiểm cháy kết cấu S0.
@@ -382,19 +380,7 @@ H.2.11.1  Các nhà ngủ của cơ sở điều dưỡng không được cao qu
 ### H.2.12.9  Chiều cao PCCC lớn nhất cho phép bố trí các gian giảng đường, khán phòng, phòng hội nghị, hội thảo, gian tập thể thao không có khán giả và các gian phòng khác có công năng tương tự trong nhà có công năng bất kỳ được quy định tại Bảng H.8 có kể đến bậc chịu lửa, cấp nguy hiểm cháy kết cấu của nhà và sức chứa của gian.
 
 
-<a id="muc-H-2-12-10"></a><a id="muc-H-2-1-2-1-0"></a>
-### H.2.12.10  Xác định chiều cao PCCC theo số tầng trên mặt đất
-
-> *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
-
-Chiều cao PCCC lớn nhất cho phép của nhà tại các bảng H.5, H.6 và H.7 có thể xác định không theo giá trị mét, mà theo số tầng trên mặt đất không kể tầng kỹ thuật trên cùng (giá trị trong ngoặc đơn tại cột 4 của các bảng, nếu có) khi nhà được trang bị hệ thống báo cháy tự động hoặc hệ thống chữa cháy tự động.
-
-
 ### <a id="bang-h-8" name="bang-h-8"></a>Bảng H.8 - Chiều cao PCCC lớn nhất cho phép bố trí một số gian phòng
-
-> [!NOTE]
-> **Bổ sung vào cuối CHÚ THÍCH 2 của Bảng H.8 như sau: (Thông tư số 09/2023/TT-BXD):**
-> “Trường hợp nhà được trang bị hệ thống báo cháy tự động hoặc hệ thống chữa cháy tự động, hoặc nếu nhà có tối thiểu hai cầu thang thoát nạn thỏa mãn yêu cầu của quy chuẩn này thì chiều cao bố trí các gian phòng trên tuân thủ Bảng H.8."
 
 | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Sức chứa của gian phòng, chỗ | Chiều cao PCCC lớn nhất cho phép bố trí gian phòng, m |
 | --- | --- | --- | --- |
@@ -403,7 +389,7 @@ Chiều cao PCCC lớn nhất cho phép của nhà tại các bảng H.5, H.6 v�
 | I, II | S0, S1 | > 600 | 9 |
 | III | S0 | ≤ 300 | 9 |
 | III | S0, S1 | ≤ 600 | 3 |
-| IV | S0, S1, S2, S3 | ≤ 100 | 3 | |
+| IV | S0, S1, S2, S3 | ≤ 100 | 3 |
 
 _CHÚ THÍCH:_
 
@@ -412,6 +398,14 @@ _CHÚ THÍCH:_
 **CHÚ THÍCH 2:** Trong các nhà trẻ, mầm non, mẫu giáo, các cơ sở dưỡng lão và chăm sóc người khuyết tật (không phải kiểu căn hộ), bệnh viện, các nhà ngủ của cơ sở giáo dục nội trú và các cơ sở trẻ em, cơ sở chăm sóc sức khỏe trẻ em (nhóm F1.1), không cho phép bố trí các gian phòng nói trên cao quá tầng 2, còn đối với các trường học (nhóm F4.1) - không cho phép cao quá tầng 3. Trường hợp nhà được trang bị hệ thống báo cháy tự động hoặc hệ thống chữa cháy tự động, hoặc nếu nhà có tối thiểu hai cầu thang thoát nạn thỏa mãn yêu cầu của quy chuẩn này thì chiều cao bố trí các gian phòng trên tuân thủ Bảng H.8.
 
 **CHÚ THÍCH 3:** Tổng sức chứa của các gian phòng đặt trên cùng một tầng không được vượt quá giá trị cho phép trong bảng này (trừ trường hợp các gian phòng đặt ở các khoang cháy khác nhau).
+
+
+<a id="muc-H-2-12-10"></a><a id="muc-H-2-1-2-1-0"></a>
+### H.2.12.10  Xác định chiều cao PCCC theo số tầng trên mặt đất
+
+> *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
+
+Chiều cao PCCC lớn nhất cho phép của nhà tại các bảng H.5, H.6 và H.7 có thể xác định không theo giá trị mét, mà theo số tầng trên mặt đất không kể tầng kỹ thuật trên cùng (giá trị trong ngoặc đơn tại cột 4 của các bảng, nếu có) khi nhà được trang bị hệ thống báo cháy tự động hoặc hệ thống chữa cháy tự động, và chiều cao PCCC của nhà không quá 28 m.
 
 <a id="muc-H-3"></a>
 ### H.3  Nhà hành chính - phụ trợ của cơ sở sản xuất và kho
@@ -454,9 +448,8 @@ Khi trang bị chữa cháy tự động toàn nhà cho nhà sản xuất, cho p
 >
 > "CHÚ THÍCH: Những chỗ có ký hiệu “-” thì cho phép áp dụng tài liệu chuẩn NFPA 5000 [1] hoặc tiêu chuẩn tương đương khác để xác định chiều cao và diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy tương ứng với giới hạn chịu lửa của các kết cấu, cấu kiện nhà và các điều kiện khác.".
 
-| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Diện tích lớn nhất cho phép của một tảng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tảng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tảng nhà trong phạm vi một khoang cháy, m2 |
+| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Diện tích lớn nhất cho phép của một tảng nhà trong phạm vi một khoang cháy, m2 — Nhà 1 tầng | Diện tích lớn nhất cho phép của một tảng nhà trong phạm vi một khoang cháy, m2 — Nhà 2 tầng | Diện tích lớn nhất cho phép của một tảng nhà trong phạm vi một khoang cháy, m2 — Nhà từ 3 tầng trở lên |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Nhà 1 tầng | Nhà 2 tầng | Nhà từ 3 tầng trở lên |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) |
 | A | 36 | I, II | S0 | Không hạn chế | 5 200 | 3 500 |
 | A | 24 | III | S0 | 7 800 | 3 500 | 2 600 |
@@ -511,9 +504,8 @@ Bậc chịu lửa, cấp nguy hiểm cháy kết cấu, chiều cao nhà lớn 
 >
 > CHÚ THÍCH 2: Nhà hạng D bậc V lấy tương đương như nhà hạng E bậc V.”.
 
-| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 |
+| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — Nhà 1 tầng | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — Nhà 2 tầng | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — Nhà từ 3 tầng trở lên |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Nhà 1 tầng | Nhà 2 tầng | Nhà từ 3 tầng trở lên |
 | C | 36 | I, II | S0 | Không hạn chế | 25 000 | 10 400 |
 | C | 18 | III | S0 | 25 000 | 10 400 | 5 200 |
 | C | 12 | IV | S0, S1 | 25 000 | 10 400 | - |
@@ -565,9 +557,8 @@ _GHI CHÚ CHỈ SỐ PHỤ:_
 >
 > “CHÚ THÍCH 3: Đối với các nhà gara để xe bậc IV và từ 2 tầng trở lên, trong trường hợp chủ công trình/cơ sở không có yêu cầu về hạn chế thiệt hại đối với các xe trong gara, cho phép không bảo vệ chịu lửa các sàn tầng với điều kiện các cầu thang thoát nạn từ các tầng trên được bố trí sát biên nhà.”.
 
-| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 |
+| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — Nhà 1 tầng | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — Nhà 2 tầng | Diện tích lớn nhất cho phép của một tầng nhà trong phạm vi một khoang cháy, m2 — Nhà từ 3 tầng trở lên |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hạng nguy hiểm cháy nổ của nhà hoặc khoang cháy | Chiều cao lớn nhất cho phép của nhà<sup>1)</sup>, m | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Nhà 1 tầng | Nhà 2 tầng | Nhà từ 3 tầng trở lên |
 | (1) | (2) | (3) | (4) | (5) | (6) | (7) |
 | A | Không quy định | I, II | S0 | 5 200 | - | - |
 | A | Không quy định | III | S0 | 4 400 | - | - |

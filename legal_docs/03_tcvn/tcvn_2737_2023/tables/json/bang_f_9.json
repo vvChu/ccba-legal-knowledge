@@ -7,125 +7,117 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 13,
+  "rows_count": 12,
   "columns_count": 6,
   "headers": [
     "Loại sơ đồ",
     "α,°",
-    "Giá trị $c_{e}$",
-    "",
-    "",
-    ""
+    "Giá trị ce — ce1",
+    "Giá trị ce — ce2",
+    "Giá trị ce — ce3",
+    "Giá trị ce — ce4"
   ],
   "rows": [
     {
-      "Loại sơ đồ": "Loại sơ đồ",
-      "α,°": "α,°",
-      "Giá trị $c_{e}$": "$c_{e1}$",
-      "col_4": "$c_{e2}$",
-      "col_5": "$c_{e3}$",
-      "col_6": "$c_{e4}$"
-    },
-    {
       "Loại sơ đồ": "I",
       "α,°": "10",
-      "Giá trị $c_{e}$": "0,5",
-      "col_4": "&nbsp;&nbsp;\\- 1,3",
-      "col_5": "&nbsp;&nbsp;\\- 1,1",
-      "col_6": "0,0"
+      "Giá trị ce — ce1": "0,5",
+      "Giá trị ce — ce2": "- 1,3",
+      "Giá trị ce — ce3": "- 1,1",
+      "Giá trị ce — ce4": "0,0"
     },
     {
       "Loại sơ đồ": "I",
       "α,°": "20",
-      "Giá trị $c_{e}$": "1,1",
-      "col_4": "0,0",
-      "col_5": "-0,4",
-      "col_6": ""
+      "Giá trị ce — ce1": "1,1",
+      "Giá trị ce — ce2": "0,0",
+      "Giá trị ce — ce3": "0,0",
+      "Giá trị ce — ce4": "-0,4"
     },
     {
       "Loại sơ đồ": "I",
       "α,°": "30",
-      "Giá trị $c_{e}$": "2,1",
-      "col_4": "0,9",
-      "col_5": "0,6",
-      "col_6": "0,0"
+      "Giá trị ce — ce1": "2,1",
+      "Giá trị ce — ce2": "0,9",
+      "Giá trị ce — ce3": "0,6",
+      "Giá trị ce — ce4": "0,0"
     },
     {
       "Loại sơ đồ": "II",
       "α,°": "10",
-      "Giá trị $c_{e}$": "0,0",
-      "col_4": "&nbsp;&nbsp;\\- 1,1",
-      "col_5": "&nbsp;&nbsp;\\- 1,5",
-      "col_6": "0,0"
+      "Giá trị ce — ce1": "0,0",
+      "Giá trị ce — ce2": "- 1,1",
+      "Giá trị ce — ce3": "- 1,5",
+      "Giá trị ce — ce4": "0,0"
     },
     {
       "Loại sơ đồ": "II",
       "α,°": "20",
-      "Giá trị $c_{e}$": "1,5",
-      "col_4": "0,5",
-      "col_5": "0,0",
-      "col_6": ""
+      "Giá trị ce — ce1": "1,5",
+      "Giá trị ce — ce2": "0,5",
+      "Giá trị ce — ce3": "0,0",
+      "Giá trị ce — ce4": "0,0"
     },
     {
       "Loại sơ đồ": "II",
       "α,°": "30",
-      "Giá trị $c_{e}$": "2,0",
-      "col_4": "0,8",
-      "col_5": "0,4",
-      "col_6": ""
+      "Giá trị ce — ce1": "2,0",
+      "Giá trị ce — ce2": "0,8",
+      "Giá trị ce — ce3": "0,4",
+      "Giá trị ce — ce4": "0,4"
     },
     {
       "Loại sơ đồ": "III",
       "α,°": "10",
-      "Giá trị $c_{e}$": "1,4",
-      "col_4": "0,4",
-      "col_5": "-",
-      "col_6": ""
+      "Giá trị ce — ce1": "1,4",
+      "Giá trị ce — ce2": "0,4",
+      "Giá trị ce — ce3": "-",
+      "Giá trị ce — ce4": "-"
     },
     {
       "Loại sơ đồ": "III",
       "α,°": "20",
-      "Giá trị $c_{e}$": "1,8",
-      "col_4": "0,5",
-      "col_5": "-",
-      "col_6": ""
+      "Giá trị ce — ce1": "1,8",
+      "Giá trị ce — ce2": "0,5",
+      "Giá trị ce — ce3": "-",
+      "Giá trị ce — ce4": "-"
     },
     {
       "Loại sơ đồ": "III",
       "α,°": "30",
-      "Giá trị $c_{e}$": "2,2",
-      "col_4": "0,6",
-      "col_5": "-",
-      "col_6": ""
+      "Giá trị ce — ce1": "2,2",
+      "Giá trị ce — ce2": "0,6",
+      "Giá trị ce — ce3": "-",
+      "Giá trị ce — ce4": "-"
     },
     {
       "Loại sơ đồ": "IV",
       "α,°": "10",
-      "Giá trị $c_{e}$": "1,3",
-      "col_4": "0,2",
-      "col_5": "-",
-      "col_6": ""
+      "Giá trị ce — ce1": "1,3",
+      "Giá trị ce — ce2": "0,2",
+      "Giá trị ce — ce3": "-",
+      "Giá trị ce — ce4": "-"
     },
     {
       "Loại sơ đồ": "IV",
       "α,°": "20",
-      "Giá trị $c_{e}$": "1,4",
-      "col_4": "0,3",
-      "col_5": "-",
-      "col_6": ""
+      "Giá trị ce — ce1": "1,4",
+      "Giá trị ce — ce2": "0,3",
+      "Giá trị ce — ce3": "-",
+      "Giá trị ce — ce4": "-"
     },
     {
       "Loại sơ đồ": "IV",
       "α,°": "30",
-      "Giá trị $c_{e}$": "1,6",
-      "col_4": "0,4",
-      "col_5": "-",
-      "col_6": ""
+      "Giá trị ce — ce1": "1,6",
+      "Giá trị ce — ce2": "0,4",
+      "Giá trị ce — ce3": "-",
+      "Giá trị ce — ce4": "-"
     }
   ],
   "footnotes": [
-    "CHÚ THÍCH 1: Đối với các giá trị âm của $c_{e1}, c_{e2}, c_{e3}, c_{e4}$, hướng áp lực trên các sơ đồ cần được thay thế ngược lại.",
-    "CHÚ THÍCH 2: Đối với mái che lượn sóng, hệ số khí động ma sát $c_f = 0{,}04$.",
+    "CHÚ THÍCH 1: Đối với các giá trị âm của ce1, ce2, ce3, ce4, hướng áp lực trên các sơ đồ cần được thay thế ngược lại.",
+    "CHÚ THÍCH 2: Đối với mái che lượn sóng, hệ số khí động ma sát cf = 0,04.",
     "CHÚ THÍCH 3: Đối với mái che nằm ngang, phải xét hai phương án chất tải ứng với các sơ đồ III và IV với $\\alpha = 10^\\circ$."
   ]
 }

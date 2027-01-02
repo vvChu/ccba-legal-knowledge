@@ -40,9 +40,8 @@ VÍ DỤ: Một số vật liệu thực tế được xếp vào loại vật l
 
 ### <a id="bang-b-1" name="bang-b-1"></a>Bảng B.1 - Nhóm vật liệu cháy theo tính cháy
 
-| Nhóm cháy của vật liệu | Các thông số cháy | Các thông số cháy | Các thông số cháy | Các thông số cháy |
+| Nhóm cháy của vật liệu | Các thông số cháy — Nhiệt độ khí trong ống thoát khói, T,°C | Các thông số cháy — Mức độ hư hỏng làm giảm chiều dài mẫu, L, % | Các thông số cháy — Mức độ hư hỏng làm giảm khối lượng mẫu, m, % | Các thông số cháy — Khoảng thời gian tự cháy, s |
 | --- | --- | --- | --- | --- |
-| Nhóm cháy của vật liệu | Nhiệt độ khí trong ống thoát khói, T,°C | Mức độ hư hỏng làm giảm chiều dài mẫu, L, % | Mức độ hư hỏng làm giảm khối lượng mẫu, m, % | Khoảng thời gian tự cháy, s |
 | Ch1 - cháy yếu | ≤ 135 | ≤ 65 | ≤ 20 | 0 |
 | Ch2 - cháy vừa phải | ≤ 235 | ≤ 85 | ≤ 50 | ≤ 30 |
 | Ch3 - cháy mạnh vừa | ≤ 450 | > 85 | ≤ 50 | ≤ 300 |
@@ -99,9 +98,8 @@ _CHÚ THÍCH: Hệ số sinh khói của vật liệu được xác định theo
 
 ### <a id="bang-b-5" name="bang-b-5"></a>Bảng B.5 - Nhóm vật liệu cháy theo độc tính
 
-| Nhóm độc tính của vật liệu | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ |
+| Nhóm độc tính của vật liệu | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ — 5 | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ — 15 | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ — 30 | Chỉ số HCL50, g/m3, tương ứng với thời gian, min, để lộ — 60 |
 | --- | --- | --- | --- | --- |
-| Nhóm độc tính của vật liệu | 5 | 15 | 30 | 60 |
 | ĐT1 - độc tính thấp | > 210 | > 150 | > 120 | > 90 |
 | ĐT2 - độc tính vừa phải | > 70 và ≤ 210 | > 50 và ≤ 150 | > 40 và ≤ 120 | > 30 và ≤ 90 |
 | ĐT3 - độc tính cao | > 25 và ≤ 70 | > 17 và ≤ 50 | > 13 và ≤ 40 | > 10 và ≤ 30 |
@@ -114,9 +112,8 @@ _CHÚ THÍCH: Các thông số thử nghiệm và tính toán chỉ số HCL50 t
 
 ### <a id="bang-b-6" name="bang-b-6"></a>Bảng B.6 - cấp nguy hiểm cháy của vật liệu
 
-| Đặc tính kỹ thuật về cháy của vật liệu | Cấp nguy hiểm cháy của vật liệu | Cấp nguy hiểm cháy của vật liệu | Cấp nguy hiểm cháy của vật liệu | Cấp nguy hiểm cháy của vật liệu | Cấp nguy hiểm cháy của vật liệu | Cấp nguy hiểm cháy của vật liệu |
+| Đặc tính kỹ thuật về cháy của vật liệu | Cấp nguy hiểm cháy của vật liệu — CV0 | Cấp nguy hiểm cháy của vật liệu — CV1 | Cấp nguy hiểm cháy của vật liệu — CV2 | Cấp nguy hiểm cháy của vật liệu — CV3 | Cấp nguy hiểm cháy của vật liệu — CV4 | Cấp nguy hiểm cháy của vật liệu — CV5 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Đặc tính kỹ thuật về cháy của vật liệu | CV0 | CV1 | CV2 | CV3 | CV4 | CV5 |
 | 1. Tính cháy | Không cháy | Ch1 | Ch1 | Ch2 | Ch3 | Ch4 |
 | 2. Tính bắt cháy | - | BC1 | BC2 | BC2 | BC2 | BC3 |
 | 3. Khả năng sinh khói | - | SK2 | SK2 | SK3 | SK3 | SK3 |
@@ -127,9 +124,8 @@ _CHÚ THÍCH: Danh mục các chỉ tiêu về tính nguy hiểm cháy của v�
 
 ### <a id="bang-b-7" name="bang-b-7"></a>Bảng B.7 - Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng
 
-| Công dụng của vật liệu xây dựng | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng |
+| Công dụng của vật liệu xây dựng | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng — Nhóm về tính cháy | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng — Nhóm về tính lan truyền lửa trên bề mặt | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng — Nhóm về tính bắt cháy | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng — Nhóm về khả năng sinh khói | Danh mục các chỉ tiêu về tính nguy hiểm cháy cần thiết phụ thuộc vào công dụng của vật liệu xây dựng — Nhóm về độc tính của sản phẩm cháy |
 | --- | --- | --- | --- | --- | --- |
-| Công dụng của vật liệu xây dựng | Nhóm về tính cháy | Nhóm về tính lan truyền lửa trên bề mặt | Nhóm về tính bắt cháy | Nhóm về khả năng sinh khói | Nhóm về độc tính của sản phẩm cháy |
 | 1. Vật liệu hoàn thiện tường và trần, bao gồm cả các lớp phủ từ sơn, men, véc ni<sup>1)</sup> | + | - | + | + | + |
 | 2. Vật liệu phủ sàn, bao gồm cả thảm | - | + | + | + | + |
 | 3. Vật liệu lợp mái | + | + | + | - | - |

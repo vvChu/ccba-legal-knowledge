@@ -78,26 +78,26 @@
       "NỘI DUNG CHI PHÍ": "Chi phí xây dựng trước thuế",
       "CÁCH TÍNH": "(T + GT + TL)",
       "GIÁ TRỊ": "",
-      "KÝ HIỆU": "GXDTT"
+      "KÝ HIỆU": "G<sub>XDTT</sub>"
     },
     {
       "STT": "IV",
       "NỘI DUNG CHI PHÍ": "Thuế giá trị gia tăng",
-      "CÁCH TÍNH": "GXDTT x TGTGT",
+      "CÁCH TÍNH": "G<sub>XDTT</sub> x T<sup>GTGT</sup>",
       "GIÁ TRỊ": "",
       "KÝ HIỆU": "GTGT"
     },
     {
       "STT": "",
       "NỘI DUNG CHI PHÍ": "CHI PHÍ XÂY DỰNG SAU THUẾ",
-      "CÁCH TÍNH": "GXDTT + GTGT",
+      "CÁCH TÍNH": "G<sub>XDTT</sub> + GTGT",
       "GIÁ TRỊ": "",
       "KÝ HIỆU": ""
     },
     {
       "STT": "V",
       "NỘI DUNG CHI PHÍ": "Chi phí nhà tạm để ở và điều hành thi công",
-      "CÁCH TÍNH": "GXDTT x Tỷ lệ x TGTGT",
+      "CÁCH TÍNH": "G<sub>XDTT</sub> x Tỷ lệ x T<sup>GTGT</sup>",
       "GIÁ TRỊ": "",
       "KÝ HIỆU": "LT"
     }

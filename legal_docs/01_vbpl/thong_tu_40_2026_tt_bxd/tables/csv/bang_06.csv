@@ -6,7 +6,7 @@ I,CHI PHÍ TRỰC TIẾP,VL + NC + M,,T
 3,Chi phí máy và thiết bị thi công,,,M
 II,CHI PHÍ GIÁN TIẾP,NC x Tỷ lệ,,GT
 III,THU NHẬP CHỊU THUẾ TÍNH TRƯỚC,(T + GT) x Tỷ lệ,,TL
-,Chi phí thực hiện bảo dưỡng công trình trước thuế,(T + GT + TL),,GTHBDTT
-IV,THUẾ GIÁ TRỊ GIA TĂNG,GTHBDTT x TGTGT,,GTGT
-,Chi phí thực hiện bảo dưỡng công trình sau thuế,GTHBDTT + GTGT,,GTHBD
-V,Chi phí nhà tạm,GTHBD x Tỷ lệ,,LT
+,Chi phí thực hiện bảo dưỡng công trình trước thuế,(T + GT + TL),,G<sub>THBDTT</sub>
+IV,THUẾ GIÁ TRỊ GIA TĂNG,G<sub>THBDTT</sub> x TGTGT,,GTGT
+,Chi phí thực hiện bảo dưỡng công trình sau thuế,G<sub>THBDTT</sub> + GTGT,,G<sub>THBD</sub>
+V,Chi phí nhà tạm,G<sub>THBD</sub> x Tỷ lệ,,LT

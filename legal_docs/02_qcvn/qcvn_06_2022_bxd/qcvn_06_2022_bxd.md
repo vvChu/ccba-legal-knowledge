@@ -972,9 +972,8 @@ _CHÚ THÍCH: Khi trong bộ phận ngăn cháy có các cửa đi, cửa nắp,
 
 ### <a id="bang-3" name="bang-3"></a>Bảng 3 - Yêu cầu đối với các bộ phận của khoang đệm ngăn cháy
 
-| Loại khoang đệm ngăn cháy | Loại bộ phận của khoang đệm ngăn cháy | Loại bộ phận của khoang đệm ngăn cháy | Loại bộ phận của khoang đệm ngăn cháy |
+| Loại khoang đệm ngăn cháy | Loại bộ phận của khoang đệm ngăn cháy — Vách ngăn | Loại bộ phận của khoang đệm ngăn cháy — Sàn | Loại bộ phận của khoang đệm ngăn cháy — Bộ phận chèn bịt lỗ mở |
 | --- | --- | --- | --- |
-| Loại khoang đệm ngăn cháy | Vách ngăn | Sàn | Bộ phận chèn bịt lỗ mở |
 | 1 | 1 | 3 | 2 |
 | 2 | 2 | 4 | 3 |
 
@@ -2299,9 +2298,8 @@ _CHÚ THÍCH:_
 
 ### <a id="bang-9" name="bang-9"></a>Bảng 9 - Lưu lượng nước cho chữa cháy ngoài nhà cho nhà nhóm F5
 
-| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Hạng nguy hiểm cháy và cháy nổ của nhà | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 |
+| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Hạng nguy hiểm cháy và cháy nổ của nhà | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — ≤ 3 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — > 3 và ≤ 5 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — > 5 và ≤ 20 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — > 20 và ≤ 50 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — > 50 và ≤ 200 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — > 200 và ≤ 400 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — > 400 và ≤ 600 | Lưu lượng nước cho chữa cháy ngoài nhà đối với nhà có lỗ mở trên mái không phụ thuộc vào chiều rộng của nhà, cũng như nhà không có lỗ mở trên mái có chiều rộng không lớn hơn 60 m, tính cho 1 đám cháy, L/s, theo khối tích nhà, 1 000 m3 — > 600 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Hạng nguy hiểm cháy và cháy nổ của nhà | ≤ 3 | > 3 và ≤ 5 | > 5 và ≤ 20 | > 20 và ≤ 50 | > 50 và ≤ 200 | > 200 và ≤ 400 | > 400 và ≤ 600 | > 600 |
 | I và II | S0, S1 | D, E | 10 | 10 | 10 | 10 | 15 | 20 | 25 | 35 |
 | I và II | S0, S1 | A, B, C | 10 | 10 | 15 | 20 | 30 | 35 | 40 | 50 |
 | III | S0, S1 | D, E | 10 | 10 | 15 | 25 | 35 | 40 | 45 | - |
@@ -2566,9 +2564,8 @@ CHÚ THÍCH: Đối với các nhà và công trình không thuộc Bảng 11 th
 
 ### <a id="bang-12" name="bang-12"></a>Bảng 12 - Số tia phun chữa cháy và lưu lượng nước tối thiểu cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho
 
-| Bậc chịu lửa của nhà | Hạng nguy hiểm cháy và cháy nổ của nhà | Cấp nguy hiểm cháy của kết cấu | Số tia phun chữa cháy và lưu lượng nước tối thiểu, L/s, đối với 1 tia phun, cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho có chiều cao PCCC đến 50 m và theo khối tích, 1 000 m3 | Số tia phun chữa cháy và lưu lượng nước tối thiểu, L/s, đối với 1 tia phun, cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho có chiều cao PCCC đến 50 m và theo khối tích, 1 000 m3 |
+| Bậc chịu lửa của nhà | Hạng nguy hiểm cháy và cháy nổ của nhà | Cấp nguy hiểm cháy của kết cấu | Số tia phun chữa cháy và lưu lượng nước tối thiểu, L/s, đối với 1 tia phun, cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho có chiều cao PCCC đến 50 m và theo khối tích, 1 000 m3 — ≤ 150 | Số tia phun chữa cháy và lưu lượng nước tối thiểu, L/s, đối với 1 tia phun, cho chữa cháy trong nhà đối với nhà sản xuất và nhà kho có chiều cao PCCC đến 50 m và theo khối tích, 1 000 m3 — > 150 |
 | --- | --- | --- | --- | --- |
-| Bậc chịu lửa của nhà | Hạng nguy hiểm cháy và cháy nổ của nhà | Cấp nguy hiểm cháy của kết cấu | ≤ 150 | > 150 |
 | I, II | A, B, C | S0, S1 | 2 x 2,5 | 3 x 2,5 |
 | I, II | D, E | Không quy định | 1 x 2,5 | 1 x 2,5 |
 | III | A, B, C | S0 | 2 x 2,5 | 3 x 2,5 |
@@ -2836,9 +2833,8 @@ d) Khoảng cách từ mép gần nhất của bãi đỗ xe chữa cháy đến
 
 ### <a id="bang-15" name="bang-15"></a>Bảng 15 - Chiều dài của bãi đỗ xe chữa cháy đối với nhà hoặc phần nhà nhóm F1.1, F1.2, F2, F3, F4
 
-| Diện tích sàn cho phép tiếp cận, m2 | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m |
+| Diện tích sàn cho phép tiếp cận, m2 | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m — Nhà không được bảo vệ bằng hệ thống sprinkler | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m — Nhà được bảo vệ bằng hệ thống sprinkler |
 | --- | --- | --- |
-| Diện tích sàn cho phép tiếp cận, m2 | Nhà không được bảo vệ bằng hệ thống sprinkler | Nhà được bảo vệ bằng hệ thống sprinkler |
 | ≤ 2 000 | 1/6 chu vi và không nhỏ hơn 15 m | 1/6 chu vi và không nhỏ hơn 15 m |
 | > 2 000 và ≤ 4 000 | 1/4 chu vi | 1/6 và không nhỏ hơn 15 m |
 | > 4 000 và ≤ 8 000 | 1/2 chu vi | 1/4 chu vi |
@@ -2850,9 +2846,8 @@ d) Khoảng cách từ mép gần nhất của bãi đỗ xe chữa cháy đến
 
 ### <a id="bang-16" name="bang-16"></a>Bảng 16 - Chiều dài của bãi đỗ xe chữa cháy đối với nhà nhóm F5
 
-| Quy mô khối tích, m3 | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m |
+| Quy mô khối tích, m3 | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m — Nhà không được bảo vệ bằng hệ thống sprinkler | Chiều dài yêu cầu của bãi đỗ xe chữa cháy, tính theo chu vi nhà, m — Nhà được bảo vệ bằng hệ thống sprinkler |
 | --- | --- | --- |
-| Quy mô khối tích, m3 | Nhà không được bảo vệ bằng hệ thống sprinkler | Nhà được bảo vệ bằng hệ thống sprinkler |
 | ≤ 28 400 | 1/6 chu vi và không nhỏ hơn 15 m | 1/6 chu vi và không nhỏ hơn 15 m |
 | > 28 400 và ≤ 56 800 | 1/4 chu vi | 1/6 chu vi và không nhỏ hơn 15 m |
 | > 56 800 và ≤ 85 200 | 1/2 chu vi | 1/4 chu vi |

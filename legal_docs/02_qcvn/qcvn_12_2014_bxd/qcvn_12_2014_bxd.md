@@ -1498,9 +1498,9 @@ trong đó:
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $I_{B}$ là dòng điện tính toán thiết kế mạch điện, tính bằng ampe (A);
 
-&nbsp;&nbsp;&nbsp;&nbsp;\- $I_{n}$ là dòng điện danh định của thiết bị bảo vệ, tính bằng ampe (A). Đối với thiết bị bảo vệ có thể chỉnh được thì dòng điện danh định In là dòng điện chỉnh định;
+&nbsp;&nbsp;&nbsp;&nbsp;\- $I_{n}$ là dòng điện danh định của thiết bị bảo vệ, tính bằng ampe (A). Đối với thiết bị bảo vệ có thể chỉnh được thì dòng điện danh định $I_{n}$ là dòng điện chỉnh định;
 
-&nbsp;&nbsp;&nbsp;&nbsp;\- $I_{Z}$ là dòng điện tải liên tục lâu dài cho phép của dây dẫn, tính bằng ampe (A);
+&nbsp;&nbsp;&nbsp;&nbsp;\- $I_{z}$ là dòng điện tải liên tục lâu dài cho phép của dây dẫn, tính bằng ampe (A);
 
 &nbsp;&nbsp;&nbsp;&nbsp;\- $I_{2}$ là dòng điện tác động có hiệu quả trong thời gian quy ước của thiết bị bảo vệ, tính bằng ampe (A). Dòng $I_{2}$ được quy định tại tiêu chuẩn sản phẩm hoặc do nhà chế tạo cung cấp.
 

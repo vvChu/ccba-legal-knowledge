@@ -7,162 +7,141 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 21,
+  "rows_count": 18,
   "columns_count": 5,
   "headers": [
-    "Loại cốt thép",
-    "Tiêu chuẩn",
-    "Đường kính danh nghĩa, mm",
-    "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa",
-    ""
+    "Loại cốt thép — Thép thanh",
+    "Loại cốt thép — CB240-T — CB300-T — CB300-V",
+    "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018",
+    "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0",
+    "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300"
   ],
   "rows": [
     {
-      "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB240-T",
-      "Đường kính danh nghĩa, mm": "TCVN 1651-1:2008",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "6,0 đến 40,0",
-      "col_5": "240"
+      "Loại cốt thép — Thép thanh": "Thép thanh",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "CB400-V",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 1651-2:2018",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "6,0 đến 50,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "400"
     },
     {
-      "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB300-T",
-      "Đường kính danh nghĩa, mm": "TCVN 1651-1:2008",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "6,0 đến 40,0",
-      "col_5": "300"
+      "Loại cốt thép — Thép thanh": "Thép thanh",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "CB500-V",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 1651-2:2018",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "6,0 đến 50,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "500"
     },
     {
-      "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB300-V",
-      "Đường kính danh nghĩa, mm": "TCVN 1651-2:2018",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "6,0 đến 50,0",
-      "col_5": "300"
+      "Loại cốt thép — Thép thanh": "Thép thanh",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "CB600-V",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 1651-2:2018",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "6,0 đến 50,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "600"
     },
     {
-      "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB400-V",
-      "Đường kính danh nghĩa, mm": "TCVN 1651-2:2018",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "6,0 đến 50,0",
-      "col_5": "400"
+      "Loại cốt thép — Thép thanh": "Thép thanh có giới hạn chảy quy ước, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "835",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "15,0 đến 40,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "835"
     },
     {
-      "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB500-V",
-      "Đường kính danh nghĩa, mm": "TCVN 1651-2:2018",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "6,0 đến 50,0",
-      "col_5": "500"
+      "Loại cốt thép — Thép thanh": "Thép thanh có giới hạn chảy quy ước, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "930",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "15,0 đến 40,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "930"
     },
     {
-      "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB600-V",
-      "Đường kính danh nghĩa, mm": "TCVN 1651-2:2018",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "6,0 đến 50,0",
-      "col_5": "600"
+      "Loại cốt thép — Thép thanh": "Thép thanh có giới hạn chảy quy ước, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 080",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "15,0 đến 40,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 080"
     },
     {
-      "Loại cốt thép": "Thép thanh có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "835",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "15,0 đến 40,0",
-      "col_5": "835"
+      "Loại cốt thép — Thép thanh": "Dây thép có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 470",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "9,0; 10,0; 12,2",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 200"
     },
     {
-      "Loại cốt thép": "Thép thanh có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "930",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "15,0 đến 40,0",
-      "col_5": "930"
+      "Loại cốt thép — Thép thanh": "Dây thép có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 570",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "7,0; 8,0; 10,0; 12,2",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 300"
     },
     {
-      "Loại cốt thép": "Thép thanh có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 080",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "15,0 đến 40,0",
-      "col_5": "1 080"
+      "Loại cốt thép — Thép thanh": "Dây thép có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 670",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "4,0; 5,0; 6,0; 7,0; 8,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 400"
     },
     {
-      "Loại cốt thép": "Dây thép có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 470",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "9,0; 10,0; 12,2",
-      "col_5": "1 200"
+      "Loại cốt thép — Thép thanh": "Dây thép có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 770",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "4,0; 5,0; 6,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 500"
     },
     {
-      "Loại cốt thép": "Dây thép có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 570",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "7,0; 8,0; 10,0; 12,2",
-      "col_5": "1 300"
+      "Loại cốt thép — Thép thanh": "Dày thép vuốt nguội",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "Dày thép vuốt nguội",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6288:1997 (ISO 10544:1992)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "5,0 đến 12,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "500"
     },
     {
-      "Loại cốt thép": "Dây thép có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 670",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "4,0; 5,0; 6,0; 7,0; 8,0",
-      "col_5": "1 400"
+      "Loại cốt thép — Thép thanh": "Cáp 7 sợi thường khử ứng suất có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 720",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "9,3; 10,8; 12,4; 15,2",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1450"
     },
     {
-      "Loại cốt thép": "Dây thép có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 770",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "4,0; 5,0; 6,0",
-      "col_5": "1 500"
+      "Loại cốt thép — Thép thanh": "Cáp 7 sợi thường khử ứng suất có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 860",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "9,5; 11,1; 12,7; 15,2",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 550"
     },
     {
-      "Loại cốt thép": "Dày thép vuốt nguội",
-      "Tiêu chuẩn": "TCVN 6288:1997 (ISO 10544:1992)",
-      "Đường kính danh nghĩa, mm": "5,0 đến 12,0",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "500",
-      "col_5": ""
+      "Loại cốt thép — Thép thanh": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 700",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "18,0",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 500"
     },
     {
-      "Loại cốt thép": "Cáp 7 sợi thường khử ứng suất có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 720",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "9,3; 10,8; 12,4; 15,2",
-      "col_5": "1450"
+      "Loại cốt thép — Thép thanh": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 820",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "15,2",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 600"
     },
     {
-      "Loại cốt thép": "Cáp 7 sợi thường khử ứng suất có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 860",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "9,5; 11,1; 12,7; 15,2",
-      "col_5": "1 550"
+      "Loại cốt thép — Thép thanh": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn bền, MPa",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 960",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "12,7",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 700"
     },
     {
-      "Loại cốt thép": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 700",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "18,0",
-      "col_5": "1 500"
+      "Loại cốt thép — Thép thanh": "Cáp 19 sợi",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 810",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "20,3; 21,8",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 500"
     },
     {
-      "Loại cốt thép": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 820",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "15,2",
-      "col_5": "1 600"
-    },
-    {
-      "Loại cốt thép": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn bền, MPa",
-      "Tiêu chuẩn": "1 960",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "12,7",
-      "col_5": "1 700"
-    },
-    {
-      "Loại cốt thép": "Cáp 19 sợi",
-      "Tiêu chuẩn": "1 810",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "20,3; 21,8",
-      "col_5": "1 500"
-    },
-    {
-      "Loại cốt thép": "Cáp 19 sợi",
-      "Tiêu chuẩn": "1 860",
-      "Đường kính danh nghĩa, mm": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "Giá trị của $R_{s,n}$, MPa, và $ R_{s,ser}$, MPa": "17,8; 19,3",
-      "col_5": "1 600"
+      "Loại cốt thép — Thép thanh": "Cáp 19 sợi",
+      "Loại cốt thép — CB240-T — CB300-T — CB300-V": "1 860",
+      "Tiêu chuẩn — TCVN 1651-1:2008 — TCVN 1651-2:2018": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Đường kính danh nghĩa, mm — 6,0 đến 40,0 — 6,0 đến 50,0": "17,8; 19,3",
+      "Giá trị của Rs,n, MPa, và Rs,ser, MPa — 240 — 300": "1 600"
     }
   ],
   "footnotes": [

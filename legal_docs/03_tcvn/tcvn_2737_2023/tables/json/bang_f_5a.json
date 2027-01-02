@@ -7,144 +7,136 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 16,
+  "rows_count": 15,
   "columns_count": 6,
   "headers": [
     "Góc dốc α, °",
-    "Vùng",
-    "",
-    "",
-    "",
-    ""
+    "Vùng — F",
+    "Vùng — G",
+    "Vùng — H",
+    "Vùng — I",
+    "Vùng — J"
   ],
   "rows": [
     {
-      "Góc dốc α, °": "Góc dốc α, °",
-      "Vùng": "F",
-      "col_3": "G",
-      "col_4": "H",
-      "col_5": "I",
-      "col_6": "J"
-    },
-    {
       "Góc dốc α, °": "&nbsp;&nbsp;\\- 45",
-      "Vùng": "-0,6",
-      "col_3": "-0,8",
-      "col_4": "-0,7",
-      "col_5": "-1,0",
-      "col_6": ""
+      "Vùng — F": "-0,6",
+      "Vùng — G": "-0,8",
+      "Vùng — H": "-0,7",
+      "Vùng — I": "-1,0",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "&nbsp;&nbsp;\\- 30",
-      "Vùng": "-1,1",
-      "col_3": "-2,0",
-      "col_4": "-0,8",
-      "col_5": "-0,6",
-      "col_6": "-0,8"
+      "Vùng — F": "-1,1",
+      "Vùng — G": "-2,0",
+      "Vùng — H": "-0,8",
+      "Vùng — I": "-0,6",
+      "Vùng — J": "-0,8"
     },
     {
       "Góc dốc α, °": "&nbsp;&nbsp;\\- 15",
-      "Vùng": "-2,5",
-      "col_3": "-1,3",
-      "col_4": "-0,9",
-      "col_5": "-0,5",
-      "col_6": "-0,7"
+      "Vùng — F": "-2,5",
+      "Vùng — G": "-1,3",
+      "Vùng — H": "-0,9",
+      "Vùng — I": "-0,5",
+      "Vùng — J": "-0,7"
     },
     {
       "Góc dốc α, °": "&nbsp;&nbsp;\\- 5",
-      "Vùng": "&nbsp;&nbsp;\\- 2,3",
-      "col_3": "&nbsp;&nbsp;\\- 1,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,8",
-      "col_5": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,2",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;\\- 2,3",
+      "Vùng — G": "&nbsp;&nbsp;\\- 1,2",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,8",
+      "Vùng — I": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,2",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "&nbsp;&nbsp;\\- 5",
-      "Vùng": "&nbsp;&nbsp;\\- 2,3",
-      "col_3": "&nbsp;&nbsp;\\- 1,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,8",
-      "col_5": "&nbsp;&nbsp;\\- 0,6",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;\\- 2,3",
+      "Vùng — G": "&nbsp;&nbsp;\\- 1,2",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,8",
+      "Vùng — I": "&nbsp;&nbsp;\\- 0,6",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "5",
-      "Vùng": "&nbsp;&nbsp;\\- 1,7",
-      "col_3": "&nbsp;&nbsp;\\- 1,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,6",
-      "col_5": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,2",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;\\- 1,7",
+      "Vùng — G": "&nbsp;&nbsp;\\- 1,2",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,6",
+      "Vùng — I": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,2",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "5",
-      "Vùng": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,0",
-      "col_3": "&nbsp;&nbsp;\\- 0,6",
-      "col_4": "",
-      "col_5": "",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,0",
+      "Vùng — G": "&nbsp;&nbsp;\\- 0,6",
+      "Vùng — H": "",
+      "Vùng — I": "",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "15",
-      "Vùng": "&nbsp;&nbsp;\\- 0,9",
-      "col_3": "&nbsp;&nbsp;\\- 0,8",
-      "col_4": "&nbsp;&nbsp;\\- 0,3",
-      "col_5": "&nbsp;&nbsp;\\- 0,4",
-      "col_6": "&nbsp;&nbsp;\\- 1,0"
+      "Vùng — F": "&nbsp;&nbsp;\\- 0,9",
+      "Vùng — G": "&nbsp;&nbsp;\\- 0,8",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,3",
+      "Vùng — I": "&nbsp;&nbsp;\\- 0,4",
+      "Vùng — J": "&nbsp;&nbsp;\\- 1,0"
     },
     {
       "Góc dốc α, °": "15",
-      "Vùng": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,2",
-      "col_3": "&nbsp;&nbsp;\\- 0,4",
-      "col_4": "&nbsp;&nbsp;\\- 1,0",
-      "col_5": "",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,2",
+      "Vùng — G": "&nbsp;&nbsp;\\- 0,4",
+      "Vùng — H": "&nbsp;&nbsp;\\- 1,0",
+      "Vùng — I": "",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "30",
-      "Vùng": "&nbsp;&nbsp;\\- 0,5",
-      "col_3": "&nbsp;&nbsp;\\- 0,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,4",
-      "col_5": "&nbsp;&nbsp;\\- 0,5",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;\\- 0,5",
+      "Vùng — G": "&nbsp;&nbsp;\\- 0,2",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,4",
+      "Vùng — I": "&nbsp;&nbsp;\\- 0,5",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "30",
-      "Vùng": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
-      "col_3": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,4",
-      "col_4": "&nbsp;&nbsp;\\- 0,4",
-      "col_5": "&nbsp;&nbsp;\\- 0,5",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
+      "Vùng — G": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,4",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,4",
+      "Vùng — I": "&nbsp;&nbsp;\\- 0,5",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "45",
-      "Vùng": "&nbsp;&nbsp;\\- 0,0",
-      "col_3": "&nbsp;&nbsp;\\- 0,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,3",
-      "col_5": "",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;\\- 0,0",
+      "Vùng — G": "&nbsp;&nbsp;\\- 0,2",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,3",
+      "Vùng — I": "",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "45",
-      "Vùng": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
-      "col_3": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,6",
-      "col_4": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,0",
-      "col_5": "",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
+      "Vùng — G": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,6",
+      "Vùng — H": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,0",
+      "Vùng — I": "",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "60",
-      "Vùng": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
-      "col_3": "&nbsp;&nbsp;\\- 0,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,3",
-      "col_5": "",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,7",
+      "Vùng — G": "&nbsp;&nbsp;\\- 0,2",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,3",
+      "Vùng — I": "",
+      "Vùng — J": ""
     },
     {
       "Góc dốc α, °": "75",
-      "Vùng": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,8",
-      "col_3": "&nbsp;&nbsp;\\- 0,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,3",
-      "col_5": "",
-      "col_6": ""
+      "Vùng — F": "&nbsp;&nbsp;&nbsp;&nbsp;\\+ 0,8",
+      "Vùng — G": "&nbsp;&nbsp;\\- 0,2",
+      "Vùng — H": "&nbsp;&nbsp;\\- 0,3",
+      "Vùng — I": "",
+      "Vùng — J": ""
     }
   ],
   "footnotes": [

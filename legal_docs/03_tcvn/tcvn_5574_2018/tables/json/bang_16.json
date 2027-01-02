@@ -7,53 +7,46 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 5,
+  "rows_count": 4,
   "columns_count": 5,
   "headers": [
     "Cấp cường độ chịu nén của bê tông",
-    "Giá trị của φ khi $L_{0}$/h bằng",
-    "",
-    "",
-    ""
+    "Giá trị của φ khi L0/h bằng — 6",
+    "Giá trị của φ khi L0/h bằng — 10",
+    "Giá trị của φ khi L0/h bằng — 15",
+    "Giá trị của φ khi L0/h bằng — 20"
   ],
   "rows": [
     {
-      "Cấp cường độ chịu nén của bê tông": "Cấp cường độ chịu nén của bê tông",
-      "Giá trị của φ khi $L_{0}$/h bằng": "6",
-      "col_3": "10",
-      "col_4": "15",
-      "col_5": "20"
-    },
-    {
       "Cấp cường độ chịu nén của bê tông": "B20 đến B55",
-      "Giá trị của φ khi $L_{0}$/h bằng": "0,92",
-      "col_3": "0,90",
-      "col_4": "0,83",
-      "col_5": "0,70"
+      "Giá trị của φ khi L0/h bằng — 6": "0,92",
+      "Giá trị của φ khi L0/h bằng — 10": "0,90",
+      "Giá trị của φ khi L0/h bằng — 15": "0,83",
+      "Giá trị của φ khi L0/h bằng — 20": "0,70"
     },
     {
       "Cấp cường độ chịu nén của bê tông": "B60 đến B70",
-      "Giá trị của φ khi $L_{0}$/h bằng": "0,91",
-      "col_3": "0,89",
-      "col_4": "0,80",
-      "col_5": "0,65"
+      "Giá trị của φ khi L0/h bằng — 6": "0,91",
+      "Giá trị của φ khi L0/h bằng — 10": "0,89",
+      "Giá trị của φ khi L0/h bằng — 15": "0,80",
+      "Giá trị của φ khi L0/h bằng — 20": "0,65"
     },
     {
       "Cấp cường độ chịu nén của bê tông": "B80 đến B90",
-      "Giá trị của φ khi $L_{0}$/h bằng": "0,90",
-      "col_3": "0,88",
-      "col_4": "0,79",
-      "col_5": "0,64"
+      "Giá trị của φ khi L0/h bằng — 6": "0,90",
+      "Giá trị của φ khi L0/h bằng — 10": "0,88",
+      "Giá trị của φ khi L0/h bằng — 15": "0,79",
+      "Giá trị của φ khi L0/h bằng — 20": "0,64"
     },
     {
       "Cấp cường độ chịu nén của bê tông": "B100",
-      "Giá trị của φ khi $L_{0}$/h bằng": "0,89",
-      "col_3": "0,87",
-      "col_4": "0,78",
-      "col_5": "0,63"
+      "Giá trị của φ khi L0/h bằng — 6": "0,89",
+      "Giá trị của φ khi L0/h bằng — 10": "0,87",
+      "Giá trị của φ khi L0/h bằng — 15": "0,78",
+      "Giá trị của φ khi L0/h bằng — 20": "0,63"
     }
   ],
   "footnotes": [
-    "CHÚ THÍCH: Với các giá trị trung gian của $L_{0}$/h thì giá trị của φ lấy theo nội suy tuyến tính."
+    "CHÚ THÍCH: Với các giá trị trung gian của L0/h thì giá trị của φ lấy theo nội suy tuyến tính."
   ]
 }

@@ -7,51 +7,47 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 5,
+  "rows_count": 4,
   "columns_count": 5,
   "headers": [
     "Đối tượng cần cách ly",
-    "Khoảng cách tối thiểu từ đối tượng cần cách ly là",
-    "",
-    "",
-    ""
+    "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang hung táng",
+    "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang chôn một lần",
+    "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang cát táng",
+    "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Nhà, công trình chứa lò hỏa táng và lưu chứa thi hài trước khi hỏa táng"
   ],
   "rows": [
     {
-      "Đối tượng cần cách ly": "Đối tượng cần cách ly",
-      "Khoảng cách tối thiểu từ đối tượng cần cách ly là": "Khu huyệt mộ nghĩa trang hung táng",
-      "col_3": "Khu huyệt mộ nghĩa trang chôn một lần",
-      "col_4": "Khu huyệt mộ nghĩa trang cát táng",
-      "col_5": "Nhà, công trình chứa lò hỏa táng và lưu chứa thi hài trước khi hỏa táng"
-    },
-    {
       "Đối tượng cần cách ly": "Công trình nhà ở tại đô thị và điểm dân cư nông thôn tập trung",
-      "Khoảng cách tối thiểu từ đối tượng cần cách ly là": "1 000 m",
-      "col_3": "500 m",
-      "col_4": "100 m",
-      "col_5": "500 m"
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang hung táng": "1 000 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang chôn một lần": "500 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang cát táng": "100 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Nhà, công trình chứa lò hỏa táng và lưu chứa thi hài trước khi hỏa táng": "500 m"
     },
     {
       "Đối tượng cần cách ly": "Điểm lấy nước phục vụ nhu cầu sinh hoạt của đô thị, điểm dân cư nông thôn tập trung",
-      "Khoảng cách tối thiểu từ đối tượng cần cách ly là": "1 500 m",
-      "col_3": "1 000 m",
-      "col_4": "-",
-      "col_5": ""
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang hung táng": "1 500 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang chôn một lần": "1 000 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang cát táng": "-",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Nhà, công trình chứa lò hỏa táng và lưu chứa thi hài trước khi hỏa táng": "-"
     },
     {
       "Đối tượng cần cách ly": "Đường sắt, Quốc lộ, Tỉnh lộ",
-      "Khoảng cách tối thiểu từ đối tượng cần cách ly là": "200 m",
-      "col_3": "-",
-      "col_4": "",
-      "col_5": ""
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang hung táng": "200 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang chôn một lần": "200 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang cát táng": "200 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Nhà, công trình chứa lò hỏa táng và lưu chứa thi hài trước khi hỏa táng": "-"
     },
     {
       "Đối tượng cần cách ly": "Sông, hồ (bao gồm sông, hồ không dùng cho mục đích cấp nước sinh hoạt)",
-      "Khoảng cách tối thiểu từ đối tượng cần cách ly là": "300 m",
-      "col_3": "100 m",
-      "col_4": "-",
-      "col_5": ""
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang hung táng": "300 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang chôn một lần": "300 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang cát táng": "100 m",
+      "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Nhà, công trình chứa lò hỏa táng và lưu chứa thi hài trước khi hỏa táng": "-"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH 1: Khu vực chôn cất phải có hệ thống thu gom nước thấm huyệt mộ, nước mưa chảy tràn để xử lý, không được thấm trực tiếp vào nước ngầm hoặc chảy tràn vào hệ thống mặt nước bên ngoài nghĩa trang.",
+    "CHÚ THÍCH 2: Công nghệ hỏa táng phải đảm bảo các yêu cầu về môi trường tại QCVN 02:2012/BTNMT."
+  ]
 }

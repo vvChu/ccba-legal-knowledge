@@ -7,107 +7,102 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 13,
+  "rows_count": 12,
   "columns_count": 5,
   "headers": [
     "Chiều cao xây dựng công trình trên mặt đất (m)",
-    "Mật độ xây dựng tối đa (%) theo diện tích lô đất",
-    "",
-    "",
-    ""
+    "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2",
+    "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2",
+    "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2",
+    "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2"
   ],
   "rows": [
     {
-      "Chiều cao xây dựng công trình trên mặt đất (m)": "Chiều cao xây dựng công trình trên mặt đất (m)",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "≤ 3 000 $m^{2}$",
-      "col_3": "10 000 $m^{2}$",
-      "col_4": "18 000 $m^{2}$",
-      "col_5": "≥ 35 000 $m^{2}$"
-    },
-    {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "≤16",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "70",
-      "col_4": "68",
-      "col_5": "65"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "70",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "68",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "65"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "19",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "65",
-      "col_4": "63",
-      "col_5": "60"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "65",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "63",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "60"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "22",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "62",
-      "col_4": "60",
-      "col_5": "57"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "62",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "60",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "57"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "25",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "58",
-      "col_4": "56",
-      "col_5": "53"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "58",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "56",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "53"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "28",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "55",
-      "col_4": "53",
-      "col_5": "50"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "55",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "53",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "50"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "31",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "53",
-      "col_4": "51",
-      "col_5": "48"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "53",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "51",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "48"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "34",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "51",
-      "col_4": "49",
-      "col_5": "46"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "51",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "49",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "46"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "37",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "49",
-      "col_4": "47",
-      "col_5": "44"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "49",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "47",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "44"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "40",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "48",
-      "col_4": "46",
-      "col_5": "43"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "48",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "46",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "43"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "43",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "47",
-      "col_4": "45",
-      "col_5": "42"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "47",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "45",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "42"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "46",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "46",
-      "col_4": "44",
-      "col_5": "41"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "46",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "44",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "41"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": ">46",
-      "Mật độ xây dựng tối đa (%) theo diện tích lô đất": "80",
-      "col_3": "45",
-      "col_4": "43",
-      "col_5": "40"
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2": "80",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2": "45",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2": "43",
+      "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2": "40"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: Đối với lô đất có các công trình có chiều cao > 46 m còn phải đảm bảo hệ số sử dụng đất không vượt quá 13 lần (trừ các lô đất xây dựng các công trình có yêu cầu đặc biệt về kiến trúc cảnh quan, điểm nhấn đô thị đã được xác định trong quy hoạch cao hơn)."
+  ]
 }

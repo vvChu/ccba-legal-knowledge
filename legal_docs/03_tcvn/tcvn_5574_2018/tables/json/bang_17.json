@@ -7,86 +7,80 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": "Đơn vị tính bằng milimét",
-  "rows_count": 12,
+  "rows_count": 11,
   "columns_count": 4,
   "headers": [
     "Loại cốt thép",
     "Tiêu chuẩn",
-    "Giá trị $a_{crc,u}$ của vết nứt",
-    ""
+    "Giá trị acrc,u của vết nứt — Dài hạn",
+    "Giá trị acrc,u của vết nứt — Ngắn hạn"
   ],
   "rows": [
     {
-      "Loại cốt thép": "Loại cốt thép",
-      "Tiêu chuẩn": "Tiêu chuẩn",
-      "Giá trị $a_{crc,u}$ của vết nứt": "Dài hạn",
-      "col_4": "Ngắn hạn"
-    },
-    {
-      "Loại cốt thép": "1. Theo điều kiện đảm bảo tính toàn vẹn cho cốt thép",
+      "Loại cốt thép": "**1. Theo điều kiện đảm bảo tính toàn vẹn cho cốt thép**",
       "Tiêu chuẩn": "",
-      "Giá trị $a_{crc,u}$ của vết nứt": "",
-      "col_4": ""
+      "Giá trị acrc,u của vết nứt — Dài hạn": "",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": ""
     },
     {
       "Loại cốt thép": "CB240-T, CB300-T",
       "Tiêu chuẩn": "TCVN 1651-1:2008",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,3",
-      "col_4": "0,4"
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,3",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,4"
     },
     {
       "Loại cốt thép": "CB300-V, CB400-V, CB500-V, CB600-V",
       "Tiêu chuẩn": "TCVN 1651-2:2018",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,3",
-      "col_4": "0,4"
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,3",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,4"
     },
     {
       "Loại cốt thép": "Dây thép vuốt nguội",
-      "Tiêu chuẩn": "TCVN 6288:1997<br>(ISO 10544:1992)",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,3",
-      "col_4": "0,4"
+      "Tiêu chuẩn": "TCVN 6288:1997\n(ISO 10544:1992)",
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,3",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,4"
     },
     {
       "Loại cốt thép": "Cốt thép thanh cường độ cao (có giới hạn chảy quy ước 835, 930 và 1 080 MPa)",
       "Tiêu chuẩn": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,2",
-      "col_4": "0,3"
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,2",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,3"
     },
     {
       "Loại cốt thép": "Dây thép kéo nguội cường độ cao",
-      "Tiêu chuẩn": "TCVN 6284-2:1997<br>(ISO 6394-2:1991)",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,2",
-      "col_4": "0,3"
+      "Tiêu chuẩn": "TCVN 6284-2:1997\n(ISO 6394-2:1991)",
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,2",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,3"
     },
     {
       "Loại cốt thép": "Cáp 7 sợi đường kính 12,4 mm trở lên",
-      "Tiêu chuẩn": "TCVN 6284-4:1997<br>(ISO 6934-4:1991)",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,2",
-      "col_4": "0,3"
+      "Tiêu chuẩn": "TCVN 6284-4:1997\n(ISO 6934-4:1991)",
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,2",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,3"
     },
     {
       "Loại cốt thép": "Cáp 19 sợi",
-      "Tiêu chuẩn": "TCVN 6284-4:1997<br>(ISO 6934-4:1991)",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,2",
-      "col_4": "0,3"
+      "Tiêu chuẩn": "TCVN 6284-4:1997\n(ISO 6934-4:1991)",
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,2",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,3"
     },
     {
       "Loại cốt thép": "Cáp 7 sợi đường kính nhỏ hơn 12,4 mm",
-      "Tiêu chuẩn": "TCVN 6284-4:1997<br>(ISO 6934-4:1991)",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,1",
-      "col_4": "0,2"
+      "Tiêu chuẩn": "TCVN 6284-4:1997\n(ISO 6934-4:1991)",
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,1",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,2"
     },
     {
-      "Loại cốt thép": "2. Theo điều kiện hạn chế thấm cho kết cấu",
+      "Loại cốt thép": "**2. Theo điều kiện hạn chế thấm cho kết cấu**",
       "Tiêu chuẩn": "",
-      "Giá trị $a_{crc,u}$ của vết nứt": "",
-      "col_4": ""
+      "Giá trị acrc,u của vết nứt — Dài hạn": "",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": ""
     },
     {
       "Loại cốt thép": "",
       "Tiêu chuẩn": "-",
-      "Giá trị $a_{crc,u}$ của vết nứt": "0,2",
-      "col_4": "0,3"
+      "Giá trị acrc,u của vết nứt — Dài hạn": "0,2",
+      "Giá trị acrc,u của vết nứt — Ngắn hạn": "0,3"
     }
   ],
   "footnotes": []

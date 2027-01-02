@@ -1,0 +1,38 @@
+# Dual-SHA-256 verified OCR-errata receipt for TCVN 5575:2024.
+# Ground truth: `sources/tcvn_5575_2024.pdf` (p.50 Bảng 23 footnote & p.58 Bảng 32 eq 143).
+source_pdf_sha256: d3e647a3e9282c1761d6bcd407bedf2dbe7096760ef5473b4c8ab15ed72cb3ae
+source_docx_sha256: 283d169ee622a0d50143df62224c9cd3235511b2b4c2ef5f9b2d764c902594aa
+overrides:
+  - table_id: bang_23
+    pdf_page: 50
+    row_match: "0,15 c_{\\sigma}"
+    col_index: footnotes
+    old_substring: "0,15 c_{\\sigma}"
+    new_substring: "0,15 c_{cr}"
+    reason: "PDF gốc trang 50 (ảnh rId371 sha256=c78a2b3a) ghi β = 0,15 c_cr τ / σ_1; OCR cũ đọc nhầm c_cr thành c_σ."
+  - table_id: bang_32
+    pdf_page: 58
+    row_match: "(143)"
+    col_index: 3
+    old_substring: "\\sqrt{pn(p + 0,9) + 0,1n}"
+    new_substring: "\\sqrt{pn(p + 0,9) - 0,1n}"
+    reason: "PDF gốc trang 58 công thức (143) ghi mẫu số sqrt(pn(p + 0,9) - 0,1n); OCR cũ đọc nhầm dấu '-' thành '+'."
+  - table_id: bang_f_1
+    pdf_page: 122
+    row_match: "tbl_f_1_175da9cae2.png"
+    col_index: 3
+    old_substring: ""
+    new_substring: "1,13"
+    reason: "PDF gốc trang 122 Bảng F.1 hàng 6 mục 1 (vMerge từ hàng 5) có C_1 = 1,13."
+  - table_id: bang_f_1
+    pdf_page: 122
+    row_match: "tbl_f_1_175da9cae2.png"
+    col_index: 4
+    old_substring: ""
+    new_substring: "0,46"
+    reason: "PDF gốc trang 122 Bảng F.1 hàng 6 mục 1 (vMerge từ hàng 5) có C_2 = 0,46."
+markdown_overrides:
+  - file: tcvn_5575_2024.md
+    reason: "Đồng bộ công thức (143) Bảng 32 với PDF gốc trang 58."
+    old_substring: "\\sqrt{pn(p + 0,9) + 0,1n}"
+    new_substring: "\\sqrt{pn(p + 0,9) - 0,1n}"

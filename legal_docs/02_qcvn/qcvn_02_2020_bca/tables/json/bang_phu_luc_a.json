@@ -7,68 +7,58 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 5,
+  "rows_count": 4,
   "columns_count": 8,
   "headers": [
     "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)",
-    "Kích thước ống tối thiểu danh định (mm)",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
+    "Kích thước ống tối thiểu danh định (mm) — Ống<br>hút",
+    "Kích thước ống tối thiểu danh định (mm) — Ống<br>đẩy",
+    "Kích thước ống tối thiểu danh định (mm) — Van an<br>toàn<br>cho<br>bơm",
+    "Kích thước ống tối thiểu danh định (mm) — Ống xả<br>áp từ van<br>an toàn<br>cho bơm",
+    "Kích thước ống tối thiểu danh định (mm) — Thiết bị<br>đo lưu<br>lượng",
+    "Kích thước ống tối thiểu danh định (mm) — Số lượng<br>và kích<br>thước<br>van vòi",
+    "Kích thước ống tối thiểu danh định (mm) — Kích thước<br>đường ống<br>dẫn ra van<br>vòi"
   ],
   "rows": [
     {
-      "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)": "",
-      "Kích thước ống tối thiểu danh định (mm)": "Ống<br>hút",
-      "col_3": "Ống<br>đẩy",
-      "col_4": "Van an<br>toàn<br>cho<br>bơm",
-      "col_5": "Ống xả<br>áp từ van<br>an toàn<br>cho bơm",
-      "col_6": "Thiết bị<br>đo lưu<br>lượng",
-      "col_7": "Số lượng<br>và kích<br>thước<br>van vòi",
-      "col_8": "Kích thước<br>đường ống<br>dẫn ra van<br>vòi"
-    },
-    {
       "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)": "95<br>189<br>379<br>568<br>757",
-      "Kích thước ống tối thiểu danh định (mm)": "25<br>38<br>50<br>65<br>75",
-      "col_3": "25<br>32<br>50<br>65<br>75",
-      "col_4": "19<br>32<br>38<br>50<br>50",
-      "col_5": "25<br>38<br>50<br>65<br>65",
-      "col_6": "32<br>50<br>65<br>75<br>75",
-      "col_7": "1 – 38<br>1 – 38<br>1 – 65<br>1 – 65<br>1 – 65",
-      "col_8": "25<br>38<br>65<br>65<br>65"
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>hút": "25<br>38<br>50<br>65<br>75",
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>đẩy": "25<br>32<br>50<br>65<br>75",
+      "Kích thước ống tối thiểu danh định (mm) — Van an<br>toàn<br>cho<br>bơm": "19<br>32<br>38<br>50<br>50",
+      "Kích thước ống tối thiểu danh định (mm) — Ống xả<br>áp từ van<br>an toàn<br>cho bơm": "25<br>38<br>50<br>65<br>65",
+      "Kích thước ống tối thiểu danh định (mm) — Thiết bị<br>đo lưu<br>lượng": "32<br>50<br>65<br>75<br>75",
+      "Kích thước ống tối thiểu danh định (mm) — Số lượng<br>và kích<br>thước<br>van vòi": "1 – 38<br>1 – 38<br>1 – 65<br>1 – 65<br>1 – 65",
+      "Kích thước ống tối thiểu danh định (mm) — Kích thước<br>đường ống<br>dẫn ra van<br>vòi": "25<br>38<br>65<br>65<br>65"
     },
     {
       "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)": "946<br>1.136<br>1.514<br>1.703<br>1.892",
-      "Kích thước ống tối thiểu danh định (mm)": "85<br>100<br>100<br>125<br>125",
-      "col_3": "75<br>100<br>100<br>125<br>125",
-      "col_4": "50<br>65<br>75<br>75<br>75",
-      "col_5": "65<br>85<br>125<br>125<br>125",
-      "col_6": "85<br>85<br>100<br>100<br>125",
-      "col_7": "1 – 65<br>1 – 65<br>2 – 65<br>2 – 65<br>2 – 65",
-      "col_8": "75<br>75<br>100<br>100<br>100"
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>hút": "85<br>100<br>100<br>125<br>125",
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>đẩy": "75<br>100<br>100<br>125<br>125",
+      "Kích thước ống tối thiểu danh định (mm) — Van an<br>toàn<br>cho<br>bơm": "50<br>65<br>75<br>75<br>75",
+      "Kích thước ống tối thiểu danh định (mm) — Ống xả<br>áp từ van<br>an toàn<br>cho bơm": "65<br>85<br>125<br>125<br>125",
+      "Kích thước ống tối thiểu danh định (mm) — Thiết bị<br>đo lưu<br>lượng": "85<br>85<br>100<br>100<br>125",
+      "Kích thước ống tối thiểu danh định (mm) — Số lượng<br>và kích<br>thước<br>van vòi": "1 – 65<br>1 – 65<br>2 – 65<br>2 – 65<br>2 – 65",
+      "Kích thước ống tối thiểu danh định (mm) — Kích thước<br>đường ống<br>dẫn ra van<br>vòi": "75<br>75<br>100<br>100<br>100"
     },
     {
       "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)": "2.839<br>3.785<br>4.731<br>5.677<br>7.570",
-      "Kích thước ống tối thiểu danh định (mm)": "150<br>200<br>200<br>200<br>250",
-      "col_3": "150<br>150<br>200<br>200<br>250",
-      "col_4": "100<br>100<br>150<br>150<br>150",
-      "col_5": "150<br>200<br>200<br>200<br>250",
-      "col_6": "125<br>150<br>150<br>200<br>200",
-      "col_7": "3 – 65<br>4 – 65<br>6 – 65<br>6 – 65<br>6 - 65",
-      "col_8": "150<br>150<br>200<br>200<br>200"
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>hút": "150<br>200<br>200<br>200<br>250",
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>đẩy": "150<br>150<br>200<br>200<br>250",
+      "Kích thước ống tối thiểu danh định (mm) — Van an<br>toàn<br>cho<br>bơm": "100<br>100<br>150<br>150<br>150",
+      "Kích thước ống tối thiểu danh định (mm) — Ống xả<br>áp từ van<br>an toàn<br>cho bơm": "150<br>200<br>200<br>200<br>250",
+      "Kích thước ống tối thiểu danh định (mm) — Thiết bị<br>đo lưu<br>lượng": "125<br>150<br>150<br>200<br>200",
+      "Kích thước ống tối thiểu danh định (mm) — Số lượng<br>và kích<br>thước<br>van vòi": "3 – 65<br>4 – 65<br>6 – 65<br>6 – 65<br>6 - 65",
+      "Kích thước ống tối thiểu danh định (mm) — Kích thước<br>đường ống<br>dẫn ra van<br>vòi": "150<br>150<br>200<br>200<br>200"
     },
     {
       "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)": "9.462<br>11.355<br>13.247<br>15.140<br>17.032<br>18.925",
-      "Kích thước ống tối thiểu danh định (mm)": "250<br>300<br>300<br>350<br>400<br>400",
-      "col_3": "250<br>300<br>300<br>300<br>350<br>350",
-      "col_4": "150<br>200<br>200<br>200<br>200<br>200",
-      "col_5": "250<br>300<br>300<br>350<br>350<br>350",
-      "col_6": "200<br>200<br>250<br>250<br>250<br>250",
-      "col_7": "8 – 65<br>12 – 65<br>12 – 65<br>16 – 65<br>16 – 65<br>20 - 65",
-      "col_8": "250<br>250<br>300<br>300<br>300<br>300"
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>hút": "250<br>300<br>300<br>350<br>400<br>400",
+      "Kích thước ống tối thiểu danh định (mm) — Ống<br>đẩy": "250<br>300<br>300<br>300<br>350<br>350",
+      "Kích thước ống tối thiểu danh định (mm) — Van an<br>toàn<br>cho<br>bơm": "150<br>200<br>200<br>200<br>200<br>200",
+      "Kích thước ống tối thiểu danh định (mm) — Ống xả<br>áp từ van<br>an toàn<br>cho bơm": "250<br>300<br>300<br>350<br>350<br>350",
+      "Kích thước ống tối thiểu danh định (mm) — Thiết bị<br>đo lưu<br>lượng": "200<br>200<br>250<br>250<br>250<br>250",
+      "Kích thước ống tối thiểu danh định (mm) — Số lượng<br>và kích<br>thước<br>van vòi": "8 – 65<br>12 – 65<br>12 – 65<br>16 – 65<br>16 – 65<br>20 - 65",
+      "Kích thước ống tối thiểu danh định (mm) — Kích thước<br>đường ống<br>dẫn ra van<br>vòi": "250<br>250<br>300<br>300<br>300<br>300"
     }
   ],
   "footnotes": []

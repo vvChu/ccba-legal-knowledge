@@ -71,26 +71,26 @@
       "NỘI DUNG CHI PHÍ": "Chi phí thực hiện sửa chữa trước thuế",
       "CÁCH TÍNH": "(T + GT + TL)",
       "GIÁ TRỊ": "",
-      "KÝ HIỆU": "GTHSCTT"
+      "KÝ HIỆU": "G<sub>THSCTT</sub>"
     },
     {
       "STT": "IV",
       "NỘI DUNG CHI PHÍ": "THUẾ GIÁ TRỊ GIA TĂNG",
-      "CÁCH TÍNH": "GTHSCTT x TGTGT",
+      "CÁCH TÍNH": "G<sub>THSCTT</sub> x TGTGT",
       "GIÁ TRỊ": "",
       "KÝ HIỆU": "GTGT"
     },
     {
       "STT": "",
       "NỘI DUNG CHI PHÍ": "Chi phí thực hiện sửa chữa sau thuế",
-      "CÁCH TÍNH": "GTHSCTT + GTGT",
+      "CÁCH TÍNH": "G<sub>THSCTT</sub> + GTGT",
       "GIÁ TRỊ": "",
-      "KÝ HIỆU": "GTHSC"
+      "KÝ HIỆU": "G<sub>THSC</sub>"
     },
     {
       "STT": "V",
       "NỘI DUNG CHI PHÍ": "Chi phí nhà tạm",
-      "CÁCH TÍNH": "GTHSC x Tỷ lệ",
+      "CÁCH TÍNH": "G<sub>THSC</sub> x Tỷ lệ",
       "GIÁ TRỊ": "",
       "KÝ HIỆU": "LT"
     }

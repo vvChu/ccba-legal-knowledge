@@ -162,9 +162,7 @@ _CHÚ THÍCH: Giá đỡ cao tầng là giá đỡ có chiều cao để hàng t
 
 > *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
 
-A.1.3.10 Kho cất giữ hàng có hạng nguy hiểm cháy và cháy nổ C trên giá đỡ cao tầng phải được bố trí trong nhà 1 tầng có bậc chịu lửa I đến IV và cấp nguy hiểm cháy kết cấu của nhà S0. Trường hợp bố trí trong nhà nhiều tầng thì các giá đỡ cao tầng phải được bảo vệ bởi hệ thống chữa cháy tự động theo tài liệu chuẩn áp dụng.
-
-Các giá đỡ hàng phải có sàn đỡ nằm ngang, đặc và làm từ vật liệu không cháy đặt cách nhau không quá 4 m theo chiều cao.
+A.1.3.10 Kho cất giữ hàng có hạng nguy hiểm cháy và cháy nổ C trên giá đỡ cao tầng phải được bố trí trong nhà 1 tầng có bậc chịu lửa I đến IV và cấp nguy hiểm cháy kết cấu của nhà S0. Trường hợp bố trí trong nhà nhiều tầng thì các giá đỡ cao tầng phải được bảo vệ bởi hệ thống chữa cháy tự động theo các tài liệu chuẩn được phép áp dụng, và phải bảo đảm tất cả người trong nhà có thể thoát nạn an toàn ra ngoài trong mọi trường hợp cháy.
 
 <a id="muc-A-1-3-1-1"></a>
 ### A.1.3.1.1  Khi chia một gian kho chứa hàng hóa có cùng mức độ nguy hiểm cháy như nhau bằng các vách ngăn theo điều kiện công nghệ hoặc vệ sinh, thì phải nêu rõ các yêu cầu đối với những vách ngăn đó trong phần thuyết minh công nghệ của dự án.
@@ -250,20 +248,18 @@ Cho phép sử dụng máy phát điện chạy bằng nhiên liệu khí, khi �
 
 > *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
 
-A.2.11 Các sảnh thang máy phải được ngăn cách với các hành lang và các phòng bên cạnh bằng các vách ngăn cháy hoặc giải pháp ngăn cháy khác có giới hạn chịu lửa theo quy định tại A.2.24, nếu các thang máy này có phục vụ tầng hầm, hoặc cửa giếng thang máy không phải là cửa ngăn cháy.
-
-Vật liệu của các bộ phận cabin thang máy phải được cấu tạo như thang máy chữa cháy.
+A.2.11 Các sảnh thang máy phải được ngăn cách với các hành lang và các phòng bên cạnh bằng các vách ngăn cháy hoặc giải pháp ngăn cháy khác có giới hạn chịu lửa theo quy định tại A.2.24, nếu các thang máy này có phục vụ tầng hầm, hoặc cửa giếng thang máy không đáp ứng yêu cầu tại A.2.24.
 
 <a id="muc-A-2-1-2"></a><a id="muc-A-2-12"></a>
 ### A.2.12  Thang máy chữa cháy trong các giếng thang riêng biệt
 
 > *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
 
-A.2.12 Phải bố trí thang máy chữa cháy trong các giếng thang riêng biệt, có sảnh thang máy độc lập. Trường hợp bố trí chung giếng thang và sảnh thang thì việc bảo vệ các giếng thang, sảnh thang chung này phải tuân thủ các yêu cầu tại A.2.24 như đối với thang máy chữa cháy. Lối ra từ thang máy này đi ra ngoài nhà không được bố trí đi qua sảnh chung (trừ khi sảnh chung này được ngăn cách với các khu vực xung quanh bằng các bộ phận ngăn cháy loại 1).
+A.2.12 Phải bố trí thang máy chữa cháy trong các giếng thang riêng biệt, có sảnh thang máy độc lập. Trường hợp bố trí chung giếng thang và sảnh thang thì việc bảo vệ các giếng thang, sảnh thang chung này phải tuân thủ các yêu cầu tại A.2.24 như đối với thang máy chữa cháy.
 
-Số lượng thang máy chữa cháy cho mỗi khoang cháy phải được tính toán đủ để khoảng cách từ vị trí các thang máy đó đến một điểm bất kỳ trên mặt bằng tầng mà nó phục vụ không vượt quá 45 m.
+Lối ra ngoài nhà từ tối thiểu một trong số các thang máy chữa cháy không được bố trí đi qua tiền sảnh chung của nhà.
 
-Vật liệu ốp lát hoàn thiện bề mặt các cấu kiện bao che cabin áp dụng như cho các gian phòng theo quy định tại A.2.2.5.
+Số lượng thang máy chữa cháy cho mỗi khoang cháy phải được tính toán đủ để khoảng cách từ vị trí cửa các thang máy đó đến một điểm bất kỳ trên mặt bằng tầng mà nó phục vụ (bán kính phục vụ) không vượt quá 45 m.
 
 <a id="muc-A-2-1-3"></a>
 ### A.2.1.3  Giới hạn chịu lửa của kết cấu giếng thang máy và buồng máy của thang máy lấy theo quy định tại A.2.2.4.
@@ -388,11 +384,11 @@ _GHI CHÚ CHỈ SỐ PHỤ:_
 Các sản phẩm vải, sợi dùng cho trang trí nội thất không được làm từ vật liệu thuộc nhóm dễ bắt cháy (BC3).
 
 <a id="muc-A-2-25-5"></a><a id="muc-A-2-2-5-5"></a>
-### A.2.25.5  Lối vào từ trên cao
+### A.2.25.5  Trường hợp không tuân thủ các yêu cầu từ A.2.25.1 đến A.2.25.4
 
 > *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
 
-Cho phép không bố trí các lối vào từ trên cao đối với các nhà thuộc nhóm F1.3 nếu các căn hộ đều có các phòng lánh nạn hoặc ban công, lô gia đáp ứng yêu cầu của quy chuẩn.
+A.2.25.5 Trường hợp không tuân thủ được các yêu cầu từ A.2.25.1 đến A.2.25.4 thì có thể thực hiện theo 3.5.10.
 
 
 <a id="muc-A-2-2-6"></a>
@@ -624,11 +620,11 @@ b) Cửa ngăn cháy là loại 2 trong trường hợp: cửa từ khoang đệ
 c) Cửa giếng thang máy đi vào sảnh thang máy phải là các cửa kín khói.
 
 <a id="muc-A-3-1-1-3"></a><a id="muc-A-3-1-13"></a>
-### A.3.1.13  Lối ra từ thang máy trong các tầng hầm
+### A.3.1.13  Vật liệu hoàn thiện trên đường thoát nạn
 
 > *[Sửa đổi bởi Thông tư 09/2023/TT-BXD (Sửa đổi 1:2023), hiệu lực 01/12/2023]*
 
-A.3.1.13  Trong các tầng hầm, các lối ra từ thang máy phải đi qua các khoang đệm ngăn cháy loại 1 có áp suất không khí dương khi cháy. Cửa đi của khoang đệm này phải là cửa ngăn cháy có cơ cấu tự đóng.
+A.3.1.13  Vật liệu hoàn thiện trần, tường, sàn trên các đường thoát nạn, trong sảnh thang máy, sảnh chung, tầng kỹ thuật phải là vật liệu không cháy, trường hợp không thể đáp ứng thì tuân thủ 3.5.10.
 
 <a id="muc-A-3-1-1-4"></a>
 ### A.3.1.1.4  Lớp cách âm của các phòng, cũng như cách nhiệt cho thiết bị và đường ống kỹ thuật phải làm từ vật liệu không cháy.
@@ -647,7 +643,7 @@ a) Tất cả các phòng không phải căn hộ (gara, phòng phụ trợ, ph�
 
 b) Bên trên các cửa vào căn hộ phải lắp các sprinkler nối với đường ống cấp nước chữa cháy thông qua rơ le dòng;
 
-c) Hệ thống báo cháy tự động phải báo rõ địa chỉ của từng căn hộ. Trong các phòng của căn hộ và các hành lang tầng, kể cả sảnh thang máy phải lắp đặt đầu báo khói. Trong mỗi căn hộ phải trang bị hệ thống loa truyền thanh để hướng dẫn thoát nạn, bảo đảm mọi người trong căn hộ có thể nghe rõ thông báo, hướng dẫn khí có sự cố;
+c) Hệ thống báo cháy tự động phải báo rõ địa chỉ của từng căn hộ. Trong các phòng của căn hộ và các hành lang tầng, kể cả sảnh thang máy phải lắp đặt đầu báo khói. Trong mỗi căn hộ phải trang bị hệ thống loa truyền thanh để hướng dẫn thoát nạn, bảo đảm mọi người trong căn hộ có thể nghe rõ thông báo, hướng dẫn khi có sự cố;
 
 d) Cần trang bị hệ thống báo cháy, thiết bị, phương tiện chữa cháy tự động trong các kênh, giếng kỹ thuật điện, thông tin liên lạc và giếng kỹ thuật khác có nguy hiểm cháy;
 

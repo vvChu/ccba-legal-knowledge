@@ -936,7 +936,9 @@
       "footnotes": [],
       "pdf_page_start": 81,
       "pdf_page_end": 82,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "muc-e-3-3"
+      ]
     },
     {
       "table_id": "bang_e_4b",
@@ -978,7 +980,9 @@
       ],
       "pdf_page_start": 82,
       "pdf_page_end": 82,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "muc-e-3-3"
+      ]
     },
     {
       "table_id": "bang_f_1",
@@ -1361,7 +1365,9 @@
       ],
       "pdf_page_start": 91,
       "pdf_page_end": 92,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "muc-G-1-2-2"
+      ]
     },
     {
       "table_id": "bang_g_2b",
@@ -1388,7 +1394,9 @@
       ],
       "pdf_page_start": 92,
       "pdf_page_end": 92,
-      "referenced_by_clauses": []
+      "referenced_by_clauses": [
+        "muc-G-1-2-2"
+      ]
     },
     {
       "table_id": "bang_g_3",
@@ -1928,7 +1936,6 @@
       "referenced_by_clauses": [
         "muc-H-1",
         "muc-H-2-1-2-9",
-        "muc-H-2-12-10",
         "muc-H-2-3",
         "muc-H-2-6-4",
         "muc-H-3",

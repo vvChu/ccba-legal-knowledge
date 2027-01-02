@@ -1,13 +1,13 @@
 ---
-title: Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Về việc bổ sung, hoàn thiện
-  hồ sơ, tài liệu quyết toán hợp đồng dự án (lần....)
+title: Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Về việc
+  bổ sung, hoàn thiện hồ sơ, tài liệu quyết toán hợp đồng dự án (lần....)
 document: 193/2026/NĐ-CP
 appendix: Phụ lục
 form_number: Mẫu số 02/QTDA
 type: form_template
 ---
 
-# Mẫu số 02/QTDA — Mẫu số 02/QTDA - Mẫu số 02/QTDA - Về việc bổ sung, hoàn thiện hồ sơ, tài liệu quyết toán hợp đồng dự án (lần....)
+# Mẫu số 02/QTDA — Mẫu số 02/QTDA - Mẫu số 02/QTDA - Mẫu số 02/QTDA - Về việc bổ sung, hoàn thiện hồ sơ, tài liệu quyết toán hợp đồng dự án (lần....)
 *(Kèm theo 193/2026/NĐ-CP)*
 ---
 

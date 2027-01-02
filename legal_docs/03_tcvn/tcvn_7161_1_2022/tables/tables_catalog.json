@@ -72,9 +72,9 @@
       "rows_count": 15,
       "columns_count": 5,
       "headers": [
-        "",
-        "",
-        "",
+        "col_1",
+        "col_2",
+        "col_3",
         "NOAEL",
         "LOAEL"
       ],

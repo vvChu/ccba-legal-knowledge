@@ -1,0 +1,12 @@
+# Dual-SHA-256 verified superscript errata receipt for Thông tư 36/2026/TT-BXD.
+# Ground truth: `sources/thong_tu_36_2026_tt_bxd.pdf` (p.53 Bảng 3.8) + DOCX `<w:vertAlign w:val="superscript"/>`.
+source_pdf_sha256: 6ef24aa5112ab267fbad9c66f5b17fbc7c8b7c9015ae370f71864d327febd20c
+source_docx_sha256: 89df583067507576e3a192adcad16b2262374a1de9ce0f5eb99fbd3331419e7d
+overrides:
+  - table_id: bang_18
+    pdf_page: 53
+    row_match: "TGTGT"
+    col_index: 2
+    old_substring: "TGTGT"
+    new_substring: "T<sup>GTGT</sup>"
+    reason: "PDF gốc trang 53 (Bảng 3.8 dòng IV, V) và DOCX XML ghi T^GTGT (superscript)."

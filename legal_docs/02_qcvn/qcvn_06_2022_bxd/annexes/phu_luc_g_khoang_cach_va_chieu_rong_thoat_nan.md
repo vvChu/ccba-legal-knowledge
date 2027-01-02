@@ -45,13 +45,10 @@ Khoảng cách giới hạn cho phép từ cửa ra vào của căn hộ (nhà n
 <a id="muc-G-1-2-2"></a>
 ### G.1.2.2  Khoảng cách giới hạn cho phép từ một điểm bất kỳ của các gian phòng có khối tích khác nhau không có ghế ngồi cho khán giả đến lối ra thoát nạn gần nhất được quy định tại Bảng G.2b. Khi có sự kết hợp các lối thoát nạn chính vào một lối chung thì chiều rộng của lối chung không được nhỏ hơn tổng chiều rộng của các lối thành phần.
 
-Bảng G.2a - Khoảng cách giới hạn cho phép từ cửa ra vào của gian phòng đến lối ra thoát nạn gần nhất đối với nhà công cộng
+### <a id="bang-g-2a" name="bang-g-2a"></a>Bảng G.2a - Khoảng cách giới hạn cho phép từ cửa ra vào của gian phòng đến lối ra thoát nạn gần nhất đối với nhà công cộng
 
-### <a id="bang-44" name="bang-44"></a>Bảng 44 -
-
-| Bậc chịu lửa của nhà | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 |
+| Bậc chịu lửa của nhà | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 — ≤ 2 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 — > 2 và ≤ 3 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 — > 3 và ≤ 4 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 — > 4 và ≤ 5 | Khoảng cách, m, khi mật độ dòng người thoát nạn, người/m2 — > 5 |
 | --- | --- | --- | --- | --- | --- |
-| Bậc chịu lửa của nhà | ≤ 2 | > 2 và ≤ 3 | > 3 và ≤ 4 | > 4 và ≤ 5 | > 5 |
 | I, II, III | 60 | 50 | 40 | 35 | 20 |
 | IV | 40 | 35 | 30 | 25 | 15 |
 | V | 30 | 25 | 20 | 15 | 10 |
@@ -68,13 +65,10 @@ Bảng G.2a - Khoảng cách giới hạn cho phép từ cửa ra vào của gia
 
 _1. Từ gian phòng có cửa ra bố trí ở giữa các buồng thang bộ hoặc ở giữa các lối ra bên ngoài_
 
-Bảng G.2b - Khoảng cách giới hạn cho phép từ một điểm bất kỳ của gian phòng công cộng không có ghế ngồi cho khán giả đến lối ra thoát nạn gần nhất
+### <a id="bang-g-2b" name="bang-g-2b"></a>Bảng G.2b - Khoảng cách giới hạn cho phép từ một điểm bất kỳ của gian phòng công cộng không có ghế ngồi cho khán giả đến lối ra thoát nạn gần nhất
 
-### <a id="bang-45" name="bang-45"></a>Bảng 45 -
-
-| Gian phòng | Bậc chịu lửa của nhà | Khoảng cách giới hạn cho phép, m, từ 1 điểm bất kỳ của gian phòng tới lối ra thoát nạn gần nhất với khối tích gian phòng, 1 000 m3 | Khoảng cách giới hạn cho phép, m, từ 1 điểm bất kỳ của gian phòng tới lối ra thoát nạn gần nhất với khối tích gian phòng, 1 000 m3 | Khoảng cách giới hạn cho phép, m, từ 1 điểm bất kỳ của gian phòng tới lối ra thoát nạn gần nhất với khối tích gian phòng, 1 000 m3 |
+| Gian phòng | Bậc chịu lửa của nhà | Khoảng cách giới hạn cho phép, m, từ 1 điểm bất kỳ của gian phòng tới lối ra thoát nạn gần nhất với khối tích gian phòng, 1 000 m3 — ≤ 5 | Khoảng cách giới hạn cho phép, m, từ 1 điểm bất kỳ của gian phòng tới lối ra thoát nạn gần nhất với khối tích gian phòng, 1 000 m3 — > 5 và ≤ 10 | Khoảng cách giới hạn cho phép, m, từ 1 điểm bất kỳ của gian phòng tới lối ra thoát nạn gần nhất với khối tích gian phòng, 1 000 m3 — > 10 |
 | --- | --- | --- | --- | --- |
-| Gian phòng | Bậc chịu lửa của nhà | ≤ 5 | > 5 và ≤ 10 | > 10 |
 | (1) | (2) | (3) | (4) | (5) |
 | 1. Các gian phòng chờ, bán vé, trưng bày triển lãm, khiêu vũ, nghỉ và tương tự. | I, II | 30 | 45 | 55 |
 | 1. Các gian phòng chờ, bán vé, trưng bày triển lãm, khiêu vũ, nghỉ và tương tự. | III, IV | 20 | 30 | Xem chú thích |
@@ -108,9 +102,8 @@ Bảng G.2b - Khoảng cách giới hạn cho phép từ một điểm bất k�
 
 ### <a id="bang-g-3" name="bang-g-3"></a>Bảng G.3 - Khoảng cách giới hạn cho phép từ chỗ làm việc xa nhất đến lối ra thoát nạn gần nhất của nhà sản xuất
 
-| Khối tích của gian phòng, 1000 m3 | Hạng của gian phòng | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Khoảng cách, m, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 | Khoảng cách, m, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 | Khoảng cách, m, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 |
+| Khối tích của gian phòng, 1000 m3 | Hạng của gian phòng | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Khoảng cách, m, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 — ≤ 1 | Khoảng cách, m, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 — > 1 và ≤ 3 | Khoảng cách, m, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 — > 3 và ≤ 5 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Khối tích của gian phòng, 1000 m3 | Hạng của gian phòng | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | ≤ 1 | > 1 và ≤ 3 | > 3 và ≤ 5 |
 | ≤ 15 | A, B | I, II, III, IV | S0 | 40 | 25 | 15 |
 | ≤ 15 | C1, C2, C3 | I, II, III, IV | S0 | 100 | 60 | 40 |
 | ≤ 15 | C1, C2, C3 | III, IV | S1 | 70 | 40 | 30 |
@@ -139,9 +132,8 @@ Bảng G.2b - Khoảng cách giới hạn cho phép từ một điểm bất k�
 
 ### <a id="bang-g-4" name="bang-g-4"></a>Bảng G.4 - Khoảng cách giới hạn cho phép từ cửa ra vào của gian phòng sản xuất có diện tích đến 1 000 m2 đến lối ra thoát nạn gần nhất
 
-| Vị trí cửa ra của gian phòng | Hạng của gian phòng | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 |
+| Vị trí cửa ra của gian phòng | Hạng của gian phòng | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 — ≤ 2 | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 — > 2 và ≤ 3 | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 — > 3 và ≤ 4 | Khoảng cách đi theo hành lang, m, từ cửa gian phòng đến lối ra thoát nạn gần nhất, khi mật độ dòng người thoát nạn trên lối đi chung, người/m2 — > 4 và ≤ 5 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Vị trí cửa ra của gian phòng | Hạng của gian phòng | Bậc chịu lửa của nhà | Cấp nguy hiểm cháy kết cấu của nhà | ≤ 2 | > 2 và ≤ 3 | > 3 và ≤ 4 | > 4 và ≤ 5 |
 | 1. Ở giữa hai lối ra thoát nạn | A, B | I, II, III, IV | S0 | 60 | 50 | 40 | 35 |
 | 1. Ở giữa hai lối ra thoát nạn | C1, C2, C3 | I, II, III, IV | S0 | 120 | 95 | 80 | 65 |
 | 1. Ở giữa hai lối ra thoát nạn | C1, C2, C3 | III, IV | S1 | 85 | 65 | 55 | 45 |
@@ -179,9 +171,8 @@ Bảng G.2b - Khoảng cách giới hạn cho phép từ một điểm bất k�
 
 ### <a id="bang-g-5" name="bang-g-5"></a>Bảng G.5 - Số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn của các gian phòng không có ghế ngồi cho khán giả của nhà công cộng
 
-| Gian phòng | Bậc chịu lửa của nhà | Số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn trong các gian phòng có khối tích, 1 000 m3 | Số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn trong các gian phòng có khối tích, 1 000 m3 | Số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn trong các gian phòng có khối tích, 1 000 m3 |
+| Gian phòng | Bậc chịu lửa của nhà | Số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn trong các gian phòng có khối tích, 1 000 m3 — ≤ 5 | Số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn trong các gian phòng có khối tích, 1 000 m3 — > 5 và ≤ 10 | Số lượng người tối đa trên 1 m chiều rộng của lối ra thoát nạn trong các gian phòng có khối tích, 1 000 m3 — > 10 |
 | --- | --- | --- | --- | --- |
-| Gian phòng | Bậc chịu lửa của nhà | ≤ 5 | > 5 và ≤ 10 | > 10 |
 | 1. Các gian phòng thương mại khi diện tích của các đường thoát nạn chính không nhỏ hơn 25 % diện tích của gian phòng; Các phòng ăn và phòng đọc khi mật độ dòng người trên mỗi lối đi chính không lớn hơn 5 người/m2. | I, II | 165 | 220 | 275 |
 | 1. Các gian phòng thương mại khi diện tích của các đường thoát nạn chính không nhỏ hơn 25 % diện tích của gian phòng; Các phòng ăn và phòng đọc khi mật độ dòng người trên mỗi lối đi chính không lớn hơn 5 người/m2. | III, IV | 115 | 155 | Xem chú thích |
 | 1. Các gian phòng thương mại khi diện tích của các đường thoát nạn chính không nhỏ hơn 25 % diện tích của gian phòng; Các phòng ăn và phòng đọc khi mật độ dòng người trên mỗi lối đi chính không lớn hơn 5 người/m2. | V | 80 | Xem chú thích | Xem chú thích |

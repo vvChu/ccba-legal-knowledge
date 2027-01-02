@@ -484,7 +484,7 @@ def _render_crisp_pdf_page_uri(pdf_path: Path | None, page_num: int, dpi: int = 
     return "data:image/png;base64," + base64.b64encode(png_bytes).decode("ascii")
 
 
-def _slice_tall_card_to_jpegs(png_path: Path, max_slice_h: int = 2350, overlap: int = 140) -> list[str]:
+def _slice_tall_card_to_jpegs(png_path: Path, max_slice_h: int = 1750, overlap: int = 140) -> list[str]:
     """Slice a full-width composite PNG into crisp horizontal viewport JPEGs without downscaling width."""
     from PIL import Image
 
@@ -499,16 +499,16 @@ def _slice_tall_card_to_jpegs(png_path: Path, max_slice_h: int = 2350, overlap: 
         w, h = rgb.size
         if h <= max_slice_h:
             out_j = slices_dir / f"{png_path.stem}__s1.jpg"
-            rgb.save(out_j, format="JPEG", quality=88, optimize=True)
+            rgb.save(out_j, format="JPEG", quality=90, optimize=True)
             return [out_j.as_posix()]
         out_paths: list[str] = []
         y0 = 0
         idx = 1
-        while y0 < h and idx <= 4:
+        while y0 < h and idx <= 5:
             y1 = min(h, y0 + max_slice_h)
             crop = rgb.crop((0, y0, w, y1))
             out_j = slices_dir / f"{png_path.stem}__s{idx}.jpg"
-            crop.save(out_j, format="JPEG", quality=88, optimize=True)
+            crop.save(out_j, format="JPEG", quality=90, optimize=True)
             out_paths.append(out_j.as_posix())
             if y1 >= h:
                 break
@@ -568,6 +568,42 @@ def render_tier2_cards(
                 pdf_entries.append(
                     (f"[RAW SCAN CÔNG BÁO] Trang {sp0} / {s_total}", s_uri)
                 )
+        # Append matching amendment PDF page for VBHN consolidated clauses (e.g. QCVN 06 SD1:2023)
+        amend_chip = next(
+            (str(ch) for ch in (item.get("chips") or []) if str(ch).startswith("VB sửa đổi:")),
+            "",
+        )
+        if amend_chip:
+            amend_rel = amend_chip.split(":", 1)[1].strip()
+            b_root = next(
+                (p for p in (ROOT_DIR / "legal_docs").glob(f"*/{slug}") if p.is_dir()),
+                None,
+            )
+            amend_pdf = (b_root / amend_rel) if b_root else None
+            if amend_pdf and amend_pdf.is_file():
+                m_code = re.match(r"^([A-Z]\.\d+(?:\.\d+)*|\d+(?:\.\d+)+)", str(c.get("title") or "").strip())
+                code_tok = m_code.group(1) if m_code else ""
+                if code_tok:
+                    try:
+                        import fitz
+                        with fitz.open(str(amend_pdf)) as adoc:
+                            hit_pg = next(
+                                (
+                                    pg_i + 1
+                                    for pg_i in range(len(adoc))
+                                    if code_tok in (adoc[pg_i].get_text("text") or "")
+                                ),
+                                None,
+                            )
+                            a_total = len(adoc)
+                        if hit_pg:
+                            a_uri = _render_crisp_pdf_page_uri(amend_pdf, hit_pg, dpi=175)
+                            if a_uri:
+                                pdf_entries.append(
+                                    (f"[VB SỬA ĐỔI] Trang {hit_pg} / {a_total}", a_uri)
+                                )
+                    except Exception:
+                        pass
 
         resolved_html = compact_tall_table_preserve_tail(
             resolve_html_media_tokens(item.get("html") or "", b.get("img_bank") or {})
@@ -866,7 +902,7 @@ def _write_markdown_report(
         "- **Chế độ an toàn**: `Read-Only` tuyệt đối trên `legal_docs/` (`0` tệp nguồn bị sửa tự động).",
         f"- **Tầng 1 (Deterministic 1:1 Page-Slice Scan)**: Đã quét **`{payload['tier1_total_scanned']}` / `4523` mục (`100%`)** `[đo thực tế]`, phát hiện `{payload['tier1_anomalies_count']}` tín hiệu chuyển lên Tầng 2.",
         f"- **Cổng Hiệu Chuẩn Độc Lập (`Outside Check` — 25 Thẻ Mù)**: **`{'PASSED' if cal['passed_gate'] else 'FAILED'}`** — Recall lỗi cấy = **`{cal['recall']:.1%}`** (`{cal['tp']}/{cal['tp'] + cal['fn']}`, ngưỡng `>= 90%`), Specificity mẫu sạch = **`{cal['specificity']:.1%}`** (`{cal['tn']}/{cal['tn'] + cal['fp']}`, ngưỡng `>= 80%`) `[đo thực tế]`.",
-        f"- **Tầng 2 (Multimodal Side-by-Side Visual Judge `@165 DPI`)**: Đã đối chiếu trực quan **`{payload['tier2_total_inspected']}` cặp thẻ PDF ↔ OKF HTML**, kết quả: **`{payload['passed_total']}` mục Đạt (`✅`)** | **`{payload['flagged_total']}` mục Gắn cờ (`🚩`)** `[đo thực tế]`.",
+        f"- **Tầng 2 (Multimodal Side-by-Side Visual Judge `@175 DPI`)**: Đã đối chiếu trực quan **`{payload['tier2_total_inspected']}` cặp thẻ PDF ↔ OKF HTML**, kết quả: **`{payload['passed_total']}` mục Đạt (`✅`)** | **`{payload['flagged_total']}` mục Gắn cờ (`🚩`)** `[đo thực tế]`.",
         "",
         "## 1. Thống Kê Theo Từng Bundle Mẫu Phân Tầng",
         "",

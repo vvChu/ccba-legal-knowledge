@@ -16,8 +16,8 @@
       "columns_count": 3,
       "headers": [
         "Công suất định mức động cơ điện",
-        "",
-        "Dòng điện 380V/3 Pha/50Hz bảo vệ<br>quá tải rotor (A)"
+        "col_2",
+        "Dòng điện 380V/3 Pha/50Hz bảo vệ quá tải rotor (A)"
       ],
       "csv_path": "tables/csv/bang_2_4_1.csv",
       "json_path": "tables/json/bang_2_4_1.json",
@@ -37,17 +37,17 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng Phụ lục A",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 8,
       "headers": [
         "Lưu<br>lượng<br>bơm<br>danh<br>định<br>(l/phút)",
-        "Kích thước ống tối thiểu danh định (mm)",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Kích thước ống tối thiểu danh định (mm) — Ống<br>hút",
+        "Kích thước ống tối thiểu danh định (mm) — Ống<br>đẩy",
+        "Kích thước ống tối thiểu danh định (mm) — Van an<br>toàn<br>cho<br>bơm",
+        "Kích thước ống tối thiểu danh định (mm) — Ống xả<br>áp từ van<br>an toàn<br>cho bơm",
+        "Kích thước ống tối thiểu danh định (mm) — Thiết bị<br>đo lưu<br>lượng",
+        "Kích thước ống tối thiểu danh định (mm) — Số lượng<br>và kích<br>thước<br>van vòi",
+        "Kích thước ống tối thiểu danh định (mm) — Kích thước<br>đường ống<br>dẫn ra van<br>vòi"
       ],
       "csv_path": "tables/csv/bang_phu_luc_a.csv",
       "json_path": "tables/json/bang_phu_luc_a.json",

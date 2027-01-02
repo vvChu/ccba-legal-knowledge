@@ -1,12 +1,11 @@
-Loại mái,Vùng,,,,
-Loại mái,F,G,H,I,
-Có cạnh sắc,"&nbsp;&nbsp;\- 1,8","&nbsp;&nbsp;\- 1,2","&nbsp;&nbsp;\- 0,7","± 0,2",
-Có tường chắn mái,"$h_{p}$/h = 0,025","&nbsp;&nbsp;\- 1,6","&nbsp;&nbsp;\- 1,1","&nbsp;&nbsp;\- 0,7","± 0,2"
-Có tường chắn mái,"$h_{p}$/h = 0,05","&nbsp;&nbsp;\- 1,4","&nbsp;&nbsp;\- 0,9","&nbsp;&nbsp;\- 0,7","± 0,2"
-Có tường chắn mái,"$h_{p}$/h = 0,10","&nbsp;&nbsp;\- 1,2","&nbsp;&nbsp;\- 0,8","&nbsp;&nbsp;\- 0,7","± 0,2"
-Có cạnh bo tròn,"r/h = 0,05","&nbsp;&nbsp;\- 1,0","&nbsp;&nbsp;\- 1,2","&nbsp;&nbsp;\- 0,4","± 0,2"
-Có cạnh bo tròn,"r/h = 0,10","&nbsp;&nbsp;\- 0,7","&nbsp;&nbsp;\- 0,8","&nbsp;&nbsp;\- 0,3","± 0,2"
-Có cạnh bo tròn,"r/h = 0,20","&nbsp;&nbsp;\- 0,5","&nbsp;&nbsp;\- 0,3","± 0,2",
-Có cạnh vát góc,α = 30°,"&nbsp;&nbsp;\- 1,0","&nbsp;&nbsp;\- 0,3","± 0,2",
-Có cạnh vát góc,α = 45°,"&nbsp;&nbsp;\- 1,2","&nbsp;&nbsp;\- 1,3","&nbsp;&nbsp;\- 0,4","± 0,2"
-Có cạnh vát góc,α = 60°,"&nbsp;&nbsp;\- 1,3","&nbsp;&nbsp;\- 0,5","± 0,2",
+﻿Loại mái,Loại mái,Vùng — F,Vùng — G,Vùng — H,Vùng — I
+Có cạnh sắc,Có cạnh sắc,"- 1,8","- 1,2","- 0,7","± 0,2"
+Có tường chắn mái,"hp/h = 0,025","- 1,6","- 1,1","- 0,7","± 0,2"
+Có tường chắn mái,"hp/h = 0,05","- 1,4","- 0,9","- 0,7","± 0,2"
+Có tường chắn mái,"hp/h = 0,10","- 1,2","- 0,8","- 0,7","± 0,2"
+Có cạnh bo tròn,"r/h = 0,05","- 1,0","- 1,2","- 0,4","± 0,2"
+Có cạnh bo tròn,"r/h = 0,10","- 0,7","- 0,8","- 0,3","± 0,2"
+Có cạnh bo tròn,"r/h = 0,20","- 0,5","- 0,5","- 0,3","± 0,2"
+Có cạnh vát góc,α = 30°,"- 1,0","- 1,0","- 0,3","± 0,2"
+Có cạnh vát góc,α = 45°,"- 1,2","- 1,3","- 0,4","± 0,2"
+Có cạnh vát góc,α = 60°,"- 1,3","- 1,3","- 0,5","± 0,2"

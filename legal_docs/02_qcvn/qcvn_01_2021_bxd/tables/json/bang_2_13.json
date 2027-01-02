@@ -7,33 +7,33 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 3,
-  "columns_count": 4,
+  "rows_count": 2,
+  "columns_count": 5,
   "headers": [
     "Khu chức năng",
-    "Loại đô thị",
-    "",
-    ""
+    "Loại đô thị — Đặc biệt, loại I",
+    "Loại đô thị — Loại II, III, IV",
+    "Loại đô thị — Loại V",
+    "Loại đô thị"
   ],
   "rows": [
     {
-      "Khu chức năng": "Khu chức năng",
-      "Loại đô thị": "Đặc biệt, loại I",
-      "col_3": "Loại II, III, IV",
-      "col_4": "Loại V"
-    },
-    {
       "Khu chức năng": "Trung tâm đô thị, khu dân cư tập trung và khu công nghiệp",
-      "Loại đô thị": "100",
-      "col_3": "50",
-      "col_4": "10"
+      "Loại đô thị — Đặc biệt, loại I": "100",
+      "Loại đô thị — Loại II, III, IV": "50",
+      "Loại đô thị — Loại V": "10",
+      "Loại đô thị": ""
     },
     {
       "Khu chức năng": "Cây xanh, công viên, thể dục thể thao",
-      "Loại đô thị": "10",
-      "col_3": "2",
-      "col_4": ""
+      "Loại đô thị — Đặc biệt, loại I": "10",
+      "Loại đô thị — Loại II, III, IV": "10",
+      "Loại đô thị — Loại V": "2",
+      "Loại đô thị": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH 1: Không áp dụng quy định về cao độ nền khống chế cho các khu vực, công trình được thiết kế để lưu giữ, điều tiết nước mưa, phòng chống ngập lụt khác và các công trình áp dụng giải pháp sống chung với ngập lũ;",
+    "CHÚ THÍCH 2: Các khu vực chịu ảnh hưởng của biến đổi khí hậu và nước biển dâng, cao độ nền khống chế phải được kiểm tra khả năng ứng phó với các kịch bản biến đổi khí hậu và nước biển dâng quốc gia."
+  ]
 }

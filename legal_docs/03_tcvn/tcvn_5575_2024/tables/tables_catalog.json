@@ -305,7 +305,7 @@
       "footnotes_count": 2,
       "footnotes": [
         "Các ký hiệu trong Bảng 10: $\\bar{\\lambda}$ là độ mảnh quy ước của cấu kiện, dùng trong tính toán ổn định khi chịu nén đúng tâm.",
-        "CHÚ THÍCH: Đối với phần vươn cánh được viền bằng các sườn, giá trị độ mảnh quy ước giới hạn $\\bar{\\lambda}_{ef}$ tính được theo các công thức (36) và (37) cần được nhân với hệ số 1,5, còn theo công thức (38) - nhân với 1,6."
+        "CHÚ THÍCH: Đối với phần vươn cánh được viền bằng các sườn, giá trị độ mảnh quy ước giới hạn $\\bar{\\lambda}_{uf}$ tính được theo các công thức (36) và (37) cần được nhân với hệ số 1,5, còn theo công thức (38) - nhân với 1,6."
       ],
       "pdf_page_start": 26,
       "pdf_page_end": 27,
@@ -716,7 +716,7 @@
       "json_path": "tables/json/bang_23.json",
       "footnotes_count": 5,
       "footnotes": [
-        "Các ký hiệu trong Bảng 23: $\\bar{\\lambda}_{x}$ là độ mảnh quy ước của cấu kiện trong mặt phẳng tác dụng của mô men uốn; Ccr là hệ số, được xác định theo Bảng 18 phụ thuộc vào α; α = ($\\sigma_{1}$- $\\sigma_{2}$)/$\\sigma_{1}$ (với $\\sigma_{1}$ là ứng suất nén lớn nhất ở biên tính toán của bản bụng được lấy với dấu \"dương” và được tính không kể đến các hệ số $\\varphi_{e}$, $c\\varphi_{y}$ và $\\varphi_{exy}$;$\\sigma_{2}$ là ứng suất tương ứng tại biên tính toán đối diện của bản bụng); $\\beta = 0,15 c_{\\sigma} \\frac{\\tau}{\\sigma_1} \\quad (\\text{với } \\tau = \\frac{V}{t_w h_w})$ là ứng suất tiếp trung bình tại tiết diện đang xét; đối với tiết diện hộp $\\tau = \\frac{V}{2t_w h_w}b_{f}$ là chiều rộng cánh của tiết diện chữ T.",
+        "Các ký hiệu trong Bảng 23: $\\bar{\\lambda}_{x}$ là độ mảnh quy ước của cấu kiện trong mặt phẳng tác dụng của mô men uốn; Ccr là hệ số, được xác định theo Bảng 18 phụ thuộc vào α; α = ($\\sigma_{1}$- $\\sigma_{2}$)/$\\sigma_{1}$ (với $\\sigma_{1}$ là ứng suất nén lớn nhất ở biên tính toán của bản bụng được lấy với dấu \"dương” và được tính không kể đến các hệ số $\\varphi_{e}$, $c\\varphi_{y}$ và $\\varphi_{exy}$;$\\sigma_{2}$ là ứng suất tương ứng tại biên tính toán đối diện của bản bụng); $\\beta = 0,15 c_{cr} \\frac{\\tau}{\\sigma_1} \\quad (\\text{với } \\tau = \\frac{V}{t_w h_w})$ là ứng suất tiếp trung bình tại tiết diện đang xét; đối với tiết diện hộp $\\tau = \\frac{V}{2t_w h_w}$); $b_{f}$ là chiều rộng cánh của tiết diện chữ T.",
         "CHÚ THÍCH 1: Đối với tiết diện loại 1 khi 0 < $m_{x}$ < 1 hoặc 10 < $m_{x}$ ≤ 20 thì giá trị $\\bar{\\lambda}_{uw}$ được xác định bằng nội suy tuyến tính giữa các giá trị $\\bar{\\lambda}_{uw}$ tính theo 7.3.2 ($m_{x}$ = 0) hoặc 8.5.1 ($m_{x}$ = 20) và tính theo công thức (124) hoặc (125) tương ứng.",
         "CHÚ THÍCH 2: Đối với tiết diện loại 2 khi α ≤ 0,5 thì giá trị $\\bar{\\lambda}_{uw}$ được xác định hai lần: theo 7.3.2 và theo các công thức (124), (125); khi 0,5 < α < 1 - bằng nội suy tuyến tính giữa các giá trị $\\bar{\\lambda}_{uw}$ tính được khi α = 0,5 và α = 1.",
         "CHÚ THÍCH 3: Đối với tiết diện loại 4 khi $\\bar{\\lambda}_{x}$<0,8 hoặc $\\bar{\\lambda}_{x}$> 4 thì trong công thức (128) lấy $\\bar{\\lambda}_{x}$= 0,8 hoặc $\\bar{\\lambda}_{x}$= 4.",
@@ -745,7 +745,7 @@
         "Loại tiết diện",
         "Sơ đồ tiết diện và độ lệch tâm",
         "Điều kiện áp dụng các công thức",
-        "Giá trị $\\lambda _{uf}$ hoặc $\\lambda _{uf,1}$ khi 0,8 ≤ $\\lambda _{x}$ ( $\\lambda _{y}$ ) ≤ 4"
+        "Giá trị $\\bar{\\lambda}_{uf}$ hoặc $\\bar{\\lambda}_{uf,1}$ khi 0,8 ≤ $\\bar{\\lambda}_{x}$ ( $\\bar{\\lambda}_{y}$ ) ≤ 4"
       ],
       "csv_path": "tables/csv/bang_24.csv",
       "json_path": "tables/json/bang_24.json",
