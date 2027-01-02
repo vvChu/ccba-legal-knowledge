@@ -196,18 +196,19 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 8 - Diện tích các phòng trong đơn nguyên điều trị nội trú",
       "title_source": "caption",
-      "rows_count": 21,
-      "columns_count": 4,
+      "rows_count": 20,
+      "columns_count": 3,
       "headers": [
         "Loại phòng",
-        "Diện tích<br>($m^{2}$/phòng)",
-        "Ghi chú",
-        ""
+        "Diện tích (m2/phòng)",
+        "Ghi chú"
       ],
       "csv_path": "tables/csv/bang_08.csv",
       "json_path": "tables/json/bang_08.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "GHI CHÚ: (*) Có thể bố trí chung"
+      ],
       "pdf_page_start": 11,
       "pdf_page_end": 14,
       "referenced_by_clauses": [

@@ -7,56 +7,44 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 7,
+  "rows_count": 5,
   "columns_count": 4,
   "headers": [
     "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc",
-    "Các hệ số để xác định hao tổn do ma sát cốt thép",
-    "",
-    ""
+    "Các hệ số để xác định hao tổn do ma sát cốt thép — ω",
+    "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — bó, cáp",
+    "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — thanh có gân"
   ],
   "rows": [
     {
-      "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc": "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc",
-      "Các hệ số để xác định hao tổn do ma sát cốt thép": "ω",
-      "col_3": "δ khi cốt thép là",
-      "col_4": ""
-    },
-    {
-      "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc": "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc",
-      "Các hệ số để xác định hao tổn do ma sát cốt thép": "ω",
-      "col_3": "bó, cáp",
-      "col_4": "thanh có gân"
-    },
-    {
       "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc": "1. Rãnh hoặc ống lồng:",
-      "Các hệ số để xác định hao tổn do ma sát cốt thép": "",
-      "col_3": "",
-      "col_4": ""
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — ω": "",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — bó, cáp": "",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — thanh có gân": ""
     },
     {
       "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc": "có bề mặt kim loại",
-      "Các hệ số để xác định hao tổn do ma sát cốt thép": "0,0030",
-      "col_3": "0,35",
-      "col_4": "0,40"
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — ω": "0,0030",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — bó, cáp": "0,35",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — thanh có gân": "0,40"
     },
     {
       "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc": "có bề mặt bê tông tạo bởi khuôn bằng lõi cứng",
-      "Các hệ số để xác định hao tổn do ma sát cốt thép": "0,0000",
-      "col_3": "0,55",
-      "col_4": "0,65"
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — ω": "0,0000",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — bó, cáp": "0,55",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — thanh có gân": "0,65"
     },
     {
       "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc": "có bề mặt bê tông tạo bởi khuôn có lõi mềm",
-      "Các hệ số để xác định hao tổn do ma sát cốt thép": "0,0015",
-      "col_3": "0,55",
-      "col_4": "0,65"
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — ω": "0,0015",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — bó, cáp": "0,55",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — thanh có gân": "0,65"
     },
     {
       "Rãnh (hoặc ống lông) hoặc bề mặt tiếp xúc": "2. Bề mặt bê tông",
-      "Các hệ số để xác định hao tổn do ma sát cốt thép": "0,0000",
-      "col_3": "0,55",
-      "col_4": "0,65"
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — ω": "0,0000",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — bó, cáp": "0,55",
+      "Các hệ số để xác định hao tổn do ma sát cốt thép — δ khi cốt thép là — thanh có gân": "0,65"
     }
   ],
   "footnotes": []

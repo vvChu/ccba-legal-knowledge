@@ -1,6 +1,6 @@
-﻿,,,NOAEL,LOAEL
-"$P_{O2, LOW-LIMIT}$, kPa →","$P_{O2, LOW-LIMIT}$, kPa →","$P_{O2, LOW-LIMIT}$, kPa →","12,1","10,2"
-"h, m","P, Pa","$P_{O2, ATM}$, kPa","$C_{MAX}$, %","$C_{MAX}$, %"
+﻿col_1,col_2,col_3,NOAEL,LOAEL
+"PO2, LOW-LIMIT, kPa →","PO2, LOW-LIMIT, kPa →","PO2, LOW-LIMIT, kPa →","12,1","10,2"
+"h, m","P, Pa","PO2, ATM, kPa","C<sub>MAX</sub>, %","C<sub>MAX</sub>, %"
 0,"101,325","21,28","43,1","52,1"
 250,"98,358","20,66","41,4","50,6"
 500,"95,461","20,05","39,6","49,1"

@@ -11,4 +11,4 @@
 3,Thu nhập chịu thuế tính trước (nếu có),(Ctt + Ck) x 6%,,TL
 4,Thuế GTGT (nếu có),,,T
 5,Chi phí dự phòng,(Ctt + Ck + TL + T) x Tỷ lệ,,Cdp
-,TỔNG CỘNG,Ctt + Ck + TL + T + Cdp,,CCVXD
+,TỔNG CỘNG,Ctt + Ck + TL + T + Cdp,,C<sub>CVXD</sub>

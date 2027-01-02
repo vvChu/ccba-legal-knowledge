@@ -1,0 +1,14 @@
+# Dual-SHA-256 verified errata receipt for QCVN 12:2014/BXD.
+# Ground truth: `sources/qcvn_12_2014_bxd.pdf` (p.27) + `sources/qcvn_12_2014_bxd.docx`.
+source_pdf_sha256: 2e5901ad41314759851c6e6e910cd5e151cb5193e0b4556311a4afccb076363e
+source_docx_sha256: c9ae8c471633f1c7592274c159918c00bf98811b25e0a517033288b3a35fad68
+overrides: []
+markdown_overrides:
+  - file: qcvn_12_2014_bxd.md
+    old_substring: "thì dòng điện danh định In là dòng điện chỉnh định;"
+    new_substring: "thì dòng điện danh định $I_{n}$ là dòng điện chỉnh định;"
+    reason: "Verbatim QCVN 12:2014/BXD PDF p.27 clause 2.6.3.1: restore subscript on I_n."
+  - file: qcvn_12_2014_bxd.md
+    old_substring: "\\- $I_{Z}$ là dòng điện tải liên tục lâu dài cho phép của dây dẫn"
+    new_substring: "\\- $I_{z}$ là dòng điện tải liên tục lâu dài cho phép của dây dẫn"
+    reason: "Verbatim QCVN 12:2014/BXD PDF p.27 clause 2.6.3.1: lowercase subscript I_z matching formulas (3) and (4)."

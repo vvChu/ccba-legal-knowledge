@@ -7,39 +7,36 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 4,
+  "rows_count": 3,
   "columns_count": 4,
   "headers": [
     "Loại công trình thoát nước",
-    "Loại đô thị",
-    "",
-    ""
+    "Loại đô thị — Đặc biệt, loại I",
+    "Loại đô thị — Loại II, III, IV",
+    "Loại đô thị — Loại V"
   ],
   "rows": [
     {
-      "Loại công trình thoát nước": "Loại công trình thoát nước",
-      "Loại đô thị": "Đặc biệt, loại I",
-      "col_3": "Loại II, III, IV",
-      "col_4": "Loại V"
-    },
-    {
       "Loại công trình thoát nước": "Kênh, mương",
-      "Loại đô thị": "10",
-      "col_3": "5",
-      "col_4": "2"
+      "Loại đô thị — Đặc biệt, loại I": "10",
+      "Loại đô thị — Loại II, III, IV": "5",
+      "Loại đô thị — Loại V": "2"
     },
     {
       "Loại công trình thoát nước": "Cống chính",
-      "Loại đô thị": "5",
-      "col_3": "2",
-      "col_4": "1"
+      "Loại đô thị — Đặc biệt, loại I": "5",
+      "Loại đô thị — Loại II, III, IV": "2",
+      "Loại đô thị — Loại V": "1"
     },
     {
       "Loại công trình thoát nước": "Cống nhánh",
-      "Loại đô thị": "1",
-      "col_3": "0,5",
-      "col_4": "0,33"
+      "Loại đô thị — Đặc biệt, loại I": "1",
+      "Loại đô thị — Loại II, III, IV": "0,5",
+      "Loại đô thị — Loại V": "0,33"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH 1: Chu kỳ lặp lại trận mưa gây tràn cống không sử dụng để tính toán kênh mương thoát nước thủy lợi nội đồng chảy trong ranh giới hành chính đô thị, điểm dân cư nông thôn.",
+    "CHÚ THÍCH 2: Khi tính toán hệ thống thoát nước mặt phải xem xét đến khả năng ứng phó với biến đổi khí hậu theo các kịch bản Quốc gia."
+  ]
 }

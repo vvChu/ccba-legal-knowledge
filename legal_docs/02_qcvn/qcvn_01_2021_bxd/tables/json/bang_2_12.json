@@ -7,107 +7,103 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 13,
+  "rows_count": 12,
   "columns_count": 5,
   "headers": [
     "Chiều cao xây dựng công trình trên mặt đất (m)",
-    "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất",
-    "",
-    "",
-    ""
+    "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2",
+    "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2",
+    "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2",
+    "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2"
   ],
   "rows": [
     {
-      "Chiều cao xây dựng công trình trên mặt đất (m)": "Chiều cao xây dựng công trình trên mặt đất (m)",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "≤ 3 000 $m^{2}$",
-      "col_3": "10 000 $m^{2}$",
-      "col_4": "18 000 $m^{2}$",
-      "col_5": "≥ 35 000 $m^{2}$"
-    },
-    {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "≤16",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "4,0",
-      "col_3": "3,5",
-      "col_4": "3,4",
-      "col_5": "3,25"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "4,0",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "3,5",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "3,4",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "3,25"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "19",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "4,8",
-      "col_3": "3,9",
-      "col_4": "3,78",
-      "col_5": "3,6"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "4,8",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "3,9",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "3,78",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "3,6"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "22",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "5,6",
-      "col_3": "4,34",
-      "col_4": "4,2",
-      "col_5": "3,99"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "5,6",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "4,34",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "4,2",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "3,99"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "25",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "6,4",
-      "col_3": "4,64",
-      "col_4": "4,48",
-      "col_5": "4,24"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "6,4",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "4,64",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "4,48",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "4,24"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "28",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "7,2",
-      "col_3": "4,95",
-      "col_4": "4,77",
-      "col_5": "4,5"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "7,2",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "4,95",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "4,77",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "4,5"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "31",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "8,0",
-      "col_3": "5,3",
-      "col_4": "5,1",
-      "col_5": "4,8"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "8,0",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "5,3",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "5,1",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "4,8"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "34",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "8,8",
-      "col_3": "5,61",
-      "col_4": "5,39",
-      "col_5": "5,06"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "8,8",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "5,61",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "5,39",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "5,06"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "37",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "9,6",
-      "col_3": "5,88",
-      "col_4": "5,64",
-      "col_5": "5,28"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "9,6",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "5,88",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "5,64",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "5,28"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "40",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "10,4",
-      "col_3": "6,24",
-      "col_4": "5,98",
-      "col_5": "5,59"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "10,4",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "6,24",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "5,98",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "5,59"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "43",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "11,2",
-      "col_3": "6,58",
-      "col_4": "6,3",
-      "col_5": "5,88"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "11,2",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "6,58",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "6,3",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "5,88"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": "46",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "12,0",
-      "col_3": "6,9",
-      "col_4": "6,6",
-      "col_5": "6,15"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "12,0",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "6,9",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "6,6",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "6,15"
     },
     {
       "Chiều cao xây dựng công trình trên mặt đất (m)": ">46",
-      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất": "12,8",
-      "col_3": "7,2",
-      "col_4": "6,88",
-      "col_5": "6,4"
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2": "12,8",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2": "7,2",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2": "6,88",
+      "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2": "6,4"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH 1: Đối với các lô đất có diện tích, chiều cao không nằm trong bảng này được phép nội suy giữa 2 giá trị gần nhất.",
+    "CHÚ THÍCH 2: Các lô đất xây dựng các công trình có yêu cầu đặc biệt về kiến trúc cảnh quan, là điểm nhấn cho đô thị đã được xác định thông qua quy hoạch cao hơn có thể xem xét hệ số sử dụng đất > 13 lần nhưng cần phải được tính toán đảm bảo không gây quá tải lên hệ thống hạ tầng xã hội, hạ tầng kỹ thuật đô thị."
+  ]
 }

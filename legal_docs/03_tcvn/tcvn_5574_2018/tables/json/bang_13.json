@@ -7,173 +7,166 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": "Đơn vị tính bằng megapascan",
-  "rows_count": 22,
+  "rows_count": 21,
   "columns_count": 5,
   "headers": [
     "Loại cốt thép",
+    "Loại cốt thép",
     "Tiêu chuẩn",
-    "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất",
-    "",
-    ""
+    "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs",
+    "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc"
   ],
   "rows": [
     {
-      "Loại cốt thép": "Loại cốt thép",
-      "Tiêu chuẩn": "Tiêu chuẩn",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "Khi kéo, $R_{s}$",
-      "col_4": "Khi nén, $R_{sc}$",
-      "col_5": ""
+      "Loại cốt thép": "Thép thanh",
+      "Loại cốt thép_2": "CB240-T",
+      "Tiêu chuẩn": "TCVN 1651-1:2008",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "210",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "210"
     },
     {
       "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB240-T",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 1651-1:2008",
-      "col_4": "210",
-      "col_5": ""
+      "Loại cốt thép_2": "CB300-T",
+      "Tiêu chuẩn": "TCVN 1651-1:2008",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "260",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "260"
     },
     {
       "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB300-T",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 1651-1:2008",
-      "col_4": "260",
-      "col_5": ""
+      "Loại cốt thép_2": "CB300-V",
+      "Tiêu chuẩn": "TCVN 1651-2:2018",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "260",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "260"
     },
     {
       "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB300-V",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 1651-2:2018",
-      "col_4": "260",
-      "col_5": ""
+      "Loại cốt thép_2": "CB400-V",
+      "Tiêu chuẩn": "TCVN 1651-2:2018",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "350",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "350"
     },
     {
       "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB400-V",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 1651-2:2018",
-      "col_4": "350",
-      "col_5": ""
+      "Loại cốt thép_2": "CB500-V",
+      "Tiêu chuẩn": "TCVN 1651-2:2018",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "435",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "435 (400)"
     },
     {
       "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB500-V",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 1651-2:2018",
-      "col_4": "435",
-      "col_5": "435 (400)"
-    },
-    {
-      "Loại cốt thép": "Thép thanh",
-      "Tiêu chuẩn": "CB600-V",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 1651-2:2018",
-      "col_4": "520",
-      "col_5": "470 (400)"
+      "Loại cốt thép_2": "CB600-V",
+      "Tiêu chuẩn": "TCVN 1651-2:2018",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "520",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "470 (400)"
     },
     {
       "Loại cốt thép": "Thép thanh có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "835",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
-      "col_4": "730",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "835",
+      "Tiêu chuẩn": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "730",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Thép thanh có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "930",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
-      "col_4": "810",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "930",
+      "Tiêu chuẩn": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "810",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Thép thanh có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 080",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
-      "col_4": "940",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 080",
+      "Tiêu chuẩn": "TCVN 6284-5:1997 (ISO 6934-5:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "940",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Dây thép vuốt nguội",
-      "Tiêu chuẩn": "TCVN 6288:1997<br>(ISO 10544:1992)",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "435",
-      "col_4": "415(380)",
-      "col_5": ""
+      "Loại cốt thép_2": "Dây thép vuốt nguội",
+      "Tiêu chuẩn": "TCVN 6288:1997\n(ISO 10544:1992)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "435",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "415(380)"
     },
     {
       "Loại cốt thép": "Dây thép có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 200",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "col_4": "1 040",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 200",
+      "Tiêu chuẩn": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 040",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Dây thép có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 300",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "col_4": "1 130",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 300",
+      "Tiêu chuẩn": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 130",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Dây thép có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 400",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "col_4": "1 220",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 400",
+      "Tiêu chuẩn": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 220",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Dây thép có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 500",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
-      "col_4": "1 300",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 500",
+      "Tiêu chuẩn": "TCVN 6284-2:1997 (ISO 6394-2:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 300",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Cáp 7 sợi thường khử ứng suất có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 450",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "col_4": "1 260",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 450",
+      "Tiêu chuẩn": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 260",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Cáp 7 sợi thường khử ứng suất có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 550",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "col_4": "1 350",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 550",
+      "Tiêu chuẩn": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 350",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 500",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "col_4": "1 300",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 500",
+      "Tiêu chuẩn": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 300",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 600",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "col_4": "1 390",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 600",
+      "Tiêu chuẩn": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 390",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Cáp 7 sợi nén chặt khử ứng suất có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 700",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "col_4": "1 480",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 700",
+      "Tiêu chuẩn": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 480",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Cáp 19 sợi có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 500",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "col_4": "1 300",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 500",
+      "Tiêu chuẩn": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 300",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     },
     {
       "Loại cốt thép": "Cáp 19 sợi có giới hạn chảy quy ước, MPa",
-      "Tiêu chuẩn": "1 600",
-      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
-      "col_4": "1 390",
-      "col_5": "500 (400)"
+      "Loại cốt thép_2": "1 600",
+      "Tiêu chuẩn": "TCVN 6284-4:1997 (ISO 6934-4:1991)",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi kéo, Rs": "1 390",
+      "Cường độ tính toán của cốt thép đối với các trạng thái giới hạn thứ nhất — Khi nén, Rsc": "500 (400)"
     }
   ],
   "footnotes": [
-    "CHÚ THÍCH 1: Giá trị $R_{sc}$ trong ngoặc đơn được sử dụng chỉ khi tính toán với tác dụng ngắn hạn của tải trọng.",
+    "CHÚ THÍCH 1: Giá trị Rsc trong ngoặc đơn được sử dụng chỉ khi tính toán với tác dụng ngắn hạn của tải trọng.",
     "CHÚ THÍCH 2: Giới hạn chảy (theo ký hiệu cốt thép) và giới hạn chảy quy ước của cốt thép xem trong Bảng 12."
   ]
 }

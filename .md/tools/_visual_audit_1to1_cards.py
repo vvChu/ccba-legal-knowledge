@@ -212,10 +212,15 @@ body {{
   background: #ffffff; border: 2px solid #cbd5e1; border-radius: 8px;
   padding: 14px 18px; color: #0f172a;
 }}
-.col-right .md-body {{ font-size: 14px; line-height: 1.55; }}
+.col-right .md-body {{ font-size: 16px; line-height: 1.6; font-family: "DejaVu Sans", "Liberation Sans", sans-serif; }}
 .col-right .table-wrapper {{ overflow: visible; }}
-.col-right table {{ width: 100%; border-collapse: collapse; table-layout: auto; word-break: normal; overflow-wrap: anywhere; font-size: 11.5px; }}
-.col-right th, .col-right td {{ border: 1px solid #cbd5e1; padding: 4px 6px; vertical-align: top; }}
+.col-right table {{ width: 100%; border-collapse: collapse; table-layout: auto; word-break: normal; overflow-wrap: anywhere; font-size: 13px; line-height: 1.48; font-family: "DejaVu Sans", "Liberation Sans", sans-serif; }}
+.col-right table.wide-tbl {{ font-size: 11px; }}
+.col-right th, .col-right td {{ border: 1px solid #64748b; padding: 4px 6px; vertical-align: top; }}
+.col-right tbody tr:nth-child(even) td {{ background: #f1f5f9; }}
+.col-right .m-sqrt {{ display: inline-flex; flex-wrap: nowrap; align-items: stretch; vertical-align: middle; margin: 0 1px; white-space: nowrap; }}
+.col-right .m-rad-svg {{ width: 0.78em; flex-shrink: 0; align-self: stretch; color: #0f172a; }}
+.col-right .m-rad {{ border-top: 2.2px solid #0f172a; padding: 4px 5px 0 3px; display: inline-block; white-space: nowrap; }}
 .col-right .m-frac, .col-right .m-rad, .col-right .m-math, .col-right sub, .col-right sup {{ font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif; }}
 </style>
 </head>

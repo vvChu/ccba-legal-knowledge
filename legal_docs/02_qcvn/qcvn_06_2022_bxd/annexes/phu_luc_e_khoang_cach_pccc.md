@@ -92,24 +92,20 @@ Khi tường ngoài có yêu cầu về giới hạn chịu lửa theo Bảng E.
 
 Cho phép nhân đôi diện tích lỗ mở không được bảo vệ chống cháy nếu nhà đang xét được trang bị chữa cháy tự động. Cho phép sử dụng giải pháp khác ngăn cháy lan như quy định tại đoạn b) điểm 4.35 đối với các ô cửa từ E 60 trở xuống.
 
-_CHÚ THÍCH: Trong mọi trường hợp, phải tuân thủ cả yêu cầu chống cháy lan theo mặt ngoài nhà tại 4.3.2, 4.3.3._
+_CHÚ THÍCH: Trong mọi trường hợp, phải tuân thủ cả yêu cầu chống cháy lan theo mặt ngoài nhà tại 4.32, 4.33._
 
 ### <a id="bang-e-3" name="bang-e-3"></a>Bảng E.3 - Giới hạn chịu lửa của tường ngoài phụ thuộc vào khoảng cách phòng cháy chống cháy theo đường ranh giới
 
-| Nhà thuộc nhóm nguy hiểm cháy theo công năng | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Diện tích lỗ mở không được bảo vệ chống cháy |
+| Nhà thuộc nhóm nguy hiểm cháy theo công năng | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m — ≥ 0 và ≤ 1,5 | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m — > 1,5 và ≤ 3 | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m — > 3 và ≤ 9 | Khoảng cách phòng cháy chống cháy theo đường ranh giới, m — > 9 | Diện tích lỗ mở không được bảo vệ chống cháy |
 | --- | --- | --- | --- | --- | --- |
-| Nhà thuộc nhóm nguy hiểm cháy theo công năng | ≥ 0 và ≤ 1,5 | > 1,5 và ≤ 3 | > 3 và ≤ 9 | > 9 | Diện tích lỗ mở không được bảo vệ chống cháy |
 | 1. Các nhóm F3.1, F3.2; karaoke, vũ trường thuộc nhóm F2.1; nhóm F5 hạng C | E 120 | E 60 | 0 | 0 | Xem Bảng E.4a |
 | 2. Nhóm F5 hạng A, B | E 180 | E 120 | E 60 | 0 | Xem Bảng E.4a |
 | 3. Các nhóm còn lại | E 60 | E 60 | 0 | 0 | Xem Bảng E.4b |
 
-Bảng E.4a - Tỷ lệ tổng diện tích lớn nhất của các lỗ mở không được bảo vệ chống cháy so với tổng diện tích bề mặt tường đối diện với đường ranh giới, % (cho các nhà thuộc mục 1, 2 Bảng E.3)
+### <a id="bang-e-4a" name="bang-e-4a"></a>Bảng E.4a - Tỷ lệ tổng diện tích lớn nhất của các lỗ mở không được bảo vệ chống cháy so với tổng diện tích bề mặt tường đối diện với đường ranh giới, % (cho các nhà thuộc mục 1, 2 Bảng E.3)
 
-### <a id="bang-31" name="bang-31"></a>Bảng 31 -
-
-| Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 |
+| Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Tổng diện tích tường ngoài, m2 — 9 | Tổng diện tích tường ngoài, m2 — 14 | Tổng diện tích tường ngoài, m2 — 19 | Tổng diện tích tường ngoài, m2 — 23 | Tổng diện tích tường ngoài, m2 — 28 | Tổng diện tích tường ngoài, m2 — 37 | Tổng diện tích tường ngoài, m2 — 47 | Tổng diện tích tường ngoài, m2 — 56 | Tổng diện tích tường ngoài, m2 — 65 | Tổng diện tích tường ngoài, m2 — 74 | Tổng diện tích tường ngoài, m2 — 84 | Tổng diện tích tường ngoài, m2 — 93 | Tổng diện tích tường ngoài, m2 — 140 | Tổng diện tích tường ngoài, m2 — 186 | Tổng diện tích tường ngoài, m2 — 233 | Tổng diện tích tường ngoài, m2 — 326 | Tổng diện tích tường ngoài, m2 — 465 | Tổng diện tích tường ngoài, m2 — 930 | Tổng diện tích tường ngoài, m2 — ≥ 1860 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | 9 | 14 | 19 | 23 | 28 | 37 | 47 | 56 | 65 | 74 | 84 | 93 | 140 | 186 | 233 | 326 | 465 | 930 | ≥ 1860 |
 | 0,0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0,9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 1,2 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
@@ -125,13 +121,10 @@ Bảng E.4a - Tỷ lệ tổng diện tích lớn nhất của các lỗ mở kh
 | 9,0 | 100 | 100 | 100 | 100 | 100 | 86 | 59 | 56 | 52 | 46 | 42 | 38 | 27 | 22 | 18 | 15 | 12 | 8 | 6 |
 | > 9,0 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
 
-Bảng E.4b - Tỷ lệ tổng diện tích lớn nhất của các lỗ mở không được bảo vệ chống cháy so với tổng diện tích bề mặt tường đối diện với đường ranh giới, % (cho các nhà thuộc mục 3, Bảng E.3)
+### <a id="bang-e-4b" name="bang-e-4b"></a>Bảng E.4b - Tỷ lệ tổng diện tích lớn nhất của các lỗ mở không được bảo vệ chống cháy so với tổng diện tích bề mặt tường đối diện với đường ranh giới, % (cho các nhà thuộc mục 3, Bảng E.3)
 
-### <a id="bang-32" name="bang-32"></a>Bảng 32 -
-
-| Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 | Tổng diện tích tường ngoài, m2 |
+| Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | Tổng diện tích tường ngoài, m2 — 9 | Tổng diện tích tường ngoài, m2 — 14 | Tổng diện tích tường ngoài, m2 — 19 | Tổng diện tích tường ngoài, m2 — 23 | Tổng diện tích tường ngoài, m2 — 28 | Tổng diện tích tường ngoài, m2 — 37 | Tổng diện tích tường ngoài, m2 — 47 | Tổng diện tích tường ngoài, m2 — 56 | Tổng diện tích tường ngoài, m2 — 65 | Tổng diện tích tường ngoài, m2 — 74 | Tổng diện tích tường ngoài, m2 — 84 | Tổng diện tích tường ngoài, m2 — 93 | Tổng diện tích tường ngoài, m2 — 140 | Tổng diện tích tường ngoài, m2 — 186 | Tổng diện tích tường ngoài, m2 — 233 | Tổng diện tích tường ngoài, m2 — 326 | Tổng diện tích tường ngoài, m2 — 465 | Tổng diện tích tường ngoài, m2 — 930 | Tổng diện tích tường ngoài, m2 — ≥ 1860 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Khoảng cách phòng cháy chống cháy theo đường ranh giới, m | 9 | 14 | 19 | 23 | 28 | 37 | 47 | 56 | 65 | 74 | 84 | 93 | 140 | 186 | 233 | 326 | 465 | 930 | ≥ 1860 |
 | 0,0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0,9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 1,2 | 9 | 8 | 8 | 8 | 8 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |

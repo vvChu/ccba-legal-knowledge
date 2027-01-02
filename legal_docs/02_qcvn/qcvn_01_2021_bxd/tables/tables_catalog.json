@@ -37,21 +37,23 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.10 - Mật độ xây dựng thuần tối đa của lô đất thương mại dịch vụ và lô đất sử dụng hỗn hợp cao tầng theo diện tích lô đất và chiều cao công trình",
       "title_source": "caption",
-      "rows_count": 13,
+      "rows_count": 12,
       "columns_count": 5,
       "headers": [
         "Chiều cao xây dựng công trình trên mặt đất (m)",
-        "Mật độ xây dựng tối đa (%) theo diện tích lô đất",
-        "",
-        "",
-        ""
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2",
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2",
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2",
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2"
       ],
       "csv_path": "tables/csv/bang_2_10.csv",
       "json_path": "tables/json/bang_2_10.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 36,
-      "pdf_page_end": 36,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với lô đất có các công trình có chiều cao > 46 m còn phải đảm bảo hệ số sử dụng đất không vượt quá 13 lần (trừ các lô đất xây dựng các công trình có yêu cầu đặc biệt về kiến trúc cảnh quan, điểm nhấn đô thị đã được xác định trong quy hoạch cao hơn)."
+      ],
+      "pdf_page_start": 22,
+      "pdf_page_end": 22,
       "referenced_by_clauses": [
         "muc-2-6-3"
       ]
@@ -74,8 +76,8 @@
       "json_path": "tables/json/bang_2_11.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 49,
-      "pdf_page_end": 49,
+      "pdf_page_start": 56,
+      "pdf_page_end": 56,
       "referenced_by_clauses": [
         "muc-2-6-5"
       ]
@@ -88,21 +90,24 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.12 - Hệ số sử dụng đất tối đa của lô đất chung cư, công trình dịch vụ đô thị và công trình sử dụng hỗn hợp cao tầng theo diện tích lô đất và chiều cao công trình",
       "title_source": "caption",
-      "rows_count": 13,
+      "rows_count": 12,
       "columns_count": 5,
       "headers": [
         "Chiều cao xây dựng công trình trên mặt đất (m)",
-        "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất",
-        "",
-        "",
-        ""
+        "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≤ 3 000 m2",
+        "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 10 000 m2",
+        "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — 18 000 m2",
+        "Hệ số sử dụng đất tối đa (lần) theo diện tích lô đất — ≥ 35 000 m2"
       ],
       "csv_path": "tables/csv/bang_2_12.csv",
       "json_path": "tables/json/bang_2_12.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 51,
-      "pdf_page_end": 51,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Đối với các lô đất có diện tích, chiều cao không nằm trong bảng này được phép nội suy giữa 2 giá trị gần nhất.",
+        "CHÚ THÍCH 2: Các lô đất xây dựng các công trình có yêu cầu đặc biệt về kiến trúc cảnh quan, là điểm nhấn cho đô thị đã được xác định thông qua quy hoạch cao hơn có thể xem xét hệ số sử dụng đất > 13 lần nhưng cần phải được tính toán đảm bảo không gây quá tải lên hệ thống hạ tầng xã hội, hạ tầng kỹ thuật đô thị."
+      ],
+      "pdf_page_start": 57,
+      "pdf_page_end": 57,
       "referenced_by_clauses": [
         "muc-2-7-7"
       ]
@@ -115,20 +120,24 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.13 - Chu kỳ lặp lại mực nước ngập tính toán (năm) đối với khu chức năng",
       "title_source": "caption",
-      "rows_count": 3,
-      "columns_count": 4,
+      "rows_count": 2,
+      "columns_count": 5,
       "headers": [
         "Khu chức năng",
-        "Loại đô thị",
-        "",
-        ""
+        "Loại đô thị — Đặc biệt, loại I",
+        "Loại đô thị — Loại II, III, IV",
+        "Loại đô thị — Loại V",
+        "Loại đô thị"
       ],
       "csv_path": "tables/csv/bang_2_13.csv",
       "json_path": "tables/json/bang_2_13.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 54,
-      "pdf_page_end": 54,
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Không áp dụng quy định về cao độ nền khống chế cho các khu vực, công trình được thiết kế để lưu giữ, điều tiết nước mưa, phòng chống ngập lụt khác và các công trình áp dụng giải pháp sống chung với ngập lũ;",
+        "CHÚ THÍCH 2: Các khu vực chịu ảnh hưởng của biến đổi khí hậu và nước biển dâng, cao độ nền khống chế phải được kiểm tra khả năng ứng phó với các kịch bản biến đổi khí hậu và nước biển dâng quốc gia."
+      ],
+      "pdf_page_start": 29,
+      "pdf_page_end": 29,
       "referenced_by_clauses": [
         "muc-2-8-1"
       ]
@@ -141,18 +150,21 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.14 - Chu kỳ lặp lại trận mưa gây tràn cống tối thiểu (năm)",
       "title_source": "caption",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 4,
       "headers": [
         "Loại công trình thoát nước",
-        "Loại đô thị",
-        "",
-        ""
+        "Loại đô thị — Đặc biệt, loại I",
+        "Loại đô thị — Loại II, III, IV",
+        "Loại đô thị — Loại V"
       ],
       "csv_path": "tables/csv/bang_2_14.csv",
       "json_path": "tables/json/bang_2_14.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Chu kỳ lặp lại trận mưa gây tràn cống không sử dụng để tính toán kênh mương thoát nước thủy lợi nội đồng chảy trong ranh giới hành chính đô thị, điểm dân cư nông thôn.",
+        "CHÚ THÍCH 2: Khi tính toán hệ thống thoát nước mặt phải xem xét đến khả năng ứng phó với biến đổi khí hậu theo các kịch bản Quốc gia."
+      ],
       "pdf_page_start": 30,
       "pdf_page_end": 30,
       "referenced_by_clauses": [
@@ -204,8 +216,8 @@
       "json_path": "tables/json/bang_2_16.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 56,
-      "pdf_page_end": 56,
+      "pdf_page_start": 32,
+      "pdf_page_end": 32,
       "referenced_by_clauses": [
         "muc-2-9-2-4"
       ]
@@ -230,8 +242,8 @@
       "json_path": "tables/json/bang_2_17.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 57,
-      "pdf_page_end": 57,
+      "pdf_page_start": 32,
+      "pdf_page_end": 33,
       "referenced_by_clauses": [
         "muc-2-9-3-1"
       ]
@@ -365,20 +377,22 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.22 - Khoảng cách an toàn về môi trường (ATMT)",
       "title_source": "caption",
-      "rows_count": 11,
+      "rows_count": 10,
       "columns_count": 6,
       "headers": [
         "TT",
         "Loại công trình",
-        "Khoảng cách ATMT tối thiểu (m) ứng với công suất",
-        "",
-        "",
-        ""
+        "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)",
+        "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)",
+        "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)",
+        "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)"
       ],
       "csv_path": "tables/csv/bang_2_22.csv",
       "json_path": "tables/json/bang_2_22.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với trường hợp không quy định thông số và các công nghệ xử lý khác, khoảng cách an toàn về môi trường phải được xác định thông qua đánh giá tác động môi trường."
+      ],
       "pdf_page_start": 39,
       "pdf_page_end": 40,
       "referenced_by_clauses": [
@@ -444,19 +458,22 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.25 - Khoảng cách an toàn về môi trường của nghĩa trang",
       "title_source": "caption",
-      "rows_count": 5,
+      "rows_count": 4,
       "columns_count": 5,
       "headers": [
         "Đối tượng cần cách ly",
-        "Khoảng cách tối thiểu từ đối tượng cần cách ly là",
-        "",
-        "",
-        ""
+        "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang hung táng",
+        "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang chôn một lần",
+        "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Khu huyệt mộ nghĩa trang cát táng",
+        "Khoảng cách tối thiểu từ đối tượng cần cách ly là — Nhà, công trình chứa lò hỏa táng và lưu chứa thi hài trước khi hỏa táng"
       ],
       "csv_path": "tables/csv/bang_2_25.csv",
       "json_path": "tables/json/bang_2_25.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Khu vực chôn cất phải có hệ thống thu gom nước thấm huyệt mộ, nước mưa chảy tràn để xử lý, không được thấm trực tiếp vào nước ngầm hoặc chảy tràn vào hệ thống mặt nước bên ngoài nghĩa trang.",
+        "CHÚ THÍCH 2: Công nghệ hỏa táng phải đảm bảo các yêu cầu về môi trường tại QCVN 02:2012/BTNMT."
+      ],
       "pdf_page_start": 44,
       "pdf_page_end": 45,
       "referenced_by_clauses": [
@@ -472,18 +489,18 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.26 - Chỉ tiêu cấp điện sinh hoạt (theo người)",
       "title_source": "caption",
-      "rows_count": 3,
+      "rows_count": 2,
       "columns_count": 9,
       "headers": [
         "Chỉ tiêu",
-        "Giai đoạn đầu",
-        "Giai đoạn dài hạn",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Giai đoạn đầu — Đô thị loại đặc biệt",
+        "Giai đoạn đầu — Đô thị loại I",
+        "Giai đoạn đầu — Đô thị loại II-III",
+        "Giai đoạn đầu — Đô thị loại IV-V",
+        "Giai đoạn dài hạn — Đô thị loại đặc biệt",
+        "Giai đoạn dài hạn — Đô thị loại I",
+        "Giai đoạn dài hạn — Đô thị loại II-III",
+        "Giai đoạn dài hạn — Đô thị loại IV-V"
       ],
       "csv_path": "tables/csv/bang_2_26.csv",
       "json_path": "tables/json/bang_2_26.json",
@@ -578,19 +595,22 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.3 - Quy mô tối thiểu của các công trình dịch vụ - công cộng cấp đô thị",
       "title_source": "caption",
-      "rows_count": 16,
+      "rows_count": 15,
       "columns_count": 5,
       "headers": [
         "Loại công trình",
-        "Chỉ tiêu sử dụng công trình tối thiểu",
-        "Chỉ tiêu sử dụng đất tối thiểu",
-        "",
-        ""
+        "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính",
+        "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu",
+        "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính",
+        "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu"
       ],
       "csv_path": "tables/csv/bang_2_3.csv",
       "json_path": "tables/json/bang_2_3.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Các khu vực có quy mô dân số ≥ 20 000 người phải bố trí ít nhất một trường trung học phổ thông;",
+        "CHÚ THÍCH 2: Khuyến khích bố trí kết hợp các thiết chế văn hóa - thể dục thể thao trong một công trình hoặc cụm công trình. Quy mô các công trình dịch vụ - công cộng cấp đô thị khác (bể bơi, thư viện, bảo tàng, rạp xiếc, rạp chiếu phim, nhà hát... ) được tính toán phù hợp với nhu cầu của từng đô thị."
+      ],
       "pdf_page_start": 16,
       "pdf_page_end": 16,
       "referenced_by_clauses": [
@@ -686,21 +706,26 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.4 - Quy mô tối thiểu của các công trình dịch vụ - công cộng cấp đơn vị ở",
       "title_source": "caption",
-      "rows_count": 14,
-      "columns_count": 5,
+      "rows_count": 13,
+      "columns_count": 7,
       "headers": [
         "Loại công trình",
-        "Chỉ tiêu sử dụng công trình tối thiểu",
-        "Chỉ tiêu sử dụng đất tối thiểu",
-        "",
-        ""
+        "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính",
+        "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu",
+        "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính",
+        "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính",
+        "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu",
+        "Chỉ tiêu sử dụng đất tối thiểu"
       ],
       "csv_path": "tables/csv/bang_2_4.csv",
       "json_path": "tables/json/bang_2_4.json",
-      "footnotes_count": 0,
-      "footnotes": [],
+      "footnotes_count": 2,
+      "footnotes": [
+        "CHÚ THÍCH 1: Các đô thị miền núi, khu vực trung tâm các đô thị có quỹ đất hạn chế cho phép áp dụng chỉ tiêu sử dụng đất trung tâm văn hóa - thể thao tối thiểu là 2 500 m2/công trình.",
+        "CHÚ THÍCH 2: Các công trình văn hóa - thể dục thể thao có thể bố trí kết hợp với đất cây xanh sử dụng công cộng."
+      ],
       "pdf_page_start": 17,
-      "pdf_page_end": 17,
+      "pdf_page_end": 18,
       "referenced_by_clauses": [
         "muc-2-2",
         "muc-2-3-3",
@@ -726,8 +751,8 @@
       "json_path": "tables/json/bang_2_5.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 18,
-      "pdf_page_end": 18,
+      "pdf_page_start": 19,
+      "pdf_page_end": 19,
       "referenced_by_clauses": [
         "muc-2-4"
       ]
@@ -750,8 +775,8 @@
       "json_path": "tables/json/bang_2_6.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 19,
-      "pdf_page_end": 19,
+      "pdf_page_start": 23,
+      "pdf_page_end": 23,
       "referenced_by_clauses": [
         "muc-2-5-3"
       ]
@@ -764,21 +789,22 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.7 - Quy định khoảng lùi tối thiểu (m) của các công trình theo bề rộng đường (giới hạn bởi các chỉ giới đường đỏ) và chiều cao xây dựng công trình",
       "title_source": "caption",
-      "rows_count": 4,
-      "columns_count": 5,
+      "rows_count": 3,
+      "columns_count": 6,
       "headers": [
         "Bề rộng đường tiếp giáp với lô đất xây dựng công trình (m)",
-        "Chiều cao xây dựng công trình (m)",
-        "",
-        "",
-        ""
+        "Chiều cao xây dựng công trình (m) — < 19",
+        "Chiều cao xây dựng công trình (m) — 19 ÷< 22",
+        "Chiều cao xây dựng công trình (m) — 22 ÷< 28",
+        "Chiều cao xây dựng công trình (m) — ≥ 28",
+        "≥ 28"
       ],
       "csv_path": "tables/csv/bang_2_7.csv",
       "json_path": "tables/json/bang_2_7.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 20,
-      "pdf_page_end": 20,
+      "pdf_page_start": 28,
+      "pdf_page_end": 28,
       "referenced_by_clauses": [
         "muc-2-6-2",
         "muc-2-7-5"
@@ -807,8 +833,8 @@
       "json_path": "tables/json/bang_2_8.json",
       "footnotes_count": 0,
       "footnotes": [],
-      "pdf_page_start": 21,
-      "pdf_page_end": 22,
+      "pdf_page_start": 39,
+      "pdf_page_end": 39,
       "referenced_by_clauses": [
         "muc-2-6-3"
       ]
@@ -821,21 +847,24 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 2.9 - Mật độ xây dựng thuần tối đa của nhóm nhà chung cư theo diện tích lô đất và chiều cao công trình",
       "title_source": "caption",
-      "rows_count": 13,
-      "columns_count": 5,
+      "rows_count": 12,
+      "columns_count": 6,
       "headers": [
         "Chiều cao xây dựng công trình trên mặt đất (m)",
-        "Mật độ xây dựng tối đa (%) theo diện tích lô đất",
-        "",
-        "",
-        ""
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≤ 3 000 m2",
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 10 000 m2",
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — 18 000 m2",
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất — ≥ 35 000 m2",
+        "Mật độ xây dựng tối đa (%) theo diện tích lô đất"
       ],
       "csv_path": "tables/csv/bang_2_9.csv",
       "json_path": "tables/json/bang_2_9.json",
-      "footnotes_count": 0,
-      "footnotes": [],
-      "pdf_page_start": 28,
-      "pdf_page_end": 28,
+      "footnotes_count": 1,
+      "footnotes": [
+        "CHÚ THÍCH: Đối với lô đất có các công trình có chiều cao >46 m đồng thời còn phải đảm bảo hệ số sử dụng đất không vượt quá 13 lần."
+      ],
+      "pdf_page_start": 54,
+      "pdf_page_end": 54,
       "referenced_by_clauses": [
         "muc-2-6-3"
       ]

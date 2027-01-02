@@ -7,41 +7,30 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": "Đơn vị tính bằng megapascan",
-  "rows_count": 2,
+  "rows_count": 1,
   "columns_count": 9,
   "headers": [
     "Cường độ",
     "Bê tông",
-    "Giá trị của $R_{bt}$ khi cấp cường độ chịu kéo của bê tông bằng",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
+    "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt0,8",
+    "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt1,2",
+    "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt1,6",
+    "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt2,0",
+    "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt2,4",
+    "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt2,8",
+    "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt3,2"
   ],
   "rows": [
     {
-      "Cường độ": "Cường độ",
-      "Bê tông": "Bê tông",
-      "Giá trị của $R_{bt}$ khi cấp cường độ chịu kéo của bê tông bằng": "$B_{t}$0,8",
-      "col_4": "$B_{t}$1,2",
-      "col_5": "$B_{t}$1,6",
-      "col_6": "$B_{t}$2,0",
-      "col_7": "$B_{t}$2,4",
-      "col_8": "$B_{t}$2,8",
-      "col_9": "$B_{t}$3,2"
-    },
-    {
-      "Cường độ": "Chịu kéo dọc trục $R_{bt}$",
+      "Cường độ": "Chịu kéo dọc trục Rbt",
       "Bê tông": "Bê tông nặng, bê tông hạt nhỏ và bê tông tự ứng suất",
-      "Giá trị của $R_{bt}$ khi cấp cường độ chịu kéo của bê tông bằng": "0,62",
-      "col_4": "0,93",
-      "col_5": "1,25",
-      "col_6": "1,55",
-      "col_7": "1,85",
-      "col_8": "2,15",
-      "col_9": "2,45"
+      "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt0,8": "0,62",
+      "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt1,2": "0,93",
+      "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt1,6": "1,25",
+      "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt2,0": "1,55",
+      "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt2,4": "1,85",
+      "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt2,8": "2,15",
+      "Giá trị của Rbt khi cấp cường độ chịu kéo của bê tông bằng — Bt3,2": "2,45"
     }
   ],
   "footnotes": []

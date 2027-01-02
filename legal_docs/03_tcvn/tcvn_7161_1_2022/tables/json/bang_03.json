@@ -10,26 +10,26 @@
   "rows_count": 15,
   "columns_count": 5,
   "headers": [
-    "",
-    "",
-    "",
+    "col_1",
+    "col_2",
+    "col_3",
     "NOAEL",
     "LOAEL"
   ],
   "rows": [
     {
-      "col_1": "$P_{O2, LOW-LIMIT}$, kPa →",
-      "col_2": "$P_{O2, LOW-LIMIT}$, kPa →",
-      "col_3": "$P_{O2, LOW-LIMIT}$, kPa →",
+      "col_1": "PO2, LOW-LIMIT, kPa →",
+      "col_2": "PO2, LOW-LIMIT, kPa →",
+      "col_3": "PO2, LOW-LIMIT, kPa →",
       "NOAEL": "12,1",
       "LOAEL": "10,2"
     },
     {
       "col_1": "h, m",
       "col_2": "P, Pa",
-      "col_3": "$P_{O2, ATM}$, kPa",
-      "NOAEL": "$C_{MAX}$, %",
-      "LOAEL": "$C_{MAX}$, %"
+      "col_3": "PO2, ATM, kPa",
+      "NOAEL": "C<sub>MAX</sub>, %",
+      "LOAEL": "C<sub>MAX</sub>, %"
     },
     {
       "col_1": "0",

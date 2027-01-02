@@ -32,7 +32,7 @@
       "Giá trị trước thuế": "",
       "Thuế GTGT": "",
       "Giá trị sau thuế": "",
-      "Ký hiệu": "GTHSC"
+      "Ký hiệu": "G<sub>THSC</sub>"
     },
     {
       "TT": "2",
@@ -40,7 +40,7 @@
       "Giá trị trước thuế": "",
       "Thuế GTGT": "",
       "Giá trị sau thuế": "",
-      "Ký hiệu": "GKSC"
+      "Ký hiệu": "G<sub>KSC</sub>"
     },
     {
       "TT": "2.1",
@@ -112,7 +112,7 @@
       "Giá trị trước thuế": "",
       "Thuế GTGT": "",
       "Giá trị sau thuế": "",
-      "Ký hiệu": "GSC"
+      "Ký hiệu": "G<sub>SC</sub>"
     }
   ],
   "footnotes": []

@@ -7,114 +7,138 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 14,
-  "columns_count": 5,
+  "rows_count": 13,
+  "columns_count": 7,
   "headers": [
     "Loại công trình",
-    "Chỉ tiêu sử dụng công trình tối thiểu",
-    "Chỉ tiêu sử dụng đất tối thiểu",
-    "",
-    ""
+    "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính",
+    "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu",
+    "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính",
+    "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính",
+    "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu",
+    "Chỉ tiêu sử dụng đất tối thiểu"
   ],
   "rows": [
     {
-      "Loại công trình": "Loại công trình",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "Đơn vị tính",
-      "Chỉ tiêu sử dụng đất tối thiểu": "Chỉ tiêu",
-      "col_4": "Đơn vị tính",
-      "col_5": "Chỉ tiêu"
-    },
-    {
-      "Loại công trình": "A. Giáo dục",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "",
-      "Chỉ tiêu sử dụng đất tối thiểu": "",
-      "col_4": "",
-      "col_5": ""
+      "Loại công trình": "**A. Giáo dục**",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "1. Trường mầm non",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "cháu/1 000 người",
-      "Chỉ tiêu sử dụng đất tối thiểu": "50",
-      "col_4": "$m^{2}$/1 cháu",
-      "col_5": "12"
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "cháu/1 000 người",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "50",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/1 cháu",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/1 cháu",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "12",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "2. Trường tiểu học",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "học sinh /1 000 người",
-      "Chỉ tiêu sử dụng đất tối thiểu": "65",
-      "col_4": "$m^{2}$/1 học sinh",
-      "col_5": "10"
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "học sinh /1 000 người",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "65",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/1 học sinh",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/1 học sinh",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "10",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "3. Trường trung học cơ sở",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "học sinh /1 000 người",
-      "Chỉ tiêu sử dụng đất tối thiểu": "55",
-      "col_4": "$m^{2}$/1 học sinh",
-      "col_5": "10"
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "học sinh /1 000 người",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "55",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/1 học sinh",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/1 học sinh",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "10",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
-      "Loại công trình": "B. Y tế",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "",
-      "Chỉ tiêu sử dụng đất tối thiểu": "",
-      "col_4": "",
-      "col_5": ""
+      "Loại công trình": "**B. Y tế**",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "4. Trạm y tế",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "trạm",
-      "Chỉ tiêu sử dụng đất tối thiểu": "1",
-      "col_4": "$m^{2}$/trạm",
-      "col_5": "500"
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "trạm",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "1",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/trạm",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/trạm",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "500",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
-      "Loại công trình": "C. Văn hóa - Thể dục thể thao",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "",
-      "Chỉ tiêu sử dụng đất tối thiểu": "",
-      "col_4": "",
-      "col_5": ""
+      "Loại công trình": "**C. Văn hóa - Thể dục thể thao**",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "5. Sân chơi",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "",
-      "Chỉ tiêu sử dụng đất tối thiểu": "$m^{2}$/người",
-      "col_4": "0,5",
-      "col_5": ""
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/người",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/người",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "0,5",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "6. Sân luyện tập",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "",
-      "Chỉ tiêu sử dụng đất tối thiểu": "$m^{2}$/người",
-      "col_4": "0,5",
-      "col_5": ""
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/người",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/người",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "0,5",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "6. Sân luyện tập",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "",
-      "Chỉ tiêu sử dụng đất tối thiểu": "ha/công trình",
-      "col_4": "0,3",
-      "col_5": ""
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "ha/công trình",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "ha/công trình",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "0,3",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "7. Trung tâm Văn hóa - Thể thao",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "công trình",
-      "Chỉ tiêu sử dụng đất tối thiểu": "1",
-      "col_4": "$m^{2}$/công trình",
-      "col_5": "5 000"
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "công trình",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "1",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/công trình",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/công trình",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "5 000",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
-      "Loại công trình": "D. Thương mại",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "",
-      "Chỉ tiêu sử dụng đất tối thiểu": "",
-      "col_4": "",
-      "col_5": ""
+      "Loại công trình": "**D. Thương mại**",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     },
     {
       "Loại công trình": "8. Chợ",
-      "Chỉ tiêu sử dụng công trình tối thiểu": "công trình",
-      "Chỉ tiêu sử dụng đất tối thiểu": "1",
-      "col_4": "$m^{2}$/công trình",
-      "col_5": "2 000"
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính": "công trình",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Chỉ tiêu": "1",
+      "Chỉ tiêu sử dụng công trình tối thiểu — Đơn vị tính_2": "m2/công trình",
+      "Chỉ tiêu sử dụng đất tối thiểu — Đơn vị tính": "m2/công trình",
+      "Chỉ tiêu sử dụng đất tối thiểu — Chỉ tiêu": "2 000",
+      "Chỉ tiêu sử dụng đất tối thiểu": ""
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH 1: Các đô thị miền núi, khu vực trung tâm các đô thị có quỹ đất hạn chế cho phép áp dụng chỉ tiêu sử dụng đất trung tâm văn hóa - thể thao tối thiểu là 2 500 m2/công trình.",
+    "CHÚ THÍCH 2: Các công trình văn hóa - thể dục thể thao có thể bố trí kết hợp với đất cây xanh sử dụng công cộng."
+  ]
 }

@@ -71,26 +71,26 @@
       "NỘI DUNG CHI PHÍ": "Chi phí thực hiện bảo dưỡng công trình trước thuế",
       "CÁCH TÍNH": "(T + GT + TL)",
       "GIÁ TRỊ": "",
-      "KÝ HIỆU": "GTHBDTT"
+      "KÝ HIỆU": "G<sub>THBDTT</sub>"
     },
     {
       "STT": "IV",
       "NỘI DUNG CHI PHÍ": "THUẾ GIÁ TRỊ GIA TĂNG",
-      "CÁCH TÍNH": "GTHBDTT x TGTGT",
+      "CÁCH TÍNH": "G<sub>THBDTT</sub> x TGTGT",
       "GIÁ TRỊ": "",
       "KÝ HIỆU": "GTGT"
     },
     {
       "STT": "",
       "NỘI DUNG CHI PHÍ": "Chi phí thực hiện bảo dưỡng công trình sau thuế",
-      "CÁCH TÍNH": "GTHBDTT + GTGT",
+      "CÁCH TÍNH": "G<sub>THBDTT</sub> + GTGT",
       "GIÁ TRỊ": "",
-      "KÝ HIỆU": "GTHBD"
+      "KÝ HIỆU": "G<sub>THBD</sub>"
     },
     {
       "STT": "V",
       "NỘI DUNG CHI PHÍ": "Chi phí nhà tạm",
-      "CÁCH TÍNH": "GTHBD x Tỷ lệ",
+      "CÁCH TÍNH": "G<sub>THBD</sub> x Tỷ lệ",
       "GIÁ TRỊ": "",
       "KÝ HIỆU": "LT"
     }

@@ -104,7 +104,7 @@
         "CHÚ THÍCH 1: Riêng cầu thang bộ và tiền sảnh (trước cửa ra vào chính) của nhà ở và tổ hợp cao trên 75 m; công trình công cộng cao trên 50 m và nhà đa năng (mà trong đó các gian phòng có công năng công cộng được bố trí ở độ cao trên 50 m) thì $q_{k,t}$ lấy không nhỏ hơn 5,0 kN/$\\text{m}^2$.",
         "CHÚ THÍCH 2: Riêng sảnh, phòng chờ, hành lang tầng 1 của các nhà và công trình nêu tại CHÚ THÍCH 1 thì $q_{k,t}$ lấy không nhỏ hơn 4,0 kN/$\\text{m}^2$.",
         "CHÚ THÍCH 3: Khi thiết kế các gian phòng khiêu vũ, sân khấu nhà hát và khán đài công trình thể thao thì phải kể đến tác dụng động của tải trọng với tần số bằng 2 Hz và biên độ bằng 1,7 kPa. Giá trị hệ số động lực, cũng như diện tích tác dụng được quy định trong các tiêu chuẩn về thiết kế hoặc trong nhiệm vụ thiết kế.",
-        "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và L2."
+        "$^{1)}$ Tải trọng cho các khu vực này lấy theo nhiệm vụ thiết kế trên cơ sở giải pháp công nghệ, nhưng không nhỏ hơn các giá trị nêu tại các khu vực L1 và I2."
       ],
       "pdf_page_start": 9,
       "pdf_page_end": 11,
@@ -248,19 +248,19 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 9 - Hệ số k($z_{e}$)",
       "title_source": "caption",
-      "rows_count": 17,
+      "rows_count": 16,
       "columns_count": 4,
       "headers": [
-        "Độ cao tương đương $z_{e}$, m",
-        "Giá trị k($z_{e}$) đối với các dạng địa hình",
-        "",
-        ""
+        "Độ cao tương đương ze, m",
+        "Giá trị k(ze) đối với các dạng địa hình — A",
+        "Giá trị k(ze) đối với các dạng địa hình — B",
+        "Giá trị k(ze) đối với các dạng địa hình — C"
       ],
       "csv_path": "tables/csv/bang_09.csv",
       "json_path": "tables/json/bang_09.json",
       "footnotes_count": 2,
       "footnotes": [
-        "CHÚ THÍCH 1: Đối với các độ cao tương đương $z_{e}$ trung gian cho phép xác định giá trị $k(z_{e})$ bằng cách nội suy tuyến tính.",
+        "CHÚ THÍCH 1: Đối với các độ cao tương đương ze trung gian cho phép xác định giá trị k(ze) bằng cách nội suy tuyến tính.",
         "CHÚ THÍCH 2: Khi xác định tải trọng gió cho một công trình, các dạng địa hình có thể khác nhau theo hướng gió khác nhau."
       ],
       "pdf_page_start": 24,
@@ -391,17 +391,17 @@
       "headers": [
         "Hệ số đặc",
         "Tường",
-        "Vùng",
-        "",
-        "",
-        "",
-        ""
+        "Tường",
+        "Vùng — A",
+        "Vùng — B",
+        "Vùng — C",
+        "Vùng — D"
       ],
       "csv_path": "tables/csv/bang_f_1.csv",
       "json_path": "tables/json/bang_f_1.json",
       "footnotes_count": 1,
       "footnotes": [
-        "$^{1)}$ Đối với chiều dài phần bẻ góc trong khoảng từ 0 đến h, có thể xác định $c_{x}$ bằng nội suy tuyến tính."
+        "CHÚ THÍCH: Với các giá trị trung gian của hệ số đặc φ, có thể xác định cx bằng nội suy tuyến tính."
       ],
       "pdf_page_start": 28,
       "pdf_page_end": 28,
@@ -506,15 +506,15 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.13 - Hệ số η",
       "title_source": "caption",
-      "rows_count": 7,
+      "rows_count": 6,
       "columns_count": 6,
       "headers": [
         "φ",
-        "b/h",
-        "",
-        "",
-        "",
-        ""
+        "b/h — 1/2",
+        "b/h — 1",
+        "b/h — 2",
+        "b/h — 4",
+        "b/h — 6"
       ],
       "csv_path": "tables/csv/bang_f_13.csv",
       "json_path": "tables/json/bang_f_13.json",
@@ -570,7 +570,7 @@
       "json_path": "tables/json/bang_f_15.json",
       "footnotes_count": 1,
       "footnotes": [
-        "Các ký hiệu trong Bảng F.15: $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió; $\\lambda = L/b$."
+        "Các ký hiệu trong Bảng F.15: $L, b$ tương ứng là kích thước lớn nhất và nhỏ nhất của công trình hoặc cấu kiện của nó trong mặt phẳng vuông góc với hướng gió."
       ],
       "pdf_page_start": 48,
       "pdf_page_end": 48,
@@ -611,25 +611,25 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.2 - Hệ số $c_{e}$ cho mái bằng",
       "title_source": "caption",
-      "rows_count": 11,
+      "rows_count": 10,
       "columns_count": 6,
       "headers": [
         "Loại mái",
-        "Vùng",
-        "",
-        "",
-        "",
-        ""
+        "Loại mái",
+        "Vùng — F",
+        "Vùng — G",
+        "Vùng — H",
+        "Vùng — I"
       ],
       "csv_path": "tables/csv/bang_f_2.csv",
       "json_path": "tables/json/bang_f_2.json",
       "footnotes_count": 6,
       "footnotes": [
-        "CHÚ THÍCH 1: Đối với mái có tường chắn mái hoặc mái có cạnh bo tròn, có thể sử dụng nội suy tuyến tính cho các giá trị trung gian của $h_p/h$ và $r/h$.",
+        "CHÚ THÍCH 1: Đối với mái có tường chắn mái hoặc mái có cạnh bo tròn, có thể sử dụng nội suy tuyến tính cho các giá trị trung gian của hp/h và r/h.",
         "CHÚ THÍCH 2: Đối với mái có cạnh vát góc, có thể sử dụng nội suy tuyến tính giữa $\\alpha = 30^\\circ$, $\\alpha = 45^\\circ$ và $\\alpha = 60^\\circ$. Khi $\\alpha > 60^\\circ$, sử dụng nội suy tuyến tính giữa giá trị $\\alpha = 60^\\circ$ và giá trị cho mái bằng có cạnh sắc.",
         "CHÚ THÍCH 3: Trong vùng I, nơi có các giá trị dương và âm, thì cần xét cả hai giá trị này.",
-        "CHÚ THÍCH 4: Đối với mái có cạnh vát góc, hệ số khí động áp lực ngoài $c_e$ lấy theo Bảng F.5a, vùng F và G, phụ thuộc vào góc dốc của mái có cạnh vát góc.",
-        "CHÚ THÍCH 5: Đối với mái có cạnh bo tròn, hệ số khí động áp lực ngoài $c_e$ được xác định bằng nội suy tuyến tính (dọc theo đường bo tròn) giữa các giá trị cho tường và cho mái.",
+        "CHÚ THÍCH 4: Đối với mái có cạnh vát góc, hệ số khí động áp lực ngoài ce lấy theo Bảng F.5a, vùng F và G, phụ thuộc vào góc dốc của mái có cạnh vát góc.",
+        "CHÚ THÍCH 5: Đối với mái có cạnh bo tròn, hệ số khí động áp lực ngoài ce được xác định bằng nội suy tuyến tính (dọc theo đường bo tròn) giữa các giá trị cho tường và cho mái.",
         "CHÚ THÍCH 6: Đối với mái có cạnh vát góc với kích thước nằm ngang nhỏ hơn $e/10$ thì sử dụng giá trị $c_e$ cho mái có cạnh sắc. $e$ được xác định như trên [Hình F.3](#hinh-f_3)."
       ],
       "pdf_page_start": 29,
@@ -679,15 +679,15 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.3b - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc một phía khi góc hướng gió θ = 90°",
       "title_source": "caption",
-      "rows_count": 7,
+      "rows_count": 6,
       "columns_count": 6,
       "headers": [
         "Góc dốc α, °",
-        "Vùng",
-        "",
-        "",
-        "",
-        ""
+        "Vùng — $F_{up}$",
+        "Vùng — $F_{low}$",
+        "Vùng — G",
+        "Vùng — H",
+        "Vùng — I"
       ],
       "csv_path": "tables/csv/bang_f_3b.csv",
       "json_path": "tables/json/bang_f_3b.json",
@@ -707,15 +707,15 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.4 - Hệ số $c_{e}$ cho tường thẳng đứng của nhà có mặt bằng chữ nhật",
       "title_source": "caption",
-      "rows_count": 4,
+      "rows_count": 3,
       "columns_count": 6,
       "headers": [
         "h/d",
-        "Vùng",
-        "",
-        "",
-        "",
-        ""
+        "Vùng — A",
+        "Vùng — B",
+        "Vùng — C",
+        "Vùng — D",
+        "Vùng — E"
       ],
       "csv_path": "tables/csv/bang_f_4.csv",
       "json_path": "tables/json/bang_f_4.json",
@@ -741,15 +741,15 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.5a - Hệ số $c_{e}$ khi góc hướng gió θ = 0°",
       "title_source": "caption",
-      "rows_count": 16,
+      "rows_count": 15,
       "columns_count": 6,
       "headers": [
         "Góc dốc α, °",
-        "Vùng",
-        "",
-        "",
-        "",
-        ""
+        "Vùng — F",
+        "Vùng — G",
+        "Vùng — H",
+        "Vùng — I",
+        "Vùng — J"
       ],
       "csv_path": "tables/csv/bang_f_5a.csv",
       "json_path": "tables/json/bang_f_5a.json",
@@ -773,14 +773,14 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.5b - Hệ số $c_{e}$ khi góc hướng gió θ = 90°",
       "title_source": "caption",
-      "rows_count": 11,
+      "rows_count": 10,
       "columns_count": 5,
       "headers": [
         "Góc dốc α, °",
-        "Vùng",
-        "",
-        "",
-        ""
+        "Vùng — F",
+        "Vùng — G",
+        "Vùng — H",
+        "Vùng — I"
       ],
       "csv_path": "tables/csv/bang_f_5b.csv",
       "json_path": "tables/json/bang_f_5b.json",
@@ -800,26 +800,27 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.6 - Hệ số khí động áp lực ngoài $c_{e}$ cho mái dốc bốn phía",
       "title_source": "caption",
-      "rows_count": 11,
+      "rows_count": 10,
       "columns_count": 10,
       "headers": [
-        "Góc dốc<br>$\\alpha_{0}$, °, cho θ = 0°,<br>$\\alpha_{90}$, °, cho θ = 90°",
-        "Các vùng khi góc hướng gió θ = 0° và θ = 90°",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Góc dốc α0, °, cho θ = 0°, α90, °, cho θ = 90°",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — F",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — G",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — H",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — I",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — J",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — K",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — L",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — M",
+        "Các vùng khi góc hướng gió θ = 0° và θ = 90° — N"
       ],
       "csv_path": "tables/csv/bang_f_6.csv",
       "json_path": "tables/json/bang_f_6.json",
-      "footnotes_count": 2,
+      "footnotes_count": 3,
       "footnotes": [
-        "CHÚ THÍCH 1: Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương khi góc dốc $+ 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không được xét đồng thời giá trị âm và dương trên cùng một mặt.",
-        "CHÚ THÍCH 2: Sử dụng phương pháp nội suy tuyến tính cho các góc dốc trung gian nằm giữa các giá trị cùng dấu. Các giá trị bằng 0,0 dùng để nội suy tuyến tính."
+        "CHÚ THÍCH 1: Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương trên mặt đón gió khi góc dốc $- 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không xét đồng thời cả hai giá trị âm và dương trên cùng một mặt.",
+        "CHÚ THÍCH 2: Sử dụng nội suy tuyến tính cho các góc dốc nằm giữa các giá trị cùng dấu. Các giá trị bằng 0,0 dùng để nội suy tuyến tính.",
+        "CHÚ THÍCH 3: Góc dốc của mặt đón gió luôn ảnh hưởng tới hệ số khí động áp lực."
       ],
       "pdf_page_start": 35,
       "pdf_page_end": 35,
@@ -839,10 +840,10 @@
       "columns_count": 5,
       "headers": [
         "Vùng",
-        "",
-        "",
-        "",
-        ""
+        "Vùng",
+        "Vùng",
+        "Vùng — D",
+        "Vùng — E"
       ],
       "csv_path": "tables/csv/bang_f_7.csv",
       "json_path": "tables/json/bang_f_7.json",
@@ -889,22 +890,22 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng F.9 - Hệ số $c_{e}$ cho mái che",
       "title_source": "caption",
-      "rows_count": 13,
+      "rows_count": 12,
       "columns_count": 6,
       "headers": [
         "Loại sơ đồ",
         "α,°",
-        "Giá trị $c_{e}$",
-        "",
-        "",
-        ""
+        "Giá trị ce — ce1",
+        "Giá trị ce — ce2",
+        "Giá trị ce — ce3",
+        "Giá trị ce — ce4"
       ],
       "csv_path": "tables/csv/bang_f_9.csv",
       "json_path": "tables/json/bang_f_9.json",
       "footnotes_count": 3,
       "footnotes": [
-        "CHÚ THÍCH 1: Đối với các giá trị âm của $c_{e1}, c_{e2}, c_{e3}, c_{e4}$, hướng áp lực trên các sơ đồ cần được thay thế ngược lại.",
-        "CHÚ THÍCH 2: Đối với mái che lượn sóng, hệ số khí động ma sát $c_f = 0{,}04$.",
+        "CHÚ THÍCH 1: Đối với các giá trị âm của ce1, ce2, ce3, ce4, hướng áp lực trên các sơ đồ cần được thay thế ngược lại.",
+        "CHÚ THÍCH 2: Đối với mái che lượn sóng, hệ số khí động ma sát cf = 0,04.",
         "CHÚ THÍCH 3: Đối với mái che nằm ngang, phải xét hai phương án chất tải ứng với các sơ đồ III và IV với $\\alpha = 10^\\circ$."
       ],
       "pdf_page_start": 40,
@@ -1038,9 +1039,9 @@
       "footnotes_count": 4,
       "footnotes": [
         "Các ký hiệu trong Bảng G.4: L là nhịp tính toán của cấu kiện kết cấu. a là bước dầm hoặc giàn mà đường đi của cần trục treo liên kết vào.",
-        "1) Đối với công xôn $L$ được lấy bằng hai lần chiều dài vươn công xôn.",
-        "2) Cách tính độ võng theo mục 2b được nêu trong G.1.8.",
-        "3) Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo lấy theo Phụ lục B."
+        "CHÚ THÍCH 1: Đối với công xôn $L$ được lấy bằng hai lần chiều dài vươn công xôn.",
+        "CHÚ THÍCH 2: Cách tính độ võng theo mục 2b được nêu trong G.1.8.",
+        "CHÚ THÍCH 3: Nhóm chế độ làm việc của cần trục kiểu cầu (cầu trục) và cần trục treo lấy theo Phụ lục B."
       ],
       "pdf_page_start": 53,
       "pdf_page_end": 54,

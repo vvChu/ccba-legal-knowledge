@@ -966,7 +966,11 @@ def _render_latex_ast(src: str, depth: int = 0) -> str:
                     f"<sup>{_render_latex_ast(deg_s, depth + 1)}</sup>" if deg_s else ""
                 )
                 out.append(
-                    f'{deg_html}√<span class="m-rad">{_render_latex_ast(rad_s, depth + 1)}</span>'
+                    f'<span class="m-sqrt">{deg_html}'
+                    '<svg class="m-rad-svg" viewBox="0 0 14 28" preserveAspectRatio="none" aria-hidden="true">'
+                    '<path d="M1 17 L4.5 15 L8 26 L13 1.2 L14 1.2" fill="none" stroke="currentColor" '
+                    'stroke-width="2.2" vector-effect="non-scaling-stroke"/></svg>'
+                    f'<span class="m-rad">{_render_latex_ast(rad_s, depth + 1)}</span></span>'
                 )
                 continue
             if cmd in ("bar", "overline"):
@@ -1043,6 +1047,68 @@ def _format_offline_math_html(latex: str) -> str:
     return _render_latex_ast(latex.strip())
 
 
+def _upgrade_emdash_thead_colspan(html_str: str) -> str:
+    """Upgrade single-row Em-dash `Parent — Child` table headers into grouped 2-row colspan theads."""
+    tbl_re = re.compile(r"<table>\s*<thead>\s*<tr>([\s\S]*?)</tr>\s*</thead>", re.IGNORECASE)
+    th_re = re.compile(r"<th([^>]*)>([\s\S]*?)</th>", re.IGNORECASE)
+
+    def _split_emdash(cell_html: str) -> tuple[str, str] | None:
+        if " — " not in cell_html:
+            return None
+        left, right = cell_html.split(" — ", 1)
+        if left.strip() and right.strip():
+            return left.strip(), right.strip()
+        return None
+
+    def _rewrite_table(m: re.Match[str]) -> str:
+        cells = [(attrs, inner.strip()) for attrs, inner in th_re.findall(m.group(1))]
+        if not cells:
+            return m.group(0)
+        tbl_tag = '<table class="wide-tbl">' if len(cells) >= 12 else "<table>"
+        parsed = [_split_emdash(inner) for _, inner in cells]
+        has_group = False
+        i = 0
+        while i < len(parsed):
+            if parsed[i] is not None:
+                j = i + 1
+                while j < len(parsed) and parsed[j] is not None and parsed[j][0] == parsed[i][0]:
+                    j += 1
+                if j - i >= 2:
+                    has_group = True
+                    break
+                i = j
+            else:
+                i += 1
+        if not has_group:
+            return tbl_tag + m.group(0)[len("<table>") :]
+
+        row1: list[str] = []
+        row2: list[str] = []
+        i = 0
+        while i < len(cells):
+            attrs, inner = cells[i]
+            p = parsed[i]
+            if p is not None:
+                j = i + 1
+                while j < len(parsed) and parsed[j] is not None and parsed[j][0] == p[0]:
+                    j += 1
+                if j - i >= 2:
+                    row1.append(f'<th colspan="{j - i}" style="text-align:center">{p[0]}</th>')
+                    for k in range(i, j):
+                        sub = parsed[k][1] if parsed[k] is not None else cells[k][1]
+                        row2.append(f'<th{cells[k][0]}>{sub}</th>')
+                    i = j
+                    continue
+            row1.append(f'<th rowspan="2"{attrs}>{inner}</th>')
+            i += 1
+        return (
+            f"{tbl_tag}\n<thead>\n<tr>{''.join(row1)}</tr>\n"
+            f"<tr>{''.join(row2)}</tr>\n</thead>"
+        )
+
+    return tbl_re.sub(_rewrite_table, html_str)
+
+
 def _render_md_to_html_offline(md_text: str) -> str:
     """Render GFM Markdown (tables, headings, images, lists) to HTML offline via markdown-it-py.
 
@@ -1091,6 +1157,7 @@ def _render_md_to_html_offline(md_text: str) -> str:
 
     for key, snippet in placeholders.items():
         rendered = rendered.replace(f"<p>{key}</p>", snippet).replace(key, snippet)
+    rendered = _upgrade_emdash_thead_colspan(rendered)
     return rendered
 
 
@@ -1606,7 +1673,9 @@ def render_side_by_side_html(
   .m-frac {{ display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 2px; font-size: 0.92em; }}
   .m-num {{ border-bottom: 1px solid #1e1b4b; padding: 0 3px; }}
   .m-den {{ padding: 0 3px; }}
-  .m-rad {{ border-top: 1px solid #1e1b4b; padding: 1px 2px 0 1px; display: inline-block; }}
+  .m-sqrt {{ display: inline-flex; align-items: stretch; vertical-align: middle; margin: 0 1px; }}
+  .m-rad-svg {{ width: 0.72em; flex-shrink: 0; align-self: stretch; color: #0f172a; }}
+  .m-rad {{ border-top: 1.8px solid #0f172a; padding: 2px 3px 0 2px; display: inline-block; }}
   .m-cases {{ display: inline-flex; align-items: center; vertical-align: middle; gap: 4px; text-align: left; }}
   .m-brace {{ font-size: 2.1em; font-weight: 300; line-height: 1; }}
   .m-cbody {{ display: inline-block; text-align: left; }}

@@ -12,69 +12,69 @@
   "headers": [
     "Hệ số đặc",
     "Tường",
-    "Vùng",
-    "",
-    "",
-    "",
-    ""
+    "Tường",
+    "Vùng — A",
+    "Vùng — B",
+    "Vùng — C",
+    "Vùng — D"
   ],
   "rows": [
     {
-      "Hệ số đặc": "Hệ số đặc",
-      "Tường": "Tường",
-      "Vùng": "A",
-      "col_4": "B",
-      "col_5": "C",
-      "col_6": "D",
-      "col_7": ""
+      "Hệ số đặc": "φ = 1,0",
+      "Tường": "Thẳng",
+      "Tường_2": "L/h ≤ 3",
+      "Vùng — A": "2,3",
+      "Vùng — B": "1,4",
+      "Vùng — C": "1,2",
+      "Vùng — D": "1,2"
     },
     {
       "Hệ số đặc": "φ = 1,0",
       "Tường": "Thẳng",
-      "Vùng": "L/h ≤ 3",
-      "col_4": "2,3",
-      "col_5": "1,4",
-      "col_6": "1,2",
-      "col_7": ""
+      "Tường_2": "L/h = 5",
+      "Vùng — A": "2,9",
+      "Vùng — B": "1,8",
+      "Vùng — C": "1,4",
+      "Vùng — D": "1,2"
     },
     {
       "Hệ số đặc": "φ = 1,0",
       "Tường": "Thẳng",
-      "Vùng": "L/h = 5",
-      "col_4": "2,9",
-      "col_5": "1,8",
-      "col_6": "1,4",
-      "col_7": "1,2"
+      "Tường_2": "L/h ≥ 10",
+      "Vùng — A": "3,4",
+      "Vùng — B": "2,1",
+      "Vùng — C": "1,7",
+      "Vùng — D": "1,2"
     },
     {
       "Hệ số đặc": "φ = 1,0",
-      "Tường": "Thẳng",
-      "Vùng": "L/h ≥ 10",
-      "col_4": "3,4",
-      "col_5": "2,1",
-      "col_6": "1,7",
-      "col_7": "1,2"
-    },
-    {
-      "Hệ số đặc": "φ = 1,0",
-      "Tường": "Có bẻ góc với chiều dài phần bẻ góc không nhỏ hơn h $^{1)}$",
-      "Vùng": "2,1",
-      "col_4": "1,8",
-      "col_5": "1,4",
-      "col_6": "1,2",
-      "col_7": ""
+      "Tường": "Có bẻ góc với chiều dài phần bẻ góc không nhỏ hơn h 1)",
+      "Tường_2": "Có bẻ góc với chiều dài phần bẻ góc không nhỏ hơn h 1)",
+      "Vùng — A": "2,1",
+      "Vùng — B": "1,8",
+      "Vùng — C": "1,4",
+      "Vùng — D": "1,2"
     },
     {
       "Hệ số đặc": "φ = 0,8",
       "Tường": "",
-      "Vùng": "1,2",
-      "col_4": "",
-      "col_5": "",
-      "col_6": "",
-      "col_7": ""
+      "Tường_2": "",
+      "Vùng — A": "1,2",
+      "Vùng — B": "1,2",
+      "Vùng — C": "1,2",
+      "Vùng — D": "1,2"
+    },
+    {
+      "Hệ số đặc": "**1) Đối với chiều dài phần bẻ góc trong khoảng từ 0 đến h, có thể xác định cx bằng nội suy tuyến tính.**",
+      "Tường": "",
+      "Tường_2": "",
+      "Vùng — A": "",
+      "Vùng — B": "",
+      "Vùng — C": "",
+      "Vùng — D": ""
     }
   ],
   "footnotes": [
-    "$^{1)}$ Đối với chiều dài phần bẻ góc trong khoảng từ 0 đến h, có thể xác định $c_{x}$ bằng nội suy tuyến tính."
+    "CHÚ THÍCH: Với các giá trị trung gian của hệ số đặc φ, có thể xác định cx bằng nội suy tuyến tính."
   ]
 }

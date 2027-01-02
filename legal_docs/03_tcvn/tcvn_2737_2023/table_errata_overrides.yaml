@@ -1,0 +1,47 @@
+# Dual-SHA-256 verified table errata receipt for TCVN 2737:2023.
+# Ground truth: `sources/tcvn_2737_2023.pdf` (p.48) + `sources/tcvn_2737_2023.docx`.
+source_pdf_sha256: 725cdc3dd6f2911871266dac32b942a656a370c2be39d453e1c4bd1265d37e90
+source_docx_sha256: ae8d99a6e567d1f9864487bc7b9e0158ce0d3a7ee90677b42db8f1b9fccda6b5
+overrides:
+  - table_id: bang_04
+    row_match: "tại các khu vực L1 và L2."
+    col_index: footnotes
+    old_substring: "tại các khu vực L1 và L2."
+    new_substring: "tại các khu vực L1 và I2."
+    reason: "Verbatim TCVN 2737:2023 PDF p.11 Bảng 4 footnote 1): 'L1 và I2' (not L2)."
+  - table_id: bang_f_6
+    row_match: "CHÚ THÍCH 1:"
+    col_index: footnotes
+    old_substring: "Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương khi góc dốc $+ 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không được xét đồng thời giá trị âm và dương trên cùng một mặt."
+    new_substring: "Khi $\\theta = 0^\\circ$, áp lực thay đổi nhanh giữa các giá trị âm và dương trên mặt đón gió khi góc dốc $- 5^\\circ \\le \\alpha \\le + 45^\\circ$, do đó cả hai giá trị âm và dương đều được nêu trong bảng này. Đối với mái này, cần xét hai trường hợp: một là với tất cả các giá trị dương và hai là với tất cả các giá trị âm. Không xét đồng thời cả hai giá trị âm và dương trên cùng một mặt."
+    reason: "Verbatim TCVN 2737:2023 PDF p.35 Bảng F.6 CHÚ THÍCH 1 (restore 'trên mặt đón gió', '- 5°', and verbatim last sentence)."
+  - table_id: bang_f_6
+    row_match: "CHÚ THÍCH 2:"
+    col_index: footnotes
+    old_substring: "CHÚ THÍCH 2: Sử dụng phương pháp nội suy tuyến tính cho các góc dốc trung gian nằm giữa các giá trị cùng dấu."
+    new_substring: "CHÚ THÍCH 2: Sử dụng nội suy tuyến tính cho các góc dốc nằm giữa các giá trị cùng dấu."
+    reason: "Verbatim TCVN 2737:2023 PDF p.35 Bảng F.6 CHÚ THÍCH 2."
+  - table_id: bang_f_15
+    row_match: "Các ký hiệu trong Bảng F.15"
+    col_index: footnotes
+    old_substring: "vuông góc với hướng gió; $\\lambda = L/b$."
+    new_substring: "vuông góc với hướng gió."
+    reason: "Verbatim TCVN 2737:2023 PDF p.48 & DOCX: Bảng F.15 footnote ends at 'vuông góc với hướng gió.' without '; λ = L/b'."
+  - table_id: bang_g_4
+    row_match: "1) Đối với công xôn"
+    col_index: footnotes
+    old_substring: "1) Đối với công xôn"
+    new_substring: "CHÚ THÍCH 1: Đối với công xôn"
+    reason: "Verbatim TCVN 2737:2023 PDF p.54 Bảng G.4: preserve 'CHÚ THÍCH 1:' label."
+  - table_id: bang_g_4
+    row_match: "2) Cách tính độ võng"
+    col_index: footnotes
+    old_substring: "2) Cách tính độ võng"
+    new_substring: "CHÚ THÍCH 2: Cách tính độ võng"
+    reason: "Verbatim TCVN 2737:2023 PDF p.54 Bảng G.4: preserve 'CHÚ THÍCH 2:' label."
+  - table_id: bang_g_4
+    row_match: "3) Nhóm chế độ làm việc"
+    col_index: footnotes
+    old_substring: "3) Nhóm chế độ làm việc"
+    new_substring: "CHÚ THÍCH 3: Nhóm chế độ làm việc"
+    reason: "Verbatim TCVN 2737:2023 PDF p.54 Bảng G.4: preserve 'CHÚ THÍCH 3:' label."

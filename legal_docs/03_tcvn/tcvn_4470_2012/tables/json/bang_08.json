@@ -7,141 +7,116 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 21,
-  "columns_count": 4,
+  "rows_count": 20,
+  "columns_count": 3,
   "headers": [
     "Loại phòng",
-    "Diện tích<br>($m^{2}$/phòng)",
-    "Ghi chú",
-    ""
+    "Diện tích (m2/phòng)",
+    "Ghi chú"
   ],
   "rows": [
     {
       "Loại phòng": "1. Thủ thuật vô khuẩn",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 18 đến 24",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 18 đến 24",
+      "Ghi chú": ""
     },
     {
       "Loại phòng": "2. Thủ thuật hữu khuẩn",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 9 đến 12",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 9 đến 12",
+      "Ghi chú": ""
     },
     {
       "Loại phòng": "3. Rửa hấp, sấy, chuẩn bị dụng cụ",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 9 đến 12",
-      "Ghi chú": "nên đặt ở giữa hai phòng thủ thuật vô khuẩn và hữu khuẩn",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 9 đến 12",
+      "Ghi chú": "nên đặt ở giữa hai phòng thủ thuật vô khuẩn và hữu khuẩn"
     },
     {
       "Loại phòng": "4. Phòng cấp cứu",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 15 đến 18",
-      "Ghi chú": "cho từ 01 giường đến 02 giường",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 15 đến 18",
+      "Ghi chú": "cho từ 01 giường đến 02 giường"
     },
     {
       "Loại phòng": "",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 24 đến 32",
-      "Ghi chú": "cho từ 03 giường đến 04 giường",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 24 đến 32",
+      "Ghi chú": "cho từ 03 giường đến 04 giường"
     },
     {
       "Loại phòng": "5. Phòng Xét nghiệm thông thường",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 15 đến 18",
-      "Ghi chú": "hoặc 5 $m^{2}$/nhân viên đến 6 $m^{2}$/nhân viên",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 15 đến 18",
+      "Ghi chú": "hoặc 5 m2/nhân viên đến 6 m2/nhân viên"
     },
     {
       "Loại phòng": "6. Phòng Xquang (nếu có)",
-      "Diện tích<br>($m^{2}$/phòng)": "24",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "24",
+      "Ghi chú": ""
     },
     {
       "Loại phòng": "7. Phòng trưởng khoa",
-      "Diện tích<br>($m^{2}$/phòng)": "18",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "18",
+      "Ghi chú": ""
     },
     {
       "Loại phòng": "8. Phòng bác sĩ",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 24 đến 36",
-      "Ghi chú": "có thể bố trí chung cho từ 02 đến 03 đơn nguyên cùng khoa",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 24 đến 36",
+      "Ghi chú": "có thể bố trí chung cho từ 02 đến 03 đơn nguyên cùng khoa"
     },
     {
-      "Loại phòng": "9. Phòng bác sĩ điều trị<sup>(*)</sup>",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 15 đến 18",
-      "Ghi chú": "hoặc tính bằng 6 $m^{2}$/chỗ, nếu có lưu trữ hồ sơ bệnh án thì tính thêm 2 $m^{2}$ đến 3 $m^{2}$",
-      "col_4": ""
+      "Loại phòng": "9. Phòng bác sĩ điều trị(*)",
+      "Diện tích (m2/phòng)": "từ 15 đến 18",
+      "Ghi chú": "hoặc tính bằng 6 m2/chỗ, nếu có lưu trữ hồ sơ bệnh án thì tính thêm 2 m2 đến 3 m2"
     },
     {
-      "Loại phòng": "10. Phòng y tá hành chính<sup>(*)</sup>",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 15 đến 18",
-      "Ghi chú": "hoặc tính bằng 6 $m^{2}$/chỗ, nếu có lưu trữ hồ sơ bệnh án thì tính thêm 2 $m^{2}$ đến 3 $m^{2}$",
-      "col_4": ""
+      "Loại phòng": "10. Phòng y tá hành chính(*)",
+      "Diện tích (m2/phòng)": "từ 15 đến 18",
+      "Ghi chú": "hoặc tính bằng 6 m2/chỗ, nếu có lưu trữ hồ sơ bệnh án thì tính thêm 2 m2 đến 3 m2"
     },
     {
-      "Loại phòng": "11. Chỗ trực và làm việc của y tá<sup>(*)</sup>",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 18 đến 24",
-      "Ghi chú": "ở vị trí bao quát được các phòng bệnh",
-      "col_4": ""
+      "Loại phòng": "11. Chỗ trực và làm việc của y tá(*)",
+      "Diện tích (m2/phòng)": "từ 18 đến 24",
+      "Ghi chú": "ở vị trí bao quát được các phòng bệnh"
     },
     {
       "Loại phòng": "12. Phòng y tá trưởng (điều dưỡng trưởng)",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 18 đến 21",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 18 đến 21",
+      "Ghi chú": ""
     },
     {
       "Loại phòng": "13. Phòng trực bác sỹ nam",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 15 đến 18",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 15 đến 18",
+      "Ghi chú": ""
     },
     {
       "Loại phòng": "14. Phòng trực bác sỹ nữ",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 15 đến 18",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 15 đến 18",
+      "Ghi chú": ""
     },
     {
       "Loại phòng": "15. Phòng nhân viên",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 18 đến 24",
-      "Ghi chú": "cho 50 giường hoặc cho 02 đơn nguyên hoặc tính bằng 0,8 $m^{2}$/người đến 1,0 $m^{2}$/người nhưng không quá 36 $m^{2}$/phòng",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 18 đến 24",
+      "Ghi chú": "cho 50 giường hoặc cho 02 đơn nguyên hoặc tính bằng 0,8 m2/người đến 1,0 m2/người nhưng không quá 36 m2/phòng"
     },
     {
       "Loại phòng": "16. Phòng giao ban, sinh hoạt của đơn nguyên, hướng dẫn sinh viên, thực tập sinh...",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 24 đến 36",
-      "Ghi chú": "cho 50 giường hoặc cho 02 đơn nguyên hoặc tính bằng 0,8 $m^{2}$/người đến 1,0 $m^{2}$/người nhưng không quá 36 $m^{2}$/phòng",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 24 đến 36",
+      "Ghi chú": "cho 50 giường hoặc cho 02 đơn nguyên hoặc tính bằng 0,8 m2/người đến 1,0 m2/người nhưng không quá 36 m2/phòng"
     },
     {
       "Loại phòng": "17. Phòng thay quần áo nam",
-      "Diện tích<br>($m^{2}$/phòng)": "18",
-      "Ghi chú": "từ 0,2 $m^{2}$/chỗ đến 0,3 $m^{2}$/chỗ mắc áo hoặc từ 0,35 $m^{2}$/chỗ đến 0,45 $m^{2}$/chỗ treo áo cá nhân",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "18",
+      "Ghi chú": "từ 0,2 m2/chỗ đến 0,3 m2/chỗ mắc áo hoặc từ 0,35 m2/chỗ đến 0,45 m2/chỗ treo áo cá nhân"
     },
     {
       "Loại phòng": "18. Phòng thay quần áo nữ",
-      "Diện tích<br>($m^{2}$/phòng)": "18",
-      "Ghi chú": "từ 0,2 $m^{2}$/chỗ đến 0,3 $m^{2}$/chỗ mắc áo hoặc từ 0,35 $m^{2}$/chỗ đến 0,45 $m^{2}$/chỗ treo áo cá nhân",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "18",
+      "Ghi chú": "từ 0,2 m2/chỗ đến 0,3 m2/chỗ mắc áo hoặc từ 0,35 m2/chỗ đến 0,45 m2/chỗ treo áo cá nhân"
     },
     {
       "Loại phòng": "19. Khu vệ sinh",
-      "Diện tích<br>($m^{2}$/phòng)": "từ 18 đến 24",
-      "Ghi chú": "Nam/nữ riêng biệt",
-      "col_4": ""
-    },
-    {
-      "Loại phòng": "**GHI CHÚ:<sup>(*)</sup> Có thể bố trí chung**",
-      "Diện tích<br>($m^{2}$/phòng)": "",
-      "Ghi chú": "",
-      "col_4": ""
+      "Diện tích (m2/phòng)": "từ 18 đến 24",
+      "Ghi chú": "Nam/nữ riêng biệt"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "GHI CHÚ: (*) Có thể bố trí chung"
+  ]
 }

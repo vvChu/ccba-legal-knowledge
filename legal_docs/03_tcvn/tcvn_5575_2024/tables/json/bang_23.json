@@ -19,13 +19,13 @@
     {
       "Loại tiết diện": "1",
       "Sơ đồ tiết diện và độ lệch tâm": "[Sơ đồ: figures/images/tbl_23_76f2b57c73.png]",
-      "Điều kiện áp dụng các công thức": "1 ≤ m<sub>x</sub>≤ 10 ; đối với chữ I<br>cφ<sub>y</sub> > φ<sub>e</sub>; [Sơ đồ: figures/images/tbl_23_f202aaf007.png] < 2",
-      "Độ mảnh quy ước giới hạn của bản bụng, $\\bar{\\lambda}_{uw}$": "[Sơ đồ: figures/images/tbl_23_012b882f02.png]"
+      "Điều kiện áp dụng các công thức": "1 ≤ m<sub>x</sub>≤ 10 ; đối với chữ I<br>cφ<sub>y</sub> > φ<sub>e</sub>; $\\bar{\\lambda}_x$ < 2",
+      "Độ mảnh quy ước giới hạn của bản bụng, $\\bar{\\lambda}_{uw}$": "$\\bar{\\lambda}_{uw} = \\bar{\\lambda}_{uw1} = 1,3 + 0,15 \\bar{\\lambda}_x^2 \\qquad (124)$"
     },
     {
       "Loại tiết diện": "1",
       "Sơ đồ tiết diện và độ lệch tâm": "[Sơ đồ: figures/images/tbl_23_76f2b57c73.png]",
-      "Điều kiện áp dụng các công thức": "1 ≤ m<sub>x</sub>≤ 10 ; đối với chữ I<br>cφ<sub>y</sub> > φ<sub>e</sub>; $\\lambda _{x}$ ≥ 2",
+      "Điều kiện áp dụng các công thức": "1 ≤ m<sub>x</sub>≤ 10 ; đối với chữ I<br>cφ<sub>y</sub> > φ<sub>e</sub>; $\\bar{\\lambda}_{x}$ ≥ 2",
       "Độ mảnh quy ước giới hạn của bản bụng, $\\bar{\\lambda}_{uw}$": "$\\overline{\\lambda}_{uw} = \\overline{\\lambda}_{uw1} = 1,2 + 0,35 \\overline{\\lambda}_x \\leq 3,1 \\qquad (125)$"
     },
     {
@@ -54,7 +54,7 @@
     }
   ],
   "footnotes": [
-    "Các ký hiệu trong Bảng 23: $\\bar{\\lambda}_{x}$ là độ mảnh quy ước của cấu kiện trong mặt phẳng tác dụng của mô men uốn; Ccr là hệ số, được xác định theo Bảng 18 phụ thuộc vào α; α = ($\\sigma_{1}$- $\\sigma_{2}$)/$\\sigma_{1}$ (với $\\sigma_{1}$ là ứng suất nén lớn nhất ở biên tính toán của bản bụng được lấy với dấu \"dương” và được tính không kể đến các hệ số $\\varphi_{e}$, $c\\varphi_{y}$ và $\\varphi_{exy}$;$\\sigma_{2}$ là ứng suất tương ứng tại biên tính toán đối diện của bản bụng); $\\beta = 0,15 c_{\\sigma} \\frac{\\tau}{\\sigma_1} \\quad (\\text{với } \\tau = \\frac{V}{t_w h_w})$ là ứng suất tiếp trung bình tại tiết diện đang xét; đối với tiết diện hộp $\\tau = \\frac{V}{2t_w h_w}b_{f}$ là chiều rộng cánh của tiết diện chữ T.",
+    "Các ký hiệu trong Bảng 23: $\\bar{\\lambda}_{x}$ là độ mảnh quy ước của cấu kiện trong mặt phẳng tác dụng của mô men uốn; Ccr là hệ số, được xác định theo Bảng 18 phụ thuộc vào α; α = ($\\sigma_{1}$- $\\sigma_{2}$)/$\\sigma_{1}$ (với $\\sigma_{1}$ là ứng suất nén lớn nhất ở biên tính toán của bản bụng được lấy với dấu \"dương” và được tính không kể đến các hệ số $\\varphi_{e}$, $c\\varphi_{y}$ và $\\varphi_{exy}$;$\\sigma_{2}$ là ứng suất tương ứng tại biên tính toán đối diện của bản bụng); $\\beta = 0,15 c_{cr} \\frac{\\tau}{\\sigma_1} \\quad (\\text{với } \\tau = \\frac{V}{t_w h_w})$ là ứng suất tiếp trung bình tại tiết diện đang xét; đối với tiết diện hộp $\\tau = \\frac{V}{2t_w h_w}$); $b_{f}$ là chiều rộng cánh của tiết diện chữ T.",
     "CHÚ THÍCH 1: Đối với tiết diện loại 1 khi 0 < $m_{x}$ < 1 hoặc 10 < $m_{x}$ ≤ 20 thì giá trị $\\bar{\\lambda}_{uw}$ được xác định bằng nội suy tuyến tính giữa các giá trị $\\bar{\\lambda}_{uw}$ tính theo 7.3.2 ($m_{x}$ = 0) hoặc 8.5.1 ($m_{x}$ = 20) và tính theo công thức (124) hoặc (125) tương ứng.",
     "CHÚ THÍCH 2: Đối với tiết diện loại 2 khi α ≤ 0,5 thì giá trị $\\bar{\\lambda}_{uw}$ được xác định hai lần: theo 7.3.2 và theo các công thức (124), (125); khi 0,5 < α < 1 - bằng nội suy tuyến tính giữa các giá trị $\\bar{\\lambda}_{uw}$ tính được khi α = 0,5 và α = 1.",
     "CHÚ THÍCH 3: Đối với tiết diện loại 4 khi $\\bar{\\lambda}_{x}$<0,8 hoặc $\\bar{\\lambda}_{x}$> 4 thì trong công thức (128) lấy $\\bar{\\lambda}_{x}$= 0,8 hoặc $\\bar{\\lambda}_{x}$= 4.",

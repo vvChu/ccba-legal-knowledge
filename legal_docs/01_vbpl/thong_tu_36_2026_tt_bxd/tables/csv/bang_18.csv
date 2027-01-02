@@ -8,7 +8,7 @@ II,Chi phí gián tiếp,C + TT,,GT
 (NC x Tỷ lệ)",,C
 2,Chi phí một số công việc không xác định được khối lượng từ thiết kế,T x Tỷ lệ,,TT
 III,Thu nhập chịu thuế tính trước,(T + GT) x Tỷ lệ,,TL
-,Chi phí xây dựng trước thuế,(T + GT + TL),,GXDTT
-IV,Thuế giá trị gia tăng,GXDTT x TGTGT,,GTGT
-,CHI PHÍ XÂY DỰNG SAU THUẾ,GXDTT + GTGT,,
-V,Chi phí nhà tạm để ở và điều hành thi công,GXDTT x Tỷ lệ x TGTGT,,LT
+,Chi phí xây dựng trước thuế,(T + GT + TL),,G<sub>XDTT</sub>
+IV,Thuế giá trị gia tăng,G<sub>XDTT</sub> x T<sup>GTGT</sup>,,GTGT
+,CHI PHÍ XÂY DỰNG SAU THUẾ,G<sub>XDTT</sub> + GTGT,,
+V,Chi phí nhà tạm để ở và điều hành thi công,G<sub>XDTT</sub> x Tỷ lệ x T<sup>GTGT</sup>,,LT

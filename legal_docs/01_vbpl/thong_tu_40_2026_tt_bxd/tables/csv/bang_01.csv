@@ -1,15 +1,15 @@
 ﻿TT,Khoản mục chi phí,Giá trị trước thuế,Thuế GTGT,Giá trị sau thuế,Ký hiệu
 [1],[2],[3],[4],[5],[6]
-1,Chi phí bảo dưỡng công trình,,,,GBD
+1,Chi phí bảo dưỡng công trình,,,,G<sub>BD</sub>
 1.1,Chi phí thực hiện bảo dưỡng,,,,
 1.2,Chi phí khác,,,,
 1.3,Chi phí dự phòng (nếu có),,,,
-2,Chi phí sửa chữa công trình,,,,GSC
+2,Chi phí sửa chữa công trình,,,,G<sub>SC</sub>
 2.1,Chi phí thực hiện sửa chữa,,,,
 2.2,Chi phí khác,,,,
 2.3,Chi phí dự phòng (nếu có),,,,
-3,Chi phí các công việc khác trong kế hoạch bảo trì công trình,,,,GK
-3.1,"Chi phí quản lý của chủ sở hữu, chủ sử dụng công trình",,,,GQL
+3,Chi phí các công việc khác trong kế hoạch bảo trì công trình,,,,G<sub>K</sub>
+3.1,"Chi phí quản lý của chủ sở hữu, chủ sử dụng công trình",,,,G<sub>QL</sub>
 3.2,Chi phí kiểm tra,,,,
 3.3,Chi phí quan trắc (nếu có),,,,
 3.4,Chi phí kiểm định chất lượng (nếu có),,,,
@@ -17,4 +17,4 @@
 3.6,Lập kế hoạch bảo trì hàng năm,,,,
 3.7,"Lập, thẩm tra hoặc điều chỉnh quy trình bảo trì công trình xây dựng (nếu có)",,,,
 3.8,Các chi phí thực hiện các công việc khác có liên quan theo quy định của pháp luật chuyên ngành (nếu có),,,,
-,TỔNG CỘNG (1+2+3),,,,GBT
+,TỔNG CỘNG (1+2+3),,,,G<sub>BT</sub>

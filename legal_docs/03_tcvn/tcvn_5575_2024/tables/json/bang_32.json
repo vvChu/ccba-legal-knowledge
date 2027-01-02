@@ -50,37 +50,37 @@
       "Sơ đồ khung": "[Sơ đồ: figures/images/tbl_32_965f95770c.png]",
       "Hệ số — p": "**Tầng trên cùng**",
       "Hệ số — n": "",
-      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) + 0,1n}} \\qquad (143)$"
+      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) - 0,1n}} \\qquad (143)$"
     },
     {
       "Sơ đồ khung": "[Sơ đồ: figures/images/tbl_32_965f95770c.png]",
       "Hệ số — p": "$\\frac{k(p_1 + p_2)}{k + 1}$",
       "Hệ số — n": "$\\frac{2k(n_1 + n_2)}{k + 1}$",
-      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) + 0,1n}} \\qquad (143)$"
+      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) - 0,1n}} \\qquad (143)$"
     },
     {
       "Sơ đồ khung": "[Sơ đồ: figures/images/tbl_32_965f95770c.png]",
       "Hệ số — p": "**Tầng giữa**",
       "Hệ số — n": "",
-      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) + 0,1n}} \\qquad (143)$"
+      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) - 0,1n}} \\qquad (143)$"
     },
     {
       "Sơ đồ khung": "[Sơ đồ: figures/images/tbl_32_965f95770c.png]",
       "Hệ số — p": "$\\frac{k(p_1 + p_2)}{k + 1}$",
       "Hệ số — n": "$\\frac{k(n_1 + n_2)}{k + 1}$",
-      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) + 0,1n}} \\qquad (143)$"
+      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) - 0,1n}} \\qquad (143)$"
     },
     {
       "Sơ đồ khung": "[Sơ đồ: figures/images/tbl_32_965f95770c.png]",
       "Hệ số — p": "**Tầng dưới cùng**",
       "Hệ số — n": "",
-      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) + 0,1n}} \\qquad (143)$"
+      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) - 0,1n}} \\qquad (143)$"
     },
     {
       "Sơ đồ khung": "[Sơ đồ: figures/images/tbl_32_965f95770c.png]",
       "Hệ số — p": "$\\frac{2k(p_1 + p_2)}{k + 1}$",
       "Hệ số — n": "$\\frac{k(n_1 + n_2)}{k + 1}$",
-      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) + 0,1n}} \\qquad (143)$"
+      "Hệ số µ": "$\\text{Khi } n \\le 0,2: \\mu = \\frac{(p + 0,68)\\sqrt{n + 0,22}}{\\sqrt{0,68p(p + 0,9)(n + 0,08) + 0,1n}} \\qquad (142); \\quad \\text{Khi } n > 0,2: \\mu = \\frac{(p + 0,63)\\sqrt{n + 0,28}}{\\sqrt{pn(p + 0,9) - 0,1n}} \\qquad (143)$"
     },
     {
       "Sơ đồ khung": "",

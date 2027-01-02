@@ -12,28 +12,28 @@
       "archetype": "FLAT_MATRIX",
       "title": "Bảng 1 - Hiệu quả chữa cháy của các chất chữa cháy",
       "title_source": "caption",
-      "rows_count": 12,
-      "columns_count": 9,
+      "rows_count": 10,
+      "columns_count": 10,
       "headers": [
         "Chất chữa cháy",
-        "Hiệu quả chữa cháy các loại đám cháy",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
+        "Chất chữa cháy",
+        "Hiệu quả chữa cháy các loại đám cháy — A — A1",
+        "Hiệu quả chữa cháy các loại đám cháy — A — A2",
+        "Hiệu quả chữa cháy các loại đám cháy — B — B1",
+        "Hiệu quả chữa cháy các loại đám cháy — B — B2",
+        "Hiệu quả chữa cháy các loại đám cháy — C",
+        "Hiệu quả chữa cháy các loại đám cháy — D — D1",
+        "Hiệu quả chữa cháy các loại đám cháy — D — D2",
+        "Hiệu quả chữa cháy các loại đám cháy — D — D3"
       ],
       "csv_path": "tables/csv/bang_01.csv",
       "json_path": "tables/json/bang_01.json",
-      "footnotes_count": 2,
+      "footnotes_count": 1,
       "footnotes": [
-        "CHÚ THÍCH: <br>Phân loại cháy theo quy định của TCVN 4878 và TCVN 5760.<br>Dấu “++” Rất hiệu quả.<br>Dấu “+” Chữa cháy thích hợp.<br>Dấu “-” Chữa cháy không thích hợp.<br>Bột BC Bột dùng chữa các đám cháy có ký hiệu B, C.<br>Bột ABC Bột dùng chữa các đám cháy có ký hiệu A, B, C.<br>Bột ABCD Bột dùng chữa các đám cháy có ký hiệu A, B, C và D",
-        "- Chất chữa cháy khí chỉ trang bị cho khu vực đảm bảo thời gian duy trì nồng độ dập tắt theo quy định tại TCVN 7161-1, TCVN 6101, TCVN 13333. Chất chữa cháy $CO_{2}$ chỉ sử dụng tại các khu vực thường xuyên không có người."
+        "CHÚ THÍCH: Phân loại cháy theo quy định của TCVN 4878 và TCVN 5760. Dấu “++” Rất hiệu quả. Dấu “+” Chữa cháy thích hợp. Dấu “-” Chữa cháy không thích hợp. Bột BC Bột dùng chữa các đám cháy có ký hiệu B, C. Bột ABC Bột dùng chữa các đám cháy có ký hiệu A, B, C. Bột ABCD Bột dùng chữa các đám cháy có ký hiệu A, B, C và D"
       ],
       "pdf_page_start": 4,
-      "pdf_page_end": 6,
+      "pdf_page_end": 5,
       "referenced_by_clauses": [
         "muc-4-4"
       ]

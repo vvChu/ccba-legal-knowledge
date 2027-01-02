@@ -7,105 +7,99 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 11,
+  "rows_count": 10,
   "columns_count": 6,
   "headers": [
     "TT",
     "Loại công trình",
-    "Khoảng cách ATMT tối thiểu (m) ứng với công suất",
-    "",
-    "",
-    ""
+    "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)",
+    "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)",
+    "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)",
+    "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)"
   ],
   "rows": [
     {
-      "TT": "TT",
-      "Loại công trình": "Loại công trình",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "< 200<br>($m^{3}$/ngày)",
-      "col_4": "200 - 5 000<br>($m^{3}$/ngày)",
-      "col_5": "> 5 000 - \n50 000 ($m^{3}$/ngày)",
-      "col_6": "> 50 000 ($m^{3}$/ngày)"
-    },
-    {
       "TT": "1",
       "Loại công trình": "Trạm bơm nước thải",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "15",
-      "col_4": "20",
-      "col_5": "25",
-      "col_6": "30"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "15",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "20",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "25",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "30"
     },
     {
       "TT": "2",
       "Loại công trình": "Nhà máy, trạm XLNT:",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "",
-      "col_4": "",
-      "col_5": "",
-      "col_6": ""
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": ""
     },
     {
       "TT": "a",
       "Loại công trình": "Công trình xử lý bùn cặn kiểu sân phơi bùn",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "150",
-      "col_4": "200",
-      "col_5": "400",
-      "col_6": "500"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "150",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "200",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "400",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "500"
     },
     {
       "TT": "b",
       "Loại công trình": "Công trình xử lý bùn cặn bằng thiết bị cơ khí.",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "100",
-      "col_4": "150",
-      "col_5": "300",
-      "col_6": "400"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "100",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "150",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "300",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "400"
     },
     {
       "TT": "c",
       "Loại công trình": "Công trình xử lý nước thải bằng phương pháp cơ học, hóa lý và sinh học",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "80",
-      "col_4": "100",
-      "col_5": "250",
-      "col_6": "350"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "80",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "100",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "250",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "350"
     },
     {
       "TT": "d",
       "Loại công trình": "Công trình xử lý nước thải bằng phương pháp cơ học, hóa lý và sinh học được xây dựng khép kín và có hệ thống thu gom và xử lý mùi",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "10",
-      "col_4": "15",
-      "col_5": "30",
-      "col_6": "40"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "10",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "15",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "30",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "40"
     },
     {
       "TT": "e",
       "Loại công trình": "Khu đất để lọc ngầm nước thải",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "200",
-      "col_4": "300",
-      "col_5": "-",
-      "col_6": ""
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "200",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "300",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "-",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "-"
     },
     {
       "TT": "g",
       "Loại công trình": "Khu đất tưới cây xanh, nông nghiệp",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "150",
-      "col_4": "200",
-      "col_5": "400",
-      "col_6": "-"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "150",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "200",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "400",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "-"
     },
     {
       "TT": "h",
       "Loại công trình": "Hồ sinh học",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "200",
-      "col_4": "300",
-      "col_5": "400",
-      "col_6": "-"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "200",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "300",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "400",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "-"
     },
     {
       "TT": "i",
       "Loại công trình": "Mương ô xy hóa",
-      "Khoảng cách ATMT tối thiểu (m) ứng với công suất": "150",
-      "col_4": "200",
-      "col_5": "400",
-      "col_6": "-"
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — < 200 (m3/ngày)": "150",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — 200 - 5 000 (m3/ngày)": "200",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 5 000 - 50 000 (m3/ngày)": "400",
+      "Khoảng cách ATMT tối thiểu (m) ứng với công suất — > 50 000 (m3/ngày)": "-"
     }
   ],
-  "footnotes": []
+  "footnotes": [
+    "CHÚ THÍCH: Đối với trường hợp không quy định thông số và các công nghệ xử lý khác, khoảng cách an toàn về môi trường phải được xác định thông qua đánh giá tác động môi trường."
+  ]
 }

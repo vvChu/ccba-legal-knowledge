@@ -8,127 +8,151 @@
   "archetype": "FLAT_MATRIX",
   "unit": null,
   "rows_count": 23,
-  "columns_count": 3,
+  "columns_count": 4,
   "headers": [
     "Bê tông",
+    "Bê tông",
     "Cấp cường độ chịu nén",
-    ""
+    "Cấp cường độ chịu nén"
   ],
   "rows": [
     {
       "Bê tông": "Bê tông nặng",
+      "Bê tông_2": "Bê tông nặng",
       "Cấp cường độ chịu nén": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40; B45; B50; B55; B60; B70; B80; B90; B100",
-      "col_3": ""
+      "Cấp cường độ chịu nén_2": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40; B45; B50; B55; B60; B70; B80; B90; B100"
     },
     {
       "Bê tông": "Bê tông tự ứng suất",
+      "Bê tông_2": "Bê tông tự ứng suất",
       "Cấp cường độ chịu nén": "B20; B25; B30; B35; B40; B45; B50; B55; B60; B70",
-      "col_3": ""
+      "Cấp cường độ chịu nén_2": "B20; B25; B30; B35; B40; B45; B50; B55; B60; B70"
     },
     {
       "Bê tông": "Bê tông hạt nhỏ nhóm:",
-      "Cấp cường độ chịu nén": "A - đóng rắn tự nhiên hoặc gia công nhiệt dưới áp suất khí quyển",
-      "col_3": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40"
+      "Bê tông_2": "A - đóng rắn tự nhiên hoặc gia công nhiệt dưới áp suất khí quyển",
+      "Cấp cường độ chịu nén": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40",
+      "Cấp cường độ chịu nén_2": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40"
     },
     {
       "Bê tông": "Bê tông hạt nhỏ nhóm:",
-      "Cấp cường độ chịu nén": "B - gia công chưng áp",
-      "col_3": "B15; B20; B25; B30; B35; B40; B45; B50; B55; B60"
+      "Bê tông_2": "B - gia công chưng áp",
+      "Cấp cường độ chịu nén": "B15; B20; B25; B30; B35; B40; B45; B50; B55; B60",
+      "Cấp cường độ chịu nén_2": "B15; B20; B25; B30; B35; B40; B45; B50; B55; B60"
     },
     {
       "Bê tông": "Bê tông nhẹ với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D800, D900",
-      "col_3": "B2,5; B3,5; B5; B7,5"
+      "Bê tông_2": "D800, D900",
+      "Cấp cường độ chịu nén": "B2,5; B3,5; B5; B7,5",
+      "Cấp cường độ chịu nén_2": "B2,5; B3,5; B5; B7,5"
     },
     {
       "Bê tông": "Bê tông nhẹ với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D1000, D1100",
-      "col_3": "B2,5; B3,5; B5; B7,5; B10; B12,5"
+      "Bê tông_2": "D1000, D1100",
+      "Cấp cường độ chịu nén": "B2,5; B3,5; B5; B7,5; B10; B12,5",
+      "Cấp cường độ chịu nén_2": "B2,5; B3,5; B5; B7,5; B10; B12,5"
     },
     {
       "Bê tông": "Bê tông nhẹ với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D1200, D1300",
-      "col_3": "B2,5; B3,5; B5; B7,5; B10; B12.5; B15; B20"
+      "Bê tông_2": "D1200, D1300",
+      "Cấp cường độ chịu nén": "B2,5; B3,5; B5; B7,5; B10; B12.5; B15; B20",
+      "Cấp cường độ chịu nén_2": "B2,5; B3,5; B5; B7,5; B10; B12.5; B15; B20"
     },
     {
       "Bê tông": "Bê tông nhẹ với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D1400, D1500",
-      "col_3": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30"
+      "Bê tông_2": "D1400, D1500",
+      "Cấp cường độ chịu nén": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30",
+      "Cấp cường độ chịu nén_2": "B3,5; B5; B7,5; B10; B12,5; B15; B20; B25; B30"
     },
     {
       "Bê tông": "Bê tông nhẹ với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D1600, D1700",
-      "col_3": "B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40"
+      "Bê tông_2": "D1600, D1700",
+      "Cấp cường độ chịu nén": "B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40",
+      "Cấp cường độ chịu nén_2": "B7,5; B10; B12,5; B15; B20; B25; B30; B35; B40"
     },
     {
       "Bê tông": "Bê tông nhẹ với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D1800, D1900",
-      "col_3": "B15; B20; B25; B30; B35; B40"
+      "Bê tông_2": "D1800, D1900",
+      "Cấp cường độ chịu nén": "B15; B20; B25; B30; B35; B40",
+      "Cấp cường độ chịu nén_2": "B15; B20; B25; B30; B35; B40"
     },
     {
       "Bê tông": "Bê tông nhẹ với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D2000",
-      "col_3": "B25; B30; B35; B40"
+      "Bê tông_2": "D2000",
+      "Cấp cường độ chịu nén": "B25; B30; B35; B40",
+      "Cấp cường độ chịu nén_2": "B25; B30; B35; B40"
     },
     {
       "Bê tông": "Bê tông tổ ong với mác khối lượng thể tích trung bình:",
+      "Bê tông_2": "Bê tông tổ ong với mác khối lượng thể tích trung bình:",
       "Cấp cường độ chịu nén": "Chưng áp",
-      "col_3": "Không chưng áp"
+      "Cấp cường độ chịu nén_2": "Không chưng áp"
     },
     {
       "Bê tông": "D500",
+      "Bê tông_2": "D500",
       "Cấp cường độ chịu nén": "B1,5; B2; B2,5",
-      "col_3": "-"
+      "Cấp cường độ chịu nén_2": "-"
     },
     {
       "Bê tông": "D600",
+      "Bê tông_2": "D600",
       "Cấp cường độ chịu nén": "B1,5; B2; B2,5; B3,5",
-      "col_3": "B1,5; B2"
+      "Cấp cường độ chịu nén_2": "B1,5; B2"
     },
     {
       "Bê tông": "D700",
+      "Bê tông_2": "D700",
       "Cấp cường độ chịu nén": "B2; B2,5; B3,5; B5",
-      "col_3": "B1,5; B2; B2,5"
+      "Cấp cường độ chịu nén_2": "B1,5; B2; B2,5"
     },
     {
       "Bê tông": "D800",
+      "Bê tông_2": "D800",
       "Cấp cường độ chịu nén": "B2,5; B3,5; B5; B7,5",
-      "col_3": "B2; B2,5; B3,5"
+      "Cấp cường độ chịu nén_2": "B2; B2,5; B3,5"
     },
     {
       "Bê tông": "D900",
+      "Bê tông_2": "D900",
       "Cấp cường độ chịu nén": "B3,5; B5; B7,5; B10",
-      "col_3": "B2,5; B3,5; B5"
+      "Cấp cường độ chịu nén_2": "B2,5; B3,5; B5"
     },
     {
       "Bê tông": "D1000",
+      "Bê tông_2": "D1000",
       "Cấp cường độ chịu nén": "B7,5; B10; B12,5",
-      "col_3": "B5; B7,5"
+      "Cấp cường độ chịu nén_2": "B5; B7,5"
     },
     {
       "Bê tông": "D1100",
+      "Bê tông_2": "D1100",
       "Cấp cường độ chịu nén": "B10; B12,5; B15; B17,5",
-      "col_3": "B7,5; B10"
+      "Cấp cường độ chịu nén_2": "B7,5; B10"
     },
     {
       "Bê tông": "D1200",
+      "Bê tông_2": "D1200",
       "Cấp cường độ chịu nén": "B12.5; B15; B17,5; B20",
-      "col_3": "B10; B12,5"
+      "Cấp cường độ chịu nén_2": "B10; B12,5"
     },
     {
       "Bê tông": "Bê tông rỗng với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D800, D900, D1000",
-      "col_3": "B2,5; B3,5; B5"
+      "Bê tông_2": "D800, D900, D1000",
+      "Cấp cường độ chịu nén": "B2,5; B3,5; B5",
+      "Cấp cường độ chịu nén_2": "B2,5; B3,5; B5"
     },
     {
       "Bê tông": "Bê tông rỗng với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D1100, D1200, D1300",
-      "col_3": "B7,5"
+      "Bê tông_2": "D1100, D1200, D1300",
+      "Cấp cường độ chịu nén": "B7,5",
+      "Cấp cường độ chịu nén_2": "B7,5"
     },
     {
       "Bê tông": "Bê tông rỗng với mác khối lượng thể tích trung bình:",
-      "Cấp cường độ chịu nén": "D1400",
-      "col_3": "B3,5; B5; B7,5"
+      "Bê tông_2": "D1400",
+      "Cấp cường độ chịu nén": "B3,5; B5; B7,5",
+      "Cấp cường độ chịu nén_2": "B3,5; B5; B7,5"
     }
   ],
   "footnotes": [

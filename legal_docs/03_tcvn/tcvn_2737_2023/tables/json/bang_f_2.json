@@ -7,112 +7,104 @@
   "title_source": "caption",
   "archetype": "FLAT_MATRIX",
   "unit": null,
-  "rows_count": 11,
+  "rows_count": 10,
   "columns_count": 6,
   "headers": [
     "Loại mái",
-    "Vùng",
-    "",
-    "",
-    "",
-    ""
+    "Loại mái",
+    "Vùng — F",
+    "Vùng — G",
+    "Vùng — H",
+    "Vùng — I"
   ],
   "rows": [
     {
-      "Loại mái": "Loại mái",
-      "Vùng": "F",
-      "col_3": "G",
-      "col_4": "H",
-      "col_5": "I",
-      "col_6": ""
-    },
-    {
       "Loại mái": "Có cạnh sắc",
-      "Vùng": "&nbsp;&nbsp;\\- 1,8",
-      "col_3": "&nbsp;&nbsp;\\- 1,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,7",
-      "col_5": "± 0,2",
-      "col_6": ""
+      "Loại mái_2": "Có cạnh sắc",
+      "Vùng — F": "- 1,8",
+      "Vùng — G": "- 1,2",
+      "Vùng — H": "- 0,7",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có tường chắn mái",
-      "Vùng": "$h_{p}$/h = 0,025",
-      "col_3": "&nbsp;&nbsp;\\- 1,6",
-      "col_4": "&nbsp;&nbsp;\\- 1,1",
-      "col_5": "&nbsp;&nbsp;\\- 0,7",
-      "col_6": "± 0,2"
+      "Loại mái_2": "hp/h = 0,025",
+      "Vùng — F": "- 1,6",
+      "Vùng — G": "- 1,1",
+      "Vùng — H": "- 0,7",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có tường chắn mái",
-      "Vùng": "$h_{p}$/h = 0,05",
-      "col_3": "&nbsp;&nbsp;\\- 1,4",
-      "col_4": "&nbsp;&nbsp;\\- 0,9",
-      "col_5": "&nbsp;&nbsp;\\- 0,7",
-      "col_6": "± 0,2"
+      "Loại mái_2": "hp/h = 0,05",
+      "Vùng — F": "- 1,4",
+      "Vùng — G": "- 0,9",
+      "Vùng — H": "- 0,7",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có tường chắn mái",
-      "Vùng": "$h_{p}$/h = 0,10",
-      "col_3": "&nbsp;&nbsp;\\- 1,2",
-      "col_4": "&nbsp;&nbsp;\\- 0,8",
-      "col_5": "&nbsp;&nbsp;\\- 0,7",
-      "col_6": "± 0,2"
+      "Loại mái_2": "hp/h = 0,10",
+      "Vùng — F": "- 1,2",
+      "Vùng — G": "- 0,8",
+      "Vùng — H": "- 0,7",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có cạnh bo tròn",
-      "Vùng": "r/h = 0,05",
-      "col_3": "&nbsp;&nbsp;\\- 1,0",
-      "col_4": "&nbsp;&nbsp;\\- 1,2",
-      "col_5": "&nbsp;&nbsp;\\- 0,4",
-      "col_6": "± 0,2"
+      "Loại mái_2": "r/h = 0,05",
+      "Vùng — F": "- 1,0",
+      "Vùng — G": "- 1,2",
+      "Vùng — H": "- 0,4",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có cạnh bo tròn",
-      "Vùng": "r/h = 0,10",
-      "col_3": "&nbsp;&nbsp;\\- 0,7",
-      "col_4": "&nbsp;&nbsp;\\- 0,8",
-      "col_5": "&nbsp;&nbsp;\\- 0,3",
-      "col_6": "± 0,2"
+      "Loại mái_2": "r/h = 0,10",
+      "Vùng — F": "- 0,7",
+      "Vùng — G": "- 0,8",
+      "Vùng — H": "- 0,3",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có cạnh bo tròn",
-      "Vùng": "r/h = 0,20",
-      "col_3": "&nbsp;&nbsp;\\- 0,5",
-      "col_4": "&nbsp;&nbsp;\\- 0,3",
-      "col_5": "± 0,2",
-      "col_6": ""
+      "Loại mái_2": "r/h = 0,20",
+      "Vùng — F": "- 0,5",
+      "Vùng — G": "- 0,5",
+      "Vùng — H": "- 0,3",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có cạnh vát góc",
-      "Vùng": "α = 30°",
-      "col_3": "&nbsp;&nbsp;\\- 1,0",
-      "col_4": "&nbsp;&nbsp;\\- 0,3",
-      "col_5": "± 0,2",
-      "col_6": ""
+      "Loại mái_2": "α = 30°",
+      "Vùng — F": "- 1,0",
+      "Vùng — G": "- 1,0",
+      "Vùng — H": "- 0,3",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có cạnh vát góc",
-      "Vùng": "α = 45°",
-      "col_3": "&nbsp;&nbsp;\\- 1,2",
-      "col_4": "&nbsp;&nbsp;\\- 1,3",
-      "col_5": "&nbsp;&nbsp;\\- 0,4",
-      "col_6": "± 0,2"
+      "Loại mái_2": "α = 45°",
+      "Vùng — F": "- 1,2",
+      "Vùng — G": "- 1,3",
+      "Vùng — H": "- 0,4",
+      "Vùng — I": "± 0,2"
     },
     {
       "Loại mái": "Có cạnh vát góc",
-      "Vùng": "α = 60°",
-      "col_3": "&nbsp;&nbsp;\\- 1,3",
-      "col_4": "&nbsp;&nbsp;\\- 0,5",
-      "col_5": "± 0,2",
-      "col_6": ""
+      "Loại mái_2": "α = 60°",
+      "Vùng — F": "- 1,3",
+      "Vùng — G": "- 1,3",
+      "Vùng — H": "- 0,5",
+      "Vùng — I": "± 0,2"
     }
   ],
   "footnotes": [
-    "CHÚ THÍCH 1: Đối với mái có tường chắn mái hoặc mái có cạnh bo tròn, có thể sử dụng nội suy tuyến tính cho các giá trị trung gian của $h_p/h$ và $r/h$.",
+    "CHÚ THÍCH 1: Đối với mái có tường chắn mái hoặc mái có cạnh bo tròn, có thể sử dụng nội suy tuyến tính cho các giá trị trung gian của hp/h và r/h.",
     "CHÚ THÍCH 2: Đối với mái có cạnh vát góc, có thể sử dụng nội suy tuyến tính giữa $\\alpha = 30^\\circ$, $\\alpha = 45^\\circ$ và $\\alpha = 60^\\circ$. Khi $\\alpha > 60^\\circ$, sử dụng nội suy tuyến tính giữa giá trị $\\alpha = 60^\\circ$ và giá trị cho mái bằng có cạnh sắc.",
     "CHÚ THÍCH 3: Trong vùng I, nơi có các giá trị dương và âm, thì cần xét cả hai giá trị này.",
-    "CHÚ THÍCH 4: Đối với mái có cạnh vát góc, hệ số khí động áp lực ngoài $c_e$ lấy theo Bảng F.5a, vùng F và G, phụ thuộc vào góc dốc của mái có cạnh vát góc.",
-    "CHÚ THÍCH 5: Đối với mái có cạnh bo tròn, hệ số khí động áp lực ngoài $c_e$ được xác định bằng nội suy tuyến tính (dọc theo đường bo tròn) giữa các giá trị cho tường và cho mái.",
+    "CHÚ THÍCH 4: Đối với mái có cạnh vát góc, hệ số khí động áp lực ngoài ce lấy theo Bảng F.5a, vùng F và G, phụ thuộc vào góc dốc của mái có cạnh vát góc.",
+    "CHÚ THÍCH 5: Đối với mái có cạnh bo tròn, hệ số khí động áp lực ngoài ce được xác định bằng nội suy tuyến tính (dọc theo đường bo tròn) giữa các giá trị cho tường và cho mái.",
     "CHÚ THÍCH 6: Đối với mái có cạnh vát góc với kích thước nằm ngang nhỏ hơn $e/10$ thì sử dụng giá trị $c_e$ cho mái có cạnh sắc. $e$ được xác định như trên [Hình F.3](#hinh-f_3)."
   ]
 }
